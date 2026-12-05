@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 <title>شخّص نباتك من صورة | أجرو تيك للتنمية الزراعية</title>
 <meta name="description" content="صوّر الورقة أو الثمرة، وخد تشخيص مبدئي لأقرب الاحتمالات، والمادة الفعالة المسجلة في مكتبة أجرو تيك، مع تحذير مراجعة المهندس قبل الرش.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/camera.html">
@@ -21,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -39,15 +42,15 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html#about">عن الشركة</a></li>
-        <li><a href="index.html#services">خدماتنا</a></li>
-        <li><a href="index.html#method">طريقة عملنا</a></li>
-        <li><a href="index.html#crops">المحاصيل</a></li>
-        <li><a href="library.html">المكتبة</a></li>
-        <li><a href="camera.html" class="on">شخّص نباتك</a></li>
+        <li><a href="index.html?v=2#about">عن الشركة</a></li>
+        <li><a href="index.html?v=2#services">خدماتنا</a></li>
+        <li><a href="index.html?v=2#method">طريقة عملنا</a></li>
+        <li><a href="index.html?v=2#crops">المحاصيل</a></li>
+        <li><a href="library.html?v=2">المكتبة</a></li>
+        <li><a href="camera.html?v=2" class="on">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="index.html#contact">تواصل معنا</a>
+    <a class="nav-cta" href="index.html?v=2#contact">تواصل معنا</a>
   </div>
 </header>
 
@@ -265,7 +268,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html">شوف المكتبة</a>';
+          : ' <a href="library.html?v=2">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
