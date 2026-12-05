@@ -341,3 +341,16 @@
   }
   .view svg{width:15px;height:15px;stroke:var(--green-700);fill:none;stroke-width:1.9}
   .view:hover{transform:translateY(-2px);box-shadow:0 12px 24px -16px rgba(11,46,34,.6)}
+
+  /* ---------- crops grid (all library crops) ---------- */
+  .crop-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:10px}
+  .crop-chip{
+    display:flex;align-items:center;justify-content:center;text-align:center;
+    padding:12px 10px;border-radius:14px;background:#f2f6f2;border:1px solid rgba(21,95,69,.12);
+    font-size:14px;font-weight:600;color:#2b4a3c;text-decoration:none;line-height:1.35;
+    transition:transform .18s,box-shadow .18s,background .18s,border-color .18s;
+  }
+  .crop-chip:hover{background:#eaf3ec;border-color:rgba(21,95,69,.24);transform:translateY(-2px);box-shadow:0 10px 22px -18px rgba(11,46,34,.7)}
+  .crop-chip:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  @media (max-width:980px){ .crop-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px} }
+  @media (max-width:620px){ .crop-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .crop-chip{font-size:13px;padding:11px 8px} }
