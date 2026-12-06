@@ -30,9 +30,14 @@
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}})
+      fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
-      cache.rates=a[0]||[]; cache.ar=a[1]||{}; cache.ready=true;
+      cache.rates=a[0]||[]; cache.ar=a[1]||{}; cache.nuts=a[2]||[]; cache.ready=true;
+      cache.nuts.forEach(function(n){
+        n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
+          .concat((n.symptoms||[]).map(norm)).concat((n.crops||[]).map(norm));
+      });
       cache.rates.forEach(function(r){
         var ar=arOf(r.active);
         r.__hay=[norm(r.active),squash(r.active),norm(r.trade),squash(r.trade)]
@@ -99,6 +104,45 @@
     return html;
   }
 
+  /* nutrient-deficiency matches: name, symbol, symptom text, crops */
+  function nutrients(term, limit){
+    if(!cache.ready) return [];
+    var t=norm(term), ts=squash(term);
+    if(t.length<2) return [];
+    var scored=[];
+    (cache.nuts||[]).forEach(function(n){
+      var best=99;
+      var name=norm(n.name), sym=norm(n.symbol), sname=squash(n.name);
+      if(name===t||sname===ts||sym===t) best=0;
+      else if(name.indexOf(t)===0||sname.indexOf(ts)===0) best=1;
+      else if(name.indexOf(t)>-1||sname.indexOf(ts)>-1) best=2;
+      else {
+        var hay=n.__hay||[];
+        for(var i=0;i<hay.length;i++){ if(hay[i].indexOf(t)>-1){ best=3; break; } }
+      }
+      if(best<99) scored.push({n:n,s:best});
+    });
+    scored.sort(function(a,b){ return a.s-b.s || a.n.order-b.n.order });
+    return scored.slice(0, limit||6).map(function(x){ return x.n });
+  }
+
+  function renderNutrients(list){
+    if(!list||!list.length) return '';
+    var html='<div class="prod-grid nut-grid">';
+    list.forEach(function(n){
+      var img=(n.images&&n.images[0])?'<img class="prod-img" src="'+esc(n.images[0].src)+'" alt="'+esc(n.images[0].alt||('أعراض نقص '+n.name))+'">':'';
+      html+='<a class="prod prod-nut" href="nutrients.html#n-'+esc(n.key)+'">'
+        + img
+        + '<div class="prod-top"><b>نقص '+esc(n.name)+'</b><span class="prod-use">'+esc(n.symbol)+'</span></div>'
+        + '<div class="prod-active">'+esc((n.symptoms||[]).slice(0,2).join(' · '))+'</div>'
+        + '<div class="prod-nums"><span>'+esc((n.crops||[]).slice(0,3).join(' · '))+'</span></div>'
+        + '<span class="prod-src">الأعراض والمحاصيل والعلاج ←</span>'
+        + '</a>';
+    });
+    html+='</div>';
+    return html;
+  }
+
   function pestsList(){
     var m={}, out=[];
     (cache.rates||[]).forEach(function(r){ if(r.pest) m[r.pest]=(m[r.pest]||0)+1; });
@@ -106,5 +150,5 @@
     return out;
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, pests:pestsList, pdfHref:pdfHref, esc:esc };
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, pests:pestsList, pdfHref:pdfHref, esc:esc };
 })();

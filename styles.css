@@ -503,3 +503,23 @@
 
 .lib-hint{margin:8px 0 0;font-size:13px;line-height:1.6;color:#4a5a4a}
 .lib-hint a{color:#2f6b3a;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+
+/* نقص العناصر */
+.nut-card{background:#fff;border:1px solid #e4ece4;border-radius:16px;padding:18px 20px;margin:0 0 18px;box-shadow:0 2px 10px rgba(11,46,34,.05)}
+.nut-head{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.nut-sym{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:42px;border-radius:12px;background:#0b2e22;color:#fff;font-weight:800;font-size:15px;direction:ltr}
+.nut-head h2{margin:0;font-size:20px;color:#0b2e22}
+.nut-card h3{margin:14px 0 6px;font-size:15px;color:#2f6b3a}
+.nut-card ul{margin:0;padding-inline-start:20px;line-height:1.9}
+.nut-card p{margin:0;line-height:1.9}
+.nut-figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 4px}
+.nut-fig{margin:0;background:#f6faf6;border:1px solid #e4ece4;border-radius:12px;overflow:hidden}
+.nut-fig img{display:block;width:100%;height:190px;object-fit:cover}
+.nut-fig figcaption{padding:8px 10px;font-size:12.5px;line-height:1.7;color:#3d4b3d}
+.nut-src{display:block;color:#6b7a6b;font-size:11.5px}
+.nut-source{margin-top:14px;padding-top:10px;border-top:1px dashed #dde7dd;font-size:12.5px;color:#4a5a4a}
+.nut-source a{color:#2f6b3a}
+
+.prod-img{display:block;width:100%;height:170px;object-fit:cover;border-radius:12px;margin:0 0 10px}
+.prod-nut{text-decoration:none;color:inherit}
+.prod-nut .prod-active{display:block;line-height:1.8}
