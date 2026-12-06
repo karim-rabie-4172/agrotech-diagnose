@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بحث بالمرض — المواد الفعالة والأسماء التجارية | أجرو تيك</title>
+<meta name="description" content="اكتب اسم المرض أو الحشرة، وتشوف في صفحة واحدة: المواد الفعالة اللي بتشتغل عليه، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/diseases.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=11">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=11">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=11"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=11#contact">تواصل معنا</a>
+      <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker">بحث بالمرض</p>
+    <h1>المرض أو الحشرة → العلاج كله</h1>
+    <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
+    <div class="crop-index">
+      <a href="crop.html?v=11">المحاصيل</a>
+      <a href="actives.html?v=11">المادة الفعالة</a>
+      <a href="spray.html?v=11">حاسبة الرش</a>
+    </div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap">
+    <div class="lib-search" id="lib-search">
+      <div class="lib-search-inner">
+        <svg class="lib-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="d-q" type="search" inputmode="search" autocomplete="off" spellcheck="false"
+               placeholder="اسم المرض أو الحشرة — مثال: البياض الدقيقي" aria-label="بحث بالمرض">
+        <button id="d-clear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+      </div>
+      <p class="lib-search-status" id="d-status">اكتب حرفين على الأقل.</p>
+    </div>
+    <div id="d-results"></div>
+    <p class="calc-disclaimer">المعدلات وفترات الأمان منقولة من جداول توصيات لجنة المبيدات 2025 المنشورة في المكتبة. راجع ملصق العبوة قبل الاستخدام.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('d-q'), st=document.getElementById('d-status'),
+      cl=document.getElementById('d-clear'), res=document.getElementById('d-results');
+  var byPest={}, keys=[];
+  function norm(s){
+    return (s||'').toString()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627')
+      .replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647')
+      .replace(/\u0624/g,'\u0648').replace(/\u0626/g,'\u064A')
+      .replace(/\s+/g,' ').toLowerCase().trim();
+  }
+  function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function render(pest){
+    var rows=byPest[pest];
+    var crops=[], actives={}, files={};
+    rows.forEach(function(r){
+      if(crops.indexOf(r.crop)<0) crops.push(r.crop);
+      var a=r.active||'—';
+      (actives[a]=actives[a]||[]).push(r);
+      files[r.file]=r.book_page;
+    });
+    var html='<div class="group-head"><h3>'+esc(pest)+'</h3><span class="group-count">'+rows.length+' مبيد · '+Object.keys(actives).length+' مادة فعالة</span></div>';
+    html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>المحاصيل:</b> '+crops.map(esc).join(' · ')+'</p>'
+        +'<p style="margin:0"><b>ملفات المصدر:</b> '+Object.keys(files).map(function(f){
+            var key=f.replace('pest-','').replace(/-\d+\.pdf$/,'');
+            return '<a href="pdf/'+esc(f)+'" target="_blank" rel="noopener">'+esc(f)+'</a>';
+          }).join(' · ')+'</p></div>';
+    Object.keys(actives).sort(function(a,b){return actives[b].length-actives[a].length}).forEach(function(a){
+      var list=actives[a];
+      html+='<div class="group-head"><h3>'+esc(a)+'</h3><span class="group-count">'+list.length+' اسم تجاري</span></div><div class="act-list">';
+      list.forEach(function(r){
+        html+='<div class="act-row"><div class="act-main"><b>'+esc(r.trade)+'</b><span class="act-meta">'+esc(r.crop)+' · '+esc(r.rate.raw)+'</span></div>'
+          +'<div class="act-nums"><span>أمان '+r.phi+' يوم</span><span class="act-src">ص '+esc(r.book_page)+'</span></div></div>';
+      });
+      html+='</div>';
+    });
+    res.innerHTML=html;
+  }
+  function search(){
+    var term=q.value.trim(); cl.hidden=!term;
+    var t=norm(term);
+    if(t.length<2){ res.innerHTML=''; st.textContent='اكتب حرفين على الأقل.'; return; }
+    var hits=keys.filter(function(k){return k.indexOf(t)>-1});
+    hits.sort(function(a,b){return (norm(a)===t?0:1)-(norm(b)===t?0:1) || byPest[b].length-byPest[a].length});
+    if(!hits.length){ res.innerHTML='<p class="calc-out">مفيش مرض أو حشرة بالاسم ده. جرّب جزء من الاسم، أو دوّر في المكتبة.</p>'; st.textContent='مفيش نتايج.'; return; }
+    st.textContent = hits.length+' نتيجة';
+    render(hits[0]);
+    if(hits.length>1){
+      res.insertAdjacentHTML('afterbegin','<div class="crop-index" style="margin-bottom:16px">'+hits.slice(0,8).map(function(h){
+        return '<a href="#" data-p="'+esc(h)+'">'+esc(h)+'</a>';
+      }).join('')+'</div>');
+      res.querySelectorAll('[data-p]').forEach(function(a){
+        a.addEventListener('click',function(e){ e.preventDefault(); render(a.getAttribute('data-p')); });
+      });
+    }
+  }
+  fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
+    rows.forEach(function(r){
+      if(!r.pest) return;
+      var k=r.pest;
+      (byPest[k]=byPest[k]||[]).push(r);
+    });
+    keys=Object.keys(byPest);
+    var pre=new URLSearchParams(location.search).get('d');
+    if(pre){ q.value=pre; search(); }
+  }).catch(function(){ st.textContent='مش قادر أحمّل البيانات. جرّب تحديث الصفحة.'; });
+  q.addEventListener('input',search);
+  q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; search(); } });
+  cl.addEventListener('click',function(){ q.value=''; search(); q.focus(); });
+})();
+</script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
+</body>
+</html>
