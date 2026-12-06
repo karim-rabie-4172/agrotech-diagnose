@@ -45,7 +45,8 @@
     'pest-garlic-final.pdf':'pest-garlic-4.pdf',
     'pest-beet-final.pdf':'pest-beet-15.pdf',
     'pest-cotton-final.pdf':'pest-cotton-12.pdf',
-    'pest-hibiscus-final.pdf':'pest-hibiscus-1.pdf'
+    'pest-hibiscus-final.pdf':'pest-hibiscus-1.pdf',
+    'pest-rice-final.pdf':'pest-rice-5.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
@@ -62,7 +63,7 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=2').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=3').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
