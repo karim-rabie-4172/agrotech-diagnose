@@ -23,7 +23,7 @@
     });
     return {label:parts.join(' + '), all:all};
   }
-  function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
   /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
   var FILE_MAP={
@@ -34,6 +34,7 @@
     'pest-cucumber-final.pdf':'pest-cucumber-8.pdf',
     'pest-zucchini-final.pdf':'pest-zucchini-2.pdf',
     'pest-okra-final.pdf':'pest-okra-6.pdf',
+    'pest-cabbage-final.pdf':'pest-cabbage-10.pdf',
     'pest-strawberry-final.pdf':'pest-strawberry-12.pdf',
     'pest-grape-final.pdf':'pest-grape-33.pdf',
     'pest-citrus-final.pdf':'pest-citrus-22.pdf',
