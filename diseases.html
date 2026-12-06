@@ -148,7 +148,7 @@
       });
     }
   }
-  fetch('data/disease-images.json').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
+  fetch('data/disease-images.json').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
   fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
     rows.forEach(function(r){
       if(!r.pest) return;
