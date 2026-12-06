@@ -25,16 +25,50 @@
   }
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
+  /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
+  var FILE_MAP={
+    'pest-tomato-final.pdf':'pest-tomato-23.pdf',
+    'pest-potato-final.pdf':'pest-potato-13.pdf',
+    'pest-pepper-final.pdf':'pest-pepper-8f.pdf',
+    'pest-eggplant-final.pdf':'pest-eggplant-2.pdf',
+    'pest-cucumber-final.pdf':'pest-cucumber-8.pdf',
+    'pest-zucchini-final.pdf':'pest-zucchini-2.pdf',
+    'pest-okra-final.pdf':'pest-okra-2.pdf',
+    'pest-strawberry-final.pdf':'pest-strawberry-11.pdf',
+    'pest-grape-final.pdf':'pest-grape-33.pdf',
+    'pest-citrus-final.pdf':'pest-citrus-22.pdf',
+    'pest-mango-full.pdf':'pest-mango-11.pdf',
+    'pest-watermelon-final.pdf':'pest-watermelon-8.pdf',
+    'pest-wheat-final.pdf':'pest-wheat-8.pdf',
+    'pest-faba-final.pdf':'pest-faba-3.pdf',
+    'pest-onion-final.pdf':'pest-onion-9.pdf',
+    'pest-garlic-final.pdf':'pest-garlic-4.pdf',
+    'pest-beet-final.pdf':'pest-beet-15.pdf'
+  };
+  function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
+  function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
+  function normRow(r){
+    var rate = (r.rate && typeof r.rate==='object') ? r.rate : {raw:(r.rate||'').toString()};
+    var phi  = (r.phi===''||r.phi===null||r.phi===undefined||r.phi==='-') ? null : r.phi;
+    var pg   = (r.pdf_page===''||r.pdf_page===null||r.pdf_page===undefined||r.pdf_page==='-') ? null : r.pdf_page;
+    var bp   = (r.book_page===''||r.book_page===null||r.book_page===undefined||r.book_page==='-') ? null : r.book_page;
+    return {crop:r.crop||'', pest:r.pest||'', trade:r.trade||'', active:r.active||'',
+            rate:rate, phi:phi, book_page:bp, file:fileOf(r.file), pdf_page:pg, __src:r.file||''};
+  }
+
   function load(){
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
+      fetch('data/library.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/disease-images.json?v=2').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
-      cache.rates=a[0]||[]; cache.ar=a[1]||{}; cache.nuts=a[2]||[]; cache.dimgs=a[3]||[]; cache.ready=true;
+      var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
+      cache.rates = lib.length ? lib : oldR;
+      cache.ar=a[2]||{}; cache.nuts=a[3]||[]; cache.dimgs=a[4]||[]; cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
           .concat((n.symptoms||[]).map(norm)).concat((n.crops||[]).map(norm));
@@ -75,7 +109,7 @@
     (cache.rates||[]).forEach(function(r){
       var s=scoreRow(r,t,ts);
       if(s<99){
-        var k=r.trade+'|'+r.rate.raw+'|'+r.crop;
+        var k=r.trade+'|'+(r.rate&&r.rate.raw||'')+'|'+r.crop;
         if(!seen[k]){ seen[k]=1; out.push({s:s, r:r}); }
       }
     });
@@ -84,6 +118,7 @@
   }
 
   function pdfHref(r){
+    if(!r || !r.file) return '';
     return 'pdf/'+encodeURIComponent(r.file)+(r.pdf_page? '#page='+r.pdf_page : '');
   }
 
@@ -97,8 +132,10 @@
         + '<div class="prod-top"><b>'+esc(r.trade)+'</b>'
         +   '<span class="prod-use">'+esc(r.crop)+' — '+esc(r.pest)+'</span></div>'
         + '<div class="prod-active">'+esc(r.active)+(r.__ar?' — '+esc(r.__ar):'')+'</div>'
-        + '<div class="prod-nums"><span>'+esc(r.rate.raw)+'</span><span>أمان '+r.phi+' يوم</span><span>ص '+esc(r.book_page)+'</span></div>'
-        + '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">التفصيل في الملف: '+esc(r.file)+' — صفحة '+esc(r.pdf_page)+'</a>'
+        + '<div class="prod-nums"><span>'+esc(r.rate.raw||'—')+'</span><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span><span>ص '+esc(r.book_page||'—')+'</span></div>'
+        + (pdfHref(r)
+            ? '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">التفصيل في الملف: '+esc(r.file)+(r.pdf_page?' — صفحة '+esc(r.pdf_page):'')+'</a>'
+            : '<span class="prod-src">الملف قيد الإضافة — المصدر: الكتاب'+(r.book_page?' صفحة '+esc(r.book_page):'')+'</span>')
         + '</div>';
     });
     html+='</div>';
@@ -155,9 +192,11 @@
     (cache.rates||[]).forEach(function(r){
       if(!r.pest) return;
       var k=norm(r.pest);
-      if(!m[k]) m[k]={name:r.pest,crops:{},n:0,file:r.file,page:r.pdf_page,img:null};
+      if(!m[k]) m[k]={name:r.pest,crops:{},n:0,file:'',page:null,img:null,actives:[]};
       m[k].n++;
-      m[k].crops[r.crop]=1;
+      m[k].crops[r.crop]=(m[k].crops[r.crop]||0)+1;
+      if(r.active && m[k].actives.indexOf(r.active)<0) m[k].actives.push(r.active);
+      if(!m[k].file && r.file){ m[k].file=r.file; m[k].page=r.pdf_page; }
     });
     var byName={};
     (cache.dimgs||[]).forEach(function(d){
@@ -169,7 +208,7 @@
     Object.keys(m).forEach(function(k){
       var hit=byName[k];
       if(hit){ m[k].img=hit.img; m[k].imgFile=hit.file; m[k].imgPage=hit.page; }
-      m[k].cropList=Object.keys(m[k].crops);
+      m[k].cropList=Object.keys(m[k].crops).sort(function(a,b){ return m[k].crops[b]-m[k].crops[a] });
       m[k].__k=k;
     });
     cache.__didx=Object.keys(m).map(function(k){return m[k]});
