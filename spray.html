@@ -23,20 +23,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=7">
+<link rel="stylesheet" href="styles.css?v=8">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=7">
+    <a class="brand" href="index.html?v=8">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=7"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=7#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=8"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=8#contact">تواصل معنا</a>
+      <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
 </header>
@@ -49,7 +50,7 @@
     <div class="crop-index">
       <a href="#mix">حاسبة محلول الرش</a>
       <a href="#phi">حاسبة فترة الأمان</a>
-      <a href="library.html?v=7">المكتبة</a>
+      <a href="library.html?v=8">المكتبة</a>
     </div>
   </div>
 </div>
@@ -75,6 +76,15 @@
         <label id="c-feddan-wrap" hidden>المساحة (فدان)
           <input id="c-feddan" type="number" inputmode="decimal" min="0.25" step="0.25" value="1">
         </label>
+        <label>سعر العبوة (جنيه) — اختياري
+          <input id="c-price" type="number" inputmode="decimal" min="0" step="1" placeholder="مثال: 250">
+        </label>
+        <label>حجم العبوة
+          <span class="pack-row">
+            <input id="c-pack" type="number" inputmode="decimal" min="0" step="0.1" placeholder="مثال: 1">
+            <select id="c-pack-unit"><option value="L">لتر</option><option value="ml">سم³</option><option value="kg">كجم</option><option value="g">جم</option></select>
+          </span>
+        </label>
       </div>
       <div class="calc-out" id="c-out">اختار المبيد وحجم التنك.</div>
       <p class="calc-note" id="c-src"></p>
@@ -98,6 +108,31 @@
       </div>
       <div class="calc-out" id="p-out">اختار المبيد وتاريخ الرش.</div>
       <p class="calc-note" id="p-src"></p>
+    </div>
+
+    <div class="group-head" id="units"><h3>حاسبة تحويل الوحدات</h3><span class="group-count">مساحة · حجم · تركيز</span></div>
+    <div class="calc-card" id="unit-conv">
+      <div class="calc-grid">
+        <label>النوع
+          <select id="u-kind">
+            <option value="area">مساحة (فدان / هكتار / قيراط)</option>
+            <option value="vol">حجم (لتر / جالون / سم³)</option>
+            <option value="conc">تركيز (ppm / % / جم/لتر)</option>
+            <option value="wv">وزن/حجم (جم/لتر · كجم/لتر)</option>
+          </select>
+        </label>
+        <label>القيمة
+          <input id="u-val" type="number" inputmode="decimal" min="0" step="any" value="1">
+        </label>
+        <label>من
+          <select id="u-from"></select>
+        </label>
+        <label>إلى
+          <select id="u-to"></select>
+        </label>
+      </div>
+      <div class="calc-out" id="u-out">—</div>
+      <p class="calc-note">الفدان = ٢٤ قيراط = ٠٫٤٢٠١ هكتار. الجالون الأمريكي = ٣٫٧٨٥ لتر. ١٪ = ١٠٠٠٠ ppm.</p>
     </div>
 
     <p class="calc-disclaimer">المعدلات وفترات الأمان منقولة من جداول توصيات لجنة المبيدات 2025 كما هي في المكتبة. راجع ملصق العبوة دايماً قبل الاستخدام، والالتزام بفترة الأمان مسؤولية المستخدم.</p>
@@ -155,6 +190,22 @@
       txt='<b>'+r.rate.raw+'</b>';
     }
     if(r.rate.note) txt+='<br><span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>';
+    var price=parseFloat($('c-price').value||'0'), pack=parseFloat($('c-pack').value||'0'), pu=$('c-pack-unit').value;
+    if(price>0 && pack>0){
+      var per=price/pack; // price per unit as selected
+      var amountBase=null;
+      if(r.rate.basis==='per100L') amountBase=v*tank/100;
+      else if(r.rate.basis==='perFeddan') amountBase=v*fed;
+      if(amountBase!==null){
+        // convert amount (in rate unit) and pack to a common base
+        var toBase=function(val,unit){ if(unit==='جم'||unit==='g') return val; if(unit==='كجم'||unit==='kg') return val*1000; if(unit==='لتر'||unit==='L') return val*1000; if(unit==='سم3'||unit==='ml') return val; return val; };
+        var amtBase=toBase(amountBase, r.rate.unit);
+        var packBase=toBase(pack, pu);
+        var pricePerBase=price/packBase;
+        var cost=amtBase*pricePerBase;
+        txt+='<br><b>التكلفة: '+fmt(cost)+' جنيه</b> <span class="muted">('+ (r.rate.basis==='per100L'? 'للتنك '+fmt(tank)+' لتر' : 'لـ'+fmt(fed)+' فدان') +')</span>';
+      }
+    }
     out.innerHTML=txt;
     src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
   }
@@ -205,6 +256,7 @@
     cascade('p', phiUpdate);
     $('c-tank').addEventListener('input', mixUpdate);
     $('c-feddan').addEventListener('input', mixUpdate);
+    ['c-price','c-pack','c-pack-unit'].forEach(function(id){ $(id).addEventListener('input', mixUpdate); $(id).addEventListener('change', mixUpdate); });
     var td=new Date();
     $('p-date').value=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
     $('p-date').addEventListener('change', phiUpdate);
@@ -213,6 +265,37 @@
     $('c-out').textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.';
   });
 })();
+
+(function(){
+  var UNIT_FACTORS={
+    area:{'فدان':1,'هكتار':2.380952381,'قيراط':24,'متر مربع':4200.83,'كيلومتر مربع':0.00420083},
+    vol:{'لتر':1,'جالون أمريكي':0.264172052,'سم³ (مل)':1000,'متر مكعب':0.001},
+    conc:{'ppm (مجم/لتر)':1,'% (نسبة مئوية)':0.0001,'جم/لتر':0.001,'مجم/لتر':1},
+    wv:{'جم/لتر':1,'كجم/لتر':0.001,'مجم/لتر':1000,'% وزن/حجم':0.1}
+  };
+  function $(id){return document.getElementById(id)}
+  function fillUnits(){
+    var k=$('u-kind').value, u=Object.keys(UNIT_FACTORS[k]);
+    ['u-from','u-to'].forEach(function(id,i){
+      var sel=$(id); sel.innerHTML='';
+      u.forEach(function(n,j){var o=document.createElement('option'); o.value=n; o.textContent=n; if(j===(i?1:0)) o.selected=true; sel.appendChild(o)});
+    });
+    convert();
+  }
+  function convert(){
+    var k=$('u-kind').value, v=parseFloat($('u-val').value||'0');
+    var f=UNIT_FACTORS[k], a=$('u-from').value, b=$('u-to').value;
+    if(!(a in f)||!(b in f)) return;
+    var out=v*f[b]/f[a];
+    var nice = Math.abs(out)>=1000 ? Math.round(out).toLocaleString('en-US') : (Math.round(out*10000)/10000);
+    $('u-out').innerHTML='<b>'+nice+'</b> '+b+' <span class="muted">= '+v+' '+a+'</span>';
+  }
+  if(!$('u-kind')) return;
+  $('u-kind').addEventListener('change',fillUnits);
+  ['u-val','u-from','u-to'].forEach(function(id){ $(id).addEventListener('input',convert); $(id).addEventListener('change',convert); });
+  fillUnits();
+})();
 </script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
 </body>
 </html>
