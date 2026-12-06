@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=67">
+<link rel="stylesheet" href="styles.css?v=68">
 <script>
 (function(){
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -48,13 +48,13 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=67">
+    <a class="brand" href="index.html?v=68">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=67"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=67#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=68"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=68#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -66,9 +66,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=67">المحاصيل</a>
-      <a href="actives.html?v=67">المادة الفعالة</a>
-      <a href="spray.html?v=67">حاسبة الرش</a>
+      <a href="crop.html?v=68">المحاصيل</a>
+      <a href="actives.html?v=68">المادة الفعالة</a>
+      <a href="spray.html?v=68">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -95,14 +95,14 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v67</span>
+  <span class="site-ver" id="site-ver">v68</span>
 </footer>
 
 <script>
 (function(){
   var q=document.getElementById('d-q'), st=document.getElementById('d-status'),
       cl=document.getElementById('d-clear'), res=document.getElementById('d-results');
-  var byPest={}, keys=[], IMGS=[];
+  var byPest={}, keys=[], keysN=[], ALIAS={}, IMGS=[];
   function norm(s){
     return (s||'').toString()
       .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
@@ -189,7 +189,9 @@
     var term=q.value.trim(); cl.hidden=!term;
     var t=norm(term);
     if(t.length<2){ res.innerHTML=''; st.textContent='اكتب حرفين على الأقل.'; return; }
-    var hits=keys.filter(function(k){return k.indexOf(t)>-1});
+    var aliasHit=ALIAS[t];
+    var hits=keys.filter(function(k,i){return keysN[i].indexOf(t)>-1 || (aliasHit && norm(k)===norm(aliasHit))});
+    if(!hits.length && aliasHit) hits=[aliasHit];
     hits.sort(function(a,b){return (norm(a)===t?0:1)-(norm(b)===t?0:1) || byPest[b].length-byPest[a].length});
     if(!hits.length){ res.innerHTML='<p class="calc-out">مفيش مرض أو حشرة بالاسم ده. جرّب جزء من الاسم، أو دوّر في المكتبة.</p>'; st.textContent='مفيش نتايج.'; return; }
     st.textContent = hits.length+' نتيجة';
@@ -212,6 +214,13 @@
       (byPest[k]=byPest[k]||[]).push(r);
     });
     keys=Object.keys(byPest);
+    keysN=keys.map(norm);
+    /* مرادفات: «اللفحة المتأخرة» توصل لـ«الندوة المتأخرة» */
+    ALIAS={};
+    IMGS.forEach(function(im){
+      var target=im.disease;
+      (im.aliases||[]).forEach(function(a){ ALIAS[norm(a)]=target; });
+    });
     var pre=new URLSearchParams(location.search).get('d');
     if(pre){ q.value=pre; search(); }
   }).catch(function(){ st.textContent='مش قادر أحمّل البيانات. جرّب تحديث الصفحة.'; });
