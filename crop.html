@@ -130,7 +130,7 @@
       +'<a class="view" href="actives.html"><span>دليل المادة الفعالة</span></a></div></div>';
     body.innerHTML=html+tools;
   }
-  fetch('data/crops.json').then(function(r){return r.json()}).then(function(crops){
+  fetch('data/crops.json?v=22').then(function(r){return r.json()}).then(function(crops){
     var key=new URLSearchParams(location.search).get('c');
     if(!key){ renderList(crops); return; }
     var c=crops.filter(function(x){return x.key===key})[0];
