@@ -105,20 +105,24 @@
   }
 
   /* nutrient-deficiency matches: name, symbol, symptom text, crops */
+  var NUT_STOP={'نقص':1,'عنصر':1,'عناصر':1,'اعراض':1,'أعراض':1,'في':1,'من':1,'علي':1,'على':1,'ال':1,'و':1};
+  function stripAl(w){ return w.replace(/^ال/,''); }
   function nutrients(term, limit){
     if(!cache.ready) return [];
     var t=norm(term), ts=squash(term);
     if(t.length<2) return [];
+    var toks=t.split(/\s+/).map(stripAl).filter(function(w){ return w.length>=2 && !NUT_STOP[w] });
     var scored=[];
     (cache.nuts||[]).forEach(function(n){
-      var best=99;
-      var name=norm(n.name), sym=norm(n.symbol), sname=squash(n.name);
-      if(name===t||sname===ts||sym===t) best=0;
-      else if(name.indexOf(t)===0||sname.indexOf(ts)===0) best=1;
-      else if(name.indexOf(t)>-1||sname.indexOf(ts)>-1) best=2;
+      var name=stripAl(norm(n.name)), sym=norm(n.symbol), best=99;
+      if(name===t||stripAl(t)===name||sym===t) best=0;
+      else if(toks.some(function(w){ return w===name || sym===w })) best=1;
+      else if(name.indexOf(stripAl(t))===0||toks.some(function(w){ return name.indexOf(w)===0 })) best=2;
+      else if(name.indexOf(stripAl(t))>-1||toks.some(function(w){ return name.indexOf(w)>-1 })) best=3;
       else {
         var hay=n.__hay||[];
-        for(var i=0;i<hay.length;i++){ if(hay[i].indexOf(t)>-1){ best=3; break; } }
+        if(toks.some(function(w){ return hay.some(function(h){ return h.indexOf(w)>-1 }) })) best=4;
+        else if(stripAl(t).length>2 && hay.some(function(h){ return h.indexOf(stripAl(t))>-1 })) best=4;
       }
       if(best<99) scored.push({n:n,s:best});
     });
