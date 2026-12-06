@@ -52,7 +52,8 @@
     'pest-sesame-final.pdf':'pest-sesame-2.pdf',
     'pest-sunflower-final.pdf':'pest-sunflower-2.pdf',
     'pest-soybean-final.pdf':'pest-soybean-2.pdf',
-    'pest-sweetpotato-final.pdf':'pest-sweetpotato-7.pdf'
+    'pest-sweetpotato-final.pdf':'pest-sweetpotato-7.pdf',
+    'pest-carrot-final.pdf':'pest-carrot-3.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
@@ -69,7 +70,7 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=6').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=7').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
