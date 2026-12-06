@@ -1011,7 +1011,8 @@
   "name": "الفراولة",
   "section": "fruit",
   "cards": [
-   "c-strawberry-guide-6"
+   "c-strawberry-guide-6",
+   "c-pest-strawberry-11"
   ],
   "guide": "c-strawberry-guide-6",
   "cardData": [
@@ -1023,9 +1024,19 @@
     "tag": "دليل زراعة",
     "count": "6 صفحات",
     "download": "اجرو-تيك-دليل-زراعة-الفراولة.pdf"
+   },
+   {
+    "id": "c-pest-strawberry-11",
+    "title": "الفراولة — جدول المبيدات المعتمدة",
+    "desc": "جداول المبيدات المعتمدة للفراولة لكل آفة ومرض: الأسماء التجارية والمادة الفعالة والمعدل كما في الكتاب وفترة الأمان، مع صفحة المصدر.",
+    "pdf": "pdf/pest-strawberry-11.pdf",
+    "tag": "جدول مبيدات",
+    "count": "11 صفحة",
+    "download": "اجرو-تيك-جدول-مبيدات-الفراولة.pdf"
    }
   ],
-  "guidePdf": "pdf/strawberry-guide-6.pdf"
+  "guidePdf": "pdf/strawberry-guide-6.pdf",
+  "pest": "c-pest-strawberry-11"
  },
  {
   "key": "melon-watermelon",

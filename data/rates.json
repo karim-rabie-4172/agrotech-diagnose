@@ -1,3524 +1,5 @@
 [
  {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "اجرى فندكس",
-  "active": "Abamectin 3.32% + Thiamethoxam",
-  "rate": {
-   "value": 240.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "240سم/3فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أس النصر SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "إيباكى SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "اسيتا SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أفيسكت إس SP%50",
-  "active": "Thiocyclam hydrogen oxalate",
-  "rate": {
-   "value": 500.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "500جم/فدان"
-  },
-  "phi": 5,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "اكسبالن SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أودكس SP%70",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "50جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أوشين SG%20",
-  "active": "Dinotefuran",
-  "rate": {
-   "value": 125.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "صوب",
-   "raw": "125جم 100/لتر ماء (صوب)"
-  },
-  "phi": 1,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "دروكام SP%50",
-  "active": "Thiocyclam hydrogen oxalate",
-  "rate": {
-   "value": 500.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "500جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أويكوس EC%3.2",
-  "active": "Azadirachtin",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 1,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "ايكانو SC%35",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 75.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "صوب",
-   "raw": "75سم 3/100لتر ماء (صوب)"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "إيماكسى SC%35",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 75.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "صوب",
-   "raw": "75سم 3/100لتر ماء (صوب)"
-  },
-  "phi": 5,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "انفينيتى EC%5",
-  "active": "Etofenprox",
-  "rate": {
-   "value": 175.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "175سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "أسيتاكيل SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "دولان WG%70",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 30.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "صوب",
-   "raw": "30جم 100/لتر ماء (صوب)"
-  },
-  "phi": 8,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "كفرولان SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 30.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "30جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أسيتا كام SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "72",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أفينيو WG%70",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 120.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "120جم/فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "اكتارا WG%25",
-  "active": "Thiamethoxam",
-  "rate": {
-   "value": 20.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "صوب",
-   "raw": "20جم 100/لتر ماء (صوب)"
-  },
-  "phi": 7,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أسيتين SL%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "250سم/3فدان"
-  },
-  "phi": 10,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "بالن اكس WG%70",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "50جم/فدان"
-  },
-  "phi": 3,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "بيلوت WG%25",
-  "active": "Thiamethoxam",
-  "rate": {
-   "value": 80.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "80جم/فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "بايدور WG%70",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 120.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "120جم/فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "بيترفليكس ZC%22",
-  "active": "Lambda-Cyhalothrin 9.4% + Thiamethoxam",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "توراس SC%35",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "200سم/3فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "تريبون EC%30",
-  "active": "Etofenprox",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "250سم/3فدان"
-  },
-  "phi": 1,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "سيلفادو SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "تفاسات SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "73",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "توالس SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "لافا SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "جات فاست SC%12",
-  "active": "Abamectin 2% + Thiamethoxam 10%",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "200سم/3فدان (صوب)"
-  },
-  "phi": 8,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "رينوفا WG%25",
-  "active": "Thiamethoxam",
-  "rate": {
-   "value": 20.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "صوب",
-   "raw": "20جم 100/لتر ماء (صوب)"
-  },
-  "phi": 7,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "سيفانتا برليم SL%20",
-  "active": "Flupyradifurone",
-  "rate": {
-   "value": 240.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "240سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "سبرايد SC%40",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 20.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "20جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "(صوب)",
-  "trade": "دتازين SC%25",
-  "active": "Buprofezin",
-  "rate": {
-   "value": 600.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "600سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "Imidacloprid 15% + Lambda-Cyhalothrin",
-  "trade": "انوركانيت SC%10",
-  "active": "Etofenprox",
-  "rate": {
-   "value": 187.5,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "187.5سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "هوريالم SP%50",
-  "active": "Thiocyclam hydrogen oxalate",
-  "rate": {
-   "value": 500.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "500جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "74",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "فيريمارك SC%20",
-  "active": "Cyantraniliprole",
-  "rate": {
-   "value": 160.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "160جم/فدان (مكافحة تربة)"
-  },
-  "phi": 5,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "كابرو SC%10",
-  "active": "Flometoquin",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "كاونز SC%24",
-  "active": "Sulfoxaflor",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100سم/3فدان"
-  },
-  "phi": 3,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "موفينتو SC%10",
-  "active": "Spirotetramat",
-  "rate": {
-   "value": 75.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "موفيدورينج EC%20",
-  "active": "Bifenthrin 10% + Pyriproxyfen 10%",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "هوما SC%24",
-  "active": "Buprofezin 20% + Fenpyroximate 4%",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "أفيدوبروبين DC%10",
-  "active": "Afidopyropen",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "الذبابة البيضاء",
-  "trade": "بوتوكس SC%50",
-  "active": "Beta-cyfluthrin 10% + Imidacloprid 40%",
-  "rate": {
-   "value": 300.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "300سم/3فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "75",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "أجرى WG%50",
-  "active": "Bacillus thuringiensis",
-  "rate": {
-   "value": 500.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "500جم/فدان"
-  },
-  "phi": 1,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "أفيرم SG%5",
-  "active": "Emamectin benzoate",
-  "rate": {
-   "value": 120.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "120جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "اكيو EC%10",
-  "active": "Novaluron",
-  "rate": {
-   "value": 40.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "الفريدى SC%24",
-  "active": "Metaflumizone",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "اندوبريم WG%30",
-  "active": "Indoxacarb",
-  "rate": {
-   "value": 15.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "15جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "فوليام فليكس",
-  "active": "Chlorantraniliprole 20% + Thiamethoxam",
-  "rate": {
-   "value": 80.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "80جم/فدان (صوب)"
-  },
-  "phi": 10,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "تاكومى WG%20",
-  "active": "Flubendiamide",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "تريجارد WP%75",
-  "active": "Cyromazine",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "تويست رايد SP%40",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 20.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "20جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "افيسكت WG%75",
-  "active": "Thiocyclam hydrogen oxalate",
-  "rate": {
-   "value": 325.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "325جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "بالكربتس EC%10",
-  "active": "Hexaflumuron",
-  "rate": {
-   "value": 200.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200جم/فدان"
-  },
-  "phi": 10,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "تكنو اندوكس SC%15",
-  "active": "Indoxacarb",
-  "rate": {
-   "value": 25.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "توتا أبسليوتا",
-  "trade": "ابكار SC%18.5",
-  "active": "Abamectin 3.3% + Thiamethoxam 15.2%",
-  "rate": {
-   "value": 240.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "صوب",
-   "raw": "240سم/3فدان (صوب)"
-  },
-  "phi": 7,
-  "book_page": "77",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "اكيوت WG%5.7",
-  "active": "Emamectin benzoate",
-  "rate": {
-   "value": 60.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "60جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "بيليو EC%50",
-  "active": "Pyridalyl",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100سم/3فدان"
-  },
-  "phi": 2,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "تاكومى WG%20",
-  "active": "Flubendiamide",
-  "rate": {
-   "value": 100.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "تريسر SC%24",
-  "active": "Spinosad",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "50سم/3فدان (فقس حديث)"
-  },
-  "phi": 3,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "جردانو EC%5",
-  "active": "Lufenuron",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 6,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "ديفلوريت WP%25",
-  "active": "Diflubenzuron",
-  "rate": {
-   "value": 70.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "70جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "رتش SC%24",
-  "active": "Methoxyfenozide",
-  "rate": {
-   "value": 37.5,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "37.5سم 3/100لتر ماء"
-  },
-  "phi": 2,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة ورق القطن",
-  "trade": "روكسى EC%10",
-  "active": "Novaluron",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 3,
-  "book_page": "80",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الطماطم",
-  "pest": "دودة اللوز الأمريكية",
-  "trade": "رادينت SC%12",
-  "active": "Spinetoram",
-  "rate": {
-   "value": 80.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "80سم/3فدان"
-  },
-  "phi": 5,
-  "book_page": "82",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 7
- },
- {
-  "crop": "الطماطم",
-  "pest": "ديدان ثمار الطماطم",
-  "trade": "أفيرم SG%5",
-  "active": "Emamectin benzoate",
-  "rate": {
-   "value": 80.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "80جم/فدان"
-  },
-  "phi": 3,
-  "book_page": "83",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "الطماطم",
-  "pest": "ديدان ثمار الطماطم",
-  "trade": "اكيو EC%10",
-  "active": "Novaluron",
-  "rate": {
-   "value": 40.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "83",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "الطماطم",
-  "pest": "ديدان ثمار الطماطم",
-  "trade": "بينى SC%9",
-  "active": "Emamectin benzoate 1.5% + Indoxacarb 7.5%",
-  "rate": {
-   "value": 150.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "150سم/3فدان"
-  },
-  "phi": 5,
-  "book_page": "83",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "الطماطم",
-  "pest": "ديدان ثمار الطماطم",
-  "trade": "ايبزو WG%30",
-  "active": "Indoxacarb",
-  "rate": {
-   "value": 60.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "60جم/فدان"
-  },
-  "phi": 8,
-  "book_page": "83",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "الطماطم",
-  "pest": "ديدان ثمار الطماطم",
-  "trade": "سندر EC%5",
-  "active": "Esfenvalerate",
-  "rate": {
-   "value": 40.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40سم 3/100لتر ماء"
-  },
-  "phi": 6,
-  "book_page": "83",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "الطماطم",
-  "pest": "ديدان ثمار الطماطم",
-  "trade": "مولتريس SC%22",
-  "active": "Metaflumizone",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "83",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "ابانتين سوبر ME%5",
-  "active": "Abamectin",
-  "rate": {
-   "value": 20.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "20سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "اكاراميت SC%48",
-  "active": "Bifenazate",
-  "rate": {
-   "value": 35.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "35سم 3/100لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "اكسل SC%50",
-  "active": "Clofentezine",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "افورين SC%24",
-  "active": "Spirodiclofen",
-  "rate": {
-   "value": 40.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "اسبيرنتو WP%20",
-  "active": "Pyridaben",
-  "rate": {
-   "value": 100.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "اوفرلود WP%25",
-  "active": "Buprofezin",
-  "rate": {
-   "value": 400.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "400جم/فدان"
-  },
-  "phi": 3,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "كابينول SC%24",
-  "active": "Chlorfenapyr",
-  "rate": {
-   "value": 60.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "60سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "برى توكس SC%11",
-  "active": "Etoxazole",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "ديتاكير EC%10",
-  "active": "Hexythiazox",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "العنكبوت الأحمر",
-  "trade": "راش SC%24",
-  "active": "Spiromesifen",
-  "rate": {
-   "value": 35.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "35سم 3/100لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "85",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "الطماطم",
-  "pest": "أعفان الجذور وموت البادرات",
-  "trade": "دتاجولد EC%48",
-  "active": "Metalaxyl-M",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200سم 3/100لتر ماء"
-  },
-  "phi": 45,
-  "book_page": "89",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "الطماطم",
-  "pest": "أعفان الجذور وموت البادرات",
-  "trade": "دوفيكس SC%50",
-  "active": "Azoxystrobin 20% + Tebuconazole 30%",
-  "rate": {
-   "value": 1.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "1سم/3لتر ماء"
-  },
-  "phi": 45,
-  "book_page": "89",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "الطماطم",
-  "pest": "Hymexazol 16% + Thiophanate-methyl",
-  "trade": "سافو EW%25",
-  "active": "Tebuconazole",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 60,
-  "book_page": "89",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "الطماطم",
-  "pest": "Hymexazol 16% + Thiophanate-methyl",
-  "trade": "يونيفورم SE%39",
-  "active": "Azoxystrobin 28.2% + Metalaxyl-M 10.8%",
-  "rate": {
-   "value": 650.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "650سم/3فدان"
-  },
-  "phi": 55,
-  "book_page": "89",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "الطماطم",
-  "pest": "Hymexazol 16% + Thiophanate-methyl",
-  "trade": "باشفول WG%38",
-  "active": "Boscalid 25% + Pyraclostrobin 13%",
-  "rate": {
-   "value": 1.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "1جم/لتر ماء"
-  },
-  "phi": 45,
-  "book_page": "89",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "الطماطم",
-  "pest": "البياض الدقيقي",
-  "trade": "اتريو WP%80",
-  "active": "Tebuconazole",
-  "rate": {
-   "value": 15.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "15جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "البياض الدقيقي",
-  "trade": "اسكودو جواد SC%24",
-  "active": "Azoxystrobin 8% + Tebuconazole 16%",
-  "rate": {
-   "value": 125.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "125سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "البياض الدقيقي",
-  "trade": "برست EC%24.5",
-  "active": "Myclobutanil",
-  "rate": {
-   "value": 25.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "البياض الدقيقي",
-  "trade": "ازوتيب WG%75",
-  "active": "Azoxystrobin 25% + Tebuconazole 50%",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "WG%80",
-  "trade": "تتراكوزان EC%10",
-  "active": "Tetraconazole",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "Difenoconazole 12.5% + Cyflufenamid",
-  "trade": "كوناماس EC%10",
-  "active": "Penconazole",
-  "rate": {
-   "value": 25.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25سم 3/100لتر ماء"
-  },
-  "phi": 14,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "Difenoconazole 12.5% + Cyflufenamid",
-  "trade": "اكستريم SC%32.5",
-  "active": "Azoxystrobin 20% + Difenoconazole 12.5%",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 6,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "Difenoconazole 12.5% + Cyflufenamid",
-  "trade": "مون سونسينج SC%50",
-  "active": "Fluopyram 25% + Trifloxystrobin 25%",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "250سم/3فدان"
-  },
-  "phi": 10,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "Difenoconazole 12.5% + Cyflufenamid",
-  "trade": "ناتيفو WG%75",
-  "active": "Tebuconazole 25% + Trifloxystrobin 25%",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "Difenoconazole 12.5% + Cyflufenamid",
-  "trade": "سولومكس WP%36",
-  "active": "Chlorothalonil 30% + Cymoxanil 6%",
-  "rate": {
-   "value": 200.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "90",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 11
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "ازوم WP%80 80",
-  "active": "Mancozeb",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "اروميل ناسص WP%50",
-  "active": "Copper oxychloride 35% + Metalaxyl 15%",
-  "rate": {
-   "value": 150.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "150جم 100/لتر ماء"
-  },
-  "phi": 21,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "ازوستار SC%25",
-  "active": "Azoxystrobin",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "اناكوب SC%69",
-  "active": "Copper oxychloride",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "أوين SC%72",
-  "active": "Chlorothalonil",
-  "rate": {
-   "value": 350.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "350سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "ايفر زد WP%72",
-  "active": "Mancozeb 64% + Metalaxyl 8%",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "بورميكس WP%91.3",
-  "active": "Bordeaux mixture 88.3% + Cymoxanil 3%",
-  "rate": {
-   "value": 400.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "400جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المبكرة (البدرية)",
-  "trade": "بوليرام DF%80",
-  "active": "Metiram",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "91",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 12
- },
- {
-  "crop": "الطماطم",
-  "pest": "الندوة المتأخرة",
-  "trade": "باليت ستوب WG%50",
-  "active": "Cymoxanil 20% + Fluazinam 30%",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "250جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "ترايدكس WP%80",
-  "active": "Mancozeb",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 14,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "توربو WP%72",
-  "active": "Cymoxanil 8% + Mancozeb 64%",
-  "rate": {
-   "value": 150.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "150جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "دمثيل SC%56",
-  "active": "Azoxystrobin 6% + Chlorothalonil 50%",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "رولكس WP%50",
-  "active": "Copper oxychloride 35% + Metalaxyl 15%",
-  "rate": {
-   "value": 150.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "150جم 100/لتر ماء"
-  },
-  "phi": 15,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "ريدوميل جولد لاس",
-  "active": "Copper oxychloride 69% + Metalaxyl-M",
-  "rate": {
-   "value": 200.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "فاكوميل WP%35",
-  "active": "Metalaxyl",
-  "rate": {
-   "value": 75.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "كبريوتوب WG%60",
-  "active": "Metiram 55% + Pyraclostrobin 5%",
-  "rate": {
-   "value": 200.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200جم 100/لتر ماء"
-  },
-  "phi": 6,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "كبريوديو EC%11.2",
-  "active": "Dimethomorph 7.2% + Pyraclostrobin 4%",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "كلورث WP%75",
-  "active": "Chlorothalonil",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "الطماطم",
-  "pest": "Azoxystrobin 20% + Difenoconazole",
-  "trade": "ميلودى كومباكت",
-  "active": "Iprovalicarb 8.4% + Copper oxychloride",
-  "rate": {
-   "value": 750.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "750جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "95",
-  "file": "pest-tomato-15.pdf",
-  "pdf_page": 13
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "افكت باور EC%5",
-  "active": "Lambda-cyhalothrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "فلكسترين EC%20",
-  "active": "Bifenthrin",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "كيميست %EC 10",
-  "active": "Bifenthrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 45,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "كيمست EC%5",
-  "active": "Lambda-cyhalothrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 70,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "توب ستار EC%5",
-  "active": "Lambda-cyhalothrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "ديوك-افكت EC%5",
-  "active": "Lambda-cyhalothrin",
-  "rate": {
-   "value": 400.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "400سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "كونفور EC%5",
-  "active": "Lambda-cyhalothrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "الكاب EC%5",
-  "active": "Lambda-cyhalothrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "هفتسرين EC%20",
-  "active": "Bifenthrin",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100سم/3فدان"
-  },
-  "phi": 60,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الدودة القارضة",
-  "trade": "كيميست EC%10",
-  "active": "Bifenthrin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 45,
-  "book_page": "99",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البطاطس",
-  "pest": "الذبابة البيضاء",
-  "trade": "ران واى SC%25",
-  "active": "Buprofezin",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "101",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "البطاطس",
-  "pest": "الذبابة البيضاء",
-  "trade": "هاى ليف SP%20",
-  "active": "Acetamiprid",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "101",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "البطاطس",
-  "pest": "الذبابة البيضاء",
-  "trade": "هيروانول SC%30",
-  "active": "Etofenprox",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "250سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "101",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "البطاطس",
-  "pest": "FS%22",
-  "trade": "كورنر",
-  "active": "Difenoconazole 2.2% + Fludioxonil 2.2% +",
-  "rate": {
-   "value": 3.0,
-   "unit": "سم3",
-   "basis": "",
-   "note": "",
-   "raw": "3سم/3كجم تقاوى"
-  },
-  "phi": 70,
-  "book_page": "101",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "البطاطس",
-  "pest": "EC%15",
-  "trade": "أفوست WG%30",
-  "active": "Indoxacarb",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "50جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "103",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "البطاطس",
-  "pest": "EC%15",
-  "trade": "أجريڤورون EC%5",
-  "active": "Lufenuron",
-  "rate": {
-   "value": 160.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "160سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "103",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "البطاطس",
-  "pest": "Emamectin benzoate 1.5% + Indoxacarb",
-  "trade": "تريسر SC%24",
-  "active": "Spinosad",
-  "rate": {
-   "value": 30.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "30سم 3/100لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "103",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "البطاطس",
-  "pest": "Emamectin benzoate 1.5% + Indoxacarb",
-  "trade": "روجاسين SC%48",
-  "active": "Spinosad",
-  "rate": {
-   "value": 15.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "15سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "103",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "البطاطس",
-  "pest": "القشرة السوداء",
-  "trade": "اميستو SC%25",
-  "active": "Azoxystrobin",
-  "rate": {
-   "value": 1.0,
-   "unit": "لتر",
-   "basis": "per100L",
-   "note": "",
-   "raw": "1لتر/طن درنات"
-  },
-  "phi": 8,
-  "book_page": "107",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "البطاطس",
-  "pest": "WP%12",
-  "trade": "سيلبست FS%10",
-  "active": "Fludioxonil",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "",
-   "note": "",
-   "raw": "200سم/3طن درنات"
-  },
-  "phi": 6,
-  "book_page": "107",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "البطاطس",
-  "pest": "WP%12",
-  "trade": "فرمود WP%56",
-  "active": "Hymexazol 16% + Thiophanate-methyl 40%",
-  "rate": {
-   "value": 1.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "1جم/لتر ماء"
-  },
-  "phi": 60,
-  "book_page": "107",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "البطاطس",
-  "pest": "SC%1.34",
-  "trade": "اكس فاكتور SC%50",
-  "active": "Azoxystrobin 20% + Fluazinam 30%",
-  "rate": {
-   "value": 500.0,
-   "unit": "سم3",
-   "basis": "",
-   "note": "",
-   "raw": "500سم/3طن درنات"
-  },
-  "phi": 7,
-  "book_page": "107",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "البطاطس",
-  "pest": "أعفان الجذور وموت البادرات",
-  "trade": "أتيجازول SL%30",
-  "active": "Hymexazol 25% + Metalaxyl-M 5%",
-  "rate": {
-   "value": 1.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "1سم/3لتر ماء (معاملة درنات)"
-  },
-  "phi": 6,
-  "book_page": "108",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "البطاطس",
-  "pest": "أعفان الجذور وموت البادرات",
-  "trade": "فلوميد SC%24",
-  "active": "Thifluzamide",
-  "rate": {
-   "value": 80.0,
-   "unit": "سم3",
-   "basis": "",
-   "note": "",
-   "raw": "80سم 3/100كجم درنات"
-  },
-  "phi": 90,
-  "book_page": "108",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "البطاطس",
-  "pest": "أعفان الجذور وموت البادرات",
-  "trade": "ريستارت توب SL%30",
-  "active": "Hymexazol",
-  "rate": {
-   "value": 1.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "1سم/3لتر ماء (معاملة درنات)"
-  },
-  "phi": 70,
-  "book_page": "108",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "البطاطس",
-  "pest": "العفن الأبيض الاسكلروتيني",
-  "trade": "شيرلان SC%50",
-  "active": "Fluazinam",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "110",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 7
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "اكاجن برو WG 52.5%",
-  "active": "Cymoxanil 30% + Famoxadone 22.5%",
-  "rate": {
-   "value": 40.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40جم 100/لتر ماء"
-  },
-  "phi": 15,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "اندول WP%80",
-  "active": "Mancozeb",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "اندك WP%77",
-  "active": "Copper hydroxide",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "اويتيما EC%25",
-  "active": "Difenoconazole",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 4,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "اي بي كور WP%72",
-  "active": "Cymoxanil 8% + Mancozeb 64%",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "ايمثان WG%75",
-  "active": "Mancozeb",
-  "rate": {
-   "value": 200.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "200جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "%52.5",
-  "trade": "بنج WG %75",
-  "active": "Tebucanozole 50% + Trifloxystrobin 25%",
-  "rate": {
-   "value": 25.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "DF%80",
-  "trade": "بيلنكوبت WP%40",
-  "active": ")Iminoctadine tris (albesilate",
-  "rate": {
-   "value": 100.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "DF%80",
-  "trade": "باريدوم WG%18.7",
-  "active": "Dimethomorph 12% + Pyraclostrobin 6.7%",
-  "rate": {
-   "value": 200.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "DF%80",
-  "trade": "وارث WP%72",
-  "active": "Mancozeb 64% + Metalaxyl 8%",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 14,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "DF%80",
-  "trade": "ترايدكس WP %80",
-  "active": "Mancozeb",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 8
- },
- {
-  "crop": "البطاطس",
-  "pest": "اللفحة المبكرة",
-  "trade": "كرندل WP %75",
-  "active": "Mancozeb",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "البطاطس",
-  "pest": "WG%75",
-  "trade": "توليدو SC %43",
-  "active": "Tebucanozole",
-  "rate": {
-   "value": 35.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "35جم 100/لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "البطاطس",
-  "pest": "WG%75",
-  "trade": "جليندر EW %40",
-  "active": "Difenoconazole",
-  "rate": {
-   "value": 35.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "35جم 100/لتر ماء"
-  },
-  "phi": 4,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "البطاطس",
-  "pest": "WG%75",
-  "trade": "جينكس WP%72",
-  "active": "Mancozeb 64% + Metalaxyl 8%",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "البطاطس",
-  "pest": "WG%75",
-  "trade": "اكوافيل EW %50",
-  "active": "Dimethomorph",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "البطاطس",
-  "pest": "WG%75",
-  "trade": "دارجوكين WG %52.5",
-  "active": "Cymoxanil 30% + Famoxadone 22.5%",
-  "rate": {
-   "value": 40.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "112",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 9
- },
- {
-  "crop": "البطاطس",
-  "pest": "الندوة المتأخرة",
-  "trade": "اروميل ام زد WP%72",
-  "active": "Mancozeb 64% + Metalaxyl 8%",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 67.2% + Dimethomorph",
-  "trade": "انتما SC %50",
-  "active": "Fluazinam",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 67.2% + Dimethomorph",
-  "trade": "اوريز SC %48",
-  "active": "Azoxystrobin 8% + Chlorothalonil 40%",
-  "rate": {
-   "value": 850.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "850سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "اكاجن برو WG%52.5",
-  "active": "Cymoxanil 30% + Famoxadone 22.5%",
-  "rate": {
-   "value": 40.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "40جم 100/لتر ماء"
-  },
-  "phi": 15,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "اورفيجو SC%52.5",
-  "active": "Ametoctradin 30% + Dimethomorph 22.5%",
-  "rate": {
-   "value": 80.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "80سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "اوكس بلس WP %47.89",
-  "active": "Copper oxychloride",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "اجروشوف WG %50",
-  "active": "Dimethomorph",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "سكرا WP%72",
-  "active": "Chlorothalonil",
-  "rate": {
-   "value": 875.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "875سم/3فدان"
-  },
-  "phi": 5,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "كواچين WG %52.5",
-  "active": "Cymoxanil 30% + Famoxadone 22.5%",
-  "rate": {
-   "value": 160.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "160جم/فدان"
-  },
-  "phi": 12,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "البطاطس",
-  "pest": "Copper oxychloride 40% + Dimethomorph",
-  "trade": "اكس فاكتور SC %50",
-  "active": "Azoxystrobin 20% + Fluazinam 30%",
-  "rate": {
-   "value": 300.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "300سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "116",
-  "file": "pest-potato-11.pdf",
-  "pdf_page": 10
- },
- {
-  "crop": "الفلفل",
-  "pest": "التربس",
-  "trade": "راييت SC%12",
-  "active": "Spinetoram",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "100سم/3فدان"
-  },
-  "phi": 6,
-  "book_page": "128",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الفلفل",
-  "pest": "الذبابة البيضاء",
-  "trade": "اكثار WG%25",
-  "active": "Thiamethoxam",
-  "rate": {
-   "value": 80.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "80جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الفلفل",
-  "pest": "الذبابة البيضاء",
-  "trade": "كوفكس SC%24",
-  "active": "Spiromesifen",
-  "rate": {
-   "value": 240.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "240سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الفلفل",
-  "pest": "الذبابة البيضاء",
-  "trade": "جات فاست-اكسترا SC%12",
-  "active": "Abamectin 2% + Thiamethoxam 10%",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "سوبر توكس SC%48",
-  "active": "Clothianidin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 5,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "شيونك بلس SC%35",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 75.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75سم 3/100لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "شيونك SC%35",
-  "active": "Imidacloprid",
-  "rate": {
-   "value": 75.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75سم 3/100لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "لوكسا بلس SC%48",
-  "active": "Clothianidin",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 7,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "أفنجي WG%40",
-  "active": "Dinotefuran",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "سكار بلس SC%30",
-  "active": "Bifenthrin 10% + Imidacloprid 20%",
-  "rate": {
-   "value": 75.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "المن",
-  "trade": "ران واى SC%25",
-  "active": "Buprofezin",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "129",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 3
- },
- {
-  "crop": "الفلفل",
-  "pest": "دودة ورق القطن",
-  "trade": "كوبر SC%37",
-  "active": "Bifenthrin 24.7% + Clothianidin 12.3%",
-  "rate": {
-   "value": 200.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "200سم/3فدان"
-  },
-  "phi": 10,
-  "book_page": "130",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الفلفل",
-  "pest": "دودة ورق القطن",
-  "trade": "فاست مايت WG%50",
-  "active": "Bifenazate",
-  "rate": {
-   "value": 35.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "35جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "130",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 4
- },
- {
-  "crop": "الفلفل",
-  "pest": "العنكبوت الأحمر",
-  "trade": "مايت SC%24",
-  "active": "Bifenazate",
-  "rate": {
-   "value": 60.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "60سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "130",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الفلفل",
-  "pest": "العنكبوت الأحمر",
-  "trade": "فاست مايت WG%50",
-  "active": "Bifenazate",
-  "rate": {
-   "value": 35.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "35جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "130",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 5
- },
- {
-  "crop": "الفلفل",
-  "pest": "البياض الدقيقي",
-  "trade": "اتريو WP%80",
-  "active": "Tebucanozole",
-  "rate": {
-   "value": 20.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "20جم 100/لتر ماء"
-  },
-  "phi": 4,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "البياض الدقيقي",
-  "trade": "توبن SC%72",
-  "active": "Chlorothalonil",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "البياض الدقيقي",
-  "trade": "باستيل SC%56",
-  "active": "Azoxystrobin 6% + Chlorothalonil 50%",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "البياض الدقيقي",
-  "trade": "ماداوى SC%56",
-  "active": "Azoxystrobin 6% + Chlorothalonil 50%",
-  "rate": {
-   "value": 250.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250سم 3/100لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "البياض الدقيقي",
-  "trade": "فابولوس WP%75",
-  "active": "Chlorothalonil 62.5% + Tebucanozole 12.5%",
-  "rate": {
-   "value": 75.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "البياض الدقيقي",
-  "trade": "تيبو مكس WP%75",
-  "active": "Chlorothalonil 62.5% + Tebucanozole 12.5%",
-  "rate": {
-   "value": 75.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "75جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "SC%56",
-  "trade": "ستراكون WP%75",
-  "active": "Azoxystrobin 25% + Tebucanozole 50%",
-  "rate": {
-   "value": 180.0,
-   "unit": "جم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "180جم/فدان"
-  },
-  "phi": 7,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "SC%56",
-  "trade": "ناف سلف WG%75",
-  "active": "Tebucanozole 10% + Sulfur 65%",
-  "rate": {
-   "value": 1.0,
-   "unit": "كجم",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "1كجم/فدان"
-  },
-  "phi": 6,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
-  "trade": "كينج سايز WP%30",
-  "active": "Boscalid 22% + Prochloraz 8%",
-  "rate": {
-   "value": 50.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50جم 100/لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
-  "trade": "ايكو EC%10",
-  "active": "Penconazole",
-  "rate": {
-   "value": 25.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "25سم 3/100لتر ماء"
-  },
-  "phi": 15,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
-  "trade": "سلوفاك WG%80",
-  "active": "Sulfur",
-  "rate": {
-   "value": 250.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "250جم 100/لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
-  "trade": "فيجن WG%40",
-  "active": "Boscalid 15% + Chlorothalonil 25%",
-  "rate": {
-   "value": 150.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "150جم 100/لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
-  "trade": "باور اكس EC%46",
-  "active": "Prochloraz 40% + Propiconazole 6%",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 9,
-  "book_page": "131",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 6
- },
- {
-  "crop": "الفلفل",
-  "pest": "العفن الرمادي",
-  "trade": "ترون أف WG%62.5",
-  "active": "Cyprodinil 37.5% + Fludioxanil 25%",
-  "rate": {
-   "value": 60.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "60جم 100/لتر ماء"
-  },
-  "phi": 10,
-  "book_page": "132",
-  "file": "pest-pepper-8.pdf",
-  "pdf_page": 7
- },
- {
-  "crop": "الباذنجان",
-  "pest": "الذبابة البيضاء",
-  "trade": "بريمو %SC 10",
-  "active": "Etofenprox",
-  "rate": {
-   "value": 187.5,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "187.5سم/3فدان"
-  },
-  "phi": 6,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "أوبيرون SC%24",
-  "active": "Spiromesifen",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "أورتس سوبر EC%5",
-  "active": "Fenpyroximate",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 1,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "سبينر SC%10",
-  "active": "Abamectin",
-  "rate": {
-   "value": 10.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "10سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "بيروكسيم النصر EC%5",
-  "active": "Fenpyroximate",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 8,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "فوليتان اكسترا SC%5",
-  "active": "Fenpyroximate",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 3,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "بيبرولورد SC%25",
-  "active": "Buprofezin",
-  "rate": {
-   "value": 400.0,
-   "unit": "سم3",
-   "basis": "perFeddan",
-   "note": "",
-   "raw": "400سم/3فدان"
-  },
-  "phi": 3,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الباذنجان",
-  "pest": "العنكبوت الأحمر",
-  "trade": "سبينر-اكسترا EC%10",
-  "active": "Abamectin",
-  "rate": {
-   "value": 10.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "10سم 3/100لتر ماء"
-  },
-  "phi": 5,
-  "book_page": "133",
-  "file": "pest-eggplant-3.pdf",
-  "pdf_page": 2
- },
- {
   "crop": "الخيار",
   "pest": "الذبابة البيضاء",
   "trade": "انتيماليا EC%10",
@@ -3531,7 +12,7 @@
    "raw": "75سم 3/100لتر ماء"
   },
   "phi": 10,
-  "book_page": "134",
+  "book_page": "124",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3548,7 +29,7 @@
    "raw": "240سم/3فدان"
   },
   "phi": 3,
-  "book_page": "134",
+  "book_page": "124",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3565,7 +46,7 @@
    "raw": "25سم 3/100لتر ماء"
   },
   "phi": 7,
-  "book_page": "134",
+  "book_page": "124",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3582,7 +63,7 @@
    "raw": "60سم 3/100لتر ماء (صوب)"
   },
   "phi": 5,
-  "book_page": "134",
+  "book_page": "124",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3599,7 +80,7 @@
    "raw": "50جم 100/لتر ماء"
   },
   "phi": 5,
-  "book_page": "134",
+  "book_page": "124",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3616,7 +97,7 @@
    "raw": "80سم/3فدان (صوب)"
   },
   "phi": 3,
-  "book_page": "134",
+  "book_page": "124",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3633,7 +114,7 @@
    "raw": "45سم 3/100لتر ماء (صوب)"
   },
   "phi": 5,
-  "book_page": "135",
+  "book_page": "125",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3650,7 +131,7 @@
    "raw": "75سم 3/100لتر ماء (صوب)"
   },
   "phi": 6,
-  "book_page": "135",
+  "book_page": "125",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3667,7 +148,7 @@
    "raw": "75سم 3/100لتر ماء"
   },
   "phi": 7,
-  "book_page": "135",
+  "book_page": "125",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3684,7 +165,7 @@
    "raw": "35سم 3/100لتر ماء"
   },
   "phi": 12,
-  "book_page": "135",
+  "book_page": "125",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 1
  },
@@ -3701,7 +182,7 @@
    "raw": "25جم 100/لتر ماء"
   },
   "phi": 7,
-  "book_page": "136",
+  "book_page": "126",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3718,7 +199,7 @@
    "raw": "25جم 100/لتر ماء"
   },
   "phi": 7,
-  "book_page": "136",
+  "book_page": "126",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3735,7 +216,7 @@
    "raw": "40سم/3فدان (صوب)"
   },
   "phi": 5,
-  "book_page": "136",
+  "book_page": "126",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3752,7 +233,7 @@
    "raw": "50جم/فدان"
   },
   "phi": 5,
-  "book_page": "136",
+  "book_page": "126",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3769,7 +250,7 @@
    "raw": "50جم 100/لتر ماء"
   },
   "phi": 3,
-  "book_page": "136",
+  "book_page": "126",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3786,7 +267,7 @@
    "raw": "15جم 100/لتر ماء"
   },
   "phi": 7,
-  "book_page": "137",
+  "book_page": "127",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3803,7 +284,7 @@
    "raw": "240سم/3فدان"
   },
   "phi": 7,
-  "book_page": "137",
+  "book_page": "127",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3820,7 +301,7 @@
    "raw": "35سم 3/100لتر ماء"
   },
   "phi": 5,
-  "book_page": "137",
+  "book_page": "127",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3837,7 +318,7 @@
    "raw": "20سم 3/100لتر ماء (صوب)"
   },
   "phi": 7,
-  "book_page": "137",
+  "book_page": "127",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3854,7 +335,7 @@
    "raw": "80جم/فدان (صوب)"
   },
   "phi": 5,
-  "book_page": "137",
+  "book_page": "127",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 2
  },
@@ -3871,7 +352,7 @@
    "raw": "80جم/فدان (صوب)"
   },
   "phi": 7,
-  "book_page": "138",
+  "book_page": "128",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 3
  },
@@ -3888,7 +369,7 @@
    "raw": "30سم 3/100لتر ماء"
   },
   "phi": 3,
-  "book_page": "138",
+  "book_page": "128",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 3
  },
@@ -3905,7 +386,7 @@
    "raw": "60جم/فدان (صوب)"
   },
   "phi": 7,
-  "book_page": "138",
+  "book_page": "128",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 3
  },
@@ -3922,7 +403,7 @@
    "raw": "80جم/فدان (صوب)"
   },
   "phi": 7,
-  "book_page": "138",
+  "book_page": "128",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 3
  },
@@ -3939,7 +420,7 @@
    "raw": "25جم/فدان (صوب)"
   },
   "phi": 8,
-  "book_page": "138",
+  "book_page": "128",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 3
  },
@@ -3956,7 +437,7 @@
    "raw": "200سم/3فدان (صوب)"
   },
   "phi": 7,
-  "book_page": "138",
+  "book_page": "128",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 4
  },
@@ -3973,7 +454,7 @@
    "raw": "1لتر 100/لتر ماء"
   },
   "phi": 12,
-  "book_page": "140",
+  "book_page": "130",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 5
  },
@@ -3990,7 +471,7 @@
    "raw": "40سم 3/100لتر ماء"
   },
   "phi": 8,
-  "book_page": "140",
+  "book_page": "130",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 5
  },
@@ -4007,7 +488,7 @@
    "raw": "40سم 3/100لتر ماء"
   },
   "phi": 7,
-  "book_page": "140",
+  "book_page": "130",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 5
  },
@@ -4024,7 +505,7 @@
    "raw": "60سم 3/100لتر ماء"
   },
   "phi": 7,
-  "book_page": "140",
+  "book_page": "130",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 5
  },
@@ -4041,7 +522,7 @@
    "raw": "40سم 3/100لتر ماء"
   },
   "phi": 7,
-  "book_page": "140",
+  "book_page": "130",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 5
  },
@@ -4058,7 +539,7 @@
    "raw": "75سم 3/100لتر ماء (صوب)"
   },
   "phi": 7,
-  "book_page": "140",
+  "book_page": "130",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 5
  },
@@ -4075,7 +556,7 @@
    "raw": "650سم/3فدان"
   },
   "phi": 45,
-  "book_page": "142",
+  "book_page": "132",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 6
  },
@@ -4092,7 +573,7 @@
    "raw": "1سم/3لتر ماء"
   },
   "phi": 45,
-  "book_page": "142",
+  "book_page": "132",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 6
  },
@@ -4109,7 +590,7 @@
    "raw": "1.5سم/3لتر ماء"
   },
   "phi": 45,
-  "book_page": "142",
+  "book_page": "132",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 6
  },
@@ -4126,7 +607,7 @@
    "raw": "1جم/لتر ماء"
   },
   "phi": 45,
-  "book_page": "142",
+  "book_page": "132",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 6
  },
@@ -4143,31 +624,65 @@
    "raw": "1سم/3لتر ماء"
   },
   "phi": 50,
-  "book_page": "142",
+  "book_page": "132",
   "file": "pest-cucumber-7.pdf",
   "pdf_page": 6
  },
  {
-  "crop": "الكوسة",
-  "pest": "دودة ورق القطن",
-  "trade": "ابيدون EC%2.3",
-  "active": "Emamectin benzoate",
+  "crop": "الباذنجان",
+  "pest": "الذبابة البيضاء",
+  "trade": "بريمو %SC 10",
+  "active": "Etofenprox",
   "rate": {
-   "value": 250.0,
+   "value": 187.5,
    "unit": "سم3",
    "basis": "perFeddan",
    "note": "",
-   "raw": "250سم/3فدان"
+   "raw": "187.5سم/3فدان"
   },
-  "phi": 10,
-  "book_page": "153",
-  "file": "pest-zucchini-3.pdf",
+  "phi": 6,
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
   "pdf_page": 1
  },
  {
-  "crop": "الكوسة",
+  "crop": "الباذنجان",
   "pest": "العنكبوت الأحمر",
-  "trade": "شونجدون SC%10",
+  "trade": "أوبيرون SC%24",
+  "active": "Spiromesifen",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الباذنجان",
+  "pest": "العنكبوت الأحمر",
+  "trade": "أورتس سوبر EC%5",
+  "active": "Fenpyroximate",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 1,
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الباذنجان",
+  "pest": "العنكبوت الأحمر",
+  "trade": "سبينر SC%10",
   "active": "Abamectin",
   "rate": {
    "value": 10.0,
@@ -4176,15 +691,15 @@
    "note": "",
    "raw": "10سم 3/100لتر ماء"
   },
-  "phi": 5,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
+  "phi": 3,
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
   "pdf_page": 2
  },
  {
-  "crop": "الكوسة",
+  "crop": "الباذنجان",
   "pest": "العنكبوت الأحمر",
-  "trade": "تشكمان SC%5",
+  "trade": "بيروكسيم النصر EC%5",
   "active": "Fenpyroximate",
   "rate": {
    "value": 50.0,
@@ -4193,49 +708,15 @@
    "note": "",
    "raw": "50سم 3/100لتر ماء"
   },
-  "phi": 7,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
+  "phi": 8,
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
   "pdf_page": 2
  },
  {
-  "crop": "الكوسة",
+  "crop": "الباذنجان",
   "pest": "العنكبوت الأحمر",
-  "trade": "سيلفرونا SC%20",
-  "active": "Cyflumetofen",
-  "rate": {
-   "value": 100.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الكوسة",
-  "pest": "العنكبوت الأحمر",
-  "trade": "راجنو SC%5",
-  "active": "Fenpyroximate",
-  "rate": {
-   "value": 50.0,
-   "unit": "سم3",
-   "basis": "per100L",
-   "note": "",
-   "raw": "50سم 3/100لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الكوسة",
-  "pest": "العنكبوت الأحمر",
-  "trade": "اورست SC%5",
+  "trade": "فوليتان اكسترا SC%5",
   "active": "Fenpyroximate",
   "rate": {
    "value": 50.0,
@@ -4245,42 +726,42 @@
    "raw": "50سم 3/100لتر ماء"
   },
   "phi": 3,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
   "pdf_page": 2
  },
  {
-  "crop": "الكوسة",
+  "crop": "الباذنجان",
   "pest": "العنكبوت الأحمر",
-  "trade": "برنس EC%10",
-  "active": "Hexythiazox",
+  "trade": "بيبرولورد SC%25",
+  "active": "Buprofezin",
   "rate": {
-   "value": 20.0,
+   "value": 400.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "400سم/3فدان"
+  },
+  "phi": 3,
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الباذنجان",
+  "pest": "العنكبوت الأحمر",
+  "trade": "سبينر-اكسترا EC%10",
+  "active": "Abamectin",
+  "rate": {
+   "value": 10.0,
    "unit": "سم3",
    "basis": "per100L",
    "note": "",
-   "raw": "20سم 3/100لتر ماء"
+   "raw": "10سم 3/100لتر ماء"
   },
   "phi": 5,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "الكوسة",
-  "pest": "العنكبوت الأحمر",
-  "trade": "هايمون WP%25",
-  "active": "Buprofezin",
-  "rate": {
-   "value": 100.0,
-   "unit": "جم",
-   "basis": "per100L",
-   "note": "",
-   "raw": "100جم 100/لتر ماء"
-  },
-  "phi": 7,
-  "book_page": "155",
-  "file": "pest-zucchini-3.pdf",
+  "book_page": "123",
+  "file": "pest-eggplant-3.pdf",
   "pdf_page": 2
  },
  {
@@ -4296,7 +777,7 @@
    "raw": "50سم/3فدان (قص حديث)"
   },
   "phi": 14,
-  "book_page": "184",
+  "book_page": "174",
   "file": "pest-okra-3.pdf",
   "pdf_page": 1
  },
@@ -4313,7 +794,7 @@
    "raw": "25جم 100/لتر ماء"
   },
   "phi": 7,
-  "book_page": "185",
+  "book_page": "175",
   "file": "pest-okra-3.pdf",
   "pdf_page": 2
  },
@@ -4330,7 +811,7 @@
    "raw": "25جم 100/لتر ماء"
   },
   "phi": 8,
-  "book_page": "185",
+  "book_page": "175",
   "file": "pest-okra-3.pdf",
   "pdf_page": 2
  },
@@ -4347,8 +828,4870 @@
    "raw": "50سم 3/100لتر ماء"
   },
   "phi": 10,
-  "book_page": "185",
+  "book_page": "175",
   "file": "pest-okra-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "التربس",
+  "trade": "راييت SC%12",
+  "active": "Spinetoram",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100سم/3فدان"
+  },
+  "phi": 6,
+  "book_page": "118",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "الذبابة البيضاء",
+  "trade": "اكثار WG%25",
+  "active": "Thiamethoxam",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "80جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "الذبابة البيضاء",
+  "trade": "كوفكس SC%24",
+  "active": "Spiromesifen",
+  "rate": {
+   "value": 240.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "240سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "الذبابة البيضاء",
+  "trade": "جات فاست-اكسترا SC%12",
+  "active": "Abamectin 2% + Thiamethoxam 10%",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "سوبر توكس SC%48",
+  "active": "Clothianidin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 5,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "شيونك بلس SC%35",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "شيونك SC%35",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "لوكسا بلس SC%48",
+  "active": "Clothianidin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "أفنجي WG%40",
+  "active": "Dinotefuran",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "سكار بلس SC%30",
+  "active": "Bifenthrin 10% + Imidacloprid 20%",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "المن",
+  "trade": "ران واى SC%25",
+  "active": "Buprofezin",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "119",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "دودة ورق القطن",
+  "trade": "كوبر SC%37",
+  "active": "Bifenthrin 24.7% + Clothianidin 12.3%",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 10,
+  "book_page": "120",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "دودة ورق القطن",
+  "trade": "فاست مايت WG%50",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "120",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "العنكبوت الأحمر",
+  "trade": "مايت SC%24",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 60.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "120",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "العنكبوت الأحمر",
+  "trade": "فاست مايت WG%50",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "120",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "البياض الدقيقي",
+  "trade": "اتريو WP%80",
+  "active": "Tebucanozole",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20جم 100/لتر ماء"
+  },
+  "phi": 4,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "البياض الدقيقي",
+  "trade": "توبن SC%72",
+  "active": "Chlorothalonil",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "البياض الدقيقي",
+  "trade": "باستيل SC%56",
+  "active": "Azoxystrobin 6% + Chlorothalonil 50%",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "البياض الدقيقي",
+  "trade": "ماداوى SC%56",
+  "active": "Azoxystrobin 6% + Chlorothalonil 50%",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "البياض الدقيقي",
+  "trade": "فابولوس WP%75",
+  "active": "Chlorothalonil 62.5% + Tebucanozole 12.5%",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "البياض الدقيقي",
+  "trade": "تيبو مكس WP%75",
+  "active": "Chlorothalonil 62.5% + Tebucanozole 12.5%",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "SC%56",
+  "trade": "ستراكون WP%75",
+  "active": "Azoxystrobin 25% + Tebucanozole 50%",
+  "rate": {
+   "value": 180.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "180جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "SC%56",
+  "trade": "ناف سلف WG%75",
+  "active": "Tebucanozole 10% + Sulfur 65%",
+  "rate": {
+   "value": 1.0,
+   "unit": "كجم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "1كجم/فدان"
+  },
+  "phi": 6,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
+  "trade": "كينج سايز WP%30",
+  "active": "Boscalid 22% + Prochloraz 8%",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
+  "trade": "ايكو EC%10",
+  "active": "Penconazole",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
+  "trade": "سلوفاك WG%80",
+  "active": "Sulfur",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
+  "trade": "فيجن WG%40",
+  "active": "Boscalid 15% + Chlorothalonil 25%",
+  "rate": {
+   "value": 150.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "150جم 100/لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "Tebucanozole 7.5% + Thiophanate-methyl",
+  "trade": "باور اكس EC%46",
+  "active": "Prochloraz 40% + Propiconazole 6%",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 9,
+  "book_page": "121",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفلفل",
+  "pest": "العفن الرمادي",
+  "trade": "ترون أف WG%62.5",
+  "active": "Cyprodinil 37.5% + Fludioxanil 25%",
+  "rate": {
+   "value": 60.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "122",
+  "file": "pest-pepper-8.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "افكت باور EC%5",
+  "active": "Lambda-cyhalothrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "فلكسترين EC%20",
+  "active": "Bifenthrin",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "كيميست %EC 10",
+  "active": "Bifenthrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 45,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "كيمست EC%5",
+  "active": "Lambda-cyhalothrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 70,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "توب ستار EC%5",
+  "active": "Lambda-cyhalothrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "ديوك-افكت EC%5",
+  "active": "Lambda-cyhalothrin",
+  "rate": {
+   "value": 400.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "400سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "كونفور EC%5",
+  "active": "Lambda-cyhalothrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "الكاب EC%5",
+  "active": "Lambda-cyhalothrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "هفتسرين EC%20",
+  "active": "Bifenthrin",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100سم/3فدان"
+  },
+  "phi": 60,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الدودة القارضة",
+  "trade": "كيميست EC%10",
+  "active": "Bifenthrin",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 45,
+  "book_page": "89",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الذبابة البيضاء",
+  "trade": "ران واى SC%25",
+  "active": "Buprofezin",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "91",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الذبابة البيضاء",
+  "trade": "هاى ليف SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "91",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الذبابة البيضاء",
+  "trade": "هيروانول SC%30",
+  "active": "Etofenprox",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "91",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "FS%22",
+  "trade": "كورنر",
+  "active": "Difenoconazole 2.2% + Fludioxonil 2.2% +",
+  "rate": {
+   "value": 3.0,
+   "unit": "سم3",
+   "basis": "",
+   "note": "",
+   "raw": "3سم/3كجم تقاوى"
+  },
+  "phi": 70,
+  "book_page": "91",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "EC%15",
+  "trade": "أفوست WG%30",
+  "active": "Indoxacarb",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "50جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "93",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "EC%15",
+  "trade": "أجريڤورون EC%5",
+  "active": "Lufenuron",
+  "rate": {
+   "value": 160.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "160سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "93",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Emamectin benzoate 1.5% + Indoxacarb",
+  "trade": "تريسر SC%24",
+  "active": "Spinosad",
+  "rate": {
+   "value": 30.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "30سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "93",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Emamectin benzoate 1.5% + Indoxacarb",
+  "trade": "روجاسين SC%48",
+  "active": "Spinosad",
+  "rate": {
+   "value": 15.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "15سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "93",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "القشرة السوداء",
+  "trade": "اميستو SC%25",
+  "active": "Azoxystrobin",
+  "rate": {
+   "value": 1.0,
+   "unit": "لتر",
+   "basis": "per100L",
+   "note": "",
+   "raw": "1لتر/طن درنات"
+  },
+  "phi": 8,
+  "book_page": "97",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WP%12",
+  "trade": "سيلبست FS%10",
+  "active": "Fludioxonil",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "",
+   "note": "",
+   "raw": "200سم/3طن درنات"
+  },
+  "phi": 6,
+  "book_page": "97",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WP%12",
+  "trade": "فرمود WP%56",
+  "active": "Hymexazol 16% + Thiophanate-methyl 40%",
+  "rate": {
+   "value": 1.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "1جم/لتر ماء"
+  },
+  "phi": 60,
+  "book_page": "97",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "SC%1.34",
+  "trade": "اكس فاكتور SC%50",
+  "active": "Azoxystrobin 20% + Fluazinam 30%",
+  "rate": {
+   "value": 500.0,
+   "unit": "سم3",
+   "basis": "",
+   "note": "",
+   "raw": "500سم/3طن درنات"
+  },
+  "phi": 7,
+  "book_page": "97",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "أعفان الجذور وموت البادرات",
+  "trade": "أتيجازول SL%30",
+  "active": "Hymexazol 25% + Metalaxyl-M 5%",
+  "rate": {
+   "value": 1.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "1سم/3لتر ماء (معاملة درنات)"
+  },
+  "phi": 6,
+  "book_page": "98",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "أعفان الجذور وموت البادرات",
+  "trade": "فلوميد SC%24",
+  "active": "Thifluzamide",
+  "rate": {
+   "value": 80.0,
+   "unit": "سم3",
+   "basis": "",
+   "note": "",
+   "raw": "80سم 3/100كجم درنات"
+  },
+  "phi": 90,
+  "book_page": "98",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "أعفان الجذور وموت البادرات",
+  "trade": "ريستارت توب SL%30",
+  "active": "Hymexazol",
+  "rate": {
+   "value": 1.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "1سم/3لتر ماء (معاملة درنات)"
+  },
+  "phi": 70,
+  "book_page": "98",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "العفن الأبيض الاسكلروتيني",
+  "trade": "شيرلان SC%50",
+  "active": "Fluazinam",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "100",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "اكاجن برو WG 52.5%",
+  "active": "Cymoxanil 30% + Famoxadone 22.5%",
+  "rate": {
+   "value": 40.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40جم 100/لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "اندول WP%80",
+  "active": "Mancozeb",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "اندك WP%77",
+  "active": "Copper hydroxide",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "اويتيما EC%25",
+  "active": "Difenoconazole",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 4,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "اي بي كور WP%72",
+  "active": "Cymoxanil 8% + Mancozeb 64%",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "ايمثان WG%75",
+  "active": "Mancozeb",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "%52.5",
+  "trade": "بنج WG %75",
+  "active": "Tebucanozole 50% + Trifloxystrobin 25%",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "DF%80",
+  "trade": "بيلنكوبت WP%40",
+  "active": ")Iminoctadine tris (albesilate",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "DF%80",
+  "trade": "باريدوم WG%18.7",
+  "active": "Dimethomorph 12% + Pyraclostrobin 6.7%",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "DF%80",
+  "trade": "وارث WP%72",
+  "active": "Mancozeb 64% + Metalaxyl 8%",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 14,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "DF%80",
+  "trade": "ترايدكس WP %80",
+  "active": "Mancozeb",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "اللفحة المبكرة",
+  "trade": "كرندل WP %75",
+  "active": "Mancozeb",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WG%75",
+  "trade": "توليدو SC %43",
+  "active": "Tebucanozole",
+  "rate": {
+   "value": 35.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WG%75",
+  "trade": "جليندر EW %40",
+  "active": "Difenoconazole",
+  "rate": {
+   "value": 35.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35جم 100/لتر ماء"
+  },
+  "phi": 4,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WG%75",
+  "trade": "جينكس WP%72",
+  "active": "Mancozeb 64% + Metalaxyl 8%",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WG%75",
+  "trade": "اكوافيل EW %50",
+  "active": "Dimethomorph",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "WG%75",
+  "trade": "دارجوكين WG %52.5",
+  "active": "Cymoxanil 30% + Famoxadone 22.5%",
+  "rate": {
+   "value": 40.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "102",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "الندوة المتأخرة",
+  "trade": "اروميل ام زد WP%72",
+  "active": "Mancozeb 64% + Metalaxyl 8%",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 67.2% + Dimethomorph",
+  "trade": "انتما SC %50",
+  "active": "Fluazinam",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 67.2% + Dimethomorph",
+  "trade": "اوريز SC %48",
+  "active": "Azoxystrobin 8% + Chlorothalonil 40%",
+  "rate": {
+   "value": 850.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "850سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "اكاجن برو WG%52.5",
+  "active": "Cymoxanil 30% + Famoxadone 22.5%",
+  "rate": {
+   "value": 40.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40جم 100/لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "اورفيجو SC%52.5",
+  "active": "Ametoctradin 30% + Dimethomorph 22.5%",
+  "rate": {
+   "value": 80.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "اوكس بلس WP %47.89",
+  "active": "Copper oxychloride",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "اجروشوف WG %50",
+  "active": "Dimethomorph",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "سكرا WP%72",
+  "active": "Chlorothalonil",
+  "rate": {
+   "value": 875.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "875سم/3فدان"
+  },
+  "phi": 5,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "كواچين WG %52.5",
+  "active": "Cymoxanil 30% + Famoxadone 22.5%",
+  "rate": {
+   "value": 160.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "160جم/فدان"
+  },
+  "phi": 12,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "البطاطس",
+  "pest": "Copper oxychloride 40% + Dimethomorph",
+  "trade": "اكس فاكتور SC %50",
+  "active": "Azoxystrobin 20% + Fluazinam 30%",
+  "rate": {
+   "value": 300.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "300سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "106",
+  "file": "pest-potato-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "دودة ورق القطن",
+  "trade": "روكسى EC%10",
+  "active": "Novaluron",
+  "rate": {
+   "value": 300.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "300سم/3فدان"
+  },
+  "phi": 10,
+  "book_page": "190",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "دودة ورق القطن",
+  "trade": "ونسور SC%24",
+  "active": "Methoxyfenozide",
+  "rate": {
+   "value": 37.5,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "37.5سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "190",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ساندوشين جولد SC%42.47",
+  "active": "Pyridaben",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "اكراميت SC%48",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "أوبيرون SC%24",
+  "active": "Spiromesifen",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "بايروميت WP%20",
+  "active": "Pyridaben",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "بازاروف SC%43",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "تامبو WP%40",
+  "active": "Pyridaben",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "دلتامك EC%1.8",
+  "active": "Abamectin",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ديوراميت SC%24",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 70.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "70سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "فالرمونى SC%24",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 70.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "70سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "فيرتيميك EC%1.8",
+  "active": "Abamectin",
+  "rate": {
+   "value": 60.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "كيلميت EC%1.8",
+  "active": "Abamectin",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ماريسول EC%1.8",
+  "active": "Abamectin",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 6,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ماكوميت WP%10",
+  "active": "Hexythiazox",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20جم 100/لتر ماء"
+  },
+  "phi": 4,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "نصر اكتين EC%1.8",
+  "active": "Abamectin",
+  "rate": {
+   "value": 30.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "30سم 3/100لتر ماء"
+  },
+  "phi": 6,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "هلب ستار EC%20",
+  "active": "Pyridaben",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "هيكسانا WP%10",
+  "active": "Hexythiazox",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "80جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "قواهين SC%48",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "جوفاسيد SC%43",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ميلبكنوك EC%1",
+  "active": "Milbemectin",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 1,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "مورينو WP%20",
+  "active": "Tebufenpyrad",
+  "rate": {
+   "value": 70.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "70جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "نيومايت SC%48",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "فاست مايت WG%50",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "فاست ماكس سوبر SC%8.4",
+  "active": "Abamectin",
+  "rate": {
+   "value": 60.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "60سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "هيكسيجرين EW%5",
+  "active": "Hexythiazox",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "فينيلدوم SC%48",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "سيلدونى WP%20",
+  "active": "Tebufenpyrad",
+  "rate": {
+   "value": 70.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "70جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "سبيدر جولد ماكس SC%20",
+  "active": "Etoxazole",
+  "rate": {
+   "value": 15.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "15سم 3/100لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "جويس SC%20",
+  "active": "Etoxazole",
+  "rate": {
+   "value": 15.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "15سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "لازويا SC%20",
+  "active": "Etoxazole",
+  "rate": {
+   "value": 13.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "13سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "بيساكا WP%20",
+  "active": "Pyridaben",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "بيفينارو س SC%43",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "سباركوميت SC%22.4",
+  "active": "Spirotetramat",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "191",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Dimethomorph 38% + Pyraclostrobin",
+  "trade": "بروبلكس WG%50",
+  "active": "Fenpyrazamine",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Dimethomorph 38% + Pyraclostrobin",
+  "trade": "بيرميدول SC%40",
+  "active": "Pyrimethanil",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Dimethomorph 38% + Pyraclostrobin",
+  "trade": "رينجر SC%50",
+  "active": "Fenhexamid",
+  "rate": {
+   "value": 150.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "150سم 3/100لتر ماء"
+  },
+  "phi": 2,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Dimethomorph 38% + Pyraclostrobin",
+  "trade": "سيلف WG%62.5",
+  "active": "Cyprodinil 37.5% + Fludioxonil 25%",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Dimethomorph 38% + Pyraclostrobin",
+  "trade": "سويتش WG%62.5",
+  "active": "Cyprodinil 37.5% + Fludioxonil 25%",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Dimethomorph 38% + Pyraclostrobin",
+  "trade": "ستيلو WG%62",
+  "active": "Cyprodinil 37% + Fludioxonil 25%",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "SC%50",
+  "trade": "فانجو WG%50",
+  "active": "Pyraclostrobin",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "SC%50",
+  "trade": "مايستك WP%20",
+  "active": "Pyrimethanil",
+  "rate": {
+   "value": 400.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "400جم/فدان"
+  },
+  "phi": 5,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "SC%50",
+  "trade": "اكس ستار SC%22.5",
+  "active": "Picoxystrobin",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250سم/3فدان"
+  },
+  "phi": 10,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "SC%50",
+  "trade": "بنجوب SC%40",
+  "active": "Pyrimethanil",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "SC%50",
+  "trade": "ريتم SC%30",
+  "active": "Pyrimethanil",
+  "rate": {
+   "value": 125.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "125سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الثمار",
+  "trade": "شوتير SC%30",
+  "active": "Boscalid 20% + Pyraclostrobin 10%",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الثمار",
+  "trade": "زيماك سيف SC%30",
+  "active": "Azoxystrobin 20% + Cyazofamid 10%",
+  "rate": {
+   "value": 120.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "120سم 3/100لتر ماء"
+  },
+  "phi": 14,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الثمار",
+  "trade": "لانجWG%62 10-",
+  "active": "Cyprodinil 37% + Fludioxonil 25%",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الثمار",
+  "trade": "سيبرو ماكس",
+  "active": "Cyproconazole 8.9% + Pyraclostrobin",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75سم 3/100لتر ماء"
+  },
+  "phi": 12,
+  "book_page": "192",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "أودين إكس إل WG%48",
+  "active": "Dimethomorph 38% + Pyraclostrobin 10%",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "اكتاميل WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 60.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "أوين-اكسترا SC%72",
+  "active": "Chlorothalonil",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "توبسين إم WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 60.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "تكنوسين-ام WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "سيت زون WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 60.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "تان بى WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "ترايلنت WG%50",
+  "active": "Trifloxystrobin",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "سيالتينيل EC%25",
+  "active": "Myclobutanil",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "صن توب النصر WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "ميستيك برو EC%50",
+  "active": "Prochloraz 30% + Tricyclazole 20%",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "إيجافينتو WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "كريسلف WG%80",
+  "active": "Sulfur",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "هوركان EC%25",
+  "active": "Pyraclostrobin",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "شيندر WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "سترونج-اكس",
+  "active": "Pyraclostrobin 18.7% + Propiconazole",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "بايراكونا SC%25",
+  "active": "Pyraclostrobin",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "ميجا-توب WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "كينج ثيوالو WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "البياض الدقيقى",
+  "trade": "روفنشاسين WP%70",
+  "active": "Thiophanate methyl",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "80جم 100/لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "193",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Propiconazole 11.4% + Trifloxystrobin",
+  "trade": "مومينتوس SC%34.6",
+  "active": "Fluopyram 17% + Tebuconazole 17.6%",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "194",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "Propiconazole 11.4% + Trifloxystrobin",
+  "trade": "سيبرو ماكس",
+  "active": "Cyproconazole 8.9% + Pyraclostrobin",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75سم 3/100لتر ماء"
+  },
+  "phi": 12,
+  "book_page": "194",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الجذور",
+  "trade": "ايمكساتون SP%70",
+  "active": "Hymexazol",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 60,
+  "book_page": "194",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الجذور",
+  "trade": "الييت WP%80",
+  "active": "Fosetyl-Aluminium",
+  "rate": {
+   "value": 150.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "150جم 100/لتر ماء"
+  },
+  "phi": 45,
+  "book_page": "194",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الجذور",
+  "trade": "تريكسام WP%70",
+  "active": "Hymexazol",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 60,
+  "book_page": "194",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "أعفان الجذور",
+  "trade": "أرسى جروس SP%70",
+  "active": "Hymexazol",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 14,
+  "book_page": "194",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "تبقع الأوراق",
+  "trade": "فولتاكس WG%80",
+  "active": "Folpet",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "195",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "تبقع الأوراق",
+  "trade": "كورتيانو WP%50",
+  "active": "Captan",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "195",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "تبقع الأوراق",
+  "trade": "دايفوزد EC%25",
+  "active": "Difenoconazole",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "195",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الفراولة",
+  "pest": "تبقع الأوراق",
+  "trade": "سكور EC%25",
+  "active": "Difenoconazole",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 14,
+  "book_page": "195",
+  "file": "pest-strawberry-11.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "اجرى فندكس",
+  "active": "Abamectin 3.32% + Thiamethoxam",
+  "rate": {
+   "value": 240.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "240سم/3فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أس النصر SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "إيباكى SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "اسيتا SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أفيسكت إس SP%50",
+  "active": "Thiocyclam hydrogen oxalate",
+  "rate": {
+   "value": 500.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "500جم/فدان"
+  },
+  "phi": 5,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "اكسبالن SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أودكس SP%70",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "50جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أوشين SG%20",
+  "active": "Dinotefuran",
+  "rate": {
+   "value": 125.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "صوب",
+   "raw": "125جم 100/لتر ماء (صوب)"
+  },
+  "phi": 1,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "دروكام SP%50",
+  "active": "Thiocyclam hydrogen oxalate",
+  "rate": {
+   "value": 500.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "500جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أويكوس EC%3.2",
+  "active": "Azadirachtin",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 1,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "ايكانو SC%35",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "صوب",
+   "raw": "75سم 3/100لتر ماء (صوب)"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "إيماكسى SC%35",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "صوب",
+   "raw": "75سم 3/100لتر ماء (صوب)"
+  },
+  "phi": 5,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "انفينيتى EC%5",
+  "active": "Etofenprox",
+  "rate": {
+   "value": 175.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "175سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "أسيتاكيل SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "دولان WG%70",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 30.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "صوب",
+   "raw": "30جم 100/لتر ماء (صوب)"
+  },
+  "phi": 8,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "كفرولان SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 30.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "30جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أسيتا كام SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "62",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أفينيو WG%70",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 120.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "120جم/فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "اكتارا WG%25",
+  "active": "Thiamethoxam",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "صوب",
+   "raw": "20جم 100/لتر ماء (صوب)"
+  },
+  "phi": 7,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أسيتين SL%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250سم/3فدان"
+  },
+  "phi": 10,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "بالن اكس WG%70",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "50جم/فدان"
+  },
+  "phi": 3,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "بيلوت WG%25",
+  "active": "Thiamethoxam",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "80جم/فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "بايدور WG%70",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 120.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "120جم/فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "Lambda-Cyhalothrin 9.4% + Thiamethoxam",
+  "active": "50سم 3/100لتر ماء",
+  "rate": {
+   "value": 22.0,
+   "unit": "",
+   "basis": "",
+   "note": "",
+   "raw": "بيترفليكس ZC%22"
+  },
+  "phi": 5,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "توراس SC%35",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "200سم/3فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "تريبون EC%30",
+  "active": "Etofenprox",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250سم/3فدان"
+  },
+  "phi": 1,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "سيلفادو SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "تفاسات SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "63",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "توالس SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "لافا SP%20",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "جات فاست SC%12",
+  "active": "Abamectin 2% + Thiamethoxam 10%",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "200سم/3فدان (صوب)"
+  },
+  "phi": 8,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "رينوفا WG%25",
+  "active": "Thiamethoxam",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "صوب",
+   "raw": "20جم 100/لتر ماء (صوب)"
+  },
+  "phi": 7,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "سيفانتا برليم SL%20",
+  "active": "Flupyradifurone",
+  "rate": {
+   "value": 240.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "240سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "سبرايد SC%40",
+  "active": "Imidacloprid",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "(صوب)",
+  "trade": "دتازين SC%25",
+  "active": "Buprofezin",
+  "rate": {
+   "value": 600.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "600سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Imidacloprid 15% + Lambda-Cyhalothrin",
+  "trade": "انوركانيت SC%10",
+  "active": "Etofenprox",
+  "rate": {
+   "value": 187.5,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "187.5سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "هوريالم SP%50",
+  "active": "Thiocyclam hydrogen oxalate",
+  "rate": {
+   "value": 500.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "500جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "64",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "فيريمارك SC%20",
+  "active": "Cyantraniliprole",
+  "rate": {
+   "value": 160.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "160جم/فدان (مكافحة تربة)"
+  },
+  "phi": 5,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "كابرو SC%10",
+  "active": "Flometoquin",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "كاونز SC%24",
+  "active": "Sulfoxaflor",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100سم/3فدان"
+  },
+  "phi": 3,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "موفينتو SC%10",
+  "active": "Spirotetramat",
+  "rate": {
+   "value": 75.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "موفيدورينج EC%20",
+  "active": "Bifenthrin 10% + Pyriproxyfen 10%",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "هوما SC%24",
+  "active": "Buprofezin 20% + Fenpyroximate 4%",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "أفيدوبروبين DC%10",
+  "active": "Afidopyropen",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الذبابة البيضاء",
+  "trade": "بوتوكس SC%50",
+  "active": "Beta-cyfluthrin 10% + Imidacloprid 40%",
+  "rate": {
+   "value": 300.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "300سم/3فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "65",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "أجرى WG%50",
+  "active": "Bacillus thuringiensis",
+  "rate": {
+   "value": 500.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "500جم/فدان"
+  },
+  "phi": 1,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "أفيرم SG%5",
+  "active": "Emamectin benzoate",
+  "rate": {
+   "value": 120.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "120جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "اكيو EC%10",
+  "active": "Novaluron",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "الفريدى SC%24",
+  "active": "Metaflumizone",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "اندوبريم WG%30",
+  "active": "Indoxacarb",
+  "rate": {
+   "value": 15.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "15جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "فوليام فليكس",
+  "active": "Chlorantraniliprole 20% + Thiamethoxam",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "80جم/فدان (صوب)"
+  },
+  "phi": 10,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "تاكومى WG%20",
+  "active": "Flubendiamide",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "تريجارد WP%75",
+  "active": "Cyromazine",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "تويست رايد SP%40",
+  "active": "Acetamiprid",
+  "rate": {
+   "value": 20.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "افيسكت WG%75",
+  "active": "Thiocyclam hydrogen oxalate",
+  "rate": {
+   "value": 325.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "325جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "بالكربتس EC%10",
+  "active": "Hexaflumuron",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200جم/فدان"
+  },
+  "phi": 10,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "تكنو اندوكس SC%15",
+  "active": "Indoxacarb",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "توتا أبسليوتا",
+  "trade": "ابكار SC%18.5",
+  "active": "Abamectin 3.3% + Thiamethoxam 15.2%",
+  "rate": {
+   "value": 240.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "صوب",
+   "raw": "240سم/3فدان (صوب)"
+  },
+  "phi": 7,
+  "book_page": "67",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "اكيوت WG%5.7",
+  "active": "Emamectin benzoate",
+  "rate": {
+   "value": 60.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "60جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "بيليو EC%50",
+  "active": "Pyridalyl",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100سم/3فدان"
+  },
+  "phi": 2,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "تاكومى WG%20",
+  "active": "Flubendiamide",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "تريسر SC%24",
+  "active": "Spinosad",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "50سم/3فدان (فقس حديث)"
+  },
+  "phi": 3,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "جردانو EC%5",
+  "active": "Lufenuron",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 6,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "ديفلوريت WP%25",
+  "active": "Diflubenzuron",
+  "rate": {
+   "value": 70.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "70جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "رتش SC%24",
+  "active": "Methoxyfenozide",
+  "rate": {
+   "value": 37.5,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "37.5سم 3/100لتر ماء"
+  },
+  "phi": 2,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة ورق القطن",
+  "trade": "روكسى EC%10",
+  "active": "Novaluron",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 3,
+  "book_page": "70",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 6
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "دودة اللوز الأمريكية",
+  "trade": "رادينت SC%12",
+  "active": "Spinetoram",
+  "rate": {
+   "value": 80.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "80سم/3فدان"
+  },
+  "phi": 5,
+  "book_page": "72",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 7
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "ديدان ثمار الطماطم",
+  "trade": "أفيرم SG%5",
+  "active": "Emamectin benzoate",
+  "rate": {
+   "value": 80.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "80جم/فدان"
+  },
+  "phi": 3,
+  "book_page": "73",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "ديدان ثمار الطماطم",
+  "trade": "اكيو EC%10",
+  "active": "Novaluron",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "73",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "ديدان ثمار الطماطم",
+  "trade": "بينى SC%9",
+  "active": "Emamectin benzoate 1.5% + Indoxacarb 7.5%",
+  "rate": {
+   "value": 150.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "150سم/3فدان"
+  },
+  "phi": 5,
+  "book_page": "73",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "ديدان ثمار الطماطم",
+  "trade": "ايبزو WG%30",
+  "active": "Indoxacarb",
+  "rate": {
+   "value": 60.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "60جم/فدان"
+  },
+  "phi": 8,
+  "book_page": "73",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "ديدان ثمار الطماطم",
+  "trade": "سندر EC%5",
+  "active": "Esfenvalerate",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 6,
+  "book_page": "73",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "ديدان ثمار الطماطم",
+  "trade": "مولتريس SC%22",
+  "active": "Metaflumizone",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "73",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 8
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ابانتين سوبر ME%5",
+  "active": "Abamectin",
+  "rate": {
+   "value": 20.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "اكاراميت SC%48",
+  "active": "Bifenazate",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 8,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "اكسل SC%50",
+  "active": "Clofentezine",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "افورين SC%24",
+  "active": "Spirodiclofen",
+  "rate": {
+   "value": 40.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "40سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "اسبيرنتو WP%20",
+  "active": "Pyridaben",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "اوفرلود WP%25",
+  "active": "Buprofezin",
+  "rate": {
+   "value": 400.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "400جم/فدان"
+  },
+  "phi": 3,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "كابينول SC%24",
+  "active": "Chlorfenapyr",
+  "rate": {
+   "value": 60.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "60سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "برى توكس SC%11",
+  "active": "Etoxazole",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "100سم/3فدان"
+  },
+  "phi": 7,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "ديتاكير EC%10",
+  "active": "Hexythiazox",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "العنكبوت الأحمر",
+  "trade": "راش SC%24",
+  "active": "Spiromesifen",
+  "rate": {
+   "value": 35.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "35سم 3/100لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "75",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 9
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "أعفان الجذور وموت البادرات",
+  "trade": "دتاجولد EC%48",
+  "active": "Metalaxyl-M",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200سم 3/100لتر ماء"
+  },
+  "phi": 45,
+  "book_page": "79",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "أعفان الجذور وموت البادرات",
+  "trade": "دوفيكس SC%50",
+  "active": "Azoxystrobin 20% + Tebuconazole 30%",
+  "rate": {
+   "value": 1.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "1سم/3لتر ماء"
+  },
+  "phi": 45,
+  "book_page": "79",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Hymexazol 16% + Thiophanate-methyl",
+  "trade": "سافو EW%25",
+  "active": "Tebuconazole",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 60,
+  "book_page": "79",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Hymexazol 16% + Thiophanate-methyl",
+  "trade": "يونيفورم SE%39",
+  "active": "Azoxystrobin 28.2% + Metalaxyl-M 10.8%",
+  "rate": {
+   "value": 650.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "650سم/3فدان"
+  },
+  "phi": 55,
+  "book_page": "79",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Hymexazol 16% + Thiophanate-methyl",
+  "trade": "باشفول WG%38",
+  "active": "Boscalid 25% + Pyraclostrobin 13%",
+  "rate": {
+   "value": 1.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "1جم/لتر ماء"
+  },
+  "phi": 45,
+  "book_page": "79",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 10
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "البياض الدقيقي",
+  "trade": "اتريو WP%80",
+  "active": "Tebuconazole",
+  "rate": {
+   "value": 15.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "15جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "البياض الدقيقي",
+  "trade": "اسكودو جواد SC%24",
+  "active": "Azoxystrobin 8% + Tebuconazole 16%",
+  "rate": {
+   "value": 125.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "125سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "البياض الدقيقي",
+  "trade": "برست EC%24.5",
+  "active": "Myclobutanil",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "البياض الدقيقي",
+  "trade": "ازوتيب WG%75",
+  "active": "Azoxystrobin 25% + Tebuconazole 50%",
+  "rate": {
+   "value": 50.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "WG%80",
+  "trade": "تتراكوزان EC%10",
+  "active": "Tetraconazole",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Difenoconazole 12.5% + Cyflufenamid",
+  "trade": "كوناماس EC%10",
+  "active": "Penconazole",
+  "rate": {
+   "value": 25.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25سم 3/100لتر ماء"
+  },
+  "phi": 14,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Difenoconazole 12.5% + Cyflufenamid",
+  "trade": "اكستريم SC%32.5",
+  "active": "Azoxystrobin 20% + Difenoconazole 12.5%",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "200سم/3فدان"
+  },
+  "phi": 6,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Difenoconazole 12.5% + Cyflufenamid",
+  "trade": "مون سونسينج SC%50",
+  "active": "Fluopyram 25% + Trifloxystrobin 25%",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250سم/3فدان"
+  },
+  "phi": 10,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Difenoconazole 12.5% + Cyflufenamid",
+  "trade": "ناتيفو WG%75",
+  "active": "Tebuconazole 25% + Trifloxystrobin 25%",
+  "rate": {
+   "value": 25.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "25جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Difenoconazole 12.5% + Cyflufenamid",
+  "trade": "سولومكس WP%36",
+  "active": "Chlorothalonil 30% + Cymoxanil 6%",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "80",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 11
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "ازوم WP%80 80",
+  "active": "Mancozeb",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "اروميل ناسص WP%50",
+  "active": "Copper oxychloride 35% + Metalaxyl 15%",
+  "rate": {
+   "value": 150.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "150جم 100/لتر ماء"
+  },
+  "phi": 21,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "ازوستار SC%25",
+  "active": "Azoxystrobin",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "اناكوب SC%69",
+  "active": "Copper oxychloride",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "أوين SC%72",
+  "active": "Chlorothalonil",
+  "rate": {
+   "value": 350.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "350سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "ايفر زد WP%72",
+  "active": "Mancozeb 64% + Metalaxyl 8%",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "بورميكس WP%91.3",
+  "active": "Bordeaux mixture 88.3% + Cymoxanil 3%",
+  "rate": {
+   "value": 400.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "400جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المبكرة (البدرية)",
+  "trade": "بوليرام DF%80",
+  "active": "Metiram",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "81",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 12
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "الندوة المتأخرة",
+  "trade": "باليت ستوب WG%50",
+  "active": "Cymoxanil 20% + Fluazinam 30%",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "ترايدكس WP%80",
+  "active": "Mancozeb",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 14,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "توربو WP%72",
+  "active": "Cymoxanil 8% + Mancozeb 64%",
+  "rate": {
+   "value": 150.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "150جم 100/لتر ماء"
+  },
+  "phi": 10,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "دمثيل SC%56",
+  "active": "Azoxystrobin 6% + Chlorothalonil 50%",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "رولكس WP%50",
+  "active": "Copper oxychloride 35% + Metalaxyl 15%",
+  "rate": {
+   "value": 150.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "150جم 100/لتر ماء"
+  },
+  "phi": 15,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "ريدوميل جولد لاس",
+  "active": "Copper oxychloride 69% + Metalaxyl-M",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200جم 100/لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "فاكوميل WP%35",
+  "active": "Metalaxyl",
+  "rate": {
+   "value": 75.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "75جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "كبريوتوب WG%60",
+  "active": "Metiram 55% + Pyraclostrobin 5%",
+  "rate": {
+   "value": 200.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200جم 100/لتر ماء"
+  },
+  "phi": 6,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "كبريوديو EC%11.2",
+  "active": "Dimethomorph 7.2% + Pyraclostrobin 4%",
+  "rate": {
+   "value": 200.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "200سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "كلورث WP%75",
+  "active": "Chlorothalonil",
+  "rate": {
+   "value": 250.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "250جم 100/لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الطماطم",
+  "pest": "Azoxystrobin 20% + Difenoconazole",
+  "trade": "ميلودى كومباكت",
+  "active": "Iprovalicarb 8.4% + Copper oxychloride",
+  "rate": {
+   "value": 750.0,
+   "unit": "جم",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "750جم/فدان"
+  },
+  "phi": 7,
+  "book_page": "85",
+  "file": "pest-tomato-15.pdf",
+  "pdf_page": 13
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "دودة ورق القطن",
+  "trade": "ابيدون EC%2.3",
+  "active": "Emamectin benzoate",
+  "rate": {
+   "value": 250.0,
+   "unit": "سم3",
+   "basis": "perFeddan",
+   "note": "",
+   "raw": "250سم/3فدان"
+  },
+  "phi": 10,
+  "book_page": "143",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "شونجدون SC%10",
+  "active": "Abamectin",
+  "rate": {
+   "value": 10.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "10سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "تشكمان SC%5",
+  "active": "Fenpyroximate",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "سيلفرونا SC%20",
+  "active": "Cyflumetofen",
+  "rate": {
+   "value": 100.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "راجنو SC%5",
+  "active": "Fenpyroximate",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "اورست SC%5",
+  "active": "Fenpyroximate",
+  "rate": {
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "50سم 3/100لتر ماء"
+  },
+  "phi": 3,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "برنس EC%10",
+  "active": "Hexythiazox",
+  "rate": {
+   "value": 20.0,
+   "unit": "سم3",
+   "basis": "per100L",
+   "note": "",
+   "raw": "20سم 3/100لتر ماء"
+  },
+  "phi": 5,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "الكوسة",
+  "pest": "العنكبوت الأحمر",
+  "trade": "هايمون WP%25",
+  "active": "Buprofezin",
+  "rate": {
+   "value": 100.0,
+   "unit": "جم",
+   "basis": "per100L",
+   "note": "",
+   "raw": "100جم 100/لتر ماء"
+  },
+  "phi": 7,
+  "book_page": "145",
+  "file": "pest-zucchini-3.pdf",
   "pdf_page": 2
  }
 ]
