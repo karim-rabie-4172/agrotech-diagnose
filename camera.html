@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=31">
+<link rel="stylesheet" href="styles.css?v=32">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,20 +51,20 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=31#about">عن الشركة</a></li>
-        <li><a href="index.html?v=31#services">خدماتنا</a></li>
-        <li><a href="index.html?v=31#method">طريقة عملنا</a></li>
-        <li><a href="index.html?v=31#crops">المحاصيل</a></li>
-        <li><a href="crop.html?v=31">المحاصيل</a>
-      <a href="library.html?v=31">المكتبة</a></li>
-        <li><a href="spray.html?v=31">الأدوات</a></li>
-        <li><a href="crop.html?v=31">المحاصيل</a></li>
-        <li><a href="crop.html?v=31">المحاصيل</a>
-      <a href="actives.html?v=31">المادة الفعالة</a></li>
-        <li><a href="camera.html?v=31" class="on">شخّص نباتك</a></li>
+        <li><a href="index.html?v=32#about">عن الشركة</a></li>
+        <li><a href="index.html?v=32#services">خدماتنا</a></li>
+        <li><a href="index.html?v=32#method">طريقة عملنا</a></li>
+        <li><a href="index.html?v=32#crops">المحاصيل</a></li>
+        <li><a href="crop.html?v=32">المحاصيل</a>
+      <a href="library.html?v=32">المكتبة</a></li>
+        <li><a href="spray.html?v=32">الأدوات</a></li>
+        <li><a href="crop.html?v=32">المحاصيل</a></li>
+        <li><a href="crop.html?v=32">المحاصيل</a>
+      <a href="actives.html?v=32">المادة الفعالة</a></li>
+        <li><a href="camera.html?v=32" class="on">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="index.html?v=31#contact">تواصل معنا</a>
+    <a class="nav-cta" href="index.html?v=32#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -283,7 +283,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=31">شوف المكتبة</a>';
+          : ' <a href="library.html?v=32">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
