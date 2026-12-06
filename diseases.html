@@ -94,6 +94,7 @@
       });
       if(hit) out.push(im);
     });
+    out.sort(function(a,b){return (a.rank||1)-(b.rank||1)});
     return out;
   }
   function render(pest){
