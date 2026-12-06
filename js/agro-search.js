@@ -49,7 +49,9 @@
     'pest-rice-final.pdf':'pest-rice-5.pdf',
     'pest-sugarcane-final.pdf':'pest-sugarcane-4.pdf',
     'pest-peanut-final.pdf':'pest-peanut-7.pdf',
-    'pest-sesame-final.pdf':'pest-sesame-2.pdf'
+    'pest-sesame-final.pdf':'pest-sesame-2.pdf',
+    'pest-sunflower-final.pdf':'pest-sunflower-2.pdf',
+    'pest-soybean-final.pdf':'pest-soybean-2.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
