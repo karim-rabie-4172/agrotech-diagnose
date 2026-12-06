@@ -467,7 +467,7 @@
   .h-group{margin:18px 0 0}
   .h-group h4{margin:0 0 8px;font-size:13.5px;font-weight:900;color:var(--green-700);letter-spacing:.2px}
   .h-group h4 span{font-weight:700;color:var(--muted);font-size:12px}
-  .h-list{display:grid;gap:8px}
+  .h-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
   .h-item{display:block;background:#fff;border:1px solid rgba(21,95,69,.14);border-radius:12px;padding:11px 14px;text-decoration:none;color:var(--green-900)}
   .h-item:hover,.h-item:focus{border-color:var(--green-500)}
   .h-item b{display:block;font-size:15.5px;font-weight:800}
@@ -495,7 +495,7 @@
 
   .home-search-section{padding:26px 0 10px;background:var(--cream);border-bottom:1px solid rgba(11,46,34,.07)}
   .home-search-section .home-search{margin-top:0;max-width:100%}
-  .prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:10px}
+  .prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:10px}
   @media (max-width:620px){ .prod-grid{grid-template-columns:1fr} }
 
   .prod-active{margin-top:6px;font-size:13px;font-weight:800;color:var(--green-700)}
