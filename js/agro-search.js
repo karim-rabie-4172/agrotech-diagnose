@@ -44,7 +44,8 @@
     'pest-onion-final.pdf':'pest-onion-9.pdf',
     'pest-garlic-final.pdf':'pest-garlic-4.pdf',
     'pest-beet-final.pdf':'pest-beet-15.pdf',
-    'pest-cotton-final.pdf':'pest-cotton-12.pdf'
+    'pest-cotton-final.pdf':'pest-cotton-12.pdf',
+    'pest-hibiscus-final.pdf':'pest-hibiscus-1.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
