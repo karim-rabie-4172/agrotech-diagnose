@@ -15,20 +15,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=13">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=12">
+    <a class="brand" href="index.html?v=13">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=12"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=12#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=13"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=13#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -40,9 +40,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=12">المحاصيل</a>
-      <a href="actives.html?v=12">المادة الفعالة</a>
-      <a href="spray.html?v=12">حاسبة الرش</a>
+      <a href="crop.html?v=13">المحاصيل</a>
+      <a href="actives.html?v=13">المادة الفعالة</a>
+      <a href="spray.html?v=13">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -74,7 +74,7 @@
 (function(){
   var q=document.getElementById('d-q'), st=document.getElementById('d-status'),
       cl=document.getElementById('d-clear'), res=document.getElementById('d-results');
-  var byPest={}, keys=[];
+  var byPest={}, keys=[], IMGS=[];
   function norm(s){
     return (s||'').toString()
       .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
@@ -84,8 +84,28 @@
       .replace(/\s+/g,' ').toLowerCase().trim();
   }
   function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function imgsFor(pest){
+    var t=norm(pest), out=[];
+    IMGS.forEach(function(im){
+      var names=[im.disease].concat(im.aliases||[]);
+      var hit=names.some(function(n){
+        var nn=norm(n);
+        return nn && (nn===t || nn.indexOf(t)>-1 || t.indexOf(nn)>-1);
+      });
+      if(hit) out.push(im);
+    });
+    return out;
+  }
   function render(pest){
     var rows=byPest[pest];
+    var imgs=imgsFor(pest);
+    var imgHtml='';
+    if(imgs.length){
+      imgHtml='<div class="dis-imgs">'+imgs.map(function(im){
+        return '<figure class="dis-fig"><img src="'+esc(im.img)+'" alt="'+esc(im.disease)+'" loading="lazy">'
+          +'<figcaption>صورة من ملفات أجرو تيك المعتمدة — '+esc(im.file)+' صفحة '+im.page+'</figcaption></figure>';
+      }).join('')+'</div>';
+    }
     var crops=[], actives={}, files={};
     rows.forEach(function(r){
       if(crops.indexOf(r.crop)<0) crops.push(r.crop);
@@ -93,7 +113,7 @@
       (actives[a]=actives[a]||[]).push(r);
       files[r.file]=r.book_page;
     });
-    var html='<div class="group-head"><h3>'+esc(pest)+'</h3><span class="group-count">'+rows.length+' مبيد · '+Object.keys(actives).length+' مادة فعالة</span></div>';
+    var html=imgHtml+'<div class="group-head"><h3>'+esc(pest)+'</h3><span class="group-count">'+rows.length+' مبيد · '+Object.keys(actives).length+' مادة فعالة</span></div>';
     html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>المحاصيل:</b> '+crops.map(esc).join(' · ')+'</p>'
         +'<p style="margin:0"><b>ملفات المصدر:</b> '+Object.keys(files).map(function(f){
             var key=f.replace('pest-','').replace(/-\d+\.pdf$/,'');
@@ -128,6 +148,7 @@
       });
     }
   }
+  fetch('data/disease-images.json').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
   fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
     rows.forEach(function(r){
       if(!r.pest) return;
