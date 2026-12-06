@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة محلول الرش وفترة الأمان | أجرو تيك للتنمية الزراعية</title>
+<meta name="description" content="حاسبة محلول الرش: حجم التنك والمعدل الموصى به من جداول المبيدات المعتمدة → الكمية المطلوبة بالجرام أو السم3. وحاسبة فترة الأمان: تاريخ الرش + أيام الأمان → آخر يوم ينفع فيه الحصاد.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/spray.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أجرو تيك للتنمية الزراعية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="حاسبة محلول الرش وفترة الأمان | أجرو تيك">
+<meta property="og:description" content="احسب كمية المبيد للتنك، واحسب آخر يوم حصاد من فترة الأمان، من جداول المبيدات المعتمدة.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/spray.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=6">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=6">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=6"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=6#contact">تواصل معنا</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker">أدوات</p>
+    <h1>حاسبة محلول الرش وفترة الأمان</h1>
+    <p>اختار المحصول والآفة والمبيد، واكتب حجم التنك — الحاسبة تجيبلك الكمية بالجرام أو السم<sup>3</sup> من جداول المبيدات المعتمدة. وحاسبة فترة الأمان تقولك آخر يوم ينفع فيه الحصاد.</p>
+    <div class="crop-index">
+      <a href="#mix">حاسبة محلول الرش</a>
+      <a href="#phi">حاسبة فترة الأمان</a>
+      <a href="library.html?v=6">المكتبة</a>
+    </div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap">
+
+    <div class="group-head" id="mix"><h3>حاسبة محلول الرش</h3><span class="group-count">من الجداول المعتمدة</span></div>
+    <div class="calc-card">
+      <div class="calc-grid">
+        <label>المحصول
+          <select id="c-crop"></select>
+        </label>
+        <label>الآفة أو المرض
+          <select id="c-pest"></select>
+        </label>
+        <label>المبيد (الاسم التجاري)
+          <select id="c-trade"></select>
+        </label>
+        <label>حجم التنك (لتر)
+          <input id="c-tank" type="number" inputmode="decimal" min="1" step="1" value="100">
+        </label>
+        <label id="c-feddan-wrap" hidden>المساحة (فدان)
+          <input id="c-feddan" type="number" inputmode="decimal" min="0.25" step="0.25" value="1">
+        </label>
+      </div>
+      <div class="calc-out" id="c-out">اختار المبيد وحجم التنك.</div>
+      <p class="calc-note" id="c-src"></p>
+    </div>
+
+    <div class="group-head" id="phi"><h3>حاسبة فترة الأمان</h3><span class="group-count">آخر يوم حصاد</span></div>
+    <div class="calc-card">
+      <div class="calc-grid">
+        <label>المحصول
+          <select id="p-crop"></select>
+        </label>
+        <label>الآفة أو المرض
+          <select id="p-pest"></select>
+        </label>
+        <label>المبيد (الاسم التجاري)
+          <select id="p-trade"></select>
+        </label>
+        <label>تاريخ الرش
+          <input id="p-date" type="date">
+        </label>
+      </div>
+      <div class="calc-out" id="p-out">اختار المبيد وتاريخ الرش.</div>
+      <p class="calc-note" id="p-src"></p>
+    </div>
+
+    <p class="calc-disclaimer">المعدلات وفترات الأمان منقولة من جداول توصيات لجنة المبيدات 2025 كما هي في المكتبة. راجع ملصق العبوة دايماً قبل الاستخدام، والالتزام بفترة الأمان مسؤولية المستخدم.</p>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var data=null;
+  function $(id){return document.getElementById(id)}
+  function uniq(a){return a.filter(function(v,i){return a.indexOf(v)===i})}
+  function fill(sel,items,ph){
+    sel.innerHTML='';
+    var o=document.createElement('option'); o.value=''; o.textContent=ph; sel.appendChild(o);
+    items.forEach(function(v){var e=document.createElement('option'); e.value=v; e.textContent=v; sel.appendChild(e)});
+  }
+  function unitLabel(u){return u==='جم'?'جم':(u==='سم3'?'سم³':(u||''))}
+  function rowsFor(crop,pest,trade){
+    return data.filter(function(r){return (!crop||r.crop===crop)&&(!pest||r.pest===pest)&&(!trade||r.trade===trade)});
+  }
+  function fmt(n){
+    var s=(Math.round(n*100)/100).toString();
+    return s;
+  }
+
+  // ---- mixing calculator ----
+  function mixUpdate(){
+    if(!data) return;
+    var crop=$('c-crop').value, pest=$('c-pest').value, trade=$('c-trade').value;
+    var tank=parseFloat($('c-tank').value||'0');
+    var fed=parseFloat($('c-feddan').value||'1');
+    var out=$('c-out'), src=$('c-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    $('c-feddan-wrap').hidden = !(r && r.rate.basis==='perFeddan');
+    if(!r){ out.textContent='اختار المبيد وحجم التنك.'; src.textContent=''; return; }
+    var v=r.rate.value, u=unitLabel(r.rate.unit), txt='';
+    if(r.rate.basis==='per100L'){
+      var amt=v*tank/100;
+      txt='<b>'+fmt(amt)+' '+u+'</b> لكل تنك '+fmt(tank)+' لتر<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+    } else if(r.rate.basis==='perFeddan'){
+      var total=v*fed;
+      txt='<b>'+fmt(total)+' '+u+'</b> لكل '+fmt(fed)+' فدان<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+      if(tank>0) txt+='<br><span class="muted">لو بتقسّم الفدان على تنكات، اقسم الكمية على عدد التنكات.</span>';
+    } else if(r.rate.basis==='perKgSeed'||r.rate.basis==='perTonSeed'){
+      txt='<b>'+fmt(v)+' '+u+'</b> '+r.rate.raw.replace(/^\s*\d+(?:[.,]\d+)?\s*(كجم|جم|سم3|سم|لتر|مل)?/,'')+'<br><span class="muted">معاملة تقاوى: المعدل في الجدول '+r.rate.raw+'</span>';
+    } else {
+      txt='<b>'+r.rate.raw+'</b>';
+    }
+    if(r.rate.note) txt+='<br><span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>';
+    out.innerHTML=txt;
+    src.textContent='المصدر: '+(r.file.replace('pest-','').replace('.pdf',''))+' — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
+  }
+
+  // ---- PHI calculator ----
+  function phiUpdate(){
+    if(!data) return;
+    var crop=$('p-crop').value, pest=$('p-pest').value, trade=$('p-trade').value;
+    var out=$('p-out'), src=$('p-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    if(!r){ out.textContent='اختار المبيد وتاريخ الرش.'; src.textContent=''; return; }
+    var d=$('p-date').value;
+    var msg='<b>فترة الأمان: '+r.phi+' يوم</b>';
+    if(d){
+      var dt=new Date(d+'T00:00:00');
+      dt.setDate(dt.getDate()+r.phi);
+      var fmtAr=dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+      var iso=dt.toISOString().slice(0,10);
+      msg+='<br>آخر يوم ينفع فيه الحصاد: <b>'+fmtAr+'</b> <span class="muted">('+iso+')</span>';
+      msg+='<br><span class="muted">قبل كده ما تحصدش. لو رشت تاني، احسب من تاريخ آخر رشة.</span>';
+    }
+    out.innerHTML=msg;
+    src.textContent='المصدر: '+r.file.replace('pest-','').replace('.pdf','')+' — صفحة الكتاب '+r.book_page+'.';
+  }
+
+  function cascade(prefix, onChange){
+    var crop=$(prefix+'-crop'), pest=$(prefix+'-pest'), trade=$(prefix+'-trade');
+    fill(crop, uniq(data.map(function(r){return r.crop})), 'كل المحاصيل');
+    fill(pest, [], 'اختار المحصول الأول');
+    fill(trade, [], 'اختار الآفة الأول');
+    crop.addEventListener('change', function(){
+      var cs=rowsFor(crop.value,'','');
+      fill(pest, uniq(cs.map(function(r){return r.pest}).filter(Boolean)), 'كل الآفات');
+      fill(trade, [], 'اختار الآفة الأول');
+      onChange();
+    });
+    pest.addEventListener('change', function(){
+      var rs=rowsFor(crop.value,pest.value,'');
+      fill(trade, uniq(rs.map(function(r){return r.trade})), 'كل المبيدات');
+      onChange();
+    });
+    trade.addEventListener('change', onChange);
+  }
+
+  fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
+    data=rows;
+    cascade('c', mixUpdate);
+    cascade('p', phiUpdate);
+    $('c-tank').addEventListener('input', mixUpdate);
+    $('c-feddan').addEventListener('input', mixUpdate);
+    $('p-date').value=new Date().toISOString().slice(0,10);
+    $('p-date').addEventListener('change', phiUpdate);
+    mixUpdate(); phiUpdate();
+  }).catch(function(){
+    $('c-out').textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.';
+  });
+})();
+</script>
+</body>
+</html>
