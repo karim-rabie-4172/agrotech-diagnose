@@ -23,20 +23,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=33">
+<link rel="stylesheet" href="styles.css?v=34">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=33">
+    <a class="brand" href="index.html?v=34">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=33"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=33#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=34"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=34#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -48,16 +48,44 @@
     <h1>حاسبة محلول الرش وفترة الأمان</h1>
     <p>اختار المحصول والآفة والمبيد، واكتب حجم التنك — الحاسبة تجيبلك الكمية بالجرام أو السم<sup>3</sup> من جداول المبيدات المعتمدة. وحاسبة فترة الأمان تقولك آخر يوم ينفع فيه الحصاد.</p>
     <div class="crop-index">
-      <a href="#mix">حاسبة محلول الرش</a>
+      <a href="#area">حاسبة المساحة</a>
+      <a href="#mix">حاسبة التنك</a>
       <a href="#phi">حاسبة فترة الأمان</a>
-      <a href="crop.html?v=33">المحاصيل</a>
-      <a href="library.html?v=33">المكتبة</a>
+      <a href="crop.html?v=34">المحاصيل</a>
+      <a href="library.html?v=34">المكتبة</a>
     </div>
   </div>
 </div>
 
 <section class="library-page">
   <div class="wrap">
+
+
+    <div class="group-head" id="area"><h3>حاسبة المساحة — كمية المبيد والماء</h3><span class="group-count">محصول + مساحة</span></div>
+    <div class="calc-card">
+      <div class="calc-grid">
+        <label>المحصول
+          <select id="a-crop"></select>
+        </label>
+        <label>الآفة أو المرض
+          <select id="a-pest"></select>
+        </label>
+        <label>المبيد (الاسم التجاري)
+          <select id="a-trade"></select>
+        </label>
+        <label>المساحة (فدان)
+          <input id="a-area" type="number" inputmode="decimal" min="0.05" step="0.25" value="1">
+        </label>
+        <label>الماء لكل فدان (لتر)
+          <input id="a-water" type="number" inputmode="decimal" min="10" step="10" placeholder="حسب رشاشتك">
+        </label>
+        <label>تاريخ الرش (اختياري)
+          <input id="a-date" type="date">
+        </label>
+      </div>
+      <div class="calc-out" id="a-out">اختار المحصول والآفة والمبيد، واكتب المساحة وكمية الماء لكل فدان.</div>
+      <p class="calc-note" id="a-src"></p>
+    </div>
 
     <div class="group-head" id="mix"><h3>حاسبة محلول الرش</h3><span class="group-count">من الجداول المعتمدة</span></div>
     <div class="calc-card">
@@ -211,6 +239,43 @@
     src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
   }
 
+  // ---- area calculator ----
+  function areaUpdate(){
+    if(!data) return;
+    var crop=$('a-crop').value, pest=$('a-pest').value, trade=$('a-trade').value;
+    var area=parseFloat($('a-area').value||'0');
+    var water=parseFloat($('a-water').value||'0');
+    var out=$('a-out'), src=$('a-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    if(!r){ out.textContent='اختار المحصول والآفة والمبيد، واكتب المساحة وكمية الماء لكل فدان.'; src.textContent=''; return; }
+    var v=r.rate.value, u=unitLabel(r.rate.unit);
+    var parts=[];
+    var totalWater = (water>0 && area>0) ? water*area : null;
+    if(totalWater) parts.push('<b>الماء: '+fmt(totalWater)+' لتر</b> <span class="muted">('+fmt(area)+' فدان × '+fmt(water)+' لتر/فدان)</span>');
+    if(r.rate.basis==='per100L'){
+      if(totalWater) parts.push('<b>المبيد: '+fmt(v*totalWater/100)+' '+u+'</b>');
+      else parts.push('<b>المبيد: '+fmt(v)+' '+u+' لكل 100 لتر ماء</b> <span class="muted">(اكتب الماء لكل فدان عشان يتحسب للمساحة)</span>');
+      if(totalWater) parts.push('<span class="muted">لكل تنك 100 لتر: '+fmt(v)+' '+u+'</span>');
+    } else if(r.rate.basis==='perFeddan'){
+      if(area>0) parts.push('<b>المبيد: '+fmt(v*area)+' '+u+'</b> <span class="muted">('+fmt(v)+' '+u+' × '+fmt(area)+' فدان)</span>');
+      else parts.push('<b>المبيد: '+fmt(v)+' '+u+' لكل فدان</b>');
+    } else {
+      parts.push('<b>'+r.rate.raw+'</b> <span class="muted">— المعدل في الجدول مش بالمساحة ولا بالماء، راجعه في الملف.</span>');
+    }
+    parts.push('<b>فترة الأمان: '+r.phi+' يوم</b>');
+    var d=$('a-date').value;
+    if(d && r.phi>=0){
+      var dt=new Date(d+'T00:00:00'); dt.setDate(dt.getDate()+r.phi);
+      var fmtAr=dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+      var iso=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+      parts.push('آخر يوم ينفع فيه الحصاد: <b>'+fmtAr+'</b> <span class="muted">('+iso+')</span>');
+    }
+    if(r.rate.note) parts.push('<span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>');
+    parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
+    out.innerHTML=parts.join('<br>');
+    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، صفحة '+r.pdf_page+' في <a href="pdf/'+r.file+'" target="_blank" rel="noopener">'+r.file+'</a>. كمية الماء لكل فدان مش من الكتاب — بتتكتب حسب الرشاشة.';
+  }
+
   // ---- PHI calculator ----
   function phiUpdate(){
     if(!data) return;
@@ -253,8 +318,10 @@
 
   fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
     data=rows;
+    cascade('a', areaUpdate);
     cascade('c', mixUpdate);
     cascade('p', phiUpdate);
+    ['a-area','a-water','a-date'].forEach(function(id){ $(id).addEventListener('input', areaUpdate); $(id).addEventListener('change', areaUpdate); });
     $('c-tank').addEventListener('input', mixUpdate);
     $('c-feddan').addEventListener('input', mixUpdate);
     ['c-price','c-pack','c-pack-unit'].forEach(function(id){ $(id).addEventListener('input', mixUpdate); $(id).addEventListener('change', mixUpdate); });
@@ -262,8 +329,8 @@
     $('p-date').value=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
     $('p-date').addEventListener('change', phiUpdate);
     var pre=new URLSearchParams(location.search).get('crop');
-    if(pre){ ['c-crop','p-crop'].forEach(function(id){ var sel=$(id); if([].some.call(sel.options,function(o){return o.value===pre})){ sel.value=pre; sel.dispatchEvent(new Event('change')); } }); }
-    mixUpdate(); phiUpdate();
+    if(pre){ ['a-crop','c-crop','p-crop'].forEach(function(id){ var sel=$(id); if([].some.call(sel.options,function(o){return o.value===pre})){ sel.value=pre; sel.dispatchEvent(new Event('change')); } }); }
+    areaUpdate(); mixUpdate(); phiUpdate();
   }).catch(function(){
     $('c-out').textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.';
   });
