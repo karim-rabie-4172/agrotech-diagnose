@@ -38,6 +38,7 @@
         r.__hay=[norm(r.active),squash(r.active),norm(r.trade),squash(r.trade)]
           .concat(ar.all.map(norm)).concat(ar.all.map(squash));
         r.__ar=ar.label;
+        r.__weak=[norm(r.crop),norm(r.pest),squash(r.crop),squash(r.pest)];
       });
       return cache;
     });
@@ -46,6 +47,12 @@
 
   function scoreRow(r,t,ts){
     var best=99,i,h,hs;
+    if(r.__weak){
+      for(i=0;i<r.__weak.length;i++){
+        h=r.__weak[i];
+        if(h&&h.indexOf(t)>-1){ best=3; break; }
+      }
+    }
     for(i=0;i<r.__hay.length;i++){
       h=r.__hay[i]; hs=squash(h);
       if(h===t||hs===ts) return 0;
