@@ -461,3 +461,16 @@
   .dis-fig{margin:0;background:#fff;border:1px solid rgba(11,46,34,.08);border-radius:16px;overflow:hidden;box-shadow:0 12px 28px -26px rgba(11,46,34,.8)}
   .dis-fig img{display:block;width:100%;height:auto}
   .dis-fig figcaption{padding:9px 12px;font-size:12px;color:var(--muted);line-height:1.7}
+
+  .home-search{margin-top:22px;max-width:560px}
+  .home-search .lib-search-status{margin:8px 4px 0}
+  .h-group{margin:18px 0 0}
+  .h-group h4{margin:0 0 8px;font-size:13.5px;font-weight:900;color:var(--green-700);letter-spacing:.2px}
+  .h-group h4 span{font-weight:700;color:var(--muted);font-size:12px}
+  .h-list{display:grid;gap:8px}
+  .h-item{display:block;background:#fff;border:1px solid rgba(21,95,69,.14);border-radius:12px;padding:11px 14px;text-decoration:none;color:var(--green-900)}
+  .h-item:hover,.h-item:focus{border-color:var(--green-500)}
+  .h-item b{display:block;font-size:15.5px;font-weight:800}
+  .h-item span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .h-more{margin:8px 2px 0;font-size:12.5px;font-weight:700;color:var(--muted)}
+  body.read-mode .h-item b{font-size:18px} body.read-mode .h-item span{font-size:15px}
