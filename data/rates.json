@@ -1890,7 +1890,7 @@
   "crop": "البطاطس",
   "pest": "DF%80",
   "trade": "بيلنكوبت WP%40",
-  "active": ")Iminoctadine tris (albesilate",
+  "active": "Iminoctadine tris (albesilate)",
   "rate": {
    "value": 100.0,
    "unit": "جم",
@@ -3963,14 +3963,14 @@
  {
   "crop": "الطماطم",
   "pest": "(صوب)",
-  "trade": "Lambda-Cyhalothrin 9.4% + Thiamethoxam",
-  "active": "50سم 3/100لتر ماء",
+  "trade": "بيترفليكس ZC%22",
+  "active": "Lambda-Cyhalothrin 9.4% + Thiamethoxam",
   "rate": {
-   "value": 22.0,
-   "unit": "",
-   "basis": "",
+   "value": 50.0,
+   "unit": "سم3",
+   "basis": "per100L",
    "note": "",
-   "raw": "بيترفليكس ZC%22"
+   "raw": "50سم 3/100لتر ماء"
   },
   "phi": 5,
   "book_page": "63",

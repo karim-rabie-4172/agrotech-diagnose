@@ -23,20 +23,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="styles.css?v=15">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=13">
+    <a class="brand" href="index.html?v=15">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=13"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=13#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=15"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=15#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -46,11 +46,11 @@
   <div class="wrap">
     <p class="kicker">دليل المادة الفعالة</p>
     <h1>من المادة الفعالة للاسم التجاري</h1>
-    <p>اكتب اسم المادة الفعالة زي ما هو على العبوة أو في الجدول، وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، ومعاها المحصول والآفة والمعدل وفترة الأمان.</p>
+    <p>اكتب اسم المادة الفعالة بالعربي أو بالإنجليزي زي ما هو على العبوة أو في الجدول، وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، ومعاها المحصول والآفة والمعدل وفترة الأمان.</p>
     <div class="crop-index">
-      <a href="crop.html?v=13">المحاصيل</a>
-      <a href="library.html?v=13">المكتبة</a>
-      <a href="spray.html?v=13">حاسبة الرش</a>
+      <a href="crop.html?v=15">المحاصيل</a>
+      <a href="library.html?v=15">المكتبة</a>
+      <a href="spray.html?v=15">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -64,7 +64,7 @@
                placeholder="اسم المادة الفعالة — مثال: Abamectin أو أبامكتين" aria-label="بحث بالمادة الفعالة">
         <button id="a-clear" type="button" aria-label="مسح البحث" hidden>&times;</button>
       </div>
-      <p class="lib-search-status" id="a-status">اكتب حرفين على الأقل.</p>
+      <p class="lib-search-status" id="a-status">اكتب حرفين على الأقل — عربي أو إنجليزي.</p>
     </div>
     <div id="a-results"></div>
     <p class="calc-disclaimer">كل البيانات منقولة من جداول توصيات لجنة المبيدات 2025 المنشورة في مكتبة الموقع. الأسماء التجارية كما وردت في الجداول — راجع ملصق العبوة قبل الاستخدام.</p>
@@ -82,7 +82,7 @@
 (function(){
   var q=document.getElementById('a-q'), st=document.getElementById('a-status'),
       cl=document.getElementById('a-clear'), res=document.getElementById('a-results');
-  var data=[], byActive={};
+  var groups={}, arMap={};
   function norm(s){
     return (s||'').toString()
       .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
@@ -91,17 +91,33 @@
       .replace(/\u0624/g,'\u0648').replace(/\u0626/g,'\u064A')
       .replace(/\s+/g,' ').toLowerCase().trim();
   }
+  function squash(s){ return norm(s).replace(/[\s\-\/\u2013\u2014\.\,\%\u066a\(\)\[\]]+/g,''); }
+  function baseKey(part){
+    return norm(part.replace(/\d+(\.\d+)?\s*%/g,'')).replace(/[\(\)]/g,' ').replace(/\s+/g,' ').trim();
+  }
+  function arOf(active){
+    var parts=[], all=[];
+    (active||'').split('+').forEach(function(part){
+      var v=arMap[baseKey(part)];
+      if(v&&v.length){
+        parts.push(v[0]);
+        v.forEach(function(a){ if(all.indexOf(a)<0) all.push(a); });
+      }
+    });
+    return {label:parts.join(' + '), all:all};
+  }
   function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
-  function unitLabel(u){return u==='سم3'?'سم³':(u||'')}
   function render(list,term){
     if(!list.length){
-      res.innerHTML='<p class="calc-out">مفيش مادة فعالة مطابقة لـ«'+esc(term)+'». جرّب جزء من الاسم.</p>';
+      res.innerHTML='<p class="calc-out">مفيش مادة فعالة مطابقة لـ«'+esc(term)+'». جرّب جزء من الاسم بالعربي أو بالإنجليزي.</p>';
       return;
     }
     var html='';
     list.slice(0,25).forEach(function(grp){
       var rows=grp.rows;
-      html+='<div class="group-head"><h3>'+esc(grp.active)+'</h3><span class="group-count">'+rows.length+' اسم تجاري</span></div>';
+      html+='<div class="group-head"><h3>'+esc(grp.active)
+        + (grp.arLabel? '<span class="group-ar"> — '+esc(grp.arLabel)+'</span>':'')
+        +'</h3><span class="group-count">'+rows.length+' اسم تجاري</span></div>';
       html+='<div class="act-list">';
       rows.forEach(function(r){
         html+='<div class="act-row">'
@@ -114,29 +130,51 @@
     if(list.length>25) html+='<p class="calc-note">فيه نتايج أكتر — حدّد البحث.</p>';
     res.innerHTML=html;
   }
+  function score(grp,t,ts){
+    var best=99, i, h, hs;
+    for(i=0;i<grp.hay.length;i++){
+      h=grp.hay[i]; hs=squash(h);
+      if(h===t || hs===ts) return 0;
+      if(h.indexOf(t)===0 || (ts.length>1 && hs.indexOf(ts)===0)) { if(best>1) best=1; }
+      else if(h.indexOf(t)>-1 || (ts.length>1 && hs.indexOf(ts)>-1)) { if(best>2) best=2; }
+    }
+    return best;
+  }
   function search(){
     var term=q.value.trim();
     cl.hidden=!term;
-    var t=norm(term);
-    if(t.length<2){ res.innerHTML=''; st.textContent='اكتب حرفين على الأقل.'; return; }
+    var t=norm(term), ts=squash(term);
+    if(t.length<2){ res.innerHTML=''; st.textContent='اكتب حرفين على الأقل — عربي أو إنجليزي.'; return; }
     var hits=[];
-    Object.keys(byActive).forEach(function(a){
-      var na=norm(a);
-      if(na.indexOf(t)>-1){
-        hits.push({active:a, rows:byActive[a], score:na===t?0:1});
-      }
+    Object.keys(groups).forEach(function(a){
+      var grp=groups[a], s=score(grp,t,ts);
+      if(s<99) hits.push({active:a, arLabel:grp.arLabel, rows:grp.rows, score:s});
     });
     hits.sort(function(x,y){return x.score-y.score || y.rows.length-x.rows.length});
     var total=hits.reduce(function(n,h){return n+h.rows.length},0);
     st.textContent = hits.length? (hits.length+' مادة فعالة · '+total+' اسم تجاري') : 'مفيش نتايج.';
     render(hits,term);
   }
-  fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
-    data=rows;
-    rows.forEach(function(r){ (byActive[r.active]=byActive[r.active]||[]).push(r) });
+  function boot(rows,ar){
+    arMap=ar||{};
+    rows.forEach(function(r){ (groups[r.active]=groups[r.active]||{rows:[]}).rows.push(r) });
+    Object.keys(groups).forEach(function(a){
+      var g=groups[a];
+      var ar=arOf(a);
+      g.ar=ar.all; g.arLabel=ar.label;
+      var hay=[norm(a), squash(a)];
+      g.ar.forEach(function(x){ hay.push(norm(x), squash(x)); });
+      g.rows.forEach(function(r){ hay.push(norm(r.trade), squash(r.trade)); });
+      g.hay=hay.filter(Boolean);
+    });
     var pre=new URLSearchParams(location.search).get('a');
     if(pre){ q.value=pre; search(); }
-  }).catch(function(){ st.textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.'; });
+  }
+  function fail(){ st.textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.'; }
+  Promise.all([
+    fetch('data/rates.json').then(function(r){return r.json()}),
+    fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}})
+  ]).then(function(a){ boot(a[0],a[1]) }).catch(fail);
   q.addEventListener('input',search);
   q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; search(); } });
   cl.addEventListener('click',function(){ q.value=''; search(); q.focus(); });

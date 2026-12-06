@@ -258,6 +258,7 @@
   .library-page{padding:56px 0 80px}
   .group-head{display:flex;align-items:center;gap:14px;margin:44px 0 20px}
   .group-head h3{font-size:21px;margin:0;color:var(--green-900);font-weight:900}
+  .group-head h3 .group-ar{font-weight:400;font-size:.8em;opacity:.72}
   .group-head::after{content:"";flex:1;height:1px;background:rgba(11,46,34,.12)}
   .group-count{font-size:12.5px;font-weight:700;color:var(--muted)}
   .chip-soon{background:#f6f2e6;border-style:dashed;color:#7b8a80}
