@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل المادة الفعالة — الأسماء التجارية في مصر | أجرو تيك</title>
+<meta name="description" content="اكتب اسم المادة الفعالة (إنجليزي أو عربي) وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، مع المحصول والآفة والمعدل وفترة الأمان.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/actives.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أجرو تيك للتنمية الزراعية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="دليل المادة الفعالة — الأسماء التجارية في مصر | أجرو تيك">
+<meta property="og:description" content="من المادة الفعالة للاسم التجاري: كل الأسماء المتداولة في جداول المبيدات المعتمدة.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/actives.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=7">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=7">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=7"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=7#contact">تواصل معنا</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker">دليل المادة الفعالة</p>
+    <h1>من المادة الفعالة للاسم التجاري</h1>
+    <p>اكتب اسم المادة الفعالة زي ما هو على العبوة أو في الجدول، وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، ومعاها المحصول والآفة والمعدل وفترة الأمان.</p>
+    <div class="crop-index">
+      <a href="library.html?v=7">المكتبة</a>
+      <a href="spray.html?v=7">حاسبة الرش</a>
+    </div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap">
+    <div class="lib-search" id="lib-search">
+      <div class="lib-search-inner">
+        <svg class="lib-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="a-q" type="search" inputmode="search" autocomplete="off" spellcheck="false"
+               placeholder="اسم المادة الفعالة — مثال: Abamectin أو أبامكتين" aria-label="بحث بالمادة الفعالة">
+        <button id="a-clear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+      </div>
+      <p class="lib-search-status" id="a-status">اكتب حرفين على الأقل.</p>
+    </div>
+    <div id="a-results"></div>
+    <p class="calc-disclaimer">كل البيانات منقولة من جداول توصيات لجنة المبيدات 2025 المنشورة في مكتبة الموقع. الأسماء التجارية كما وردت في الجداول — راجع ملصق العبوة قبل الاستخدام.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('a-q'), st=document.getElementById('a-status'),
+      cl=document.getElementById('a-clear'), res=document.getElementById('a-results');
+  var data=[], byActive={};
+  function norm(s){
+    return (s||'').toString()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
+      .replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627')
+      .replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647')
+      .replace(/\u0624/g,'\u0648').replace(/\u0626/g,'\u064A')
+      .replace(/\s+/g,' ').toLowerCase().trim();
+  }
+  function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function unitLabel(u){return u==='سم3'?'سم³':(u||'')}
+  function render(list,term){
+    if(!list.length){
+      res.innerHTML='<p class="calc-out">مفيش مادة فعالة مطابقة لـ«'+esc(term)+'». جرّب جزء من الاسم.</p>';
+      return;
+    }
+    var html='';
+    list.slice(0,25).forEach(function(grp){
+      var rows=grp.rows;
+      html+='<div class="group-head"><h3>'+esc(grp.active)+'</h3><span class="group-count">'+rows.length+' اسم تجاري</span></div>';
+      html+='<div class="act-list">';
+      rows.forEach(function(r){
+        html+='<div class="act-row">'
+          + '<div class="act-main"><b>'+esc(r.trade)+'</b><span class="act-meta">'+esc(r.crop)+' — '+esc(r.pest)+'</span></div>'
+          + '<div class="act-nums"><span>'+esc(r.rate.raw)+'</span><span>أمان '+r.phi+' يوم</span><span class="act-src">ص '+esc(r.book_page)+'</span></div>'
+          + '</div>';
+      });
+      html+='</div>';
+    });
+    if(list.length>25) html+='<p class="calc-note">فيه نتايج أكتر — حدّد البحث.</p>';
+    res.innerHTML=html;
+  }
+  function search(){
+    var term=q.value.trim();
+    cl.hidden=!term;
+    var t=norm(term);
+    if(t.length<2){ res.innerHTML=''; st.textContent='اكتب حرفين على الأقل.'; return; }
+    var hits=[];
+    Object.keys(byActive).forEach(function(a){
+      var na=norm(a);
+      if(na.indexOf(t)>-1){
+        hits.push({active:a, rows:byActive[a], score:na===t?0:1});
+      }
+    });
+    hits.sort(function(x,y){return x.score-y.score || y.rows.length-x.rows.length});
+    var total=hits.reduce(function(n,h){return n+h.rows.length},0);
+    st.textContent = hits.length? (hits.length+' مادة فعالة · '+total+' اسم تجاري') : 'مفيش نتايج.';
+    render(hits,term);
+  }
+  fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
+    data=rows;
+    rows.forEach(function(r){ (byActive[r.active]=byActive[r.active]||[]).push(r) });
+    var pre=new URLSearchParams(location.search).get('a');
+    if(pre){ q.value=pre; search(); }
+  }).catch(function(){ st.textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.'; });
+  q.addEventListener('input',search);
+  q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; search(); } });
+  cl.addEventListener('click',function(){ q.value=''; search(); q.focus(); });
+})();
+</script>
+</body>
+</html>
