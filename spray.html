@@ -205,7 +205,8 @@
     cascade('p', phiUpdate);
     $('c-tank').addEventListener('input', mixUpdate);
     $('c-feddan').addEventListener('input', mixUpdate);
-    $('p-date').value=new Date().toISOString().slice(0,10);
+    var td=new Date();
+    $('p-date').value=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
     $('p-date').addEventListener('change', phiUpdate);
     mixUpdate(); phiUpdate();
   }).catch(function(){
