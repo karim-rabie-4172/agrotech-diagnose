@@ -15,20 +15,20 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="stylesheet" href="styles.css?v=22">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=21">
+    <a class="brand" href="index.html?v=22">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=21"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=21#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=22"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=22#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -95,7 +95,7 @@
     });
     body.innerHTML=out;
     document.getElementById('c-tabs').innerHTML=
-      '<a href="#t-veg">خضر</a><a href="#t-field">حقلية</a><a href="#t-fruit">فاكهة</a><a href="library.html?v=21">كل الملفات</a>';
+      '<a href="#t-veg">خضر</a><a href="#t-field">حقلية</a><a href="#t-fruit">فاكهة</a><a href="library.html?v=22">كل الملفات</a>';
   }
   function renderCrop(c,all){
     document.title=c.name+' | أجرو تيك';
@@ -115,6 +115,13 @@
     html+=group('الأمراض والآفات',disease,'ملف PDF');
     html+=group('جدول المبيدات المعتمدة',pest,'من توصيات لجنة المبيدات 2025');
     html+=group('ملفات أخرى للمحصول',rest,'');
+    if(c.images&&c.images.length){
+      html+='<div class="group-head" id="photos"><h3>صور الآفات</h3><span class="group-count">'+c.images.length+' صورة</span></div>'
+        +'<div class="dis-imgs">'+c.images.map(function(im){
+            return '<figure class="dis-fig"><img src="'+im.src+'" alt="'+esc(im.caption||'')+'" loading="lazy">'
+              +'<figcaption>'+esc(im.caption||'')+'</figcaption></figure>';
+          }).join('')+'</div>';
+    }
     html+='<div class="group-head" id="weeds"><h3>الحشائش</h3><span class="group-count">قيد التجهيز</span></div>'
       +'<div class="calc-card"><p style="margin:0">دليل حشائش المحصول ده (الأسماء والأعراض والمكافحة) قيد التجهيز، وهيتضاف هنا أول ما البيانات المعتمدة توصل.</p></div>';
     var tools='<div class="group-head"><h3>أدوات المحصول</h3><span class="group-count">حسابات</span></div>'
