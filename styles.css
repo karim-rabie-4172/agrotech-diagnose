@@ -523,3 +523,4 @@
 .prod-img{display:block;width:100%;height:170px;object-fit:cover;border-radius:12px;margin:0 0 10px}
 .prod-nut{text-decoration:none;color:inherit}
 .prod-nut .prod-active{display:block;line-height:1.8}
+.nut-pending{margin:10px 0;padding:10px 12px;border:1px dashed #cfdccf;border-radius:10px;background:#f8fbf8;color:#5c6b5c;font-size:13px}
