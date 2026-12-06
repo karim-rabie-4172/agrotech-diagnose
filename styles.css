@@ -497,3 +497,6 @@
   .home-search-section .home-search{margin-top:0;max-width:100%}
   .prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:10px}
   @media (max-width:620px){ .prod-grid{grid-template-columns:1fr} }
+
+  .prod-active{margin-top:6px;font-size:13px;font-weight:800;color:var(--green-700)}
+  body.read-mode .prod-active{font-size:15.5px}

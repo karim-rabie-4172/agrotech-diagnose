@@ -85,22 +85,17 @@
   function renderRows(list, opts){
     opts=opts||{};
     if(!list.length) return '';
-    var html='', cur=null, open=false;
+    var html='<div class="prod-grid">';
     list.forEach(function(r){
-      if(r.active!==cur){
-        if(open){ html+='</div>'; open=false; }
-        cur=r.active;
-        html+='<div class="prod-head"><b>'+esc(r.active)+'</b>'+(r.__ar?'<span> — '+esc(r.__ar)+'</span>':'')+'</div><div class="prod-grid">';
-        open=true;
-      }
       html+='<div class="prod">'
         + '<div class="prod-top"><b>'+esc(r.trade)+'</b>'
         +   '<span class="prod-use">'+esc(r.crop)+' — '+esc(r.pest)+'</span></div>'
+        + '<div class="prod-active">'+esc(r.active)+(r.__ar?' — '+esc(r.__ar):'')+'</div>'
         + '<div class="prod-nums"><span>'+esc(r.rate.raw)+'</span><span>أمان '+r.phi+' يوم</span><span>ص '+esc(r.book_page)+'</span></div>'
         + '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">التفصيل في الملف: '+esc(r.file)+' — صفحة '+esc(r.pdf_page)+'</a>'
         + '</div>';
     });
-    if(open) html+='</div>';
+    html+='</div>';
     return html;
   }
 
