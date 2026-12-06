@@ -15,20 +15,46 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=41">
+<link rel="stylesheet" href="styles.css?v=42">
+<script>
+(function(){
+  function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function boot(){
+    var AS=window.AgroSearch; if(!AS) return setTimeout(boot,150);
+    AS.load().then(function(){
+      var box=document.getElementById('d-all'); if(!box) return;
+      var list=AS.diseaseIndex().slice().sort(function(a,b){ return b.n-a.n });
+      var q=new URLSearchParams(location.search).get('q');
+      if(q) return; // لو فيه بحث، النتائج تظهر في مكانها
+      var html='<div class="rate-head"><h3>كل الأمراض والآفات</h3><span>'+list.length+'</span></div><div class="prod-grid">';
+      list.forEach(function(d){
+        var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
+        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'+img
+          +'<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
+          +'<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
+          +(d.img?'':'<div class="prod-nums"><span class="prod-pending">الصورة قيد الإضافة</span></div>')
+          +'</a>';
+      });
+      html+='</div>';
+      box.innerHTML=html;
+    });
+  }
+  boot();
+})();
+</script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=41">
+    <a class="brand" href="index.html?v=42">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=41"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=41#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=42"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=42#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -40,9 +66,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=41">المحاصيل</a>
-      <a href="actives.html?v=41">المادة الفعالة</a>
-      <a href="spray.html?v=41">حاسبة الرش</a>
+      <a href="crop.html?v=42">المحاصيل</a>
+      <a href="actives.html?v=42">المادة الفعالة</a>
+      <a href="spray.html?v=42">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -58,6 +84,7 @@
       </div>
       <p class="lib-search-status" id="d-status">اكتب حرفين على الأقل.</p>
     </div>
+    <div id="d-all"></div>
     <div id="d-results"></div>
     <p class="calc-disclaimer">المعدلات وفترات الأمان منقولة من جداول توصيات لجنة المبيدات 2025 المنشورة في المكتبة. راجع ملصق العبوة قبل الاستخدام.</p>
   </div>
@@ -68,7 +95,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v41</span>
+  <span class="site-ver" id="site-ver">v42</span>
 </footer>
 
 <script>

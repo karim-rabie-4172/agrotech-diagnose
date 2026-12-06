@@ -31,9 +31,10 @@
     cache.loading = Promise.all([
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=2').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
-      cache.rates=a[0]||[]; cache.ar=a[1]||{}; cache.nuts=a[2]||[]; cache.ready=true;
+      cache.rates=a[0]||[]; cache.ar=a[1]||{}; cache.nuts=a[2]||[]; cache.dimgs=a[3]||[]; cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
           .concat((n.symptoms||[]).map(norm)).concat((n.crops||[]).map(norm));
@@ -147,6 +148,69 @@
     return html;
   }
 
+  /* فهرس الأمراض والآفات: من جداول المبيدات + صور الأمراض */
+  function diseaseIndex(){
+    if(cache.__didx) return cache.__didx;
+    var m={};
+    (cache.rates||[]).forEach(function(r){
+      if(!r.pest) return;
+      var k=norm(r.pest);
+      if(!m[k]) m[k]={name:r.pest,crops:{},n:0,file:r.file,page:r.pdf_page,img:null};
+      m[k].n++;
+      m[k].crops[r.crop]=1;
+    });
+    var byName={};
+    (cache.dimgs||[]).forEach(function(d){
+      if(!d.disease) return;
+      var k=norm(d.disease);
+      if(!byName[k] || (d.rank||0)>(byName[k].rank||0)) byName[k]=d;
+      (d.aliases||[]).forEach(function(a){ var ak=norm(a); if(!byName[ak]) byName[ak]=d; });
+    });
+    Object.keys(m).forEach(function(k){
+      var hit=byName[k];
+      if(hit){ m[k].img=hit.img; m[k].imgFile=hit.file; m[k].imgPage=hit.page; }
+      m[k].cropList=Object.keys(m[k].crops);
+      m[k].__k=k;
+    });
+    cache.__didx=Object.keys(m).map(function(k){return m[k]});
+    return cache.__didx;
+  }
+
+  function diseases(term, limit){
+    if(!cache.ready) return [];
+    var t=norm(term), ts=squash(term);
+    if(t.length<2) return [];
+    var toks=t.split(/\s+/).map(stripAl).filter(function(w){return w.length>=2 && !NUT_STOP[w]});
+    var out=[];
+    diseaseIndex().forEach(function(d){
+      var name=norm(d.name), sn=squash(d.name), best=99;
+      if(name===t||sn===ts) best=0;
+      else if(name.indexOf(t)===0||sn.indexOf(ts)===0) best=1;
+      else if(name.indexOf(t)>-1||sn.indexOf(ts)>-1) best=2;
+      else if(toks.some(function(w){return name.indexOf(w)>-1})) best=3;
+      if(best<99) out.push({d:d,s:best});
+    });
+    out.sort(function(a,b){ return a.s-b.s || b.d.n-a.d.n });
+    return out.slice(0, limit||6).map(function(x){ return x.d });
+  }
+
+  function renderDiseases(list){
+    if(!list||!list.length) return '';
+    var html='<div class="prod-grid">';
+    list.forEach(function(d){
+      var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
+      html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'
+        + img
+        + '<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
+        + '<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
+        + (d.img?'':'<div class="prod-nums"><span class="prod-pending">الصورة قيد الإضافة</span></div>')
+        + '<span class="prod-src">الأعراض والمبيدات ←</span>'
+        + '</a>';
+    });
+    html+='</div>';
+    return html;
+  }
+
   function pestsList(){
     var m={}, out=[];
     (cache.rates||[]).forEach(function(r){ if(r.pest) m[r.pest]=(m[r.pest]||0)+1; });
@@ -154,5 +218,5 @@
     return out;
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, pests:pestsList, pdfHref:pdfHref, esc:esc };
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, diseaseIndex:diseaseIndex, pests:pestsList, pdfHref:pdfHref, esc:esc };
 })();
