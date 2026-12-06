@@ -33,7 +33,7 @@
     'pest-eggplant-final.pdf':'pest-eggplant-2.pdf',
     'pest-cucumber-final.pdf':'pest-cucumber-8.pdf',
     'pest-zucchini-final.pdf':'pest-zucchini-2.pdf',
-    'pest-okra-final.pdf':'pest-okra-2.pdf',
+    'pest-okra-final.pdf':'pest-okra-6.pdf',
     'pest-strawberry-final.pdf':'pest-strawberry-12.pdf',
     'pest-grape-final.pdf':'pest-grape-33.pdf',
     'pest-citrus-final.pdf':'pest-citrus-22.pdf',

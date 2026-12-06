@@ -3201,72 +3201,6 @@
   "pdf_page": 2
  },
  {
-  "crop": "البامية",
-  "pest": "دودة ورق القطن",
-  "active": "Spinosad",
-  "trade": "جرين تك SC%48",
-  "rate": "50 سم3/فدان (قص حديث)",
-  "phi": 14,
-  "book_page": 174,
-  "file": "pest-okra-final.pdf",
-  "pdf_page": 1
- },
- {
-  "crop": "البامية",
-  "pest": "الذبابة البيضاء",
-  "active": "Acetamiprid",
-  "trade": "مافا بلان SP%20",
-  "rate": "25 جم/100 لتر ماء",
-  "phi": 7,
-  "book_page": 175,
-  "file": "pest-okra-final.pdf",
-  "pdf_page": null
- },
- {
-  "crop": "البامية",
-  "pest": "الذبابة البيضاء",
-  "active": "Acetamiprid",
-  "trade": "هاي ليل SP%20",
-  "rate": "25 جم/100 لتر ماء",
-  "phi": 8,
-  "book_page": 175,
-  "file": "pest-okra-final.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "البامية",
-  "pest": "الذبابة البيضاء",
-  "active": "Acetamiprid 5% + Bifenthrin 2.5%",
-  "trade": "دوجما EC%7.5",
-  "rate": "50 سم3/100 لتر ماء",
-  "phi": 10,
-  "book_page": 175,
-  "file": "pest-okra-final.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "البامية",
-  "pest": "الذبابة البيضاء",
-  "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
-  "trade": "روبيك-اكسترا WP%50",
-  "rate": "25 جم/100 لتر ماء",
-  "phi": 10,
-  "book_page": 175,
-  "file": "pest-okra-final.pdf",
-  "pdf_page": 2
- },
- {
-  "crop": "البامية",
-  "pest": "الذبابة البيضاء",
-  "active": "Acetamiprid 6.4% + Emamectin benzoate 4.8%",
-  "trade": "دريم لاين EC%11.2",
-  "rate": "60 سم3/100 لتر ماء",
-  "phi": 10,
-  "book_page": 175,
-  "file": "pest-okra-final.pdf",
-  "pdf_page": 2
- },
- {
   "crop": "الفراولة",
   "pest": "دودة ورق القطن",
   "active": "Bacillus thuringiensis",
@@ -17598,5 +17532,137 @@
   "book_page": 172,
   "file": "pest-pea-final.pdf",
   "pdf_page": 5
+ },
+ {
+  "crop": "البامية",
+  "pest": "دودة اللوز الشوكية",
+  "active": "Emamectin benzoate",
+  "trade": "سيدار أوف WG %5.7",
+  "rate": "60 جم/فدان",
+  "phi": 10,
+  "book_page": 173,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البامية",
+  "pest": "دودة اللوز الشوكية",
+  "active": "Indoxacarb",
+  "trade": "لوانديل WG %30",
+  "rate": "60 سم3/100 لتر ماء",
+  "phi": 14,
+  "book_page": 173,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 1
+ },
+ {
+  "crop": "البامية",
+  "pest": "دودة ورق القطن",
+  "active": "Spinosad",
+  "trade": "جرين تك SC % 48",
+  "rate": "50 سم3/فدان (فقس حديث)",
+  "phi": 14,
+  "book_page": 174,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 2
+ },
+ {
+  "crop": "البامية",
+  "pest": "الذبابة البيضاء",
+  "active": "Acetamiprid",
+  "trade": "مافايلان SP % 20",
+  "rate": "25 جم/100 لتر ماء",
+  "phi": 7,
+  "book_page": 175,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": null
+ },
+ {
+  "crop": "البامية",
+  "pest": "الذبابة البيضاء",
+  "active": "Acetamiprid",
+  "trade": "هاي بيفل SP % 20",
+  "rate": "25 جم/100 لتر ماء",
+  "phi": 8,
+  "book_page": 175,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "البامية",
+  "pest": "الذبابة البيضاء",
+  "active": "Acetamiprid 5% + Bifenthrin 2.5%",
+  "trade": "دوجما EC %7.5",
+  "rate": "50 سم3/100 لتر ماء",
+  "phi": null,
+  "book_page": 175,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 3
+ },
+ {
+  "crop": "البامية",
+  "pest": "الذبابة البيضاء",
+  "active": "Acetamiprid 5% + Bifenthrin 2.5%",
+  "trade": "دوجما بلس EC %7.5",
+  "rate": "50 سم3/100 لتر ماء",
+  "phi": 10,
+  "book_page": 175,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البامية",
+  "pest": "الذبابة البيضاء",
+  "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
+  "trade": "روبيك - اكسترا WP %50",
+  "rate": "25 جم/100 لتر ماء",
+  "phi": 10,
+  "book_page": 175,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البامية",
+  "pest": "الذبابة البيضاء",
+  "active": "Acetamiprid 6.4% + Emamectin benzoate 4.8%",
+  "trade": "دريم لاين EC %11.2",
+  "rate": "60 سم3/100 لتر ماء",
+  "phi": 10,
+  "book_page": 175,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 4
+ },
+ {
+  "crop": "البامية",
+  "pest": "العنكبوت الأحمر",
+  "active": "Pyridaben",
+  "trade": "مايت أوف EC % 15",
+  "rate": "100 سم3/100 لتر ماء",
+  "phi": 14,
+  "book_page": 176,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "البامية",
+  "pest": "العنكبوت الأحمر",
+  "active": "Abamectin",
+  "trade": "براف SC % 10",
+  "rate": "15 سم3/100 لتر ماء",
+  "phi": 5,
+  "book_page": 176,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 5
+ },
+ {
+  "crop": "البامية",
+  "pest": "نيماتودا تعقد الجذور",
+  "active": "Ethoprophos",
+  "trade": "إينوميد EC % 20",
+  "rate": "2.5 لتر/100 لتر ماء",
+  "phi": 50,
+  "book_page": 177,
+  "file": "pest-okra-final.pdf",
+  "pdf_page": 6
  }
 ]
