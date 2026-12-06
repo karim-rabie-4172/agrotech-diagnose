@@ -58,7 +58,8 @@
     'pest-kousa-final.pdf':'pest-kousa-1.pdf',
     'pest-seedmelon-final.pdf':'pest-seedmelon-7.pdf',
     'pest-melon-final.pdf':'pest-melon-2.pdf',
-    'pest-cantaloupe-final.pdf':'pest-cantaloupe-9.pdf'
+    'pest-cantaloupe-final.pdf':'pest-cantaloupe-9.pdf',
+    'pest-shahd-final.pdf':'pest-shahd-4.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
