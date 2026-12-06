@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المحاصيل | أجرو تيك للتنمية الزراعية</title>
+<meta name="description" content="كل محصول في صفحة واحدة: دليل الزراعة، أمراضه، جدول مبيداته، وحاسبات الرش وفترة الأمان.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/crop.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=9">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=9">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=9"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=9#contact">تواصل معنا</a>
+      <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker" id="c-kicker">المحاصيل</p>
+    <h1 id="c-title">المحاصيل</h1>
+    <p id="c-sub">اختار المحصول اللي بتشتغل عليه، وهتلاقي دليل الزراعة وأمراضه وجدول مبيداته وحساباته في صفحة واحدة.</p>
+    <div class="crop-index" id="c-tabs"></div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap" id="c-body"></div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var TYPES={veg:'خضر',field:'محاصيل حقلية وبقوليات',fruit:'فاكهة'};
+  var body=document.getElementById('c-body');
+  function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function wa(title,pdf){
+    var msg=title+'\nhttps://karim-rabie-4172.github.io/agrotech-diagnose/'+pdf+'\n— مكتبة أجرو تيك للتنمية الزراعية';
+    return 'https://wa.me/?text='+encodeURIComponent(msg);
+  }
+  function cardHtml(c){
+    if(!c.pdf){
+      return '<div class="lib-card"><div class="lib-top"><span class="ico"></span><span class="count">'+esc(c.count)+'</span></div>'
+        +'<span class="tag">'+esc(c.tag)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.desc)+'</p>'
+        +'<span class="soon">ملف PDF قيد التجهيز</span></div>';
+    }
+    return '<div class="lib-card"><a class="card-open" href="'+esc(c.pdf)+'" target="_blank" rel="noopener">'
+      +'<div class="lib-top"><span class="count">'+esc(c.count)+'</span></div>'
+      +'<span class="tag">'+esc(c.tag)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.desc)+'</p></a>'
+      +'<div class="card-actions">'
+      +'<a class="view" href="'+esc(c.pdf)+'" target="_blank" rel="noopener"><span>عرض</span></a>'
+      +'<a class="dl" href="'+esc(c.pdf)+'" download="'+esc(c.download)+'"><span>تحميل PDF</span></a>'
+      +'<a class="wa" href="'+wa(c.title,c.pdf)+'" target="_blank" rel="noopener" aria-label="مشاركة على واتساب"><span>مشاركة</span></a>'
+      +'</div></div>';
+  }
+  function group(title,items,note){
+    if(!items.length) return '';
+    return '<div class="group-head"><h3>'+esc(title)+'</h3><span class="group-count">'+esc(note||'')+'</span></div>'
+      +'<div class="lib-grid">'+items.map(cardHtml).join('')+'</div>';
+  }
+  function renderList(crops){
+    var out='';
+    ['veg','field','fruit'].forEach(function(t){
+      var list=crops.filter(function(c){return c.section===t});
+      if(!list.length) return;
+      out+='<div class="group-head" id="t-'+t+'"><h3>'+TYPES[t]+'</h3><span class="group-count">'+list.length+' محصول</span></div>'
+        +'<div class="crop-grid">'+list.map(function(c){
+          return '<a class="crop-chip" href="crop.html?c='+encodeURIComponent(c.key)+'">'+esc(c.name)+'</a>';
+        }).join('')+'</div>';
+    });
+    body.innerHTML=out;
+    document.getElementById('c-tabs').innerHTML=
+      '<a href="#t-veg">خضر</a><a href="#t-field">حقلية</a><a href="#t-fruit">فاكهة</a><a href="library.html?v=9">كل الملفات</a>';
+  }
+  function renderCrop(c,all){
+    document.title=c.name+' | أجرو تيك';
+    document.getElementById('c-kicker').textContent=TYPES[c.section]||'محصول';
+    document.getElementById('c-title').textContent=c.name;
+    document.getElementById('c-sub').textContent=c.intro||'كل اللي يخص المحصول ده في مكان واحد.';
+    document.getElementById('c-tabs').innerHTML='<a href="crop.html">كل المحاصيل</a>'
+      +'<a href="spray.html?crop='+encodeURIComponent(c.name)+'">حاسبة الرش</a>'
+      +'<a href="actives.html">المادة الفعالة</a>';
+    var cd=c.cardData||[];
+    var guide=cd.filter(function(x){return x.id===c.guide});
+    var disease=cd.filter(function(x){return x.id===c.disease});
+    var pest=cd.filter(function(x){return x.id===c.pest});
+    var rest=cd.filter(function(x){return [c.guide,c.disease,c.pest].indexOf(x.id)<0});
+    var html='';
+    html+=group('دليل الزراعة',guide,'ملف PDF');
+    html+=group('الأمراض والآفات',disease,'ملف PDF');
+    html+=group('جدول المبيدات المعتمدة',pest,'من توصيات لجنة المبيدات 2025');
+    html+=group('ملفات أخرى للمحصول',rest,'');
+    var tools='<div class="group-head"><h3>أدوات المحصول</h3><span class="group-count">حسابات</span></div>'
+      +'<div class="calc-card"><p style="margin:0 0 12px">احسب كمية المبيد للتنك وآخر يوم حصاد للمحصول ده.</p>'
+      +'<div class="card-actions"><a class="view" href="spray.html?crop='+encodeURIComponent(c.name)+'"><span>حاسبة الرش وفترة الأمان</span></a>'
+      +'<a class="view" href="actives.html"><span>دليل المادة الفعالة</span></a></div></div>';
+    body.innerHTML=html+tools;
+  }
+  fetch('data/crops.json').then(function(r){return r.json()}).then(function(crops){
+    var key=new URLSearchParams(location.search).get('c');
+    if(!key){ renderList(crops); return; }
+    var c=crops.filter(function(x){return x.key===key})[0];
+    if(!c){ renderList(crops); return; }
+    renderCrop(c,crops);
+  }).catch(function(){ body.innerHTML='<p class="calc-out">مش قادر أحمّل بيانات المحاصيل. جرّب تحديث الصفحة.</p>'; });
+})();
+</script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
+</body>
+</html>
