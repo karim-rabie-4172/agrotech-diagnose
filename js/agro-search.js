@@ -57,7 +57,8 @@
     'pest-pumpkin-final.pdf':'pest-pumpkin-2.pdf',
     'pest-kousa-final.pdf':'pest-kousa-1.pdf',
     'pest-seedmelon-final.pdf':'pest-seedmelon-7.pdf',
-    'pest-melon-final.pdf':'pest-melon-2.pdf'
+    'pest-melon-final.pdf':'pest-melon-2.pdf',
+    'pest-cantaloupe-final.pdf':'pest-cantaloupe-9.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
