@@ -34,7 +34,7 @@
     'pest-cucumber-final.pdf':'pest-cucumber-8.pdf',
     'pest-zucchini-final.pdf':'pest-zucchini-2.pdf',
     'pest-okra-final.pdf':'pest-okra-2.pdf',
-    'pest-strawberry-final.pdf':'pest-strawberry-11.pdf',
+    'pest-strawberry-final.pdf':'pest-strawberry-12.pdf',
     'pest-grape-final.pdf':'pest-grape-33.pdf',
     'pest-citrus-final.pdf':'pest-citrus-22.pdf',
     'pest-mango-full.pdf':'pest-mango-11.pdf',
@@ -43,7 +43,8 @@
     'pest-faba-final.pdf':'pest-faba-3.pdf',
     'pest-onion-final.pdf':'pest-onion-9.pdf',
     'pest-garlic-final.pdf':'pest-garlic-4.pdf',
-    'pest-beet-final.pdf':'pest-beet-15.pdf'
+    'pest-beet-final.pdf':'pest-beet-15.pdf',
+    'pest-cotton-final.pdf':'pest-cotton-12.pdf'
   };
   function fileOf(f){ return f ? (FILE_MAP[f]||f) : ''; }
   function hasFile(f){ var x=fileOf(f); return !!x && x!=='pest-clover-final.pdf'; }
