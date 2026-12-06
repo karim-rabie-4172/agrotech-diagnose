@@ -500,3 +500,6 @@
 
   .prod-active{margin-top:6px;font-size:13px;font-weight:800;color:var(--green-700)}
   body.read-mode .prod-active{font-size:15.5px}
+
+.lib-hint{margin:8px 0 0;font-size:13px;line-height:1.6;color:#4a5a4a}
+.lib-hint a{color:#2f6b3a;text-decoration:underline;text-underline-offset:3px;font-weight:600}
