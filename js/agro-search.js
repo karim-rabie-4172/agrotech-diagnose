@@ -89,7 +89,7 @@
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=2').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/disease-images.json?v=3').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
