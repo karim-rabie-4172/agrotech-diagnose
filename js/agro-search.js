@@ -38,6 +38,8 @@
     'pest-broccoli-final.pdf':'pest-broccoli-2.pdf',
     'pest-cauliflower-final.pdf':'pest-cauliflower-3.pdf',
     'pest-artichoke-final.pdf':'pest-artichoke-1.pdf',
+    'pest-lettuce-final.pdf':'pest-lettuce-1.pdf',
+    'pest-spinach-final.pdf':'pest-spinach-1.pdf',
     'pest-strawberry-final.pdf':'pest-strawberry-12.pdf',
     'pest-grape-final.pdf':'pest-grape-33.pdf',
     'pest-citrus-final.pdf':'pest-citrus-22.pdf',
