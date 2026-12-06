@@ -492,3 +492,8 @@
   .prod-src:hover{border-bottom-style:solid}
   body.read-mode .prod-top b{font-size:18px}
   body.read-mode .prod-use,body.read-mode .prod-nums,body.read-mode .prod-src{font-size:15.5px}
+
+  .home-search-section{padding:26px 0 10px;background:var(--cream);border-bottom:1px solid rgba(11,46,34,.07)}
+  .home-search-section .home-search{margin-top:0;max-width:100%}
+  .prod-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:10px}
+  @media (max-width:620px){ .prod-grid{grid-template-columns:1fr} }

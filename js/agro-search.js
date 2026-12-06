@@ -78,11 +78,13 @@
   function renderRows(list, opts){
     opts=opts||{};
     if(!list.length) return '';
-    var html='', cur=null;
+    var html='', cur=null, open=false;
     list.forEach(function(r){
       if(r.active!==cur){
+        if(open){ html+='</div>'; open=false; }
         cur=r.active;
-        html+='<div class="prod-head"><b>'+esc(r.active)+'</b>'+(r.__ar?'<span> — '+esc(r.__ar)+'</span>':'')+'</div>';
+        html+='<div class="prod-head"><b>'+esc(r.active)+'</b>'+(r.__ar?'<span> — '+esc(r.__ar)+'</span>':'')+'</div><div class="prod-grid">';
+        open=true;
       }
       html+='<div class="prod">'
         + '<div class="prod-top"><b>'+esc(r.trade)+'</b>'
@@ -91,6 +93,7 @@
         + '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">التفصيل في الملف: '+esc(r.file)+' — صفحة '+esc(r.pdf_page)+'</a>'
         + '</div>';
     });
+    if(open) html+='</div>';
     return html;
   }
 

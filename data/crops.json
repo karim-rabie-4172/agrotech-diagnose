@@ -696,7 +696,8 @@
   "name": "الموالح",
   "section": "fruit",
   "cards": [
-   "c-citrus-guide-8"
+   "c-citrus-guide-8",
+   "c-pest-citrus-24"
   ],
   "guide": "c-citrus-guide-8",
   "cardData": [
@@ -708,16 +709,27 @@
     "tag": "دليل زراعة",
     "count": "8 صفحات",
     "download": "اجرو-تيك-دليل-زراعة-الموالح.pdf"
+   },
+   {
+    "id": "c-pest-citrus-24",
+    "title": "الموالح — جدول المبيدات المعتمدة",
+    "desc": "جداول المبيدات المعتمدة لـالموالح لكل آفة ومرض: الأسماء التجارية والمادة الفعالة والمعدل كما في الكتاب وفترة الأمان، مع صفحة المصدر.",
+    "pdf": "pdf/pest-citrus-24.pdf",
+    "tag": "جدول مبيدات",
+    "count": "24 صفحة",
+    "download": "اجرو-تيك-جدول-مبيدات-الموالح.pdf"
    }
   ],
-  "guidePdf": "pdf/citrus-guide-8.pdf"
+  "guidePdf": "pdf/citrus-guide-8.pdf",
+  "pest": "c-pest-citrus-24"
  },
  {
   "key": "grape",
   "name": "العنب",
   "section": "fruit",
   "cards": [
-   "c-grape-guide-6"
+   "c-grape-guide-6",
+   "c-pest-grape-35"
   ],
   "guide": "c-grape-guide-6",
   "cardData": [
@@ -729,16 +741,27 @@
     "tag": "دليل زراعة",
     "count": "6 صفحات",
     "download": "اجرو-تيك-دليل-زراعة-العنب.pdf"
+   },
+   {
+    "id": "c-pest-grape-35",
+    "title": "العنب — جدول المبيدات المعتمدة",
+    "desc": "جداول المبيدات المعتمدة لـالعنب لكل آفة ومرض: الأسماء التجارية والمادة الفعالة والمعدل كما في الكتاب وفترة الأمان، مع صفحة المصدر.",
+    "pdf": "pdf/pest-grape-35.pdf",
+    "tag": "جدول مبيدات",
+    "count": "35 صفحة",
+    "download": "اجرو-تيك-جدول-مبيدات-العنب.pdf"
    }
   ],
-  "guidePdf": "pdf/grape-guide-6.pdf"
+  "guidePdf": "pdf/grape-guide-6.pdf",
+  "pest": "c-pest-grape-35"
  },
  {
   "key": "mango",
   "name": "المانجو",
   "section": "fruit",
   "cards": [
-   "c-mango-guide-6"
+   "c-mango-guide-6",
+   "c-pest-mango-12"
   ],
   "guide": "c-mango-guide-6",
   "cardData": [
@@ -750,9 +773,19 @@
     "tag": "دليل زراعة",
     "count": "6 صفحات",
     "download": "اجرو-تيك-دليل-زراعة-المانجو.pdf"
+   },
+   {
+    "id": "c-pest-mango-12",
+    "title": "المانجو — جدول المبيدات المعتمدة",
+    "desc": "جداول المبيدات المعتمدة لـالمانجو لكل آفة ومرض: الأسماء التجارية والمادة الفعالة والمعدل كما في الكتاب وفترة الأمان، مع صفحة المصدر.",
+    "pdf": "pdf/pest-mango-12.pdf",
+    "tag": "جدول مبيدات",
+    "count": "12 صفحة",
+    "download": "اجرو-تيك-جدول-مبيدات-المانجو.pdf"
    }
   ],
-  "guidePdf": "pdf/mango-guide-6.pdf"
+  "guidePdf": "pdf/mango-guide-6.pdf",
+  "pest": "c-pest-mango-12"
  },
  {
   "key": "papaya",
@@ -1012,7 +1045,7 @@
   "section": "fruit",
   "cards": [
    "c-strawberry-guide-6",
-   "c-pest-strawberry-11"
+   "c-pest-strawberry-12"
   ],
   "guide": "c-strawberry-guide-6",
   "cardData": [
@@ -1026,24 +1059,25 @@
     "download": "اجرو-تيك-دليل-زراعة-الفراولة.pdf"
    },
    {
-    "id": "c-pest-strawberry-11",
+    "id": "c-pest-strawberry-12",
     "title": "الفراولة — جدول المبيدات المعتمدة",
     "desc": "جداول المبيدات المعتمدة للفراولة لكل آفة ومرض: الأسماء التجارية والمادة الفعالة والمعدل كما في الكتاب وفترة الأمان، مع صفحة المصدر.",
-    "pdf": "pdf/pest-strawberry-11.pdf",
+    "pdf": "pdf/pest-strawberry-12.pdf",
     "tag": "جدول مبيدات",
-    "count": "11 صفحة",
+    "count": "12 صفحة",
     "download": "اجرو-تيك-جدول-مبيدات-الفراولة.pdf"
    }
   ],
   "guidePdf": "pdf/strawberry-guide-6.pdf",
-  "pest": "c-pest-strawberry-11"
+  "pest": "c-pest-strawberry-12"
  },
  {
   "key": "melon-watermelon",
   "name": "البطيخ والشمام",
   "section": "fruit",
   "cards": [
-   "c-melon-watermelon-guide-6"
+   "c-melon-watermelon-guide-6",
+   "c-pest-watermelon-8"
   ],
   "guide": "c-melon-watermelon-guide-6",
   "cardData": [
@@ -1055,9 +1089,19 @@
     "tag": "دليل زراعة",
     "count": "6 صفحات",
     "download": "اجرو-تيك-دليل-زراعة-البطيخ-والشمام.pdf"
+   },
+   {
+    "id": "c-pest-watermelon-8",
+    "title": "البطيخ — جدول المبيدات المعتمدة",
+    "desc": "جداول المبيدات المعتمدة لـالبطيخ لكل آفة ومرض: الأسماء التجارية والمادة الفعالة والمعدل كما في الكتاب وفترة الأمان، مع صفحة المصدر.",
+    "pdf": "pdf/pest-watermelon-8.pdf",
+    "tag": "جدول مبيدات",
+    "count": "8 صفحة",
+    "download": "اجرو-تيك-جدول-مبيدات-البطيخ.pdf"
    }
   ],
-  "guidePdf": "pdf/melon-watermelon-guide-6.pdf"
+  "guidePdf": "pdf/melon-watermelon-guide-6.pdf",
+  "pest": "c-pest-watermelon-8"
  },
  {
   "key": "pomegranate",
