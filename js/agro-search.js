@@ -428,7 +428,7 @@
     var href = it.kind==='nutrient' ? 'nutrients.html?n='+encodeURIComponent(it.key||'') : 'diseases.html?d='+encodeURIComponent(it.name);
     var img = it.img
       ? '<img src="'+esc(it.img)+'" alt="'+esc(it.name)+'" loading="lazy" style="width:100%;height:110px;object-fit:cover;border-radius:10px;display:block">'
-      : '<div style="width:100%;height:110px;border-radius:10px;background:#eef3ee;display:flex;align-items:center;justify-content:center;color:#6b7a6b;font-size:12px">الصورة قيد الإضافة</div>';
+      : '';
     var trades = it.trades.length ? it.trades.join(' · ') : '—';
     return '<a class="grp-card" href="'+href+'" style="display:block;text-decoration:none;color:inherit;border:1px solid #e2e8e2;border-radius:14px;padding:8px;background:#fff">'
       + img
