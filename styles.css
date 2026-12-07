@@ -555,3 +555,36 @@
 .home-search-section{padding-bottom:4px}
 
 .home-search-section.search-sticky{padding:14px 0 8px;border-bottom:1px solid rgba(11,46,34,.08)}
+
+/* ==== طبقة التعريفات: علامة المصطلح + البوب-أب + الشيت ==== */
+.gl-term{white-space:normal}
+.gl-q{display:inline-flex;align-items:center;justify-content:center;min-width:15px;height:15px;border-radius:50%;border:1px solid #9fb8a6;background:#eef5ef;color:#12513a;font:700 10px/1 inherit;padding:0 3px;margin-inline-start:3px;vertical-align:super;cursor:pointer;font-family:inherit}
+.gl-q:active{transform:scale(.92)}
+#gl-pop{position:fixed;z-index:9999;max-width:min(310px,calc(100vw - 20px));background:#fff;color:#173c2a;border:1px solid #cfe0d0;border-radius:14px;box-shadow:0 14px 40px rgba(10,40,25,.22);padding:14px 16px 12px;font-size:13px;line-height:1.9;display:none}
+#gl-pop h4{margin:0 0 4px;font-size:15px;color:#0b2e22;padding-inline-end:22px}
+#gl-pop .gl-abbr{font-weight:400;color:#7d8f83;font-size:11.5px}
+#gl-pop .gl-en{display:block;font-size:11.5px;color:#7d8f83;margin-bottom:6px;direction:ltr;text-align:right}
+#gl-pop .gl-x{position:absolute;inset-inline-end:6px;top:4px;border:0;background:transparent;font-size:18px;line-height:1;color:#8a978c;cursor:pointer;padding:4px 6px}
+#gl-pop .gl-more{display:inline-block;margin-top:8px;color:#0f5132;font-weight:700;font-size:12.5px}
+#gl-sheet-bd{position:fixed;inset:0;background:rgba(8,28,18,.5);z-index:9998;opacity:0;pointer-events:none;transition:opacity .2s}
+#gl-sheet-bd.on{opacity:1;pointer-events:auto}
+#gl-sheet{position:fixed;inset-inline:0;bottom:0;z-index:9999;background:#fff;border-radius:20px 20px 0 0;padding:16px 18px calc(22px + env(safe-area-inset-bottom));transform:translateY(103%);transition:transform .26s cubic-bezier(.2,.8,.2,1);max-height:84vh;overflow:auto;box-shadow:0 -12px 44px rgba(8,28,18,.3)}
+#gl-sheet.on{transform:translateY(0)}
+#gl-sheet .gl-grab{width:44px;height:4px;border-radius:4px;background:#dbe6dd;margin:0 auto 12px}
+#gl-sheet h3{margin:0 0 10px;font-size:17.5px;color:#0b2e22}
+#gl-sheet p{margin:0 0 10px;font-size:13.5px;line-height:1.95;color:#3d5045}
+#gl-sheet .gl-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+#gl-sheet .gl-links a{display:inline-block;padding:10px 15px;border-radius:999px;background:#0f5132;color:#fff;font-size:13px;text-decoration:none;font-weight:700}
+#gl-sheet .gl-links a.alt{background:#eef5ef;color:#0f5132;border:1px solid #cfe0d0}
+.def-open{cursor:pointer;position:relative}
+.def-open:active{transform:scale(.985)}
+.def-arrow{display:inline-block;margin-top:8px;font-size:11.5px;color:#8a978c}
+.prod{position:relative}
+.prod-def{position:absolute;inset-inline-start:10px;top:10px;width:19px;height:19px;border-radius:50%;border:1px solid #9fb8a6;background:#eef5ef;color:#12513a;font:700 11px/1 inherit;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;z-index:2}
+.gl-list-item{background:#fff;border:1px solid #e3ece5;border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.gl-list-item h3{margin:0 0 2px;font-size:15.5px;color:#0b2e22}
+.gl-list-item .gl-abbr{font-weight:400;color:#7d8f83;font-size:11.5px}
+.gl-list-item .gl-en{display:block;font-size:11.5px;color:#7d8f83;direction:ltr;text-align:right;margin-bottom:6px}
+.gl-list-item p{margin:0;font-size:13px;line-height:1.9;color:#3d5045}
+.gl-list-item a{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:700;color:#0f5132}
+.gl-letter{margin:20px 0 8px;font-size:13px;font-weight:900;color:#0f5132;border-bottom:1px solid #e3ece5;padding-bottom:4px}
