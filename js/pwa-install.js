@@ -108,8 +108,10 @@
   }
   window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; if(!dismissed()&&!standalone()) show('android'); });
   window.addEventListener('appinstalled',function(){ if(card) card.classList.remove('on'); deferred=null; });
+  window.pwaInstallOpen=openFromMenu;
   window.addEventListener('load',function(){
     footLink();
+    var ob=document.getElementById('pwa-open'); if(ob) ob.addEventListener('click',function(e){ e.preventDefault(); openFromMenu(); });
     if(preview){
       if(qs.indexOf('pwa-preview=ios')>-1) show('ios');
       else if(qs.indexOf('pwa-preview=inapp')>-1) show('inapp');
