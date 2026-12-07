@@ -900,9 +900,3 @@ footer{padding-bottom:70px}
 .daily-note{margin:8px 0 0;font-size:12px;line-height:1.85;color:#5b6b62}
 .daily-en{direction:ltr;unicode-bidi:embed}
 .daily-link{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:#155f45;text-decoration:none}
-
-/* — مكان الشعار (v239): العلامة في الهيدر والفوتر بدون أي تغيير في الاسم — */
-.brand-mark{background:none;box-shadow:none;border-radius:0;width:44px;height:44px}
-.brand-mark img{width:44px;height:auto;display:block}
-.foot-logo{width:34px;height:auto;display:block;flex:0 0 auto}
-@media (max-width:600px){.brand-mark{width:38px;height:38px}.brand-mark img{width:38px}.foot-logo{width:28px}}

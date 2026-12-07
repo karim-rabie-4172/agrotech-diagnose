@@ -12,22 +12,10 @@
   "background_color": "#f7f4ec",
   "icons": [
     {
-      "src": "/agrotech-diagnose/icons/agrotech-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/agrotech-diagnose/icons/agrotech-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
       "src": "/agrotech-diagnose/icons/agrotech-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
