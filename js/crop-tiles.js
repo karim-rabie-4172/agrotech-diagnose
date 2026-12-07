@@ -3,7 +3,8 @@
   if(document.getElementById('ct-sec')) return;
   var hero=document.querySelector('.page-hero');
   if(!hero) return;
-  if(document.querySelector('.crop-grid')) return;
+  var isCrops=/crops\.html$/.test(location.pathname);
+  if(document.querySelector('.crop-grid') && !isCrops) return;
   if(/crop\.html$/.test(location.pathname)) return;
   var css=''
    +'#ct-sec{padding:22px 0 6px;background:#f7f5ee;border-bottom:1px solid rgba(11,46,34,.07)}'
@@ -37,6 +38,10 @@
       +'<p class="ct-sub">افتح القسم اللي محتاجه — تلاقي أمراض وآفات المحصول وبرنامج المكافحة والمستحضرات المسجّلة عليه بالمعدلات.</p>'
       +'<div id="ct-secs"></div>'
       +'<a class="ct-more" href="library.html">المكتبة كاملة — كل الملفات والجداول ←</a></div>';
+    if(isCrops){
+      [].forEach.call(document.querySelectorAll('.library-page .crop-grid'), function(e){ e.parentNode.removeChild(e); });
+      [].forEach.call(document.querySelectorAll('.library-page h2'), function(e){ e.parentNode.removeChild(e); });
+    }
     hero.insertAdjacentElement('afterend', sec);
     var host=sec.querySelector('#ct-secs');
     function nOf(c){ return (counts[c.key]||{}).n||0; }
