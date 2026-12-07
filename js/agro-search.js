@@ -699,6 +699,19 @@
     return out.slice(0, limit||6).map(function(x){ return x.e; });
   }
 
+  function groupById(id){ var g=null; GROUPS.forEach(function(x){ if(x.id===id) g=x; }); return g; }
+  function typeOf(name){
+    var n=norm(name), t=n.split(' ').filter(Boolean);
+    function has(pats){ return (pats||[]).some(function(p){ var q=norm(p); return q.length<=3 ? t.indexOf(q)>-1 : n.indexOf(q)>-1; }); }
+    if(has(['حشائش','السعد','الصامه'])) return 'weeds';
+    if(has(['اكاروس','حلم','عنكبوت'])) return 'mites';
+    if(has(['نيماتودا'])) return 'nema';
+    var ins=groupById('insects');
+    if(ins && has(ins.pats)) return 'insects';
+    return 'disease';
+  }
+  function nutrientList(){ return (cache.nuts||[]).slice(); }
+
   function searchBlock(term, opts){
     opts=opts||{};
     var t=norm(term), ts=squash(term);
@@ -788,5 +801,5 @@
     return {show:show};
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, typeOf:typeOf, nutrientList:nutrientList, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
 })();
