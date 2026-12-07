@@ -27,6 +27,13 @@
 
   /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
   var FILE_MAP={
+    'pest-apple-final.pdf':'pest-apple-11.pdf',
+    'pest-cycadpalm-final.pdf':'pest-cycadpalm-1.pdf',
+    'pest-datepalm-final.pdf':'pest-datepalm-2.pdf',
+    'pest-guava-final.pdf':'pest-guava-5.pdf',
+    'pest-olive-final.pdf':'pest-olive-3.pdf',
+    'pest-orange-final.pdf':'pest-orange-2.pdf',
+    'pest-pomegranate-final.pdf':'pest-pomegranate-2.pdf',
     'pest-tomato-final.pdf':'pest-tomato-23.pdf',
     'pest-potato-final.pdf':'pest-potato-13.pdf',
     'pest-pepper-final.pdf':'pest-pepper-8f.pdf',
@@ -85,7 +92,7 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=10').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=11').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
