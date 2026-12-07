@@ -128,16 +128,18 @@ for r in BOOK:
 
 # أعداد المستحضرات (منتج فريد) لكل محصول من الطبقتين
 prod_ids = collections.defaultdict(set)
+def pkey(trade, active):
+    return norm(trade) + '|' + norm(active)
 for p in PROD:
     for c in p.get('crops', []):
         k = c.get('crop_key') or key_for_label(c.get('crop') or '')
         if k:
-            prod_ids[k].add(p['id'])
+            prod_ids[k].add(pkey(p.get('trade'), p.get('active')))
 for r in BOOK:
     for c in r['crops']:
         k = key_for_label(c.get('crop') or '') or (c.get('crop_key') or '')
         if k:
-            prod_ids[k].add(r['id'])
+            prod_ids[k].add(pkey(r.get('trade'), r.get('active')))
 
 def is_weed(row):
     f = row.get('file') or ''
