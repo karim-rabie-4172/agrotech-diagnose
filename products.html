@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل المستحضرات — اسم تجاري ومادة فعالة ومحصول | أجرو تيك</title>
+<meta name="description" content="كل مستحضر في مكتبة أجرو تيك: اسمه التجاري، مادته الفعالة، والمحاصيل المسجّل عليها بمعدلها وفترة أمانها — بحث بالاسم التجاري أو المادة الفعالة أو المحصول.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/products.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أجرو تيك للتنمية الزراعية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="دليل المستحضرات — أجرو تيك">
+<meta property="og:description" content="ابحث بالاسم التجاري أو المادة الفعالة أو المحصول.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/products.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=177">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=177">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=177"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=177">المعرض</a>
+      <a class="nav-cta" href="index.html?v=177#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=177">CV</a><a href="banned.html?v=177">الممنوعات</a><a href="audio.html?v=177">الصوتيات</a><a href="sources.html?v=177">المصادر</a></span>
+            <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker">دليل المستحضرات</p>
+    <h1>كل مستحضر: اسمه التجاري ومادته الفعالة والمحاصيل</h1>
+    <p>ابحث بالاسم التجاري، أو بالمادة الفعالة (عربي أو إنجليزي)، أو بالمحصول. كل مستحضر بيفتح على المحاصيل المسجّل عليها بمعدل الاستخدام وفترة الأمان وصفحة الكتاب.</p>
+    <div class="crop-index">
+      <a href="actives.html?v=177">دليل المادة الفعالة</a>
+      <a href="crop.html?v=177">المحاصيل</a>
+      <a href="library.html?v=177">المكتبة</a>
+    </div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap">
+    <div class="lib-search" id="pr-search">
+      <div class="lib-search-inner">
+        <svg class="lib-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="pr-q" type="search" inputmode="search" autocomplete="off" spellcheck="false"
+               placeholder="اسم تجاري، مادة فعالة، أو محصول — مثال: أبامكتين أو الطماطم" aria-label="بحث في المستحضرات">
+        <button id="pr-clear" type="button" aria-label="مسح البحث" hidden>&times;</button>
+      </div>
+      <p class="lib-search-status" id="pr-status">بجهّز المستحضرات…</p>
+    </div>
+    <div class="crop-index" id="pr-crops" style="margin:10px 0 4px"></div>
+    <div id="pr-results"></div>
+    <p class="calc-disclaimer">كل المستحضرات هنا منقولة من توصيات لجنة المبيدات 2025 المنشورة في مكتبة الموقع: الاسم التجاري والمادة الفعالة والمعدل وفترة الأمان زي ما وردوا في الجداول. راجع ملصق العبوة قبل الاستخدام.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+  <span class="site-ver" id="site-ver">v=177</span>
+</footer>
+
+<script>window.addEventListener("load",function(){if(window.AgroSearch)window.AgroSearch.syncHeaderOffset()});</script>
+<script src="js/agro-search.js?v=177"></script>
+<script src="js/products.js?v=177"></script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
+<script src="js/defs.js?v=177"></script>
+<script src="js/site-widgets.js?v=177" defer></script>
+</body>
+</html>
