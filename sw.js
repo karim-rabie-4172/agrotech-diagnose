@@ -1,8 +1,8 @@
 /* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
    الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
    الصور و PDF: الكاش الأول. */
-const CACHE_NAME='agrotech-pwa-v263';
-const V='263';
+const CACHE_NAME='agrotech-pwa-v264';
+const V='264';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
@@ -14,7 +14,7 @@ const CORE=[
   './js/agro-weather.js?v='+V,'./js/book2026.js?v='+V,'./js/crop-tiles.js?v='+V,'./js/splash.js?v='+V,'./js/share.js?v='+V,'./js/visits.js?v='+V,'./js/season.js?v='+V,
   './data/crops.json?v='+V,'./data/crop-counts.json?v='+V,'./data/weeds.json?v='+V,'./data/calendar.json?v='+V,
   './data/spray-program.json?v='+V,'./data/active-groups.json?v='+V,'./data/banned-pesticides.json?v='+V,
-  './data/disease-images.json?v='+V,'./data/quiz-pool.json?v='+V,'./data/glossary.json?v='+V,'./data/phi.json?v='+V,'./data/daily-articles.json?v='+V,'./data/rx.json?v='+V,'./data/fertilization.json?v='+V
+  './data/disease-images.json?v='+V,'./data/quiz-pool.json?v='+V,'./data/glossary.json?v='+V,'./data/phi.json?v='+V,'./data/daily-articles.json?v='+V,'./data/rx.json?v='+V,'./data/weeds-species.json?v='+V,'./data/fertilization.json?v='+V
 ];
 /* الملفات الكبيرة (المكتبة وكتاب 2026) بتتكاش أول مرة تتفتح، أو لما المستخدم يضغط «نزّل الموقع» */
 const HEAVY=['./data/daily-pool.json','./data/library.json','./data/book2026.json','./data/products.json','./data/rates.json','./data/extra-pests.json','./data/actives-ar.json'];

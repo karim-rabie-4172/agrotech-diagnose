@@ -1454,5 +1454,449 @@
    "بيانات السلامة والإسعافات الأولية والتسمم الثانوي مأخوذة من مراجع فنية غير مصرية (NPIC وUC Davis) ومعلَّمة كذلك؛ ولا يوجد رقم طوارئ أو مركز سموم منشور في مصدر رسمي راجعته، فلم يُدرج أي رقم."
   ],
   "status": "جزئي"
+ },
+ {
+  "id": "weed-barnyardgrass",
+  "name": "الدنيبة",
+  "aliases": [],
+  "name_en": "Barnyardgrass",
+  "scientific": "Echinochloa crus-galli",
+  "type": "حشيشة",
+  "crops": [
+   "الذرة الشامية",
+   "الذرة الصفراء",
+   "القطن",
+   "الطماطم",
+   "البطاطس"
+  ],
+  "image": "images/weeds/barnyardgrass.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-jungle-rice",
+  "name": "أبو ركبة",
+  "aliases": [],
+  "name_en": "Jungle rice",
+  "scientific": "Echinochloa colona",
+  "type": "حشيشة",
+  "crops": [
+   "الذرة الشامية",
+   "القطن"
+  ],
+  "image": "images/weeds/jungle-rice.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-bermudagrass",
+  "name": "النجيل",
+  "aliases": [],
+  "name_en": "Bermudagrass",
+  "scientific": "Cynodon dactylon",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "البرسيم",
+   "القطن",
+   "الموالح",
+   "العنب",
+   "حدائق الفاكهة"
+  ],
+  "image": "images/weeds/bermudagrass.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-johnsongrass",
+  "name": "الزمير",
+  "aliases": [],
+  "name_en": "Johnsongrass",
+  "scientific": "Sorghum halepense",
+  "type": "حشيشة",
+  "crops": [
+   "الذرة الشامية",
+   "قصب السكر",
+   "القطن",
+   "الموالح"
+  ],
+  "image": "images/weeds/johnsongrass.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-wild-oat",
+  "name": "الخرطال",
+  "aliases": [],
+  "name_en": "Wild oat",
+  "scientific": "Avena fatua",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "الشعير",
+   "الكتان",
+   "البسلة"
+  ],
+  "image": "images/weeds/wild-oat.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-darnel",
+  "name": "الزوان",
+  "aliases": [],
+  "name_en": "Darnel ryegrass",
+  "scientific": "Lolium temulentum",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "الشعير"
+  ],
+  "image": "images/weeds/darnel.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-canarygrass",
+  "name": "القنيطرة",
+  "aliases": [],
+  "name_en": "Little seed canary grass",
+  "scientific": "Phalaris minor",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "الشعير",
+   "البرسيم"
+  ],
+  "image": "images/weeds/canarygrass.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-green-foxtail",
+  "name": "أبو ذيل",
+  "aliases": [],
+  "name_en": "Green foxtail",
+  "scientific": "Setaria viridis",
+  "type": "حشيشة",
+  "crops": [
+   "الذرة الشامية",
+   "القطن",
+   "الطماطم"
+  ],
+  "image": "images/weeds/green-foxtail.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-crabgrass",
+  "name": "الكروان",
+  "aliases": [],
+  "name_en": "Crabgrass",
+  "scientific": "Digitaria sanguinalis",
+  "type": "حشيشة",
+  "crops": [
+   "الذرة الشامية",
+   "البطاطس",
+   "الطماطم",
+   "الباذنجان"
+  ],
+  "image": "images/weeds/crabgrass.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-goosegrass",
+  "name": "نجيل الهند",
+  "aliases": [],
+  "name_en": "Goosegrass",
+  "scientific": "Eleusine indica",
+  "type": "حشيشة",
+  "crops": [
+   "القطن",
+   "الذرة الشامية",
+   "الطماطم"
+  ],
+  "image": "images/weeds/goosegrass.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-purslane",
+  "name": "الرجلة",
+  "aliases": [],
+  "name_en": "Common purslane",
+  "scientific": "Portulaca oleracea",
+  "type": "حشيشة",
+  "crops": [
+   "الطماطم",
+   "البطاطس",
+   "الذرة الشامية",
+   "القطن",
+   "البصل الفتيل"
+  ],
+  "image": "images/weeds/purslane.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-lambsquarters",
+  "name": "الرمرام",
+  "aliases": [],
+  "name_en": "Lambsquarters",
+  "scientific": "Chenopodium album",
+  "type": "حشيشة",
+  "crops": [
+   "بنجر السكر",
+   "البطاطس",
+   "الطماطم",
+   "القمح"
+  ],
+  "image": "images/weeds/lambsquarters.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-pigweed",
+  "name": "عرف الديك",
+  "aliases": [],
+  "name_en": "Redroot pigweed",
+  "scientific": "Amaranthus retroflexus",
+  "type": "حشيشة",
+  "crops": [
+   "الطماطم",
+   "البطاطس",
+   "الذرة الشامية",
+   "القطن"
+  ],
+  "image": "images/weeds/pigweed.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-bindweed",
+  "name": "المداد",
+  "aliases": [],
+  "name_en": "Field bindweed",
+  "scientific": "Convolvulus arvensis",
+  "type": "حشيشة",
+  "crops": [
+   "بنجر السكر",
+   "الطماطم",
+   "البطاطس",
+   "الموالح",
+   "العنب"
+  ],
+  "image": "images/weeds/bindweed.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-mallow",
+  "name": "الخبيزة",
+  "aliases": [],
+  "name_en": "Little mallow",
+  "scientific": "Malva parviflora",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "البسلة",
+   "الطماطم",
+   "البطاطس",
+   "الموالح"
+  ],
+  "image": "images/weeds/mallow.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-pimpernel",
+  "name": "عيون القط",
+  "aliases": [],
+  "name_en": "Scarlet pimpernel",
+  "scientific": "Anagallis arvensis",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "البرسيم",
+   "البسلة",
+   "الكتان"
+  ],
+  "image": "images/weeds/pimpernel.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-sowthistle",
+  "name": "الجعضيض",
+  "aliases": [],
+  "name_en": "Common sowthistle",
+  "scientific": "Sonchus oleraceus",
+  "type": "حشيشة",
+  "crops": [
+   "الطماطم",
+   "البطاطس",
+   "الموالح"
+  ],
+  "image": "images/weeds/sowthistle.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-milk-thistle",
+  "name": "الخرفيش",
+  "aliases": [],
+  "name_en": "Milk thistle",
+  "scientific": "Silybum marianum",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "الشعير",
+   "البسلة",
+   "الكتان"
+  ],
+  "image": "images/weeds/milk-thistle.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-shepherds-purse",
+  "name": "كيس الراعي",
+  "aliases": [],
+  "name_en": "Shepherd's purse",
+  "scientific": "Capsella bursa-pastoris",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "الشعير",
+   "البرسيم"
+  ],
+  "image": "images/weeds/shepherds-purse.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-dock",
+  "name": "الحماض",
+  "aliases": [],
+  "name_en": "Dentate dock",
+  "scientific": "Rumex dentatus",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "البرسيم",
+   "بنجر السكر"
+  ],
+  "image": "images/weeds/dock.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-knotweed",
+  "name": "عصا الراعي",
+  "aliases": [],
+  "name_en": "Prostrate knotweed",
+  "scientific": "Polygonum aviculare",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "البرسيم",
+   "البطاطس"
+  ],
+  "image": "images/weeds/knotweed.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-sweetclover",
+  "name": "الحندقوق",
+  "aliases": [],
+  "name_en": "Annual yellow sweetclover",
+  "scientific": "Melilotus indicus",
+  "type": "حشيشة",
+  "crops": [
+   "القمح",
+   "البرسيم",
+   "البسلة",
+   "بنجر السكر"
+  ],
+  "image": "images/weeds/sweetclover.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «عريضة الأوراق». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-nutsedge",
+  "name": "السعد",
+  "aliases": [],
+  "name_en": "Purple nutsedge",
+  "scientific": "Cyperus rotundus",
+  "type": "حشيشة",
+  "crops": [
+   "الطماطم",
+   "البطاطس",
+   "القطن",
+   "الذرة الشامية",
+   "الباذنجان",
+   "الموالح"
+  ],
+  "image": "images/weeds/nutsedge.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «نجيلية». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-dodder",
+  "name": "الحامول",
+  "aliases": [],
+  "name_en": "Field dodder",
+  "scientific": "Cuscuta campestris",
+  "type": "حشيشة",
+  "crops": [
+   "البرسيم",
+   "البسلة",
+   "الطماطم"
+  ],
+  "image": "images/weeds/dodder.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «متطفلة». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "weed-broomrape",
+  "name": "الهالوك",
+  "aliases": [],
+  "name_en": "Broomrape",
+  "scientific": "Orobanche crenata",
+  "type": "حشيشة",
+  "crops": [
+   "البسلة",
+   "الطماطم"
+  ],
+  "image": "images/weeds/broomrape.jpg",
+  "href": "weeds.html",
+  "symptoms": "حشيشة من نوع «متطفلة». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في الكتاب لكل محصول بمعدلاتها وفترة الأمان.",
+  "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
  }
 ]
