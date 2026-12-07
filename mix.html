@@ -66,42 +66,67 @@
     <p style="margin:0"><button type="button" class="btn btn-gold" id="m-go">اعرف ينفعوا مع بعض ولا لأ</button></p>
   </div>
   <div id="m-out" style="max-width:600px;margin-top:14px"></div>
-  <p class="calc-disclaimer" style="max-width:600px">الخلط بيتوقف على نوع المستحضر وتركيبه، والقاعدة العامة إنك متخلطش غير اللي متأكد منه. لو الزوج مش موجود في قاعدة بيانات الخلط، متخلطهمش وحدش يقولك غير كده — اسأل أجرو تيك الأول. الترتيب اللي بنستخدمه: خلط المستحضرات في نص تانك ميه، وبعدين كمّل الميه.</p>
+  <p class="calc-disclaimer" style="max-width:600px">الخلط بيتوقف على نوع المستحضر وتركيبه، والقاعدة العامة إنك متخلطش غير اللي متأكد منه. لو الزوج مش موجود في قاعدة البيانات، بنقولك صريح إن مفيش بيانات موثوقة — ومش معناها إنه مسموح. القاعدة الآمنة: اسأل الشركة المصنّعة أو اعمل اختبار في رطمان صغير. وقاعدة عامة في أي خلط: املا التانك نص ميه، حط المستحضر الأول وقلّب، بعدين التاني، وبعدين كمّل الميه.</p>
 </div></section>
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function label(r){ var t=(r.trade||'').trim(); return (t && t!=='—' && t!=='-') ? t : ((r.active_ar||r.active||'').trim()||'—'); }
-  var PRODS=[], PAIRS=null;
   function norm(s){ return String(s||'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim().toLowerCase(); }
-  function key(a,b){ var x=norm(a), y=norm(b); return x<y ? x+'|'+y : y+'|'+x; }
-  function render(kind,html){ document.getElementById('m-out').innerHTML='<div class="calc-card" style="border:2px solid '+(kind==='ok'?'#1f7a4d':kind==='bad'?'#8a2b2b':'#c9a227')+'">'+html+'</div>'; }
+  var PAIRS=null;
+  function box(kind,html){
+    var col = kind==='ok'?'#1f7a4d':(kind==='bad'?'#8a2b2b':(kind==='warn'?'#c9a227':'#6b7280'));
+    document.getElementById('m-out').innerHTML='<div class="calc-card" style="border:2px solid '+col+'">'+html+'</div>';
+  }
+  function ask(txt){
+    return '<p style="margin:10px 0 0"><a class="btn btn-gold" href="https://wa.me/201101871185?text='+encodeURIComponent(txt)+'" target="_blank" rel="noopener">اسأل أجرو تيك</a></p>';
+  }
   document.addEventListener('DOMContentLoaded',function(){
     var A=document.getElementById('m-a'), B=document.getElementById('m-b');
-    Promise.all([
-      fetch('data/phi.json?v=255').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/mix.json?v=255').then(function(r){ if(!r.ok) throw 0; return r.json(); }).catch(function(){ return null; })
-    ]).then(function(res){
-      var d=res[0]; PAIRS=res[1];
-      var seen={}, names=[];
-      d.forEach(function(r){ var L=label(r); if(L && L!=='—' && !seen[norm(L)]){ seen[norm(L)]=1; names.push(L); } });
-      names.sort(function(a,b){return a.localeCompare(b,'ar')});
-      var opts=names.map(function(n){return '<option>'+esc(n)+'</option>'}).join('');
-      A.innerHTML=opts; B.innerHTML=opts; if(names.length>1) B.selectedIndex=1;
+    fetch('data/mix.json?v=255').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+      PAIRS=d;
+      var names={};
+      d.pairs.forEach(function(p){ names[p.a_ar]=p.a; names[p.b_ar]=p.b; });
+      var list=Object.keys(names).sort(function(x,y){return x.localeCompare(y,'ar')});
+      var opts=list.map(function(n){return '<option value="'+esc(n)+'">'+esc(n)+'</option>'}).join('');
+      A.innerHTML=opts; B.innerHTML=opts; if(list.length>1) B.selectedIndex=1;
+    }).catch(function(){
+      PAIRS=null;
+      A.innerHTML='<option>—</option>'; B.innerHTML='<option>—</option>';
     });
     document.getElementById('m-go').addEventListener('click',function(){
       var a=A.value, b=B.value;
-      if(!a||!b){ render('warn','<p style="margin:0">اختار المستحضرين الأول.</p>'); return; }
-      if(norm(a)===norm(b)){ render('warn','<p style="margin:0">ده نفس المستحضر — اختار مستحضرين مختلفين.</p>'); return; }
-      if(!PAIRS || !PAIRS.pairs){ render('warn','<p style="margin:0 0 8px">قاعدة بيانات الخلط لسه بتتراجع من فريق أجرو تيك، فمش هنقولك رأي مش متأكد منه.</p><p style="margin:0 0 8px"><b>القاعدة الآمنة:</b> متخلطش المستحضرين غير لما تتأكد.</p><p style="margin:0"><a class="btn btn-gold" href="https://wa.me/201101871185" target="_blank" rel="noopener">اسأل أجرو تيك</a></p>'); return; }
+      if(!PAIRS){ box('none','<p style="margin:0">قاعدة بيانات الخلط مش متاحة دلوقتي. جرّب تاني بعد شوية، ولو محتاج قرار بسرعة اسأل الشركة المصنّعة.</p>'); return; }
+      if(!a||!b||a==='—'||b==='—'){ box('warn','<p style="margin:0">اختار المستحضرين الأول.</p>'); return; }
+      if(norm(a)===norm(b)){ box('warn','<p style="margin:0">ده نفس المستحضر — اختار مستحضرين مختلفين.</p>'); return; }
       var hit=null;
-      PAIRS.pairs.forEach(function(p){ if(key(p.a,p.b)===key(a,b)) hit=p; });
-      if(!hit){ render('warn','<p style="margin:0 0 8px">الزوج ده مش موجود في قاعدة بيانات الخلط.</p><p style="margin:0 0 8px"><b>متخلطهمش</b> غير لما تتأكد — اسأل أجرو تيك.</p><p style="margin:0"><a class="btn btn-gold" href="https://wa.me/201101871185" target="_blank" rel="noopener">اسأل أجرو تيك</a></p>'); return; }
-      var ok=/^(ok|ينفع|متوافق|آمن|امن)$/i.test(String(hit.status||'').trim());
-      render(ok?'ok':'bad','<p style="margin:0 0 8px;font-weight:900;font-size:17px;color:'+(ok?'#1f7a4d':'#8a2b2b')+'">'+(ok?'ينفعوا يتخلطوا':'مينفعش يتخلطوا')+'</p>'
-        +'<p style="margin:0 0 6px">'+esc(a)+' + '+esc(b)+'</p>'
-        +(hit.note?'<p style="margin:0 0 6px">'+esc(hit.note)+'</p>':'')
-        +(hit.source?'<p class="calc-disclaimer" style="margin:6px 0 0">المصدر: '+esc(hit.source)+'</p>':''));
+      PAIRS.pairs.forEach(function(p){
+        if(!hit && ((norm(p.a_ar)===norm(a)&&norm(p.b_ar)===norm(b)) || (norm(p.a_ar)===norm(b)&&norm(p.b_ar)===norm(a)))) hit=p;
+      });
+      var pair='<p style="margin:0 0 8px;font-size:15px"><b>'+esc(a)+'</b> + <b>'+esc(b)+'</b></p>';
+      if(!hit){
+        box('none', pair
+          +'<p style="margin:0 0 8px;font-weight:900;font-size:17px;color:#6b7280">مفيش بيانات موثوقة للزوج ده</p>'
+          +'<p style="margin:0 0 8px">الزوج ده مش موجود في قاعدة بيانات الخلط، ومش معناها إنه مسموح. اسأل الشركة المصنّعة أو اعمل اختبار في رطمان صغير الأول.</p>'
+          +ask('سؤال خلط: '+a+' + '+b+' — ينفعوا مع بعض؟'));
+        return;
+      }
+      var st=String(hit.status||'').trim();
+      var general=/معظم|أي مبيد|أى مبيد|أي حشري/.test(hit.a_ar+' '+hit.b_ar);
+      var head='', col='';
+      if(st==='ممنوع'){ col='bad'; head='مينفعش يتخلطوا'; }
+      else if(st==='بحذر'){ col='warn'; head='يتخلطوا بحذر'; }
+      else if(st==='مفيش بيانات'){ col='none'; head='مفيش بيانات موثوقة — اسأل الشركة المصنّعة'; }
+      else if(st==='مسموح'){
+        if(general){ col='warn'; head='ملاحظة عامة من المصدر — مش حكم على الزوج ده'; }
+        else { col='ok'; head='ينفعوا يتخلطوا'; }
+      } else { col='warn'; head=esc(st); }
+      box(col, pair
+        +'<p style="margin:0 0 8px;font-weight:900;font-size:17px;color:'+(col==='bad'?'#8a2b2b':col==='ok'?'#1f7a4d':col==='warn'?'#8a6d1a':'#6b7280')+'">'+head+'</p>'
+        +'<p style="margin:0 0 6px;line-height:1.85">'+esc(hit.note)+'</p>'
+        +(st==='مسموح'&&general?'<p style="margin:0 0 6px">المصدر بيتكلم عن أغلب المبيدات بشكل عام، ومش بيثبت الزوج المختار بالذات. اتأكد من لافتة العبوة قبل الخلط.</p>':'')
+        +(st==='مفيش بيانات'?'<p style="margin:0 0 6px">«مفيش بيانات» مش معناها مسموح. اسأل الشركة المصنّعة أو اعمل اختبار في رطمان صغير.</p>':'')
+        +'<p class="calc-disclaimer" style="margin:8px 0 0">المصدر: قاعدة بيانات الخلط وتوافق المبيدات — وكيل أجرو تيك.</p>'
+        +(col==='bad'?'':ask('سؤال خلط: '+a+' + '+b)));
     });
   });
 })();
