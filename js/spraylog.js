@@ -97,7 +97,7 @@
     if(confirm('متأكد إنك عايز تمسح كل السجل من الجهاز؟')){ save([]); render(); }
   });
   var t=new Date(); dateIn.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
-  fetch('data/products.json?v=311').then(function(r){return r.json()}).then(function(d){
+  fetch('data/products.json?v=312').then(function(r){return r.json()}).then(function(d){
     DATA=d; build(); fillProds(); preview(); render();
     statEl.textContent='السجل محفوظ على جهازك انت بس — مفيش حاجة بتتبعت للسيرفر.';
   }).catch(function(){ statEl.textContent='مش قادر أحمّل بيانات المستحضرات.' });

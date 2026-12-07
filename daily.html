@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=311">
+<link rel="stylesheet" href="styles.css?v=312">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 #art-wrap{max-width:720px;margin:0 auto}
@@ -49,15 +49,15 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=311">
+    <a class="brand" href="index.html?v=312">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=311"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=311">المعرض</a>
-      <a class="nav-cta" href="index.html?v=311#contact">تواصل معنا</a>
-            <span class="nav-quick"><a href="audio.html?v=311">الصوتيات</a><a href="videos.html?v=311">الفيديوهات</a></span>
+      <a class="nav-cam" href="camera.html?v=312"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=312">المعرض</a>
+      <a class="nav-cta" href="index.html?v=312#contact">تواصل معنا</a>
+            <span class="nav-quick"><a href="audio.html?v=312">الصوتيات</a><a href="videos.html?v=312">الفيديوهات</a></span>
                 </div>
   </div>
 </header>
@@ -84,7 +84,7 @@
   <h2>إزاي تستفيد منه</h2>
   <div class="calc-card" style="max-width:620px">
     <p>اقرا المقال بسرعة، وبعدها افتح صفحة المحصول تشوف المستحضرات والمعدلات وفترة الأمان.</p>
-    <p>لو عايز تحسب باقي فترة الأمان قبل الحصاد، استخدم <a href="phi.html?v=311">عدّاد فترة الأمان</a>.</p>
+    <p>لو عايز تحسب باقي فترة الأمان قبل الحصاد، استخدم <a href="phi.html?v=312">عدّاد فترة الأمان</a>.</p>
     <p style="margin-bottom:0">المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة.</p>
   </div>
 </div></section>
@@ -93,17 +93,17 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=311">فهرس المحاصيل</a> · <a href="diseases-index.html?v=311">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=312">فهرس المحاصيل</a> · <a href="diseases-index.html?v=312">فهرس الأمراض</a></span>
   </div>
-  <span class="site-ver" id="site-ver">v=311</span>
+  <span class="site-ver" id="site-ver">v=312</span>
 </footer>
-<script src="js/agro-search.js?v=311"></script>
-<script src="js/defs.js?v=311"></script>
-<script src="js/site-widgets.js?v=311" defer></script>
-<script src="js/pwa-install.js?v=311" defer></script>
-<script src="js/share.js?v=311" defer></script>
-<script src="js/splash.js?v=311" defer></script>
-<script src="js/visits.js?v=311" defer></script>
+<script src="js/agro-search.js?v=312"></script>
+<script src="js/defs.js?v=312"></script>
+<script src="js/site-widgets.js?v=312" defer></script>
+<script src="js/pwa-install.js?v=312" defer></script>
+<script src="js/share.js?v=312" defer></script>
+<script src="js/splash.js?v=312" defer></script>
+<script src="js/visits.js?v=312" defer></script>
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -119,7 +119,7 @@
   }
   function fmtDate(d){return AR_DAY[d.getDay()]+' '+arNum(d.getDate())+' '+AR_MON[d.getMonth()]+' '+arNum(d.getFullYear())}
   document.addEventListener('DOMContentLoaded',function(){
-    fetch('data/daily-articles.json?v=311').then(function(r){return r.json()}).then(function(d){
+    fetch('data/daily-articles.json?v=312').then(function(r){return r.json()}).then(function(d){
       var list=d.articles||[];
       if(!list.length){document.getElementById('art-title').textContent='مفيش مقالات متاحة دلوقتي.';return}
       var i=((dayIndex()%list.length)+list.length)%list.length;
@@ -135,14 +135,14 @@
         h+='</div><p class="art-note">الأسماء دي زي ما هي مكتوبة في الكتاب، من غير جرعات. المعدل وفترة الأمان لكل مستحضر في جدول المحصول على الموقع.</p>';
       }
       h+='<div class="art-sec">صفحات مرتبطة</div><div class="art-links">';
-      (a.links||[]).forEach(function(l){h+='<a href="'+esc(l[1])+'?v=311">'+esc(l[0])+'</a>'});
+      (a.links||[]).forEach(function(l){h+='<a href="'+esc(l[1])+'?v=312">'+esc(l[0])+'</a>'});
       h+='</div>';
       h+='<p class="art-note">المقال مكتوب من بيانات الموقع: كتاب لجنة المبيدات وأدلة الزراعة. أي رقم أو توصية مش موجودة في البيانات مش مكتوبة هنا. المقال رأي إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة.</p>';
       document.getElementById('art-body').innerHTML=h;
       var nxt=list[(i+1)%list.length];
       document.getElementById('art-list').innerHTML='<div class="art-sec" style="margin-top:6px">بكرة: '+esc(nxt.title)+'</div>'
         +'<div class="art-sec">كل المقالات</div>'
-        +list.map(function(x,j){return '<a href="daily.html?v=311" class="'+(j===i?'cur':'')+'">'+esc(x.title)+'<small>'+esc(x.crop)+' · '+esc(x.pest)+'</small></a>'}).join('');
+        +list.map(function(x,j){return '<a href="daily.html?v=312" class="'+(j===i?'cur':'')+'">'+esc(x.title)+'<small>'+esc(x.crop)+' · '+esc(x.pest)+'</small></a>'}).join('');
     }).catch(function(){
       document.getElementById('art-title').textContent='مش قادر أحمّل المقال دلوقتي. جرّب تحدّث الصفحة.';
     });
