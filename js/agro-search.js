@@ -251,12 +251,20 @@
     if(!list||!list.length) return '';
     var html='<div class="prod-grid nut-grid">';
     list.forEach(function(n){
-      var img=(n.images&&n.images[0])?'<img class="prod-img" src="'+esc(n.images[0].src)+'" alt="'+esc(n.images[0].alt||('أعراض نقص '+n.name))+'">':'';
+      var ni=(cache.nimgs||{})[norm(n.name)]||null;
+      var src=(n.images&&n.images[0]&&n.images[0].src)||(ni&&ni.img)||'';
+      var alt=(n.images&&n.images[0]&&n.images[0].alt)||('أعراض نقص '+n.name);
+      var img=src?'<img class="prod-img" src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy">':'';
+      var cred=ni&&(ni.credit||ni.crop)
+        ? '<span class="prod-src" style="font-size:10.5px;color:#8a978c">'
+          + (ni.crop?'المحصول: '+esc(ni.crop)+' · ':'') + esc((ni.credit||'')+(ni.license?' — '+ni.license:'')) + '</span>'
+        : '';
       html+='<a class="prod prod-nut" href="nutrients.html#n-'+esc(n.key)+'">'
         + img
         + '<div class="prod-top"><b>نقص '+esc(n.name)+'</b><span class="prod-use">'+esc(n.symbol)+'</span></div>'
         + '<div class="prod-active">'+esc((n.symptoms||[]).slice(0,2).join(' · '))+'</div>'
         + '<div class="prod-nums"><span>'+esc((n.crops||[]).slice(0,3).join(' · '))+'</span></div>'
+        + cred
         + '<span class="prod-src">الأعراض والمحاصيل والعلاج ←</span>'
         + '</a>';
     });
