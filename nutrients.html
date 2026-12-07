@@ -30,21 +30,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=252">
+<link rel="stylesheet" href="styles.css?v=253">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=252">
+    <a class="brand" href="index.html?v=253">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=252"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=252">المعرض</a>
-      <a class="nav-cta" href="index.html?v=252#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=252">امتحن نفسك</a><a href="today.html?v=252">النهاردة</a><a href="rotation.html?v=252">الدورة الزراعية</a><a href="reports.html?v=252">البلاغات</a><a href="myfarm.html?v=252">مزرعتي</a><a href="weeds.html?v=252">الحشائش</a><a href="about.html?v=252">CV</a><a href="banned.html?v=252">الممنوعات</a><a href="audio.html?v=252">الصوتيات</a><a href="sources.html?v=252">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=253"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=253">المعرض</a>
+      <a class="nav-cta" href="index.html?v=253#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=253">امتحن نفسك</a><a href="today.html?v=253">النهاردة</a><a href="rotation.html?v=253">الدورة الزراعية</a><a href="reports.html?v=253">البلاغات</a><a href="myfarm.html?v=253">مزرعتي</a><a href="weeds.html?v=253">الحشائش</a><a href="about.html?v=253">CV</a><a href="banned.html?v=253">الممنوعات</a><a href="audio.html?v=253">الصوتيات</a><a href="sources.html?v=253">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -72,14 +72,14 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=252">فهرس المحاصيل</a> · <a href="diseases-index.html?v=252">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=253">فهرس المحاصيل</a> · <a href="diseases-index.html?v=253">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
 <script>
 (function(){
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  fetch('data/nutrients.json?v=252').then(function(r){return r.json()}).then(function(list){
+  fetch('data/nutrients.json?v=253').then(function(r){return r.json()}).then(function(list){
     list.sort(function(a,b){return a.order-b.order});
     document.getElementById('nut-index').innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
     document.getElementById('nut-list').innerHTML=list.map(function(n){
@@ -104,10 +104,10 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=252"></script>
-<script src="js/site-widgets.js?v=252" defer></script>
-<script src="js/pwa-install.js?v=252" defer></script>
-<script src="js/agro-chat.js?v=252" defer></script>
-<script src="js/crop-tiles.js?v=252" defer></script>
+<script src="js/defs.js?v=253"></script>
+<script src="js/site-widgets.js?v=253" defer></script>
+<script src="js/pwa-install.js?v=253" defer></script>
+<script src="js/agro-chat.js?v=253" defer></script>
+<script src="js/crop-tiles.js?v=253" defer></script>
 </body>
 </html>

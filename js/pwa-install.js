@@ -54,9 +54,15 @@
     if(mode==='generic') return 'من قائمة المتصفح اختار <b style="color:#e6cd8d">«تثبيت التطبيق»</b> أو «إضافة إلى الشاشة الرئيسية».';
     return 'خلي أجرو تيك على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
   }
+  function applyMode(mode){
+    if(mode==='android'){ card.className=''; return; }
+    card.className='modal';
+    if(!back){ back=document.createElement('div'); back.id='pwa-back'; document.body.appendChild(back);
+      back.addEventListener('click',function(){ card.classList.remove('on'); back.classList.remove('on'); }); }
+  }
   function build(mode){
     mode_=mode;
-    if(card){ var pp=card.querySelector('p'); pp.className=(mode==='ios'?'pwa-ios':''); pp.innerHTML=bodyFor(mode); btn.textContent=(mode==='android'?'ثبّت':'تمام'); return card; }
+    if(card){ var pp=card.querySelector('p'); pp.className=(mode==='ios'?'pwa-ios':''); pp.innerHTML=bodyFor(mode); btn.textContent=(mode==='android'?'ثبّت':'تمام'); applyMode(mode); return card; }
     css();
     card=document.createElement('div');
     card.id='pwa-card'; card.setAttribute('role','dialog'); card.setAttribute('dir','rtl');
@@ -72,12 +78,7 @@
     var x=document.createElement('button'); x.className='pwa-x'; x.type='button'; x.setAttribute('aria-label','إغلاق'); x.innerHTML='&times;';
     card.appendChild(x); card.appendChild(h); card.appendChild(p); card.appendChild(row);
     document.body.appendChild(card);
-    if(mode!=='android'){
-      card.className='modal';
-      back=document.createElement('div'); back.id='pwa-back';
-      back.addEventListener('click',function(){ card.classList.remove('on'); if(back) back.classList.remove('on'); });
-      document.body.appendChild(back);
-    }
+    applyMode(mode);
     function hide(save){ card.classList.remove('on'); if(back) back.classList.remove('on'); if(save){ try{ localStorage.setItem(KEY,'1'); }catch(e){} } }
     no.addEventListener('click',function(){ hide(true); });
     x.addEventListener('click',function(){ hide(true); });
@@ -106,7 +107,7 @@
     a.addEventListener('click',function(e){ e.preventDefault(); openFromMenu(); });
     foot.appendChild(a);
   }
-  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; if(!dismissed()&&!standalone()) show('android'); });
+  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; if(ios()||inapp()) return; if(!dismissed()&&!standalone()) show('android'); });
   window.addEventListener('appinstalled',function(){ if(card) card.classList.remove('on'); deferred=null; });
   window.pwaInstallOpen=openFromMenu;
   window.addEventListener('load',function(){
