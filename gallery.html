@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=115">
+<link rel="stylesheet" href="styles.css?v=116">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 .gal-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 18px;position:sticky;top:var(--hdr-h,64px);z-index:30;background:var(--cream);padding:10px 0}
@@ -33,13 +33,13 @@
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=115">
+    <a class="brand" href="index.html?v=116">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=115"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=115#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=116"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=116#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -60,7 +60,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v115</span>
+  <span class="site-ver" id="site-ver">v116</span>
 </footer>
 
 <script>
@@ -180,8 +180,8 @@
       });
     }
   }
-  fetch('data/disease-images.json?v=115').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
-  fetch('data/library.json?v=115').then(function(r){return r.json()}).then(function(raw){
+  fetch('data/disease-images.json?v=116').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
+  fetch('data/library.json?v=116').then(function(r){return r.json()}).then(function(raw){
     var rows=(raw||[]).map(libRow);
     rows.forEach(function(r){
       if(!r.pest) return;
@@ -240,7 +240,7 @@ var GAL=[];
         +'<span class="gal-src">'+esc(srcLine(it))+'</span></div></a>';
     }).join('');
   }
-  fetch('data/gallery.json?v=115').then(function(r){return r.json()}).then(function(list){
+  fetch('data/gallery.json?v=116').then(function(r){return r.json()}).then(function(list){
     GAL=list||[];
     var crops={}, types={};
     GAL.forEach(function(it){ (it.crops||[]).forEach(function(c){crops[c]=1}); if(it.type) types[it.type]=1; });
