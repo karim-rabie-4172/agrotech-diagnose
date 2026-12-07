@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=289">
+<link rel="stylesheet" href="styles.css?v=290">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 #pr-crops{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 6px}
@@ -45,15 +45,15 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=289">
+    <a class="brand" href="index.html?v=290">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=289"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=289">المعرض</a>
-      <a class="nav-cta" href="index.html?v=289#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=289">امتحن نفسك</a><a href="today.html?v=289">النهاردة</a><a href="rotation.html?v=289">الدورة الزراعية</a><a href="reports.html?v=289">البلاغات</a><a href="myfarm.html?v=289">مزرعتي</a><a href="weeds.html?v=289">الحشائش</a><a href="about.html?v=289">CV</a><a href="banned.html?v=289">الممنوعات</a><a href="audio.html?v=289">الصوتيات</a><a href="videos.html?v=289">الفيديوهات</a><a href="sources.html?v=289">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=290"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=290">المعرض</a>
+      <a class="nav-cta" href="index.html?v=290#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=290">امتحن نفسك</a><a href="today.html?v=290">النهاردة</a><a href="rotation.html?v=290">الدورة الزراعية</a><a href="reports.html?v=290">البلاغات</a><a href="myfarm.html?v=290">مزرعتي</a><a href="weeds.html?v=290">الحشائش</a><a href="about.html?v=290">CV</a><a href="banned.html?v=290">الممنوعات</a><a href="audio.html?v=290">الصوتيات</a><a href="videos.html?v=290">الفيديوهات</a><a href="sources.html?v=290">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -62,7 +62,8 @@
 <section><div class="wrap">
   <div class="calc-card" style="max-width:600px">
     <p style="margin:0 0 8px"><label for="f-crop" style="font-weight:800">المحصول</label><br><select id="f-crop" style="width:100%;padding:10px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></select></p>
-    <p style="margin:0 0 8px"><label for="f-prod" style="font-weight:800">المبيد / المستحضر</label><br><input id="f-prod" type="text" placeholder="مثال: اروميل ام زد" style="width:100%;padding:10px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></p>
+    <p style="margin:0 0 6px"><label for="f-prod" style="font-weight:800">المبيد / المستحضر</label><br><input id="f-prod" type="text" list="f-prods" placeholder="مثال: اروميل ام زد" style="width:100%;padding:10px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"><datalist id="f-prods"></datalist></p>
+    <div id="f-grp" style="margin:0 0 10px;font-size:13px;line-height:1.7;color:#4a6156"></div>
     <p style="margin:0 0 8px"><label for="f-date" style="font-weight:800">تاريخ الرشة</label><br><input id="f-date" type="date" style="width:100%;padding:10px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></p>
     <p style="margin:0 0 10px"><label for="f-note" style="font-weight:800">ملاحظة (اختياري)</label><br><input id="f-note" type="text" placeholder="المساحة، الآفة، أي حاجة" style="width:100%;padding:10px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></p>
     <p style="margin:0"><button type="button" class="btn btn-gold" id="f-save">سجّل الرشة</button></p>
@@ -78,7 +79,39 @@
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function read(){ try{ return JSON.parse(localStorage.getItem(KEY)||'[]'); }catch(e){ return []; } }
   function write(a){ try{ localStorage.setItem(KEY,JSON.stringify(a)); }catch(e){} }
+  var LIB=null, GRP=null;
+  function norm(s){ return String(s||'').normalize('NFKD').replace(/[\u064B-\u065F\u0670]/g,'').replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647').toLowerCase().trim(); }
+  function loadData(){
+    if(!GRP) GRP=fetch('data/active-groups.json?v=290').then(function(r){return r.json()}).catch(function(){return null});
+    if(!LIB) LIB=fetch('data/library.json?v=290').then(function(r){return r.json()}).catch(function(){return null});
+    return Promise.all([GRP,LIB]);
+  }
+  function splitActives(a){ return String(a||'').split('+').map(function(x){ return x.replace(/\d+(\.\d+)?\s*%/g,'').replace(/\s+/g,' ').trim(); }).filter(Boolean); }
+  function groupsFor(act,g){
+    if(!g||!g.by_active) return null;
+    var by=g.by_active, can=g.canonical||{}, out=[];
+    splitActives(act).forEach(function(p){
+      var k=p.toLowerCase(), key=can[k]||k;
+      (by[key]||by[k]||[]).forEach(function(x){ out.push(x.committee+' '+x.code); });
+    });
+    var uniq=[]; out.forEach(function(x){ if(uniq.indexOf(x)<0) uniq.push(x); });
+    return uniq;
+  }
+  function matchTrade(q,lib){
+    if(!lib||!q) return [];
+    var nq=norm(q), seen={}, out=[];
+    lib.forEach(function(r){ if(!seen[r.trade] && norm(r.trade).indexOf(nq)>-1){ seen[r.trade]=1; out.push(r); } });
+    return out;
+  }
   function fmt(d){ try{ return new Date(d+'T00:00:00').toLocaleDateString('ar-EG',{year:'numeric',month:'long',day:'numeric'}); }catch(e){ return d; } }
+  function repWarn(r,a){
+    if(!r.g||!r.g.length) return '';
+    var prev=a.filter(function(x){ return x.id!==r.id && x.crop===r.crop && (x.g||[]).some(function(k){ return r.g.indexOf(k)>-1; }); });
+    if(!prev.length) return '';
+    prev.sort(function(x,y){ return (y.date||'').localeCompare(x.date||''); });
+    var shared=r.g.filter(function(k){ return (prev[0].g||[]).indexOf(k)>-1; });
+    return '<p style="margin:6px 0 4px;background:#fdf3e3;border:1px solid #f0d9ae;border-radius:10px;padding:8px 10px;font-size:13px;color:#8a5b00">خد بالك: نفس مجموعة المقاومة (<b>'+esc(shared.join(' · '))+'</b>) استخدمتها قبل كده في '+esc(fmt(prev[0].date))+' لنفس المحصول.</p>';
+  }
   function render(){
     var a=read().sort(function(x,y){ return (y.date||'').localeCompare(x.date||''); });
     document.getElementById('f-count').textContent=a.length;
@@ -88,6 +121,9 @@
       return '<div class="calc-card" style="margin-bottom:10px">'
         +'<p style="margin:0 0 6px;font-weight:900;font-size:16px;color:#0b2e22">'+esc(r.crop)+' — '+esc(r.prod)+'</p>'
         +'<p style="margin:0 0 4px">التاريخ: <b>'+esc(fmt(r.date))+'</b></p>'
+        +(r.act?'<p style="margin:0 0 4px;font-size:13px;color:#4a6156">المادة الفعالة: '+esc(r.act)+'</p>':'')
+        +'<p style="margin:0 0 4px;font-size:13px;color:#4a6156">مجموعة المقاومة: <b>'+((r.g&&r.g.length)?esc(r.g.join(' · ')):'مش متصنّفة في البيانات')+'</b></p>'
+        +repWarn(r,a)
         +(r.note?'<p style="margin:0 0 4px;color:#4a6156">'+esc(r.note)+'</p>':'')
         +'<p style="margin:8px 0 0"><button type="button" class="btn" data-del="'+esc(r.id)+'" style="background:#f3e7e7;color:#8a2b2b;border:1px solid #e2c9c9;border-radius:999px;padding:7px 16px;font-family:inherit;font-weight:800;font-size:13px">امسح</button></p>'
         +'</div>';
@@ -98,7 +134,7 @@
   }
   function fillCrops(){
     var sel=document.getElementById('f-crop');
-    fetch('data/phi.json?v=289').then(function(r){return r.json()}).then(function(d){
+    fetch('data/phi.json?v=290').then(function(r){return r.json()}).then(function(d){
       var s={}; d.forEach(function(r){ s[r.crop]=1; });
       var crops=Object.keys(s).sort(function(a,b){return a.localeCompare(b,'ar')});
       sel.innerHTML=crops.map(function(c){return '<option>'+esc(c)+'</option>'}).join('');
@@ -107,19 +143,56 @@
   document.addEventListener('DOMContentLoaded',function(){
     document.getElementById('f-date').value=new Date().toISOString().slice(0,10);
     fillCrops(); render();
+    var pin=document.getElementById('f-prod');
+    pin.addEventListener('input',function(){
+      var q=pin.value.trim(), box=document.getElementById('f-grp');
+      if(!q){ box.innerHTML=''; return; }
+      loadData().then(function(res){
+        var m=matchTrade(q,res[1]);
+        if(!m.length){ box.innerHTML='<span style="color:#8a5b00">المستحضر ده مش في بياناتنا — مجموعة المقاومة هتفضل مجهولة، ومش بنخمّن.</span>'; return; }
+        var act=m[0].active, g=groupsFor(act,res[0])||[];
+        box.innerHTML='المادة الفعالة: <b>'+esc(act)+'</b><br>مجموعة المقاومة: <b>'+(g.length?esc(g.join(' · ')):'مش متصنّفة في البيانات')+'</b>'+(m.length>1?'<br><span style="font-size:12.5px">فيه '+m.length+' مستحضر بالاسم ده — اتأكد من التركيز.</span>':'');
+      });
+    });
+    loadData().then(function(res){
+      var lib=res[1]||[], dl=document.getElementById('f-prods'), seen={}, out=[];
+      lib.forEach(function(r){ if(!seen[r.trade]){ seen[r.trade]=1; out.push(r.trade); } });
+      out.sort(function(a,b){ return a.localeCompare(b,'ar'); });
+      dl.innerHTML=out.slice(0,1200).map(function(t){ return '<option value="'+esc(t)+'">'; }).join('');
+    });
     document.getElementById('f-save').addEventListener('click',function(){
       var crop=document.getElementById('f-crop').value, prod=document.getElementById('f-prod').value.trim();
       var date=document.getElementById('f-date').value, note=document.getElementById('f-note').value.trim();
       var msg=document.getElementById('f-msg');
       if(!prod||!date){ msg.textContent='اكتب اسم المبيد والتاريخ الأول.'; msg.style.color='#8a2b2b'; return; }
-      var a=read(); a.push({id:'f'+Date.now(),crop:crop,prod:prod,date:date,note:note}); write(a);
-      document.getElementById('f-prod').value=''; document.getElementById('f-note').value='';
-      msg.textContent='اتسجلت ✓'; msg.style.color='#1f7a4d'; render();
+      msg.textContent='بنحسب المجموعة…'; msg.style.color='#4a6156';
+      loadData().then(function(res){
+        var m=matchTrade(prod,res[1]), act=m.length?m[0].active:'', g=act?(groupsFor(act,res[0])||[]):[];
+        var a=read();
+        var prev=g.length?a.filter(function(x){ return x.crop===crop && (x.g||[]).some(function(k){ return g.indexOf(k)>-1; }); }):[];
+        a.push({id:'f'+Date.now(),crop:crop,prod:prod,date:date,note:note,act:act,g:g}); write(a);
+        document.getElementById('f-prod').value=''; document.getElementById('f-note').value='';
+        document.getElementById('f-grp').innerHTML='';
+        if(prev.length){
+          prev.sort(function(x,y){ return (y.date||'').localeCompare(x.date||''); });
+          msg.innerHTML='اتسجلت ✓ — بس خد بالك: نفس مجموعة المقاومة ('+esc(g.filter(function(k){ return (prev[0].g||[]).indexOf(k)>-1; }).join(' · '))+') استخدمتها في '+esc(fmt(prev[0].date))+' لنفس المحصول.';
+          msg.style.color='#8a5b00';
+        } else { msg.textContent='اتسجلت ✓'; msg.style.color='#1f7a4d'; }
+        render();
+      });
     });
   });
 })();
 </script>
 <section><div class="wrap">
+  <h2>ليه بنحذّر من تكرار نفس المجموعة</h2>
+  <div class="calc-card" style="max-width:600px">
+    <p>كل مادة فعالة ليها مجموعة كيميائية معروفة: FRAC للمبيدات الفطرية، IRAC للحشرات والأكاروسات، HRAC للحشائش.</p>
+    <p>لو رشيت نفس المجموعة على نفس المحصول ورا بعض، الآفة أو المرض بيقدر يقاومها، والرشة بعد كده بتبقى أضعف.</p>
+    <p>السجل بيقرا المادة الفعالة من بيانات الكتاب، ويجيب كود المجموعة من قوائم اللجان، وينبهك لو كررت نفس المجموعة على نفس المحصول.</p>
+    <p style="margin-bottom:0">المستحضر اللي مش في بياناتنا، أو مادته الفعالة مش متصنّفة، بيظهر «مش متصنّفة في البيانات» — ومش بنخمّن كود.</p>
+  </div>
+
   <h2>إزاي تستخدم سجل المزرعة</h2>
   <div class="calc-card" style="max-width:600px">
     <p>١. اختار المحصول.</p>
@@ -132,7 +205,7 @@
   <h2>ليه تسجل كل رشة</h2>
   <div class="calc-card" style="max-width:600px">
     <p>تعرف رشيت إيه وإمتى من غير ما تعتمد على الذاكرة.</p>
-    <p>تحسب باقي فترة الأمان قبل الحصاد من <a href="phi.html?v=289">عدّاد فترة الأمان</a>.</p>
+    <p>تحسب باقي فترة الأمان قبل الحصاد من <a href="phi.html?v=290">عدّاد فترة الأمان</a>.</p>
     <p style="margin-bottom:0">لما تشوف مشكلة في الأرض، ترجع للملاحظات وتعرف إيه اللي اتعمل قبلها.</p>
   </div>
 
@@ -148,17 +221,17 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=289">فهرس المحاصيل</a> · <a href="diseases-index.html?v=289">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=290">فهرس المحاصيل</a> · <a href="diseases-index.html?v=290">فهرس الأمراض</a></span>
   </div>
-  <span class="site-ver" id="site-ver">v=289</span>
+  <span class="site-ver" id="site-ver">v=290</span>
 </footer>
-<script src="js/agro-search.js?v=289"></script>
-<script src="js/defs.js?v=289"></script>
-<script src="js/site-widgets.js?v=289" defer></script>
-<script src="js/pwa-install.js?v=289" defer></script>
-<script src="js/agro-chat.js?v=289" defer></script>
-<script src="js/share.js?v=289" defer></script>
-<script src="js/splash.js?v=289" defer></script>
-<script src="js/visits.js?v=289" defer></script>
+<script src="js/agro-search.js?v=290"></script>
+<script src="js/defs.js?v=290"></script>
+<script src="js/site-widgets.js?v=290" defer></script>
+<script src="js/pwa-install.js?v=290" defer></script>
+<script src="js/agro-chat.js?v=290" defer></script>
+<script src="js/share.js?v=290" defer></script>
+<script src="js/splash.js?v=290" defer></script>
+<script src="js/visits.js?v=290" defer></script>
 </body>
 </html>
