@@ -213,7 +213,7 @@
         + '<div class="prod-active">'+esc(r.active)+(r.__ar?' — '+esc(r.__ar):'')+'</div>'
         + '<div class="prod-nums"><span>'+esc(r.rate.raw||'—')+'</span><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span><span>ص '+esc(r.book_page||'—')+'</span></div>'
         + (pdfHref(r)
-            ? '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">التفصيل في الملف: '+esc(r.file)+(r.pdf_page?' — صفحة '+esc(r.pdf_page):'')+'</a>'
+            ? '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">من كتاب أجروتك'+(r.pdf_page?' — صفحة '+esc(r.pdf_page):'')+'</a>'
             : '<span class="prod-src">الملف قيد الإضافة — المصدر: الكتاب'+(r.book_page?' صفحة '+esc(r.book_page):'')+'</span>')
         + '</div>';
     });
