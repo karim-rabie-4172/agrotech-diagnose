@@ -74,7 +74,7 @@
   var KEY='ag-visits-v1';
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function load(){ try{ return JSON.parse(localStorage.getItem(KEY)||'{}'); }catch(e){ return {}; } }
-  var NAMES={'index.html':'الرئيسية','library.html':'المكتبة','diseases-index.html':'فهرس الأمراض','products.html':'دليل المستحضرات','phi.html':'عدّاد فترة الأمان','mix.html':'حاسبة الخلط','farm.html':'سجل المزرعة','questions.html':'أسئلة الفلاحين','gallery.html':'معرض الصور','calendar.html':'تقويم الرش','when.html':'إمتى ترش','book2026.html':'كتاب 2026','crops.html':'فهرس المحاصيل'};
+  var NAMES={'index.html':'الرئيسية','library.html':'المكتبة','diseases-index.html':'فهرس الأمراض','products.html':'دليل المستحضرات','phi.html':'عدّاد فترة الأمان','mix.html':'حاسبة الخلط','farm.html':'سجل المزرعة','questions.html':'أسئلة الفلاحين','gallery.html':'معرض الصور','calendar.html':'تقويم الرش','when.html':'إمتى ترش','book2026.html':'كتاب 2026','crops.html':'فهرس المحاصيل','usage.html':'إحصائياتك','banned.html':'الممنوعات','actives.html':'المواد الفعالة','weeds.html':'الحشائش','control.html':'المكافحة','rotation.html':'الدورة الزراعية'};
   function nm(p){ if(NAMES[p]) return NAMES[p]; if(/^disease-/.test(p)) return 'صفحة مرض'; if(/^crop-/.test(p)) return 'صفحة محصول'; return p; }
   document.addEventListener('DOMContentLoaded',function(){
     var d=load();
@@ -104,7 +104,6 @@
 <script src="js/site-widgets.js?v=255" defer></script>
 <script src="js/pwa-install.js?v=255" defer></script>
 <script src="js/agro-chat.js?v=255" defer></script>
-<script src="js/agro-weather.js?v=255" defer></script>
 <script src="js/share.js?v=255" defer></script>
 <script src="js/splash.js?v=255" defer></script>
 <script src="js/visits.js?v=255" defer></script>
