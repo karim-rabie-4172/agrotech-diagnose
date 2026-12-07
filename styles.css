@@ -694,3 +694,5 @@
 /* section headings must clear the sticky search bar */
 section[id]{scroll-margin-top:118px}
 .sec-head{padding-top:6px}
+/* hero button order on mobile: stacked in the requested order */
+@media(max-width:560px){.hero-actions{display:flex;flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%;justify-content:center}}
