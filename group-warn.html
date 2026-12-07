@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تنبيه تكرار مجموعة المقاومة — متستخدمش نفس المجموعة مرتين | أجرو تيك</title>
+<meta name="description" content="سجّل آخر رشة على المحصول، والموقع يقولك مجموعة المقاومة (FRAC/IRAC/HRAC) اللي استخدمتها وينبهك لو هتستخدم نفس المجموعة تاني.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/group-warn.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أجرو تيك للتنمية الزراعية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="تنبيه تكرار مجموعة المقاومة | أجرو تيك">
+<meta property="og:description" content="سجّل رشّاتك، والموقع ينبهك لو بتكرر نفس مجموعة المقاومة.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/group-warn.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="أجرو تيك للتنمية الزراعية">
+<meta name="twitter:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<link rel="icon" href="/agrotech-diagnose/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32.png">
+<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=326">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=326">
+      <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=326"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=326">المعرض</a>
+      <a class="nav-cta" href="index.html?v=326#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=326">امتحن نفسك</a><a href="today.html?v=326">النهاردة</a><a href="rotation.html?v=326">الدورة الزراعية</a><a href="reports.html?v=326">البلاغات</a><a href="myfarm.html?v=326">مزرعتي</a><a href="weeds.html?v=326">الحشائش</a><a href="about.html?v=326">CV</a><a href="banned.html?v=326">الممنوعات</a><a href="audio.html?v=326">الصوتيات</a><a href="videos.html?v=326">الفيديوهات</a><a href="sources.html?v=326">المصادر</a></span>
+            <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
+    </div>
+  </div>
+</header>
+<div class="page-hero"><div class="wrap"><p class="kicker">مكافحة المقاومة</p><h1>تنبيه تكرار مجموعة المقاومة</h1><p>سجّل المادة اللي رشّيتها على المحصول. الموقع يعرف مجموعة المقاومة بتاعتها (FRAC / IRAC / HRAC) وينبهك لو هتستخدم نفس المجموعة تاني — لأن التكرار هو اللي بيولّد مقاومة.</p><div class="crop-index"><a href="farm.html">تبديل المجموعات</a><a href="actives.html">المادة الفعالة</a><a href="spray.html">حاسبة الرش</a></div></div></div>
+<section><div class="wrap">
+  <div class="calc-card" style="max-width:700px">
+    <p style="margin:0 0 8px"><label for="gw-crop" style="font-weight:800">المحصول</label><br>
+      <select id="gw-crop" style="width:100%;padding:11px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></select></p>
+    <p style="margin:0 0 8px"><label for="gw-act" style="font-weight:800">المادة الفعالة اللي رشّيتها</label><br>
+      <select id="gw-act" style="width:100%;padding:11px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></select></p>
+    <p style="margin:0"><button type="button" class="btn btn-gold" id="gw-go">سجّل الرشة</button></p>
+    <div id="gw-out" style="margin-top:14px"></div>
+  </div>
+  <div class="calc-card" style="max-width:700px;margin-top:16px">
+    <p style="margin:0 0 8px;font-weight:800">آخر الرشّات المسجّلة على الجهاز</p>
+    <div id="gw-hist" style="font-size:13.5px"></div>
+    <p style="margin:10px 0 0"><button type="button" class="btn" id="gw-clear" style="font-size:13px;padding:8px 12px">امسح السجل</button></p>
+    <p class="calc-disclaimer" style="margin:8px 0 0">السجل متخزّن على جهازك انت بس (مش مرفوع على أي سيرفر). المجموعات من تصنيف لجان FRAC/IRAC/HRAC، واللي مالوش تصنيف بنكتب «المجموعة غير مسجلة».</p>
+  </div>
+</div></section>
+<script>
+(function(){
+  var KEY='agrotech-spray-log';
+  var D=null, CROPS={}, cropSel=document.getElementById('gw-crop'), actSel=document.getElementById('gw-act'),
+      out=document.getElementById('gw-out'), hist=document.getElementById('gw-hist');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function load(){ try{ return JSON.parse(localStorage.getItem(KEY)||'[]'); }catch(e){ return []; } }
+  function save(l){ try{ localStorage.setItem(KEY,JSON.stringify(l.slice(-40))); }catch(e){} }
+  function fmt(ts){ var d=new Date(ts), p=function(n){return (n<10?'0':'')+n}; return p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear(); }
+  function gtext(g){ if(!g||!g.length) return 'المجموعة غير مسجلة'; return g.map(function(x){return x.c+' '+x.code}).join(' · '); }
+  function gkeys(g){ return (g||[]).map(function(x){return x.c+' '+x.code}); }
+  function renderActs(){
+    var list=(D.byCrop||{})[cropSel.value]||[];
+    actSel.innerHTML=list.map(function(x){return '<option value="'+esc(x.a)+'">'+esc(x.a)+(x.g&&x.g.length?(' — '+esc(gtext(x.g))):' — غير مسجلة')+'</option>'}).join('')||'<option value="">مفيش مواد مسجلة</option>';
+  }
+  function renderHist(){
+    var l=load();
+    if(!l.length){ hist.innerHTML='<p style="margin:0;color:#5c6f63">مفيش رشّات مسجّلة لسه.</p>'; return; }
+    hist.innerHTML=l.slice().reverse().map(function(r){
+      return '<div style="border-bottom:1px solid #e3ece5;padding:6px 0"><b>'+esc(CROPS[r.crop]||r.crop)+'</b> — '+esc(r.active)+' · '+esc(gtext(r.g))+' <span style="color:#6b7a6b">('+fmt(r.ts)+')</span></div>';
+    }).join('');
+  }
+  document.getElementById('gw-go').addEventListener('click',function(){
+    var ck=cropSel.value, a=actSel.value;
+    var list=(D.byCrop||{})[ck]||[];
+    var rec=list.filter(function(x){return x.a===a})[0];
+    if(!rec){ out.innerHTML=''; return; }
+    var now=Date.now(), gk=gkeys(rec.g);
+    var prev=load().filter(function(r){return r.crop===ck}).slice(-1)[0];
+    var h='';
+    if(!gk.length){
+      h='<div class="calc-card" style="background:#fff8e6;border-color:#e6c46a"><p style="margin:0;font-weight:800">المجموعة غير مسجلة</p><p style="margin:6px 0 0;font-size:13.5px">المادة «'+esc(a)+'» مش لها تصنيف FRAC/IRAC/HRAC في البيانات، فمش بنخمّن. راجع ملصق العبوة.</p></div>';
+    } else if(prev){
+      var pg=gkeys(prev.g), shared=gk.filter(function(x){return pg.indexOf(x)>=0});
+      if(shared.length){
+        h='<div class="calc-card" style="background:#fdecea;border-color:#e0a19a"><p style="margin:0;font-weight:800">تحذير: انت بتكرر نفس مجموعة المقاومة</p><p style="margin:6px 0 0;font-size:13.5px">آخر رشة على '+esc(CROPS[ck]||ck)+' كانت من مجموعة <b>'+esc(shared.join(' · '))+'</b> بتاريخ '+fmt(prev.ts)+' (المادة: '+esc(prev.active)+'). متستخدمش نفس المجموعة تاني — بدّل لمجموعة مختلفة.</p></div>';
+      } else {
+        h='<div class="calc-card" style="background:#eef7f0;border-color:#a9cfb4"><p style="margin:0;font-weight:800">تمام — مجموعة مختلفة</p><p style="margin:6px 0 0;font-size:13.5px">المجموعة الجديدة '+esc(gk.join(' · '))+'، وآخر رشة كانت '+esc(gtext(prev.g))+' بتاريخ '+fmt(prev.ts)+'.</p></div>';
+      }
+    } else {
+      h='<div class="calc-card" style="background:#eef7f0;border-color:#a9cfb4"><p style="margin:0;font-weight:800">اتسجلت — دي أول رشة على المحصول ده</p><p style="margin:6px 0 0;font-size:13.5px">المجموعة: '+esc(gk.join(' · '))+'</p></div>';
+    }
+    var l=load(); l.push({crop:ck,active:a,g:rec.g,ts:now}); save(l);
+    out.innerHTML=h; renderHist();
+  });
+  document.getElementById('gw-clear').addEventListener('click',function(){ save([]); out.innerHTML=''; renderHist(); });
+  Promise.all([
+    fetch('data/crop-actives.json?v=326').then(function(r){return r.json()}),
+    fetch('data/crops.json?v=326').then(function(r){return r.json()})
+  ]).then(function(res){
+    D=res[0]; var crops=res[1]||[];
+    crops.forEach(function(c){CROPS[c.key]=c.name});
+    var avail=crops.filter(function(c){return (D.byCrop||{})[c.key]});
+    cropSel.innerHTML=avail.map(function(c){return '<option value="'+c.key+'">'+esc(c.name)+'</option>'}).join('');
+    cropSel.addEventListener('change',renderActs);
+    renderActs(); renderHist();
+  }).catch(function(){ out.innerHTML='<p style="color:#8a3b2f">مش قادر أحمّل بيانات المجموعات. جرّب تحديث الصفحة.</p>'; });
+})();
+</script>
+
+<footer>
+  <div class="wrap foot">
+    <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+    <span><a href="crops.html?v=326">فهرس المحاصيل</a> · <a href="diseases-index.html?v=326">فهرس الأمراض</a></span>
+  </div>
+  <span class="site-ver" id="site-ver">v=326</span>
+</footer>
+<script src="js/agro-search.js?v=326"></script>
+<script src="js/defs.js?v=326"></script>
+<script src="js/site-widgets.js?v=326" defer></script>
+<script src="js/pwa-install.js?v=326" defer></script>
+<script src="js/agro-chat.js?v=326" defer></script>
+<script src="js/share.js?v=326" defer></script>
+<script src="js/splash.js?v=326" defer></script>
+<script src="js/visits.js?v=326" defer></script>
+</body>
+</html>
