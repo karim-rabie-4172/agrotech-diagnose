@@ -884,3 +884,19 @@ footer{padding-bottom:70px}
 /* شرائح المحاصيل جوه كروت عائلات الدورة: في سطر واحد بدل ما تتكوّم */
 .sl-row .crop-chip{display:inline-flex;flex:0 0 auto;width:auto;padding:6px 11px;border-radius:99px;font-size:12.5px;margin:4px 4px 0 0;line-height:1.4}
 .sl-row .crop-chip+.crop-chip{margin-inline-start:0}
+
+/* كروت «النهاردة» في الرئيسية */
+.daily{padding:18px 0 6px;background:#f3f7f2}
+.daily-grid{display:grid;gap:10px}
+@media(min-width:760px){.daily-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.daily-card{background:#fff;border:1px solid #e0e7dd;border-radius:16px;padding:14px}
+.daily-kicker{margin:0 0 8px;font-size:12px;font-weight:900;color:#c9a227;letter-spacing:.4px}
+.daily-photo{display:block;border-radius:12px;overflow:hidden;background:#0b2e22}
+.daily-photo img{display:block;width:100%;max-height:190px;object-fit:cover}
+.daily-name{margin:10px 0 2px;font-size:16px;font-weight:900;color:#0b2e22;line-height:1.5}
+.daily-sub{margin:0 0 8px;font-size:12.5px;color:#5b6b62;font-weight:700}
+.daily-row{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;padding:5px 0;border-bottom:1px dashed #eef1ec;color:#41564a}
+.daily-row b{color:#0b2e22;text-align:left;font-weight:800}
+.daily-note{margin:8px 0 0;font-size:12px;line-height:1.85;color:#5b6b62}
+.daily-en{direction:ltr;unicode-bidi:embed}
+.daily-link{display:inline-block;margin-top:10px;font-size:13px;font-weight:800;color:#155f45;text-decoration:none}

@@ -1,8 +1,8 @@
 /* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
    الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
    الصور و PDF: الكاش الأول. */
-const CACHE_NAME='agrotech-pwa-v234';
-const V='234';
+const CACHE_NAME='agrotech-pwa-v235';
+const V='235';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
@@ -17,7 +17,7 @@ const CORE=[
   './data/disease-images.json?v='+V,'./data/quiz-pool.json?v='+V,'./data/glossary.json?v='+V,'./data/fertilization.json?v='+V
 ];
 /* الملفات الكبيرة (المكتبة وكتاب 2026) بتتكاش أول مرة تتفتح، أو لما المستخدم يدوس «نزّل الموقع» */
-const HEAVY=['./data/library.json','./data/book2026.json','./data/products.json','./data/rates.json','./data/extra-pests.json','./data/actives-ar.json'];
+const HEAVY=['./data/daily-pool.json','./data/library.json','./data/book2026.json','./data/products.json','./data/rates.json','./data/extra-pests.json','./data/actives-ar.json'];
 
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE_NAME)
