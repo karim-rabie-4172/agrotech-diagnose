@@ -1,12 +1,12 @@
 /* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
    الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
    الصور و PDF: الكاش الأول. */
-const CACHE_NAME='agrotech-pwa-v261';
-const V='261';
+const CACHE_NAME='agrotech-pwa-v262';
+const V='262';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
-  './calendar.html','./when.html','./phi.html','./gallery.html','./usage.html','./farm.html','./mix.html','./questions.html','./banned.html','./actives.html','./products.html','./camera.html',
+  './calendar.html','./when.html','./phi.html','./gallery.html','./usage.html','./farm.html','./mix.html','./questions.html','./daily.html','./banned.html','./actives.html','./products.html','./camera.html',
   './spray-weather.html','./reports.html','./rotation.html','./today.html','./quiz.html','./diagnose.html','./nutrients.html','./compare.html',
   './terms.html','./audio.html','./about.html','./sources.html','./stats.html','./log.html','./fert.html',
   './styles.css?v='+V,'./manifest.json','./icons/agrotech-icon.svg','./favicon.ico','./icons/agrotech-32.png','./icons/agrotech-180.png','./icons/brand/logo-emblem-sm.png','./audio/intro.mp3?v='+V,
@@ -14,7 +14,7 @@ const CORE=[
   './js/agro-weather.js?v='+V,'./js/book2026.js?v='+V,'./js/crop-tiles.js?v='+V,'./js/splash.js?v='+V,'./js/share.js?v='+V,'./js/visits.js?v='+V,'./js/season.js?v='+V,
   './data/crops.json?v='+V,'./data/crop-counts.json?v='+V,'./data/weeds.json?v='+V,'./data/calendar.json?v='+V,
   './data/spray-program.json?v='+V,'./data/active-groups.json?v='+V,'./data/banned-pesticides.json?v='+V,
-  './data/disease-images.json?v='+V,'./data/quiz-pool.json?v='+V,'./data/glossary.json?v='+V,'./data/phi.json?v='+V,'./data/fertilization.json?v='+V
+  './data/disease-images.json?v='+V,'./data/quiz-pool.json?v='+V,'./data/glossary.json?v='+V,'./data/phi.json?v='+V,'./data/daily-articles.json?v='+V,'./data/fertilization.json?v='+V
 ];
 /* الملفات الكبيرة (المكتبة وكتاب 2026) بتتكاش أول مرة تتفتح، أو لما المستخدم يضغط «نزّل الموقع» */
 const HEAVY=['./data/daily-pool.json','./data/library.json','./data/book2026.json','./data/products.json','./data/rates.json','./data/extra-pests.json','./data/actives-ar.json'];
