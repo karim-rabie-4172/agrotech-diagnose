@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=210">
+<link rel="stylesheet" href="styles.css?v=211">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,23 +51,23 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=210#about">عن الشركة</a></li>
-        <li><a href="index.html?v=210#services">خدماتنا</a></li>
-        <li><a href="index.html?v=210#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=210">المحاصيل</a></li>
-        <li><a href="library.html?v=210">المكتبة</a></li>
-        <li><a href="spray.html?v=210">الأدوات</a></li>
-        <li><a href="actives.html?v=210">المادة الفعالة</a></li>
-        <li><a href="control.html?v=210">إرشادات</a></li>
-        <li><a href="gallery.html?v=210">المعرض</a></li>
-        <li><a href="audio.html?v=210">الصوتيات</a></li>
-        <li><a href="banned.html?v=210">الممنوعات</a></li>
-        <li><a href="camera.html?v=210">شخّص نباتك</a></li>
+        <li><a href="index.html?v=211#about">عن الشركة</a></li>
+        <li><a href="index.html?v=211#services">خدماتنا</a></li>
+        <li><a href="index.html?v=211#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=211">المحاصيل</a></li>
+        <li><a href="library.html?v=211">المكتبة</a></li>
+        <li><a href="spray.html?v=211">الأدوات</a></li>
+        <li><a href="actives.html?v=211">المادة الفعالة</a></li>
+        <li><a href="control.html?v=211">إرشادات</a></li>
+        <li><a href="gallery.html?v=211">المعرض</a></li>
+        <li><a href="audio.html?v=211">الصوتيات</a></li>
+        <li><a href="banned.html?v=211">الممنوعات</a></li>
+        <li><a href="camera.html?v=211">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="gallery.html?v=210">المعرض</a>
-      <a class="nav-cta" href="index.html?v=210#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=210">CV</a><a href="banned.html?v=210">الممنوعات</a><a href="audio.html?v=210">الصوتيات</a><a href="sources.html?v=210">المصادر</a></span>
+    <a class="nav-cta" href="gallery.html?v=211">المعرض</a>
+      <a class="nav-cta" href="index.html?v=211#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=211">CV</a><a href="banned.html?v=211">الممنوعات</a><a href="audio.html?v=211">الصوتيات</a><a href="sources.html?v=211">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -104,6 +104,12 @@
             <option value="">مش متأكد</option>
           </select>
         </label>
+        <label class="field" style="margin-top:10px">
+          <span>أو اكتب الأعراض / اسم المرض اللي شايفه</span>
+          <input id="sym" type="search" placeholder="مثال: بقع بنية على الأوراق السفلية" autocomplete="off" style="width:100%">
+        </label>
+        <button class="btn" id="sym-go" type="button" style="margin-bottom:8px">رشّح من مكتبة الأمراض</button>
+        <div id="sym-out" style="margin-bottom:14px"></div>
         <button class="btn btn-gold" id="go" disabled>شخّص الصورة</button>
         <button class="btn-link" id="reset" hidden>صورة تانية</button>
         <p class="diag-status" id="status"></p>
@@ -287,7 +293,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=210">شوف المكتبة</a>';
+          : ' <a href="library.html?v=211">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
@@ -371,8 +377,70 @@
   }
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=210" defer></script>
-<script src="js/agro-chat.js?v=210" defer></script>
-<script src="js/crop-tiles.js?v=210" defer></script>
+<script src="js/site-widgets.js?v=211" defer></script>
+<script src="js/agro-chat.js?v=211" defer></script>
+<script src="js/crop-tiles.js?v=211" defer></script>
+
+<script>
+/* ترشيح محلي من مكتبة صور الأمراض — من غير أي خدمة خارجية ولا تخمين: مطابقة نصية على أسماء الأمراض والأعراض */
+(function(){
+  var box=document.getElementById('sym-out'), inp=document.getElementById('sym'),
+      btn=document.getElementById('sym-go'), cropSel=document.getElementById('crop');
+  var dimgs=null, lib=null;
+  function norm(s){
+    return String(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[أإآٱ]/g,'ا')
+      .replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[^\u0600-\u06FF0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+  }
+  function load(){
+    return Promise.all([
+      fetch('data/disease-images.json?v=211').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=211').then(function(r){return r.json()}).catch(function(){return []})
+    ]).then(function(a){ dimgs=a[0]||[]; lib=a[1]||[]; });
+  }
+  function run(){
+    var q=norm(inp.value), crop=cropSel.value?norm(cropSel.value):'';
+    if(q.length<3){ box.innerHTML='<p class="diag-status">اكتب 3 حروف على الأقل.</p>'; return; }
+    box.innerHTML='<p class="diag-status">بندوّر في المكتبة…</p>';
+    (dimgs&&lib?Promise.resolve():load()).then(function(){
+      var toks=q.split(' ').filter(function(w){return w.length>=3});
+      var allowed={};
+      lib.forEach(function(r){
+        if(crop && norm(r.crop).indexOf(crop)<0 && crop.indexOf(norm(r.crop).replace(/^ال/,''))<0) return;
+        allowed[norm(r.pest)]=(allowed[norm(r.pest)]||0)+1;
+      });
+      var hits=[];
+      dimgs.forEach(function(d){
+        var names=[d.disease].concat(d.aliases||[]), n=0;
+        names.forEach(function(nm){
+          var nn=norm(nm); if(!nn) return;
+          toks.forEach(function(t){ if(nn.indexOf(t)>-1) n+=2; });
+        });
+        if(!n) return;
+        var k=norm(d.disease), cnt=allowed[k]||0;
+        if(crop && !cnt) return;
+        hits.push({d:d,n:n,cnt:cnt});
+      });
+      Object.keys(allowed).forEach(function(k){
+        if(hits.some(function(h){return norm(h.d.disease)===k})) return;
+        toks.forEach(function(t){ if(k.indexOf(t)>-1){ hits.push({d:{disease:k,img:''},n:1,cnt:allowed[k]}); } });
+      });
+      hits.sort(function(a,b){ return b.n-a.n || b.cnt-a.cnt });
+      hits=hits.slice(0,8);
+      if(!hits.length){ box.innerHTML='<p class="diag-status">مفيش تطابق في المكتبة. جرّب كلمة أبسط (مثال: بياض، صدأ، عفن) أو اختار المحصول.</p>'; return; }
+      box.innerHTML='<div class="group-head"><h3>احتمالات من المكتبة</h3><span class="group-count">'+hits.length+'</span></div>'
+        +'<div class="prod-grid">'+hits.map(function(h){
+          var nm=h.d.disease, img=h.d.img?'<img class="prod-img" src="'+h.d.img+'" alt="'+nm+'" loading="lazy">':'';
+          return '<div class="prod prod-nut">'+img
+            +'<div class="prod-top"><b>'+nm+'</b><span class="prod-use">'+(h.cnt?h.cnt+' مستحضر':'من المكتبة')+'</span></div>'
+            +'<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'&v=211">المستحضرات والمعدلات ←</a></span>'
+            +'</div>';
+        }).join('')+'</div>'
+        +'<p class="diag-note">ده ترشيح بالاسم من مكتبة الموقع — مش تشخيص. التأكيد النهائي بمعاينة حقلية أو صورة واضحة.</p>';
+    });
+  }
+  btn.addEventListener('click',run);
+  inp.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); run(); } });
+})();
+</script>
 </body>
 </html>
