@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=123">
-<script src="js/agro-search.js?v=123"></script>
+<link rel="stylesheet" href="styles.css?v=124">
+<script src="js/agro-search.js?v=124"></script>
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -50,14 +50,14 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=123">
+    <a class="brand" href="index.html?v=124">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=123"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=123">المعرض</a>
-      <a class="nav-cta" href="index.html?v=123#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=124"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=124">المعرض</a>
+      <a class="nav-cta" href="index.html?v=124#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -69,9 +69,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=123">المحاصيل</a>
-      <a href="actives.html?v=123">المادة الفعالة</a>
-      <a href="spray.html?v=123">حاسبة الرش</a>
+      <a href="crop.html?v=124">المحاصيل</a>
+      <a href="actives.html?v=124">المادة الفعالة</a>
+      <a href="spray.html?v=124">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -98,7 +98,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v=123</span>
+  <span class="site-ver" id="site-ver">v=124</span>
 </footer>
 
 <script>
@@ -179,8 +179,64 @@
     var href='pdf/'+encodeURIComponent(file)+(page?'#page='+page:'');
     return '<a href="'+href+'" target="_blank" rel="noopener" style="'+st+'">ص '+esc(label||page||'—')+'</a>';
   }
+  function renderExtra(e){
+    var x=e.ref||{};
+    var img=e.img
+      ? '<figure class="dis-fig"><img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy">'
+        +'<figcaption>'
+        + (x.image_note? '<b style="color:#a15c00">'+esc(x.image_note)+'</b><br>':'')
+        + 'صورة: '+esc(x.image_credit||'')+(x.image_license?' — '+esc(x.image_license):'')
+        + (x.image_source? ' · <a href="'+esc(x.image_source)+'" target="_blank" rel="noopener">المصدر</a>':'')
+        + '</figcaption></figure>'
+      : '';
+    var crops=(x.crops||[]);
+    var html='<div class="dis-imgs">'+img+'</div>'
+      +'<div class="group-head"><h3>'+esc(e.name)+'</h3><span class="group-count">'+esc(x.type||'')+(x.name_en?' · '+esc(x.name_en):'')+'</span></div>'
+      +'<div class="calc-card" style="margin-bottom:14px">'
+      + '<p style="margin:0 0 8px"><b>المحاصيل:</b> '+crops.map(esc).join(' · ')+'</p>'
+      + (x.symptoms?'<p style="margin:0 0 8px"><b>الأعراض:</b> '+esc(x.symptoms)+'</p>':'')
+      + (x.timing?'<p style="margin:0"><b>وقت الإصابة:</b> '+esc(x.timing)+'</p>':'')
+      + '</div>';
+    var c=x.control||{};
+    if(c.cultural||c.biological||c.chemical){
+      html+='<div class="group-head"><h3>المكافحة</h3><span class="group-count">زراعية · حيوية · كيماوية</span></div><div class="calc-card" style="margin-bottom:14px">'
+        + (c.cultural?'<p style="margin:0 0 8px"><b>زراعية:</b> '+esc(c.cultural)+'</p>':'')
+        + (c.biological?'<p style="margin:0 0 8px"><b>حيوية:</b> '+esc(c.biological)+'</p>':'')
+        + (c.chemical?'<p style="margin:0"><b>كيماوية:</b> '+esc(c.chemical)+'</p>':'')
+        + '</div>';
+    }
+    var prods=x.products||[];
+    if(prods.length){
+      html+='<div class="group-head"><h3>أسماء تجارية وجرعات</h3><span class="group-count">'+prods.length+'</span></div><div class="act-list">';
+      prods.forEach(function(r){
+        html+='<div class="act-row"><div class="act-main"><b>'+esc(r.trade||'—')+'</b>'
+          +'<span class="act-meta">'+esc(r.active||'')+(r.form?' · '+esc(r.form):'')+(r.rate?' · '+esc(r.rate):'')+'</span></div>'
+          +'<div class="act-nums"><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span></div>'
+          +'<div style="flex-basis:100%;font-size:11.5px;'+(r.unofficial?'color:#a15c00':'color:#5d7a5d')+'">'+esc(r.label)+'</div>'
+          +(r.note?'<div style="flex-basis:100%;font-size:11.5px;color:#8a978c">'+esc(r.note)+'</div>':'')
+          +'</div>';
+      });
+      html+='</div>';
+    } else {
+      html+='<div style="border:1px solid #e0b84c;background:#fff8e6;color:#7a5a00;border-radius:12px;padding:10px 12px;margin:10px 0;font-size:13px;line-height:1.7"><b>مفيش مبيد معتمد في التوصيات</b> — المكافحة الزراعية والحيوية هي المتاحة، وأي جرعة متداولة على الإنترنت غير رسمية.</div>';
+    }
+    if((x.actives||[]).length){
+      html+='<p style="font-size:13px;color:#4b7a4b;margin:10px 0"><b>مواد فعالة مرتبطة:</b> '+x.actives.map(esc).join(' · ')+'</p>';
+    }
+    if((x.sources||[]).length){
+      html+='<div class="group-head"><h3>المصادر</h3><span class="group-count">'+x.sources.length+'</span></div><div class="calc-card">';
+      x.sources.forEach(function(sr){
+        html+='<p style="margin:0 0 6px;font-size:13px">'+esc(sr.title)+(sr.publisher?' — '+esc(sr.publisher):'')
+          +(sr.url?' · <a href="'+esc(sr.url)+'" target="_blank" rel="noopener">المصدر</a>':'')+'</p>';
+      });
+      html+='</div>';
+    }
+    res.innerHTML=html;
+  }
   function render(name){
-    var e=AS.pestFind(name), key=e?e.key:norm(name);
+    var e=AS.pestFind(name);
+    if(e && e.extra){ renderExtra(e); return; }
+    var key=e?e.key:norm(name);
     var rows=byKey[key]||[];
     var nm=e?e.name:(NAME[key]||name);
     var minorWarn = rows.some(function(r){ return r.file==='annex7-10.pdf'; })
@@ -248,6 +304,7 @@
     var g=AS.groupFor(term);
     if(g){ var gc=AS.groupCards(g); res.innerHTML=gc.html; st.textContent=gc.count+' نتيجة في مجموعة '+gc.title; return; }
     var hits=AS.diseases(term,10).map(function(d){ return AS.pestFind(d.name); }).filter(Boolean);
+    AS.extraMatch(term,6).forEach(function(x){ var ee=AS.pestFind(x.name); if(ee) hits.unshift(ee); });
     var seen={}, uniq=[];
     hits.forEach(function(e){ if(!seen[e.key]){ seen[e.key]=1; uniq.push(e); } });
     if(!uniq.length){ res.innerHTML='<p class="calc-out">مفيش مرض أو حشرة بالاسم ده. جرّب جزء من الاسم، أو دوّر في المكتبة.</p>'; st.textContent='مفيش نتايج.'; return; }
@@ -267,8 +324,8 @@
     if(!AS){ return setTimeout(start,150); }
     AS.load().then(function(){
       AS.pestIndex();
-      fetch('data/disease-images.json?v=123').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
-      fetch('data/library.json?v=123').then(function(r){return r.json()}).then(function(raw){
+      fetch('data/disease-images.json?v=124').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
+      fetch('data/library.json?v=124').then(function(r){return r.json()}).then(function(raw){
         (raw||[]).map(libRow).forEach(function(r){
           if(!r.pest) return;
           var e=AS.pestFind(r.pest);

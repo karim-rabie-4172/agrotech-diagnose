@@ -138,13 +138,15 @@
       fetch('data/disease-images.json?v=3').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/growth.json?v=1').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
       fetch('data/crops.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=1').then(function(r){return r.json()}).catch(function(){return {items:[]}})
+      fetch('data/nutrient-images.json?v=1').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=124').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
       cache.ar=a[2]||{}; cache.nuts=a[3]||[]; cache.dimgs=a[4]||[];
       cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[];
       cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x; });
+      cache.extra=(a[8]||[]);
       cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
@@ -378,6 +380,22 @@
       return e;
     });
     out=out.filter(Boolean);
+    var seenKey={};
+    out.forEach(function(e){ seenKey[e.key]=1; });
+    (cache.extra||[]).forEach(function(x){
+      if(!x||!x.name) return;
+      var k=norm(x.name);
+      if(seenKey[k]) return;
+      seenKey[k]=1;
+      var crops={};
+      (x.crops||[]).forEach(function(c){ crops[c]={name:c,n:1,pages:[],trades:[],actives:[]}; });
+      out.push({key:k, name:x.name, n:(x.products||[]).length, crops:crops,
+                cropList:Object.keys(crops).map(function(c){ return crops[c]; }),
+                cropCount:Object.keys(crops).length,
+                trades:(x.products||[]).map(function(pr){ return pr.trade; }).filter(Boolean).slice(0,10),
+                actives:(x.actives||[]).slice(0,6),
+                files:{}, fileList:[], img:x.image||'', extra:true, ref:x});
+    });
     out.sort(function(a,b){ return b.cropCount-a.cropCount || b.n-a.n; });
     cache.__pidx=out; cache.__pidxBy={};
     out.forEach(function(e){ cache.__pidxBy[e.key]=e; });
@@ -423,7 +441,7 @@
       var acts=((e&&e.actives)||d.actives||[]).slice(0,2).join('، ');
       html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(nm)+'">'
         + (img?'<img class="prod-img" src="'+esc(img)+'" alt="'+esc(nm)+'" loading="lazy">':'')
-        + '<div class="prod-top"><b>'+esc(nm)+'</b><span class="prod-use">'+((e&&e.n)||d.n)+' مبيد</span></div>'
+        + '<div class="prod-top"><b>'+esc(nm)+'</b><span class="prod-use">'+((e&&e.extra&&!e.n)?'بدون مبيد معتمد':(((e&&e.n)||d.n)+' مبيد'))+'</span></div>'
         + '<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+cc+' محصول</div>'
         + '<div class="prod-active">'+esc(crops+more)+'</div>'
         + (trades?'<div class="prod-nums"><span>'+esc(trades)+'</span></div>':'')
@@ -655,11 +673,30 @@
   }
 
   /* النتيجة الموحّدة: نفس المكوّنات ونفس الترتيب في الرئيسية والمكتبة ودليل المادة الفعالة */
+  function extraMatch(term, limit){
+    var t=norm(term), out=[];
+    if(!t||t.length<2) return out;
+    var vs=variants(term);
+    (cache.extra||[]).forEach(function(x){
+      if(!x||!x.name) return;
+      var names=[x.name].concat(x.aliases||[]).map(norm), best=99;
+      names.forEach(function(nm){
+        if(!nm) return;
+        if(nm===t||vs.indexOf(nm)>-1) best=0;
+        else if(nm.indexOf(t)===0||(t.length>=3&&nm.indexOf(t)>-1)) { if(best>1) best=1; }
+      });
+      if(best<99) out.push({e:x,s:best});
+    });
+    out.sort(function(a,b){ return a.s-b.s; });
+    return out.slice(0, limit||6).map(function(x){ return x.e; });
+  }
+
   function searchBlock(term, opts){
     opts=opts||{};
     var t=norm(term), ts=squash(term);
     if(t.length<2) return {html:'', total:0};
     var prods=rows(term,40), nut=nutrients(term,6), dis=diseases(term,6), grow=growth(term,30);
+    extraMatch(term,4).forEach(function(x){ dis.push({name:x.name}); });
     var grp=groupFor(term), gres=grp?groupCards(grp):null;
     var html=(gres&&gres.html)?gres.html:'';
     var total=(gres&&gres.count?gres.count:0)+prods.length+nut.length+dis.length+grow.length;
@@ -743,5 +780,5 @@
     return {show:show};
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
 })();
