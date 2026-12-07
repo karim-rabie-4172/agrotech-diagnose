@@ -15,6 +15,7 @@
   function hayRow(r){
     if(r.__h) return r.__h;
     var h=[r.trade,r.active,r.active_ar,r.crop,r.pest,r.pest_type,r.rate,r.reg_no,r.form,r.conc,r.who];
+    if(window.AgroGroups){ (AgroGroups.forActive(r.active)||[]).forEach(function(g){ h.push(g.committee+' '+g.code) }) }
     r.__h=h.filter(Boolean).map(function(x){ return norm(x) });
     return r.__h;
   }
@@ -45,7 +46,8 @@
       + '<div class="bk-use">'+crop+' — '+esc(r.pest||'—')+(r.pest_type?' <span class="bk-type">'+esc(r.pest_type)+'</span>':'')+'</div>'
       + '<div class="bk-nums"><span>المعدل: '+esc(r.rate||'—')+'</span><span>أمان '+(r.phi!=null?r.phi+' يوم':'—')+'</span>'
       + '<span>تسجيل '+(r.reg_no?esc(r.reg_no):'—')+'</span><span>WHO '+(r.who?esc(r.who):'—')+'</span>'
-      + '<span class="prod-src">ص '+esc(r.page||'—')+'</span>'+confTag(r.conf)+'</div>'
+      + '<span class="prod-src">ص '+esc(r.page||'—')+'</span>'
+      + '<span class="bk-grp">'+(window.AgroGroups?AgroGroups.html(r.active,[r.pest_type]):'—')+'</span>'+confTag(r.conf)+'</div>'
       + '</div>';
   }
 
@@ -98,7 +100,7 @@
     elSt.textContent=list.length+' صف';
   }
 
-  fetch('data/book2026.json?v=198').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/book2026.json?v=199').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{};
     rows=[];
     (d.products||[]).forEach(function(p){

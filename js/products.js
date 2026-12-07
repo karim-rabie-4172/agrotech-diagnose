@@ -32,6 +32,8 @@
     (p.pest_types||[]).forEach(function(t){ h.push(norm(t)); });
     if(p.x){ Object.keys(p.x).forEach(function(k){ var v=p.x[k]; if(v){ h.push(norm(v)); h.push(squash(v)); } }); }
     (ARI[norm(p.active)]||[]).forEach(function(a){ h.push(norm(a)); h.push(squash(a)); });
+    var GG=(window.AgroGroups&&AgroGroups.forActive)?AgroGroups.forActive(p.active):[];
+    GG.forEach(function(g){ h.push(norm(g.committee+' '+g.code)); h.push(squash(g.committee+g.code)); });
     p.__hay=h; return h;
   }
   /* بيشيل "ال" من أول الكلمات عشان «ذبابة بيضاء» تلاقي «الذبابة البيضاء» */
@@ -100,6 +102,7 @@
     if(reg) extra.push('تسجيل: '+reg);
     if(who) extra.push('WHO: '+who);
     if(p.form||p.conc) extra.push((p.form||'')+(p.conc?' '+p.conc:''));
+    if(window.AgroGroups) extra.push('المجموعة: '+AgroGroups.label(p.active, p.pest_types||[]));
     if(p.x){ if(p.x.company) extra.push('الشركة: '+p.x.company); if(p.x.group) extra.push('المجموعة: '+p.x.group); }
     var line=seen.length?('<span class="acc-rates">المعدل: '+esc(seen.slice(0,3).join(' / '))+(seen.length>3?' …':'')+'</span>'):'';
     var ex=extra.length?('<span class="acc-rates">'+esc(extra.join(' · '))+'</span>'):'';
@@ -210,7 +213,7 @@
   function load26(){
     if(b26ready||loading26) return;
     loading26=true;
-    fetch('data/book2026.json?v=198').then(function(r){ return r.json() }).then(function(d){
+    fetch('data/book2026.json?v=199').then(function(r){ return r.json() }).then(function(d){
       meta26=d.meta||{};
       (meta26.sections||[]).forEach(function(s){ SECNAME[s.key]=s.name; });
       b26=(d.products||[]).map(function(p){ p.yr=2026; return p; });
@@ -220,14 +223,14 @@
   }
 
   var ARI={};
-  fetch('data/actives-ar.json?v=198').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/actives-ar.json?v=199').then(function(r){ return r.json() }).then(function(d){
     Object.keys(d||{}).forEach(function(en){ ARI[norm(en)]=d[en]||[]; });
     base.forEach(function(p){ p.__hay=null; });
     b26.forEach(function(p){ p.__hay=null; });
     run();
   }).catch(function(){});
 
-  fetch('data/products.json?v=198').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=199').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; base=d.products||[];
     refreshAll();
     var qs=new URLSearchParams(location.search);

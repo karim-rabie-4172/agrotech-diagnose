@@ -36,9 +36,14 @@
   }
   function render(){
     var a=rowsOf(picks[0]), b=rowsOf(picks[1]);
-    var defs=[['الاسم التجاري','trade'],['المادة الفعالة','active'],['المادة الفعالة بالعربي','active_ar'],['التركيز/التحضير','form'],
+    var defs=[['الاسم التجاري','trade'],['المادة الفعالة','active'],['المادة الفعالة بالعربي','active_ar'],['مجموعة المقاومة (FRAC/IRAC/HRAC)','group'],['التركيز/التحضير','form'],
               ['المحاصيل المسجّل عليها','crops'],['عدد المحاصيل','n'],['المعدل','rate'],['فترة الأمان (PHI)','phi'],['صفحة الكتاب','page']];
     var body=defs.map(function(d){
+      if(d[1]==='group'){
+        var g0=(picks[0]&&window.AgroGroups)?AgroGroups.html(picks[0].active,[]):'—';
+        var g1=(picks[1]&&window.AgroGroups)?AgroGroups.html(picks[1].active,[]):'—';
+        return '<tr><th>'+d[0]+'</th><td>'+g0+'</td><td>'+g1+'</td></tr>';
+      }
       return '<tr><th>'+d[0]+'</th><td>'+(picks[0]?esc(a[d[1]]):'—')+'</td><td>'+(picks[1]?esc(b[d[1]]):'—')+'</td></tr>';
     }).join('');
     root.innerHTML='<div class="cmp-heads">'+panel(0)+panel(1)+'</div>'
@@ -64,7 +69,7 @@
     });
   }
 
-  fetch('data/products.json?v=198').then(function(r){return r.json()}).then(function(d){
+  fetch('data/products.json?v=199').then(function(r){return r.json()}).then(function(d){
     ALL=d.products||[];
     var qs=new URLSearchParams(location.search), a=qs.get('a'), b=qs.get('b');
     if(a) picks[0]=ALL.filter(function(p){return p.id===a})[0]||null;

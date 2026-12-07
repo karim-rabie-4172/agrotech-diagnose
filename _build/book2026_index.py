@@ -57,6 +57,12 @@ def main():
     m25_trade = collections.defaultdict(list)
     for p in p25: m25_trade[norm(p['trade'])].append(p)
 
+    # نوع الآفة تصنيف للآفة نفسها: نوحّده بالأغلبية بدل ما يورّث غلط من القسم
+    import collections as _c
+    _pt=_c.defaultdict(_c.Counter)
+    for r in rows:
+        if r.get('pest'): _pt[r['pest']][r.get('pest_type')]+=1
+    PTYPE={k:(v.most_common(1)[0][0] if v.most_common(1)[0][0] else None) for k,v in _pt.items()}
     prods, bykey = {}, {}
     sec_counts = collections.Counter()
     for r in rows:
@@ -88,7 +94,8 @@ def main():
         p['crops'].append({
             'crop': crop, 'crop_key': crop_key,
             'section': sec['key'] if sec else '',
-            'pest': (r.get('pest') or ''), 'pest_type': (r.get('pest_type') or ''),
+            'pest': (r.get('pest') or ''),
+            'pest_type': (PTYPE.get(r.get('pest')) or r.get('pest_type') or ('حشائش' if r.get('chapter')=='herbicides' else '')),
             'chapter': r.get('chapter') or '',
             'rate': (r.get('rate_raw') or r.get('rate') or ''), 'rate_calc': (r.get('rate') or ''),
             'phi': r.get('phi_days'), 'who': r.get('who_class'),
