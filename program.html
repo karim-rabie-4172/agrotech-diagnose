@@ -23,22 +23,40 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=219">
+<link rel="stylesheet" href="styles.css?v=220">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+<style>
+.grp-chip{background:#eef4ee;color:#0b2e22;border:1px solid #cfe0d0;border-radius:999px;padding:2px 8px;font-size:11.5px;font-weight:700}
+.wa-mini{color:#128c7e;font-weight:700;font-size:12px;text-decoration:none;border:1px solid #bfe3dc;border-radius:999px;padding:2px 9px}
+.plan-row{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid #e2e6e0;border-radius:12px;padding:10px 12px;margin-bottom:8px}
+.plan-n{width:26px;height:26px;flex:0 0 26px;border-radius:50%;background:#0b2e22;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px}
+.plan-body{flex:1;min-width:0}
+.plan-sel{width:100%;margin-top:6px;padding:8px 10px;border:1px solid #cfd8d0;border-radius:10px;font:inherit;font-size:13.5px;background:#fff}
+.plan-meta{font-size:12px;color:#5b6b62;margin-top:6px;line-height:1.7}
+.res-warn-box{background:#fff4e5;border:1px solid #f0c98a;border-radius:12px;padding:10px 12px;margin:8px 0;font-size:13px;line-height:1.8;color:#7a4b00}
+.res-warn-box p{margin:4px 0}
+.res-ok{background:#eef7ee;border:1px solid #c8e2c8;border-radius:12px;padding:9px 12px;margin:8px 0;font-size:13px;color:#1d5c1d}
+@media print{
+  header,.nav,.nav-quick,footer,.lib-search,.chat-fab,.wa-fab,#p-q,#p-crop,#plan-auto,#plan-wa,#plan-print,.page-hero p,.crop-index,.wa-mini{display:none!important}
+  .plan-sel{border:none;background:#fff;padding:0;font-weight:600}
+  .plan-row{break-inside:avoid;border:1px solid #ccc}
+  body{background:#fff}
+}
+</style>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=219">
+    <a class="brand" href="index.html?v=220">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=219"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=219">المعرض</a>
-      <a class="nav-cta" href="index.html?v=219#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="reports.html?v=219">البلاغات</a><a href="myfarm.html?v=219">مزرعتي</a><a href="weeds.html?v=219">الحشائش</a><a href="about.html?v=219">CV</a><a href="banned.html?v=219">الممنوعات</a><a href="audio.html?v=219">الصوتيات</a><a href="sources.html?v=219">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=220"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=220">المعرض</a>
+      <a class="nav-cta" href="index.html?v=220#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="reports.html?v=220">البلاغات</a><a href="myfarm.html?v=220">مزرعتي</a><a href="weeds.html?v=220">الحشائش</a><a href="about.html?v=220">CV</a><a href="banned.html?v=220">الممنوعات</a><a href="audio.html?v=220">الصوتيات</a><a href="sources.html?v=220">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -50,9 +68,9 @@
     <h1>برنامج الرش الموسمي</h1>
     <p>12 محصول · 39 آفة · 103 مستحضر — لكل آفة توقيت المكافحة كما في التوصيات، ولكل مستحضر الاسم التجاري والمادة الفعالة والمعدل وفترة الأمان ورقم الصفحة.</p>
     <div class="crop-index">
-      <a href="fert.html?v=219">التسميد</a>
-      <a href="banned.html?v=219">الممنوعات</a>
-      <a href="spray.html?v=219">حاسبة الرش</a>
+      <a href="fert.html?v=220">التسميد</a>
+      <a href="banned.html?v=220">الممنوعات</a>
+      <a href="spray.html?v=220">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -69,6 +87,19 @@
     </div>
     <div class="group-head"><h3 id="p-title">البرنامج</h3><span class="group-count" id="p-count">—</span></div>
     <div id="p-out"></div>
+
+  <div class="group-head" style="margin-top:22px"><h3>خطة الموسم وتبديل مجموعات المقاومة</h3><span class="group-count" id="plan-count">—</span></div>
+  <div class="calc-card" style="margin-bottom:10px;font-size:12.5px;line-height:1.8">
+    كل خطوة = آفة من الكتاب. اختار المستحضر لكل خطوة، والعداد بيحذّرك لو نفس مجموعة المقاومة (FRAC/IRAC/HRAC) اتكررت ٣ مرات.
+    الاقتراح الآلي بيختار مستحضر <b>من نفس اللي في الكتاب</b> بحيث يبدّل المجموعة — مش توصية من الكتاب، ده ترتيب للمساعدة بس.
+  </div>
+  <p style="margin:10px 0 6px">
+    <button type="button" class="btn btn-gold" id="plan-auto">اقتراح آلي للتبديل</button>
+    <button type="button" class="btn-link" id="plan-wa">ابعت الخطة واتساب</button>
+    <button type="button" class="btn-link" id="plan-print">طباعة / حفظ PDF</button>
+  </p>
+  <div id="res-warn"></div>
+  <div id="plan-out"></div>
     <p class="calc-disclaimer">التوقيتات والمعدلات وفترات الأمان منقولة من «التوصيات المعتمدة لمكافحة الآفات الزراعية — لجنة المبيدات 2025». راجع ملصق العبوة قبل الاستخدام.</p>
   </div>
 </section>
@@ -280,9 +311,188 @@
 <script>
 (function(){
   var esc=window.__esc, sel=document.getElementById('p-crop'), q=document.getElementById('p-q'),
+      out=document.getElementById('p-out'), cnt=document.getElementById('p-count'), title=document.getElementById('p-title'),
+      planBox=document.getElementById('plan-out'), planCnt=document.getElementById('plan-count'),
+      warnBox=document.getElementById('res-warn');
+  var PLANK='agrotech.plan.v1';
+  function norm(s){return String(s||'').toLowerCase().replace(/[\u064B-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();}
+  function groupKey(active){
+    if(!window.AgroGroups) return '';
+    var g=AgroGroups.forActive(active);
+    if(!g.length) return '';
+    return g[0].committee+' '+g[0].code;
+  }
+  function groupHtml(active){
+    if(!window.AgroGroups) return '—';
+    var h=AgroGroups.html(active);
+    return (h&&h!=='—')? h : '—';
+  }
+  function loadPlan(){ try{ return JSON.parse(localStorage.getItem(PLANK)||'{}')||{} }catch(e){ return {} } }
+  function savePlan(o){ try{ localStorage.setItem(PLANK, JSON.stringify(o)) }catch(e){} }
+  var PLANS=loadPlan();
+
+  fetch('data/spray-program.json?v=220').then(function(r){return r.json()}).then(function(d){
+    var crops=d.crops||[], meta=d.meta||{};
+    sel.innerHTML=crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.crop_ar)+'</option>'}).join('');
+
+    function waLink(text){ return 'https://wa.me/?text='+encodeURIComponent(text) }
+    function prodRow(p, pest){
+      var g=groupHtml(p.active_ingredient);
+      var txt='رش '+ (pest?pest.pest_ar:'') +': '+p.trade_name+' ('+(p.active_ingredient||'')+')'+(p.rate?' — '+p.rate:'')+(p.phi_days?' — أمان '+p.phi_days+' يوم':'')+(g!=='—'?' — مجموعة '+String(g).replace(/<[^>]+>/g,''):'');
+      return '<div class="act-row"><div class="act-main"><b>'+esc(p.trade_name)+'</b>'
+        +'<span class="act-meta">'+esc(p.active_ingredient||'')+(p.concentration_formulation?' · '+esc(p.concentration_formulation):'')+(p.rate?' · '+esc(p.rate):'')+'</span></div>'
+        +'<div class="act-nums"><span>أمان '+(p.phi_days?p.phi_days+' يوم':'—')+'</span><span class="grp-chip">'+g+'</span>'
+        +'<a class="wa-mini" href="'+waLink(txt)+'" target="_blank" rel="noopener" title="ابعت التوصية واتساب">واتساب</a></div>'
+        +'<div style="flex-basis:100%;font-size:11.5px;color:#5d7a5d">توصيات لجنة المبيدات 2025 — ص '+esc(p.page)+'</div></div>';
+    }
+
+    function stepsOf(c){
+      return (c.pests||[]).map(function(pest){
+        return {pest:pest, prods:(pest.products||[])};
+      });
+    }
+
+    function autoPick(steps, cropIdx){
+      var plan={}, used=[];
+      steps.forEach(function(s,i){
+        var best=0, bestScore=-1;
+        s.prods.forEach(function(p,j){
+          var k=groupKey(p.active_ingredient);
+          var recent=used.slice(-2);
+          var score = (k && recent.indexOf(k)>-1) ? 0 : 1;
+          if(k && used.indexOf(k)>-1) score += 0.5;
+          if(score>bestScore){ bestScore=score; best=j }
+        });
+        plan[i]=best;
+        var pk=groupKey((s.prods[best]||{}).active_ingredient);
+        used.push(pk);
+      });
+      PLANS[cropIdx]=plan; savePlan(PLANS);
+      return plan;
+    }
+
+    function resistanceCheck(steps, plan){
+      var seq=[], msgs=[];
+      steps.forEach(function(s,i){
+        var p=s.prods[plan[i]]; if(!p) return;
+        var k=groupKey(p.active_ingredient);
+        seq.push({i:i, k:k, pest:s.pest.pest_ar, trade:p.trade_name});
+      });
+      // ٣ مرات متتالية بنفس المجموعة
+      var run=1;
+      for(var i=1;i<seq.length;i++){
+        if(seq[i].k && seq[i].k===seq[i-1].k){ run++ } else { run=1 }
+        if(run===3){
+          var alt=[];
+          steps.forEach(function(s){ s.prods.forEach(function(p){ var k=groupKey(p.active_ingredient); if(k && k!==seq[i].k && alt.indexOf(k)<0) alt.push(k) }) });
+          msgs.push('المجموعة <b>'+esc(seq[i].k)+'</b> اتكررت ٣ خطوات ورا بعض ('+esc(seq[i-2].pest)+' ← '+esc(seq[i].pest)+'). '
+            +(alt.length? 'بدّل واحدة منهم بمجموعة تانية من القايمة: '+alt.slice(0,6).map(esc).join(' · ')
+                        : 'الكتاب مش بيوفّر بديل بمجموعة تانية للآفات دي، فراجع مهندس المكافحة قبل ما تكررها.'));
+        }
+      }
+      // نفس المجموعة ٣ مرات في الخطة كلها
+      var counts={}; seq.forEach(function(x){ if(x.k) counts[x.k]=(counts[x.k]||0)+1 });
+      Object.keys(counts).forEach(function(k){
+        if(counts[k]>=3 && !msgs.some(function(m){ return m.indexOf(esc(k))>-1 })){
+          msgs.push('المجموعة <b>'+esc(k)+'</b> مستخدمة '+counts[k]+' مرات في الخطة. القاعدة العامة: متكررهاش أكتر من مرتين ورا بعض — بدّل بمجموعة بميكانيزم مختلف.');
+        }
+      });
+      return msgs;
+    }
+
+    function renderPlan(c, cropIdx){
+      var steps=stepsOf(c);
+      var plan=PLANS[cropIdx]||{};
+      var html='<div class="plan-table">';
+      var seq=[];
+      steps.forEach(function(s,i){
+        var opts=s.prods.map(function(p,j){
+          var k=groupKey(p.active_ingredient);
+          return '<option value="'+j+'"'+(plan[i]===j?' selected':'')+'>'+esc(p.trade_name)+' — '+esc(p.active_ingredient||'')+(k?' ('+esc(k)+')':'')+'</option>';
+        }).join('');
+        var cur=s.prods[plan[i]]||s.prods[0];
+        html+='<div class="plan-row"><div class="plan-n">'+(i+1)+'</div>'
+          +'<div class="plan-body"><b>'+esc(s.pest.pest_ar)+'</b>'
+          +'<select class="plan-sel" data-step="'+i+'">'+opts+'</select>'
+          +'<div class="plan-meta">'+esc(cur?cur.rate||'—':'—')+' · أمان '+(cur&&cur.phi_days?cur.phi_days+' يوم':'—')+' · مجموعة '+(cur?groupHtml(cur.active_ingredient):'—')+'</div></div></div>';
+      });
+      html+='</div>';
+      planBox.innerHTML=html;
+      planCnt.textContent=steps.length+' خطوة';
+      var msgs=resistanceCheck(steps, plan);
+      warnBox.innerHTML = msgs.length
+        ? '<div class="res-warn-box">'+msgs.map(function(m){return '<p>⚠ '+m+'</p>'}).join('')+'</div>'
+        : '<div class="res-ok">مفيش تكرار لمجموعة مقاومة ٣ مرات في الخطة دي.</div>';
+      Array.prototype.forEach.call(planBox.querySelectorAll('.plan-sel'),function(s){
+        s.addEventListener('change',function(){
+          var st=+s.getAttribute('data-step');
+          PLANS[cropIdx]=PLANS[cropIdx]||{};
+          PLANS[cropIdx][st]=+s.value; savePlan(PLANS);
+          renderPlan(c,cropIdx);
+        });
+      });
+      window.__planSteps=steps; window.__planCrop=c; window.__planIdx=cropIdx;
+    }
+
+    function planText(){
+      var c=window.__planCrop, steps=window.__planSteps||[], plan=PLANS[window.__planIdx]||{};
+      var lines=['برنامج رش — '+c.crop_ar,''];
+      steps.forEach(function(s,i){
+        var p=s.prods[plan[i]]||s.prods[0]; if(!p) return;
+        var k=groupKey(p.active_ingredient);
+        lines.push((i+1)+') '+s.pest.pest_ar+': '+p.trade_name+' ('+(p.active_ingredient||'')+')'
+          +(p.rate?' — '+p.rate:'')+(p.phi_days?' — أمان '+p.phi_days+' يوم':'')+(k?' — '+k:''));
+      });
+      lines.push('','المصدر: توصيات لجنة مبيدات الآفات الزراعية 2025');
+      lines.push('أجرو تيك للتنمية الزراعية — https://karim-rabie-4172.github.io/agrotech-diagnose/program.html');
+      return lines.join('\n');
+    }
+
+    function render(){
+      var cropIdx=+sel.value||0, c=crops[cropIdx]; if(!c) return;
+      var f=norm(q.value), total=0, html='';
+      (c.pests||[]).forEach(function(pest){
+        var prods=(pest.products||[]).filter(function(p){ return !f || norm(p.trade_name+' '+p.active_ingredient).indexOf(f)>-1; });
+        var pestHit=!f || norm(pest.pest_ar).indexOf(f)>-1;
+        if(!pestHit && !prods.length) return;
+        if(!(f && !pestHit)) prods=(pest.products||[]);
+        total+=prods.length;
+        var timing = pest.timing ? esc(pest.timing)+(pest.timing_page?' <span style="color:#5d7a5d">(ص '+pest.timing_page+')</span>':'')
+                                 : '<b style="color:#a15c00">مفيش توقيت مسجل للآفة دي في البيانات — راجع ص '+esc(pest.timing_page||'—')+'</b>';
+        html+='<div class="group-head" style="margin-top:16px"><h3>'+esc(pest.pest_ar)+'</h3><span class="group-count">'+prods.length+' مستحضر</span></div>'
+          +'<div class="calc-card" style="margin-bottom:10px;font-size:13px;line-height:1.8"><b>التوقيت:</b> '+timing+'</div>'
+          +'<div class="act-list">'+prods.map(function(p){return prodRow(p,pest)}).join('')+'</div>';
+      });
+      out.innerHTML=html||'<p class="calc-out">مفيش نتايج بالبحث ده في برنامج '+esc(c.crop_ar)+'.</p>';
+      cnt.textContent=total+' مستحضر · '+esc(c.book_pages?'ص '+c.book_pages:'');
+      title.textContent='برنامج '+c.crop_ar;
+      if(!PLANS[cropIdx]) autoPick(stepsOf(c), cropIdx);
+      renderPlan(c, cropIdx);
+    }
+
+    document.getElementById('plan-auto').addEventListener('click',function(){
+      var cropIdx=+sel.value||0, c=crops[cropIdx]; if(!c) return;
+      autoPick(stepsOf(c), cropIdx);
+      renderPlan(c, cropIdx);
+    });
+    document.getElementById('plan-wa').addEventListener('click',function(){
+      window.open('https://wa.me/?text='+encodeURIComponent(planText()),'_blank');
+    });
+    document.getElementById('plan-print').addEventListener('click',function(){ window.print() });
+
+    sel.addEventListener('change',render);
+    q.addEventListener('input',render);
+    if(window.AgroGroups) AgroGroups.load().then(render).catch(render); else render();
+  }).catch(function(){ out.innerHTML='<p class="calc-out">مش قادر أحمّل البيانات.</p>'; });
+})();
+
+</script>
+<script>
+(function(){
+  var esc=window.__esc, sel=document.getElementById('p-crop'), q=document.getElementById('p-q'),
       out=document.getElementById('p-out'), cnt=document.getElementById('p-count'), title=document.getElementById('p-title');
   function norm(s){return String(s||'').toLowerCase().replace(/[\u064B-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();}
-  fetch('data/spray-program.json?v=219').then(function(r){return r.json()}).then(function(d){
+  fetch('data/spray-program.json?v=220').then(function(r){return r.json()}).then(function(d){
     var crops=d.crops||[], meta=d.meta||{};
     sel.innerHTML=crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.crop_ar)+'</option>'}).join('');
     function prodRow(p){
@@ -316,9 +526,10 @@
   }).catch(function(){ out.innerHTML='<p class="calc-out">مش قادر أحمّل البيانات.</p>'; });
 })();
 </script>
-<script src="js/defs.js?v=219"></script>
-<script src="js/site-widgets.js?v=219" defer></script>
-<script src="js/agro-chat.js?v=219" defer></script>
-<script src="js/crop-tiles.js?v=219" defer></script>
+<script src="js/agro-groups.js?v=220" defer></script>
+<script src="js/defs.js?v=220"></script>
+<script src="js/site-widgets.js?v=220" defer></script>
+<script src="js/agro-chat.js?v=220" defer></script>
+<script src="js/crop-tiles.js?v=220" defer></script>
 </body>
 </html>
