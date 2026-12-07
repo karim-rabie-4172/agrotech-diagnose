@@ -603,3 +603,11 @@
 .group-head,.rate-head,.gl-letter{scroll-margin-top:96px}
 .lib-card{cursor:pointer}
 .lib-card .card-open{display:block}
+
+/* شريط سريع فوق الهيرو — تلات شرايط بس */
+.quick-strip{background:#f7f5ee;border-bottom:1px solid #e6e0d2}
+.quick-strip .wrap{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+.quick-strip .wrap::-webkit-scrollbar{display:none}
+.quick-chip{flex:0 1 auto;min-width:0;display:inline-flex;align-items:center;gap:6px;border:1px solid #d8e5da;background:#fff;color:#12513a;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.quick-chip i{flex:0 0 auto;width:6px;height:6px;border-radius:50%;background:#c8a24a;display:inline-block}
+.quick-chip:active{transform:scale(.97)}
