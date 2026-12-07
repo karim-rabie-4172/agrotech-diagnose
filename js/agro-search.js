@@ -131,15 +131,15 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=192').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=193').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=192').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=192').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=192').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=192').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=192').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=192').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=192').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/actives-ar.json?v=193').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=193').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=193').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=193').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=193').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=193').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=193').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
@@ -446,15 +446,16 @@
       var more=cc>3? ' +'+(cc-3)+' محصول تاني':'';
       var trades=((e&&e.trades)||d.trades||[]).slice(0,3).join('، ');
       var acts=((e&&e.actives)||d.actives||[]).slice(0,2).join('، ');
-      html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(nm)+'">'
+      html+='<div class="prod prod-nut">'
         + (img?'<img class="prod-img" src="'+esc(img)+'" alt="'+esc(nm)+'" loading="lazy">':'')
-        + '<div class="prod-top"><b>'+esc(nm)+'</b><span class="prod-use">'+((e&&e.extra&&!e.n)?'بدون مبيد معتمد':(((e&&e.n)||d.n)+' مبيد'))+'</span></div>'
+        + '<div class="prod-top"><a href="diseases.html?q='+encodeURIComponent(nm)+'" style="color:inherit"><b>'+esc(nm)+'</b></a><span class="prod-use">'+((e&&e.extra&&!e.n)?'بدون مبيد معتمد':(((e&&e.n)||d.n)+' مبيد'))+'</span></div>'
         + '<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+cc+' محصول</div>'
         + '<div class="prod-active">'+esc(crops+more)+'</div>'
         + (trades?'<div class="prod-nums"><span>'+esc(trades)+'</span></div>':'')
         + (acts?'<div class="prod-active" style="color:#6b7a6b">'+esc(acts)+'</div>':'')
-        + '<span class="prod-src">كل المحاصيل وطريقة المكافحة ←</span>'
-        + '</a>';
+        + '<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'">كل المحاصيل وطريقة المكافحة ←</a></span>'
+        + '<span class="prod-src"><a href="products.html?t='+encodeURIComponent(nm)+'">المستحضرات المسجّلة على '+esc(nm)+' بالمعدلات ←</a></span>'
+        + '</div>';
     });
     html+='</div>';
     return html;

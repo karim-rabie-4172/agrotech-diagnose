@@ -151,7 +151,7 @@
   elQ.addEventListener('keydown',function(e){ if(e.key==='Escape'){ elQ.value=''; run(); } });
   elCl.addEventListener('click',function(){ elQ.value=''; run(); elQ.focus(); });
 
-  fetch('data/products.json?v=192').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=193').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; all=d.products||[];
     var qs=new URLSearchParams(location.search);
     var pre=qs.get('t')||qs.get('q')||qs.get('a')||'';
