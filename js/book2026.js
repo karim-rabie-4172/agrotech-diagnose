@@ -46,6 +46,7 @@
       + '<div class="bk-use">'+crop+' — '+esc(r.pest||'—')+(r.pest_type?' <span class="bk-type">'+esc(r.pest_type)+'</span>':'')+'</div>'
       + '<div class="bk-nums"><span>المعدل: '+esc(r.rate||'—')+'</span><span>أمان '+(r.phi!=null?r.phi+' يوم':'—')+'</span>'
       + '<span>تسجيل '+(r.reg_no?esc(r.reg_no):'—')+'</span><span>WHO '+(r.who?esc(r.who):'—')+'</span>'
+      + '<span style="color:#8a978c">حالة التسجيل: مش متوفرة في البيانات</span>'
       + '<span class="prod-src">ص '+esc(r.page||'—')+'</span>'
       + '<span class="bk-grp">'+(window.AgroGroups?AgroGroups.html(r.active,[r.pest_type]):'—')+'</span>'+confTag(r.conf)+'</div>'
       + '</div>';
@@ -100,7 +101,7 @@
     elSt.textContent=list.length+' صف';
   }
 
-  fetch('data/book2026.json?v=216').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/book2026.json?v=217').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{};
     rows=[];
     (d.products||[]).forEach(function(p){
