@@ -1,3 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بحث بالمرض — المواد الفعالة والأسماء التجارية | أجرو تيك</title>
+<meta name="description" content="معرض صور أمراض النبات والحشرات والأكاروس والنيماتودا ونقص العناصر لكل المحاصيل، بمصادرها وتراخيصها، مع فلترة بالمحصول والنوع.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/gallery.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=87">
+<script>
+(function(){
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function boot(){
+    var AS=window.AgroSearch; if(!AS) return setTimeout(boot,150);
+    AS.load().then(function(){
+      var box=document.getElementById('d-all'); if(!box) return;
+      var list=AS.diseaseIndex().slice().sort(function(a,b){ return b.n-a.n });
+      var q=new URLSearchParams(location.search).get('q');
+      if(q) return; // لو فيه بحث، النتائج تظهر في مكانها
+      var html='<div class="rate-head"><h3>كل الأمراض والآفات</h3><span>'+list.length+'</span></div><div class="prod-grid">';
+      list.forEach(function(d){
+        var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
+        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'+img
+          +'<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
+          +'<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
+          +(d.img?'':'<div class="prod-nums"><span class="prod-pending">الصورة قيد الإضافة</span></div>')
+          +'</a>';
+      });
+      html+='</div>';
+      box.innerHTML=html;
+    });
+  }
+  boot();
+})();
+</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+<style>
+.gal-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 18px}
+.gal-filters select,.gal-filters input{font-family:inherit;font-size:14px;padding:9px 12px;border:1px solid #cfd8cf;border-radius:12px;background:#fff;min-width:150px}
+.gal-filters input{flex:1;min-width:180px}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.gal-card{display:block;text-decoration:none;color:inherit;border:1px solid #e2e8e2;border-radius:16px;overflow:hidden;background:#fff}
+.gal-card img{width:100%;height:130px;object-fit:cover;display:block;background:#eef3ee}
+.gal-card .gal-body{padding:8px 10px 12px}
+.gal-card b{display:block;font-size:14px;margin-bottom:4px}
+.gal-card .gal-meta{display:block;font-size:12px;color:#4b7a4b;margin-bottom:4px}
+.gal-card .gal-src{display:block;font-size:11px;color:#78857a;line-height:1.45}
+.gal-none{padding:24px;text-align:center;color:#6b7a6b}
+</style></head>
 <body>
 <header>
   <div class="wrap nav">
