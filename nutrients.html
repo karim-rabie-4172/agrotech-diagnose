@@ -23,21 +23,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=167">
+<link rel="stylesheet" href="styles.css?v=168">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=167">
+    <a class="brand" href="index.html?v=168">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=167"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=167">المعرض</a>
-      <a class="nav-cta" href="index.html?v=167#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=167">CV</a><a href="banned.html?v=167">الممنوعات</a><a href="audio.html?v=167">الصوتيات</a><a href="sources.html?v=167">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=168"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=168">المعرض</a>
+      <a class="nav-cta" href="index.html?v=168#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=168">CV</a><a href="banned.html?v=168">الممنوعات</a><a href="audio.html?v=168">الصوتيات</a><a href="sources.html?v=168">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -70,7 +70,7 @@
 <script>
 (function(){
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  fetch('data/nutrients.json?v=167').then(function(r){return r.json()}).then(function(list){
+  fetch('data/nutrients.json?v=168').then(function(r){return r.json()}).then(function(list){
     list.sort(function(a,b){return a.order-b.order});
     document.getElementById('nut-index').innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
     document.getElementById('nut-list').innerHTML=list.map(function(n){
@@ -95,6 +95,6 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=167"></script>
+<script src="js/defs.js?v=168"></script>
 </body>
 </html>

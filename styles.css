@@ -722,3 +722,6 @@ section[id]{scroll-margin-top:118px}
 /* leave room for the ? definition badge so it never sits on the title */
 .prod.acc .acc-head{padding-inline-start:30px}
 .prod.acc .acc-brief{padding-inline-start:30px}
+/* sticky header + sticky search bar are tall on mobile: give anchors enough clearance */
+@media(max-width:760px){section[id]{scroll-margin-top:300px}}
+@media(min-width:761px){section[id]{scroll-margin-top:180px}}
