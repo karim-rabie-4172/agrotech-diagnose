@@ -30,15 +30,16 @@
     return 99;
   }
 
-  var D={pests:[], crops:[], products:[], ready:false, promise:null};
+  var D={pests:[], crops:[], products:[], fert:{}, ready:false, promise:null};
   function loadData(){
     if(D.ready) return Promise.resolve(D);
     if(D.promise) return D.promise;   /* نفس الوعد — عشان مايتكررش التحميل ولا النداء */
-    var files=['data/products.json','data/crops.json','data/disease-images.json','data/extra-pests.json','data/gallery.json'];
+    var files=['data/products.json','data/crops.json','data/disease-images.json','data/extra-pests.json','data/gallery.json','data/fertilization.json'];
     D.promise=Promise.all(files.map(function(f){
       return fetch(f).then(function(r){ return r.json() }).catch(function(){ return null });
     })).then(function(res){
-      var prods=res[0]||{}, crops=res[1]||[], dis=res[2]||[], extra=res[3]||[], gal=res[4]||[];
+      var prods=res[0]||{}, crops=res[1]||[], dis=res[2]||[], extra=res[3]||[], gal=res[4]||[], fert=res[5]||{};
+      D.fert={}; [].concat((fert&&fert.crops)||[]).forEach(function(c){ if(c&&c.crop_ar) D.fert[norm(c.crop_ar)]=c });
       D.products=(prods.products||[]).map(function(p){
         return {trade:p.trade, active:p.active, active_ar:p.active_ar, form:p.form, crops:p.crops||[], crop_names:p.crop_names||[]};
       });
@@ -185,6 +186,8 @@
     if(/وبعدين|بعد كده|اعمل ايه|ازاي اعالج|العلاج|المكافحه/.test(s)) return 'next';
     if(/مبيد تاني|مبيدات تانيه|بديل|بدايل|حاجه تانيه|اكتر/.test(s)) return 'more';
     if(/محصول تاني|محصول اخر|غير المحصول/.test(s)) return 'crop';
+    if(/تسميد|سماد|اسمده|يوريا|نترات|فوسفات|بوتاسيوم|سلفات|ازوت|نيتروجين|npk/.test(s)) return 'fert';
+    if(/جذور|جذر|تحت الارض|الشتله بتموت|موت البادرات|تعقد|عفن الجذر|تقصف الجذور|نيماتود/.test(s)) return 'root';
     if(/عندي مشكله|في مشكله|مشكله في|عايز اسال|محتاج مساعده|ابدا/.test(s)) return 'start';
     return '';
   }
@@ -268,6 +271,47 @@
     out.sort(function(a,b){ return b.c-a.c });
     return out;
   }
+  function showFert(){
+    var f=D.fert[norm(S.crop)];
+    S.mode=''; save();
+    if(!f){
+      bot('مفيش جدول تسميد لـ'+esc(S.crop)+' في بيانات الموقع — مش هخترع أرقام. الجداول المتاحة: '+esc(Object.keys(D.fert).map(function(k){return D.fert[k].crop_ar}).slice(0,12).join('، '))+'.');
+      bot(links([['صفحة التسميد','fert.html'],['كلّم المهندس',WA,'wa']]),true);
+      return;
+    }
+    var rows=(f.program||[]).map(function(x){ return '<div class="ac-prod"><span class="n">'+esc(x.stage||'—')+'</span><br><span class="m">'+esc(x.treatment||'—')+'</span></div>' }).join('');
+    var units='وحدات لكل فدان: آزوت '+(f.n_units_per_feddan!=null?f.n_units_per_feddan:'—')
+      +' · فوسفور '+(f.p2o5_units_per_feddan!=null?f.p2o5_units_per_feddan:'—')
+      +' · بوتاسيوم '+(f.k2o_units_per_feddan!=null?f.k2o_units_per_feddan:'—');
+    bot('<b>تسميد '+esc(f.crop_ar)+'</b><br><span class="m">'+units+'</span>'+rows
+      + (f.gaps&&f.gaps.length?'<div class="ac-prod"><span class="m">⚠ اللي مش مقروء من المصدر: '+esc(f.gaps.slice(0,3).join(' · '))+'</span></div>':'')
+      + '<div class="ac-prod"><span class="m">المصدر: '+esc(f.source||'—')+(f.source_pages?' — صفحة '+esc(f.source_pages):'')+'</span></div>'
+      + links([['صفحة التسميد','fert.html'],['كلّم المهندس',WA,'wa']]),true);
+    chips(['أمراض','محصول تاني','خلاص']);
+  }
+  var ROOT_RE=/جذر|بادر|نيماتود|تعقد|ذبول|تقصف/;
+  function rootCandidates(){
+    var out=[];
+    D.pests.forEach(function(p){
+      if(!ROOT_RE.test(norm(p.name))) return;
+      var n=productsFor(S.crop,p.name).length;
+      if(n) out.push({name:p.name,n:n});
+    });
+    out.sort(function(a,b){ return b.n-a.n });
+    return out;
+  }
+  function showRoots(){
+    if(!S.crop){ S.mode='root'; save(); bot('إصابات الجذور والشتلات بتتشابه — قوللي المحصول الأول.'); askCrop(); return; }
+    var c=rootCandidates();
+    if(!c.length){
+      bot('مفيش تشخيصات جذور مسجّلة على '+esc(S.crop)+' في بيانات الموقع. مش هخمّن — كلّم المهندس وصوّر الشتلة والجذور.');
+      bot(links([['كلّم المهندس على واتساب',WA,'wa'],['صفحة الأمراض','diseases.html']]),true);
+      return;
+    }
+    bot('<b>إصابات الجذور والشتلات المسجّلة على '+esc(S.crop)+'</b><br><span class="m">دوس على الاسم اللي أقرب لحالتك:</span>'
+      + c.slice(0,6).map(function(x){ return '<div class="ac-prod"><span class="n">'+esc(x.name)+'</span> — <span class="m">'+x.n+' مستحضر</span></div>' }).join(''),true);
+    chips(c.slice(0,6).map(function(x){ return x.name }).concat(['كلّم المهندس']));
+  }
   function noMatch(text){
     bot('مش لاقي مطابقة واضحة لكلامك في بيانات '+esc(S.crop)+'. مش هخمّن — يا تكتب اسم المرض/الآفة، يا إما تكلّم المهندس كريم على واتساب وابعتله صورة الورقة.');
     var ty=typeFromText(text);
@@ -315,10 +359,16 @@
       return;
     }
 
+    if(it==='fert'){
+      if(!S.crop){ S.mode='fert'; save(); bot('التسميد بيختلف من محصول لمحصول. أي محصول؟'); askCrop(); return; }
+      showFert(); return;
+    }
+    if(it==='root'){ showRoots(); return; }
+
     if(!S.crop){
       var cm=null;
       D.crops.forEach(function(c){ var s=scoreStr(text,c.name); if(s<3 && (!cm||s<cm.s)) cm={c:c,s:s} });
-      if(cm){ S.crop=cm.c.name; askSymptom(); return; }
+      if(cm){ S.crop=cm.c.name; if(S.mode==='fert'){ S.mode=''; save(); showFert(); return; } askSymptom(); return; }
       bot('ماعرفتش المحصول من كلامك — اختار من الأزرار:');
       askCrop(); return;
     }
