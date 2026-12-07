@@ -1,5 +1,5 @@
-const CACHE_NAME='agrotech-pwa-v114';
-const APP_SHELL=["./","./index.html","./library.html","./camera.html","./spray.html","./actives.html","./diseases.html","./nutrients.html","./crop.html","./data/crops.json","./data/disease-images.json?v=114","./data/rates.json","./data/actives-ar.json","./js/agro-search.js?v=114","./styles.css?v=114","./data/pesticides.json","./manifest.json","./icons/agrotech-icon.svg"];
+const CACHE_NAME='agrotech-pwa-v115';
+const APP_SHELL=["./","./index.html","./library.html","./camera.html","./spray.html","./actives.html","./diseases.html","./nutrients.html","./crop.html","./data/crops.json","./data/disease-images.json?v=115","./data/rates.json","./data/actives-ar.json","./js/agro-search.js?v=115","./styles.css?v=115","./data/pesticides.json","./manifest.json","./icons/agrotech-icon.svg"];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE_NAME).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',event=>{const request=event.request;if(request.method!=='GET')return;const url=new URL(request.url);if(url.origin!==self.location.origin)return;

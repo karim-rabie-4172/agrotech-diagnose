@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=114">
+<link rel="stylesheet" href="styles.css?v=115">
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -23,21 +23,23 @@
     var AS=window.AgroSearch; if(!AS) return setTimeout(boot,150);
     AS.load().then(function(){
       var box=document.getElementById('d-all'); if(!box) return;
-      var list=AS.diseaseIndex().slice().sort(function(a,b){ return b.n-a.n });
-      var q=new URLSearchParams(location.search).get('q');
-      if(q) return; // لو فيه بحث، النتائج تظهر في مكانها
+      var sp=new URLSearchParams(location.search);
+      if(sp.get('q')||sp.get('d')) { box.innerHTML=''; return; }
+      var list=AS.pestIndex().slice().sort(function(a,b){ return b.cropCount-a.cropCount||b.n-a.n });
       var html='<div class="rate-head"><h3>كل الأمراض والآفات</h3><span>'+list.length+'</span></div><div class="prod-grid">';
-      list.forEach(function(d){
-        var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
-        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'+img
-          +'<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
-          +'<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
+      list.forEach(function(e){
+        var img=e.img?'<img class="prod-img" src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy">':'';
+        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(e.name)+'">'+img
+          +'<div class="prod-top"><b>'+esc(e.name)+'</b><span class="prod-use">'+e.n+' مبيد</span></div>'
+          +'<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+e.cropCount+' محصول</div>'
+          +'<div class="prod-active">'+esc(e.cropList.slice(0,4).map(function(c){return c.name}).join(' · '))+'</div>'
           +'</a>';
       });
       html+='</div>';
       box.innerHTML=html;
     });
   }
+
   boot();
 })();
 </script>
@@ -47,14 +49,14 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=114">
+    <a class="brand" href="index.html?v=115">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=114"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=114">المعرض</a>
-      <a class="nav-cta" href="index.html?v=114#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=115"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=115">المعرض</a>
+      <a class="nav-cta" href="index.html?v=115#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -66,9 +68,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=114">المحاصيل</a>
-      <a href="actives.html?v=114">المادة الفعالة</a>
-      <a href="spray.html?v=114">حاسبة الرش</a>
+      <a href="crop.html?v=115">المحاصيل</a>
+      <a href="actives.html?v=115">المادة الفعالة</a>
+      <a href="spray.html?v=115">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -95,14 +97,14 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v114</span>
+  <span class="site-ver" id="site-ver">v115</span>
 </footer>
 
 <script>
 (function(){
   var q=document.getElementById('d-q'), st=document.getElementById('d-status'),
       cl=document.getElementById('d-clear'), res=document.getElementById('d-results');
-  var byPest={}, keys=[], keysN=[], ALIAS={}, IMGS=[];
+  var AS=window.AgroSearch, byKey={}, keys=[], IMGS=[], NAME={};
   function norm(s){
     return (s||'').toString()
       .replace(/[\u064B-\u0652\u0670\u0640]/g,'')
@@ -158,12 +160,20 @@
     out.sort(function(a,b){return (a.rank||1)-(b.rank||1)});
     return out;
   }
-  function render(pest){
-    var rows=byPest[pest];
-    var minorWarn = rows && rows.some(function(r){ return r.file==='annex7-10.pdf'; })
+
+  function pdfLink(file,page,label){
+    if(!file) return '<span class="act-src">ص '+esc(label||'—')+'</span>';
+    var href='pdf/'+encodeURIComponent(file)+(page?'#page='+page:'');
+    return '<a class="act-src" href="'+href+'" target="_blank" rel="noopener">ص '+esc(label||page||'—')+'</a>';
+  }
+  function render(name){
+    var e=AS.pestFind(name), key=e?e.key:norm(name);
+    var rows=byKey[key]||[];
+    var nm=e?e.name:(NAME[key]||name);
+    var minorWarn = rows.some(function(r){ return r.file==='annex7-10.pdf'; })
       ? '<div style="border:1px solid #e0b84c;background:#fff8e6;color:#7a5a00;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:13px;line-height:1.7"><b>تنبيه:</b> المبيدات في هذا القسم من الملحق السابع (محاصيل أقل من ٥٠ ألف فدان) <b>مقترحة للتجريب تمهيدًا للتسجيل</b> وليست توصية نهائية، والمعدلات وفترة ما قبل الحصاد <b>غير متحققة</b>.</div>'
       : '';
-    var imgs=imgsFor(pest);
+    var imgs=imgsFor(nm);
     var imgHtml='';
     if(imgs.length){
       imgHtml='<div class="dis-imgs">'+imgs.map(function(im){
@@ -173,24 +183,30 @@
               : '<figcaption>صورة من ملفات أجرو تيك المعتمدة — '+esc(im.file)+' صفحة '+im.page+'</figcaption>')+'</figure>';
       }).join('')+'</div>';
     }
-    var crops=[], actives={}, files={};
-    rows.forEach(function(r){
-      if(crops.indexOf(r.crop)<0) crops.push(r.crop);
-      var a=r.active||'—';
-      (actives[a]=actives[a]||[]).push(r);
-      if(r.file) files[r.file]=r.book_page;
-    });
-    var html=minorWarn+imgHtml+'<div class="group-head"><h3>'+esc(pest)+'</h3><span class="group-count">'+rows.length+' مبيد · '+Object.keys(actives).length+' مادة فعالة</span></div>';
-    html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>المحاصيل:</b> '+crops.map(esc).join(' · ')+'</p>'
-        +'<p style="margin:0"><b>ملفات المصدر:</b> '+(Object.keys(files).length?Object.keys(files).map(function(f){
-            return '<a href="pdf/'+esc(f)+'" target="_blank" rel="noopener">'+esc(f)+'</a>';
-          }).join(' · '):'الملف قيد الإضافة — البيانات من الكتاب'+(rows[0]&&rows[0].book_page?' صفحة '+esc(rows[0].book_page):''))+'</p></div>';
+    var actives={}, crops=e?e.cropList:[];
+    rows.forEach(function(r){ var a=r.active||'—'; (actives[a]=actives[a]||[]).push(r); });
+    var nCrops=e?e.cropCount:crops.length;
+    var html=minorWarn+imgHtml
+      +'<div class="group-head"><h3>'+esc(nm)+'</h3><span class="group-count">'+rows.length+' مبيد · '+nCrops+' محصول · '+Object.keys(actives).length+' مادة فعالة</span></div>';
+    html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>موجودة في '+nCrops+' محصول:</b> '+crops.map(function(c){return esc(c.name)}).join(' · ')+'</p>'
+        +'<p style="margin:0"><b>الأقسام في الكتاب:</b> '+(e&&e.fileList.length?e.fileList.map(function(f){
+            return '<a href="pdf/'+esc(f.file)+'" target="_blank" rel="noopener">'+esc(f.file)+'</a>';
+          }).join(' · '):'البيانات من الكتاب'+(rows[0]&&rows[0].book_page?' صفحة '+esc(rows[0].book_page):''))+'</p></div>';
+    if(crops.length){
+      html+='<div class="group-head"><h3>المحاصيل والصفحات</h3><span class="group-count">'+crops.length+' محصول</span></div><div class="prod-grid">';
+      crops.forEach(function(c){
+        html+='<div class="prod"><div class="prod-top"><b>'+esc(c.name)+'</b><span class="prod-use">'+c.n+' مبيد</span></div>'
+          +'<div class="prod-nums" style="flex-wrap:wrap;gap:6px">'+c.pages.map(function(p){ return pdfLink(p.file,p.page,p.book); }).join('')+'</div>'
+          +'<div class="prod-active" style="font-size:12px;color:#6b7a6b">'+esc(c.actives.slice(0,3).join(' · '))+'</div></div>';
+      });
+      html+='</div>';
+    }
     Object.keys(actives).sort(function(a,b){return actives[b].length-actives[a].length}).forEach(function(a){
       var list=actives[a];
       html+='<div class="group-head"><h3>'+esc(a)+'</h3><span class="group-count">'+list.length+' اسم تجاري</span></div><div class="act-list">';
       list.forEach(function(r){
         html+='<div class="act-row"><div class="act-main"><b>'+esc(r.trade)+'</b><span class="act-meta">'+esc(r.crop)+' · '+esc(r.rate.raw)+'</span></div>'
-          +'<div class="act-nums"><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span><span class="act-src">ص '+esc(r.book_page||'—')+'</span></div></div>';
+          +'<div class="act-nums"><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span>'+pdfLink(r.file,r.pdf_page,r.book_page)+'</div></div>';
       });
       html+='</div>';
     });
@@ -200,43 +216,45 @@
     var term=q.value.trim(); cl.hidden=!term;
     var t=norm(term);
     if(t.length<2){ res.innerHTML=''; st.textContent='اكتب حرفين على الأقل.'; return; }
+    if(!AS||!AS.pestIndex){ st.textContent='بجهّز البيانات…'; return; }
     var g=AS.groupFor(term);
     if(g){ var gc=AS.groupCards(g); res.innerHTML=gc.html; st.textContent=gc.count+' نتيجة في مجموعة '+gc.title; return; }
-    var aliasHit=ALIAS[t];
-    var hits=keys.filter(function(k,i){return keysN[i].indexOf(t)>-1 || (aliasHit && norm(k)===norm(aliasHit))});
-    if(!hits.length && aliasHit) hits=[aliasHit];
-    hits.sort(function(a,b){return (norm(a)===t?0:1)-(norm(b)===t?0:1) || byPest[b].length-byPest[a].length});
-    if(!hits.length){ res.innerHTML='<p class="calc-out">مفيش مرض أو حشرة بالاسم ده. جرّب جزء من الاسم، أو دوّر في المكتبة.</p>'; st.textContent='مفيش نتايج.'; return; }
-    st.textContent = hits.length+' نتيجة';
-    render(hits[0]);
-    if(hits.length>1){
-      res.insertAdjacentHTML('afterbegin','<div class="crop-index" style="margin-bottom:16px">'+hits.slice(0,8).map(function(h){
-        return '<a href="#" data-p="'+esc(h)+'">'+esc(h)+'</a>';
+    var hits=AS.diseases(term,10).map(function(d){ return AS.pestFind(d.name); }).filter(Boolean);
+    var seen={}, uniq=[];
+    hits.forEach(function(e){ if(!seen[e.key]){ seen[e.key]=1; uniq.push(e); } });
+    if(!uniq.length){ res.innerHTML='<p class="calc-out">مفيش مرض أو حشرة بالاسم ده. جرّب جزء من الاسم، أو دوّر في المكتبة.</p>'; st.textContent='مفيش نتايج.'; return; }
+    st.textContent = uniq.length+' نتيجة';
+    render(uniq[0].name);
+    if(uniq.length>1){
+      res.insertAdjacentHTML('afterbegin','<div class="crop-index" style="margin-bottom:16px">'+uniq.slice(0,8).map(function(h){
+        return '<a href="#" data-p="'+esc(h.name)+'">'+esc(h.name)+'</a>';
       }).join('')+'</div>');
       res.querySelectorAll('[data-p]').forEach(function(a){
-        a.addEventListener('click',function(e){ e.preventDefault(); render(a.getAttribute('data-p')); });
+        a.addEventListener('click',function(ev){ ev.preventDefault(); render(a.getAttribute('data-p')); });
       });
     }
   }
-  fetch('data/disease-images.json?v=114').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
-  fetch('data/library.json?v=114').then(function(r){return r.json()}).then(function(raw){
-    var rows=(raw||[]).map(libRow);
-    rows.forEach(function(r){
-      if(!r.pest) return;
-      var k=r.pest;
-      (byPest[k]=byPest[k]||[]).push(r);
+  function start(){
+    AS=window.AgroSearch;
+    if(!AS){ return setTimeout(start,150); }
+    AS.load().then(function(){
+      AS.pestIndex();
+      fetch('data/disease-images.json?v=115').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
+      fetch('data/library.json?v=115').then(function(r){return r.json()}).then(function(raw){
+        (raw||[]).map(libRow).forEach(function(r){
+          if(!r.pest) return;
+          var k=norm(r.pest);
+          (byKey[k]=byKey[k]||[]).push(r);
+          if(!NAME[k]) NAME[k]=r.pest;
+        });
+        keys=Object.keys(byKey);
+        var sp=new URLSearchParams(location.search);
+        var pre=sp.get('q')||sp.get('d');
+        if(pre){ q.value=pre; search(); }
+      }).catch(function(){ st.textContent='مش قادر أحمّل البيانات. جرّب تحديث الصفحة.'; });
     });
-    keys=Object.keys(byPest);
-    keysN=keys.map(norm);
-    /* مرادفات: «اللفحة المتأخرة» توصل لـ«الندوة المتأخرة» */
-    ALIAS={};
-    IMGS.forEach(function(im){
-      var target=im.disease;
-      (im.aliases||[]).forEach(function(a){ ALIAS[norm(a)]=target; });
-    });
-    var pre=new URLSearchParams(location.search).get('d');
-    if(pre){ q.value=pre; search(); }
-  }).catch(function(){ st.textContent='مش قادر أحمّل البيانات. جرّب تحديث الصفحة.'; });
+  }
+  start();
   q.addEventListener('input',search);
   q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; search(); } });
   cl.addEventListener('click',function(){ q.value=''; search(); q.focus(); });
