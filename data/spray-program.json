@@ -1,0 +1,1200 @@
+{
+ "meta": {
+  "source": "التوصيات المعتمدة لمكافحة الآفات الزراعية - لجنة مبيدات الآفات الزراعية، وزارة الزراعة واستصلاح الأراضي، إصدار 2025",
+  "source_url": "https://agricultureegypt.com/uploads/Committees/PDF/Recomm2025.pdf",
+  "edition_year": 2025,
+  "page_numbering": "أرقام الصفحات في هذا الملف هي أرقام الصفحات المطبوعة في الكتاب (صفحة PDF = الصفحة المطبوعة + 13)",
+  "phi_note": "فترة الأمان (PHI) بالأيام كما وردت في عمود «فترة الأمان» بالكتاب. القيمة null تعني أن الخانة فارغة في الكتاب أو أن القيمة لم تُقرأ بدقة، ولم تُخترع أي قيمة.",
+  "timing_note": "حقل التوقيت منقول حرفياً من نص «ميعاد ظهور الإصابة/توقيت المكافحة» في الكتاب، وتم فحص صورة كل صفحة بالعين للتأكد. timing_page = صفحة الكتاب التي ورد فيها نص التوقيت (قد تكون صفحة بداية القسم قبل جدول المبيدات). حيث يكون null فذلك لأن صفحة الآفة نفسها لا تحتوي أي نص توقيت، ولم يُخمَّن أي نص.",
+  "products_note": "الكتاب يذكر عشرات المستحضرات لكل آفة؛ هذا الملف يعرض عينة من 1-5 مستحضرات لكل آفة كأمثلة موثقة، والقائمة الكاملة في صفحة الكتاب المذكورة.",
+  "disclaimer": "المعدلات كما وردت في الكتاب دون تعديل. أي استخدام فعلي يجب أن يراجعه مهندس مكافحة، مع الالتزام بفترة الأمان وبيانات العبوة المسجلة.",
+  "timing_fill_stats": {
+   "filled": 38,
+   "still_null": 1
+  }
+ },
+ "crops": [
+  {
+   "crop_ar": "القمح",
+   "crop_en": "Wheat",
+   "book_pages": "3-7",
+   "pests": [
+    {
+     "pest_ar": "المن",
+     "timing": "عند ظهور إصابات بأي أعداد للمن",
+     "timing_page": 3,
+     "products": [
+      {
+       "trade_name": "كت داون",
+       "active_ingredient": "Flonicamid",
+       "concentration_formulation": "50% WG",
+       "rate": "80 جم/فدان",
+       "phi_days": 10,
+       "page": 3
+      }
+     ]
+    },
+    {
+     "pest_ar": "الصدأ الأصفر المخطط",
+     "timing": "يبدأ ظهور الأعراض عند توفر الظروف البيئية المناسبة في بداية النصف الثاني من فبراير على الأصناف القابلة للإصابة، ويتطور المرض خلال مارس وإبريل. توقيت المكافحة: عند ظهور الإصابة",
+     "timing_page": 5,
+     "products": [
+      {
+       "trade_name": "تلت",
+       "active_ingredient": "Propiconazole",
+       "concentration_formulation": "25% EC",
+       "rate": "25 سم3/100 لتر ماء",
+       "phi_days": 30,
+       "page": 6
+      },
+      {
+       "trade_name": "نصرزول",
+       "active_ingredient": "Propiconazole",
+       "concentration_formulation": "25% EC",
+       "rate": "30 سم3/100 لتر ماء",
+       "phi_days": 35,
+       "page": 6
+      },
+      {
+       "trade_name": "كانزازول",
+       "active_ingredient": "Azoxystrobin 20% + Cyproconazole 8%",
+       "concentration_formulation": "28% SC",
+       "rate": "300 سم3/فدان",
+       "phi_days": 35,
+       "page": 6
+      }
+     ]
+    },
+    {
+     "pest_ar": "البياض الدقيقي",
+     "timing": "عند بداية ظهور الإصابة، وميعاد ظهور الإصابة أواخر فبراير وبداية مارس.",
+     "timing_page": 5,
+     "products": [
+      {
+       "trade_name": "فارم زول",
+       "active_ingredient": "Propiconazole",
+       "concentration_formulation": "25% EC",
+       "rate": "15 سم3/100 لتر ماء",
+       "phi_days": 35,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "pest_ar": "التفحم السائب (معاملة تقاوي)",
+     "timing": "عند طرد السنابل، حيث تطرد السنابل المصابة مبكراً. توقيت المكافحة: معاملة التقاوي قبل الزراعة",
+     "timing_page": 4,
+     "products": [
+      {
+       "trade_name": "تكسريون",
+       "active_ingredient": "Triticonazole",
+       "concentration_formulation": "28% FS",
+       "rate": "0.2 سم3/كجم تقاوي",
+       "phi_days": null,
+       "page": 4
+      },
+      {
+       "trade_name": "جيزمو",
+       "active_ingredient": "Tebuconazole",
+       "concentration_formulation": "6% FS",
+       "rate": "0.6 سم3/كجم تقاوي",
+       "phi_days": 120,
+       "page": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "البصل",
+   "crop_en": "Onion",
+   "book_pages": "10-15",
+   "pests": [
+    {
+     "pest_ar": "التربس",
+     "timing": "بمجرد الإنبات. الرش عند وصول الأعداد إلى 10 حوريات وحشرات كاملة لكل بادرة من البادرات المفحوصة عشوائياً",
+     "timing_page": 10,
+     "products": [
+      {
+       "trade_name": "بيليو",
+       "active_ingredient": "Pyridalyl",
+       "concentration_formulation": "50% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 10
+      },
+      {
+       "trade_name": "رادينت",
+       "active_ingredient": "Spinetoram",
+       "concentration_formulation": "12% SC",
+       "rate": "120 سم3/فدان",
+       "phi_days": 1,
+       "page": 10
+      },
+      {
+       "trade_name": "موفينتو",
+       "active_ingredient": "Spirotetramat",
+       "concentration_formulation": "10% SC",
+       "rate": "75 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 10
+      },
+      {
+       "trade_name": "كت داون",
+       "active_ingredient": "Flonicamid",
+       "concentration_formulation": "50% WG",
+       "rate": "80 جم/فدان",
+       "phi_days": 7,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "pest_ar": "البياض الزغبي",
+     "timing": "جميع مراحل نمو النبات حسب الظروف البيئية السائدة في مناطق الزراعة. توقيت المكافحة: عند ظهور الإصابة",
+     "timing_page": 11,
+     "products": [
+      {
+       "trade_name": "أميستار توب",
+       "active_ingredient": "Azoxystrobin 20% + Difenoconazole 12.5%",
+       "concentration_formulation": "32.5% SC",
+       "rate": "300 سم3/فدان",
+       "phi_days": 10,
+       "page": 11
+      },
+      {
+       "trade_name": "كوبوكس",
+       "active_ingredient": "Copper oxychloride",
+       "concentration_formulation": "84% WP",
+       "rate": "250 جم/100 لتر ماء",
+       "phi_days": 14,
+       "page": 11
+      },
+      {
+       "trade_name": "سامب دي بي",
+       "active_ingredient": "Copper hydroxide",
+       "concentration_formulation": "57.6% WG",
+       "rate": "180 جم/100 لتر ماء",
+       "phi_days": 3,
+       "page": 11
+      },
+      {
+       "trade_name": "فوليوجولد",
+       "active_ingredient": "Copper hydroxide + Metalaxyl-M",
+       "concentration_formulation": "53.75% SC",
+       "rate": "1 لتر/فدان",
+       "phi_days": 14,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "pest_ar": "العفن الأبيض",
+     "timing": "يبدأ ظهور الأعراض في أواخر ديسمبر وأوائل يناير ويستمر حتى أواخر فبراير وأوائل مارس. المكافحة: غمس الشتلات قبل الزراعة بالمطهرات الفطرية مع الرش بها بعد 6 و12 أسبوعاً من الزراعة",
+     "timing_page": 13,
+     "products": [
+      {
+       "trade_name": "تيبوزين",
+       "active_ingredient": "Tebuconazole",
+       "concentration_formulation": "25% EW",
+       "rate": "100 سم3/100 لتر ماء",
+       "phi_days": 30,
+       "page": 13
+      },
+      {
+       "trade_name": "تراست",
+       "active_ingredient": "Tebuconazole",
+       "concentration_formulation": "25% EW",
+       "rate": "غير مذكور في الصفحة",
+       "phi_days": 15,
+       "page": 13
+      },
+      {
+       "trade_name": "دلتازول",
+       "active_ingredient": "Tebuconazole",
+       "concentration_formulation": "25% EC",
+       "rate": "غير مذكور في الصفحة",
+       "phi_days": 30,
+       "page": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "القطن",
+   "crop_en": "Cotton",
+   "book_pages": "31-39",
+   "pests": [
+    {
+     "pest_ar": "الذبابة البيضاء",
+     "timing": "من منتصف مارس إلى منتصف مايو، ومن النصف الأول من يوليو إلى آخر الموسم. الرش عند وصول الإصابة إلى 7-10 حشرات/نبات من النباتات المفحوصة عشوائياً، أو عند تعليق المصائد الصفراء عند تعداد 50 حشرة (العدد التراكمي)",
+     "timing_page": 32,
+     "products": [
+      {
+       "trade_name": "ران واي",
+       "active_ingredient": "Buprofezin",
+       "concentration_formulation": "25% SC",
+       "rate": "600 سم3/فدان",
+       "phi_days": 60,
+       "page": 32
+      },
+      {
+       "trade_name": "ابلود",
+       "active_ingredient": "Buprofezin",
+       "concentration_formulation": "25% SC",
+       "rate": "600 سم3/فدان",
+       "phi_days": null,
+       "page": 32
+      },
+      {
+       "trade_name": "فالوبرا",
+       "active_ingredient": "Lambda-cyhalothrin",
+       "concentration_formulation": "10% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 45,
+       "page": 32
+      }
+     ]
+    },
+    {
+     "pest_ar": "دودة ورق القطن",
+     "timing": "عند بداية ظهور الفقس الحديث؛ الرش على المجموع الخضري",
+     "timing_page": 33,
+     "products": [
+      {
+       "trade_name": "السيلستين",
+       "active_ingredient": "Triflumuron",
+       "concentration_formulation": "48% SC",
+       "rate": "100 سم3/فدان",
+       "phi_days": 60,
+       "page": 34
+      },
+      {
+       "trade_name": "ايزو",
+       "active_ingredient": "Indoxacarb",
+       "concentration_formulation": "30% WG",
+       "rate": "60 جم/فدان",
+       "phi_days": 60,
+       "page": 34
+      },
+      {
+       "trade_name": "ماتش",
+       "active_ingredient": "Lufenuron",
+       "concentration_formulation": "5% EC",
+       "rate": "100 سم3/فدان",
+       "phi_days": 60,
+       "page": 34
+      },
+      {
+       "trade_name": "درونز",
+       "active_ingredient": "Indoxacarb",
+       "concentration_formulation": "15% EC",
+       "rate": "100 سم3/فدان",
+       "phi_days": 60,
+       "page": 34
+      },
+      {
+       "trade_name": "بروتكتو",
+       "active_ingredient": "Bacillus thuringiensis",
+       "concentration_formulation": "9.4% WP",
+       "rate": "300 جم/فدان",
+       "phi_days": null,
+       "page": 33
+      }
+     ]
+    },
+    {
+     "pest_ar": "ديدان اللوز",
+     "timing": "الرش في نفس اليوم الذي تصل فيه نسبة الإصابة في اللوز إلى الحد الاقتصادي؛ وعند تزامن الإصابة بدودة ورق القطن يخلط مبيد فوسفوري مع مانع انسلاخ",
+     "timing_page": 35,
+     "products": [
+      {
+       "trade_name": "أجريستار",
+       "active_ingredient": "Lambda-cyhalothrin",
+       "concentration_formulation": "5% EC",
+       "rate": "375 سم3/فدان",
+       "phi_days": 30,
+       "page": 35
+      },
+      {
+       "trade_name": "أكسلنت",
+       "active_ingredient": "Emamectin benzoate",
+       "concentration_formulation": "1.9% EC",
+       "rate": "200 سم3/فدان",
+       "phi_days": 30,
+       "page": 35
+      },
+      {
+       "trade_name": "الفازد",
+       "active_ingredient": "Alpha-cypermethrin",
+       "concentration_formulation": "10% EC",
+       "rate": "250 سم3/فدان",
+       "phi_days": 35,
+       "page": 35
+      },
+      {
+       "trade_name": "ميتازون",
+       "active_ingredient": "Metaflumizone",
+       "concentration_formulation": "24% SC",
+       "rate": "300 سم3/فدان",
+       "phi_days": 45,
+       "page": 37
+      }
+     ]
+    },
+    {
+     "pest_ar": "العنكبوت الأحمر",
+     "timing": "من منتصف مارس إلى منتصف مايو وحتى نهاية الموسم. تبدأ المكافحة في مرحلة البادرة عند وجود 3-4 أفراد على النبات، وفي مرحلتي النمو الخضري والإزهار عند متوسط 4 أفراد على الورقة من الأوراق المفحوصة عشوائياً",
+     "timing_page": 38,
+     "products": [
+      {
+       "trade_name": "أورتس سوبر",
+       "active_ingredient": "Fenpyroximate",
+       "concentration_formulation": "5% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": null,
+       "page": 38
+      },
+      {
+       "trade_name": "بريمكتين",
+       "active_ingredient": "Abamectin",
+       "concentration_formulation": "1.8% EC",
+       "rate": "40 سم3/100 لتر ماء",
+       "phi_days": 22,
+       "page": 38
+      },
+      {
+       "trade_name": "شالنر سوبر",
+       "active_ingredient": "Chlorfenapyr",
+       "concentration_formulation": "24% SC",
+       "rate": "60 سم3/100 لتر ماء",
+       "phi_days": 90,
+       "page": 38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الذرة الشامية",
+   "crop_en": "Maize",
+   "book_pages": "45-49",
+   "pests": [
+    {
+     "pest_ar": "الحفار (الدودة القارضة)",
+     "timing": "في مراحل النمو الأولى للبادرات؛ طعم سام يُسرسب بين الخطوط عند الغروب",
+     "timing_page": 45,
+     "products": [
+      {
+       "trade_name": "سباركيل",
+       "active_ingredient": "Cypermethrin",
+       "concentration_formulation": "25% EC",
+       "rate": "250 سم3/فدان (طعم سام)",
+       "phi_days": 6,
+       "page": 45
+      },
+      {
+       "trade_name": "كيرثين",
+       "active_ingredient": "Cypermethrin",
+       "concentration_formulation": "50% EC",
+       "rate": "100 سم3/فدان (طعم سام)",
+       "phi_days": 90,
+       "page": 45
+      }
+     ]
+    },
+    {
+     "pest_ar": "دودة ورق القطن",
+     "timing": "بعد 30-40 يوماً من الزراعة. الرش عند وصول الإصابة إلى 10% نباتات مصابة مع وجود يرقة واحدة في المتوسط للنبات المصاب",
+     "timing_page": 46,
+     "products": [
+      {
+       "trade_name": "ماتش",
+       "active_ingredient": "Lufenuron",
+       "concentration_formulation": "5% EC",
+       "rate": "210 سم3/فدان",
+       "phi_days": null,
+       "page": 46
+      },
+      {
+       "trade_name": "بيالرميت",
+       "active_ingredient": "غير محدد في الكتاب",
+       "concentration_formulation": "90% SP",
+       "rate": "300 جم/فدان (رش على المجموع الخضري)",
+       "phi_days": null,
+       "page": 46
+      }
+     ]
+    },
+    {
+     "pest_ar": "ثاقبات الذرة",
+     "timing": "بعد 30-40 يوماً من الزراعة. الرش عند 10% نباتات مصابة مع وجود يرقة واحدة في المتوسط؛ مع الالتزام بميعاد الزراعة الموصى به (15 مايو - 15 يونيو تقريباً)",
+     "timing_page": 48,
+     "products": [
+      {
+       "trade_name": "تاكومي",
+       "active_ingredient": "Flubendiamide",
+       "concentration_formulation": "20% WG",
+       "rate": "100 جم/فدان",
+       "phi_days": 3,
+       "page": 48
+      },
+      {
+       "trade_name": "درونز",
+       "active_ingredient": "Indoxacarb",
+       "concentration_formulation": "15% EC",
+       "rate": "25 سم3/100 لتر ماء",
+       "phi_days": 5,
+       "page": 48
+      },
+      {
+       "trade_name": "ماتش",
+       "active_ingredient": "Lufenuron",
+       "concentration_formulation": "5% EC",
+       "rate": "210 سم3/فدان",
+       "phi_days": null,
+       "page": 48
+      }
+     ]
+    },
+    {
+     "pest_ar": "دودة الحشد الخريفية",
+     "timing": null,
+     "timing_page": 47,
+     "timing_gap": "صفحة 47 في الكتاب تحتوي عنوان الآفة «دودة الحشد الخريفية» وجدول التوصيات المعتمدة فقط، بدون فقرة «ميعاد ظهور الإصابة/توقيت المكافحة». الصفحة السابقة (46) تخص دودة ورق القطن والصفحة التالية تخص دودة ورق القطن مرة أخرى، ولا يوجد نص توقيت للآفة في أي منهما. لذلك التوقيت null ولم يُخمَّن.",
+     "products": [
+      {
+       "trade_name": "ايبزو",
+       "active_ingredient": "Indoxacarb",
+       "concentration_formulation": "30% WG",
+       "rate": "60 جم/فدان",
+       "phi_days": null,
+       "page": 47
+      },
+      {
+       "trade_name": "كوراجن",
+       "active_ingredient": "Chlorantraniliprole",
+       "concentration_formulation": "20% SC",
+       "rate": "60 سم3/فدان",
+       "phi_days": null,
+       "page": 47
+      },
+      {
+       "trade_name": "رادينت",
+       "active_ingredient": "Spinetoram",
+       "concentration_formulation": "12% SC",
+       "rate": "65 سم3/فدان",
+       "phi_days": 28,
+       "page": 47
+      },
+      {
+       "trade_name": "فينوزيد",
+       "active_ingredient": "Methoxyfenozide",
+       "concentration_formulation": "24% SC",
+       "rate": "40 سم3/100 لتر ماء",
+       "phi_days": 15,
+       "page": 47
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الطماطم",
+   "crop_en": "Tomato",
+   "book_pages": "61-88",
+   "pests": [
+    {
+     "pest_ar": "الذبابة البيضاء",
+     "timing": "ابتداءً من مايو وحتى آخر نوفمبر في المشاتل والحقول. يجب منع الحشرات الكاملة من إصابة المشاتل تماماً والاستمرار في المكافحة",
+     "timing_page": 62,
+     "products": [
+      {
+       "trade_name": "أسيتا جولد",
+       "active_ingredient": "Acetamiprid",
+       "concentration_formulation": "20% SP",
+       "rate": "25 جم/100 لتر ماء",
+       "phi_days": 5,
+       "page": 63
+      },
+      {
+       "trade_name": "أوبريون",
+       "active_ingredient": "Spiromesifen",
+       "concentration_formulation": "24% SC",
+       "rate": "240 سم3/فدان",
+       "phi_days": 3,
+       "page": 63
+      },
+      {
+       "trade_name": "اكتارا",
+       "active_ingredient": "Thiamethoxam",
+       "concentration_formulation": "25% WG",
+       "rate": "20 جم/100 لتر ماء",
+       "phi_days": 7,
+       "page": 63
+      },
+      {
+       "trade_name": "موفينتو",
+       "active_ingredient": "Spirotetramat",
+       "concentration_formulation": "10% SC",
+       "rate": "75 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 65
+      }
+     ]
+    },
+    {
+     "pest_ar": "ديدان ثمار الطماطم",
+     "timing": "عند بداية عقد الثمار وبداية ظهور الإصابة",
+     "timing_page": 72,
+     "products": [
+      {
+       "trade_name": "تريسر",
+       "active_ingredient": "Spinosad",
+       "concentration_formulation": "24% SC",
+       "rate": "20 سم3/100 لتر ماء",
+       "phi_days": null,
+       "page": 72
+      }
+     ]
+    },
+    {
+     "pest_ar": "العنكبوت الأحمر",
+     "timing": "عند وصول متوسط أعداد العنكبوت إلى 7 أفراد على الورقة من الأوراق التي يتم فحصها عشوائياً، وميعاد ظهور الإصابة خلال شهر يوليو.",
+     "timing_page": 74,
+     "products": [
+      {
+       "trade_name": "أوبريون",
+       "active_ingredient": "Spiromesifen",
+       "concentration_formulation": "24% SC",
+       "rate": "240 سم3/فدان",
+       "phi_days": 3,
+       "page": 63
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "البطاطس",
+   "crop_en": "Potato",
+   "book_pages": "89-111",
+   "pests": [
+    {
+     "pest_ar": "الذبابة البيضاء",
+     "timing": "عند وصول العدد إلى 5 حشرات على الورقة في الأوراق التي يتم فحصها معملياً.",
+     "timing_page": 91,
+     "products": [
+      {
+       "trade_name": "ران واي",
+       "active_ingredient": "Buprofezin",
+       "concentration_formulation": "25% SC",
+       "rate": "100 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 91
+      },
+      {
+       "trade_name": "هاي ليفل",
+       "active_ingredient": "Acetamiprid",
+       "concentration_formulation": "20% SP",
+       "rate": "25 جم/100 لتر ماء",
+       "phi_days": 10,
+       "page": 91
+      },
+      {
+       "trade_name": "اكتارا",
+       "active_ingredient": "Thiamethoxam",
+       "concentration_formulation": "25% WG",
+       "rate": "20 جم/100 لتر ماء",
+       "phi_days": null,
+       "page": 91
+      }
+     ]
+    },
+    {
+     "pest_ar": "المن",
+     "timing": "لابد من العلاج الوقائي لأن الحشرات الكاملة لمن الخوخ ناقل رئيسي لفيروس التفاف الأوراق الفيروسي وفيروس Y في البطاطس، ويتم العلاج بالمبيد الموصى به عند وجود أي أعداد من الحشرة، وميعاد ظهور الإصابة من فبراير وحتى أبريل خلال العروة الصيفي.",
+     "timing_page": 91,
+     "products": [
+      {
+       "trade_name": "موتيف",
+       "active_ingredient": "Pirimicarb",
+       "concentration_formulation": "50% WG",
+       "rate": "200 جم/فدان",
+       "phi_days": 3,
+       "page": 92
+      },
+      {
+       "trade_name": "تيبيكي",
+       "active_ingredient": "Flonicamid",
+       "concentration_formulation": "50% WG",
+       "rate": "20 جم/100 لتر ماء",
+       "phi_days": 7,
+       "page": 92
+      },
+      {
+       "trade_name": "كلوزر",
+       "active_ingredient": "Sulfoxaflor",
+       "concentration_formulation": "24% SC",
+       "rate": "50 سم3/فدان",
+       "phi_days": 7,
+       "page": 92
+      }
+     ]
+    },
+    {
+     "pest_ar": "دودة درنات البطاطس (في الحقل)",
+     "timing": "تظهر الإصابة خلال الفترة من إبريل حتى نوفمبر من كل عام",
+     "timing_page": 93,
+     "products": [
+      {
+       "trade_name": "أفوست",
+       "active_ingredient": "Indoxacarb",
+       "concentration_formulation": "30% WG",
+       "rate": "50 جم/فدان",
+       "phi_days": 7,
+       "page": 93
+      },
+      {
+       "trade_name": "أجري اندوكس",
+       "active_ingredient": "Indoxacarb",
+       "concentration_formulation": "15% EC",
+       "rate": "25 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 93
+      },
+      {
+       "trade_name": "أجريورون",
+       "active_ingredient": "Lufenuron",
+       "concentration_formulation": "5% EC",
+       "rate": "160 سم3/فدان",
+       "phi_days": 7,
+       "page": 93
+      }
+     ]
+    },
+    {
+     "pest_ar": "الدودة القارضة",
+     "timing": "طعم سام يُسرسب بين الخطوط عند الغروب",
+     "timing_page": 89,
+     "products": [
+      {
+       "trade_name": "كيميستار",
+       "active_ingredient": "Lambda-cyhalothrin",
+       "concentration_formulation": "5% EC",
+       "rate": "200 سم3/فدان",
+       "phi_days": 70,
+       "page": 89
+      },
+      {
+       "trade_name": "فلكسرتين",
+       "active_ingredient": "Bifenthrin",
+       "concentration_formulation": "20% EC",
+       "rate": "100 سم3/فدان",
+       "phi_days": 60,
+       "page": 89
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الفلفل",
+   "crop_en": "Pepper",
+   "book_pages": "118-121",
+   "pests": [
+    {
+     "pest_ar": "التربس",
+     "timing": "عند بداية ظهور الأفراد على الأوراق والأزهار",
+     "timing_page": 118,
+     "products": [
+      {
+       "trade_name": "رادينت",
+       "active_ingredient": "Spinetoram",
+       "concentration_formulation": "12% SC",
+       "rate": "100 سم3/فدان",
+       "phi_days": 6,
+       "page": 118
+      }
+     ]
+    },
+    {
+     "pest_ar": "الذبابة البيضاء",
+     "timing": "مارس وأبريل - أغسطس وسبتمبر. الرش عند وجود متوسط 1-2 فرد للورقة في الأوراق المفحوصة عشوائياً",
+     "timing_page": 119,
+     "products": [
+      {
+       "trade_name": "كوفكس",
+       "active_ingredient": "Spiromesifen",
+       "concentration_formulation": "24% SC",
+       "rate": "240 سم3/فدان",
+       "phi_days": 7,
+       "page": 119
+      },
+      {
+       "trade_name": "ران واي",
+       "active_ingredient": "Buprofezin",
+       "concentration_formulation": "25% SC",
+       "rate": "100 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 119
+      },
+      {
+       "trade_name": "سينوك",
+       "active_ingredient": "Imidacloprid",
+       "concentration_formulation": "35% SC",
+       "rate": "75 سم3/100 لتر ماء",
+       "phi_days": 8,
+       "page": 119
+      }
+     ]
+    },
+    {
+     "pest_ar": "البياض الدقيقي",
+     "timing": "في حالة توافر الظروف البيئية المناسبة لتطور الإصابة. توقيت المكافحة: عند بداية ظهور الأعراض",
+     "timing_page": 121,
+     "products": [
+      {
+       "trade_name": "أتريو",
+       "active_ingredient": "Tebuconazole",
+       "concentration_formulation": "80% WP",
+       "rate": "20 جم/100 لتر ماء",
+       "phi_days": 4,
+       "page": 121
+      },
+      {
+       "trade_name": "سلفولك",
+       "active_ingredient": "Sulfur",
+       "concentration_formulation": "80% WG",
+       "rate": "250 جم/100 لتر ماء",
+       "phi_days": 3,
+       "page": 121
+      },
+      {
+       "trade_name": "توباس",
+       "active_ingredient": "Penconazole",
+       "concentration_formulation": "10% EC",
+       "rate": "25 سم3/100 لتر ماء",
+       "phi_days": 15,
+       "page": 121
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الباذنجان",
+   "crop_en": "Eggplant",
+   "book_pages": "122-123",
+   "pests": [
+    {
+     "pest_ar": "الذبابة البيضاء",
+     "timing": "الرش عند وصول متوسط الإصابة إلى 10 حشرات كاملة أو 20 حورية للورقة",
+     "timing_page": 122,
+     "products": [
+      {
+       "trade_name": "ترن أوف",
+       "active_ingredient": "غير محدد في الكتاب",
+       "concentration_formulation": "62.5% WG",
+       "rate": "60 جم/100 لتر ماء",
+       "phi_days": 10,
+       "page": 122
+      },
+      {
+       "trade_name": "برميو",
+       "active_ingredient": "Etofenprox",
+       "concentration_formulation": "10% SC",
+       "rate": "187.5 سم3/فدان",
+       "phi_days": 6,
+       "page": 122
+      }
+     ]
+    },
+    {
+     "pest_ar": "العنكبوت الأحمر",
+     "timing": "ميعاد ظهور الإصابة: مايو - يونيو. الرش عند وصول متوسط الأعداد إلى 5 أفراد على الورقة من الأوراق المفحوصة عشوائياً",
+     "timing_page": 123,
+     "products": [
+      {
+       "trade_name": "أوبريون",
+       "active_ingredient": "Spiromesifen",
+       "concentration_formulation": "24% SC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 123
+      },
+      {
+       "trade_name": "أورتس سوبر",
+       "active_ingredient": "Fenpyroximate",
+       "concentration_formulation": "5% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 1,
+       "page": 123
+      },
+      {
+       "trade_name": "سبيرن",
+       "active_ingredient": "Abamectin",
+       "concentration_formulation": "10% EC",
+       "rate": "10 سم3/100 لتر ماء",
+       "phi_days": 3,
+       "page": 123
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الخيار",
+   "crop_en": "Cucumber",
+   "book_pages": "124-139",
+   "pests": [
+    {
+     "pest_ar": "الذبابة البيضاء",
+     "timing": "من مايو إلى نوفمبر، أي خلال العروة الصيفية المتأخرة والنيلي والصيفي المبكرة. الرش عند متوسط 5 حشرات كاملة على الورقة",
+     "timing_page": 124,
+     "products": [
+      {
+       "trade_name": "انتيفالى",
+       "active_ingredient": "Pyriproxyfen",
+       "concentration_formulation": "10% EC",
+       "rate": "75 سم3/100 لتر ماء",
+       "phi_days": 10,
+       "page": 124
+      },
+      {
+       "trade_name": "أوبريون",
+       "active_ingredient": "Spiromesifen",
+       "concentration_formulation": "24% SC",
+       "rate": "240 سم3/فدان",
+       "phi_days": 3,
+       "page": 124
+      },
+      {
+       "trade_name": "أكرتوك",
+       "active_ingredient": "Thiamethoxam",
+       "concentration_formulation": "25% WG",
+       "rate": "30 جم/فدان",
+       "phi_days": 8,
+       "page": 125
+      }
+     ]
+    },
+    {
+     "pest_ar": "المن",
+     "timing": "مارس وأبريل - أغسطس وسبتمبر. الرش عند وجود متوسط 1-2 فرد للورقة",
+     "timing_page": 126,
+     "products": [
+      {
+       "trade_name": "سامربايد",
+       "active_ingredient": "Acetamiprid",
+       "concentration_formulation": "20% SP",
+       "rate": "25 جم/100 لتر ماء",
+       "phi_days": 7,
+       "page": 127
+      },
+      {
+       "trade_name": "كلوزر",
+       "active_ingredient": "Sulfoxaflor",
+       "concentration_formulation": "24% SC",
+       "rate": "40 سم3/فدان",
+       "phi_days": 5,
+       "page": 127
+      },
+      {
+       "trade_name": "سيفانتو برامي",
+       "active_ingredient": "Flupyradifurone",
+       "concentration_formulation": "20% SL",
+       "rate": "240 سم3/فدان",
+       "phi_days": 7,
+       "page": 127
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الفاصوليا",
+   "crop_en": "Bean",
+   "book_pages": "163-167",
+   "pests": [
+    {
+     "pest_ar": "صانعات الأنفاق",
+     "timing": "خلال شهري مارس وأبريل. الرش عند بلوغ متوسط الإصابة 10 حشرات كاملة أو 20 حورية للورقة",
+     "timing_page": 163,
+     "products": [
+      {
+       "trade_name": "تريجارد",
+       "active_ingredient": "Cyromazine",
+       "concentration_formulation": "75% WP",
+       "rate": "50 جم/100 لتر ماء",
+       "phi_days": 10,
+       "page": 163
+      }
+     ]
+    },
+    {
+     "pest_ar": "المن",
+     "timing": "من بداية ظهور البادرات وحتى الحصاد. في مرحلة البادرات عند وجود متوسط 3-4 أفراد على النبات الواحد",
+     "timing_page": 163,
+     "products": [
+      {
+       "trade_name": "أتارا",
+       "active_ingredient": "Thiamethoxam",
+       "concentration_formulation": "25% WG",
+       "rate": "80 جم/فدان",
+       "phi_days": null,
+       "page": 164
+      },
+      {
+       "trade_name": "موتيف",
+       "active_ingredient": "Pirimicarb",
+       "concentration_formulation": "50% WG",
+       "rate": "200 جم/فدان",
+       "phi_days": 7,
+       "page": 164
+      },
+      {
+       "trade_name": "سوبر توكس",
+       "active_ingredient": "Clothianidin",
+       "concentration_formulation": "48% SC",
+       "rate": "200 سم3/فدان",
+       "phi_days": 7,
+       "page": 164
+      }
+     ]
+    },
+    {
+     "pest_ar": "العنكبوت الأحمر",
+     "timing": "عند بداية ظهور الإصابة",
+     "timing_page": 165,
+     "products": [
+      {
+       "trade_name": "داجر زووم",
+       "active_ingredient": "Etoxazole",
+       "concentration_formulation": "10% SC",
+       "rate": "25 سم3/100 لتر ماء",
+       "phi_days": 15,
+       "page": 165
+      },
+      {
+       "trade_name": "ماكوميت",
+       "active_ingredient": "Hexythiazox",
+       "concentration_formulation": "10% WP",
+       "rate": "20 جم/100 لتر ماء",
+       "phi_days": 10,
+       "page": 165
+      },
+      {
+       "trade_name": "سانبا",
+       "active_ingredient": "Etoxazole",
+       "concentration_formulation": "20% SC",
+       "rate": "12.5 سم3/100 لتر ماء",
+       "phi_days": 14,
+       "page": 165
+      }
+     ]
+    },
+    {
+     "pest_ar": "الصدأ",
+     "timing": "يظهر في كل مراحل نمو النبات إذا توافرت الظروف المناسبة من رطوبة نسبية مرتفعة وحرارة معتدلة. الرش عند بداية ظهور أعراض الإصابة مع تغطية السطحين العلوي والسفلي للورقة",
+     "timing_page": 166,
+     "products": [
+      {
+       "trade_name": "دومارك",
+       "active_ingredient": "Tetraconazole",
+       "concentration_formulation": "10% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 15,
+       "page": 166
+      },
+      {
+       "trade_name": "ليربا",
+       "active_ingredient": "Tetraconazole",
+       "concentration_formulation": "12.5% EW",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 15,
+       "page": 166
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "الموالح",
+   "crop_en": "Citrus",
+   "book_pages": "199-211",
+   "pests": [
+    {
+     "pest_ar": "الحشرات القشرية",
+     "timing": "عند وجود إصابة على 5% من عدد الأشجار التي يتم فحصها عشوائياً بالحديقة.",
+     "timing_page": 199,
+     "products": [
+      {
+       "trade_name": "ابلود",
+       "active_ingredient": "Buprofezin",
+       "concentration_formulation": "25% SC",
+       "rate": "600 سم3/فدان",
+       "phi_days": 5,
+       "page": 199
+      },
+      {
+       "trade_name": "جروفيزين",
+       "active_ingredient": "Buprofezin",
+       "concentration_formulation": "50% SC",
+       "rate": "300 سم3/فدان",
+       "phi_days": 12,
+       "page": 199
+      },
+      {
+       "trade_name": "بروفى",
+       "active_ingredient": "Pyriproxyfen",
+       "concentration_formulation": "10% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 199
+      },
+      {
+       "trade_name": "البوليوم",
+       "active_ingredient": "Mineral oil",
+       "concentration_formulation": "80%",
+       "rate": "2.5 لتر/100 لتر ماء (رذاذ سطحي)",
+       "phi_days": 8,
+       "page": 199
+      }
+     ]
+    },
+    {
+     "pest_ar": "ذباب الفاكهة",
+     "timing": "عند ظهور إصابات بالثمار، وميعاد ظهور الإصابة في شهري أكتوبر ونوفمبر.",
+     "timing_page": 201,
+     "products": [
+      {
+       "trade_name": "سوبر الفا",
+       "active_ingredient": "Alpha-cypermethrin",
+       "concentration_formulation": "10% EC",
+       "rate": "75 سم3/20 لتر ماء + 5% مادة جاذبة",
+       "phi_days": 2,
+       "page": 201
+      },
+      {
+       "trade_name": "كانزاساد",
+       "active_ingredient": "Spinosad",
+       "concentration_formulation": "48% SC",
+       "rate": "100 سم3/20 لتر ماء + 5% مادة جاذبة",
+       "phi_days": 3,
+       "page": 201
+      },
+      {
+       "trade_name": "دوما نيت",
+       "active_ingredient": "Beta-cyfluthrin",
+       "concentration_formulation": "2.5% EC",
+       "rate": "75 سم3/20 لتر ماء + 5% مادة جاذبة",
+       "phi_days": 2,
+       "page": 201
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "crop_ar": "العنب",
+   "crop_en": "Grape",
+   "book_pages": "219-236",
+   "pests": [
+    {
+     "pest_ar": "البق الدقيقي",
+     "timing": "يتواجد في الشتاء مختفياً تحت القلف في منطقة الجذع من أسفل، وفي الربيع تظهر الأفراد على السيقان وتتجه إلى الأوراق. المكافحة عند وجود مظهر الإصابة",
+     "timing_page": 219,
+     "products": [
+      {
+       "trade_name": "موفينتو",
+       "active_ingredient": "Spirotetramat",
+       "concentration_formulation": "10% SC",
+       "rate": "80 سم3/100 لتر ماء",
+       "phi_days": 2,
+       "page": 219
+      },
+      {
+       "trade_name": "كلوزر",
+       "active_ingredient": "Sulfoxaflor",
+       "concentration_formulation": "24% SC",
+       "rate": "250 سم3/فدان",
+       "phi_days": 2,
+       "page": 219
+      }
+     ]
+    },
+    {
+     "pest_ar": "دودة ثمار العنب",
+     "timing": "من بداية أبريل وحتى يوليو، ولها ثلاثة أجيال: الأول على البراعم الزهرية والثاني على الثمار غير تامة النمو. المكافحة عند بدء ظهور الإصابة",
+     "timing_page": 221,
+     "products": [
+      {
+       "trade_name": "تريسر",
+       "active_ingredient": "Spinosad",
+       "concentration_formulation": "24% SC",
+       "rate": "20 سم3/100 لتر ماء",
+       "phi_days": 15,
+       "page": 221
+      },
+      {
+       "trade_name": "رادينت",
+       "active_ingredient": "Spinetoram",
+       "concentration_formulation": "12% SC",
+       "rate": "20 سم3/100 لتر ماء",
+       "phi_days": 7,
+       "page": 221
+      },
+      {
+       "trade_name": "ماتش",
+       "active_ingredient": "Lufenuron",
+       "concentration_formulation": "5% EC",
+       "rate": "40 سم3/100 لتر ماء",
+       "phi_days": 10,
+       "page": 221
+      },
+      {
+       "trade_name": "كانفاس",
+       "active_ingredient": "Tebufenozide",
+       "concentration_formulation": "20% SC",
+       "rate": "75 سم3/100 لتر ماء",
+       "phi_days": 30,
+       "page": 222
+      }
+     ]
+    },
+    {
+     "pest_ar": "ذباب الفاكهة",
+     "timing": "عند بدء ظهور الإصابة، مع الجمع المبكر للثمار لمنع الإصابة وجمع الثمار المصابة الساقطة وإعدامها.",
+     "timing_page": 220,
+     "products": [
+      {
+       "trade_name": "بالداريو",
+       "active_ingredient": "Bifenthrin",
+       "concentration_formulation": "10% EW",
+       "rate": "100 سم3/100 لتر ماء",
+       "phi_days": 22,
+       "page": 220
+      }
+     ]
+    },
+    {
+     "pest_ar": "العنكبوت الأحمر",
+     "timing": "مع بداية ظهور الأوراق في مارس وأبريل وتزداد الإصابة. الرش عند وجود 5 أفراد على السطح السفلي للورقة من الأوراق المفحوصة عشوائياً",
+     "timing_page": 223,
+     "products": [
+      {
+       "trade_name": "أورتس سوبر",
+       "active_ingredient": "Fenpyroximate",
+       "concentration_formulation": "5% EC",
+       "rate": "50 سم3/100 لتر ماء",
+       "phi_days": null,
+       "page": 223
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برنامج الرش الموسمي لكل محصول | أجرو تيك</title>
+<meta name="description" content="برنامج رش موسمي لـ12 محصول: توقيت المكافحة لكل آفة والمستحضرات والمعدلات وفترات الأمان من توصيات لجنة المبيدات 2025.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/program.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أجرو تيك للتنمية الزراعية">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="برنامج الرش الموسمي لكل محصول | أجرو تيك">
+<meta property="og:description" content="برنامج رش موسمي لـ12 محصول: توقيت المكافحة لكل آفة والمستحضرات والمعدلات وفترات الأمان من توصيات لجنة المبيدات 2025.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/program.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/icons/agrotech-icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=130">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=130">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=130"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=130">المعرض</a>
+      <a class="nav-cta" href="index.html?v=130#contact">تواصل معنا</a>
+      <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker">أدوات ومراجع</p>
+    <h1>برنامج الرش الموسمي</h1>
+    <p>12 محصول · 39 آفة · 103 مستحضر — لكل آفة توقيت المكافحة كما في التوصيات، ولكل مستحضر الاسم التجاري والمادة الفعالة والمعدل وفترة الأمان ورقم الصفحة.</p>
+    <div class="crop-index">
+      <a href="fert.html?v=130">التسميد</a>
+      <a href="banned.html?v=130">الممنوعات</a>
+      <a href="spray.html?v=130">حاسبة الرش</a>
+    </div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap">
+    <div class="calc-card" style="margin-bottom:16px">
+      <label style="display:block">المحصول
+        <select id="p-crop" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px"></select>
+      </label>
+      <label style="display:block;margin-top:12px">بحث بالآفة أو المستحضر
+        <input id="p-q" type="search" placeholder="مثال: المن، التربس، تاكومى" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+    </div>
+    <div class="group-head"><h3 id="p-title">البرنامج</h3><span class="group-count" id="p-count">—</span></div>
+    <div id="p-out"></div>
+    <p class="calc-disclaimer">التوقيتات والمعدلات وفترات الأمان منقولة من «التوصيات المعتمدة لمكافحة الآفات الزراعية — لجنة المبيدات 2025». راجع ملصق العبوة قبل الاستخدام.</p>
+  </div>
+</section>
+<footer>
+  <div class="wrap foot">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+  <span class="site-ver" id="site-ver">v=130</span>
+</footer>
+
+<script>
+(function(){
+  var data=null;
+  var CURFILE={'pest-tomato-15.pdf':'pest-tomato-23.pdf','pest-potato-11.pdf':'pest-potato-13.pdf','pest-pepper-8.pdf':'pest-pepper-8f.pdf','pest-eggplant-3.pdf':'pest-eggplant-2.pdf','pest-cucumber-7.pdf':'pest-cucumber-8.pdf','pest-zucchini-3.pdf':'pest-zucchini-2.pdf','pest-okra-3.pdf':'pest-okra-2.pdf','pest-grape-35.pdf':'pest-grape-33.pdf','pest-mango-12.pdf':'pest-mango-11.pdf','pest-citrus-24.pdf':'pest-citrus-22.pdf','pest-strawberry-11.pdf':'pest-strawberry-12.pdf'};
+
+  function $(id){return document.getElementById(id)}
+  function uniq(a){return a.filter(function(v,i){return a.indexOf(v)===i})}
+  function fill(sel,items,ph){
+    sel.innerHTML='';
+    var o=document.createElement('option'); o.value=''; o.textContent=ph; sel.appendChild(o);
+    items.forEach(function(v){var e=document.createElement('option'); e.value=v; e.textContent=v; sel.appendChild(e)});
+  }
+  function unitLabel(u){return u==='جم'?'جم':(u==='سم3'?'سم³':(u||''))}
+  function rowsFor(crop,pest,trade){
+    return data.filter(function(r){return (!crop||r.crop===crop)&&(!pest||r.pest===pest)&&(!trade||r.trade===trade)});
+  }
+  function fmt(n){
+    var s=(Math.round(n*100)/100).toString();
+    return s;
+  }
+
+  // ---- mixing calculator ----
+  function mixUpdate(){
+    if(!data) return;
+    var crop=$('c-crop').value, pest=$('c-pest').value, trade=$('c-trade').value;
+    var tank=parseFloat($('c-tank').value||'0');
+    var fed=parseFloat($('c-feddan').value||'1');
+    var out=$('c-out'), src=$('c-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    $('c-feddan-wrap').hidden = !(r && r.rate.basis==='perFeddan');
+    if(!r){ out.textContent='اختار المبيد وحجم التنك.'; src.textContent=''; return; }
+    var v=r.rate.value, u=unitLabel(r.rate.unit), txt='';
+    if(r.rate.basis==='per100L'){
+      var amt=v*tank/100;
+      txt='<b>'+fmt(amt)+' '+u+'</b> لكل تنك '+fmt(tank)+' لتر<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+    } else if(r.rate.basis==='perFeddan'){
+      var total=v*fed;
+      txt='<b>'+fmt(total)+' '+u+'</b> لكل '+fmt(fed)+' فدان<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+      if(tank>0) txt+='<br><span class="muted">لو بتقسّم الفدان على تنكات، اقسم الكمية على عدد التنكات.</span>';
+    } else if(r.rate.basis==='perKgSeed'||r.rate.basis==='perTonSeed'){
+      txt='<b>'+fmt(v)+' '+u+'</b> '+r.rate.raw.replace(/^\s*\d+(?:[.,]\d+)?\s*(كجم|جم|سم3|سم|لتر|مل)?/,'')+'<br><span class="muted">معاملة تقاوى: المعدل في الجدول '+r.rate.raw+'</span>';
+    } else {
+      txt='<b>'+r.rate.raw+'</b>';
+    }
+    if(r.rate.note) txt+='<br><span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>';
+    var price=parseFloat($('c-price').value||'0'), pack=parseFloat($('c-pack').value||'0'), pu=$('c-pack-unit').value;
+    if(price>0 && pack>0){
+      var per=price/pack; // price per unit as selected
+      var amountBase=null;
+      if(r.rate.basis==='per100L') amountBase=v*tank/100;
+      else if(r.rate.basis==='perFeddan') amountBase=v*fed;
+      if(amountBase!==null){
+        // convert amount (in rate unit) and pack to a common base
+        var toBase=function(val,unit){ if(unit==='جم'||unit==='g') return val; if(unit==='كجم'||unit==='kg') return val*1000; if(unit==='لتر'||unit==='L') return val*1000; if(unit==='سم3'||unit==='ml') return val; return val; };
+        var amtBase=toBase(amountBase, r.rate.unit);
+        var packBase=toBase(pack, pu);
+        var pricePerBase=price/packBase;
+        var cost=amtBase*pricePerBase;
+        txt+='<br><b>التكلفة: '+fmt(cost)+' جنيه</b> <span class="muted">('+ (r.rate.basis==='per100L'? 'للتنك '+fmt(tank)+' لتر' : 'لـ'+fmt(fed)+' فدان') +')</span>';
+      }
+    }
+    out.innerHTML=txt;
+    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
+  }
+
+  // ---- area calculator ----
+  function areaUpdate(){
+    if(!data) return;
+    var crop=$('a-crop').value, pest=$('a-pest').value, trade=$('a-trade').value;
+    var area=parseFloat($('a-area').value||'0');
+    var water=parseFloat($('a-water').value||'0');
+    var out=$('a-out'), src=$('a-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    if(!r){ out.textContent='اختار المحصول والآفة والمبيد، واكتب المساحة وكمية الماء لكل فدان.'; src.textContent=''; return; }
+    var v=r.rate.value, u=unitLabel(r.rate.unit);
+    var parts=[];
+    var totalWater = (water>0 && area>0) ? water*area : null;
+    if(totalWater) parts.push('<b>الماء: '+fmt(totalWater)+' لتر</b> <span class="muted">('+fmt(area)+' فدان × '+fmt(water)+' لتر/فدان)</span>');
+    if(r.rate.basis==='per100L'){
+      if(totalWater) parts.push('<b>المبيد: '+fmt(v*totalWater/100)+' '+u+'</b>');
+      else parts.push('<b>المبيد: '+fmt(v)+' '+u+' لكل 100 لتر ماء</b> <span class="muted">(اكتب الماء لكل فدان عشان يتحسب للمساحة)</span>');
+      if(totalWater) parts.push('<span class="muted">لكل تنك 100 لتر: '+fmt(v)+' '+u+'</span>');
+    } else if(r.rate.basis==='perFeddan'){
+      if(area>0) parts.push('<b>المبيد: '+fmt(v*area)+' '+u+'</b> <span class="muted">('+fmt(v)+' '+u+' × '+fmt(area)+' فدان)</span>');
+      else parts.push('<b>المبيد: '+fmt(v)+' '+u+' لكل فدان</b>');
+    } else {
+      parts.push('<b>'+r.rate.raw+'</b> <span class="muted">— المعدل في الجدول مش بالمساحة ولا بالماء، راجعه في الملف.</span>');
+    }
+    parts.push('<b>فترة الأمان: '+r.phi+' يوم</b>');
+    var d=$('a-date').value;
+    if(d && r.phi>=0){
+      var dt=new Date(d+'T00:00:00'); dt.setDate(dt.getDate()+r.phi);
+      var fmtAr=dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+      var iso=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+      parts.push('آخر يوم ينفع فيه الحصاد: <b>'+fmtAr+'</b> <span class="muted">('+iso+')</span>');
+    }
+    if(r.rate.note) parts.push('<span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>');
+    parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
+    out.innerHTML=parts.join('<br>');
+    var cur=CURFILE[r.file]||r.file, moved=cur!==r.file;
+    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش من الكتاب — بتتكتب حسب الرشاشة.';
+  }
+
+  // ---- PHI calculator ----
+  function phiUpdate(){
+    if(!data) return;
+    var crop=$('p-crop').value, pest=$('p-pest').value, trade=$('p-trade').value;
+    var out=$('p-out'), src=$('p-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    if(!r){ out.textContent='اختار المبيد وتاريخ الرش.'; src.textContent=''; return; }
+    var d=$('p-date').value;
+    var msg='<b>فترة الأمان: '+r.phi+' يوم</b>';
+    if(d){
+      var dt=new Date(d+'T00:00:00');
+      dt.setDate(dt.getDate()+r.phi);
+      var fmtAr=dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+      var iso=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+      msg+='<br>آخر يوم ينفع فيه الحصاد: <b>'+fmtAr+'</b> <span class="muted">('+iso+')</span>';
+      msg+='<br><span class="muted">قبل كده ما تحصدش. لو رشت تاني، احسب من تاريخ آخر رشة.</span>';
+    }
+    out.innerHTML=msg;
+    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'.';
+  }
+
+  function cascade(prefix, onChange){
+    var crop=$(prefix+'-crop'), pest=$(prefix+'-pest'), trade=$(prefix+'-trade');
+    fill(crop, uniq(data.map(function(r){return r.crop})), 'كل المحاصيل');
+    fill(pest, [], 'اختار المحصول الأول');
+    fill(trade, [], 'اختار الآفة الأول');
+    crop.addEventListener('change', function(){
+      var cs=rowsFor(crop.value,'','');
+      fill(pest, uniq(cs.map(function(r){return r.pest}).filter(Boolean)), 'كل الآفات');
+      fill(trade, [], 'اختار الآفة الأول');
+      onChange();
+    });
+    pest.addEventListener('change', function(){
+      var rs=rowsFor(crop.value,pest.value,'');
+      fill(trade, uniq(rs.map(function(r){return r.trade})), 'كل المبيدات');
+      onChange();
+    });
+    trade.addEventListener('change', onChange);
+  }
+
+  fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
+    data=rows;
+    cascade('a', areaUpdate);
+    cascade('c', mixUpdate);
+    cascade('p', phiUpdate);
+    ['a-area','a-water','a-date'].forEach(function(id){ $(id).addEventListener('input', areaUpdate); $(id).addEventListener('change', areaUpdate); });
+    $('c-tank').addEventListener('input', mixUpdate);
+    $('c-feddan').addEventListener('input', mixUpdate);
+    ['c-price','c-pack','c-pack-unit'].forEach(function(id){ $(id).addEventListener('input', mixUpdate); $(id).addEventListener('change', mixUpdate); });
+    var td=new Date();
+    $('p-date').value=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
+    $('p-date').addEventListener('change', phiUpdate);
+    var pre=new URLSearchParams(location.search).get('crop');
+    if(pre){ ['a-crop','c-crop','p-crop'].forEach(function(id){ var sel=$(id); if([].some.call(sel.options,function(o){return o.value===pre})){ sel.value=pre; sel.dispatchEvent(new Event('change')); } }); }
+    areaUpdate(); mixUpdate(); phiUpdate();
+  }).catch(function(){
+    $('c-out').textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.';
+  });
+})();
+
+(function(){
+  var UNIT_FACTORS={
+    area:{'فدان':1,'هكتار':0.420083,'قيراط':24,'متر مربع':4200.83,'كيلومتر مربع':0.00420083},
+    vol:{'لتر':1,'جالون أمريكي':0.264172052,'سم³ (مل)':1000,'متر مكعب':0.001},
+    conc:{'ppm (مجم/لتر)':1,'% (نسبة مئوية)':10000,'جم/لتر':1000,'مجم/لتر':1},
+    wv:{'جم/لتر':1,'كجم/لتر':1000,'مجم/لتر':0.001,'% وزن/حجم':10}
+  };
+  function $(id){return document.getElementById(id)}
+  function fillUnits(){
+    var k=$('u-kind').value, u=Object.keys(UNIT_FACTORS[k]);
+    ['u-from','u-to'].forEach(function(id,i){
+      var sel=$(id); sel.innerHTML='';
+      u.forEach(function(n,j){var o=document.createElement('option'); o.value=n; o.textContent=n; if(j===(i?1:0)) o.selected=true; sel.appendChild(o)});
+    });
+    convert();
+  }
+  function convert(){
+    var k=$('u-kind').value, v=parseFloat($('u-val').value||'0');
+    var f=UNIT_FACTORS[k], a=$('u-from').value, b=$('u-to').value;
+    if(!(a in f)||!(b in f)) return;
+    var out=v*f[b]/f[a];
+    var nice = Math.abs(out)>=1000 ? Math.round(out).toLocaleString('en-US') : (Math.round(out*10000)/10000);
+    $('u-out').innerHTML='<b>'+nice+'</b> '+b+' <span class="muted">= '+v+' '+a+'</span>';
+  }
+  if(!$('u-kind')) return;
+  $('u-kind').addEventListener('change',fillUnits);
+  ['u-val','u-from','u-to'].forEach(function(id){ $(id).addEventListener('input',convert); $(id).addEventListener('change',convert); });
+  fillUnits();
+})();
+</script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
+
+</html>
+<script>(function(){function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}window.__esc=esc;})();</script>
+<script>
+(function(){
+  var esc=window.__esc, sel=document.getElementById('p-crop'), q=document.getElementById('p-q'),
+      out=document.getElementById('p-out'), cnt=document.getElementById('p-count'), title=document.getElementById('p-title');
+  function norm(s){return String(s||'').toLowerCase().replace(/[\u064B-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();}
+  fetch('data/spray-program.json?v=130').then(function(r){return r.json()}).then(function(d){
+    var crops=d.crops||[], meta=d.meta||{};
+    sel.innerHTML=crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.crop_ar)+'</option>'}).join('');
+    function prodRow(p){
+      return '<div class="act-row"><div class="act-main"><b>'+esc(p.trade_name)+'</b>'
+        +'<span class="act-meta">'+esc(p.active_ingredient||'')+(p.concentration_formulation?' · '+esc(p.concentration_formulation):'')+(p.rate?' · '+esc(p.rate):'')+'</span></div>'
+        +'<div class="act-nums"><span>أمان '+(p.phi_days?p.phi_days+' يوم':'—')+'</span></div>'
+        +'<div style="flex-basis:100%;font-size:11.5px;color:#5d7a5d">توصيات لجنة المبيدات 2025 — ص '+esc(p.page)+'</div></div>';
+    }
+    function render(){
+      var c=crops[+sel.value||0]; if(!c) return;
+      var f=norm(q.value), total=0, html='';
+      (c.pests||[]).forEach(function(pest){
+        var prods=(pest.products||[]).filter(function(p){ return !f || norm(p.trade_name+' '+p.active_ingredient).indexOf(f)>-1; });
+        var pestHit=!f || norm(pest.pest_ar).indexOf(f)>-1;
+        if(!pestHit && !prods.length) return;
+        if(f && !pestHit) prods=prods; else prods=(pest.products||[]);
+        total+=prods.length;
+        var timing = pest.timing ? esc(pest.timing)+(pest.timing_page?' <span style="color:#5d7a5d">(ص '+pest.timing_page+')</span>':'')
+                                 : '<b style="color:#a15c00">راجع صفحة '+esc(pest.timing_page||'—')+' في التوصيات</b>';
+        html+='<div class="group-head" style="margin-top:16px"><h3>'+esc(pest.pest_ar)+'</h3><span class="group-count">'+prods.length+' مستحضر</span></div>'
+          +'<div class="calc-card" style="margin-bottom:10px;font-size:13px;line-height:1.8"><b>التوقيت:</b> '+timing+'</div>'
+          +'<div class="act-list">'+prods.map(prodRow).join('')+'</div>';
+      });
+      out.innerHTML=html||'<p class="calc-out">مفيش نتايج بالبحث ده في برنامج '+esc(c.crop_ar)+'.</p>';
+      cnt.textContent=total+' مستحضر · '+esc(c.book_pages?'ص '+c.book_pages:'');
+      title.textContent='برنامج '+c.crop_ar;
+    }
+    sel.addEventListener('change',render);
+    q.addEventListener('input',render);
+    render();
+  }).catch(function(){ out.innerHTML='<p class="calc-out">مش قادر أحمّل البيانات.</p>'; });
+})();
+</script>
+</body>
+</html>

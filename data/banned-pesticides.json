@@ -1,0 +1,861 @@
+{
+ "meta": {
+  "title_ar": "قائمة المبيدات المحظورة/الملغاة/المقيّدة في مصر - مجمّعة من قرارات وزارة الزراعة ولجنة مبيدات الآفات الزراعية",
+  "compiled_at": "2026-12-07",
+  "official_body": "لجنة مبيدات الآفات الزراعية - وزارة الزراعة واستصلاح الأراضي - جمهورية مصر العربية",
+  "official_site": "http://www.apc.gov.eg/",
+  "is_there_one_official_full_list": "لا. لا توجد قائمة رسمية واحدة مجمّعة ومنشورة كاملة يمكن تحميلها. الموجود: قرارات متتابعة (بيانات وجلسات) لكل مادة أو مجموعة مواد، وقائمة الـ501 مادة الصادرة بقرار 2076 لسنة 2022 والمنشور منها أول 100 مادة فقط في المصادر المتاحة.",
+  "trade_name_note": "أغلب القرارات تحظر «المادة الفعالة» لا الاسم التجاري، ولذلك حقل trade_name = null في معظم الصفوف. لم يُضف أي اسم تجاري غير مذكور في المصدر.",
+  "sources_note": "مصدران رسميان مباشران: موقع لجنة المبيدات apc.gov.eg، والموقع الحكومي لعالم الزراعة agricultureegypt.com الناقل لبيانات اللجنة. لم أستطع الوصول إلى ملف PDF رسمي يجمع القائمة كاملة.",
+  "counts": {
+   "groups": 5,
+   "items": 127
+  }
+ },
+ "groups": [
+  {
+   "group_id": "2026_session_5_2026",
+   "title_ar": "قرار اللجنة بجلستها رقم 5/2026 (5 مايو 2026): إلغاء تسجيل 4 مواد فعالة عالية الخطورة",
+   "decision": "جلسة اللجنة رقم 5/2026",
+   "decision_date": "2026-05-05",
+   "effective": "وقف التجريب من 5 مايو 2026 - إيقاف موافقات الاستيراد الفني 31 ديسمبر 2026 - حظر التداول والبيع 30 يونيو 2027",
+   "reason_ar": "مواد عالية الخطورة (HHPs) وفق المعايير الثمانية لمنظمة الصحة العالمية والفاو، ضمن خطة التخلص التدريجي من المبيدات عالية الخطورة حتى 2030",
+   "sources": [
+    "https://www.elaard.com/131244",
+    "https://www.elaard.com/131385",
+    "https://agri.ahram.org.eg/News/156491.aspx"
+   ],
+   "items": [
+    {
+     "active_ingredient": "Benthiavalicarb-isopropyl",
+     "name_ar": "بينثيافاليكارب أيزوبروبيل",
+     "trade_name": null,
+     "reason_ar": "مبيد فطري جهازي لمكافحة اللفحات والبياض الزغبي - مادة عالية الخطورة",
+     "decision": "جلسة 5/2026",
+     "decision_date": "2026-05-05",
+     "effective": "حظر التداول 30 يونيو 2027",
+     "source_url": "https://www.elaard.com/131385"
+    },
+    {
+     "active_ingredient": "Chloropicrin",
+     "name_ar": "كلوروبيكرين",
+     "trade_name": null,
+     "reason_ar": "معقم تربة غازي حاد السمية",
+     "decision": "جلسة 5/2026",
+     "decision_date": "2026-05-05",
+     "effective": "حظر التداول 30 يونيو 2027",
+     "source_url": "https://www.elaard.com/131385"
+    },
+    {
+     "active_ingredient": "Chlorothalonil",
+     "name_ar": "كلوروثالونيل",
+     "trade_name": null,
+     "reason_ar": "مبيد فطري وقائي واسع المدى - مادة عالية الخطورة (ورد أيضاً في قائمة 2019 كمادة مقيّدة الاستخدام)",
+     "decision": "جلسة 5/2026",
+     "decision_date": "2026-05-05",
+     "effective": "حظر التداول 30 يونيو 2027",
+     "source_url": "https://www.elaard.com/131385"
+    },
+    {
+     "active_ingredient": "Thiophanate-methyl",
+     "name_ar": "ثيوفانات الميثيل",
+     "trade_name": null,
+     "reason_ar": "مبيد فطري جهازي وقائي وعلاجي - مادة عالية الخطورة",
+     "decision": "جلسة 5/2026",
+     "decision_date": "2026-05-05",
+     "effective": "حظر التداول 30 يونيو 2027",
+     "source_url": "https://www.elaard.com/131385"
+    }
+   ]
+  },
+  {
+   "group_id": "2023_session_10_2023",
+   "title_ar": "قرار اللجنة الرئيسية بجلستها رقم 10/2023 (17 أكتوبر 2023): إلغاء تسجيل وتداول 6 مواد فعالة",
+   "decision": "جلسة اللجنة الرئيسية رقم 10/2023",
+   "decision_date": "2023-10-17",
+   "effective": "مهلة تداول الكميات الموجودة بالسوق حتى 31 ديسمبر 2024 - موافقات الاستيراد حتى 30 يونيو 2024 (بمد أقصى 3 شهور)",
+   "reason_ar": "مواد تندرج ضمن قائمة المبيدات عالية الخطورة HHPs طبقاً لمعايير منظمة الأغذية والزراعة (الفاو)",
+   "sources": [
+    "https://www.agricultureegypt.com/News/41485/"
+   ],
+   "items": [
+    {
+     "active_ingredient": "Fenpropathrin",
+     "name_ar": "فينبروباثرين",
+     "trade_name": null,
+     "reason_ar": "مادة عالية الخطورة (HHP)",
+     "decision": "جلسة 10/2023",
+     "decision_date": "2023-10-17",
+     "effective": "نهاية التداول 31 ديسمبر 2024",
+     "source_url": "https://www.agricultureegypt.com/News/41485/"
+    },
+    {
+     "active_ingredient": "Oxadiazon",
+     "name_ar": "أوكساديازون",
+     "trade_name": null,
+     "reason_ar": "مادة عالية الخطورة (HHP)",
+     "decision": "جلسة 10/2023",
+     "decision_date": "2023-10-17",
+     "effective": "نهاية التداول 31 ديسمبر 2024",
+     "source_url": "https://www.agricultureegypt.com/News/41485/"
+    },
+    {
+     "active_ingredient": "Phosmet",
+     "name_ar": "فوسميت",
+     "trade_name": null,
+     "reason_ar": "مادة عالية الخطورة (HHP)",
+     "decision": "جلسة 10/2023",
+     "decision_date": "2023-10-17",
+     "effective": "نهاية التداول 31 ديسمبر 2024",
+     "source_url": "https://www.agricultureegypt.com/News/41485/"
+    },
+    {
+     "active_ingredient": "Triadimenol",
+     "name_ar": "ترياديمينول",
+     "trade_name": null,
+     "reason_ar": "مادة عالية الخطورة (HHP)",
+     "decision": "جلسة 10/2023",
+     "decision_date": "2023-10-17",
+     "effective": "نهاية التداول 31 ديسمبر 2024",
+     "source_url": "https://www.agricultureegypt.com/News/41485/"
+    },
+    {
+     "active_ingredient": "Methiocarb",
+     "name_ar": "ميثيوكارب",
+     "trade_name": null,
+     "reason_ar": "مادة عالية الخطورة (HHP)",
+     "decision": "جلسة 10/2023",
+     "decision_date": "2023-10-17",
+     "effective": "نهاية التداول 31 ديسمبر 2024",
+     "source_url": "https://www.agricultureegypt.com/News/41485/"
+    },
+    {
+     "active_ingredient": "Pymetrozine",
+     "name_ar": "بايمتروزين",
+     "trade_name": null,
+     "reason_ar": "مادة عالية الخطورة (HHP)",
+     "decision": "جلسة 10/2023",
+     "decision_date": "2023-10-17",
+     "effective": "نهاية التداول 31 ديسمبر 2024",
+     "source_url": "https://www.agricultureegypt.com/News/41485/"
+    }
+   ],
+   "note_ar": "أسماء المواد الستة منقولة من صورة القائمة المرفقة بالمصدر الرسمي المنشور للخبر، ومقروءة بالعين."
+  },
+  {
+   "group_id": "2022_chlorpyrifos",
+   "title_ar": "قرار اللجنة بجلستها رقم 3/2022 (8 مارس 2022): إلغاء تسجيل وتداول الكلوربيريفوس",
+   "decision": "جلسة اللجنة رقم 3/2022",
+   "decision_date": "2022-03-08",
+   "effective": "إيقاف الاستخدام على جميع المحاصيل الموصى بها من 30 يونيو 2022 - تقييده على النمل الأبيض والقطن والجراد حتى 31 ديسمبر 2023 - إلغاء التسجيل والتداول نهائياً بعد ذلك",
+   "reason_ar": "تقارير هيئة الإنذار المبكر للأغذية والأعلاف (RASFF) بشأن الصادرات الزراعية المصرية للاتحاد الأوروبي، حماية لصحة المواطن وسمعة الصادرات",
+   "sources": [
+    "http://www.apc.gov.eg/AR/News.aspx?id=8201"
+   ],
+   "items": [
+    {
+     "active_ingredient": "Chlorpyrifos",
+     "name_ar": "كلوربيريفوس",
+     "trade_name": null,
+     "reason_ar": "حظر على الخضر والفاكهة وجميع المنتجات الغذائية، ثم إلغاء التسجيل والتداول نهائياً",
+     "decision": "جلسة 3/2022",
+     "decision_date": "2022-03-08",
+     "effective": "حظر نهائي من 31 ديسمبر 2023",
+     "source_url": "http://www.apc.gov.eg/AR/News.aspx?id=8201"
+    }
+   ]
+  },
+  {
+   "group_id": "2022_decree_2076",
+   "title_ar": "قرار لجنة المبيدات رقم 2076 لسنة 2022: قائمة المبيدات المحظور تسجيلها وتداولها في مصر (501 مادة)",
+   "decision": "قرار لجنة مبيدات الآفات الزراعية رقم 2076 لسنة 2022",
+   "decision_date": "2022",
+   "effective": "غير محدد في المصدر المنشور",
+   "reason_ar": "قائمة تراكمية مبنية على القرارات الوزارية وقرارات لجنة المبيدات",
+   "sources": [
+    "https://www.agricultureegypt.com/News/39939/"
+   ],
+   "coverage_note": "المصدر المنشور يتضمن أول 100 مادة من القائمة (أرقام 1-100). باقي القائمة (حتى 501) لم تُنشر في صفحة واحدة متاحة، ولم يُعثر على ملف PDF رسمي كامل لها. الأسماء المذكورة هنا منقولة كما وردت دون تعديل، والتسمية العربية لنوع الاستخدام منقولة عن المصدر.",
+   "items": [
+    {
+     "no": 1,
+     "common_name": "1,1,2,2- tetrachloroethane",
+     "use_type_ar": "مذيب عضوي محظور إستخدامه في تجهيز مبيدات الافات الزراعية"
+    },
+    {
+     "no": 2,
+     "common_name": "1,2- dibromo ethane (Ethylene dibromide) EDB",
+     "use_type_ar": "معقم للتربة والحبوب المخزونة"
+    },
+    {
+     "no": 3,
+     "common_name": "1,2- Dichloro ethane (Ethylene dichloride) EDC",
+     "use_type_ar": "مذيب – Fumigant"
+    },
+    {
+     "no": 4,
+     "common_name": "1,2- Dichloropropane",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 5,
+     "common_name": "2,3,4,5- Bis(2-butylene) tetrahydro-2-furaldehyde",
+     "use_type_ar": "طارد للحشرات"
+    },
+    {
+     "no": 6,
+     "common_name": "2,4,5- Trichlorophenoxy acetic acid [2,4,5-T ]",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 7,
+     "common_name": "Acephate",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 8,
+     "common_name": "Acetochlor",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 9,
+     "common_name": "Acifluorfen",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 10,
+     "common_name": "Acrolein",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 11,
+     "common_name": "Acrylonitrile",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 12,
+     "common_name": "Alachlor",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 13,
+     "common_name": "Alanycarb",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 14,
+     "common_name": "Aldicarb",
+     "use_type_ar": "حشري – نيماتودي"
+    },
+    {
+     "no": 15,
+     "common_name": "Aldoxycarb",
+     "use_type_ar": "أكاروسي - حشري نيماتوتودي"
+    },
+    {
+     "no": 16,
+     "common_name": "Aldrin",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 17,
+     "common_name": "Alkoxy alkyl and aryl mercury compounds",
+     "use_type_ar": "فطري - حشري"
+    },
+    {
+     "no": 18,
+     "common_name": "Alkyl mercury compounds",
+     "use_type_ar": "فطري - حشري"
+    },
+    {
+     "no": 19,
+     "common_name": "Allidochlor",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 20,
+     "common_name": "Allyxycarb",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 21,
+     "common_name": "Ametryn",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 22,
+     "common_name": "Amidithion",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 23,
+     "common_name": "Aminocarb",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 24,
+     "common_name": "Amitraz",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 25,
+     "common_name": "Amitrole",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 26,
+     "common_name": "Ammonium Sulphamate",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 27,
+     "common_name": "Anilazine",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 28,
+     "common_name": "Anilofos",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 29,
+     "common_name": "Anthraquinone",
+     "use_type_ar": "طارد للطيور"
+    },
+    {
+     "no": 30,
+     "common_name": "Antu(thiourea )",
+     "use_type_ar": "قوارض"
+    },
+    {
+     "no": 31,
+     "common_name": "Aramite",
+     "use_type_ar": "أكاروسي"
+    },
+    {
+     "no": 32,
+     "common_name": "Arsenic Compounds",
+     "use_type_ar": "حشائش - حشري - فطري"
+    },
+    {
+     "no": 33,
+     "common_name": "Arsenic trioxide",
+     "use_type_ar": "يستخدم في حفظ الأخشاب"
+    },
+    {
+     "no": 34,
+     "common_name": "Arsenous oxide",
+     "use_type_ar": "قوارض"
+    },
+    {
+     "no": 35,
+     "common_name": "Athidathion",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 36,
+     "common_name": "Atraton",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 37,
+     "common_name": "Atrazine",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 38,
+     "common_name": "Azafenidin",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 39,
+     "common_name": "Azamethiphos",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 40,
+     "common_name": "Azinphos-ethyl",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 41,
+     "common_name": "Azinphos-methyl",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 42,
+     "common_name": "Aziprotryne",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 43,
+     "common_name": "Azobenzene",
+     "use_type_ar": "أكاروسي"
+    },
+    {
+     "no": 44,
+     "common_name": "Azocyclotin",
+     "use_type_ar": "أكاروسي"
+    },
+    {
+     "no": 45,
+     "common_name": "Azothoate",
+     "use_type_ar": "أكاروسي - حشري"
+    },
+    {
+     "no": 46,
+     "common_name": "Barban",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 47,
+     "common_name": "Barium Carbonate",
+     "use_type_ar": "قوارض"
+    },
+    {
+     "no": 48,
+     "common_name": "Benodanil",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 49,
+     "common_name": "Benomyl",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 50,
+     "common_name": "Benquinox",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 51,
+     "common_name": "Bensultap",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 52,
+     "common_name": "Benzenehexachloride (BHC )",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 53,
+     "common_name": "Benzoximate",
+     "use_type_ar": "أكاروسي"
+    },
+    {
+     "no": 54,
+     "common_name": "Benzoylprop-ethyl",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 55,
+     "common_name": "Benzthiazuron",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 56,
+     "common_name": "Binapacryl",
+     "use_type_ar": "فطري - أكاروسي"
+    },
+    {
+     "no": 57,
+     "common_name": "Bis(tributyltin) oxide",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 58,
+     "common_name": "Bisthiosemi",
+     "use_type_ar": "قوارض"
+    },
+    {
+     "no": 59,
+     "common_name": "Biteranol",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 60,
+     "common_name": "Blasticidin – S (BABS )",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 61,
+     "common_name": "Bromacil",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 62,
+     "common_name": "Bromocyclen",
+     "use_type_ar": "أكاروسي - حشري"
+    },
+    {
+     "no": 63,
+     "common_name": "Bromofenoxim",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 64,
+     "common_name": "Bromophos",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 65,
+     "common_name": "Bromophos-ethyl",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 66,
+     "common_name": "Bromopropylate",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 67,
+     "common_name": "Bromoxynil butyrate",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 68,
+     "common_name": "Bufencarb",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 69,
+     "common_name": "Butacarb",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 70,
+     "common_name": "Butachlor",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 71,
+     "common_name": "Butam",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 72,
+     "common_name": "Butenachlor",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 73,
+     "common_name": "Buthidazole",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 74,
+     "common_name": "Buthiobate",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 75,
+     "common_name": "Butocarboxim",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 76,
+     "common_name": "Butonate",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 77,
+     "common_name": "Butopyronoxyl",
+     "use_type_ar": "طارد للحشرات"
+    },
+    {
+     "no": 78,
+     "common_name": "Butoxycarboxim",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 79,
+     "common_name": "Buturon",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 80,
+     "common_name": "Butylate",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 81,
+     "common_name": "Cadmium compounds",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 82,
+     "common_name": "Calciferol",
+     "use_type_ar": "قوارض"
+    },
+    {
+     "no": 83,
+     "common_name": "Calcium arsenate",
+     "use_type_ar": "حشائش - حشري"
+    },
+    {
+     "no": 84,
+     "common_name": "Calcium cyanamide",
+     "use_type_ar": "فطري – حشري"
+    },
+    {
+     "no": 85,
+     "common_name": "Camphechlor (Toxaphene )",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 86,
+     "common_name": "Captafol",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 87,
+     "common_name": "Carbamorph",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 88,
+     "common_name": "Carbanolate",
+     "use_type_ar": "حشري قاتل للقراد"
+    },
+    {
+     "no": 89,
+     "common_name": "Carbaryl",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 90,
+     "common_name": "Carbendazim",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 91,
+     "common_name": "Carbofuran",
+     "use_type_ar": "نيماتودي- حشري"
+    },
+    {
+     "no": 92,
+     "common_name": "Carbon disulfide",
+     "use_type_ar": "نيماتودي- حشري"
+    },
+    {
+     "no": 93,
+     "common_name": "Carbophenothion",
+     "use_type_ar": "أكاروسي - حشري"
+    },
+    {
+     "no": 94,
+     "common_name": "Carbosulfan",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 95,
+     "common_name": "Cartap",
+     "use_type_ar": "حشري"
+    },
+    {
+     "no": 96,
+     "common_name": "Chinomethionate",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 97,
+     "common_name": "Chlomethoxyfen",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 98,
+     "common_name": "Chloramben",
+     "use_type_ar": "حشائش"
+    },
+    {
+     "no": 99,
+     "common_name": "Chloraniformethan",
+     "use_type_ar": "فطري"
+    },
+    {
+     "no": 100,
+     "common_name": "Chloranil",
+     "use_type_ar": "فطري"
+    }
+   ]
+  },
+  {
+   "group_id": "2019_apc_statement",
+   "title_ar": "بيان لجنة المبيدات (10 مايو 2019): مواد فعالة محظورة ومواد مقيّدة الاستخدام",
+   "decision": "بيان لجنة مبيدات الآفات الزراعية",
+   "decision_date": "2019-05-10",
+   "effective": "غير محدد في المصدر",
+   "reason_ar": "حظر أو تقييد مواد فعالة لأسباب صحية وبيئية",
+   "sources": [
+    "https://www.elaard.com/62046"
+   ],
+   "items": [
+    {
+     "active_ingredient": "Phenthoate",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Isoproturon",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Amitraz",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Diazinon",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Copper salt of fatty acids and rosin acids",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Acetochlor",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Amitrole",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Carbendazim",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Flusilazole",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Iprodione",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Linuron",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة محظورة",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "محظورة",
+     "source_url": "https://www.elaard.com/62046"
+    },
+    {
+     "active_ingredient": "Glyphosate",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة مقيّدة الاستخدام (ليست محظورة تماماً)",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "مقيّدة",
+     "source_url": "https://www.elaard.com/62046",
+     "restricted": true
+    },
+    {
+     "active_ingredient": "Neonicotinoids (مجموعة)",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة مقيّدة الاستخدام (ليست محظورة تماماً)",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "مقيّدة",
+     "source_url": "https://www.elaard.com/62046",
+     "restricted": true
+    },
+    {
+     "active_ingredient": "Methomyl",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة مقيّدة الاستخدام (ليست محظورة تماماً)",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "مقيّدة",
+     "source_url": "https://www.elaard.com/62046",
+     "restricted": true
+    },
+    {
+     "active_ingredient": "Chlorothalonil",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة مقيّدة الاستخدام (ليست محظورة تماماً)",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "مقيّدة",
+     "source_url": "https://www.elaard.com/62046",
+     "restricted": true
+    },
+    {
+     "active_ingredient": "أقراص فوسفيد الألومنيوم والماغنسيوم",
+     "name_ar": "غير مذكور في المصدر",
+     "trade_name": null,
+     "reason_ar": "مادة فعالة مقيّدة الاستخدام (ليست محظورة تماماً)",
+     "decision": "بيان 2019",
+     "decision_date": "2019-05-10",
+     "effective": "مقيّدة",
+     "source_url": "https://www.elaard.com/62046",
+     "restricted": true
+    }
+   ]
+  }
+ ]
+}
