@@ -1,8 +1,8 @@
 /* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
    الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
    الصور و PDF: الكاش الأول. */
-const CACHE_NAME='agrotech-pwa-v282';
-const V='282';
+const CACHE_NAME='agrotech-pwa-v283';
+const V='283';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',

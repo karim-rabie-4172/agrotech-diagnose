@@ -131,16 +131,16 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=282').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=283').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=282').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=282').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=282').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=282').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=282').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=282').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=282').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/book2026.json?v=282').then(function(r){return r.json()}).catch(function(){return {products:[]}})
+      fetch('data/actives-ar.json?v=283').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=283').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=283').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=283').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=283').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=283').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=283').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/book2026.json?v=283').then(function(r){return r.json()}).catch(function(){return {products:[]}})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
