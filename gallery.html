@@ -16,31 +16,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=115">
-<script>
-(function(){
-  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function boot(){
-    var AS=window.AgroSearch; if(!AS) return setTimeout(boot,150);
-    AS.load().then(function(){
-      var box=document.getElementById('d-all'); if(!box) return;
-      var list=AS.diseaseIndex().slice().sort(function(a,b){ return b.n-a.n });
-      var q=new URLSearchParams(location.search).get('q');
-      if(q) return; // لو فيه بحث، النتائج تظهر في مكانها
-      var html='<div class="rate-head"><h3>كل الأمراض والآفات</h3><span>'+list.length+'</span></div><div class="prod-grid">';
-      list.forEach(function(d){
-        var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
-        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'+img
-          +'<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
-          +'<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
-          +'</a>';
-      });
-      html+='</div>';
-      box.innerHTML=html;
-    });
-  }
-  boot();
-})();
-</script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 .gal-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 18px;position:sticky;top:var(--hdr-h,64px);z-index:30;background:var(--cream);padding:10px 0}
