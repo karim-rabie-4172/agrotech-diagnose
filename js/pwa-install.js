@@ -1,19 +1,23 @@
 /* زر «ثبّت التطبيق» + كارت تعليمات لكل الحالات: أندرويد، iOS (كل المتصفحات)، ومتصفحات جوّا التطبيقات */
 (function(){
   var KEY='agrotech-install-dismissed-v2';
-  var deferred=null, card=null, btn=null, mode_=null;
+  var deferred=null, card=null, btn=null, mode_=null, back=null;
   var qs=location.search||'';
   var preview=qs.indexOf('pwa-preview')>-1;
   var ua=navigator.userAgent||'';
   function standalone(){ return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true; }
   function ios(){ return /iphone|ipad|ipod/i.test(ua) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1); }
   function inapp(){ return /(WhatsApp|FBAN|FBAV|FB_IAB|Instagram|Line\/|Twitter|Snapchat|MicroMessenger|GSA\/|Pinterest)/i.test(ua); }
-  function dismissed(){ try{ return localStorage.getItem(KEY)==='1'; }catch(e){ return false; } }
+  function dismissed(){ if(ios()||inapp()) return false; try{ return localStorage.getItem(KEY)==='1'; }catch(e){ return false; } }
   function css(){
     if(document.getElementById('pwa-css')) return;
     var st=document.createElement('style'); st.id='pwa-css';
     st.textContent='#pwa-card{position:fixed;inset-inline:12px;bottom:78px;z-index:70;background:linear-gradient(150deg,#0b2e22,#123f2f);color:#f2ecdc;border:1px solid rgba(230,205,141,.45);border-radius:18px;padding:14px 16px;box-shadow:0 14px 34px rgba(0,0,0,.28);font-family:inherit;display:none}'
     +'#pwa-card.on{display:block}'
++'#pwa-back{position:fixed;inset:0;background:rgba(6,20,15,.58);z-index:69;display:none}'
++'#pwa-back.on{display:block}'
++'#pwa-card.modal{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,360px);max-height:84vh;overflow:auto;bottom:auto;padding-bottom:calc(14px + env(safe-area-inset-bottom))}'
+
     +'#pwa-card .pwa-h{display:flex;align-items:center;gap:10px;margin-bottom:6px}'
     +'#pwa-card .pwa-h img{width:34px;height:34px;border-radius:9px;flex:0 0 auto}'
     +'#pwa-card b{font-size:16px;font-weight:900;color:#e6cd8d}'
@@ -68,7 +72,13 @@
     var x=document.createElement('button'); x.className='pwa-x'; x.type='button'; x.setAttribute('aria-label','إغلاق'); x.innerHTML='&times;';
     card.appendChild(x); card.appendChild(h); card.appendChild(p); card.appendChild(row);
     document.body.appendChild(card);
-    function hide(save){ card.classList.remove('on'); if(save){ try{ localStorage.setItem(KEY,'1'); }catch(e){} } }
+    if(mode!=='android'){
+      card.className='modal';
+      back=document.createElement('div'); back.id='pwa-back';
+      back.addEventListener('click',function(){ card.classList.remove('on'); if(back) back.classList.remove('on'); });
+      document.body.appendChild(back);
+    }
+    function hide(save){ card.classList.remove('on'); if(back) back.classList.remove('on'); if(save){ try{ localStorage.setItem(KEY,'1'); }catch(e){} } }
     no.addEventListener('click',function(){ hide(true); });
     x.addEventListener('click',function(){ hide(true); });
     btn.addEventListener('click',function(){
@@ -77,7 +87,10 @@
     });
     return card;
   }
-  function show(mode){ build(mode).classList.add('on'); }
+  function show(mode){
+    var c=build(mode); c.classList.add('on');
+    if(mode!=='android'){ if(!back){ back=document.createElement('div'); back.id='pwa-back'; back.addEventListener('click',function(){ c.classList.remove('on'); back.classList.remove('on'); }); document.body.appendChild(back); } back.classList.add('on'); }
+  }
   function openFromMenu(){
     if(deferred && deferred.prompt) return show('android');
     if(inapp()) return show('inapp');
@@ -106,6 +119,6 @@
     }
     if(standalone()||dismissed()) return;
     if(inapp()){ setTimeout(function(){ show('inapp'); },3000); return; }
-    if(ios()){ setTimeout(function(){ show('ios'); },2500); return; }
+    if(ios()){ var k='agrotech-install-shown'; var seen=false; try{ seen=sessionStorage.getItem(k)==='1'; }catch(e){} if(!seen){ setTimeout(function(){ try{ sessionStorage.setItem(k,'1'); }catch(e){} show('ios'); },2500); } return; }
   });
 })();
