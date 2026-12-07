@@ -27,6 +27,7 @@
 
   /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
   var FILE_MAP={
+    'pest-corn-final.pdf':'pest-corn-7.pdf',
     'pest-peach-final.pdf':'pest-peach-8.pdf',
     'pest-apricot-final.pdf':'pest-apricot-1.pdf',
     'pest-banana-final.pdf':'pest-banana-2.pdf',
