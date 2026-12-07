@@ -23,22 +23,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=233">
+<link rel="stylesheet" href="styles.css?v=234">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=233">
+    <a class="brand" href="index.html?v=234">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=233"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=233">المعرض</a>
-      <a class="nav-cta" href="index.html?v=233#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=233">امتحن نفسك</a><a href="today.html?v=233">النهاردة</a><a href="rotation.html?v=233">الدورة الزراعية</a><a href="reports.html?v=233">البلاغات</a><a href="myfarm.html?v=233">مزرعتي</a><a href="weeds.html?v=233">الحشائش</a><a href="about.html?v=233">CV</a><a href="banned.html?v=233">الممنوعات</a><a href="audio.html?v=233">الصوتيات</a><a href="calendar.html?v=233">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=234"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=234">المعرض</a>
+      <a class="nav-cta" href="index.html?v=234#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=234">امتحن نفسك</a><a href="today.html?v=234">النهاردة</a><a href="rotation.html?v=234">الدورة الزراعية</a><a href="reports.html?v=234">البلاغات</a><a href="myfarm.html?v=234">مزرعتي</a><a href="weeds.html?v=234">الحشائش</a><a href="about.html?v=234">CV</a><a href="banned.html?v=234">الممنوعات</a><a href="audio.html?v=234">الصوتيات</a><a href="calendar.html?v=234">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -50,9 +50,9 @@
     <h1>تقويم الرش الشهري</h1>
     <p>لكل محصول: 12 شهر، والشهور اللي نص التوصية بيذكر فيها الإصابة، والشهور الأخطر فيها.</p>
     <div class="crop-index">
-      <a href="program.html?v=233">برنامج الرش</a>
-      <a href="library.html?v=233">المكتبة</a>
-      <a href="sources.html?v=233">المصادر</a>
+      <a href="program.html?v=234">برنامج الرش</a>
+      <a href="library.html?v=234">المكتبة</a>
+      <a href="sources.html?v=234">المصادر</a>
     </div>
   </div>
 </div>
@@ -112,7 +112,7 @@
     var firstHas=c.months.findIndex(function(m){return m.length});
     if(firstHas>-1){ document.querySelectorAll('.cal-m')[firstHas].click(); }
   }
-  fetch('data/calendar.json?v=233').then(function(r){return r.json()}).then(function(d){
+  fetch('data/calendar.json?v=234').then(function(r){return r.json()}).then(function(d){
     DATA=d;
     document.getElementById('cal-pick').innerHTML=d.crops.map(function(c,i){
       return '<button type="button" class="cal-chip'+(i===0?' on':'')+'" data-i="'+i+'">'+esc(c.crop_ar)+'</button>';
@@ -141,9 +141,9 @@
   <div class="wrap foot">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=233">فهرس المحاصيل</a> · <a href="diseases-index.html?v=233">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=234">فهرس المحاصيل</a> · <a href="diseases-index.html?v=234">فهرس الأمراض</a></span>
   </div>
-  <span class="site-ver" id="site-ver">v=233</span>
+  <span class="site-ver" id="site-ver">v=234</span>
 </footer>
 
 <script>
@@ -340,12 +340,12 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=233"></script>
+<script src="js/defs.js?v=234"></script>
 
 </html>
-<script src="js/defs.js?v=233"></script>
-<script src="js/site-widgets.js?v=233" defer></script>
-<script src="js/agro-chat.js?v=233" defer></script>
-<script src="js/crop-tiles.js?v=233" defer></script>
+<script src="js/defs.js?v=234"></script>
+<script src="js/site-widgets.js?v=234" defer></script>
+<script src="js/agro-chat.js?v=234" defer></script>
+<script src="js/crop-tiles.js?v=234" defer></script>
 </body>
 </html>
