@@ -15,6 +15,12 @@ def L(name):
 PAGES = json.load(open(os.path.join(ROOT,'_build','seo','pages.json'), encoding='utf-8'))
 CROPS = {c['key']: c for c in L('crops.json')}
 
+def pdf_link(row):
+    f = (row.get('file') or '').strip()
+    if f and os.path.exists(os.path.join(ROOT,'pdf',f)):
+        return '<a href="pdf/%s">PDF ص %s</a>' % (esc(f), esc(row.get('pdf_page')))
+    return '<span style="color:#a15c00">الملف مش متوفر على الموقع</span>'
+
 def esc(s): return html.escape(str('' if s is None else s), quote=True)
 def rel(u): return u[len(BASE):] if u.startswith(BASE) else u
 def v(u): return rel(u) + ('&' if '?' in rel(u) else '?') + 'v=' + VER
@@ -34,9 +40,9 @@ FOOT = src[src.index('<footer>'):]
 FOOT = re.sub(r'<script[^>]*>.*?</script>', '', FOOT, flags=re.S)
 FOOT = re.sub(r'<span class="site-ver"[^>]*>.*?</span>', '<span class="site-ver">v=%s</span>' % VER, FOOT, flags=re.S)
 FOOT = FOOT.replace('</footer>', '''  <div class="wrap foot" style="margin-top:8px">
-    <span><a href="crops.html?v=%s">فهرس المحاصيل</a> · <a href="diseases-index.html?v=%s">فهرس الأمراض</a> · <a href="pages-all.html?v=%s">كل الصفحات</a></span>
+    <span><a href="crops.html?v=%s">فهرس المحاصيل</a> · <a href="diseases-index.html?v=%s">فهرس الأمراض</a></span>
   </div>
-</footer>''' % (VER, VER, VER), 1)
+</footer>''' % (VER, VER), 1)
 
 def schema_block(kind, url, name, desc, crumbs, items=None):
     blocks = [{
@@ -106,10 +112,10 @@ for p in [x for x in PAGES if x['type']=='crop']:
     rows = p.get('top_rows') or []
     b.append('<h2>أشهر مستحضرات %s المسجلة</h2>' % esc(p['crop']))
     if rows:
-        trs = ''.join('<tr><td data-l="الاسم التجاري">%s</td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="صفحة الكتاب">%s</td><td data-l="المصدر"><a href="%s">PDF ص %s</a></td></tr>' % (
+        trs = ''.join('<tr><td data-l="الاسم التجاري">%s</td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="صفحة الكتاب">%s</td><td data-l="المصدر">%s</td></tr>' % (
             esc(r.get('trade')), esc(r.get('active')), esc(r.get('rate')),
             (str(r['phi']) if r.get('phi') not in (None,'') else '—'),
-            esc(r.get('book_page')), esc(rel(BASE + (r.get('file') or ''))), esc(r.get('pdf_page')))
+            esc(r.get('book_page')), pdf_link(r))
             for r in rows)
         b.append('<div class="refs-wrap"><table class="refs-table"><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th>'
                  '<th>المعدل</th><th>فترة الأمان (يوم)</th><th>صفحة الكتاب</th><th>المصدر</th></tr></thead><tbody>%s</tbody></table></div>' % trs)
@@ -153,10 +159,10 @@ for p in [x for x in PAGES if x['type']=='disease']:
         v(BASE+'spray.html'), v(BASE+'diseases-index.html')))
     b.append('<h2>المستحضرات المسجلة (%d)</h2>' % len(rows))
     if rows:
-        trs = ''.join('<tr><td data-l="الاسم التجاري">%s</td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="صفحة الكتاب">%s</td><td data-l="المصدر"><a href="%s">PDF ص %s</a></td></tr>' % (
+        trs = ''.join('<tr><td data-l="الاسم التجاري">%s</td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="صفحة الكتاب">%s</td><td data-l="المصدر">%s</td></tr>' % (
             esc(r.get('trade')), esc(r.get('active')), esc(r.get('rate')),
             (str(r['phi']) if r.get('phi') not in (None,'') else '—'),
-            esc(r.get('book_page')), esc(rel(BASE + (r.get('file') or ''))), esc(r.get('pdf_page')))
+            esc(r.get('book_page')), pdf_link(r))
             for r in rows)
         b.append('<div class="refs-wrap"><table class="refs-table"><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th>'
                  '<th>المعدل</th><th>فترة الأمان (يوم)</th><th>صفحة الكتاب</th><th>المصدر</th></tr></thead><tbody>%s</tbody></table></div>' % trs)
