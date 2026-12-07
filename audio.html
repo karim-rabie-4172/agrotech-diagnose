@@ -22,21 +22,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=239">
+<link rel="stylesheet" href="styles.css?v=240">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=239">
+    <a class="brand" href="index.html?v=240">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=239"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=239">المعرض</a>
-      <a class="nav-cta" href="index.html?v=239#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=240"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=240">المعرض</a>
+      <a class="nav-cta" href="index.html?v=240#contact">تواصل معنا</a>
     </div>
   </div>
 </header>
@@ -47,9 +47,9 @@
     <h1>أمراض المحاصيل — اسمعها بدل ما تقراها</h1>
     <p>مقاطع قصيرة (من دقيقتين لتلاتة تقريبًا) لكل محصول: أشهر الأمراض والآفات، الأعراض اللي تشوفها في الحقل، والمكافحة بالاسم التجاري والمادة الفعالة والمعدل وفترة الأمان. تشتغل من الموبايل بالضغط على التشغيل، ومتاحة للتحميل.</p>
     <div class="crop-index">
-      <a href="crop.html?v=239">المحاصيل</a>
-      <a href="diseases.html?v=239">الأمراض والآفات</a>
-      <a href="library.html?v=239">المكتبة</a>
+      <a href="crop.html?v=240">المحاصيل</a>
+      <a href="diseases.html?v=240">الأمراض والآفات</a>
+      <a href="library.html?v=240">المكتبة</a>
     </div>
   </div>
 </div>
@@ -364,7 +364,7 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=239">فهرس المحاصيل</a> · <a href="diseases-index.html?v=239">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=240">فهرس المحاصيل</a> · <a href="diseases-index.html?v=240">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
@@ -461,8 +461,8 @@
       });
     }
   }
-  fetch('data/disease-images.json?v=239').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
-  fetch('data/library.json?v=239').then(function(r){return r.json()}).then(function(raw){
+  fetch('data/disease-images.json?v=240').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
+  fetch('data/library.json?v=240').then(function(r){return r.json()}).then(function(raw){
     var rows=(raw||[]).map(libRow);
     rows.forEach(function(r){
       if(!r.pest) return;
@@ -479,8 +479,8 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=239" defer></script>
-<script src="js/agro-chat.js?v=239" defer></script>
-<script src="js/crop-tiles.js?v=239" defer></script>
+<script src="js/site-widgets.js?v=240" defer></script>
+<script src="js/agro-chat.js?v=240" defer></script>
+<script src="js/crop-tiles.js?v=240" defer></script>
 </body>
 </html>
