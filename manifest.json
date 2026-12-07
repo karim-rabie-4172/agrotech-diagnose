@@ -1,10 +1,10 @@
 {
-  "name": "أجرو تيك للتنمية الزراعية",
+  "name": "أجرو تيك للتنمية الزراعية — مكافحة الآفات وتشخيص أمراض النبات",
   "short_name": "أجرو تيك",
-  "description": "مكتبة زراعية وتشخيص مبدئي لأمراض النبات",
+  "description": "مكتبة زراعية وتشخيص مبدئي لأمراض النبات، وبرامج رش من كتاب التوصيات",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/agrotech-diagnose/",
+  "start_url": "/agrotech-diagnose/index.html",
   "scope": "/agrotech-diagnose/",
   "display": "standalone",
   "orientation": "portrait",
@@ -24,10 +24,11 @@
       "purpose": "any"
     },
     {
-      "src": "/agrotech-diagnose/icons/agrotech-icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "src": "/agrotech-diagnose/icons/agrotech-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
-  ]
+  ],
+  "prefer_related_applications": false
 }

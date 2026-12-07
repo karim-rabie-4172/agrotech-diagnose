@@ -1,8 +1,8 @@
 /* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
    الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
    الصور و PDF: الكاش الأول. */
-const CACHE_NAME='agrotech-pwa-v243';
-const V='243';
+const CACHE_NAME='agrotech-pwa-v244';
+const V='244';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
@@ -10,7 +10,7 @@ const CORE=[
   './spray-weather.html','./reports.html','./rotation.html','./today.html','./quiz.html','./diagnose.html','./nutrients.html','./compare.html',
   './terms.html','./audio.html','./about.html','./sources.html','./stats.html','./log.html','./fert.html',
   './styles.css?v='+V,'./manifest.json','./icons/agrotech-icon.svg','./favicon.ico','./icons/agrotech-32.png','./icons/agrotech-180.png','./icons/brand/logo-emblem-sm.png',
-  './js/defs.js?v='+V,'./js/site-widgets.js?v='+V,'./js/agro-search.js?v='+V,'./js/agro-groups.js?v='+V,
+  './js/defs.js?v='+V,'./js/site-widgets.js?v='+V,'./js/pwa-install.js?v='+V,'./js/agro-search.js?v='+V,'./js/agro-groups.js?v='+V,
   './js/agro-weather.js?v='+V,'./js/book2026.js?v='+V,'./js/crop-tiles.js?v='+V,'./js/season.js?v='+V,
   './data/crops.json?v='+V,'./data/crop-counts.json?v='+V,'./data/weeds.json?v='+V,'./data/calendar.json?v='+V,
   './data/spray-program.json?v='+V,'./data/active-groups.json?v='+V,'./data/banned-pesticides.json?v='+V,
