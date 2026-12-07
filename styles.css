@@ -880,3 +880,7 @@ footer{padding-bottom:70px}
 /* شرائح الروابط داخل الأقسام الفاتحة (الصفحات الثابتة) */
 .library-page .crop-index a{background:#fff;border:1px solid #cfe0d0;color:#0b2e22}
 .library-page .crop-index a:hover{background:#eef4ee}
+
+/* شرائح المحاصيل جوه كروت عائلات الدورة: في سطر واحد بدل ما تتكوّم */
+.sl-row .crop-chip{display:inline-flex;flex:0 0 auto;width:auto;padding:6px 11px;border-radius:99px;font-size:12.5px;margin:4px 4px 0 0;line-height:1.4}
+.sl-row .crop-chip+.crop-chip{margin-inline-start:0}
