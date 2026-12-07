@@ -34,17 +34,20 @@
       +'<a class="ct-more" href="library.html">المكتبة كاملة — كل الملفات والجداول ←</a></div>';
     hero.insertAdjacentElement('afterend', sec);
     var tabs=sec.querySelector('#ct-tabs'), grid=sec.querySelector('#ct-grid');
+    function nOf(c){ return (counts[c.key]||{}).n||0; }
     function paint(secKey){
       var list=crops.filter(function(c){ return secKey==='all'||(c.section||'veg')===secKey });
+      list=list.slice().sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar'); });
       grid.innerHTML=list.map(function(c){
-        var n=(counts[c.key]||{}).n||0;
+        var n=nOf(c);
         return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'"><b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
       [].forEach.call(tabs.querySelectorAll('button'),function(b){ b.classList.toggle('active', b.getAttribute('data-s')===secKey) });
     }
-    tabs.innerHTML='<button type="button" data-s="all">كل المحاصيل</button>'
-      + SECS.map(function(s){ return '<button type="button" data-s="'+s[0]+'">'+s[1]+'</button>' }).join('');
+    function cnt(f){ return crops.filter(f).length; }
+    tabs.innerHTML='<button type="button" data-s="all">كل المحاصيل ('+crops.length+')</button>'
+      + SECS.map(function(s){ return '<button type="button" data-s="'+s[0]+'">'+s[1]+' ('+cnt(function(c){return (c.section||'veg')===s[0]})+')</button>' }).join('');
     tabs.addEventListener('click',function(e){ var b=e.target.closest('button'); if(b) paint(b.getAttribute('data-s')) });
-    paint('veg');
+    paint('all');
   }).catch(function(){});
 })();

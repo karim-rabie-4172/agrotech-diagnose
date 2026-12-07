@@ -412,6 +412,7 @@
       }
     }
     loadData().catch(function(){ bot('مش قادر أحمّل البيانات دلوقتي. جرّب تحديث الصفحة.'); });
+    if(window.matchMedia && window.matchMedia('(max-width: 700px)').matches) return;
     setTimeout(function(){ try{ input.focus({preventScroll:true}); }catch(e){ try{ input.focus(); }catch(e2){} } },120);
   }
   function close(){ panel.hidden=true; btn.style.display='flex'; }
