@@ -100,7 +100,7 @@
     elSt.textContent=list.length+' صف';
   }
 
-  fetch('data/book2026.json?v=201').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/book2026.json?v=202').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{};
     rows=[];
     (d.products||[]).forEach(function(p){
@@ -135,6 +135,8 @@
     if(qs.get('sec')) secFilter=qs.get('sec');
     if(pre||qs.get('crop')||qs.get('sec')) bindFilters();
     run();
+    /* بعد تحميل خريطة المجموعات نعيد الرسم عشان الكود يظهر */
+    if(window.AgroGroups){ AgroGroups.load().then(function(){ rows.forEach(function(r){ r.__h=null }); run(); }); }
   }).catch(function(){ elSt.textContent='مش قادر أحمّل فهرس ٢٠٢٦. جرّب تحديث الصفحة.'; });
 
   var timer=null;
