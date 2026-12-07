@@ -15,11 +15,16 @@ def L(name):
 PAGES = json.load(open(os.path.join(ROOT,'_build','seo','pages.json'), encoding='utf-8'))
 CROPS = {c['key']: c for c in L('crops.json')}
 
+FILE_MAP = json.load(open(os.path.join(ROOT,'_build','seo','file-map.json'), encoding='utf-8'))
+
 def pdf_link(row):
     f = (row.get('file') or '').strip()
-    if f and os.path.exists(os.path.join(ROOT,'pdf',f)):
-        return '<a href="pdf/%s">PDF ص %s</a>' % (esc(f), esc(row.get('pdf_page')))
-    return '<span style="color:#a15c00">الملف مش متوفر على الموقع</span>'
+    real = FILE_MAP.get(f, f)
+    if real and os.path.exists(os.path.join(ROOT,'pdf',real)):
+        pg = row.get('pdf_page')
+        return '<a href="pdf/%s%s">PDF ص %s</a>' % (esc(real), ('#page=' + str(pg)) if pg else '', esc(pg))
+    return '<span style="color:#a15c00">الملف قيد الإضافة — المصدر: الكتاب%s</span>' % (
+        (' صفحة ' + str(row.get('book_page'))) if row.get('book_page') else '')
 
 def esc(s): return html.escape(str('' if s is None else s), quote=True)
 def rel(u): return u[len(BASE):] if u.startswith(BASE) else u

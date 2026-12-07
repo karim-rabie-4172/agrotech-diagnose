@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=223">
+<link rel="stylesheet" href="styles.css?v=224">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,23 +51,23 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=223#about">عن الشركة</a></li>
-        <li><a href="index.html?v=223#services">خدماتنا</a></li>
-        <li><a href="index.html?v=223#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=223">المحاصيل</a></li>
-        <li><a href="library.html?v=223">المكتبة</a></li>
-        <li><a href="spray.html?v=223">الأدوات</a></li>
-        <li><a href="actives.html?v=223">المادة الفعالة</a></li>
-        <li><a href="control.html?v=223">إرشادات</a></li>
-        <li><a href="gallery.html?v=223">المعرض</a></li>
-        <li><a href="audio.html?v=223">الصوتيات</a></li>
-        <li><a href="banned.html?v=223">الممنوعات</a></li>
-        <li><a href="camera.html?v=223">شخّص نباتك</a></li>
+        <li><a href="index.html?v=224#about">عن الشركة</a></li>
+        <li><a href="index.html?v=224#services">خدماتنا</a></li>
+        <li><a href="index.html?v=224#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=224">المحاصيل</a></li>
+        <li><a href="library.html?v=224">المكتبة</a></li>
+        <li><a href="spray.html?v=224">الأدوات</a></li>
+        <li><a href="actives.html?v=224">المادة الفعالة</a></li>
+        <li><a href="control.html?v=224">إرشادات</a></li>
+        <li><a href="gallery.html?v=224">المعرض</a></li>
+        <li><a href="audio.html?v=224">الصوتيات</a></li>
+        <li><a href="banned.html?v=224">الممنوعات</a></li>
+        <li><a href="camera.html?v=224">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="gallery.html?v=223">المعرض</a>
-      <a class="nav-cta" href="index.html?v=223#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="reports.html?v=223">البلاغات</a><a href="myfarm.html?v=223">مزرعتي</a><a href="weeds.html?v=223">الحشائش</a><a href="about.html?v=223">CV</a><a href="banned.html?v=223">الممنوعات</a><a href="audio.html?v=223">الصوتيات</a><a href="sources.html?v=223">المصادر</a></span>
+    <a class="nav-cta" href="gallery.html?v=224">المعرض</a>
+      <a class="nav-cta" href="index.html?v=224#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="reports.html?v=224">البلاغات</a><a href="myfarm.html?v=224">مزرعتي</a><a href="weeds.html?v=224">الحشائش</a><a href="about.html?v=224">CV</a><a href="banned.html?v=224">الممنوعات</a><a href="audio.html?v=224">الصوتيات</a><a href="sources.html?v=224">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -148,7 +148,7 @@
         <span>01101871185</span>
       </a>
     </div>
-    <span><a href="crops.html?v=223">فهرس المحاصيل</a> · <a href="diseases-index.html?v=223">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=224">فهرس المحاصيل</a> · <a href="diseases-index.html?v=224">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
@@ -294,7 +294,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=223">شوف المكتبة</a>';
+          : ' <a href="library.html?v=224">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
@@ -378,9 +378,9 @@
   }
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=223" defer></script>
-<script src="js/agro-chat.js?v=223" defer></script>
-<script src="js/crop-tiles.js?v=223" defer></script>
+<script src="js/site-widgets.js?v=224" defer></script>
+<script src="js/agro-chat.js?v=224" defer></script>
+<script src="js/crop-tiles.js?v=224" defer></script>
 
 <script>
 /* ترشيح محلي من مكتبة صور الأمراض — من غير أي خدمة خارجية ولا تخمين: مطابقة نصية على أسماء الأمراض والأعراض */
@@ -394,8 +394,8 @@
   }
   function load(){
     return Promise.all([
-      fetch('data/disease-images.json?v=223').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/library.json?v=223').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/disease-images.json?v=224').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=224').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){ dimgs=a[0]||[]; lib=a[1]||[]; });
   }
   function run(){
@@ -434,7 +434,7 @@
           var nm=h.d.disease, img=h.d.img?'<img class="prod-img" src="'+h.d.img+'" alt="'+nm+'" loading="lazy">':'';
           return '<div class="prod prod-nut">'+img
             +'<div class="prod-top"><b>'+nm+'</b><span class="prod-use">'+(h.cnt?h.cnt+' مستحضر':'من المكتبة')+'</span></div>'
-            +'<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'&v=223">المستحضرات والمعدلات ←</a></span>'
+            +'<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'&v=224">المستحضرات والمعدلات ←</a></span>'
             +'</div>';
         }).join('')+'</div>'
         +'<p class="diag-note">ده ترشيح بالاسم من مكتبة الموقع — مش تشخيص. التأكيد النهائي بمعاينة حقلية أو صورة واضحة.</p>';
