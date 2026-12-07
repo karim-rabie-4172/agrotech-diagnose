@@ -131,16 +131,16 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=264').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=265').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=264').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=264').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=264').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=264').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=264').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=264').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=264').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/book2026.json?v=264').then(function(r){return r.json()}).catch(function(){return {products:[]}})
+      fetch('data/actives-ar.json?v=265').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=265').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=265').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=265').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=265').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=265').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=265').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/book2026.json?v=265').then(function(r){return r.json()}).catch(function(){return {products:[]}})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
@@ -748,7 +748,11 @@
     var vs=variants(term);
     (cache.extra||[]).forEach(function(x){
       if(!x||!x.name) return;
-      var names=[x.name].concat(x.aliases||[]).map(norm), best=99;
+      var names=[x.name].concat(x.aliases||[]);
+      if(x.name_en) names.push(x.name_en);
+      if(x.scientific) names.push(x.scientific);
+      names=names.map(norm);
+      var best=99;
       names.forEach(function(nm){
         if(!nm) return;
         if(nm===t||vs.indexOf(nm)>-1) best=0;
