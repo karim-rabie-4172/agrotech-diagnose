@@ -703,6 +703,7 @@
   function typeOf(name){
     var n=norm(name), t=n.split(' ').filter(Boolean);
     function has(pats){ return (pats||[]).some(function(p){ var q=norm(p); return q.length<=3 ? t.indexOf(q)>-1 : n.indexOf(q)>-1; }); }
+    if(has(['بياض','صدأ','عفن','اعفان','لفحه','لفحة','ذبول','تبقع','انثراكنوز','جرب','تفحم','لطعه','ندوه','قرنفلى','تصمغ','ابيضاض','تجعد','فيروس','بكتيري','نيماتودى'])) return 'disease';
     if(has(['حشائش','السعد','الصامه'])) return 'weeds';
     if(has(['اكاروس','حلم','عنكبوت'])) return 'mites';
     if(has(['نيماتودا'])) return 'nema';
