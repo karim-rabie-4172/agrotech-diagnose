@@ -1,13 +1,13 @@
 /* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
    الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
    الصور و PDF: الكاش الأول. */
-const CACHE_NAME='agrotech-pwa-v227';
+const CACHE_NAME='agrotech-pwa-v228';
 const V='226';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
   './calendar.html','./when.html','./banned.html','./actives.html','./products.html','./camera.html',
-  './spray-weather.html','./reports.html','./rotation.html','./diagnose.html','./nutrients.html','./compare.html',
+  './spray-weather.html','./reports.html','./rotation.html','./today.html','./diagnose.html','./nutrients.html','./compare.html',
   './terms.html','./audio.html','./about.html','./sources.html','./stats.html','./log.html','./fert.html',
   './styles.css?v='+V,'./manifest.json','./icons/agrotech-icon.svg',
   './js/defs.js?v='+V,'./js/site-widgets.js?v='+V,'./js/agro-search.js?v='+V,'./js/agro-groups.js?v='+V,
