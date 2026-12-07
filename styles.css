@@ -681,3 +681,16 @@
   .refs-table td{display:block;border:0;padding:3px 0}
   .refs-table td:before{content:attr(data-l) " · ";color:#8a978c;font-size:11.5px;font-weight:700}
 }
+
+/* ---- homepage quick access ---- */
+.quick{padding:26px 0 8px}
+.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.quick-card{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #e3ece5;border-radius:16px;padding:14px;text-decoration:none;color:inherit;min-height:104px}
+.quick-card b{font-size:14.5px;color:#0b2e22}
+.quick-card span:last-child{font-size:12px;color:#6b7c70;line-height:1.6}
+.quick-ico{width:34px;height:34px;border-radius:10px;background:#f3f8f2;display:flex;align-items:center;justify-content:center;margin-bottom:2px}
+.quick-ico svg{width:19px;height:19px;fill:none;stroke:#0f5132;stroke-width:1.9}
+@media(min-width:760px){.quick-grid{grid-template-columns:repeat(4,1fr)}}
+/* section headings must clear the sticky search bar */
+section[id]{scroll-margin-top:118px}
+.sec-head{padding-top:6px}
