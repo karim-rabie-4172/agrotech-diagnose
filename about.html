@@ -23,21 +23,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=155">
+<link rel="stylesheet" href="styles.css?v=156">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=155">
+    <a class="brand" href="index.html?v=156">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=155"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=155">المعرض</a>
-      <a class="nav-cta" href="index.html?v=155#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=156"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=156">المعرض</a>
+      <a class="nav-cta" href="index.html?v=156#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -49,9 +49,9 @@
     <h1>كريم ربيع — مهندس مكافحة آفات</h1>
     <p>شغل بين الحقل والمعمل: تشخيص في الأرض، وتأكيد بالتحليل قبل أي توصية.</p>
     <div class="crop-index">
-      <a href="diagnose.html?v=155">التشخيص بالخطوات</a>
-      <a href="library.html?v=155">المكتبة</a>
-      <a href="program.html?v=155">برنامج الرش</a>
+      <a href="diagnose.html?v=156">التشخيص بالخطوات</a>
+      <a href="library.html?v=156">المكتبة</a>
+      <a href="program.html?v=156">برنامج الرش</a>
     </div>
   </div>
 </div>
@@ -97,7 +97,7 @@
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  fetch('data/about.json?v=155').then(function(r){return r.json()}).then(function(d){
+  fetch('data/about.json?v=156').then(function(r){return r.json()}).then(function(d){
     var p=d.profile||{}, e=p.education||{};
     document.getElementById('who-name').textContent=p.name||'';
     document.getElementById('who-role').textContent=p.role||'';
@@ -109,8 +109,8 @@
     // التعليم: يظهر بس لو فيه قيمة واحدة على الأقل — غير كده القسم كله مخفي
     var edu=[];
     if(e.degree) edu.push(['المؤهل',e.degree]);
-    if(e.specialization) edu.push(['التخصص',e.specialization]);
-    if(e.university) edu.push(['الجامعة',e.university]);
+    if(e.department||e.specialization) edu.push(['القسم / التخصص',e.department||e.specialization]);
+    if(e.faculty||e.university) edu.push(['الكلية والجامعة',e.faculty||e.university]);
     if(e.graduation_year) edu.push(['سنة التخرج',e.graduation_year]);
     if(e.grade) edu.push(['التقدير',e.grade]);
     if(edu.length){
@@ -142,7 +142,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v=155</span>
+  <span class="site-ver" id="site-ver">v=156</span>
 </footer>
 
 <script>
@@ -339,9 +339,9 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=155"></script>
+<script src="js/defs.js?v=156"></script>
 
 </html>
-<script src="js/defs.js?v=155"></script>
+<script src="js/defs.js?v=156"></script>
 </body>
 </html>

@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=155">
+<link rel="stylesheet" href="styles.css?v=156">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,22 +51,22 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=155#about">عن الشركة</a></li>
-        <li><a href="index.html?v=155#services">خدماتنا</a></li>
-        <li><a href="index.html?v=155#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=155">المحاصيل</a></li>
-        <li><a href="library.html?v=155">المكتبة</a></li>
-        <li><a href="spray.html?v=155">الأدوات</a></li>
-        <li><a href="actives.html?v=155">المادة الفعالة</a></li>
-        <li><a href="control.html?v=155">إرشادات</a></li>
-        <li><a href="gallery.html?v=155">المعرض</a></li>
-        <li><a href="audio.html?v=155">الصوتيات</a></li>
-        <li><a href="banned.html?v=155">الممنوعات</a></li>
-        <li><a href="camera.html?v=155">شخّص نباتك</a></li>
+        <li><a href="index.html?v=156#about">عن الشركة</a></li>
+        <li><a href="index.html?v=156#services">خدماتنا</a></li>
+        <li><a href="index.html?v=156#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=156">المحاصيل</a></li>
+        <li><a href="library.html?v=156">المكتبة</a></li>
+        <li><a href="spray.html?v=156">الأدوات</a></li>
+        <li><a href="actives.html?v=156">المادة الفعالة</a></li>
+        <li><a href="control.html?v=156">إرشادات</a></li>
+        <li><a href="gallery.html?v=156">المعرض</a></li>
+        <li><a href="audio.html?v=156">الصوتيات</a></li>
+        <li><a href="banned.html?v=156">الممنوعات</a></li>
+        <li><a href="camera.html?v=156">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="gallery.html?v=155">المعرض</a>
-      <a class="nav-cta" href="index.html?v=155#contact">تواصل معنا</a>
+    <a class="nav-cta" href="gallery.html?v=156">المعرض</a>
+      <a class="nav-cta" href="index.html?v=156#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -286,7 +286,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=155">شوف المكتبة</a>';
+          : ' <a href="library.html?v=156">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
