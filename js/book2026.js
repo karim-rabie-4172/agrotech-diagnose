@@ -98,7 +98,7 @@
     elSt.textContent=list.length+' صف';
   }
 
-  fetch('data/book2026.json?v=197').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/book2026.json?v=198').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{};
     rows=[];
     (d.products||[]).forEach(function(p){

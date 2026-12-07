@@ -298,7 +298,10 @@
       if(rows.length){
         var phis=rows.slice(0,5).map(function(r){ return esc(r.trade)+': '+(r.phi!=null?r.phi+' يوم':'—') }).join(' · ');
         bot('فترة الأمان (PHI) = أقل مدة بين آخر رشة والحصاد:\n'+phis+links([['سجّل الرشة','log.html'],['إمتى ترش؟','when.html']]),true);
-      } else { bot('اختار المحصول والآفة الأول عشان أطلعلك فترة الأمان.'); askCrop(); }
+      } else if(S.crop){
+        bot('فترة الأمان بتختلف من مستحضر لمستحضر. اختار المرض/الآفة الأول وأنا أطلعلك فترة أمان كل مستحضر مسجّل عليها في '+esc(S.crop)+'.');
+        askSymptom();
+      } else { bot('اختار المحصول الأول عشان أطلعلك فترة الأمان.'); askCrop(); }
       return;
     }
     if(it==='next'){
@@ -323,8 +326,11 @@
       var cm2=null;
       D.crops.forEach(function(c){ var s=scoreStr(text,c.name); if(s<3 && (!cm2||s<cm2.s)) cm2={c:c,s:s} });
       if(cm2){ S.crop=cm2.c.name; askSymptom(); return; }
-      bot('ماعرفتش المحصول من كلامك — اختار من الأزرار:');
-      askCrop(); return;
+      if(!S.crop){
+        bot('ماعرفتش المحصول من كلامك — اختار من الأزرار:');
+        askCrop(); return;
+      }
+      S.step='symptom'; save();
     }
 
     var found=findPest(text);
