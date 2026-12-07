@@ -161,6 +161,9 @@
   }
   function render(pest){
     var rows=byPest[pest];
+    var minorWarn = rows && rows.some(function(r){ return r.file==='annex7-10.pdf'; })
+      ? '<div style="border:1px solid #e0b84c;background:#fff8e6;color:#7a5a00;border-radius:12px;padding:10px 12px;margin-bottom:12px;font-size:13px;line-height:1.7"><b>تنبيه:</b> المبيدات في هذا القسم من الملحق السابع (محاصيل أقل من ٥٠ ألف فدان) <b>مقترحة للتجريب تمهيدًا للتسجيل</b> وليست توصية نهائية، والمعدلات وفترة ما قبل الحصاد <b>غير متحققة</b>.</div>'
+      : '';
     var imgs=imgsFor(pest);
     var imgHtml='';
     if(imgs.length){
@@ -178,7 +181,7 @@
       (actives[a]=actives[a]||[]).push(r);
       if(r.file) files[r.file]=r.book_page;
     });
-    var html=imgHtml+'<div class="group-head"><h3>'+esc(pest)+'</h3><span class="group-count">'+rows.length+' مبيد · '+Object.keys(actives).length+' مادة فعالة</span></div>';
+    var html=minorWarn+imgHtml+'<div class="group-head"><h3>'+esc(pest)+'</h3><span class="group-count">'+rows.length+' مبيد · '+Object.keys(actives).length+' مادة فعالة</span></div>';
     html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>المحاصيل:</b> '+crops.map(esc).join(' · ')+'</p>'
         +'<p style="margin:0"><b>ملفات المصدر:</b> '+(Object.keys(files).length?Object.keys(files).map(function(f){
             return '<a href="pdf/'+esc(f)+'" target="_blank" rel="noopener">'+esc(f)+'</a>';
