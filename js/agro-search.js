@@ -131,15 +131,15 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=13').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=137').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=3').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=1').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=1').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=124').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/actives-ar.json?v=137').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=137').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=137').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=137').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=137').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=137').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=137').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
