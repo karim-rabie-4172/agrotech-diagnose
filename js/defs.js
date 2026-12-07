@@ -1,6 +1,6 @@
 /* أجرو تيك — طبقة التعريفات: قاموس المصطلحات + شيت الكروت */
 (function(){
-  var V='228';
+  var V='229';
   var S={terms:[],byId:{},cards:{},used:{},loaded:false};
   var popEl=null,curAnchor=null;
 
