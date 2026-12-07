@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=254">
+<link rel="stylesheet" href="styles.css?v=255">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -52,23 +52,23 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=254#about">عن الشركة</a></li>
-        <li><a href="index.html?v=254#services">خدماتنا</a></li>
-        <li><a href="index.html?v=254#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=254">المحاصيل</a></li>
-        <li><a href="library.html?v=254">المكتبة</a></li>
-        <li><a href="spray.html?v=254">الأدوات</a></li>
-        <li><a href="actives.html?v=254">المادة الفعالة</a></li>
-        <li><a href="control.html?v=254">إرشادات</a></li>
-        <li><a href="gallery.html?v=254">المعرض</a></li>
-        <li><a href="audio.html?v=254">الصوتيات</a></li>
-        <li><a href="banned.html?v=254">الممنوعات</a></li>
-        <li><a href="camera.html?v=254">شخّص نباتك</a></li>
+        <li><a href="index.html?v=255#about">عن الشركة</a></li>
+        <li><a href="index.html?v=255#services">خدماتنا</a></li>
+        <li><a href="index.html?v=255#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=255">المحاصيل</a></li>
+        <li><a href="library.html?v=255">المكتبة</a></li>
+        <li><a href="spray.html?v=255">الأدوات</a></li>
+        <li><a href="actives.html?v=255">المادة الفعالة</a></li>
+        <li><a href="control.html?v=255">إرشادات</a></li>
+        <li><a href="gallery.html?v=255">المعرض</a></li>
+        <li><a href="audio.html?v=255">الصوتيات</a></li>
+        <li><a href="banned.html?v=255">الممنوعات</a></li>
+        <li><a href="camera.html?v=255">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="gallery.html?v=254">المعرض</a>
-      <a class="nav-cta" href="index.html?v=254#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=254">امتحن نفسك</a><a href="today.html?v=254">النهاردة</a><a href="rotation.html?v=254">الدورة الزراعية</a><a href="reports.html?v=254">البلاغات</a><a href="myfarm.html?v=254">مزرعتي</a><a href="weeds.html?v=254">الحشائش</a><a href="about.html?v=254">CV</a><a href="banned.html?v=254">الممنوعات</a><a href="audio.html?v=254">الصوتيات</a><a href="sources.html?v=254">المصادر</a></span>
+    <a class="nav-cta" href="gallery.html?v=255">المعرض</a>
+      <a class="nav-cta" href="index.html?v=255#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=255">امتحن نفسك</a><a href="today.html?v=255">النهاردة</a><a href="rotation.html?v=255">الدورة الزراعية</a><a href="reports.html?v=255">البلاغات</a><a href="myfarm.html?v=255">مزرعتي</a><a href="weeds.html?v=255">الحشائش</a><a href="about.html?v=255">CV</a><a href="banned.html?v=255">الممنوعات</a><a href="audio.html?v=255">الصوتيات</a><a href="sources.html?v=255">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -150,7 +150,7 @@
         <span>01101871185</span>
       </a>
     </div>
-    <span><a href="crops.html?v=254">فهرس المحاصيل</a> · <a href="diseases-index.html?v=254">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=255">فهرس المحاصيل</a> · <a href="diseases-index.html?v=255">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
@@ -296,7 +296,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=254">شوف المكتبة</a>';
+          : ' <a href="library.html?v=255">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
@@ -380,10 +380,10 @@
   }
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=254" defer></script>
-<script src="js/pwa-install.js?v=254" defer></script>
-<script src="js/agro-chat.js?v=254" defer></script>
-<script src="js/crop-tiles.js?v=254" defer></script>
+<script src="js/site-widgets.js?v=255" defer></script>
+<script src="js/pwa-install.js?v=255" defer></script>
+<script src="js/agro-chat.js?v=255" defer></script>
+<script src="js/crop-tiles.js?v=255" defer></script>
 
 <script>
 /* ترشيح محلي من مكتبة صور الأمراض — من غير أي خدمة خارجية ولا تخمين: مطابقة نصية على أسماء الأمراض والأعراض */
@@ -397,8 +397,8 @@
   }
   function load(){
     return Promise.all([
-      fetch('data/disease-images.json?v=254').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/library.json?v=254').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/disease-images.json?v=255').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=255').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){ dimgs=a[0]||[]; lib=a[1]||[]; });
   }
   function run(){
@@ -437,7 +437,7 @@
           var nm=h.d.disease, img=h.d.img?'<img class="prod-img" src="'+h.d.img+'" alt="'+nm+'" loading="lazy">':'';
           return '<div class="prod prod-nut">'+img
             +'<div class="prod-top"><b>'+nm+'</b><span class="prod-use">'+(h.cnt?h.cnt+' مستحضر':'من المكتبة')+'</span></div>'
-            +'<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'&v=254">المستحضرات والمعدلات ←</a></span>'
+            +'<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'&v=255">المستحضرات والمعدلات ←</a></span>'
             +'</div>';
         }).join('')+'</div>'
         +'<p class="diag-note">ده ترشيح بالاسم من مكتبة الموقع — مش تشخيص. التأكيد النهائي بمعاينة حقلية أو صورة واضحة.</p>';
