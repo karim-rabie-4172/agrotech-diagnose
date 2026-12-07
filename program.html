@@ -23,22 +23,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=187">
+<link rel="stylesheet" href="styles.css?v=188">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=187">
+    <a class="brand" href="index.html?v=188">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=187"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=187">المعرض</a>
-      <a class="nav-cta" href="index.html?v=187#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=187">CV</a><a href="banned.html?v=187">الممنوعات</a><a href="audio.html?v=187">الصوتيات</a><a href="sources.html?v=187">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=188"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=188">المعرض</a>
+      <a class="nav-cta" href="index.html?v=188#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=188">CV</a><a href="banned.html?v=188">الممنوعات</a><a href="audio.html?v=188">الصوتيات</a><a href="sources.html?v=188">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -50,9 +50,9 @@
     <h1>برنامج الرش الموسمي</h1>
     <p>12 محصول · 39 آفة · 103 مستحضر — لكل آفة توقيت المكافحة كما في التوصيات، ولكل مستحضر الاسم التجاري والمادة الفعالة والمعدل وفترة الأمان ورقم الصفحة.</p>
     <div class="crop-index">
-      <a href="fert.html?v=187">التسميد</a>
-      <a href="banned.html?v=187">الممنوعات</a>
-      <a href="spray.html?v=187">حاسبة الرش</a>
+      <a href="fert.html?v=188">التسميد</a>
+      <a href="banned.html?v=188">الممنوعات</a>
+      <a href="spray.html?v=188">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -282,7 +282,7 @@
   var esc=window.__esc, sel=document.getElementById('p-crop'), q=document.getElementById('p-q'),
       out=document.getElementById('p-out'), cnt=document.getElementById('p-count'), title=document.getElementById('p-title');
   function norm(s){return String(s||'').toLowerCase().replace(/[\u064B-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();}
-  fetch('data/spray-program.json?v=187').then(function(r){return r.json()}).then(function(d){
+  fetch('data/spray-program.json?v=188').then(function(r){return r.json()}).then(function(d){
     var crops=d.crops||[], meta=d.meta||{};
     sel.innerHTML=crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.crop_ar)+'</option>'}).join('');
     function prodRow(p){
@@ -316,7 +316,7 @@
   }).catch(function(){ out.innerHTML='<p class="calc-out">مش قادر أحمّل البيانات.</p>'; });
 })();
 </script>
-<script src="js/defs.js?v=187"></script>
-<script src="js/site-widgets.js?v=187" defer></script>
+<script src="js/defs.js?v=188"></script>
+<script src="js/site-widgets.js?v=188" defer></script>
 </body>
 </html>
