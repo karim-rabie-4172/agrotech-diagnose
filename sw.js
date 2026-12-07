@@ -1,22 +1,66 @@
-const CACHE_NAME='agrotech-pwa-v225';
-const APP_SHELL=["./","./index.html","./library.html","./camera.html","./spray.html","./actives.html","./products.html","./log.html","./compare.html","./stats.html","./data/products.json","./js/products.js?v=218","./diseases.html","./diagnose.html","./program.html","./fert.html","./banned.html","./data/spray-program.json","./data/fertilization.json","./data/banned-pesticides.json","./terms.html","./about.html","./sources.html","./visit.html","./calendar.html","./data/calendar.json","./data/about.json","./audio.html","./data/glossary.json","./js/site-widgets.js","./js/season.js?v=218","./js/defs.js?v=218","./nutrients.html","./crop.html","./data/crops.json","./data/disease-images.json?v=218","./data/rates.json","./data/actives-ar.json","./js/agro-search.js?v=218","./styles.css?v=218","./data/pesticides.json","./data/extra-pests.json?v=218","./manifest.json","./icons/agrotech-icon.svg"];
-self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE_NAME).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
-self.addEventListener('fetch',event=>{const request=event.request;if(request.method!=='GET')return;const url=new URL(request.url);if(url.origin!==self.location.origin)return;
-  const dest=request.destination;
-  const fresh=(request.mode==='navigate'||dest==='document'||dest==='script'||dest==='style'||dest==='json'||url.pathname.endsWith('.js')||url.pathname.endsWith('.json')||url.pathname.endsWith('.css'));
+/* أجرو تيك — Service Worker: الموقع يفتح في الحقل من غير شبكة.
+   الصفحات والسكربتات: الشبكة الأول (عشان أي تحديث يظهر على طول) والكاش لو الشبكة وقعت.
+   الصور و PDF: الكاش الأول. */
+const CACHE_NAME='agrotech-pwa-v226';
+const V='226';
+const CORE=[
+  './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
+  './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
+  './calendar.html','./when.html','./banned.html','./actives.html','./products.html','./camera.html',
+  './spray-weather.html','./reports.html','./diagnose.html','./nutrients.html','./compare.html',
+  './terms.html','./audio.html','./about.html','./sources.html','./stats.html','./log.html','./fert.html',
+  './styles.css?v='+V,'./manifest.json','./icons/agrotech-icon.svg',
+  './js/defs.js?v='+V,'./js/site-widgets.js?v='+V,'./js/agro-search.js?v='+V,'./js/agro-groups.js?v='+V,
+  './js/agro-weather.js?v='+V,'./js/book2026.js?v='+V,'./js/crop-tiles.js?v='+V,'./js/season.js?v='+V,
+  './data/crops.json?v='+V,'./data/crop-counts.json?v='+V,'./data/weeds.json?v='+V,'./data/calendar.json?v='+V,
+  './data/spray-program.json?v='+V,'./data/active-groups.json?v='+V,'./data/banned-pesticides.json?v='+V,
+  './data/disease-images.json?v='+V,'./data/glossary.json?v='+V,'./data/fertilization.json?v='+V
+];
+/* الملفات الكبيرة (المكتبة وكتاب 2026) بتتكاش أول مرة تتفتح، أو لما المستخدم يدوس «نزّل الموقع» */
+const HEAVY=['./data/library.json','./data/book2026.json','./data/products.json','./data/rates.json','./data/extra-pests.json','./data/actives-ar.json'];
+
+self.addEventListener('install',e=>{
+  e.waitUntil(caches.open(CACHE_NAME)
+    .then(c=>Promise.all(CORE.map(u=>c.add(u).catch(()=>null))))
+    .then(()=>self.skipWaiting()));
+});
+self.addEventListener('activate',e=>{
+  e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE_NAME).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+});
+self.addEventListener('message',e=>{
+  const d=e.data||{};
+  if(d.type==='SKIP_WAITING') self.skipWaiting();
+  if(d.type==='WARM'){
+    const list=CORE.concat(HEAVY);
+    e.waitUntil(caches.open(CACHE_NAME).then(async c=>{
+      let done=0, failed=0;
+      for(const u of list){
+        try{ const r=await fetch(u,{cache:'reload'}); if(r.ok) await c.put(u,r); else failed++; }
+        catch(_){ failed++; }
+        done++;
+        const cs=await self.clients.matchAll();
+        cs.forEach(cl=>cl.postMessage({type:'WARM_PROGRESS',done,total:list.length,failed}));
+      }
+    }));
+  }
+});
+self.addEventListener('fetch',e=>{
+  const req=e.request;
+  if(req.method!=='GET') return;
+  const url=new URL(req.url);
+  if(url.origin!==self.location.origin) return;
+  const dest=req.destination;
+  const fresh=(req.mode==='navigate'||dest==='document'||dest==='script'||dest==='style'||dest==='json'||url.pathname.endsWith('.js')||url.pathname.endsWith('.json')||url.pathname.endsWith('.css'));
   if(fresh){
-    // الشبكة الأول للصفحات والسكربتات والبيانات: أي تحديث يظهر على طول
-    event.respondWith(fetch(request).then(response=>{if(response.ok){const copy=response.clone();caches.open(CACHE_NAME).then(c=>c.put(request,copy))}return response}).catch(()=>caches.match(request).then(hit=>hit||(request.mode==='navigate'?caches.match('./index.html'):null))));
+    e.respondWith(fetch(req).then(r=>{
+      if(r.ok){ const cp=r.clone(); caches.open(CACHE_NAME).then(c=>c.put(req,cp)); }
+      return r;
+    }).catch(()=>caches.match(req).then(hit=>hit||(req.mode==='navigate'?caches.match('./index.html'):null))));
     return;
   }
-  // باقي الملفات (صور/PDF): الكاش الأول مع تحديث في الخلفية
-  event.respondWith(caches.match(request).then(cached=>{
-    const network=fetch(request).then(response=>{
-      if(response.ok){const copy=response.clone();caches.open(CACHE_NAME).then(c=>c.put(request,copy))}
-      return response;
-    }).catch(()=>null);
-    if(cached){event.waitUntil(network);return cached}
-    return network.then(r=>r||caches.match('./index.html'));
+  e.respondWith(caches.match(req).then(cached=>{
+    const net=fetch(req).then(r=>{ if(r.ok){ const cp=r.clone(); caches.open(CACHE_NAME).then(c=>c.put(req,cp)); } return r; }).catch(()=>null);
+    if(cached){ e.waitUntil(net); return cached; }
+    return net.then(r=>r||caches.match('./index.html'));
   }));
 });
