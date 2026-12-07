@@ -19,10 +19,12 @@
     try{
       audio=new Audio('audio/intro.mp3');
       audio.preload='auto';
-      audio.addEventListener('error',function(){ if(!done) hide(); });
+      audio.addEventListener('error',function(){ if(!done) setTimeout(hide,900); });
+      audio.addEventListener('canplaythrough',showButton);
+      audio.addEventListener('loadedmetadata',showButton);
       var p=audio.play();
-      if(p&&p.then){ p.then(function(){ setTimeout(hide,1200); }).catch(function(){ showButton(); }); }
-      else { setTimeout(hide,1200); }
+      if(p&&p.then){ p.then(function(){ setTimeout(hide,1500); }).catch(function(){ showButton(); }); }
+      else { setTimeout(hide,1500); }
     }catch(e){ hide(); }
   }
   function showButton(){
@@ -33,7 +35,7 @@
       try{ if(audio){ audio.play().catch(function(){}); } }catch(e){}
       hide();
     });
-    timer=setTimeout(hide,2600);
+    if(!timer) timer=setTimeout(hide,3200);
   }
   function mount(){ document.body.appendChild(el); tryAudio(); }
   if(document.body) mount(); else document.addEventListener('DOMContentLoaded',mount);
