@@ -316,7 +316,6 @@
         + img
         + '<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
         + '<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
-        + (d.img?'':'<div class="prod-nums"><span class="prod-pending">الصورة قيد الإضافة</span></div>')
         + '<span class="prod-src">الأعراض والمبيدات ←</span>'
         + '</a>';
     });
