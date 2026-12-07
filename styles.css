@@ -696,3 +696,8 @@ section[id]{scroll-margin-top:118px}
 .sec-head{padding-top:6px}
 /* hero button order on mobile: stacked in the requested order */
 @media(max-width:560px){.hero-actions{display:flex;flex-direction:column;align-items:stretch}.hero-actions .btn{width:100%;justify-content:center}}
+/* four quick chips on one line on mobile */
+@media(max-width:560px){
+  .nav-quick{display:flex;flex-wrap:nowrap;gap:6px;justify-content:center;width:100%;margin-top:6px}
+  .nav-quick a{padding:5px 9px;font-size:11.5px;white-space:nowrap}
+}
