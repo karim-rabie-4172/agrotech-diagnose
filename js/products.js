@@ -24,16 +24,24 @@
     if(p.x){ Object.keys(p.x).forEach(function(k){ var v=p.x[k]; if(v){ h.push(norm(v)); h.push(squash(v)); } }); }
     p.__hay=h; return h;
   }
+  /* بيشيل "ال" من أول الكلمات عشان «ذبابة بيضاء» تلاقي «الذبابة البيضاء» */
+  function delAl(s){ return String(s||'').replace(/(^|\s)ال/g,'$1'); }
   function score(p, t, ts, toks){
     var h=hay(p), best=99;
+    var ta=delAl(t), tsa=delAl(ts);
     for(var i=0;i<h.length;i++){
       var x=h[i];
       if(!x) continue;
-      if(x===t||x===ts) return 0;
-      if(x.indexOf(t)===0||(ts.length>1&&x.indexOf(ts)===0)){ if(best>1) best=1; }
-      else if(x.indexOf(t)>-1||(ts.length>1&&x.indexOf(ts)>-1)){ if(best>2) best=2; }
+      var xa=delAl(x);
+      if(x===t||x===ts||xa===ta||xa===tsa) return 0;
+      if(x.indexOf(t)===0||(ts.length>1&&x.indexOf(ts)===0)||xa.indexOf(ta)===0||(tsa.length>1&&xa.indexOf(tsa)===0)){ if(best>1) best=1; }
+      else if(x.indexOf(t)>-1||(ts.length>1&&x.indexOf(ts)>-1)||xa.indexOf(ta)>-1||(tsa.length>1&&xa.indexOf(tsa)>-1)){ if(best>2) best=2; }
     }
-    if(best===99 && toks.length && toks.every(function(w){ return h.some(function(x){ return x.indexOf(w)>-1 }) })) best=3;
+    if(best===99 && toks.length){
+      var one=h.some(function(x){ var xa=delAl(x); return toks.every(function(w){ return xa.indexOf(w)>-1 }); });
+      if(one) best=3;
+      else if(toks.every(function(w){ return h.some(function(x){ return delAl(x).indexOf(w)>-1 }) })) best=4;
+    }
     return best;
   }
 
@@ -143,7 +151,7 @@
   elQ.addEventListener('keydown',function(e){ if(e.key==='Escape'){ elQ.value=''; run(); } });
   elCl.addEventListener('click',function(){ elQ.value=''; run(); elQ.focus(); });
 
-  fetch('data/products.json?v=191').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=192').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; all=d.products||[];
     var qs=new URLSearchParams(location.search);
     var pre=qs.get('t')||qs.get('q')||qs.get('a')||'';

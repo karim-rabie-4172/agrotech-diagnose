@@ -12,7 +12,7 @@
     });
     return out;
   }
-  fetch('data/calendar.json?v=191').then(function(r){return r.json()}).then(function(d){
+  fetch('data/calendar.json?v=192').then(function(r){return r.json()}).then(function(d){
     var crops=(d&&d.crops)||[], m=new Date().getMonth(), hits=monthHits(crops,m);
     var ahead=0, shown=m, fallback=false;
     if(!hits.length){
