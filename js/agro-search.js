@@ -27,6 +27,7 @@
 
   /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
   var FILE_MAP={
+    'annex7.pdf':'annex7-10.pdf',
     'wd_soybean.pdf':'wd-soybean-1.pdf',
     'wd_bridges.pdf':'wd-bridges-1.pdf',
     'wd_turf.pdf':'wd-turf-1.pdf',
