@@ -13,6 +13,12 @@ V = '235'
 def load(p):
     return json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
 
+def clean_name(t):
+    t = str(t or '').strip()
+    t = re.sub(r'^[\s\)\]\(\[\.,،\-–0-9%]+', '', t)
+    t = re.sub(r'\s+', ' ', t).strip()
+    return t
+
 pages = load('_build/seo/pages.json')
 groups_raw = load('data/active-groups.json')
 actives_ar = load('data/actives-ar.json')
@@ -69,7 +75,7 @@ for (com, code, name), d in gmap.items():
     if not present:
         continue
     present.sort(key=lambda a: -lib_actives[a])
-    groups.append([com, code, name, len(present),
+    groups.append([com, code.replace(';', ' / '), name, len(present),
                    [[ar_name(a), a] for a in present[:6]], d['url']])
 groups.sort(key=lambda g: (g[0], g[1]))
 
@@ -99,6 +105,13 @@ actives = []
 for key, a in active_rows.items():
     if not a['trades']:
         continue
+    parts = [x.strip().lower() for x in re.split(r'\s*\+\s*', key) if x.strip()]
+    comp_groups = []
+    for pt in parts:
+        gl = by_active.get(pt) or []
+        if gl:
+            g0 = gl[0]
+            comp_groups.append('%s %s %s' % (ar_name(pt), g0['committee'], g0['code']))
     g = by_active.get(key) or []
     g = g[0] if g else None
     rate = a['rates'].most_common(1)[0][0] if a['rates'] else ''
@@ -108,23 +121,28 @@ for key, a in active_rows.items():
         phi = str(lo) if lo == hi else '%s–%s' % (lo, hi)
     actives.append([key, ar_name(key), (g or {}).get('committee') or '',
                     (g or {}).get('code') or '', (g or {}).get('name') or '',
-                    rate, phi, a['trades'][:6], len(a['crops'])])
+                    rate, phi, a['trades'][:6], len(a['crops']), comp_groups])
 actives.sort(key=lambda x: x[0])
 
 # ---------- ٤) المستحضرات (كتاب ٢٠٢٦ — فيه رقم التسجيل المصري وشكل التحضير)
 products = []
 for r in book:
-    trade = (r.get('trade') or '').strip()
+    trade = clean_name(r.get('trade'))
     act = (r.get('active') or '').strip()
     crops = r.get('crops') or []
-    if not trade or not act or not crops:
+    if not trade or not act or act == '—' or not crops:
         continue
+    if re.search(r'\d{3,}', trade) or re.search(r'\d+\s*%', trade) or len(trade) < 3:
+        continue                      # اسم تجاري مش سليم (بقايا استخراج من PDF)
+    pest = clean_name((crops[0] or {}).get('pest'))
+    if '(' in pest or ')' in pest:
+        pest = re.split(r'[()]', pest)[0].strip()
     c = crops[0]
     products.append([
         trade, act, r.get('active_ar') or '', r.get('form') or '', r.get('conc') or '',
         c.get('reg_no') or '', c.get('rate_calc') or c.get('rate') or '',
         c.get('phi') if c.get('phi') not in (None, '') else '',
-        c.get('crop') or '', c.get('pest') or '',
+        c.get('crop') or '', pest,
         c.get('page') or '', len(crops),
     ])
 products.sort(key=lambda x: x[0])
