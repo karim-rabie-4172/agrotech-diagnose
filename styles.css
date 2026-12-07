@@ -597,3 +597,8 @@
 .audio-sec{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin:18px 0 4px}
 .audio-sec h3{margin:0;font-size:16px;color:#0b2e22}
 .audio-sec .group-count{font-size:12px;color:#8a978c}
+
+/* مسافة تحت الهيدر اللاصق لكل عنوان/قسم عشان مايتقطعش */
+section[id],div[id].sec-head,h2[id],h3[id],.group-head,.rate-head,.gl-letter{scroll-margin-top:96px}
+.lib-card{cursor:pointer}
+.lib-card .card-open{display:block}
