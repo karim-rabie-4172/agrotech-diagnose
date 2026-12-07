@@ -1,4 +1,4 @@
-const CACHE_NAME='agrotech-pwa-v=134';
+const CACHE_NAME='agrotech-pwa-v134';
 const APP_SHELL=["./","./index.html","./library.html","./camera.html","./spray.html","./actives.html","./diseases.html","./diagnose.html","./program.html","./fert.html","./banned.html","./data/spray-program.json","./data/fertilization.json","./data/banned-pesticides.json","./nutrients.html","./crop.html","./data/crops.json","./data/disease-images.json?v=134","./data/rates.json","./data/actives-ar.json","./js/agro-search.js?v=134","./styles.css?v=134","./data/pesticides.json","./data/extra-pests.json?v=134","./manifest.json","./icons/agrotech-icon.svg"];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(APP_SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE_NAME).map(key=>caches.delete(key)))).then(()=>self.clients.claim()))});
