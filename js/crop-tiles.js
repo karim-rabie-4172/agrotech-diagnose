@@ -1,4 +1,4 @@
-/* «تصفّح بالمحصول» — مربعات الخضر والفاكهة والمحاصيل الحقلية تظهر في كل صفحة تحت الهيرو */
+/* «تصفّح بالمحصول» — ٣ سيكشنات مقفولة (خضر / فاكهة / محاصيل حقلية) تحت الهيرو */
 (function(){
   if(document.getElementById('ct-sec')) return;
   var hero=document.querySelector('.page-hero');
@@ -10,9 +10,14 @@
    +'#ct-sec .ct-wrap{max-width:1080px;margin:0 auto;padding:0 16px}'
    +'#ct-sec h2{font-size:17px;color:#0b2e22;margin:0 0 4px}'
    +'#ct-sec p.ct-sub{margin:0 0 12px;font-size:12.5px;color:#5c6f63;line-height:1.7}'
-   +'#ct-tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}'
-   +'#ct-tabs button{border:1px solid #cfdccf;background:#fff;color:#0b2e22;border-radius:999px;padding:6px 13px;font:inherit;font-size:12.5px;cursor:pointer}'
-   +'#ct-tabs button.active{background:#0b2e22;color:#fff;border-color:#0b2e22}'
+   +'#ct-secs{display:flex;flex-direction:column;gap:9px}'
+   +'.ct-box{border:1px solid #d8e4da;border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 2px 8px rgba(15,81,50,.05)}'
+   +'.ct-head{width:100%;display:flex;align-items:center;gap:10px;justify-content:space-between;padding:14px 14px;background:#0b2e22;color:#fff;border:0;font:inherit;font-size:15px;font-weight:800;cursor:pointer;text-align:right}'
+   +'.ct-head .ct-nm{flex:1}'
+   +'.ct-head .ct-cnt{font-size:12px;font-weight:600;background:rgba(255,255,255,.16);border-radius:999px;padding:3px 10px}'
+   +'.ct-head .ct-ar{transition:transform .18s ease;font-size:12px;opacity:.9}'
+   +'.ct-box.open .ct-head .ct-ar{transform:rotate(180deg)}'
+   +'.ct-body{padding:10px 10px 12px;border-top:1px solid #e3ece5}'
    +'.ct-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}'
    +'.ct-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px 6px;background:#fff;border:1px solid #e3ece5;border-radius:14px;text-decoration:none;color:#0b2e22;text-align:center;box-shadow:0 2px 6px rgba(15,81,50,.04)}'
    +'.ct-tile b{font-size:13px;line-height:1.4;font-weight:700}'
@@ -29,25 +34,31 @@
     var SECS=[['veg','الخضر'],['fruit','الفاكهة'],['field','المحاصيل الحقلية']];
     var sec=document.createElement('section'); sec.id='ct-sec';
     sec.innerHTML='<div class="ct-wrap"><h2>تصفّح بالمحصول</h2>'
-      +'<p class="ct-sub">اختار المحصول الأول — تلاقي أمراضه وآفاته وبرنامج المكافحة والمستحضرات المسجّلة عليه بالمعدلات.</p>'
-      +'<div id="ct-tabs"></div><div class="ct-grid" id="ct-grid"></div>'
+      +'<p class="ct-sub">افتح القسم اللي محتاجه — تلاقي أمراض وآفات المحصول وبرنامج المكافحة والمستحضرات المسجّلة عليه بالمعدلات.</p>'
+      +'<div id="ct-secs"></div>'
       +'<a class="ct-more" href="library.html">المكتبة كاملة — كل الملفات والجداول ←</a></div>';
     hero.insertAdjacentElement('afterend', sec);
-    var tabs=sec.querySelector('#ct-tabs'), grid=sec.querySelector('#ct-grid');
+    var host=sec.querySelector('#ct-secs');
     function nOf(c){ return (counts[c.key]||{}).n||0; }
-    function paint(secKey){
-      var list=crops.filter(function(c){ return secKey==='all'||(c.section||'veg')===secKey });
-      list=list.slice().sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar'); });
-      grid.innerHTML=list.map(function(c){
+    host.innerHTML=SECS.map(function(s){
+      var list=crops.filter(function(c){ return (c.section||'veg')===s[0] })
+        .sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar') });
+      var tiles=list.map(function(c){
         var n=nOf(c);
         return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'"><b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
-      [].forEach.call(tabs.querySelectorAll('button'),function(b){ b.classList.toggle('active', b.getAttribute('data-s')===secKey) });
-    }
-    function cnt(f){ return crops.filter(f).length; }
-    tabs.innerHTML='<button type="button" data-s="all">كل المحاصيل ('+crops.length+')</button>'
-      + SECS.map(function(s){ return '<button type="button" data-s="'+s[0]+'">'+s[1]+' ('+cnt(function(c){return (c.section||'veg')===s[0]})+')</button>' }).join('');
-    tabs.addEventListener('click',function(e){ var b=e.target.closest('button'); if(b) paint(b.getAttribute('data-s')) });
-    paint('all');
+      return '<div class="ct-box" data-s="'+s[0]+'">'
+        +'<button type="button" class="ct-head" aria-expanded="false"><span class="ct-nm">'+s[1]+'</span><span class="ct-cnt">'+list.length+' محصول</span><span class="ct-ar">▼</span></button>'
+        +'<div class="ct-body" hidden><div class="ct-grid">'+tiles+'</div></div>'
+        +'</div>';
+    }).join('');
+    [].forEach.call(host.querySelectorAll('.ct-box'),function(box){
+      var head=box.querySelector('.ct-head'), body=box.querySelector('.ct-body');
+      head.addEventListener('click',function(){
+        var open=box.classList.toggle('open');
+        body.hidden=!open;
+        head.setAttribute('aria-expanded',open?'true':'false');
+      });
+    });
   }).catch(function(){});
 })();
