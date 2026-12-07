@@ -71,7 +71,7 @@
     'pest-guava-final.pdf':'pest-guava-5.pdf',
     'pest-olive-final.pdf':'pest-olive-3.pdf',
     'pest-orange-final.pdf':'pest-orange-2.pdf',
-    'pest-pomegranate-final.pdf':'pest-pomegranate-2.pdf',
+    'pest-pomegranate-final.pdf':'pest-pomegranate-3.pdf',
     'pest-tomato-final.pdf':'pest-tomato-23.pdf',
     'pest-potato-final.pdf':'pest-potato-13.pdf',
     'pest-pepper-final.pdf':'pest-pepper-8f.pdf',
