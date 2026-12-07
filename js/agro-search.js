@@ -496,16 +496,17 @@
   function groupFor(term){
     var t=norm(term);
     if(!t||t.length<2) return null;
-    for(var i=0;i<GROUPS.length;i++){
-      var g=GROUPS[i];
-      for(var j=0;j<g.keys.length;j++){
-        var k=norm(g.keys[j]);
-        if(t===k) return g;
-        if(k.length>=4 && (t.indexOf(k)===0||k.indexOf(t)===0)) return g;
-      }
+    var i,j,g,k;
+    for(i=0;i<GROUPS.length;i++){ g=GROUPS[i];
+      for(j=0;j<g.keys.length;j++){ if(t===norm(g.keys[j])) return g; }
+    }
+    for(i=0;i<GROUPS.length;i++){ g=GROUPS[i];
+      for(j=0;j<g.keys.length;j++){ k=norm(g.keys[j]);
+        if(k.length>=4 && (t.indexOf(k)===0||k.indexOf(t)===0)) return g; }
     }
     return null;
   }
+
   function looseKey(s){
     var x=norm(s).replace(/\([^)]*\)/g,' ').replace(/[^\u0621-\u064Aa-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
     return x.split(' ').filter(Boolean).sort().join(' ');
