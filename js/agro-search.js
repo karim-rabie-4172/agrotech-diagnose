@@ -183,8 +183,10 @@
   function rows(term, limit){
     var t=norm(term), ts=squash(term), out=[], seen={};
     if(t.length<2) return out;
+    var vs=variants(term).map(function(v){ return {v:v, s:squash(v)} });
     (cache.rates||[]).forEach(function(r){
-      var s=scoreRow(r,t,ts);
+      var s=99;
+      vs.forEach(function(x){ var sc=scoreRow(r,x.v,x.s); if(sc<s) s=sc; });
       if(s<99){
         var k=r.trade+'|'+(r.rate&&r.rate.raw||'')+'|'+r.crop;
         if(!seen[k]){ seen[k]=1; out.push({s:s, r:r}); }
@@ -302,17 +304,21 @@
 
   function diseases(term, limit){
     if(!cache.ready) return [];
-    var t=norm(term), ts=squash(term);
+    var t=norm(term);
     if(t.length<2) return [];
-    var toks=t.split(/\s+/).map(stripAl).filter(function(w){return w.length>=2 && !NUT_STOP[w]});
-    var out=[];
+    var vs=variants(term), toks=t.split(/\s+/).map(stripAl).filter(function(w){return w.length>=2 && !NUT_STOP[w]});
+    var out=[], seen={};
     diseaseIndex().forEach(function(d){
       var name=norm(d.name), sn=squash(d.name), best=99;
-      if(name===t||sn===ts) best=0;
-      else if(name.indexOf(t)===0||sn.indexOf(ts)===0) best=1;
-      else if(name.indexOf(t)>-1||sn.indexOf(ts)>-1) best=2;
-      else if(toks.some(function(w){return name.indexOf(w)>-1})) best=3;
-      if(best<99) out.push({d:d,s:best});
+      vs.forEach(function(v){
+        var sv=squash(v), b=99;
+        if(name===v||sn===sv) b=0;
+        else if(name.indexOf(v)===0||sn.indexOf(sv)===0) b=1;
+        else if(name.indexOf(v)>-1||sn.indexOf(sv)>-1) b=2;
+        if(b<best) best=b;
+      });
+      if(best===99 && toks.some(function(w){return name.indexOf(w)>-1})) best=3;
+      if(best<99 && !seen[name]){ seen[name]=1; out.push({d:d,s:best}); }
     });
     out.sort(function(a,b){ return a.s-b.s || b.d.n-a.d.n });
     return out.slice(0, limit||6).map(function(x){ return x.d });
@@ -325,14 +331,16 @@
   function renderDiseases(list){
     if(!list||!list.length) return '';
     var html='<div class="prod-grid">';
-    list.filter(function(d){ return d.img && !isGenericPest(d.name); }).forEach(function(d){
+    list.filter(function(d){ return !isGenericPest(d.name); }).forEach(function(d){
       var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
       var trades=(d.trades||[]).slice(0,3).join('، ');
+      var acts=(d.actives||[]).slice(0,2).join('، ');
       html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'
         + img
         + '<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
         + '<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
         + (trades?'<div class="prod-nums"><span>'+esc(trades)+'</span></div>':'')
+        + (acts?'<div class="prod-active" style="color:#6b7a6b">'+esc(acts)+'</div>':'')
         + '<span class="prod-src">الأعراض والمبيدات ←</span>'
         + '</a>';
     });
@@ -500,6 +508,38 @@
         + '<span class="prod-src">'+esc(r.use||'')+'</span></a>';
     });
     return html+'</div>';
+  }
+
+
+  /* ---------- أسماء بديلة: عربي/إنجليزي/علمي ---------- */
+  var SYN=[
+    ['الذبابة البيضاء','ذبابة بيضاء','whitefly','white flies','bemisia','بيميسيا'],
+    ['التربس','تربس','thrips','thrip','thysanoptera'],
+    ['البق الدقيقي','بق دقيقي','mealybug','mealy bug','planococcus','pseudococcus'],
+    ['الحشرات القشرية','قشرية','الحشرة القشرية','scale','scales','coccoidea','soft scale'],
+    ['الاكاروس','اكاروس','العنكبوت الاحمر','عنكبوت احمر','mites','mite','tetranychus','spider mite'],
+    ['نيماتودا','نيماتود','nematode','nematodes','meloidogyne','root knot'],
+    ['دودة الحشد','الحشد','دودة الحشد الخريفية','fall armyworm','spodoptera'],
+    ['المن','من','aphid','aphids','aphidoidea'],
+    ['صانعة الانفاق','توتا','tuta','leafminer','tuta absoluta','توتا ابسليوتا','توتا أبسليوتا'],
+    ['الصدا','صدا','rust','puccinia'],
+    ['البياض الدقيقي','powdery mildew','erysiphe'],
+    ['البياض الزغبي','downy mildew','plasmopara'],
+    ['اللفحة','لفحة','blight','alternaria','phytophthora'],
+    ['الذبول','ذبول','wilt','fusarium'],
+    ['الحلزون','القواقع','قواقع','snail','snails'],
+    ['الفئران','فئران','rats','rodents']
+  ];
+  function variants(term){
+    var t=norm(term), out=[t];
+    if(t.length<2) return out;
+    SYN.forEach(function(g){
+      var hit=false, gs=[];
+      g.forEach(function(x){ var nx=norm(x); gs.push(nx);
+        if(nx===t || (t.length>=3 && nx.indexOf(t)>-1) || (nx.length>=3 && t.indexOf(nx)>-1)) hit=true; });
+      if(hit) gs.forEach(function(nx){ if(out.indexOf(nx)<0) out.push(nx) });
+    });
+    return out;
   }
 
   function matchName(name, t, ts){
