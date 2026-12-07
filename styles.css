@@ -536,3 +536,9 @@
 .audio-card{padding:16px 18px;border:1px solid #dfe8df;border-radius:14px;background:#fff}
 .audio-card h3{margin:0 0 6px;font-size:16px;color:#0b2e22}
 .audio-card audio{width:100%;margin-top:8px}
+
+/* ---------- growth / tools pages ---------- */
+.prod-grow .prod-src{color:var(--muted);font-size:11.5px;line-height:1.7}
+.tools .prod-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+#rate-results,#a-more{margin-top:4px}
+#a-more{margin-bottom:18px}

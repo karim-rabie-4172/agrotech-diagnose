@@ -135,11 +135,14 @@
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=3').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/disease-images.json?v=3').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=1').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=1').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
-      cache.ar=a[2]||{}; cache.nuts=a[3]||[]; cache.dimgs=a[4]||[]; cache.ready=true;
+      cache.ar=a[2]||{}; cache.nuts=a[3]||[]; cache.dimgs=a[4]||[];
+      cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[]; cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
           .concat((n.symptoms||[]).map(norm)).concat((n.crops||[]).map(norm));
@@ -446,5 +449,130 @@
     return {title:g.title, count:items.length, html:html};
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pdfHref:pdfHref, esc:esc };
+
+  /* ---------- منظمات النمو / التحجيم / التزهير (بيانات الشركات مع المصدر) ---------- */
+  var GROWTH_KW={
+    pgr:['منظمات النمو','منظم نمو','هرمونات النبات'],
+    sizing:['التحجيم','تكبير الثمار','تكبير الحجم','تقصير الساق','الرقاد'],
+    flowering:['التزهير','تحفيز التزهير','تثبيت العقد','عقد الثمار']
+  };
+  function gnorm(s){ return norm(s).replace(/\u064A/g,''); }
+  function growthHref(r){ return (r.page||'pgr.html')+(r.anchor?'#'+r.anchor:'') }
+  function growth(term, limit){
+    if(!cache.ready) return [];
+    var t=gnorm(term); if(t.length<2) return [];
+    var toks=t.split(' ').map(function(w){ return w.replace(/^ال/,'') }).filter(function(w){ return w.length>=2 });
+    var out=[];
+    (cache.growth||[]).forEach(function(sec){
+      var kw=(GROWTH_KW[sec.key]||[]).map(gnorm);
+      var secHit = kw.some(function(k){ return k===t || (t.length>=4 && k.indexOf(t)>-1) });
+      (sec.rows||[]).forEach(function(r){
+        var hay=gnorm([r.crop,r.active_ar,r.active_en,r.trade_name,r.use].join(' '));
+        if(secHit || (toks.length && toks.every(function(w){ return hay.indexOf(w)>-1 }))) out.push(r);
+      });
+    });
+    return out.slice(0, limit||18);
+  }
+  function renderGrowth(list){
+    if(!list||!list.length) return '';
+    var html='<div class="prod-grid">';
+    list.forEach(function(r){
+      html+='<a class="prod prod-grow" href="'+esc(growthHref(r))+'">'
+        + '<div class="prod-top"><b>'+esc(r.trade_name)+'</b><span class="prod-use">'+esc(r.crop)+'</span></div>'
+        + '<div class="prod-active">'+esc(r.active_ar)+(r.active_en?' — '+esc(r.active_en):'')+'</div>'
+        + '<div class="prod-nums"><span>'+esc(r.rate)+'</span>'+(r.rate_verified?'':'<span>غير متحققة</span>')+'</div>'
+        + '<span class="prod-src">'+esc(r.use||'')+'</span></a>';
+    });
+    return html+'</div>';
+  }
+
+  function matchName(name, t, ts){
+    var h=norm(name), hs=squash(name);
+    if(h===t||hs===ts) return 0;
+    if(h.indexOf(t)===0||(ts.length>1&&hs.indexOf(ts)===0)) return 1;
+    if(h.indexOf(t)>-1||(ts.length>1&&hs.indexOf(ts)>-1)) return 2;
+    return 99;
+  }
+
+  /* النتيجة الموحّدة: نفس المكوّنات ونفس الترتيب في الرئيسية والمكتبة ودليل المادة الفعالة */
+  function searchBlock(term, opts){
+    opts=opts||{};
+    var t=norm(term), ts=squash(term);
+    if(t.length<2) return {html:'', total:0};
+    var prods=rows(term,40), nut=nutrients(term,6), dis=diseases(term,6), grow=growth(term,30);
+    var grp=groupFor(term), gres=grp?groupCards(grp):null;
+    var html=(gres&&gres.html)?gres.html:'';
+    var total=(gres&&gres.count?gres.count:0)+prods.length+nut.length+dis.length+grow.length;
+    if(dis.length){
+      html+='<div class="rate-head"><h3>الأمراض والآفات</h3><span>'+dis.length+' نتيجة</span></div>'+renderDiseases(dis);
+    }
+    if(nut.length){
+      html+='<div class="rate-head"><h3>نقص العناصر</h3><span>'+nut.length+' نتيجة</span></div>'+renderNutrients(nut);
+    }
+    if(grow.length){
+      html+='<div class="rate-head"><h3>منظمات النمو والتحجيم والتزهير</h3><span>'+grow.length+' نتيجة</span></div>'+renderGrowth(grow);
+    }
+    if(opts.products!==false && prods.length){
+      html+='<div class="rate-head"><h3>الأسماء التجارية والمواد الفعالة</h3><span>'+prods.length+' نتيجة</span></div>'+renderRows(prods.slice(0,8));
+      if(prods.length>8) html+='<p class="h-more"><a href="actives.html?a='+encodeURIComponent(term)+'">شوف الـ'+prods.length+' نتيجة كلها في دليل المادة الفعالة</a></p>';
+    }
+    var crops=(cache.crops||[]).map(function(c){ return {c:c,s:matchName(c.name,t,ts)} })
+              .filter(function(x){ return x.s<99 }).sort(function(a,b){ return a.s-b.s }).map(function(x){ return x.c });
+    if(crops.length){
+      html+='<div class="h-group"><h4>محصول <span>'+crops.length+'</span></h4><div class="h-list">';
+      crops.slice(0,6).forEach(function(c){
+        html+='<a class="h-item" href="crop.html?c='+encodeURIComponent(c.key)+'"><b>'+esc(c.name)+'</b><span>دليل الزراعة والأمراض والمبيدات</span></a>';
+      });
+      html+='</div></div>';
+      total+=crops.length;
+    }
+    if(!dis.length){
+      var ph=(pestsList()||[]).map(function(p){ return {p:p,s:matchName(p.name,t,ts)} })
+             .filter(function(x){ return x.s<99 }).sort(function(a,b){ return a.s-b.s||b.p.n-a.p.n }).map(function(x){ return x.p });
+      if(ph.length){
+        html+='<div class="h-group"><h4>مرض أو آفة <span>'+ph.length+'</span></h4><div class="h-list">';
+        ph.slice(0,6).forEach(function(p){
+          html+='<a class="h-item" href="diseases.html?d='+encodeURIComponent(p.name)+'"><b>'+esc(p.name)+'</b><span>'+p.n+' اسم تجاري · صورة · المعدل وفترة الأمان</span></a>';
+        });
+        html+='</div></div>';
+        total+=ph.length;
+      }
+    }
+    return {html:html, total:total};
+  }
+
+  /* ربط أي خانة بحث بالنتيجة الموحّدة (تحديث فوري أثناء الكتابة) */
+  function bindSearch(o){
+    var q=o.input, st=o.status, res=o.results, cl=o.clear, box=o.box, timer=null;
+    if(!q) return null;
+    function show(){
+      var term=q.value.trim();
+      if(cl) cl.hidden=!term;
+      if(norm(term).length<2){
+        if(res) res.innerHTML=''; if(box) box.hidden=true;
+        if(st) st.textContent=o.hint||'اكتب حرفين على الأقل — عربي أو إنجليزي.';
+        if(o.onEmpty) o.onEmpty(term);
+        return;
+      }
+      if(!cache.ready){ if(st) st.textContent='بجهّز البيانات…'; return; }
+      var b=searchBlock(term,o.opts||{});
+      if(res) res.innerHTML=b.html;
+      if(box) box.hidden=!b.html;
+      if(st) st.textContent = b.total? (b.total+' نتيجة') : 'مفيش نتايج. جرّب اسم تاني.';
+      if(o.onResults) o.onResults(term,b);
+    }
+    function kick(){ clearTimeout(timer); timer=setTimeout(show,110); }
+    q.addEventListener('input',kick);
+    q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; show(); } });
+    if(cl) cl.addEventListener('click',function(){ q.value=''; show(); q.focus(); });
+    load().then(function(){
+      var pre=o.prefill;
+      if(pre===undefined) pre=new URLSearchParams(location.search).get(o.param||'');
+      if(pre) q.value=pre;
+      show();
+    }).catch(function(){ if(st) st.textContent='مش قادر أحمّل بيانات البحث. جرّب تحديث الصفحة.'; });
+    return {show:show};
+  }
+
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pdfHref:pdfHref, esc:esc, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
 })();
