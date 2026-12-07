@@ -14,6 +14,18 @@ def L(name):
     with open(os.path.join(ROOT,'data',name), encoding='utf-8') as f: return json.load(f)
 PAGES = json.load(open(os.path.join(ROOT,'_build','seo','pages.json'), encoding='utf-8'))
 CROPS = {c['key']: c for c in L('crops.json')}
+LIB = L('library.json')
+B26 = L('book2026.json').get('products', [])
+try:
+    INTROS = L('crop-intros.json')
+except Exception:
+    INTROS = {}
+
+def lib_rows(name):
+    return sum(1 for r in LIB if r.get('crop') == name)
+
+def book_rows(name):
+    return sum(1 for p in B26 for c in (p.get('crops') or []) if c.get('crop') == name)
 
 FILE_MAP = json.load(open(os.path.join(ROOT,'_build','seo','file-map.json'), encoding='utf-8'))
 
@@ -90,12 +102,13 @@ crop_done = []
 for p in [x for x in PAGES if x['type']=='crop']:
     key = p['crop_key']; c = CROPS.get(key, {})
     b = ['<section class="library-page"><div class="wrap">']
-    # ملاحظة: فقرة intro في crops.json بتعدّ المستحضرات بطريقة تانية (products.json + كتاب 2026 = 640 للطماطم)
-    # ووصف الصفحة من pages.csv بيعدّها من المكتبة (135) — الرقمين صح بتعريفين مختلفين، فبنستغنى عن intro
-    # لحد ما الأرقام تتوحّد (اتبلّغ لـ main).
-    intro = ''
+    intro = ((INTROS.get(key) or {}).get('intro') or '').strip()
     if intro:
-        b.append('<p style="font-size:15px;line-height:2;margin:0 0 10px">%s</p>' % esc(intro))
+        b.append('<p class="crop-intro" style="font-size:15px;line-height:2;margin:0 0 10px">%s</p>' % esc(intro))
+    nr, nb = lib_rows(p['crop']), book_rows(p['crop'])
+    b.append('<p class="crop-facts" style="font-size:13.5px;line-height:1.9;margin:0 0 4px;color:#0b2e22">'
+             '<b>%d مستحضر مسجّل</b> في المكتبة على المحصول.</p>' % nr)
+    b.append('<p class="crop-book" style="font-size:12.5px;color:#5b6b62;margin:0 0 12px">كتاب 2026: %d سطر على المحصول.</p>' % nb)
     b.append('<div class="crop-index">%s</div>' % ''.join(
         '<a href="%s">%s</a>' % (v(u), t) for t, u in [
             ('أمراض %s' % p['crop'], '#diseases'), ('برنامج الرش', BASE+'program.html'),
