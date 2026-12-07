@@ -916,3 +916,5 @@ footer{padding-bottom:70px}
 .lib-grid.one{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
 .group-head.on-dark h3{color:#f2ecdc}
 .group-head.on-dark .group-count{background:rgba(230,205,141,.16);color:#e6cd8d;border:1px solid rgba(230,205,141,.4)}
+
+.eq-line{display:block;direction:ltr;unicode-bidi:isolate;text-align:left;margin-top:2px;font-variant-numeric:tabular-nums}
