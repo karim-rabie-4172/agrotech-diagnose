@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=332">
+<link rel="stylesheet" href="styles.css?v=333">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 #pr-crops{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 6px}
@@ -45,15 +45,15 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=332">
+    <a class="brand" href="index.html?v=333">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=332"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=332">المعرض</a>
-      <a class="nav-cta" href="index.html?v=332#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=332">امتحن نفسك</a><a href="today.html?v=332">النهاردة</a><a href="rotation.html?v=332">الدورة الزراعية</a><a href="reports.html?v=332">البلاغات</a><a href="myfarm.html?v=332">مزرعتي</a><a href="weeds.html?v=332">الحشائش</a><a href="about.html?v=332">CV</a><a href="banned.html?v=332">الممنوعات</a><a href="audio.html?v=332">الصوتيات</a><a href="videos.html?v=332">الفيديوهات</a><a href="sources.html?v=332">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=333"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=333">المعرض</a>
+      <a class="nav-cta" href="index.html?v=333#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=333">امتحن نفسك</a><a href="today.html?v=333">النهاردة</a><a href="rotation.html?v=333">الدورة الزراعية</a><a href="reports.html?v=333">البلاغات</a><a href="myfarm.html?v=333">مزرعتي</a><a href="weeds.html?v=333">الحشائش</a><a href="about.html?v=333">CV</a><a href="banned.html?v=333">الممنوعات</a><a href="audio.html?v=333">الصوتيات</a><a href="videos.html?v=333">الفيديوهات</a><a href="sources.html?v=333">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -72,17 +72,17 @@
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   var QS=[
-    ['ينفع أرش امتى؟ إيه أحسن وقت في اليوم؟','أحسن وقت للرش بدري الصبح أو قبل المغرب، والرياح أقل من 10 كم/س والجو مش حر قوي. الصفحة كلها شروط:<br><a href="when.html?v=332">إمتى ترش؟</a>'],
-    ['إزاي أعرف المرض اللي في المحصول؟','افتح مكتبة الأمراض واختار المحصول، وشوف الصور والأعراض. لو مش متأكد:<br><a href="diseases-index.html?v=332">مكتبة الأمراض</a> · <a href="camera.html?v=332">صوّر وابعت</a>'],
-    ['فترة الأمان كام يوم للمبيد اللي برشه؟','اختار المحصول والمستحضر وتاريخ الرشة في العدّاد، وهيحسبلك أقرب ميعاد حصاد آمن:<br><a href="phi.html?v=332">عدّاد فترة الأمان</a>'],
-    ['الجرعة كام لكل فدان؟','الجرعة بتتكتب على العبوة وبتختلف بالمحصول والآفة. المعدلات من الكتاب:<br><a href="book2026.html?v=332">الكتاب</a> · <a href="actives.html?v=332">المواد الفعالة</a>'],
-    ['ينفع أخلط مبيدين مع بعض في نفس التانك؟','متخلطش غير اللي متأكد منه. حاسبة الخلط بتقولك من قاعدة بيانات أجرو تيك:<br><a href="mix.html?v=332">حاسبة الخلط</a>'],
-    ['إزاي أتأكد إن المبيد مسجل ومش ممنوع؟','شوف قايمة المبيدات الممنوعة والمبيدات المسجلة:<br><a href="banned.html?v=332">الممنوعة</a> · <a href="products.html?v=332">المبيدات</a>'],
-    ['إزاي أقاوم الحشائش في المحصول؟','صفحة الحشائش فيها الأنواع ومبيداتها لكل محصول:<br><a href="weeds.html?v=332">الحشائش</a>'],
-    ['أعمل إيه لو النبتة اتأثرت بالرش؟','وقف الرش فورًا، واغسل الأوراق بميه لو لسه مبلولة، وسجّل الرشة في سجل المزرعة عشان تعرف إيه اللي حصل:<br><a href="farm.html?v=332">سجل المزرعة</a>'],
-    ['الموقع بيشتغل من غير إنترنت؟','أيوه، نزّل التطبيق مرة واحدة وبيشتغل بعدها أوفلاين:<br><a href="index.html?v=332#pwa-open">نزّل التطبيق</a>'],
+    ['ينفع أرش امتى؟ إيه أحسن وقت في اليوم؟','أحسن وقت للرش بدري الصبح أو قبل المغرب، والرياح أقل من 10 كم/س والجو مش حر قوي. الصفحة كلها شروط:<br><a href="when.html?v=333">إمتى ترش؟</a>'],
+    ['إزاي أعرف المرض اللي في المحصول؟','افتح مكتبة الأمراض واختار المحصول، وشوف الصور والأعراض. لو مش متأكد:<br><a href="diseases-index.html?v=333">مكتبة الأمراض</a> · <a href="camera.html?v=333">صوّر وابعت</a>'],
+    ['فترة الأمان كام يوم للمبيد اللي برشه؟','اختار المحصول والمستحضر وتاريخ الرشة في العدّاد، وهيحسبلك أقرب ميعاد حصاد آمن:<br><a href="phi.html?v=333">عدّاد فترة الأمان</a>'],
+    ['الجرعة كام لكل فدان؟','الجرعة بتتكتب على العبوة وبتختلف بالمحصول والآفة. المعدلات من الكتاب:<br><a href="book2026.html?v=333">الكتاب</a> · <a href="actives.html?v=333">المواد الفعالة</a>'],
+    ['ينفع أخلط مبيدين مع بعض في نفس التانك؟','متخلطش غير اللي متأكد منه. حاسبة الخلط بتقولك من قاعدة بيانات أجرو تيك:<br><a href="mix.html?v=333">حاسبة الخلط</a>'],
+    ['إزاي أتأكد إن المبيد مسجل ومش ممنوع؟','شوف قايمة المبيدات الممنوعة والمبيدات المسجلة:<br><a href="banned.html?v=333">الممنوعة</a> · <a href="products.html?v=333">المبيدات</a>'],
+    ['إزاي أقاوم الحشائش في المحصول؟','صفحة الحشائش فيها الأنواع ومبيداتها لكل محصول:<br><a href="weeds.html?v=333">الحشائش</a>'],
+    ['أعمل إيه لو النبتة اتأثرت بالرش؟','وقف الرش فورًا، واغسل الأوراق بميه لو لسه مبلولة، وسجّل الرشة في سجل المزرعة عشان تعرف إيه اللي حصل:<br><a href="farm.html?v=333">سجل المزرعة</a>'],
+    ['الموقع بيشتغل من غير إنترنت؟','أيوه، نزّل التطبيق مرة واحدة وبيشتغل بعدها أوفلاين:<br><a href="index.html?v=333#pwa-open">نزّل التطبيق</a>'],
     ['بكم المستحضر ده ومنين أجيبه؟','الموقع مش بيبيع ومش بيقول أسعار. بيع وتوزيع المستحضرات من الشركات والصيدليات الزراعية، والأسعار بتتغير.'],
-    ['إزاي أتواصل معاكم؟','واتساب: <a href="https://wa.me/201101871185" target="_blank" rel="noopener">من هنا</a> · تليجرام: <a href="https://t.me/AgroTech_Help_bot" target="_blank" rel="noopener">بوت أجرو تيك</a> · <a href="about.html?v=332">عن الموقع</a>']
+    ['إزاي أتواصل معاكم؟','واتساب: <a href="https://wa.me/201101871185" target="_blank" rel="noopener">من هنا</a> · تليجرام: <a href="https://t.me/AgroTech_Help_bot" target="_blank" rel="noopener">بوت أجرو تيك</a> · <a href="about.html?v=333">عن الموقع</a>']
   ];
   document.addEventListener('DOMContentLoaded',function(){
     document.getElementById('q-list').innerHTML=QS.map(function(q,i){
@@ -120,17 +120,17 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=332">فهرس المحاصيل</a> · <a href="diseases-index.html?v=332">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=333">فهرس المحاصيل</a> · <a href="diseases-index.html?v=333">فهرس الأمراض</a></span>
   </div>
-  <span class="site-ver" id="site-ver">v=332</span>
+  <span class="site-ver" id="site-ver">v=333</span>
 </footer>
-<script src="js/agro-search.js?v=332"></script>
-<script src="js/defs.js?v=332"></script>
-<script src="js/site-widgets.js?v=332" defer></script>
-<script src="js/pwa-install.js?v=332" defer></script>
-<script src="js/agro-chat.js?v=332" defer></script>
-<script src="js/share.js?v=332" defer></script>
-<script src="js/splash.js?v=332" defer></script>
-<script src="js/visits.js?v=332" defer></script>
+<script src="js/agro-search.js?v=333"></script>
+<script src="js/defs.js?v=333"></script>
+<script src="js/site-widgets.js?v=333" defer></script>
+<script src="js/pwa-install.js?v=333" defer></script>
+<script src="js/agro-chat.js?v=333" defer></script>
+<script src="js/share.js?v=333" defer></script>
+<script src="js/splash.js?v=333" defer></script>
+<script src="js/visits.js?v=333" defer></script>
 </body>
 </html>
