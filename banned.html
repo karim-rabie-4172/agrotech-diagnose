@@ -23,21 +23,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=131">
+<link rel="stylesheet" href="styles.css?v=132">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=131">
+    <a class="brand" href="index.html?v=132">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=131"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=131">المعرض</a>
-      <a class="nav-cta" href="index.html?v=131#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=132"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=132">المعرض</a>
+      <a class="nav-cta" href="index.html?v=132#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -49,9 +49,9 @@
     <h1>المبيدات الممنوعة والمقيّدة</h1>
     <p>المواد الفعالة اللي اتلغى تسجيلها أو اتوقف استيرادها أو اتحظر تداولها في مصر — كل صف بقراره وتاريخه ومصدره الرسمي.</p>
     <div class="crop-index">
-      <a href="program.html?v=131">برنامج الرش</a>
-      <a href="fert.html?v=131">التسميد</a>
-      <a href="spray.html?v=131">حاسبة الرش</a>
+      <a href="program.html?v=132">برنامج الرش</a>
+      <a href="fert.html?v=132">التسميد</a>
+      <a href="spray.html?v=132">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -59,7 +59,7 @@
 <section class="library-page">
   <div class="wrap">
     <div style="border:1px solid #e0b84c;background:#fff8e6;color:#7a5a00;border-radius:14px;padding:12px 14px;margin-bottom:16px;font-size:13.5px;line-height:1.8">
-      <b>تجميع لقرارات لجنة المبيدات المنشورة — مش قائمة رسمية واحدة مجمّعة، والقائمة الكاملة تصدر بقرار اللجنة.</b>
+      <b>تجميع لقرارات منشورة — مش قائمة رسمية واحدة. قرار 2076/2022 الكامل (501 مادة) مش منشور علنًا؛ المتاح منه 100 مادة بس.</b>
       <span id="b-note"></span>
       <div id="b-meta" style="margin-top:6px;font-size:12.5px"></div>
     </div>
@@ -69,7 +69,11 @@
         <input id="b-q" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="اسم المادة الفعالة — عربي أو إنجليزي" aria-label="بحث بالمادة الفعالة">
       </div>
       <p class="lib-search-status" id="b-status">اكتب حرفين على الأقل، أو اتفرج على القرارات تحت.</p>
+      <label style="display:block;margin-top:10px">القرار
+        <select id="b-group" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px"></select>
+      </label>
     </div>
+    <p style="font-size:12.5px;color:#8a978c;line-height:1.8">القرارات بتحظر المادة الفعالة نفسها، فمفيش أسماء تجارية جواها. والاسم العربي بيتعرض بس لو موجود في المصدر — اللي جنبه «—» معناه إن المصدر ذكر المادة بالإنجليزي بس.</p>
     <div id="b-out"></div>
   </div>
 </section>
@@ -78,7 +82,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v=131</span>
+  <span class="site-ver" id="site-ver">v=132</span>
 </footer>
 
 <script>
@@ -287,23 +291,26 @@
 (function(){
   var esc=window.__esc, q=document.getElementById('b-q'), out=document.getElementById('b-out'), st=document.getElementById('b-status');
   function norm(s){return String(s||'').toLowerCase().replace(/[\u064B-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').trim();}
-  fetch('data/banned-pesticides.json?v=131').then(function(r){return r.json()}).then(function(d){
+  fetch('data/banned-pesticides.json?v=132').then(function(r){return r.json()}).then(function(d){
     var meta=d.meta||{}, groups=d.groups||[];
     document.getElementById('b-note').textContent=' '+ (meta.is_there_one_official_full_list||'');
     document.getElementById('b-meta').innerHTML='الجهة: '+esc(meta.official_body||'')+' · تجميع بتاريخ '+esc(meta.compiled_at||'')+' · <a href="'+esc(meta.official_site||'')+'" target="_blank" rel="noopener">موقع لجنة المبيدات</a>';
     function row(it){
       return '<div class="act-row" style="flex-wrap:wrap">'
-        +'<div class="act-main"><b>'+esc(it.name_ar||it.active_ingredient)+'</b>'
-        +'<span class="act-meta" style="direction:ltr;text-align:right">'+esc(it.active_ingredient||'')+(it.trade_name?' · '+esc(it.trade_name):'')+'</span></div>'
+        +'<div class="act-main"><b style="direction:ltr;text-align:right;display:block">'+esc(it.active_ingredient||'')+'</b>'
+        +'<span class="act-meta">'+(it.name_ar?esc(it.name_ar):'—')+(it.trade_name?' · '+esc(it.trade_name):'')+'</span></div>'
         +'<div class="act-nums"><span>'+esc(it.decision||'')+(it.decision_date?' — '+esc(it.decision_date):'')+'</span></div>'
         +'<div style="flex-basis:100%;font-size:12.5px;color:#8a5a00;margin-top:4px">'+esc(it.effective||'')+'</div>'
         +'<div style="flex-basis:100%;font-size:12.5px;color:#5d7a5d">'+esc(it.reason_ar||'')+'</div>'
         +(it.source_url?'<div style="flex-basis:100%;font-size:12px"><a href="'+esc(it.source_url)+'" target="_blank" rel="noopener">المصدر الرسمي</a></div>':'')
         +'</div>';
     }
+    var gsel=document.getElementById('b-group');
+    gsel.innerHTML='<option value="">كل القرارات ('+groups.length+')</option>'+groups.map(function(g,i){return '<option value="'+i+'">'+esc(g.title_ar.slice(0,70))+'</option>'}).join('');
     function render(filter){
-      var f=norm(filter), html='', total=0;
-      groups.forEach(function(g){
+      var f=norm(filter), html='', total=0, only=gsel.value;
+      groups.forEach(function(g,gi){
+        if(only!=='' && +only!==gi) return;
         var items=(g.items||[]).filter(function(it){
           if(!f) return true;
           return norm(it.active_ingredient+' '+it.name_ar+' '+(it.trade_name||'')).indexOf(f)>-1;
@@ -319,10 +326,11 @@
           +'</div><div class="act-list">'+items.map(row).join('')+'</div>';
       });
       out.innerHTML=html||'<p class="calc-out">مفيش مادة بالاسم ده في القرارات المجمّعة.</p>';
-      st.textContent=total+' مادة في '+groups.length+' قرار.';
+      st.textContent=total+' مادة'+(only!==''?' في القرار المختار':' في '+groups.length+' قرار')+'.';
     }
     render('');
     q.addEventListener('input',function(){ render(q.value); });
+    gsel.addEventListener('change',function(){ render(q.value); });
   }).catch(function(){ st.textContent='مش قادر أحمّل البيانات.'; });
 })();
 </script>
