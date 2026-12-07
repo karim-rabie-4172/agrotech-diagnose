@@ -542,9 +542,18 @@
   }
 
   /* ربط أي خانة بحث بالنتيجة الموحّدة (تحديث فوري أثناء الكتابة) */
+  function syncHeaderOffset(){
+    var h=document.querySelector('header');
+    if(!h) return;
+    var px=Math.round(h.getBoundingClientRect().height);
+    if(px>0) document.documentElement.style.setProperty('--hdr-h', px+'px');
+  }
   function bindSearch(o){
     var q=o.input, st=o.status, res=o.results, cl=o.clear, box=o.box, timer=null;
     if(!q) return null;
+    syncHeaderOffset();
+    window.addEventListener('resize',syncHeaderOffset);
+    window.addEventListener('load',syncHeaderOffset);
     function show(){
       var term=q.value.trim();
       if(cl) cl.hidden=!term;
@@ -574,5 +583,5 @@
     return {show:show};
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pdfHref:pdfHref, esc:esc, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
 })();

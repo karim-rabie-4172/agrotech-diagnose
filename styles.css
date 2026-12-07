@@ -402,7 +402,7 @@
   @media (max-width:360px){ .brand-text span{display:none} }
 
   /* ---------- library search ---------- */
-  .lib-search{position:sticky;top:64px;z-index:30;background:var(--cream);padding:14px 0 10px;margin:-14px 0 4px;border-bottom:1px solid rgba(11,46,34,.08)}
+  .lib-search{position:sticky;top:var(--hdr-h,64px);z-index:30;background:var(--cream);padding:14px 0 10px;margin:-14px 0 4px;border-bottom:1px solid rgba(11,46,34,.08)}
   .lib-search-inner{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid rgba(18,80,58,.22);border-radius:999px;padding:10px 16px;box-shadow:0 10px 26px -24px rgba(11,46,34,.8)}
   .lib-search-inner:focus-within{border-color:var(--green-500);box-shadow:0 0 0 4px rgba(47,143,99,.12)}
   .lib-search-ico{width:19px;height:19px;flex:0 0 auto;stroke:var(--green-700);fill:none;stroke-width:1.9;stroke-linecap:round}
@@ -416,7 +416,7 @@
   .card-actions .wa{display:inline-flex;align-items:center;gap:7px;padding:9px 14px;border-radius:999px;font-size:13px;font-weight:700;color:#1b7a4b;background:#eaf7ef;border:1.5px solid rgba(37,211,102,.5);transition:transform .2s,box-shadow .2s}
   .card-actions .wa svg{width:15px;height:15px;fill:currentColor;stroke:none}
   .card-actions .wa:hover{transform:translateY(-2px);box-shadow:0 12px 24px -16px rgba(11,46,34,.6)}
-  @media (max-width:620px){ .lib-search{top:58px} .card-actions{gap:8px} }
+  @media (max-width:620px){ .card-actions{gap:8px} }
 
   /* ---------- calculators ---------- */
   .calc-card{background:#fff;border:1px solid rgba(11,46,34,.07);border-radius:20px;padding:22px;box-shadow:0 14px 34px -32px rgba(11,46,34,.8)}
@@ -544,10 +544,9 @@
 #a-more{margin-bottom:18px}
 
 /* ---------- search-first: bar stays on top, results right under it ---------- */
-.search-sticky{position:sticky;top:64px;z-index:40;background:var(--cream)}
-.search-live{margin:2px 0 18px}
+.search-sticky{position:sticky;top:var(--hdr-h,64px);z-index:40;background:var(--cream)}
+.search-live{margin:2px 0 10px;max-height:60vh;overflow:auto;overscroll-behavior:contain}
 .home-search-section{padding-bottom:4px}
 @media (max-width:620px){ .search-sticky{top:58px} }
 
 .home-search-section.search-sticky{padding:14px 0 8px;border-bottom:1px solid rgba(11,46,34,.08)}
-.home-results{padding:0 0 6px;background:var(--cream)}
