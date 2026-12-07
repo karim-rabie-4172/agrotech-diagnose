@@ -27,6 +27,10 @@
 
   /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
   var FILE_MAP={
+    'pest-peach-final.pdf':'pest-peach-8.pdf',
+    'pest-apricot-final.pdf':'pest-apricot-1.pdf',
+    'pest-banana-final.pdf':'pest-banana-2.pdf',
+    'pest-pear-final.pdf':'pest-pear-3.pdf',
     'pest-apple-final.pdf':'pest-apple-11.pdf',
     'pest-cycadpalm-final.pdf':'pest-cycadpalm-1.pdf',
     'pest-datepalm-final.pdf':'pest-datepalm-2.pdf',
@@ -92,7 +96,7 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=11').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=12').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=1').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
