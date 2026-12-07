@@ -23,8 +23,8 @@
       audio.addEventListener('canplaythrough',showButton);
       audio.addEventListener('loadedmetadata',showButton);
       var p=audio.play();
-      if(p&&p.then){ p.then(function(){ setTimeout(hide,1500); }).catch(function(){ showButton(); }); }
-      else { setTimeout(hide,1500); }
+      if(p&&p.then){ p.then(function(){ setTimeout(hide,1600); }).catch(function(){ showButton(); }); }
+      else { setTimeout(hide,1600); }
     }catch(e){ hide(); }
   }
   function showButton(){
