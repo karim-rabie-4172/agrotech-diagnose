@@ -97,7 +97,8 @@
   var KEY='agrotech-last-sync';
   function fmt(ts){
     try{
-      var d=new Date(ts);
+      var d=new Date(Number(ts));
+      if(isNaN(d.getTime())) return '';
       var p=function(n){return (n<10?'0':'')+n};
       return p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()+' — '+p(d.getHours())+':'+p(d.getMinutes());
     }catch(e){ return ''; }
@@ -115,8 +116,9 @@
     bar.style.cssText='position:fixed;top:0;right:0;left:0;z-index:99999;background:#7a2e12;color:#fff;font-family:inherit;font-size:12.5px;line-height:1.5;padding:7px 12px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.2)';
     bar.textContent='أوفلاين — بتشتغل من نسخة محفوظة على الجهاز'+(ts?(' · آخر تحديث: '+fmt(ts)):' · مفيش تحديث مسجّل');
     document.body.appendChild(bar);
+    document.body.style.paddingTop=bar.offsetHeight+'px';
   }
-  function hide(){ if(bar){ bar.parentNode.removeChild(bar); bar=null; } }
+  function hide(){ if(bar){ bar.parentNode.removeChild(bar); bar=null; document.body.style.paddingTop=''; } }
   function sync(){ if(navigator.onLine){ markSync(); hide(); } else { show(); } }
   window.addEventListener('online',sync);
   window.addEventListener('offline',sync);
