@@ -137,12 +137,15 @@
       fetch('data/nutrients.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/disease-images.json?v=3').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/growth.json?v=1').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=1').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/crops.json?v=1').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=1').then(function(r){return r.json()}).catch(function(){return {items:[]}})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
       cache.ar=a[2]||{}; cache.nuts=a[3]||[]; cache.dimgs=a[4]||[];
-      cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[]; cache.ready=true;
+      cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[];
+      cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x.img; });
+      cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
           .concat((n.symptoms||[]).map(norm)).concat((n.crops||[]).map(norm));
@@ -421,7 +424,7 @@
   function nutrItems(g){
     return (cache.nuts||[]).map(function(n){
       var rs=(cache.rates||[]).filter(function(r){ return norm(r.pest).indexOf(norm(n.name))>-1; });
-      return {name:n.name, n:rs.length, trades:[], crops:(n.crops||[]).slice(0,3), img:'', kind:'nutrient', key:n.key};
+      return {name:n.name, n:rs.length, trades:[], crops:(n.crops||[]).slice(0,3), img:(cache.nimgs||{})[norm(n.name)]||'', kind:'nutrient', key:n.key};
     });
   }
   function cardHtml(it){
@@ -429,7 +432,7 @@
     var img = it.img
       ? '<img src="'+esc(it.img)+'" alt="'+esc(it.name)+'" loading="lazy" style="width:100%;height:110px;object-fit:cover;border-radius:10px;display:block">'
       : '';
-    var trades = it.trades.length ? it.trades.join(' · ') : '—';
+    var trades = it.trades.length ? it.trades.join(' · ') : '';
     return '<a class="grp-card" href="'+href+'" style="display:block;text-decoration:none;color:inherit;border:1px solid #e2e8e2;border-radius:14px;padding:8px;background:#fff">'
       + img
       + '<b style="display:block;margin:8px 0 4px;font-size:14px">'+esc(it.name)+'</b>'
