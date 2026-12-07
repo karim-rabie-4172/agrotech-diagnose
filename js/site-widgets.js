@@ -124,3 +124,47 @@
   window.addEventListener('offline',sync);
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',sync); else sync();
 })();
+
+/* عرض المعدلات: عزل اتجاهي + أرقام عربي-هندي عشان المعدل يتقرا صح على الموبايل */
+(function(){
+  if(window.__rateLtr) return; window.__rateLtr=1;
+  var RE=/\d+(?:[.,]\d+)?\s*(?:سم3|سم|جم|جرام|كجم|مل|لتر|فدان|طن|جورة)(?:\s*\/\s*[\d.,]+\s*(?:لتر\s*ماء|فدان|كجم\s*تقاوي|كجم\s*درنات|تقاوي|جورة))?/g;
+  var SKIP={SCRIPT:1,STYLE:1,TEXTAREA:1,INPUT:1,OPTION:1,BDI:1};
+  function ar(s){ return s.replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+  function fixNode(node){
+    var t=node.nodeValue;
+    if(!t || t.length>600 || !/\d/.test(t)) return;
+    RE.lastIndex=0;
+    if(!RE.test(t)) return;
+    var p=node.parentNode;
+    if(!p || SKIP[p.nodeName] || (p.closest && p.closest('bdi.rate-ltr,script,style'))) return;
+    RE.lastIndex=0;
+    var frag=document.createDocumentFragment(), last=0, m;
+    while((m=RE.exec(t))){
+      if(m.index>last) frag.appendChild(document.createTextNode(t.slice(last,m.index)));
+      var b=document.createElement('bdi');
+      b.className='rate-ltr'; b.setAttribute('dir','ltr');
+      b.style.unicodeBidi='isolate';
+      b.textContent=ar(m[0]);
+      frag.appendChild(b);
+      last=m.index+m[0].length;
+    }
+    if(!frag.childNodes.length) return;
+    if(last<t.length) frag.appendChild(document.createTextNode(t.slice(last)));
+    p.replaceChild(frag,node);
+  }
+  function run(root){
+    try{
+      var w=document.createTreeWalker(root||document.body,NodeFilter.SHOW_TEXT,null,false);
+      var batch=[],n;
+      while((n=w.nextNode())) batch.push(n);
+      for(var i=0;i<batch.length;i++) fixNode(batch[i]);
+    }catch(e){}
+  }
+  function boot(){ run(document.body); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
+  var t=null;
+  try{
+    new MutationObserver(function(){ clearTimeout(t); t=setTimeout(boot,400); }).observe(document.documentElement,{childList:true,subtree:true});
+  }catch(e){}
+})();
