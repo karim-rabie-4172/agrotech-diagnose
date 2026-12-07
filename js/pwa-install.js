@@ -19,7 +19,17 @@
     +'#pwa-card button{font-family:inherit;font-weight:800;font-size:14px;border-radius:999px;padding:9px 18px;border:0;cursor:pointer}'
     +'#pwa-card .pwa-go{background:#e6cd8d;color:#0b2e22}'
     +'#pwa-card .pwa-no{background:transparent;color:#cfe0d6;border:1px solid rgba(230,205,141,.35)}'
-    +'#pwa-card .pwa-x{position:absolute;inset-inline-end:10px;top:8px;background:transparent;color:#9fb3a7;font-size:20px;padding:4px 8px;line-height:1}';
+    +'#pwa-card p.pwa-ios{margin:0 0 10px}'
++'#pwa-card .pwa-lead{display:block;font-size:13px;color:#cfe0d6;margin-bottom:8px}'
++'#pwa-card .pwa-steps{display:flex;align-items:stretch;gap:6px}'
++'#pwa-card .pwa-step{flex:1;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid rgba(230,205,141,.22);border-radius:12px;padding:8px}'
++'#pwa-card .pwa-ico{width:34px;height:34px;flex:0 0 auto;border-radius:9px;background:#e6cd8d;display:grid;place-items:center}'
++'#pwa-card .pwa-ico svg{width:20px;height:20px}'
++'#pwa-card .pwa-n{color:#e6cd8d;font-size:13px;font-weight:900;flex:0 0 auto}'
++'#pwa-card .pwa-t{font-size:11.5px;line-height:1.6;color:#f2ecdc;font-weight:700}'
++'#pwa-card .pwa-t em{font-style:normal;font-weight:600;color:#b9cbbf;font-size:10.5px}'
++'#pwa-card .pwa-arrow{color:#e6cd8d;font-size:15px;align-self:center;flex:0 0 auto}'
++'#pwa-card .pwa-x{position:absolute;inset-inline-end:10px;top:8px;background:transparent;color:#9fb3a7;font-size:20px;padding:4px 8px;line-height:1}';
     document.head.appendChild(st);
   }
   function build(mode){
@@ -32,9 +42,19 @@
     var b=document.createElement('b'); b.textContent='ثبّت التطبيق';
     h.appendChild(img); h.appendChild(b);
     var p=document.createElement('p');
-    p.innerHTML = mode==='ios'
-      ? 'في سفاري: دوس زر المشاركة <b style="color:#e6cd8d">↥</b> اللي تحت، وبعدين اختار «إضافة إلى الشاشة الرئيسية».'
-      : 'خلي أجرو تيك على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
+    if(mode==='ios'){
+      p.className='pwa-ios';
+      p.innerHTML='<span class="pwa-lead">من سفاري على الآيفون، خطوتين وبس:</span>'
+      +'<span class="pwa-steps">'
+      +'<span class="pwa-step"><span class="pwa-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b2e22" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3"/><path d="M8 7l4-4 4 4"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></span>'
+      +'<b class="pwa-n">١</b><span class="pwa-t">دوس زر المشاركة<br><em>في شريط سفاري اللي تحت</em></span></span>'
+      +'<span class="pwa-arrow">&#8592;</span>'
+      +'<span class="pwa-step"><span class="pwa-ico"><svg viewBox="0 0 24 24" fill="none" stroke="#0b2e22" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg></span>'
+      +'<b class="pwa-n">٢</b><span class="pwa-t">اختار<br><em>«إضافة إلى الشاشة الرئيسية»</em></span></span>'
+      +'</span>';
+    } else {
+      p.innerHTML='خلي أجرو تيك على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
+    }
     var row=document.createElement('div'); row.className='pwa-row';
     btn=document.createElement('button'); btn.className='pwa-go'; btn.type='button';
     btn.textContent = mode==='ios' ? 'تمام' : 'ثبّت';
