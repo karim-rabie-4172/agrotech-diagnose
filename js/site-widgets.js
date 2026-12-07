@@ -59,7 +59,7 @@
       if(!f || f.indexOf('agrotech-diagnose')>-1) f='index';
       if(f==='' ) f='index';
       var u='https://abacus.jasoncameron.dev/hit/agrotech-karim-4172/'+encodeURIComponent(f);
-      if(navigator.sendBeacon){ navigator.sendBeacon(u); } else { fetch(u).catch(function(){}); }
+      fetch(u,{mode:'cors',cache:'no-store'}).catch(function(){});
     }catch(e){}
   }
   function boot(){ build(); shareBlock(); countHit(); }
