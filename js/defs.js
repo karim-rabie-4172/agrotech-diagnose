@@ -1,6 +1,6 @@
 /* أجرو تيك — طبقة التعريفات: قاموس المصطلحات + شيت الكروت */
 (function(){
-  var V='164';
+  var V='165';
   var S={terms:[],byId:{},cards:{},used:{},loaded:false};
   var popEl=null,curAnchor=null;
 
@@ -138,4 +138,25 @@
     });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
+})();
+
+/* ---- كروت سكشن قابلة للفتح والقفل (accordion) ---- */
+(function(){
+  if(window.__agroAcc) return; window.__agroAcc=1;
+  function close(c){ c.classList.remove('open'); c.setAttribute('aria-expanded','false'); var p=c.querySelector('.acc-panel'); if(p) p.hidden=true; var k=c.querySelector('.acc-caret'); if(k) k.textContent='+'; }
+  function open(c){ c.classList.add('open'); c.setAttribute('aria-expanded','true'); var p=c.querySelector('.acc-panel'); if(p) p.hidden=false; var k=c.querySelector('.acc-caret'); if(k) k.textContent='−'; }
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.acc-open')||e.target.closest('.prod-def')) return;
+    var card=e.target.closest('.acc'); if(!card) return;
+    e.preventDefault();
+    var was=card.classList.contains('open');
+    var grid=card.parentNode;
+    if(grid) [].forEach.call(grid.children,function(c){ if(c.classList&&c.classList.contains('acc')) close(c) });
+    if(!was) open(card);
+  },true);
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'&&e.key!==' ') return;
+    var card=e.target.closest&&e.target.closest('.acc'); if(!card) return;
+    e.preventDefault(); card.click();
+  });
 })();

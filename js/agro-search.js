@@ -131,15 +131,15 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=164').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=165').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=164').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=164').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=164').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=164').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=164').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=164').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=164').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/actives-ar.json?v=165').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=165').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=165').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=165').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=165').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=165').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=165').then(function(r){return r.json()}).catch(function(){return []})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
@@ -631,11 +631,17 @@
     if(!list||!list.length) return '';
     var html='<div class="prod-grid">';
     list.forEach(function(r){
-      html+='<a class="prod prod-grow" href="'+esc(growthHref(r))+'">'
-        + '<div class="prod-top"><b>'+esc(r.trade_name)+'</b><span class="prod-use">'+esc(r.crop)+'</span></div>'
+      var href=esc(growthHref(r));
+      html+='<div class="prod acc" role="button" tabindex="0" aria-expanded="false">'
+        + '<div class="acc-head"><div class="prod-top"><b>'+esc(r.trade_name)+'</b><span class="prod-use">'+esc(r.crop)+'</span></div>'
+        + '<span class="acc-caret" aria-hidden="true">+</span></div>'
+        + '<div class="acc-brief">'+esc(r.active_ar)+'</div>'
+        + '<div class="acc-panel" hidden>'
         + '<div class="prod-active">'+esc(r.active_ar)+(r.active_en?' — '+esc(r.active_en):'')+'</div>'
         + '<div class="prod-nums"><span>'+esc(r.rate)+'</span>'+(r.rate_verified?'':'<span>غير متحققة</span>')+'</div>'
-        + '<span class="prod-src">'+esc(r.use||'')+'</span></a>';
+        + (r.use?'<div class="acc-use">'+esc(r.use)+'</div>':'')
+        + '<a class="acc-open" href="'+href+'">افتح الصفحة ←</a>'
+        + '</div></div>';
     });
     return html+'</div>';
   }

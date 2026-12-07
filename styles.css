@@ -708,3 +708,14 @@ section[id]{scroll-margin-top:118px}
   .library-page{padding-top:26px}
   .lib-search{padding:10px 0 8px}
 }
+
+/* ---- accordion cards (tools + search results) ---- */
+.prod.acc{cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.prod.acc .acc-head{display:flex;align-items:flex-start;gap:8px}
+.prod.acc .acc-head .prod-top{flex:1 1 auto;margin:0}
+.prod.acc .acc-caret{flex:0 0 auto;width:26px;height:26px;border-radius:8px;background:#f3f8f2;color:#0f5132;font-weight:900;display:flex;align-items:center;justify-content:center;font-size:15px}
+.prod.acc .acc-brief{font-size:12.5px;color:#5c6f63;line-height:1.7}
+.prod.acc .acc-panel{margin-top:8px;padding-top:8px;border-top:1px solid #eef4ef;display:flex;flex-direction:column;gap:6px}
+.prod.acc.open{box-shadow:0 8px 22px rgba(15,81,50,.12)}
+.prod.acc .acc-open{align-self:flex-start;margin-top:2px;font-size:12.5px;font-weight:700;color:#0f5132;text-decoration:none}
+.prod.acc .acc-use{font-size:12px;color:#3d5045;line-height:1.7}
