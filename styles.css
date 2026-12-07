@@ -599,6 +599,7 @@
 .audio-sec .group-count{font-size:12px;color:#8a978c}
 
 /* مسافة تحت الهيدر اللاصق لكل عنوان/قسم عشان مايتقطعش */
-section[id],div[id].sec-head,h2[id],h3[id],.group-head,.rate-head,.gl-letter{scroll-margin-top:96px}
+[id]{scroll-margin-top:96px}
+.group-head,.rate-head,.gl-letter{scroll-margin-top:96px}
 .lib-card{cursor:pointer}
 .lib-card .card-open{display:block}
