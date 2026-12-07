@@ -335,12 +335,20 @@
   /* ===== فهرس موحّد لكل المحاصيل: اسم الآفة/المرض -> المحاصيل والأقسام والصفحات والصورة والمبيدات ===== */
   function pestIndex(){
     if(cache.__pidx) return cache.__pidx;
-    var map={};
+    var map={}, MERGE={}, DROP={};
+    [['حشيشة السعد','السعد (حشيشة السعد)'],['السعد','السعد (حشيشة السعد)'],
+     ['نيماتودا التدهور البطئ (في الأشجار المثمرة)','نيماتودا التدهور البطئ'],
+     ['نيماتودا التدهور البطئ (في الغرس الحديث)','نيماتودا التدهور البطئ']
+    ].forEach(function(pr){ MERGE[norm(pr[0])]=pr[1]; });
+    DROP[norm('تجفيف المجموع الخضرى للنبات')]=1;
     (cache.rates||[]).forEach(function(r){
       if(!r.pest) return;
-      var k=norm(r.pest), e=map[k];
-      if(!e){ e=map[k]={key:k,name:r.pest,n:0,crops:{},trades:[],actives:[],files:{},names:{}}; }
-      e.n++; e.names[r.pest]=(e.names[r.pest]||0)+1;
+      var k=norm(r.pest), label=MERGE[k];
+      if(DROP[k]) return;
+      if(label) k=norm(label);
+      var e=map[k];
+      if(!e){ e=map[k]={key:k,name:label||r.pest,n:0,crops:{},trades:[],actives:[],files:{},names:{}}; }
+      e.n++; e.names[label||r.pest]=(e.names[label||r.pest]||0)+1;
       if(r.crop){
         var c=e.crops[r.crop]||(e.crops[r.crop]={name:r.crop,n:0,pages:[],trades:[],actives:[]});
         c.n++;
