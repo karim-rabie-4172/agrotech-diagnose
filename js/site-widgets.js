@@ -68,20 +68,6 @@
 
 /* ===== وضع بدون إنترنت: شريط تنبيه + تنزيل الموقع للاستخدام في الحقل ===== */
 (function(){
-  function bar(){
-    var b=document.getElementById('offline-bar');
-    if(!b){
-      b=document.createElement('div'); b.id='offline-bar';
-      b.style.cssText='position:fixed;inset-inline:0;bottom:0;z-index:9999;background:#7a4b00;color:#fff;font:600 13px/1.6 Cairo,system-ui,sans-serif;padding:8px 14px;text-align:center;display:none';
-      b.textContent='مفيش إنترنت — بتشوف النسخة المحفوظة على جهازك. البيانات زي آخر مرة فتحت الصفحة.';
-      document.body.appendChild(b);
-    }
-    return b;
-  }
-  function sync(){ bar().style.display = navigator.onLine ? 'none' : 'block'; }
-  window.addEventListener('online',sync); window.addEventListener('offline',sync);
-  if(document.readyState!=='loading') sync(); else document.addEventListener('DOMContentLoaded',sync);
-
   var btn=document.getElementById('offline-dl');
   if(!btn) return;
   var out=document.getElementById('offline-dl-out');
