@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=105">
+<link rel="stylesheet" href="styles.css?v=106">
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -47,9 +47,9 @@
 .gal-filters{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0 18px;position:sticky;top:var(--hdr-h,64px);z-index:30;background:var(--cream);padding:10px 0}
 .gal-filters select,.gal-filters input{font-family:inherit;font-size:14px;padding:9px 12px;border:1px solid #cfd8cf;border-radius:12px;background:#fff;min-width:150px}
 .gal-filters input{flex:1;min-width:180px}
-.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+.gal-grid{align-items:start;display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
 .gal-card{display:block;text-decoration:none;color:inherit;border:1px solid #e2e8e2;border-radius:16px;overflow:hidden;background:#fff}
-.gal-card img{width:100%;height:130px;object-fit:cover;display:block;background:#eef3ee}
+.gal-card img{width:100%;height:auto;max-height:260px;object-fit:contain;display:block;background:#eef3ee;padding:4px}
 .gal-card .gal-body{padding:8px 10px 12px}
 .gal-card b{display:block;font-size:14px;margin-bottom:4px}
 .gal-card .gal-meta{display:block;font-size:12px;color:#4b7a4b;margin-bottom:4px}
@@ -59,13 +59,13 @@
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=105">
+    <a class="brand" href="index.html?v=106">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=105"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="index.html?v=105#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=106"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="index.html?v=106#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -74,8 +74,8 @@
   <h1 style="margin:0 0 6px">معرض صور الأمراض والحشرات</h1>
   <p style="margin:0;color:#5c6b5d">كل صور المكتبة في مكان واحد — اضغط أي صورة تفتح صفحة المرض بالتفاصيل والمبيدات.</p>
   <div class="gal-filters">
-    <select id="f-crop"><option value="">كل المحاصيل</option><option>البامية</option><option>البصل</option><option>البطاطا</option><option>البطاطس</option><option>البطيخ</option><option>الثوم</option><option>الجزر</option><option>الخوخ</option><option>الطماطم</option><option>العنب</option><option>الفراولة</option><option>الفلفل</option><option>الفول السودانى</option><option>القمح</option><option>بنجر السكر</option><option>قصب السكر</option></select>
-    <select id="f-type"><option value="">كل الأنواع</option><option>حشري</option><option>غير مصنّف</option><option>فطري</option><option>فيروسي</option><option>نقص عناصر</option><option>نيماتودا</option></select>
+    <select id="f-crop"><option value="">كل المحاصيل</option></select>
+    <select id="f-type"><option value="">كل الأنواع</option></select>
     <input id="f-q" type="search" placeholder="ابحث باسم المرض أو الحشرة">
     <span id="f-count" style="font-size:13px;color:#5c6b5d"></span>
   </div>
@@ -86,7 +86,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v105</span>
+  <span class="site-ver" id="site-ver">v106</span>
 </footer>
 
 <script>
@@ -206,8 +206,8 @@
       });
     }
   }
-  fetch('data/disease-images.json?v=105').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
-  fetch('data/library.json?v=105').then(function(r){return r.json()}).then(function(raw){
+  fetch('data/disease-images.json?v=106').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
+  fetch('data/library.json?v=106').then(function(r){return r.json()}).then(function(raw){
     var rows=(raw||[]).map(libRow);
     rows.forEach(function(r){
       if(!r.pest) return;
@@ -235,33 +235,50 @@
 </html>
 
 <script>
-var GAL=[{"name": "البياض الزغبي", "img": "images/diseases/cucumber-10-p02-0.jpg", "type": "فطري", "crops": ["العنب", "البطيخ", "البصل", "الثوم"], "source": "", "license": "", "author": "", "file": "cucumber-10.pdf", "page": 2}, {"name": "البياض الدقيقي", "img": "images/diseases/cucumber-10-p03-1.jpg", "type": "فطري", "crops": ["الطماطم", "الفلفل", "الفراولة", "العنب"], "source": "", "license": "", "author": "", "file": "cucumber-10.pdf", "page": 3}, {"name": "اللفحة الصمغية للساق", "img": "images/diseases/cucumber-10-p04-2.jpg", "type": "فطري", "crops": ["الأرز"], "source": "", "license": "", "author": "", "file": "cucumber-10.pdf", "page": 4}, {"name": "أنثراكنوز الخيار", "img": "images/diseases/cucumber-10-p05-3.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "cucumber-10.pdf", "page": 5}, {"name": "فيروسات القرعيات", "img": "images/diseases/cucumber-10-p10-4.jpg", "type": "فيروسي", "crops": [], "source": "", "license": "", "author": "", "file": "cucumber-10.pdf", "page": 10}, {"name": "صدأ القمح", "img": "images/diseases/disease-guide-8-p01-0.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 1}, {"name": "البياض الزغبي في العنب", "img": "images/diseases/disease-guide-8-p02-1.jpg", "type": "فطري", "crops": ["العنب", "البطيخ", "البصل", "الثوم"], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 2}, {"name": "اللفحة المبكرة في الطماطم", "img": "images/diseases/disease-guide-8-p03-2.jpg", "type": "فطري", "crops": ["البطاطس"], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 3}, {"name": "موت البادرات", "img": "images/diseases/disease-guide-8-p04-3.jpg", "type": "غير مصنّف", "crops": ["الفراولة", "البطاطا"], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 4}, {"name": "العفن الرمادي", "img": "images/diseases/disease-guide-8-p05-4.jpg", "type": "فطري", "crops": ["الفلفل"], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 5}, {"name": "أنثراكنوز المانجو", "img": "images/diseases/disease-guide-8-p07-5.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 7}, {"name": "الذبول الفيوزاريومي", "img": "images/diseases/disease-guide-8-p08-6.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "disease-guide-8.pdf", "page": 8}, {"name": "عفن الطرف الزهري", "img": "images/diseases/physiological-11-p01-0.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "physiological-11.pdf", "page": 1}, {"name": "نقص الحديد", "img": "images/diseases/physiological-11-p04-1.jpg", "type": "نقص عناصر", "crops": [], "source": "", "license": "", "author": "", "file": "physiological-11.pdf", "page": 4}, {"name": "نقص المغنيسيوم", "img": "images/diseases/physiological-11-p05-2.jpg", "type": "نقص عناصر", "crops": [], "source": "", "license": "", "author": "", "file": "physiological-11.pdf", "page": 5}, {"name": "نقص الزنك", "img": "images/diseases/physiological-11-p08-3.jpg", "type": "نقص عناصر", "crops": [], "source": "", "license": "", "author": "", "file": "physiological-11.pdf", "page": 8}, {"name": "اللفحة المتأخرة", "img": "images/diseases/potato-10-p01-0.jpg", "type": "فطري", "crops": ["الأرز"], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 1}, {"name": "اللفحة المبكرة", "img": "images/diseases/potato-10-p02-1.jpg", "type": "فطري", "crops": ["البطاطس"], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 2}, {"name": "الجرب العادي", "img": "images/diseases/potato-10-p04-2.jpg", "type": "فطري", "crops": ["التفاح"], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 4}, {"name": "الساق السوداء والعفن", "img": "images/diseases/potato-10-p05-3.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 5}, {"name": "العفن البني", "img": "images/diseases/potato-10-p06-4.jpg", "type": "فطري", "crops": ["الخوخ"], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 6}, {"name": "القشور الفضية", "img": "images/diseases/potato-10-p08-5.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 8}, {"name": "عثة الدرنات", "img": "images/diseases/potato-10-p10-6.jpg", "type": "حشري", "crops": [], "source": "", "license": "", "author": "", "file": "potato-10.pdf", "page": 10}, {"name": "سيبتوريا الطماطم", "img": "images/diseases/tomato-10-p03-1.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "tomato-10.pdf", "page": 3}, {"name": "فيروس تجعد الأوراق", "img": "images/diseases/tomato-10-p06-2.jpg", "type": "فيروسي", "crops": [], "source": "", "license": "", "author": "", "file": "tomato-10.pdf", "page": 6}, {"name": "نيماتودا تعقد الجذور", "img": "images/diseases/tomato-10-p07-3.jpg", "type": "نيماتودا", "crops": ["بنجر السكر", "الفول السودانى", "الجزر", "البامية"], "source": "", "license": "", "author": "", "file": "tomato-10.pdf", "page": 7}, {"name": "العفن الجنوبي", "img": "images/diseases/tomato-10-p09-4.jpg", "type": "فطري", "crops": [], "source": "", "license": "", "author": "", "file": "tomato-10.pdf", "page": 9}, {"name": "الندوة المتأخرة", "img": "images/diseases/late-blight.jpg", "type": "فطري", "crops": ["الطماطم", "البطاطس"], "source": "https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_on_potato_leaf.jpg", "license": "CC BY 3.0 us", "author": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, United States", "file": "", "page": ""}, {"name": "الصدأ الأصفر", "img": "images/diseases/yellow-rust.jpg", "type": "فطري", "crops": ["القمح"], "source": "https://commons.wikimedia.org/wiki/File:Stripe_rust_on_wheat.jpg", "license": "Public domain", "author": "", "file": "", "page": ""}, {"name": "التفحم السوطى", "img": "images/diseases/sugarcane-smut.jpg", "type": "فطري", "crops": ["قصب السكر"], "source": "https://commons.wikimedia.org/wiki/File:Sugar_cane_smut.jpg", "license": "CC BY 3.0 us", "author": "William M. Brown Jr., Bugwood", "file": "", "page": ""}];
+var GAL=[];
 (function(){
   var grid=document.getElementById('gal-grid'),fc=document.getElementById('f-crop'),ft=document.getElementById('f-type'),
       fq=document.getElementById('f-q'),cnt=document.getElementById('f-count');
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function srcLine(it){
-    if(it.source){ return 'صورة من Wikimedia Commons'+(it.author?' — '+it.author:'')+(it.license?' — '+it.license:''); }
-    return 'من كتاب أجروتك — صفحة '+it.page;
+    if(it.credit){ return it.credit; }
+    return 'من كتاب أجروتك'+(it.page?' — صفحة '+it.page:'');
   }
   function render(){
     var c=fc.value,t=ft.value,q=fq.value.trim();
     var list=GAL.filter(function(it){
       if(c && it.crops.indexOf(c)<0) return false;
       if(t && it.type!==t) return false;
-      if(q && it.name.indexOf(q)<0) return false;
+      if(q){
+        var hay=it.name+' '+it.crops.join(' ')+' '+(it.stage||'');
+        if(hay.indexOf(q)<0) return false;
+      }
       return true;
     });
     cnt.textContent=list.length+' صورة';
     if(!list.length){ grid.innerHTML='<p class="gal-none">مفيش صور مطابقة للفلتر ده.</p>'; return; }
     grid.innerHTML=list.map(function(it){
       return '<a class="gal-card" href="diseases.html?d='+encodeURIComponent(it.name)+'">'
-        +'<img src="'+esc(it.img)+'" alt="'+esc(it.name)+'" loading="lazy">'
+        +'<img src="'+esc(it.img)+'" alt="'+esc(it.name)+'" loading="lazy" width="'+esc(it.w||'')+'" height="'+esc(it.h||'')+'">'
         +'<div class="gal-body"><b>'+esc(it.name)+'</b>'
         +'<span class="gal-meta">'+esc(it.type)+(it.crops.length?' · '+esc(it.crops.join('، ')):'')+'</span>'
+        + (it.stage?'<span class="gal-meta" style="color:#6b7a6b">الطور: '+esc(it.stage)+'</span>':'')
         +'<span class="gal-src">'+esc(srcLine(it))+'</span></div></a>';
     }).join('');
   }
+  fetch('data/gallery.json?v=106').then(function(r){return r.json()}).then(function(list){
+    GAL=list||[];
+    var crops={}, types={};
+    GAL.forEach(function(it){ (it.crops||[]).forEach(function(c){crops[c]=1}); if(it.type) types[it.type]=1; });
+    Object.keys(crops).sort(function(a,b){return a.localeCompare(b,'ar')}).forEach(function(c){
+      var o=document.createElement('option'); o.value=c; o.textContent=c; fc.appendChild(o);
+    });
+    ['فطري','بكتيري','فيروسي','حشري','أكاروس','نيماتودا','حشائش','غير مصنّف'].forEach(function(t){
+      if(!types[t]) return;
+      var o=document.createElement('option'); o.value=t; o.textContent=t; ft.appendChild(o);
+    });
+    render();
+  }).catch(function(){ grid.innerHTML='<p class="gal-none">مش قادر أحمّل صور المعرض. جرّب تحديث الصفحة.</p>'; });
   fc.addEventListener('change',render); ft.addEventListener('change',render); fq.addEventListener('input',render);
   render();
 })();

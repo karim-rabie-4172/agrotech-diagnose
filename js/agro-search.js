@@ -266,21 +266,29 @@
     (cache.rates||[]).forEach(function(r){
       if(!r.pest) return;
       var k=norm(r.pest);
-      if(!m[k]) m[k]={name:r.pest,crops:{},n:0,file:'',page:null,img:null,actives:[]};
+      if(!m[k]) m[k]={name:r.pest,crops:{},n:0,file:'',page:null,img:null,actives:[],trades:[]};
       m[k].n++;
       m[k].crops[r.crop]=(m[k].crops[r.crop]||0)+1;
       if(r.active && m[k].actives.indexOf(r.active)<0) m[k].actives.push(r.active);
+      if(r.trade && m[k].trades.indexOf(r.trade)<0 && m[k].trades.length<4) m[k].trades.push(r.trade);
       if(!m[k].file && r.file){ m[k].file=r.file; m[k].page=r.pdf_page; }
     });
-    var byName={};
+    var byName={}, byBase={};
+    function base(s){
+      var x=(s||'').toString().replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').trim();
+      x=x.replace(/^ال/,'');
+      return norm(x);
+    }
     (cache.dimgs||[]).forEach(function(d){
       if(!d.disease) return;
       var k=norm(d.disease);
       if(!byName[k] || (d.rank||0)>(byName[k].rank||0)) byName[k]=d;
-      (d.aliases||[]).forEach(function(a){ var ak=norm(a); if(!byName[ak]) byName[ak]=d; });
+      var bk=base(d.disease);
+      if(bk && (!byBase[bk] || (d.rank||0)>(byBase[bk].rank||0))) byBase[bk]=d;
+      (d.aliases||[]).forEach(function(a){ var ak=norm(a); if(!byName[ak]) byName[ak]=d; var ab=base(a); if(ab && !byBase[ab]) byBase[ab]=d; });
     });
     Object.keys(m).forEach(function(k){
-      var hit=byName[k];
+      var hit=byName[k] || byBase[base(m[k].name)];
       if(hit){ m[k].img=hit.img; m[k].imgFile=hit.file; m[k].imgPage=hit.page; }
       m[k].cropList=Object.keys(m[k].crops).sort(function(a,b){ return m[k].crops[b]-m[k].crops[a] });
       m[k].__k=k;
@@ -307,15 +315,21 @@
     return out.slice(0, limit||6).map(function(x){ return x.d });
   }
 
+  function isGenericPest(name){
+    var n=norm(name);
+    return n.indexOf('—')>-1 || n.indexOf(' - ')>-1 || /^(حشرات|امراض|حشائش)$/.test(n) || n.indexOf('معامله بذره')>-1;
+  }
   function renderDiseases(list){
     if(!list||!list.length) return '';
     var html='<div class="prod-grid">';
-    list.forEach(function(d){
+    list.filter(function(d){ return d.img && !isGenericPest(d.name); }).forEach(function(d){
       var img=d.img?'<img class="prod-img" src="'+esc(d.img)+'" alt="'+esc(d.name)+'" loading="lazy">':'';
+      var trades=(d.trades||[]).slice(0,3).join('، ');
       html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(d.name)+'">'
         + img
         + '<div class="prod-top"><b>'+esc(d.name)+'</b><span class="prod-use">'+d.n+' مبيد</span></div>'
         + '<div class="prod-active">'+esc((d.cropList||[]).slice(0,4).join(' · '))+'</div>'
+        + (trades?'<div class="prod-nums"><span>'+esc(trades)+'</span></div>':'')
         + '<span class="prod-src">الأعراض والمبيدات ←</span>'
         + '</a>';
     });
