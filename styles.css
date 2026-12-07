@@ -544,7 +544,10 @@
 #a-more{margin-bottom:18px}
 
 /* ---------- search-first: bar stays on top, results right under it ---------- */
-.search-sticky{position:sticky;top:64px;z-index:40;background:var(--cream);padding-bottom:8px}
+.search-sticky{position:sticky;top:64px;z-index:40;background:var(--cream)}
 .search-live{margin:2px 0 18px}
 .home-search-section{padding-bottom:4px}
 @media (max-width:620px){ .search-sticky{top:58px} }
+
+.home-search-section.search-sticky{padding:14px 0 8px;border-bottom:1px solid rgba(11,46,34,.08)}
+.home-results{padding:0 0 6px;background:var(--cream)}
