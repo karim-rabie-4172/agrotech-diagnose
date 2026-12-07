@@ -30,21 +30,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=308">
+<link rel="stylesheet" href="styles.css?v=309">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=308">
+    <a class="brand" href="index.html?v=309">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=308"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=308">المعرض</a>
-      <a class="nav-cta" href="index.html?v=308#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=308">امتحن نفسك</a><a href="today.html?v=308">النهاردة</a><a href="rotation.html?v=308">الدورة الزراعية</a><a href="reports.html?v=308">البلاغات</a><a href="myfarm.html?v=308">مزرعتي</a><a href="weeds.html?v=308">الحشائش</a><a href="about.html?v=308">CV</a><a href="banned.html?v=308">الممنوعات</a><a href="audio.html?v=308">الصوتيات</a><a href="videos.html?v=308">الفيديوهات</a><a href="sources.html?v=308">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=309"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=309">المعرض</a>
+      <a class="nav-cta" href="index.html?v=309#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=309">امتحن نفسك</a><a href="today.html?v=309">النهاردة</a><a href="rotation.html?v=309">الدورة الزراعية</a><a href="reports.html?v=309">البلاغات</a><a href="myfarm.html?v=309">مزرعتي</a><a href="weeds.html?v=309">الحشائش</a><a href="about.html?v=309">CV</a><a href="banned.html?v=309">الممنوعات</a><a href="audio.html?v=309">الصوتيات</a><a href="videos.html?v=309">الفيديوهات</a><a href="sources.html?v=309">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -61,14 +61,14 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=308">فهرس المحاصيل</a> · <a href="diseases-index.html?v=308">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=309">فهرس المحاصيل</a> · <a href="diseases-index.html?v=309">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
 <script>
 (function(){
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  fetch('data/nutrients.json?v=308').then(function(r){return r.json()}).then(function(list){
+  fetch('data/nutrients.json?v=309').then(function(r){return r.json()}).then(function(list){
     list.sort(function(a,b){return a.order-b.order});
     document.getElementById('nut-index').innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
     document.getElementById('nut-list').innerHTML=list.map(function(n){
@@ -93,19 +93,19 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=308"></script>
-<script src="js/site-widgets.js?v=308" defer></script>
-<script src="js/pwa-install.js?v=308" defer></script>
-<script src="js/agro-chat.js?v=308" defer></script>
-<script src="js/crop-tiles.js?v=308" defer></script>
-<script src="js/share.js?v=308" defer></script>
-<script src="js/splash.js?v=308" defer></script>
-<script src="js/visits.js?v=308" defer></script>
+<script src="js/defs.js?v=309"></script>
+<script src="js/site-widgets.js?v=309" defer></script>
+<script src="js/pwa-install.js?v=309" defer></script>
+<script src="js/agro-chat.js?v=309" defer></script>
+<script src="js/crop-tiles.js?v=309" defer></script>
+<script src="js/share.js?v=309" defer></script>
+<script src="js/splash.js?v=309" defer></script>
+<script src="js/visits.js?v=309" defer></script>
 </body>
 </html>
 
-<script src="js/defs.js?v=308"></script>
-<script src="js/agro-chat.js?v=308" defer></script>
-<script src="js/crop-tiles.js?v=308" defer></script>
+<script src="js/defs.js?v=309"></script>
+<script src="js/agro-chat.js?v=309" defer></script>
+<script src="js/crop-tiles.js?v=309" defer></script>
 </body>
 </html>
