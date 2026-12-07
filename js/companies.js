@@ -44,6 +44,6 @@
     });
   }
   q.addEventListener('input',render);
-  fetch('data/products.json?v=315').then(function(r){return r.json()}).then(function(d){ ALL=d.products||[]; build(); render(); })
+  fetch('data/products.json?v=316').then(function(r){return r.json()}).then(function(d){ ALL=d.products||[]; build(); render(); })
     .catch(function(){ root.innerHTML='<p class="calc-out">مش قادر أحمّل البيانات.</p>' });
 })();
