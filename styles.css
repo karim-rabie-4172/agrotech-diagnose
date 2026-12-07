@@ -701,3 +701,10 @@ section[id]{scroll-margin-top:118px}
   .nav-quick{display:flex;flex-wrap:nowrap;gap:6px;justify-content:center;width:100%;margin-top:6px}
   .nav-quick a{padding:5px 9px;font-size:11.5px;white-space:nowrap}
 }
+
+/* keep section/card headings clear of the sticky search bar when jumped to */
+.group-head,.sec-head,.rate-head{scroll-margin-top:calc(var(--hdr-h,64px) + 96px)}
+@media(max-width:560px){
+  .library-page{padding-top:26px}
+  .lib-search{padding:10px 0 8px}
+}
