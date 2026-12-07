@@ -912,3 +912,5 @@ footer{padding-bottom:70px}
 .install-card .install-lead{margin:0;font-size:14.5px;line-height:1.95;color:#243a30;font-weight:600}
 .install-card .calc-disclaimer{color:#5a6f63;margin:0}
 .lib-grid.one{grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+.group-head.on-dark h3{color:#f2ecdc}
+.group-head.on-dark .group-count{background:rgba(230,205,141,.16);color:#e6cd8d;border:1px solid rgba(230,205,141,.4)}
