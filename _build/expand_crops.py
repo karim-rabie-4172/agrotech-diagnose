@@ -52,7 +52,6 @@ NEW = {
     'flax': ('الكتان', 'field'),
     'seedmelon': ('بطيخ اللب', 'field'),
     'hibiscus': ('الكركديه', 'field'),
-    'minor-crops': ('محاصيل أقل من ٥٠ ألف فدان', 'field'),
     'cycadpalm': ('نخيل السايكس', 'fruit'),
 }
 
@@ -73,7 +72,7 @@ ALIAS = {
     'البصل الفتيل': 'onion', 'الفول البلدى': 'faba', 'الفول البلدي': 'faba',
     'البرسيم المصري': 'berseem', 'البرسيم': 'berseem',
     'البصل (الفتيل)': 'onion', 'البصل': 'onion',
-    'محاصيل أقل من ٥٠ ألف فدان': 'minor-crops', 'المتنوعة': 'minor-crops',
+    'محاصيل أقل من ٥٠ ألف فدان': '__skip', 'المتنوعة': '__skip',
     'فاكهة محدودة الانتشار': 'minor-fruits',
 }
 # عناوين أقسام في الكتاب مش محاصيل — ليها صفحات أقسام في book2026.html
@@ -82,6 +81,7 @@ SECTIONS = {'المسطحات الخضراء', 'القواقع', 'الزراعا
 
 # ===== بناء سجل المحاصيل =====
 by_key = {c['key']: c for c in CROPS}
+by_key.pop('minor-crops', None)  # مش محصول — بياناتها في صفحة الحشائش/المكتبة
 name_of = {k: c['name'] for k, c in by_key.items()}
 for k, (nm, sec) in NEW.items():
     if k in by_key:
@@ -93,7 +93,7 @@ def key_for_label(lbl):
     if not lbl:
         return None
     if lbl in ALIAS:
-        return ALIAS[lbl]
+        return None if ALIAS[lbl] == '__skip' else ALIAS[lbl]
     if lbl.startswith('حشائش '):
         return key_for_label(lbl[len('حشائش '):])
     n = norm(lbl)
