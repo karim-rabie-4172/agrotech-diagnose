@@ -8,7 +8,7 @@
 import json, os, re, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = '241'
+V = '242'
 
 def load(p):
     return json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
