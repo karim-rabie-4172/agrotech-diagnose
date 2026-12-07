@@ -10,7 +10,7 @@ No invented data: only names/images/pages that exist in the repo.
 import json, os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = '236'
+V = '237'
 
 def norm(s):
     s = str(s)

@@ -8,7 +8,7 @@
 import json, os, re, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = '235'
+V = '237'
 
 def load(p):
     return json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
@@ -145,6 +145,9 @@ for r in book:
         c.get('crop') or '', pest,
         c.get('page') or '', len(crops),
     ])
+_cnt = collections.Counter(x[0] for x in products)
+STOP = {'المكافحة', 'مبيد', 'حشائش', 'أمراض', 'الامراض', 'الأمراض', 'الحشائش', 'مكافحة'}
+products = [x for x in products if x[0] not in STOP and _cnt[x[0]] <= 2]
 products.sort(key=lambda x: x[0])
 
 pool = {
