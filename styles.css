@@ -249,6 +249,9 @@
 
   /* ---------- library page ---------- */
   html{scroll-padding-top:calc(var(--hdr-h,64px) + 14px)}
+  .group-head{scroll-margin-top:calc(var(--hdr-h,64px) + 18px)}
+  .library-page .group-head:first-child{margin-top:6px}
+  #w-list,#d-all{padding-top:4px}
   .page-hero{background:radial-gradient(120% 140% at 85% -10%,#1a5c43 0%,#0d3527 45%,#08251b 100%);color:#f6f2e6;padding:64px 0 56px}
   .page-hero .kicker{color:var(--gold-soft)}
   .page-hero h1{margin:0 0 14px;font-size:clamp(26px,3.4vw,40px);font-weight:900;color:#f6f2e6;letter-spacing:-.4px}
