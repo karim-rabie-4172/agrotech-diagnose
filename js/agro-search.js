@@ -131,15 +131,16 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=204').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=205').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=204').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=204').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=204').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=204').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=204').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=204').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=204').then(function(r){return r.json()}).catch(function(){return []})
+      fetch('data/actives-ar.json?v=205').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=205').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=205').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=205').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=205').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=205').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=205').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/book2026.json?v=205').then(function(r){return r.json()}).catch(function(){return {products:[]}})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
@@ -147,6 +148,48 @@
       cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[];
       cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x; });
       cache.extra=(a[8]||[]);
+      /* طبقة كتاب 2026: كل سطر (محصول × آفة) بيتحوّل لصف بحث زي صفوف المكتبة */
+      cache.b26=[];
+      var known={}, knownSq={};
+      (cache.rates||[]).forEach(function(r){ if(r.pest){ known[norm(r.pest)]=r.pest; knownSq[squash(r.pest)]=r.pest; } });
+      function cleanPest(s){
+        var t=String(s||'').replace(/\s+/g,' ').trim();
+        t=t.replace(/^[\)\s]+/,'').replace(/\s*الآفة$/,'').replace(/^النيماتودانيماتودا/,'نيماتودا');
+        /* أقواس مش متوازنة من استخراج الـPDF: نقصّ عند أول قوس */
+        if((t.match(/\(/g)||[]).length !== (t.match(/\)/g)||[]).length){
+          var i=Math.min.apply(null,[t.indexOf('('),t.indexOf(')')].filter(function(x){return x>-1}));
+          if(i>2) t=t.slice(0,i).trim();
+        }
+        /* كلمة اتقسمت في الاستخراج: «الج رب» -> «الجرب» */
+        var w=t.split(' ');
+        if(w.length===2 && w[1].length<=2) t=w[0]+w[1];
+        if(t.length>40 || t.length<3 || /\s\./.test(t)) return '';
+        /* أسماء مشوّشة من استخراج الـPDF: حروف مكسورة أو أقواس مقلوبة أو زيادة «الآفة» */
+        if(/آ[^\s]|[^\s]آ/.test(t) || t.indexOf('الآفة')>-1 || /\)\s*\S+\(/.test(t)) return '';
+        if(/^\(/.test(t) || /الإصابة|مظهر|الأعراض/.test(t)) return '';
+        t=t.replace(/\s+(الحشرات|الأكاروسات|الاكاروسات|الأمراض|الامراض)$/,'').trim();
+        if(/\sفى$/.test(t)) return '';
+        if(t.split(' ').some(function(w){ return w.length<2; })) return '';
+        if(knownSq[squash(t)]) return knownSq[squash(t)];
+        var base=t.replace(/\s*\([^)]*\)?\s*$/,'').trim();
+        if(base && base!==t && known[norm(base)]) return known[norm(base)];
+        return t;
+      }
+      ((a[9]&&a[9].products)||[]).forEach(function(p){
+        (p.crops||[]).forEach(function(c){
+          var pn=cleanPest(c.pest);
+          if(!pn) return;
+          cache.b26.push({crop:c.crop||'', pest:pn, trade:p.trade||'', active:p.active||'',
+            rate:{raw:(c.rate||'')}, phi:(c.phi===undefined||c.phi===null||c.phi==='')?null:c.phi,
+            book_page:(c.page||null), file:'', pdf_page:null,
+            pest_type:c.pest_type||'', yr:2026, __ar:p.active_ar||'', __hay:[]});
+        });
+      });
+      cache.b26.forEach(function(r){
+        var ar=r.__ar?[norm(r.__ar),squash(r.__ar)]:[];
+        r.__hay=[norm(r.active),squash(r.active),norm(r.trade),squash(r.trade)].concat(ar);
+        r.__weak=[norm(r.crop),norm(r.pest),squash(r.crop),squash(r.pest)];
+      });
       cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
@@ -187,6 +230,14 @@
     if(t.length<2) return out;
     var vs=variants(term).map(function(v){ return {v:v, s:squash(v)} });
     (cache.rates||[]).forEach(function(r){
+      var s=99;
+      vs.forEach(function(x){ var sc=scoreRow(r,x.v,x.s); if(sc<s) s=sc; });
+      if(s<99){
+        var k=r.trade+'|'+(r.rate&&r.rate.raw||'')+'|'+r.crop;
+        if(!seen[k]){ seen[k]=1; out.push({s:s, r:r}); }
+      }
+    });
+    (cache.b26||[]).forEach(function(r){
       var s=99;
       vs.forEach(function(x){ var sc=scoreRow(r,x.v,x.s); if(sc<s) s=sc; });
       if(s<99){
@@ -278,7 +329,7 @@
   function diseaseIndex(){
     if(cache.__didx) return cache.__didx;
     var m={};
-    (cache.rates||[]).forEach(function(r){
+    (cache.rates||[]).concat(cache.b26||[]).forEach(function(r){
       if(!r.pest) return;
       var k=norm(r.pest);
       if(!m[k]) m[k]={name:r.pest,crops:{},n:0,file:'',page:null,img:null,actives:[],trades:[]};
@@ -343,7 +394,7 @@
      ['نيماتودا التدهور البطئ (في الغرس الحديث)','نيماتودا التدهور البطئ']
     ].forEach(function(pr){ MERGE[norm(pr[0])]=pr[1]; });
     DROP[norm('تجفيف المجموع الخضرى للنبات')]=1;
-    (cache.rates||[]).forEach(function(r){
+    (cache.rates||[]).concat(cache.b26||[]).forEach(function(r){
       if(!r.pest) return;
       var k=norm(r.pest), label=MERGE[k];
       if(DROP[k]) return;
@@ -351,6 +402,7 @@
       var e=map[k];
       if(!e){ e=map[k]={key:k,name:label||r.pest,n:0,crops:{},trades:[],actives:[],files:{},names:{}}; }
       e.n++; e.names[label||r.pest]=(e.names[label||r.pest]||0)+1;
+      e.__tr=e.__tr||{}; if(r.trade) e.__tr[norm(r.trade)]=1; if(r.yr) e.__y26=(e.__y26||0)+1;
       if(r.crop){
         var c=e.crops[r.crop]||(e.crops[r.crop]={name:r.crop,n:0,pages:[],trades:[],actives:[]});
         c.n++;
@@ -373,10 +425,11 @@
       Object.keys(e.names).forEach(function(nm){ if(e.names[nm]>bc){ bc=e.names[nm]; best=nm; } });
       e.name=best||e.name;
       e.cropList=Object.keys(e.crops).map(function(c){ return e.crops[c]; }).sort(function(a,b){ return b.n-a.n; });
+      if(e.__tr && Object.keys(e.__tr).length) e.n=Object.keys(e.__tr).length;
       e.cropCount=e.cropList.length;
       e.fileList=Object.keys(e.files).map(function(f){ return e.files[f]; });
       e.img=imgFor(e.name)||'';
-      delete e.names;
+      delete e.names; delete e.__tr;
       return e;
     });
     out=out.filter(Boolean);

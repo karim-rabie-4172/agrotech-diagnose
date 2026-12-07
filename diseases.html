@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=204">
-<script src="js/agro-search.js?v=204"></script>
+<link rel="stylesheet" href="styles.css?v=205">
+<script src="js/agro-search.js?v=205"></script>
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -50,15 +50,15 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=204">
+    <a class="brand" href="index.html?v=205">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=204"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=204">المعرض</a>
-      <a class="nav-cta" href="index.html?v=204#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=204">CV</a><a href="banned.html?v=204">الممنوعات</a><a href="audio.html?v=204">الصوتيات</a><a href="sources.html?v=204">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=205"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=205">المعرض</a>
+      <a class="nav-cta" href="index.html?v=205#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=205">CV</a><a href="banned.html?v=205">الممنوعات</a><a href="audio.html?v=205">الصوتيات</a><a href="sources.html?v=205">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -70,9 +70,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=204">المحاصيل</a>
-      <a href="actives.html?v=204">المادة الفعالة</a>
-      <a href="spray.html?v=204">حاسبة الرش</a>
+      <a href="crop.html?v=205">المحاصيل</a>
+      <a href="actives.html?v=205">المادة الفعالة</a>
+      <a href="spray.html?v=205">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -336,8 +336,8 @@
     if(!AS){ return setTimeout(start,150); }
     AS.load().then(function(){
       AS.pestIndex();
-      fetch('data/disease-images.json?v=204').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
-      fetch('data/library.json?v=204').then(function(r){return r.json()}).then(function(raw){
+      fetch('data/disease-images.json?v=205').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
+      fetch('data/library.json?v=205').then(function(r){return r.json()}).then(function(raw){
         (raw||[]).map(libRow).forEach(function(r){
           if(!r.pest) return;
           var e=AS.pestFind(r.pest);
@@ -345,6 +345,24 @@
           (byKey[k]=byKey[k]||[]).push(r);
           if(!NAME[k]) NAME[k]=e?e.name:r.pest;
         });
+        /* طبقة كتاب 2026: نفس فهرس الآفات، عشان كل مرض في الكتاب يلاقي سطوره */
+        fetch('data/book2026.json?v=205').then(function(r){return r.json()}).then(function(b){
+          ((b&&b.products)||[]).forEach(function(p){
+            (p.crops||[]).forEach(function(c){
+              if(!c.pest) return;
+              var e=AS.pestFind(c.pest);
+              var k=e?e.key:norm(c.pest);
+              (byKey[k]=byKey[k]||[]).push({crop:c.crop,pest:c.pest,trade:p.trade,active:p.active,
+                rate:{raw:(c.rate||'')},phi:(c.phi===undefined||c.phi===null||c.phi==='')?null:c.phi,
+                book_page:(c.page||null),pdf_page:null,file:''});
+              if(!NAME[k]) NAME[k]=e?e.name:c.pest;
+            });
+          });
+          keys=Object.keys(byKey);
+          var sp2=new URLSearchParams(location.search);
+          var pre2=sp2.get('q')||sp2.get('d');
+          if(pre2 && res.innerHTML===''){ q.value=pre2; search(); }
+        }).catch(function(){});
         keys=Object.keys(byKey);
         var sp=new URLSearchParams(location.search);
         var pre=sp.get('q')||sp.get('d');
@@ -359,9 +377,9 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=204"></script>
-<script src="js/site-widgets.js?v=204" defer></script>
-<script src="js/agro-chat.js?v=204" defer></script>
-<script src="js/crop-tiles.js?v=204" defer></script>
+<script src="js/defs.js?v=205"></script>
+<script src="js/site-widgets.js?v=205" defer></script>
+<script src="js/agro-chat.js?v=205" defer></script>
+<script src="js/crop-tiles.js?v=205" defer></script>
 </body>
 </html>
