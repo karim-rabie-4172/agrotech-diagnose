@@ -69,7 +69,7 @@
     });
   }
 
-  fetch('data/products.json?v=202').then(function(r){return r.json()}).then(function(d){
+  fetch('data/products.json?v=203').then(function(r){return r.json()}).then(function(d){
     ALL=d.products||[];
     var qs=new URLSearchParams(location.search), a=qs.get('a'), b=qs.get('b');
     if(a) picks[0]=ALL.filter(function(p){return p.id===a})[0]||null;
@@ -77,4 +77,5 @@
     if(!picks[0]&&!picks[1]){ picks[0]=ALL[0]||null; picks[1]=ALL[1]||null; }
     render();
   }).catch(function(){ root.innerHTML='<p class="calc-out">مش قادر أحمّل بيانات المستحضرات.</p>' });
+  if(window.AgroGroups){ AgroGroups.load().then(function(){ try{ render(); }catch(e){} }); }
 })();
