@@ -15,8 +15,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=116">
-<script src="js/agro-search.js?v=116"></script>
+<link rel="stylesheet" href="styles.css?v=117">
+<script src="js/agro-search.js?v=117"></script>
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -50,14 +50,14 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=116">
+    <a class="brand" href="index.html?v=117">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=116"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=116">المعرض</a>
-      <a class="nav-cta" href="index.html?v=116#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=117"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=117">المعرض</a>
+      <a class="nav-cta" href="index.html?v=117#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -69,9 +69,9 @@
     <h1>المرض أو الحشرة → العلاج كله</h1>
     <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
     <div class="crop-index">
-      <a href="crop.html?v=116">المحاصيل</a>
-      <a href="actives.html?v=116">المادة الفعالة</a>
-      <a href="spray.html?v=116">حاسبة الرش</a>
+      <a href="crop.html?v=117">المحاصيل</a>
+      <a href="actives.html?v=117">المادة الفعالة</a>
+      <a href="spray.html?v=117">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -98,7 +98,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v116</span>
+  <span class="site-ver" id="site-ver">v117</span>
 </footer>
 
 <script>
@@ -163,9 +163,10 @@
   }
 
   function pdfLink(file,page,label){
-    if(!file) return '<span class="act-src">ص '+esc(label||'—')+'</span>';
+    var st='display:inline-block;border:1px solid #cfe0d0;border-radius:8px;padding:2px 8px;font-size:12px;color:#1f5c3a;text-decoration:none;margin:0 0 4px 4px;background:#f6faf5';
+    if(!file) return '<span style="font-size:12px;color:#8a978c">ص '+esc(label||'—')+'</span>';
     var href='pdf/'+encodeURIComponent(file)+(page?'#page='+page:'');
-    return '<a class="act-src" href="'+href+'" target="_blank" rel="noopener">ص '+esc(label||page||'—')+'</a>';
+    return '<a href="'+href+'" target="_blank" rel="noopener" style="'+st+'">ص '+esc(label||page||'—')+'</a>';
   }
   function render(name){
     var e=AS.pestFind(name), key=e?e.key:norm(name);
@@ -197,21 +198,36 @@
       html+='<div class="group-head"><h3>المحاصيل والصفحات</h3><span class="group-count">'+crops.length+' محصول</span></div><div class="prod-grid">';
       crops.forEach(function(c){
         html+='<div class="prod"><div class="prod-top"><b>'+esc(c.name)+'</b><span class="prod-use">'+c.n+' مبيد</span></div>'
-          +'<div class="prod-nums" style="flex-wrap:wrap;gap:6px">'+c.pages.map(function(p){ return pdfLink(p.file,p.page,p.book); }).join('')+'</div>'
+          +'<div class="prod-nums" style="flex-wrap:wrap;gap:6px">'+(function(){
+              var seen={}, out=[];
+              c.pages.forEach(function(p){ var k=(p.book||'')+'#'+(p.file||''); if(seen[k]) return; seen[k]=1; out.push(p); });
+              return out.map(function(p){ return pdfLink(p.file,p.page,p.book); }).join('');
+            })()+'</div>'
           +'<div class="prod-active" style="font-size:12px;color:#6b7a6b">'+esc(c.actives.slice(0,3).join(' · '))+'</div></div>';
       });
       html+='</div>';
     }
     Object.keys(actives).sort(function(a,b){return actives[b].length-actives[a].length}).forEach(function(a){
       var list=actives[a];
-      html+='<div class="group-head"><h3>'+esc(a)+'</h3><span class="group-count">'+list.length+' اسم تجاري</span></div><div class="act-list">';
-      list.forEach(function(r){
-        html+='<div class="act-row"><div class="act-main"><b>'+esc(r.trade)+'</b><span class="act-meta">'+esc(r.crop)+' · '+esc(r.rate.raw)+'</span></div>'
+      var rowHtml=function(r){
+        return '<div class="act-row"><div class="act-main"><b>'+esc(r.trade)+'</b><span class="act-meta">'+esc(r.crop)+' · '+esc(r.rate.raw)+'</span></div>'
           +'<div class="act-nums"><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span>'+pdfLink(r.file,r.pdf_page,r.book_page)+'</div></div>';
-      });
-      html+='</div>';
+      };
+      html+='<div class="group-head"><h3>'+esc(a)+'</h3><span class="group-count">'+list.length+' اسم تجاري</span></div><div class="act-list">'
+        + list.slice(0,10).map(rowHtml).join('')
+        + (list.length>10
+            ? '<div class="act-extra" hidden>'+list.slice(10).map(rowHtml).join('')+'</div>'
+              +'<button type="button" class="act-more" style="margin:10px auto;display:block;border:1px solid #cfe0d0;background:#f3f8f2;color:#1f5c3a;border-radius:20px;padding:7px 16px;font:inherit;font-size:13px;cursor:pointer">+ '+(list.length-10)+' اسم تجاري تاني</button>'
+            : '')
+        + '</div>';
     });
     res.innerHTML=html;
+    res.querySelectorAll('.act-more').forEach(function(b){
+      b.addEventListener('click',function(){
+        var ex=b.previousElementSibling;
+        if(ex&&ex.classList.contains('act-extra')){ ex.hidden=false; b.remove(); }
+      });
+    });
   }
   function search(){
     var term=q.value.trim(); cl.hidden=!term;
@@ -227,8 +243,8 @@
     st.textContent = uniq.length+' نتيجة';
     render(uniq[0].name);
     if(uniq.length>1){
-      res.insertAdjacentHTML('afterbegin','<div class="crop-index" style="margin-bottom:16px">'+uniq.slice(0,8).map(function(h){
-        return '<a href="#" data-p="'+esc(h.name)+'">'+esc(h.name)+'</a>';
+      res.insertAdjacentHTML('afterbegin','<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px">'+uniq.slice(0,8).map(function(h){
+        return '<a href="#" data-p="'+esc(h.name)+'" style="border:1px solid #cfe0d0;background:#f3f8f2;color:#1f5c3a;border-radius:20px;padding:6px 14px;font-size:13px;text-decoration:none">'+esc(h.name)+'</a>';
       }).join('')+'</div>');
       res.querySelectorAll('[data-p]').forEach(function(a){
         a.addEventListener('click',function(ev){ ev.preventDefault(); render(a.getAttribute('data-p')); });
@@ -240,8 +256,8 @@
     if(!AS){ return setTimeout(start,150); }
     AS.load().then(function(){
       AS.pestIndex();
-      fetch('data/disease-images.json?v=116').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
-      fetch('data/library.json?v=116').then(function(r){return r.json()}).then(function(raw){
+      fetch('data/disease-images.json?v=117').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
+      fetch('data/library.json?v=117').then(function(r){return r.json()}).then(function(raw){
         (raw||[]).map(libRow).forEach(function(r){
           if(!r.pest) return;
           var k=norm(r.pest);
