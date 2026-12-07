@@ -385,23 +385,24 @@
   }
   function pestFind(name){
     pestIndex();
-    var k=norm(name), kk=k.replace(/^ال/,''), hit=null;
+    var k=norm(name), kk=k.replace(/^ال/,''), lk=looseKey(name), hit=null;
     if(cache.__pidxBy[k]) return cache.__pidxBy[k];
     if(cache.__pidxBy[kk]) return cache.__pidxBy[kk];
     var vs=variants(name);
     vs.forEach(function(v){ if(!hit&&cache.__pidxBy[v]) hit=cache.__pidxBy[v]; });
     if(hit) return hit;
-    var dropH=function(x){ return x.split(' ').map(function(w){ return w.length>3? w.replace(/ه$/,'') : w; }).join(' '); };
-    var tries=[k,kk].concat(vs.map(function(v){ return v.replace(/^ال/,''); }))
-              .filter(function(t,i,a){ return t.length>=3 && a.indexOf(t)===i; });
-    tries=tries.concat(tries.map(dropH)).filter(function(t,i,a){ return t.length>=3 && a.indexOf(t)===i; });
+    var core=k.replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').trim();
+    var best=null, bestScore=0;
     pestIndex().forEach(function(e){
-      if(hit) return;
-      var ek=e.key.replace(/^ال/,''), ek2=dropH(ek);
-      if(tries.some(function(t){ return ek.indexOf(t)>-1 || t.indexOf(ek)>-1 || ek2.indexOf(dropH(t))>-1; })) hit=e;
+      var ek=e.key.replace(/^ال/,''), score=0;
+      if(looseKey(e.name)===lk) score=100;
+      else if(core.length>=4 && (ek.indexOf(core)>-1||core.indexOf(ek)>-1)) score=50+Math.min(core.length,ek.length);
+      else if(k.length>=3 && (ek.indexOf(k)>-1||k.indexOf(ek)>-1)) score=20+Math.min(k.length,ek.length);
+      if(score>bestScore){ bestScore=score; best=e; }
     });
-    return hit;
+    return best;
   }
+
 
 
   function isGenericPest(name){
@@ -487,15 +488,31 @@
     }
     return null;
   }
+  function looseKey(s){
+    var x=norm(s).replace(/\([^)]*\)/g,' ').replace(/[^\u0621-\u064Aa-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+    return x.split(' ').filter(Boolean).sort().join(' ');
+  }
   function imgFor(name){
-    var n=norm(name), hit=null;
+    var n=norm(name), lk=looseKey(name), hit=null, loose=null;
     (cache.dimgs||[]).forEach(function(im){
-      if(hit) return;
       var names=[im.disease].concat(im.aliases||[]);
-      if(names.some(function(x){ var nx=norm(x); return nx && (nx===n||nx.indexOf(n)>-1||n.indexOf(nx)>-1); })) hit=im;
+      names.forEach(function(x){
+        var nx=norm(x); if(!nx) return;
+        if(!hit && nx===n) hit=im;
+        if(!loose && looseKey(x)===lk) loose=im;
+      });
     });
+    if(!hit) hit=loose;
+    if(!hit){
+      (cache.dimgs||[]).forEach(function(im){
+        if(hit) return;
+        var names=[im.disease].concat(im.aliases||[]);
+        if(names.some(function(x){ var nx=norm(x); return nx && nx.length>=5 && (nx.indexOf(n)>-1||n.indexOf(nx)>-1); })) hit=im;
+      });
+    }
     return hit && hit.img ? hit.img : '';
   }
+
   function pestItems(g){
     var items=[];
     pestIndex().forEach(function(e){
