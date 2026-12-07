@@ -1,0 +1,5242 @@
+{
+"barley": {
+"groups": [
+{
+"table": "حشائش الشعير",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "بيست ميكس SC %17.5",
+"active": "Flumetsulam 10% + Florasulam 7.5%",
+"rate": "30 سم3/فدان",
+"page": 275
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الخرفيش",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/milk-thistle.jpg",
+"latin": "Silybum marianum"
+},
+{
+"ar": "كيس الراعي",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/shepherds-purse.jpg",
+"latin": "Capsella bursa-pastoris"
+},
+{
+"ar": "الخرطال",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/wild-oat.jpg",
+"latin": "Avena fatua"
+},
+{
+"ar": "الزوان",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/darnel.jpg",
+"latin": "Lolium temulentum"
+},
+{
+"ar": "القنيطرة",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/canarygrass.jpg",
+"latin": "Phalaris minor"
+}
+],
+"name": "الشعير",
+"rows": 1
+},
+"beans": {
+"groups": [
+{
+"table": "حشائش الفاصوليا",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "بيسمارك CS %33",
+"active": "Pendimethalin 27.5% + Clomazone 5.5%",
+"rate": "1 لتر/فدان",
+"page": 328
+}
+]
+},
+{
+"cat": "الحشائش النجيلية الحولية والمعمرة (ما عدا (الحجنة - الحلفا - الغاب))",
+"rows": [
+{
+"trade": "فيوزيكيم EC% 12.5",
+"active": "Fluazifop-P.butyl",
+"rate": "1.5 لتر/فدان",
+"page": 327
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الفاصوليا",
+"rows": 2
+},
+"berseem": {
+"groups": [
+{
+"table": "حشائش البرسيم",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "كيرب فلو SC % 40",
+"active": "Propyzamide",
+"rate": "1.25 لتر/فدان",
+"page": 289
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الحماض",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/dock.jpg",
+"latin": "Rumex dentatus"
+},
+{
+"ar": "الحندقوق",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/sweetclover.jpg",
+"latin": "Melilotus indicus"
+},
+{
+"ar": "عصا الراعي",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/knotweed.jpg",
+"latin": "Polygonum aviculare"
+},
+{
+"ar": "عيون القط",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/pimpernel.jpg",
+"latin": "Anagallis arvensis"
+},
+{
+"ar": "كيس الراعي",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/shepherds-purse.jpg",
+"latin": "Capsella bursa-pastoris"
+},
+{
+"ar": "الحامول",
+"cat": "متطفلة",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/dodder.jpg",
+"latin": "Cuscuta campestris"
+},
+{
+"ar": "القنيطرة",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/canarygrass.jpg",
+"latin": "Phalaris minor"
+},
+{
+"ar": "النجيل",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/bermudagrass.jpg",
+"latin": "Cynodon dactylon"
+}
+],
+"name": "البرسيم",
+"rows": 1
+},
+"cabbage": {
+"groups": [
+{
+"table": "حشائش الكرنب",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "إيكشن EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 332
+},
+{
+"trade": "سلکت جولد EC % 12",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 332
+},
+{
+"trade": "ماتكار EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 332
+},
+{
+"trade": "ماكس EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 332
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "اجرو ميثيلين SC %45",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 333
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الكرنب",
+"rows": 5
+},
+"carrot": {
+"groups": [
+{
+"table": "حشائش الجزر",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "بيسمارك CS %33",
+"active": "Pendimethalin 27.5% + Clomazone 5.5%",
+"rate": "800 سم3/فدان",
+"page": 334
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الجزر",
+"rows": 1
+},
+"chickpea": {
+"groups": [
+{
+"table": "حشائش الحمص",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "برود ستريك WG % 80",
+"active": "Flumetsulam",
+"rate": "15 جم/فدان",
+"page": 288
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الحمص",
+"rows": 1
+},
+"citrus": {
+"groups": [
+{
+"table": "حشائش الموالح",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "ايكوبارت SC%2",
+"active": "Pyraflufen-ethyl",
+"rate": "250 سم3/فدان",
+"page": 340
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "اليون SC %50",
+"active": "Indaziflam",
+"rate": "60 سم3/فدان",
+"page": 338
+},
+{
+"trade": "تاتش داون هاى تك SL %50",
+"active": "Glyphosate monopotassium salt",
+"rate": "1.8 لتر/فدان",
+"page": 338
+},
+{
+"trade": "كراك SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1 لتر/فدان",
+"page": 338
+},
+{
+"trade": "كراك بلس SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1 لتر/فدان",
+"page": 338
+},
+{
+"trade": "لوكر ME % 17",
+"active": "Glufosinate ammonium 14.2% + Oxyfluorfen 2.8%",
+"rate": "1.5 لتر/فدان",
+"page": 338
+}
+]
+},
+{
+"cat": "الحشائش الحولية والمعمرة",
+"rows": [
+{
+"trade": "أجرونـات SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "أجريسـات SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "إيـريـس SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "اتاسينـات SL % 20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "ارفوسـيت ستار SL % 48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "الترسينا SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "اليزيا SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "اماجلاس SG %88",
+"active": "Glufosinate ammonium",
+"rate": "350 جم/فدان",
+"page": 336
+},
+{
+"trade": "باسـتات اكسترا SG %80",
+"active": "Glyphosate isopropylammonium",
+"rate": "375 جم/فدان",
+"page": 336
+},
+{
+"trade": "بـارون SL % 48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "بورجينوسات SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "بيلارسـاتو SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "تايمـر أوف SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "تفراس SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "تيلـر SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "جاكين اب SL % 48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جلابيسـيت SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جلاتيرين SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جلام مونيوم SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جلايفوهيرب SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جلوهيرب SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جليفو سمارت SL%24",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "جليفوس SL %15",
+"active": "Glyphosate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "جليفوكير SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "جنتـر اب SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 338
+},
+{
+"trade": "جوميش SL %20",
+"active": "Glyphosate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "دلتا ستار SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "دوت فارم SL %20",
+"active": "Glyphosate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "دياكل SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "سان وايت SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "سبورانج SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "سكراب SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "سيلجار SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "سينشى SL %20",
+"active": "Glyphosate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "شيسـتر AS %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 338
+},
+{
+"trade": "صن اب SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "فريهاند SL%41",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "فريهاند برو SL%41",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "فيناش SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "فينيشر SL %20",
+"active": "Glyphosate ammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "كامساتو SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "كامستون SL %20",
+"active": "Glufosinate ammonium",
+"rate": "2 لتر/فدان",
+"page": 336
+},
+{
+"trade": "كانسيل اب SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "كرات SL %20",
+"active": "Glufosinate ammonium",
+"rate": "2 لتر/فدان",
+"page": 336
+},
+{
+"trade": "كراك بلس SL %20",
+"active": "Glyphosate ammonium",
+"rate": "2 لتر/فدان",
+"page": 337
+},
+{
+"trade": "كلينيك AC %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "ليفاز SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "مادرفكسـال SL % 44",
+"active": "Glyphosate potassium",
+"rate": "2.5 لتر/فدان",
+"page": 335
+},
+{
+"trade": "ميراس SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "نوهيرب SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 336
+},
+{
+"trade": "هيرب أوف SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "هيرسـات WSC %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "هيرفوسـيت SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "ويد ستوب SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "ويد ستورم SL%20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "ويداون SL%41",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "ويدسـات SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+},
+{
+"trade": "ويدكس SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 338
+},
+{
+"trade": "ويدكيلر SG %74.7",
+"active": "Glufosinate ammonium",
+"rate": "1.5 جم/فدان",
+"page": 337
+},
+{
+"trade": "يوروسـات SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 337
+}
+]
+},
+{
+"cat": "الحشائش النجيلية الحولية والمعمرة ما عدا (الحجنه - الحلفا - الغاب)",
+"rows": [
+{
+"trade": "سيلفوب EC% 12.5",
+"active": "Fluazifop-P.butyl",
+"rate": "2 لتر/فدان",
+"page": 339
+},
+{
+"trade": "فـلوبى EC % 12.5",
+"active": "Fluazifop-P.butyl",
+"rate": "1.5 لتر/فدان",
+"page": 339
+},
+{
+"trade": "فوب سوير EC%5",
+"active": "Quizalofop-P. ethyl",
+"rate": "1.25 لتر/فدان",
+"page": 339
+},
+{
+"trade": "ويد ستوب كى SL % 44.1",
+"active": "Glyphosate potassium salt",
+"rate": "2 لتر/فدان",
+"page": 339
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الجعضيض",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 1,
+"img": "images/weeds/sowthistle.jpg",
+"latin": "Sonchus oleraceus"
+},
+{
+"ar": "الخبيزة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 1,
+"img": "images/weeds/mallow.jpg",
+"latin": "Malva parviflora"
+},
+{
+"ar": "المداد",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 1,
+"img": "images/weeds/bindweed.jpg",
+"latin": "Convolvulus arvensis"
+},
+{
+"ar": "الزمير",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/johnsongrass.jpg",
+"latin": "Sorghum halepense"
+},
+{
+"ar": "السعد",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/nutsedge.jpg",
+"latin": "Cyperus rotundus"
+},
+{
+"ar": "النجيل",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/bermudagrass.jpg",
+"latin": "Cynodon dactylon"
+}
+],
+"name": "الموالح",
+"rows": 70
+},
+"cotton": {
+"groups": [
+{
+"table": "حشائش القطن",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "بانتيرا EC % 4",
+"active": "Quizalofop-P. tefuryl",
+"rate": "500 سم3/فدان",
+"page": 291
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أمبكس EC % 48",
+"active": "Butralin",
+"rate": "2.5 لتر/فدان",
+"page": 290
+},
+{
+"trade": "بينداز EC % 50",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 290
+},
+{
+"trade": "ستولين EC % 50",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 290
+},
+{
+"trade": "ستومب اكسترا CS % 45.5",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 290
+},
+{
+"trade": "موست CS % 45.5",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 290
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الرجلة",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/purslane.jpg",
+"latin": "Portulaca oleracea"
+},
+{
+"ar": "عرف الديك",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/pigweed.jpg",
+"latin": "Amaranthus retroflexus"
+},
+{
+"ar": "أبو ذيل",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/green-foxtail.jpg",
+"latin": "Setaria viridis"
+},
+{
+"ar": "أبو ركبة",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/jungle-rice.jpg",
+"latin": "Echinochloa colona"
+},
+{
+"ar": "الدنيبة",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/barnyardgrass.jpg",
+"latin": "Echinochloa crus-galli"
+},
+{
+"ar": "الزمير",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/johnsongrass.jpg",
+"latin": "Sorghum halepense"
+},
+{
+"ar": "السعد",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/nutsedge.jpg",
+"latin": "Cyperus rotundus"
+},
+{
+"ar": "النجيل",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/bermudagrass.jpg",
+"latin": "Cynodon dactylon"
+},
+{
+"ar": "نجيل الهند",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 1,
+"img": "images/weeds/goosegrass.jpg",
+"latin": "Eleusine indica"
+}
+],
+"name": "القطن",
+"rows": 6
+},
+"cowpea": {
+"groups": [
+{
+"table": "حشائش اللوبيا",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "تكزام SL %10",
+"active": "Imazethapyr",
+"rate": "350 سم3/فدان",
+"page": 328
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "اللوبيا",
+"rows": 1
+},
+"eggplant": {
+"groups": [
+{
+"table": "حشائش الباذنجان",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "هلاى كلاس EC %15",
+"active": "Fluazifop-P.butyl",
+"rate": "500 سم3/فدان",
+"page": 330
+},
+{
+"trade": "هلاى كلاس بنتا EC %15",
+"active": "Fluazifop-P.butyl",
+"rate": "500 سم3/فدان",
+"page": 330
+}
+]
+},
+{
+"cat": "حشيشة السعد",
+"rows": [
+{
+"trade": "بروند WG % 25",
+"active": "Rimsulfuron",
+"rate": "25 جم/فدان",
+"page": 331
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "السعد",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 2,
+"img": "images/weeds/nutsedge.jpg",
+"latin": "Cyperus rotundus"
+},
+{
+"ar": "الكروان",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 2,
+"img": "images/weeds/crabgrass.jpg",
+"latin": "Digitaria sanguinalis"
+}
+],
+"name": "الباذنجان",
+"rows": 3
+},
+"faba": {
+"groups": [
+{
+"table": "حشائش الفول البلدى",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "بوفكس التر (1) EC % 24",
+"active": "Clethodim",
+"rate": "300 سم3/فدان",
+"page": 277
+},
+{
+"trade": "سلكت سوير EC % 12.5",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 277
+},
+{
+"trade": "فكستول سوير EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 277
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الفول البلدي",
+"rows": 3
+},
+"flax": {
+"groups": [
+{
+"table": "حشائش الكتان",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "ارت باز (2) SL % 48",
+"active": "Bentazone",
+"rate": "500 سم3/فدان",
+"page": 276
+},
+{
+"trade": "برومينال دبليو (1) EC % 24",
+"active": "Bromoxynil octanoate",
+"rate": "500 سم3/فدان",
+"page": 276
+},
+{
+"trade": "دربيل (2) SL % 48",
+"active": "Bentazone",
+"rate": "500 سم3/فدان",
+"page": 276
+},
+{
+"trade": "فوكوزا (2) SL % 48",
+"active": "Bentazone",
+"rate": "500 سم3/فدان",
+"page": 276
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الخرفيش",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/milk-thistle.jpg",
+"latin": "Silybum marianum"
+},
+{
+"ar": "عيون القط",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/pimpernel.jpg",
+"latin": "Anagallis arvensis"
+},
+{
+"ar": "الخرطال",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/wild-oat.jpg",
+"latin": "Avena fatua"
+}
+],
+"name": "الكتان",
+"rows": 4
+},
+"garlic": {
+"groups": [
+{
+"table": "حشائش الثوم",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "ارت سكيب EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 282
+},
+{
+"trade": "كرج EC % 12",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 282
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "تيات EC % 33",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 281
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أجرجول EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 281
+},
+{
+"trade": "اكريكوت EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 281
+},
+{
+"trade": "تشاتج اب EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 281
+},
+{
+"trade": "شيموجول EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 281
+},
+{
+"trade": "كوفور EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 281
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الثوم",
+"rows": 8
+},
+"grape": {
+"groups": [
+{
+"table": "حشائش العنب",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "جريزلى SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 342
+},
+{
+"trade": "كاونتر جى SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 342
+}
+]
+},
+{
+"cat": "الحشائش الحولية والمعمرة",
+"rows": [
+{
+"trade": "تراك اب SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "جليفو النصر SL% 48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "جليفوس SL %15",
+"active": "Glyphosate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "جيسـت SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "روفوسـيت SL%48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "ريسـيت SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "سامورى SG %75.5",
+"active": "Glyphosate ammonium",
+"rate": "1.2 جم/فدان",
+"page": 341
+},
+{
+"trade": "سـات اب SL % 48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "سـنات اكس ال SL %41",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "صـن اب SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "كلاسيك سوير اكـس SL %35",
+"active": "Glufosinate ammonium 33% + Dicamba 2%",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "هاتوكس SG %95",
+"active": "Glyphosate ammonium",
+"rate": "1 جم/فدان",
+"page": 341
+},
+{
+"trade": "هـرب سـيت SL %48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+},
+{
+"trade": "هيرفوسـيت SL % 48",
+"active": "Glyphosate isopropylammonium",
+"rate": "2.5 لتر/فدان",
+"page": 341
+}
+]
+},
+{
+"cat": "الحشائش النجيلية الحولية والمعمرة ما عدا (الحجنه - الحلفا - الغاب)",
+"rows": [
+{
+"trade": "سلفكت ستار EC%12",
+"active": "Clethodim",
+"rate": "1.25 لتر/فدان",
+"page": 343
+},
+{
+"trade": "سلکت سوير EC%12.5",
+"active": "Clethodim",
+"rate": "1 لتر/فدان",
+"page": 343
+},
+{
+"trade": "كليو سوير EC%12.5",
+"active": "Clethodim",
+"rate": "1 لتر/فدان",
+"page": 343
+},
+{
+"trade": "كنسك EC%12",
+"active": "Clethodim",
+"rate": "2.5 لتر/فدان",
+"page": 343
+},
+{
+"trade": "ويـك أب ميكس EC%22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.2%",
+"rate": "700 سم3/فدان",
+"page": 343
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "المداد",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/bindweed.jpg",
+"latin": "Convolvulus arvensis"
+},
+{
+"ar": "النجيل",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/bermudagrass.jpg",
+"latin": "Cynodon dactylon"
+}
+],
+"name": "العنب",
+"rows": 21
+},
+"maize": {
+"groups": [
+{
+"table": "حشائش الذرة الشامية",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "اس - ماسيور (4) EC % 96",
+"active": "S - metolachlor",
+"rate": "500 سم3/فدان",
+"page": 304
+},
+{
+"trade": "اكينج الترا (1) OD % 4",
+"active": "Nicosulfuron",
+"rate": "400 سم3/فدان",
+"page": 303
+},
+{
+"trade": "انازان (1) WG % 75",
+"active": "Nicosulfuron",
+"rate": "50 جم/فدان",
+"page": 303
+},
+{
+"trade": "اندجو اكسترا (4) SC %46.5",
+"active": "Isoxaflutole 22.5% + Thiencarbazone-methyl 9% + Cyprosulfamide(saferer) 15%",
+"rate": "150 سم3/فدان",
+"page": 303
+},
+{
+"trade": "ايكوب (2) OD % 2.25",
+"active": "Foramsulfuron",
+"rate": "750 سم3/فدان",
+"page": 303
+},
+{
+"trade": "باور (2) OD %4",
+"active": "Nicosulfuron",
+"rate": "400 سم3/فدان",
+"page": 304
+},
+{
+"trade": "بندليم (4) SC % 45.5",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 304
+},
+{
+"trade": "تيرمايزى (4) SC % 50",
+"active": "S.metolachlor 31.25% + Terbuthylazine 18.75%",
+"rate": "2 لتر/فدان",
+"page": 304
+},
+{
+"trade": "تيكوفين (2) WG %75",
+"active": "Nicosulfuron",
+"rate": "50 جم/فدان",
+"page": 304
+},
+{
+"trade": "جاردو بريم بلاس جولد (4) SC % 50",
+"active": "S.metolachlor 31.25% + Terbuthylazine 18.75%",
+"rate": "2 لتر/فدان",
+"page": 303
+},
+{
+"trade": "دزة سوير (2) OD %4",
+"active": "Nicosulfuron",
+"rate": "400 سم3/فدان",
+"page": 304
+},
+{
+"trade": "ساكورا (4) WG %85",
+"active": "Pyroxysulfone",
+"rate": "100 جم/فدان",
+"page": 303
+},
+{
+"trade": "ستومب اكسترا (4) CS % 45.5",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 303
+},
+{
+"trade": "سوير فيو (4) EC % 48",
+"active": "Butralin",
+"rate": "2 لتر/فدان",
+"page": 304
+},
+{
+"trade": "سينتش توب (4) EC % 50",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 304
+},
+{
+"trade": "شيلد (2) OD %4",
+"active": "Nicosulfuron",
+"rate": "400 سم3/فدان",
+"page": 303
+},
+{
+"trade": "صنوارد اكسترا (2) WG %75",
+"active": "Isoxaflutole",
+"rate": "80 جم/فدان",
+"page": 304
+},
+{
+"trade": "فروستى (2) SE %16",
+"active": "Carfentrazone-ethyl 1.5% + Florasulam 0.5% + Fluoxypyr-meptyl 14%",
+"rate": "450 سم3/فدان (اراضى جديدة)",
+"page": 304
+},
+{
+"trade": "كاندى بلس (5) WG %80",
+"active": "Flumetsulam",
+"rate": "30 جم/فدان",
+"page": 303
+},
+{
+"trade": "كانزا جارد (1) WG %75",
+"active": "Nicosulfuron",
+"rate": "50 جم/فدان",
+"page": 303
+},
+{
+"trade": "كريبتون (4) SG %75",
+"active": "Clopyralid",
+"rate": "200 جم/فدان",
+"page": 304
+},
+{
+"trade": "كفروفرون (2) OD %6",
+"active": "Nicosulfuron",
+"rate": "400 سم3/فدان",
+"page": 304
+},
+{
+"trade": "كواكتيفا (2) OD % 6",
+"active": "Nicosulfuron",
+"rate": "400 سم3/فدان",
+"page": 304
+},
+{
+"trade": "كورنسيا (3) OD % 25",
+"active": "Nicosulfuron 5% + Mesotrione 20%",
+"rate": "300 سم3/فدان (اراضى رملية)",
+"page": 304
+},
+{
+"trade": "مارين النصر (4) WG % 70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 304
+},
+{
+"trade": "ميزوترون فورتى (3) OD % 18",
+"active": "Nicosulfuron 4.5% + Mesotrione 13.5%",
+"rate": "450 سم3/فدان",
+"page": 304
+},
+{
+"trade": "واد كوزن (1) WG %75",
+"active": "Nicosulfuron",
+"rate": "30 جم/فدان",
+"page": 303
+},
+{
+"trade": "وارلوك (4) CS % 45",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 304
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الاوراق",
+"rows": [
+{
+"trade": "بروموستار EC % 25",
+"active": "Bromoxynil - octanoate",
+"rate": "1 لتر/فدان",
+"page": 306
+},
+{
+"trade": "بيرفيكت WG % 51",
+"active": "Rimsulfuron 3% + Nicosulfuron 12% + Mesotrione 36%",
+"rate": "150 جم/فدان",
+"page": 306
+},
+{
+"trade": "كورنيكس WG % 34",
+"active": "Thifensulfuron-methyl 17% + Rimsulfuron 17%",
+"rate": "120 جم/فدان",
+"page": 306
+},
+{
+"trade": "وايز واى SL % 48",
+"active": "Dicamba",
+"rate": "500 سم3/فدان",
+"page": 306
+}
+]
+},
+{
+"cat": "الحشائش عريضة الأوراق (الشبيط - الرجلة - أم اللبن - العليق)",
+"rows": [
+{
+"trade": "دراكيولا (2) EC % 20",
+"active": "Fluoxypyr",
+"rate": "200 سم3/فدان",
+"page": 302
+},
+{
+"trade": "دربيل (1) SL % 48",
+"active": "Bentazone",
+"rate": "750 سم3/فدان",
+"page": 302
+},
+{
+"trade": "دربيل اكس ال (1) SL % 48",
+"active": "Bentazone",
+"rate": "750 سم3/فدان",
+"page": 302
+},
+{
+"trade": "ستارين (2) EC % 20",
+"active": "Fluoxypyr",
+"rate": "200 سم3/فدان",
+"page": 302
+},
+{
+"trade": "فروستى (2) SE %16",
+"active": "Carfentrazone-ethyl 1.5% + Florasulam 0.5% + Fluoxypyr-meptyl 14%",
+"rate": "375 سم3/فدان",
+"page": 302
+},
+{
+"trade": "كلينر (2) EC % 20",
+"active": "Fluoxypyr-meptyl",
+"rate": "200 سم3/فدان",
+"page": 302
+},
+{
+"trade": "كيتو ستوب (1) SL % 44",
+"active": "Bentazone 40% + Dicamba 4%",
+"rate": "1.5 لتر/فدان",
+"page": 302
+}
+]
+},
+{
+"cat": "حشيشة السعد",
+"rows": [
+{
+"trade": "انيول WG % 75",
+"active": "Halosulfuron.methyl",
+"rate": "25 جم/فدان",
+"page": 305
+},
+{
+"trade": "باندير WG % 75",
+"active": "Halosulfuron.methyl",
+"rate": "25 جم/فدان",
+"page": 305
+},
+{
+"trade": "دازل WG % 75",
+"active": "Halosulfuron.methyl",
+"rate": "25 جم/فدان",
+"page": 305
+}
+]
+}
+]
+},
+{
+"table": "حشائش الذرة الصفراء",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "انديتو WG % 65",
+"active": "Mesotrione 15% + Terbuthylazine 40% + Isoxaflutole 10%",
+"rate": "300 جم/فدان",
+"page": 306
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الرجلة",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/purslane.jpg",
+"latin": "Portulaca oleracea"
+},
+{
+"ar": "عرف الديك",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/pigweed.jpg",
+"latin": "Amaranthus retroflexus"
+},
+{
+"ar": "أبو ذيل",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/green-foxtail.jpg",
+"latin": "Setaria viridis"
+},
+{
+"ar": "أبو ركبة",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/jungle-rice.jpg",
+"latin": "Echinochloa colona"
+},
+{
+"ar": "الدنيبة",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/barnyardgrass.jpg",
+"latin": "Echinochloa crus-galli"
+},
+{
+"ar": "الزمير",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/johnsongrass.jpg",
+"latin": "Sorghum halepense"
+},
+{
+"ar": "السعد",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/nutsedge.jpg",
+"latin": "Cyperus rotundus"
+},
+{
+"ar": "الكروان",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/crabgrass.jpg",
+"latin": "Digitaria sanguinalis"
+},
+{
+"ar": "نجيل الهند",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/goosegrass.jpg",
+"latin": "Eleusine indica"
+}
+],
+"name": "الذرة",
+"rows": 43
+},
+"onion": {
+"groups": [
+{
+"table": "حشائش البصل الفتيل",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "ايزوفوب EC % 12.5",
+"active": "Fluazifop-P-butyl",
+"rate": "2 لتر/فدان",
+"page": 280
+},
+{
+"trade": "جالنت سوير EC % 10.8",
+"active": "Haloxyfop-P-methyl",
+"rate": "200 سم3/فدان",
+"page": 280
+},
+{
+"trade": "جياكو EC % 10.8",
+"active": "Haloxyfop-P-methyl",
+"rate": "650 سم3/فدان",
+"page": 280
+},
+{
+"trade": "سى فاكتور EC % 22.5",
+"active": "Fluazifop-p-butyl 15% + Haloxyfop-P-methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 280
+},
+{
+"trade": "فارينا EC % 24",
+"active": "Clethodim",
+"rate": "150 سم3/فدان",
+"page": 280
+},
+{
+"trade": "كواد رينت EC % 5",
+"active": "Quizalofop-P-ethyl",
+"rate": "500 سم3/فدان",
+"page": 280
+},
+{
+"trade": "هيرفى EC % 10.8",
+"active": "Haloxyfop-P-methyl",
+"rate": "600 سم3/فدان",
+"page": 280
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "ايكوبارت SC %2",
+"active": "Pyraflufen-ethyl",
+"rate": "200 سم3/فدان",
+"page": 279
+},
+{
+"trade": "برولوفين SC %2",
+"active": "Pyraflufen-ethyl",
+"rate": "250 سم3/فدان",
+"page": 279
+},
+{
+"trade": "كانزا هيرب SC %2",
+"active": "Pyraflufen-ethyl",
+"rate": "250 سم3/فدان",
+"page": 279
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أورسوماس (2) SC %25",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "أون بورد (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "استومج (1) EC % 33",
+"active": "Pendimethalin",
+"rate": "2.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "اكسيميت (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "النتورى (2) EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "انتش فور (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "اوكسيفين (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "ايفر جول (2) EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "بندا ستر (1) EC % 50",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "بندى (1) CS % 45",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "بنديث (1) EC % 33",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 278
+},
+{
+"trade": "تارجيت (2) SC %25",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "جامشا فن (2) EC %23.5",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "جولسان (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "جونيك (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "دلتافين (2) SC %48",
+"active": "Oxyfluorfen",
+"rate": "400 سم3/فدان",
+"page": 278
+},
+{
+"trade": "رسبكت (1) CS % 45",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "روثين (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "ستومب اكسترا (1) CS % 45.5",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "سمرش (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "سوبرتوب (1) EC % 33",
+"active": "Pendimethalin",
+"rate": "2.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "سوليال (2) EC %24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "صن بن (1) EC % 50",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 278
+},
+{
+"trade": "فارمفين (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "فلورو (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "فن فن (2) EC % 24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "كفرو تومب (1) CS % 45.5",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 278
+},
+{
+"trade": "موست مايكرو (1) CS % 36.5",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 278
+},
+{
+"trade": "ميتاجول (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "نصر جول سوير (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "نيل بومب (1) CS % 45",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 278
+},
+{
+"trade": "هيرب - كيل (2) EC%24",
+"active": "Oxyfluorfen",
+"rate": "750 سم3/فدان",
+"page": 278
+},
+{
+"trade": "هيربا لاين (1) EC % 33",
+"active": "Pendimethalin",
+"rate": "2.25 لتر/فدان",
+"page": 278
+},
+{
+"trade": "وريار (1) EC % 50",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 278
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الرجلة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 3,
+"img": "images/weeds/purslane.jpg",
+"latin": "Portulaca oleracea"
+}
+],
+"name": "البصل",
+"rows": 44
+},
+"pea": {
+"groups": [
+{
+"table": "حشائش البسلة",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أمبكس (1) EC% 48",
+"active": "Butralin",
+"rate": "2.5 لتر/فدان",
+"page": 325
+},
+{
+"trade": "كاسى WG% 80",
+"active": "Flumetsulom",
+"rate": "30 جم/فدان",
+"page": 325
+},
+{
+"trade": "كاسى بلس WG% 80",
+"active": "Flumetsulom",
+"rate": "30 جم/فدان",
+"page": 325
+},
+{
+"trade": "موست مايكرو (1) CS % 36.5",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 325
+},
+{
+"trade": "هربى توك (1) EC % 48",
+"active": "Butralin",
+"rate": "2.5 لتر/فدان",
+"page": 325
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الحندقوق",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/sweetclover.jpg",
+"latin": "Melilotus indicus"
+},
+{
+"ar": "الخبيزة",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/mallow.jpg",
+"latin": "Malva parviflora"
+},
+{
+"ar": "الخرفيش",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/milk-thistle.jpg",
+"latin": "Silybum marianum"
+},
+{
+"ar": "عيون القط",
+"cat": "عريضة الأوراق",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/pimpernel.jpg",
+"latin": "Anagallis arvensis"
+},
+{
+"ar": "الحامول",
+"cat": "متطفلة",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/dodder.jpg",
+"latin": "Cuscuta campestris"
+},
+{
+"ar": "الهالوك",
+"cat": "متطفلة",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/broomrape.jpg",
+"latin": "Orobanche crenata"
+},
+{
+"ar": "الخرطال",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/wild-oat.jpg",
+"latin": "Avena fatua"
+}
+],
+"name": "البسلة",
+"rows": 5
+},
+"peanut": {
+"groups": [
+{
+"table": "حشائش الفول السودانى",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "افي زيليد ماكس EC % 12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "1.5 لتر/فدان",
+"page": 310
+},
+{
+"trade": "اوبك اب ميكس EC % 22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 310
+},
+{
+"trade": "ايشرفوب EC % 15",
+"active": "Fluazifop-P. butyl",
+"rate": "1.5 لتر/فدان",
+"page": 310
+},
+{
+"trade": "بابلو EC % 24",
+"active": "Fomesafen 7% + Quizalofop-P. ethyl 2% + Bentazone 15%",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "برومايدى EC % 12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "1 لتر/فدان",
+"page": 310
+},
+{
+"trade": "بونو كال EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "بيندال EC % 22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 310
+},
+{
+"trade": "تري توب EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "تريباتس EC % 5",
+"active": "Quizalofop-P. ethyl",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "تكنوسلت EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "جرا س كيل EC % 12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "1 لتر/فدان",
+"page": 310
+},
+{
+"trade": "سيلفوب EC % 12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "1 لتر/فدان",
+"page": 310
+},
+{
+"trade": "فارينا EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "فلوريتوب سوير EC % 15",
+"active": "Fluazifop-P. butyl",
+"rate": "2 لتر/فدان",
+"page": 310
+},
+{
+"trade": "كليبنج EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "كوليچيو EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 310
+},
+{
+"trade": "ماكسن EC % 22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 310
+},
+{
+"trade": "موشن EC % 5",
+"active": "Quizalofop-P. ethyl",
+"rate": "1 لتر/فدان",
+"page": 310
+},
+{
+"trade": "هارد بوينت EC % 20",
+"active": "Quizalofop-P. ethyl",
+"rate": "125 سم3/فدان",
+"page": 310
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "بابلو (2) EC % 24",
+"active": "Fomesafen 7% + Quizalofop-P.ethyl 2% + Bentazone 15%",
+"rate": "1 لتر/فدان",
+"page": 309
+},
+{
+"trade": "شيتو اكسترا (1) SL % 24",
+"active": "MCPA 28.5% + Imazapic 2.5%",
+"rate": "400 سم3/فدان",
+"page": 309
+},
+{
+"trade": "فرونت (2) SC % 36",
+"active": "Diflufenican 3% + Pendimethalin 33%",
+"rate": "2.5 لتر/فدان",
+"page": 309
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "بابلو (1) EC % 24",
+"active": "Fomesafen 7% + Quizalofop-P.ethyl 2% + Bentazone 15%",
+"rate": "500 سم3/فدان",
+"page": 311
+},
+{
+"trade": "بنديفيكس (1) EC % 30",
+"active": "Pendimethalin",
+"rate": "1.25 لتر/فدان",
+"page": 311
+},
+{
+"trade": "رابطور (1) SL % 4",
+"active": "Imazamox",
+"rate": "500 سم3/فدان",
+"page": 311
+},
+{
+"trade": "سماش (1) EC % 18",
+"active": "Clomazone 11% + Fomesafen 5.5% + Quizalofop-P.ethyl 1.5%",
+"rate": "1.5 لتر/فدان",
+"page": 311
+},
+{
+"trade": "فايف اكس (2) WG % 70",
+"active": "Imazethapyr",
+"rate": "60 جم/فدان",
+"page": 311
+},
+{
+"trade": "فيست سوير (1) CS% 45.6",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 311
+},
+{
+"trade": "كابيتال (1) EC % 33",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 311
+}
+]
+},
+{
+"cat": "الحشائش النجيلية الحولية والمعمرة",
+"rows": [
+{
+"trade": "تايد كليثودم EC % 24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 313
+},
+{
+"trade": "سلکت سوير EC % 12.5",
+"active": "Clethodim",
+"rate": "1 لتر/فدان",
+"page": 313
+},
+{
+"trade": "فيوزيليد ماكس EC % 12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "1.5 لتر/فدان",
+"page": 313
+}
+]
+},
+{
+"cat": "حشيشة السعد",
+"rows": [
+{
+"trade": "ايمازا هيرب (2) SL % 24",
+"active": "Imazapic",
+"rate": "100 سم3/فدان",
+"page": 312
+},
+{
+"trade": "بيكويد (2) SL % 24",
+"active": "Imazapic",
+"rate": "100 سم3/فدان",
+"page": 312
+},
+{
+"trade": "دكتيلون (2) SL % 24",
+"active": "Imazapic",
+"rate": "100 سم3/فدان",
+"page": 312
+},
+{
+"trade": "ريسوف (2) SL % 24",
+"active": "Imazapic",
+"rate": "120 سم3/فدان",
+"page": 312
+},
+{
+"trade": "سيبروباج (2) EC % 36",
+"active": "Imazapic",
+"rate": "100 سم3/فدان",
+"page": 312
+},
+{
+"trade": "شيتو (1) SL % 24",
+"active": "Imazapic",
+"rate": "100 سم3/فدان",
+"page": 312
+},
+{
+"trade": "شيتو - بلس (2) SL % 24",
+"active": "Imazapic",
+"rate": "100 سم3/فدان",
+"page": 312
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الفول السوداني",
+"rows": 39
+},
+"potato": {
+"groups": [
+{
+"table": "حشائش البطاطس",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "ارسينول EC%12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "2 لتر/فدان",
+"page": 321
+},
+{
+"trade": "توكائا EC %10.8",
+"active": "Haloxyfop-P. methyl",
+"rate": "200 سم3/فدان",
+"page": 321
+},
+{
+"trade": "سوير فوتايد EC%15",
+"active": "Fluazifop-P. butyl",
+"rate": "1.4 لتر/فدان",
+"page": 321
+},
+{
+"trade": "فلوريتوب ماكس EC%15",
+"active": "Fluazifop-P. butyl",
+"rate": "1 لتر/فدان",
+"page": 321
+},
+{
+"trade": "كمالس OD %15",
+"active": "Clethodim 12% + Rimsulfuron 3%",
+"rate": "300 سم3/فدان",
+"page": 321
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "ايكوبارت SC % 2",
+"active": "Pyraflufen-ethyl",
+"rate": "250 سم3/فدان",
+"page": 320
+},
+{
+"trade": "باندا روك CS %38.7",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 320
+},
+{
+"trade": "تاموكس اكس SL %33",
+"active": "Flumetsulam 1% + MCPA 32%",
+"rate": "800 سم3/فدان",
+"page": 320
+},
+{
+"trade": "زونجى SL % 48",
+"active": "Bentazone",
+"rate": "1.25 لتر/فدان",
+"page": 320
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أرمادا (1) WG %75",
+"active": "Metribuzin",
+"rate": "240 جم/فدان",
+"page": 319
+},
+{
+"trade": "اكارى استب (3) CS %45",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 319
+},
+{
+"trade": "ايجيسكور (1) WP 70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "ترينتى (3) EC %33",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 319
+},
+{
+"trade": "تريوج (1)WP% 70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "تيتوس (2) DF %25",
+"active": "Rimsulfuron",
+"rate": "25 جم/فدان",
+"page": 319
+},
+{
+"trade": "داروزين (1) SC % 48",
+"active": "Metribuzin",
+"rate": "450 سم3/فدان",
+"page": 319
+},
+{
+"trade": "دياور (2) WG % 25",
+"active": "Rimsulfuron",
+"rate": "50 جم/فدان",
+"page": 319
+},
+{
+"trade": "رسبكت (3) CS%45",
+"active": "Pendimethalin",
+"rate": "1.5 لتر/فدان",
+"page": 319
+},
+{
+"trade": "رومتري (1)SC%48",
+"active": "Metribuzin",
+"rate": "450 سم3/فدان",
+"page": 319
+},
+{
+"trade": "ستاكور (1) WG %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "سنكور (1) SC %60",
+"active": "Metribuzin",
+"rate": "350 سم3/فدان",
+"page": 319
+},
+{
+"trade": "سوير فيو EC%48",
+"active": "Butralin",
+"rate": "2 لتر/فدان",
+"page": 319
+},
+{
+"trade": "سينودرد (1) WP%70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "سينى كور (1) WG%70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "فينوكس (1) SC %60",
+"active": "Metribuzin",
+"rate": "350 سم3/فدان",
+"page": 319
+},
+{
+"trade": "كوروكى (1) EC % 18",
+"active": "Clomazone 11% + Fomesafen 5.5% + Quizalofop-P.ethyl 1.5%",
+"rate": "1 لتر/فدان",
+"page": 319
+},
+{
+"trade": "مارين النصر (1)WG %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "مون بيج (1) EC % 48",
+"active": "Clomazone",
+"rate": "1 لتر/فدان",
+"page": 319
+},
+{
+"trade": "ميبوديتا (1) WP %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "ميتروبيوتيك (1)WP%70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "ميتريت (1) WP %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+},
+{
+"trade": "ميندورو (1)SC %48",
+"active": "Metribuzin",
+"rate": "450 سم3/فدان",
+"page": 319
+},
+{
+"trade": "هت كور (1) WP %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 319
+}
+]
+},
+{
+"cat": "الحشائش النجيلية الحولية والمعمرة",
+"rows": [
+{
+"trade": "أرسينول (1) EC %12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "2 لتر/فدان",
+"page": 321
+},
+{
+"trade": "بانتيرا (1) EC % 4",
+"active": "Quizalofop-P. tefuryl",
+"rate": "500 سم3/فدان",
+"page": 321
+},
+{
+"trade": "جاننت سوير (2) EC %10.8",
+"active": "Haloxyfop-P. methyl",
+"rate": "200 سم3/فدان",
+"page": 321
+},
+{
+"trade": "صن أزيبوب سوير (1) EC% 12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "2 لتر/فدان",
+"page": 321
+},
+{
+"trade": "هاى كلاس (1) EC%15",
+"active": "Fluazifop-P. butyl",
+"rate": "1.4 لتر/فدان",
+"page": 321
+},
+{
+"trade": "وان سايد (1) EC%15",
+"active": "Fluazifop-P. butyl",
+"rate": "1.4 لتر/فدان",
+"page": 321
+}
+]
+},
+{
+"cat": "تجفيف المجموع الخضرى للنبات",
+"rows": [
+{
+"trade": "أوبزت برو SL% 30",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "أوبزيت SL% 20",
+"active": "Glufosinate ammonium",
+"rate": "1.25 لتر/فدان",
+"page": 322
+},
+{
+"trade": "اجروستيو AS % 20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "بريك SL% 20",
+"active": "Diquat dibromide",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "بيرن أوت SL %20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "جلوفان SL% 20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "ديرساك SL% 37",
+"active": "Diquat dibromide",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "روكسان SL %20",
+"active": "Diquat dibromide",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "ريجانول SL%20(200)",
+"active": "Diquat dibromide",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "سكراتش اكسترا EC%40",
+"active": "Carfentrazone-ethyl",
+"rate": "70 سم3/فدان",
+"page": 322
+},
+{
+"trade": "سينارت AS % 20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "صن فورس SL%20",
+"active": "Diquat dibromide",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "فيدباك SL% 20",
+"active": "Diquat dibromide",
+"rate": "1.5 لتر/فدان",
+"page": 322
+},
+{
+"trade": "فيدباك بلس SL% 20",
+"active": "Diquat dibromide",
+"rate": "1 لتر/فدان",
+"page": 322
+},
+{
+"trade": "مون لايت SL% 20",
+"active": "Glufosinate ammonium",
+"rate": "1.5 لتر/فدان",
+"page": 322
+}
+]
+},
+{
+"cat": "حشيشة السعد",
+"rows": [
+{
+"trade": "ايبيكلس WG% 25",
+"active": "Rimsulfuron",
+"rate": "25 جم/فدان",
+"page": 323
+},
+{
+"trade": "بروند WG% 25",
+"active": "Rimsulfuron",
+"rate": "25 جم/فدان",
+"page": 323
+},
+{
+"trade": "ريبيكس WG %25",
+"active": "Rimsulfuron",
+"rate": "25 جم/فدان",
+"page": 323
+},
+{
+"trade": "ريمبرون WG %25",
+"active": "Rimsulfuron",
+"rate": "35 جم/فدان",
+"page": 323
+},
+{
+"trade": "ريموت WG %25",
+"active": "Rimsulfuron",
+"rate": "25 جم/فدان",
+"page": 323
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الجعضيض",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/sowthistle.jpg",
+"latin": "Sonchus oleraceus"
+},
+{
+"ar": "الخبيزة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/mallow.jpg",
+"latin": "Malva parviflora"
+},
+{
+"ar": "الرجلة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/purslane.jpg",
+"latin": "Portulaca oleracea"
+},
+{
+"ar": "الرمرام",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/lambsquarters.jpg",
+"latin": "Chenopodium album"
+},
+{
+"ar": "المداد",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/bindweed.jpg",
+"latin": "Convolvulus arvensis"
+},
+{
+"ar": "عرف الديك",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/pigweed.jpg",
+"latin": "Amaranthus retroflexus"
+},
+{
+"ar": "عصا الراعي",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 4,
+"img": "images/weeds/knotweed.jpg",
+"latin": "Polygonum aviculare"
+},
+{
+"ar": "الدنيبة",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 5,
+"img": "images/weeds/barnyardgrass.jpg",
+"latin": "Echinochloa crus-galli"
+},
+{
+"ar": "السعد",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 5,
+"img": "images/weeds/nutsedge.jpg",
+"latin": "Cyperus rotundus"
+},
+{
+"ar": "الكروان",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 5,
+"img": "images/weeds/crabgrass.jpg",
+"latin": "Digitaria sanguinalis"
+}
+],
+"name": "البطاطس",
+"rows": 59
+},
+"rice": {
+"groups": [
+{
+"table": "حشائش الأرز",
+"cats": [
+{
+"cat": "حشائش الأرز البدار (الدنينة - أبو ركبة - العجيرة)",
+"rows": [
+{
+"trade": "أجبسكا (3) EC % 17.2",
+"active": "Cyhalofop-butyl 16% + Florpyrauxifen-benzyl 1.2%",
+"rate": "1 لتر/فدان",
+"page": 297
+},
+{
+"trade": "أفويد (1) SL % 2",
+"active": "Bispyribac-sodium",
+"rate": "800 سم3/فدان",
+"page": 296
+},
+{
+"trade": "أورينتال (1) SC % 40",
+"active": "Bispyribac-sodium",
+"rate": "42 سم3/فدان",
+"page": 296
+},
+{
+"trade": "باكسجا (3) OD % 3.25",
+"active": "Florpyrauxifen-benzyl 1% + Penoxsulam 2%",
+"rate": "800 سم3/فدان",
+"page": 296
+},
+{
+"trade": "بيرلون (1) SL % 2",
+"active": "Bispyribac-sodium",
+"rate": "800 سم3/فدان",
+"page": 296
+},
+{
+"trade": "توب شوت (2) OD % 6",
+"active": "Penoxsulam 1% + Cyhalofop-butyl 5%",
+"rate": "1 لتر/فدان",
+"page": 296
+},
+{
+"trade": "ديفينكستون (3) EC % 2.5",
+"active": "Florpyrauxifen-benzyl",
+"rate": "500 سم3/فدان (رشة أولى) + 500 سم3/فدان بعد أسبوعين من الأولى",
+"page": 297
+},
+{
+"trade": "رابز ماستر بلس (2) OD % 6",
+"active": "Cyhalofop-butyl 5% + Penoxsulam 1%",
+"rate": "1 لتر/فدان",
+"page": 296
+},
+{
+"trade": "رايزوبات (1) SC % 10",
+"active": "Bispyribac-sodium",
+"rate": "160 سم3/فدان",
+"page": 297
+},
+{
+"trade": "روزيتا (2) OD %14",
+"active": "Clodinafop-butyl 10.5% + Bispyribac sodium 2% + Penoxsulam 1.5%",
+"rate": "750 سم3/فدان",
+"page": 297
+},
+{
+"trade": "رينبو (2) OD % 2.5",
+"active": "Penoxsulam",
+"rate": "400 سم3/فدان",
+"page": 297
+},
+{
+"trade": "ساتيرن (4) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 297
+},
+{
+"trade": "سانو النصر (4) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 297
+},
+{
+"trade": "سبيكترم (2) OD % 2.5",
+"active": "Penoxsulam",
+"rate": "400 سم3/فدان",
+"page": 296
+},
+{
+"trade": "سوير ويندو (2) EW % 7.5",
+"active": "Fenoxaprop-P-ethyl",
+"rate": "350 سم3/فدان",
+"page": 296
+},
+{
+"trade": "سيترون (4) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 297
+},
+{
+"trade": "سيكوبريد (4) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 296
+},
+{
+"trade": "كدرو سلام (2) OD % 2.5",
+"active": "Penoxsulam",
+"rate": "400 سم3/فدان",
+"page": 296
+},
+{
+"trade": "كفروسانيتر (4) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 297
+},
+{
+"trade": "كينوراك (1) WG % 75",
+"active": "Quinclorac",
+"rate": "300 جم/فدان",
+"page": 296
+},
+{
+"trade": "ليكويد جولد (2) OD % 29",
+"active": "Penoxsulam 3% + Fluoxypyr-meptyl 26%",
+"rate": "400 سم3/فدان",
+"page": 297
+},
+{
+"trade": "موريكس (2) OD % 18",
+"active": "Mesotrine 12% + Penoxsulam 6%",
+"rate": "250 سم3/فدان",
+"page": 296
+},
+{
+"trade": "نوفكت (3) EC %12",
+"active": "Cyhalofop-butyl 10% + Florpyrauxifen-benzyl 2%",
+"rate": "625 سم3/فدان",
+"page": 297
+},
+{
+"trade": "نوماراز (1) SC % 10",
+"active": "Bispyribac-sodium",
+"rate": "200 سم3/فدان",
+"page": 296
+},
+{
+"trade": "نومينى 2 (1) SL % 2",
+"active": "Bispyribac-sodium",
+"rate": "800 سم3/فدان",
+"page": 297
+},
+{
+"trade": "نومينى 3 (1) SL % 3",
+"active": "Bispyribac-sodium",
+"rate": "400 سم3/فدان",
+"page": 297
+},
+{
+"trade": "نومينى كزد 2 (1) SL % 2",
+"active": "Bispyribac-sodium",
+"rate": "800 سم3/فدان",
+"page": 297
+},
+{
+"trade": "نومينى كزد 3 (1) SL % 3",
+"active": "Bispyribac-sodium",
+"rate": "400 سم3/فدان",
+"page": 297
+},
+{
+"trade": "هيبرا توكس (5) OD %4",
+"active": "Penoxsulam 2% + Pyrazosulfuron-ethyl 2%",
+"rate": "500 سم3/فدان",
+"page": 297
+},
+{
+"trade": "هيروكسا (2) OD % 2.52",
+"active": "Penoxsulam",
+"rate": "400 سم3/فدان",
+"page": 297
+}
+]
+},
+{
+"cat": "حشائش الأرز البدار (العجيرة - السمار - السعد - عريضة الأوراق)",
+"rows": [
+{
+"trade": "أب جريد (1) SL % 46",
+"active": "MCPA 6% + Bentazone 40%",
+"rate": "1 لتر/فدان",
+"page": 300
+},
+{
+"trade": "اتاغرون (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "انيول (1) WG % 75",
+"active": "Halosulfuron-methyl",
+"rate": "20 جم/فدان",
+"page": 300
+},
+{
+"trade": "بازارجان (1) AS % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 300
+},
+{
+"trade": "بندار (1) OD % 13.6",
+"active": "Penoxsulam 1.6% + Triclopyr butotyl 12%",
+"rate": "900 سم3/فدان",
+"page": 300
+},
+{
+"trade": "تاموكس اكس (2) SL % 33",
+"active": "Flumetsulam 1% + MCPA 32%",
+"rate": "1 لتر/فدان",
+"page": 301
+},
+{
+"trade": "جيمبرون (1) AS % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "دازل (1) WG % 75",
+"active": "Halosulfuron-methyl",
+"rate": "20 جم/فدان",
+"page": 300
+},
+{
+"trade": "دربيل اكس ال (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "دريل (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 300
+},
+{
+"trade": "رايس ماستر (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "روزيتا (2) OD %14",
+"active": "Cyhalofop.butyl 10.5% + Bispyribac sodium 2% + Penoxulam 1.5%",
+"rate": "750 سم3/فدان",
+"page": 301
+},
+{
+"trade": "روزيتا - اكسترا (2) OD %14",
+"active": "Cyhalofop.butyl 10.5% + Bispyribac sodium 2% + Penoxulam 1.5%",
+"rate": "750 سم3/فدان",
+"page": 301
+},
+{
+"trade": "ريبير (3) TB % 18",
+"active": "Quinclorac 16.5% + Bensulfuron-methyl 1.5%",
+"rate": "1.25 كجم/فدان",
+"page": 300
+},
+{
+"trade": "ستارزايز (4) WP % 10",
+"active": "Pyrazosulfuron-ethyl",
+"rate": "80 جم/فدان",
+"page": 300
+},
+{
+"trade": "ستاليون (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "سوبر انبو (1) WG % 75",
+"active": "Halosulfuron -methyl",
+"rate": "25 جم/فدان",
+"page": 301
+},
+{
+"trade": "سونج رانج (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "سيريس (4) WP % 10",
+"active": "Pyrazosulfuron-ethyl",
+"rate": "80 جم/فدان",
+"page": 300
+},
+{
+"trade": "فورنت (4) SC % 36",
+"active": "Pendimethalin 33% + Diflufenican 3%",
+"rate": "2.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "كيتو ستوب (1) SL % 44",
+"active": "Bentazone 40% + Dicamba 4%",
+"rate": "1 لتر/فدان",
+"page": 301
+},
+{
+"trade": "ليكويد جولد (1) OD % 29",
+"active": "Fluroxypyr meptyl 26% + Penoxsulam 3%",
+"rate": "400 سم3/فدان",
+"page": 300
+},
+{
+"trade": "موريكس (2) OD % 18",
+"active": "Mesotrine 12% + Penoxsulam 6%",
+"rate": "250 سم3/فدان",
+"page": 301
+},
+{
+"trade": "ميلو جرام (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 300
+},
+{
+"trade": "نيترو توب (1) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 301
+},
+{
+"trade": "هيبراتوكس (2) OD % 4",
+"active": "Penoxsulam 2% + Pyrazosulfuron-ethyl 2%",
+"rate": "500 سم3/فدان",
+"page": 300
+}
+]
+},
+{
+"cat": "حشائش الأرز البدار (دنبية - أبو ركبة)",
+"rows": [
+{
+"trade": "ايشرى سوير (3) EW % 7.5",
+"active": "Fenoxaprop-P.ethyl",
+"rate": "350 سم3/فدان",
+"page": 299
+},
+{
+"trade": "باروكا (1) EC % 10",
+"active": "Cyhalofop-butyl",
+"rate": "1.2 لتر/فدان",
+"page": 299
+},
+{
+"trade": "برادا (1) WP % 30",
+"active": "Bensulfuron-methyl 12% + Bispyribac sodium 18%",
+"rate": "200 جم/فدان",
+"page": 299
+},
+{
+"trade": "بندار (2) OD % 13.6",
+"active": "Penoxsulam 1.6% + Triclopyr. butotyl 12%",
+"rate": "900 سم3/فدان",
+"page": 299
+},
+{
+"trade": "ثانوس (1) OD % 17",
+"active": "Cyhalofop-butyl.7% + Quinclorac 10%",
+"rate": "1 لتر/فدان",
+"page": 299
+},
+{
+"trade": "فوجال (1) WP % 30",
+"active": "Bispyribac-sodium",
+"rate": "70 جم/فدان",
+"page": 299
+},
+{
+"trade": "كان كان (1) EC % 10",
+"active": "Cyhalofop-butyl",
+"rate": "1.2 لتر/فدان",
+"page": 299
+},
+{
+"trade": "كورنيكا (2) EW % 12",
+"active": "Cyhalofop-butyl 10.5% + Fenoxaprop-P.ethyl 1.5%",
+"rate": "850 سم3/فدان",
+"page": 299
+},
+{
+"trade": "كوين (1) WG % 75",
+"active": "Quinclorac",
+"rate": "300 جم/فدان",
+"page": 299
+}
+]
+},
+{
+"cat": "حشائش الأرز البدار (دنبية - ابو ركبة - عجيرة - عريضة الاوراق)",
+"rows": [
+{
+"trade": "اجبسكا (2) EC % 17.2",
+"active": "Florpyrauxifen-benzyl 1.2% + Cyhalofop-butyl 16%",
+"rate": "1 لتر/فدان",
+"page": 298
+},
+{
+"trade": "تونيكل (1) EC % 7.5",
+"active": "Fenoxaprop-P-ethyl",
+"rate": "350 سم3/فدان",
+"page": 298
+},
+{
+"trade": "روزيتا - اكسترا (1) SL %14",
+"active": "Bispyribac sodium 2% + Cyhalofop-butyl 10.5% + Penoxsulam 1.5%",
+"rate": "600 سم3/فدان",
+"page": 298
+},
+{
+"trade": "ريسينيت (4) OD % 20",
+"active": "Cyhalofop-butyl",
+"rate": "1.2 لتر/فدان",
+"page": 298
+},
+{
+"trade": "ستامببر (6) EC % 36",
+"active": "Propanil",
+"rate": "4 لتر/فدان",
+"page": 298
+},
+{
+"trade": "سيادا (3) WG % 75",
+"active": "Fenoxasulfone",
+"rate": "100 جم/فدان",
+"page": 298
+},
+{
+"trade": "فلورش (5) OD % 6",
+"active": "Penoxsulam",
+"rate": "1 لتر/فدان",
+"page": 298
+},
+{
+"trade": "فليكسيم (5) OD % 2.5",
+"active": "Penoxsulam",
+"rate": "400 سم3/فدان",
+"page": 298
+},
+{
+"trade": "فينو سوير (1) EC % 6.9",
+"active": "Fenoxaprop-P-ethyl",
+"rate": "350 سم3/فدان",
+"page": 298
+},
+{
+"trade": "يازوكا - اكسترا (4) EW % 10",
+"active": "Cyhalofop-butyl",
+"rate": "1.2 لتر/فدان",
+"page": 298
+}
+]
+},
+{
+"cat": "حشائش الأرز الشتل (الدنينة - أبو ركبة - العجيرة)",
+"rows": [
+{
+"trade": "بريتاج EC % 30",
+"active": "Pretilachlor",
+"rate": "500 سم3/فدان",
+"page": 293
+},
+{
+"trade": "بندرا (1) OD %13.6",
+"active": "Penoxulam 1.6% + Triclopyr-butotyl 12%",
+"rate": "900 سم3/فدان",
+"page": 294
+},
+{
+"trade": "جراتيت (1) SC % 24",
+"active": "Penoxulam",
+"rate": "35 سم3/فدان",
+"page": 293
+},
+{
+"trade": "خالى باك (2) EC % 24",
+"active": "Penoxulam",
+"rate": "70 سم3/فدان",
+"page": 294
+},
+{
+"trade": "روزيتا (2) OD %14",
+"active": "Cylhalofop-butyl 10.5% + Bispyribac sodium 2% + Penoxulam 1.5%",
+"rate": "600 سم3/فدان",
+"page": 293
+},
+{
+"trade": "ساتن (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "ساتينو (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "سانيترون (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "سهيلاورد (3) EC % 10",
+"active": "Cyhalofop-butyl",
+"rate": "1.5 لتر/فدان",
+"page": 293
+},
+{
+"trade": "سيترون (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "سيدا WG % 75",
+"active": "Fenoxasulfone",
+"rate": "100 جم/فدان",
+"page": 293
+},
+{
+"trade": "شنيل - بلس (2) EC % 50.5",
+"active": "Carfentrazone-ethyl 0.5% + Thiobencarb 50%",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "شنيل اكسترا (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "كاتنا لوكر (3) EW % 10",
+"active": "Cyhalofop-butyl",
+"rate": "1.2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "كفروسانيتر (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "كنجارد (1) WG % 75",
+"active": "Quinclorac",
+"rate": "200 جم/فدان",
+"page": 293
+},
+{
+"trade": "كورنيك (2) EW %12",
+"active": "Cyhalofop-butyl 10.5% + Fluazifop -p- butyl 1.5%",
+"rate": "850 سم3/فدان",
+"page": 294
+},
+{
+"trade": "هورى ساتينو (2) EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 293
+},
+{
+"trade": "وابريت (2) EC % 20",
+"active": "Cyhalofop-butyl",
+"rate": "1.2 لتر/فدان",
+"page": 294
+},
+{
+"trade": "يونيكرس - اكس (2) WP % 40",
+"active": "Bispyribac sodium 10% + Clodinafop-butyl 30%",
+"rate": "250 جم/فدان",
+"page": 293
+}
+]
+},
+{
+"cat": "حشائش الأرز الشتل (العجيرة - السمار - السعد - عريضة الأوراق)",
+"rows": [
+{
+"trade": "انيول (1) WG % 75",
+"active": "Halosulfuron-methyl",
+"rate": "20 جم/فدان",
+"page": 295
+},
+{
+"trade": "بازارجان (2) AS % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+},
+{
+"trade": "بازاسيف (2) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+},
+{
+"trade": "بازرات (2) AS % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+},
+{
+"trade": "برادا (1) WP % 30",
+"active": "Bensulfuron-methyl 12% + Bispyribac sodium 18%",
+"rate": "100 جم/فدان",
+"page": 295
+},
+{
+"trade": "برايفت توب (2) SL % 48",
+"active": "Bentazone",
+"rate": "1 لتر/فدان",
+"page": 295
+},
+{
+"trade": "بنتوس (2) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+},
+{
+"trade": "بنتومكاس (2) AS % 48",
+"active": "Bentazone",
+"rate": "1 لتر/فدان",
+"page": 295
+},
+{
+"trade": "بندار (2) OD % 13.6",
+"active": "Penoxulam 1.6% + Triclopyr butotyl 12%",
+"rate": "900 سم3/فدان",
+"page": 295
+},
+{
+"trade": "جراتيت (5) SC % 24",
+"active": "Penoxsulam",
+"rate": "70 سم3/فدان",
+"page": 295
+},
+{
+"trade": "روزيتا (1) OD %14",
+"active": "Cylhalofop-butyl 10.5% + Bispyribac sodium 2% + Penoxulam 1.5%",
+"rate": "600 سم3/فدان",
+"page": 295
+},
+{
+"trade": "روزيتا - اكسترا (1) OD %14",
+"active": "Cylhalofop-butyl 10.5% + Bispyribac sodium 2% + Penoxulam 1.5%",
+"rate": "600 سم3/فدان",
+"page": 295
+},
+{
+"trade": "ريبوكال (1) WG % 75",
+"active": "Halosulfuron-methyl",
+"rate": "20 جم/فدان",
+"page": 295
+},
+{
+"trade": "ريتو (1) WG % 60",
+"active": "Bensulfuron-methyl",
+"rate": "50 جم/فدان",
+"page": 295
+},
+{
+"trade": "سوبر دايز (1) WP % 36",
+"active": "Quinclorac 33% + Bensulfuron-methyl 3%",
+"rate": "650 جم/فدان",
+"page": 295
+},
+{
+"trade": "سيريس (3) WP % 10",
+"active": "Pyrazosulfuron-ethyl",
+"rate": "80 جم/فدان",
+"page": 295
+},
+{
+"trade": "فايرتن (3) WP % 10",
+"active": "Pyrazosulfuron-ethyl",
+"rate": "80 جم/فدان",
+"page": 295
+},
+{
+"trade": "فرونت (4) SC % 36",
+"active": "Diflufenican 3% + Pendimethalin 33%",
+"rate": "1 لتر/فدان",
+"page": 295
+},
+{
+"trade": "فوجال - اكسترا (1) WP % 34",
+"active": "Bispyribac sodium 30% + Carfentrazone-ethyl 4%",
+"rate": "70 جم/فدان",
+"page": 295
+},
+{
+"trade": "لوراج (2) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+},
+{
+"trade": "لوندرا (2) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+},
+{
+"trade": "مادبون (2) SL % 48",
+"active": "Bentazone",
+"rate": "1.5 لتر/فدان",
+"page": 295
+}
+]
+},
+{
+"cat": "حشائش مشاتل الأرز (الدنينة - أبو ركبة - العجيرة)",
+"rows": [
+{
+"trade": "شنيل - بلس EC % 50.5",
+"active": "Carfentrazone-ethyl 0.5% + Thiobencarb 50%",
+"rate": "2 لتر/فدان",
+"page": 292
+},
+{
+"trade": "شنيل اكسترا EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 292
+},
+{
+"trade": "كفروسانيتر EC % 50",
+"active": "Thiobencarb",
+"rate": "2 لتر/فدان",
+"page": 292
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "الأرز",
+"rows": 120
+},
+"seedmelon": {
+"groups": [
+{
+"table": "حشائش بطيخ اللب",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "ايفرستوب SC %45",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 329
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "بطيخ اللب",
+"rows": 1
+},
+"soybean": {
+"groups": [
+{
+"table": "حشائش فول الصويا",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "كادر EC % 60",
+"active": "Imazethapyr 45% + Chlorimuron - methyl 15%",
+"rate": "40 جم/فدان",
+"page": 314
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "فول الصويا",
+"rows": 1
+},
+"sugarbeet": {
+"groups": [
+{
+"table": "حشائش بنجر السكر",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "بريتينج (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "تجرو اكس ال (1) EC % 26",
+"active": "Desmedipham 10% + Phenmedipham 10% + Haloxyfop-P.methyl 6%",
+"rate": "1 لتر/فدان",
+"page": 287
+},
+{
+"trade": "جالنت سوير (1) EC % 10.8",
+"active": "Haloxyfop-P.methyl",
+"rate": "200 سم3/فدان",
+"page": 286
+},
+{
+"trade": "جياكو (1) EC % 10.8",
+"active": "Haloxyfop-P.methyl",
+"rate": "500 سم3/فدان",
+"page": 286
+},
+{
+"trade": "روغانوس (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "سلکت سوير (2) EC % 12.5",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 286
+},
+{
+"trade": "سى - فاكتور (1) EC %22.5",
+"active": "Fluazifop-P. butyl 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "250 سم3/فدان",
+"page": 286
+},
+{
+"trade": "سينسال (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "فارينا (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "فوكس الترا (2) EC % 10",
+"active": "Cycloxydim",
+"rate": "850 سم3/فدان",
+"page": 287
+},
+{
+"trade": "فولتيف (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "كانوتيد (2) EC % 12",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 287
+},
+{
+"trade": "كليكتار (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "لكت يونج (2) EC % 24",
+"active": "Clethodim",
+"rate": "260 سم3/فدان",
+"page": 287
+},
+{
+"trade": "نماكلير (2) EC % 24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 287
+},
+{
+"trade": "نيوتجرو - اكس (1) EC %27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.5% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 287
+},
+{
+"trade": "هالونوب (1) EC % 10.8",
+"active": "Haloxyfop-P.methyl",
+"rate": "500 سم3/فدان",
+"page": 286
+},
+{
+"trade": "هورتيابل (1) EC % 10.8",
+"active": "Haloxyfop-P.methyl",
+"rate": "500 سم3/فدان",
+"page": 287
+},
+{
+"trade": "هورى ماكس (2) EC % 12",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 287
+},
+{
+"trade": "هيرفى (1) EC % 10.8",
+"active": "Haloxyfop-P.methyl",
+"rate": "400 سم3/فدان",
+"page": 287
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "بلاتينوم (1) EC %27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "بيتا سانا برايو (2) SC % 20.5",
+"active": "Desmedipham 1.5% + Ethofumesate 11.5% + Phenmedipham 7.5%",
+"rate": "900-900 سم3/فدان",
+"page": 285
+},
+{
+"trade": "بيتانال ماكس برو (3) OD % 20.9",
+"active": "Desmedipham 4.7% + Ethofumesate 7.5% + Phenmedipham 6% + Lenacil 2.7%",
+"rate": "650 سم3/فدان",
+"page": 285
+},
+{
+"trade": "بيتو (1) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "تجرو (1) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "تريومكس (1) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "فلوسام (1) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "كاتيف (1) EC % 24.7",
+"active": "Phenmedipham 9.1% + Desmedipham 7.1% + Ethofumesate 11.2%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "كفرو فرست (4) WG % 75",
+"active": "Metamitron",
+"rate": "2 جم/فدان",
+"page": 286
+},
+{
+"trade": "كودياك (1) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان (عزقة واحدة)",
+"page": 285
+},
+{
+"trade": "مالتى هيتس (1) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 285
+},
+{
+"trade": "ميتو (4) SC % 70",
+"active": "Metamitron",
+"rate": "600 سم3/فدان",
+"page": 286
+},
+{
+"trade": "هودى كينج EC % 24.7",
+"active": "Phenmedipham 9.1% + Desmedipham 7.1% + Ethofumesate 11.2%",
+"rate": "1 لتر/فدان",
+"page": 285
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "بيتانال ماكس برو (1) OD % 20.9",
+"active": "Desmedipham 4.7% + Ethofumesate 7.5% + Phenmedipham 6% + Lenacil 2.7%",
+"rate": "650 سم3/فدان",
+"page": 283
+},
+{
+"trade": "بيسون (2) SE % 40",
+"active": "Desmedipham 5% + Ethofumesate 20% + Phenmedipham 15%",
+"rate": "1.25 لتر/فدان",
+"page": 283
+},
+{
+"trade": "بيلار جولد (3) CS % 48",
+"active": "S-metolachlor",
+"rate": "850 سم3/فدان",
+"page": 283
+},
+{
+"trade": "تجرو (2) EC % 27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.2% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 283
+},
+{
+"trade": "تجرو اكس ال (2) EC %26",
+"active": "Desmedipham 10% + Phenmedipham 10% + Haloxyfop-P-methyl 6%",
+"rate": "1 لتر/فدان",
+"page": 284
+},
+{
+"trade": "جولتكس (3) SC % 70",
+"active": "Metamitron",
+"rate": "2 لتر/فدان",
+"page": 283
+},
+{
+"trade": "جولتكس بلس (1) SC % 50",
+"active": "Ethofumesate 15% + Metamitron 35%",
+"rate": "1.5 لتر/فدان",
+"page": 283
+},
+{
+"trade": "جياكو (2) EC %10.8",
+"active": "Haloxyfop-P-methyl",
+"rate": "450 سم3/فدان",
+"page": 284
+},
+{
+"trade": "دايزر (3) EC %96.4",
+"active": "S. metolachlor",
+"rate": "700 سم3/فدان",
+"page": 284
+},
+{
+"trade": "رسبكت (3) CS %45",
+"active": "Pendimethalin",
+"rate": "1 لتر/فدان",
+"page": 284
+},
+{
+"trade": "سونت (3) EC % 96",
+"active": "S-metolachlor",
+"rate": "500 سم3/فدان (اراضى رملية)",
+"page": 283
+},
+{
+"trade": "كونفيزو وان (4) OD % 8",
+"active": "Foramsulfuron 5% + Thiencarbazone-methyl 3%",
+"rate": "400 سم3/فدان + 200 سم3/فدان",
+"page": 283
+},
+{
+"trade": "نيوتجرو - اكس (1) EC %27.4",
+"active": "Desmedipham 7.1% + Ethofumesate 11.5% + Phenmedipham 9.1%",
+"rate": "1 لتر/فدان",
+"page": 284
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الحماض",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 13,
+"img": "images/weeds/dock.jpg",
+"latin": "Rumex dentatus"
+},
+{
+"ar": "الحندقوق",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 13,
+"img": "images/weeds/sweetclover.jpg",
+"latin": "Melilotus indicus"
+},
+{
+"ar": "الرمرام",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 13,
+"img": "images/weeds/lambsquarters.jpg",
+"latin": "Chenopodium album"
+},
+{
+"ar": "المداد",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 13,
+"img": "images/weeds/bindweed.jpg",
+"latin": "Convolvulus arvensis"
+}
+],
+"name": "بنجر السكر",
+"rows": 46
+},
+"sugarcane": {
+"groups": [
+{
+"table": "حشائش قصب السكر",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "ديناميك WG % 70",
+"active": "Amicarbazone",
+"rate": "700 جم/فدان",
+"page": 308
+},
+{
+"trade": "لوماكس SE % 53.75",
+"active": "Mesotrione 3.75% + S-metolachlor 37.5% + Terbuthylazine12.5%",
+"rate": "1.7 لتر/فدان",
+"page": 308
+}
+]
+},
+{
+"cat": "الحشائش عريضة الأوراق (الشبيط - الرجلة - أم اللبن - العليق)",
+"rows": [
+{
+"trade": "جارلون EC % 48.4",
+"active": "Triclopyr-butotyl",
+"rate": "400 سم3/فدان",
+"page": 307
+},
+{
+"trade": "ستارين EC % 20",
+"active": "Fluoxypyr",
+"rate": "400 سم3/فدان",
+"page": 307
+},
+{
+"trade": "صن فول أجرى EC % 48",
+"active": "Triclopyr",
+"rate": "500 سم3/فدان",
+"page": 307
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الزمير",
+"cat": "نجيلية",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/johnsongrass.jpg",
+"latin": "Sorghum halepense"
+}
+],
+"name": "قصب السكر",
+"rows": 5
+},
+"sunflower": {
+"groups": [
+{
+"table": "حشائش دوار الشمس",
+"cats": [
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "استوما سوير EC % 50",
+"active": "Pendimethalin",
+"rate": "2.25 لتر/فدان",
+"page": 291
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "دوار الشمس",
+"rows": 1
+},
+"sweetpotato": {
+"groups": [
+{
+"table": "حشائش البطاطا",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "بيور بفايد EC %24",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 324
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "الفاتوب AS% 48",
+"active": "Bentazone",
+"rate": "500 سم3/فدان",
+"page": 326
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أرتومب EC%30",
+"active": "Pendimethalin",
+"rate": "2.5 لتر/فدان",
+"page": 324
+},
+{
+"trade": "نيوندا EC%50",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 324
+}
+]
+}
+]
+}
+],
+"species": [],
+"name": "البطاطا",
+"rows": 4
+},
+"tomato": {
+"groups": [
+{
+"table": "حشائش الطماطم",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "ايفدينس EC %24",
+"active": "Clethodim",
+"rate": "260 سم3/فدان",
+"page": 316
+},
+{
+"trade": "تارجا سوير EC %5",
+"active": "Quizalofop-P.ethyl",
+"rate": "500 سم3/فدان",
+"page": 316
+},
+{
+"trade": "تاندرا EC % 10",
+"active": "Propaquizafop",
+"rate": "350 سم3/فدان",
+"page": 316
+},
+{
+"trade": "تورجى EC %5",
+"active": "Quizalofop-P.ethyl",
+"rate": "500 سم3/فدان",
+"page": 316
+},
+{
+"trade": "تونيكل EC% 7.5",
+"active": "Fenoxaprop-P.ethyl",
+"rate": "500 سم3/فدان",
+"page": 316
+},
+{
+"trade": "جاننت سوير EC %10.8",
+"active": "Haloxyfop-P.methyl",
+"rate": "300 سم3/فدان",
+"page": 316
+},
+{
+"trade": "جرانوف EC%22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 316
+},
+{
+"trade": "جومبال EC%22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 316
+},
+{
+"trade": "ديا مونديوم EC %36",
+"active": "Clethodim",
+"rate": "400 سم3/فدان",
+"page": 316
+},
+{
+"trade": "سلکت سوير EC%12.5",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 316
+},
+{
+"trade": "سيكريت EC%12",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 316
+},
+{
+"trade": "صنديوم سوير EC%12.5",
+"active": "Clethodim",
+"rate": "500 سم3/فدان",
+"page": 316
+},
+{
+"trade": "فارينا EC %24",
+"active": "Clethodim",
+"rate": "250 سم3/فدان",
+"page": 316
+},
+{
+"trade": "فاين EC%22.5",
+"active": "Clethodim 15% + Haloxyfop-P.methyl 7.5%",
+"rate": "400 سم3/فدان",
+"page": 316
+},
+{
+"trade": "فرينو EC%24",
+"active": "Clethodim",
+"rate": "260 سم3/فدان",
+"page": 316
+},
+{
+"trade": "كمالس OD %15",
+"active": "Clethodim 12% + Rimsulfuron 3%",
+"rate": "400 سم3/فدان",
+"page": 316
+},
+{
+"trade": "ميورا EC%12.5",
+"active": "Quizalofop-P. ethyl",
+"rate": "200 سم3/فدان",
+"page": 316
+},
+{
+"trade": "ويب سوير EW % 7.5",
+"active": "Fenoxaprop-P.butyl",
+"rate": "500 سم3/فدان",
+"page": 316
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "باندا رون SC %45.5",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 315
+},
+{
+"trade": "باندور SC % 60",
+"active": "Aclonifen",
+"rate": "1.25 لتر/فدان",
+"page": 315
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أرماد (1)WG%75",
+"active": "Metribuzin",
+"rate": "240 جم/فدان",
+"page": 317
+},
+{
+"trade": "اسندا (2) CS % 45",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 317
+},
+{
+"trade": "بيندا كالير (2) CS %45",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 317
+},
+{
+"trade": "تموزين (1) WP %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 317
+},
+{
+"trade": "جروستوب (2) EC %50",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 317
+},
+{
+"trade": "رسبكت (2) CS % 45",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 317
+},
+{
+"trade": "ستيبور (1) WP%70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 317
+},
+{
+"trade": "سنكور (1) SC %60",
+"active": "Metribuzin",
+"rate": "350 سم3/فدان",
+"page": 317
+},
+{
+"trade": "سينساتيو (2) CS %45",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 317
+},
+{
+"trade": "شورت كت OD %15",
+"active": "Clethodim 12% + Rimsulfuron 3%",
+"rate": "500 سم3/فدان",
+"page": 317
+},
+{
+"trade": "فيرد بكور (1) WG %70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 317
+},
+{
+"trade": "موست (2) SC % 45.5",
+"active": "Pendimethalin",
+"rate": "1.7 لتر/فدان",
+"page": 317
+},
+{
+"trade": "ميتا - تومب (2) EC%33",
+"active": "Pendimethalin",
+"rate": "2 لتر/فدان",
+"page": 317
+},
+{
+"trade": "يونيومارك (1) WG%70",
+"active": "Metribuzin",
+"rate": "300 جم/فدان",
+"page": 317
+}
+]
+},
+{
+"cat": "الحشائش النجيلية الحولية والمعمرة",
+"rows": [
+{
+"trade": "فيوزيليد ماكس EC%12.5",
+"active": "Fluazifop-P. butyl",
+"rate": "1.5 لتر/فدان",
+"page": 318
+}
+]
+},
+{
+"cat": "السعد",
+"rows": [
+{
+"trade": "بروند EC %25",
+"active": "Rimsulfuron",
+"rate": "35 جم/فدان",
+"page": 318
+},
+{
+"trade": "كمالس OD %15",
+"active": "Clethodim 12% + Rimsulfuron 3%",
+"rate": "250 سم3/فدان",
+"page": 318
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الجعضيض",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 2,
+"img": "images/weeds/sowthistle.jpg",
+"latin": "Sonchus oleraceus"
+},
+{
+"ar": "الخبيزة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 2,
+"img": "images/weeds/mallow.jpg",
+"latin": "Malva parviflora"
+},
+{
+"ar": "الرجلة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 2,
+"img": "images/weeds/purslane.jpg",
+"latin": "Portulaca oleracea"
+},
+{
+"ar": "الرمرام",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 2,
+"img": "images/weeds/lambsquarters.jpg",
+"latin": "Chenopodium album"
+},
+{
+"ar": "المداد",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 2,
+"img": "images/weeds/bindweed.jpg",
+"latin": "Convolvulus arvensis"
+},
+{
+"ar": "عرف الديك",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 2,
+"img": "images/weeds/pigweed.jpg",
+"latin": "Amaranthus retroflexus"
+},
+{
+"ar": "الحامول",
+"cat": "متطفلة",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/dodder.jpg",
+"latin": "Cuscuta campestris"
+},
+{
+"ar": "الهالوك",
+"cat": "متطفلة",
+"cat_book": "عريضة الأوراق ونجيلية معًا",
+"specific": false,
+"n": 0,
+"img": "images/weeds/broomrape.jpg",
+"latin": "Orobanche crenata"
+},
+{
+"ar": "أبو ذيل",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 18,
+"img": "images/weeds/green-foxtail.jpg",
+"latin": "Setaria viridis"
+},
+{
+"ar": "الدنيبة",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 18,
+"img": "images/weeds/barnyardgrass.jpg",
+"latin": "Echinochloa crus-galli"
+},
+{
+"ar": "السعد",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 18,
+"img": "images/weeds/nutsedge.jpg",
+"latin": "Cyperus rotundus"
+},
+{
+"ar": "الكروان",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 18,
+"img": "images/weeds/crabgrass.jpg",
+"latin": "Digitaria sanguinalis"
+},
+{
+"ar": "نجيل الهند",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 18,
+"img": "images/weeds/goosegrass.jpg",
+"latin": "Eleusine indica"
+}
+],
+"name": "الطماطم",
+"rows": 37
+},
+"wheat": {
+"groups": [
+{
+"table": "حشائش القمح",
+"cats": [
+{
+"cat": "الحشائش الحولية النجيلية",
+"rows": [
+{
+"trade": "أودى اكسل (2) OD %10",
+"active": "Pinoxaden",
+"rate": "250 سم3/فدان",
+"page": 272
+},
+{
+"trade": "إكسيل (2) EC %5",
+"active": "Pinoxaden",
+"rate": "500 سم3/فدان",
+"page": 272
+},
+{
+"trade": "اتيلوب (3) EC%10",
+"active": "Clodinafop propargyl",
+"rate": "200 سم3/فدان",
+"page": 272
+},
+{
+"trade": "افانتش (1) WG %40",
+"active": "Tralkoxydim",
+"rate": "250 جم/فدان",
+"page": 272
+},
+{
+"trade": "اكتشن (3) WP % 15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "الازم (1) EW %7.5",
+"active": "Fenoxaprop-P.ethyl",
+"rate": "500 سم3/فدان",
+"page": 273
+},
+{
+"trade": "الدر (3) WP % 15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "برودواى ستار WG %8.5 + سيرفر (5) SL % 72",
+"active": "Florasulam 1.42% + Pyroxysulam 7.08%",
+"rate": "110 جم/فدان + 200 سم3 مادة ناشرة",
+"page": 272
+},
+{
+"trade": "تراكسوس (2) EC%5",
+"active": "Clodinafop-propargyl 2.5% + Pinoxaden 2.5%",
+"rate": "500 سم3/فدان",
+"page": 272
+},
+{
+"trade": "توبكان (3) WP%15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "توبيك (3) WP%15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "دارو (3) WP %15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "ساكورا (6) WG % 85",
+"active": "Pyroxasulfone",
+"rate": "750 سم3/فدان",
+"page": 273
+},
+{
+"trade": "سانتو (1) EC%17.5",
+"active": "Fenoxaprop-P.ethyl 7.5% + Tralkoxydim 10%",
+"rate": "400 سم3/فدان",
+"page": 273
+},
+{
+"trade": "سبين توب (1) EC %10",
+"active": "Tralkoxydim",
+"rate": "500 سم3/فدان",
+"page": 272
+},
+{
+"trade": "سولك (3) WP %15",
+"active": "Clodinafop-propargyl",
+"rate": "140 جم/فدان",
+"page": 273
+},
+{
+"trade": "شاينسو (4) EC % 21.5",
+"active": "Carfentrazone-ethyl 4% + Fenoxaprop-P.ethyl 7.5% + Tralkoxydim 10%",
+"rate": "400 سم3/فدان",
+"page": 272
+},
+{
+"trade": "فيوتشر (4) EW%7.5",
+"active": "Fenoxaprop-P.ethyl",
+"rate": "500 سم3/فدان",
+"page": 273
+},
+{
+"trade": "فيوتشر اكسترا (4) EC %9.5",
+"active": "Carfentrazone-ethyl 2% + Fenoxaprop-P. ethyl 7.5%",
+"rate": "500 سم3/فدان",
+"page": 272
+},
+{
+"trade": "كاسترو اب (1) EW%7.5",
+"active": "Fenoxaprop-P.ethyl",
+"rate": "500 سم3/فدان",
+"page": 273
+},
+{
+"trade": "كانزا روك (3) EC %10",
+"active": "Clodinafop-propargyl 6% + Pinoxaden 4%",
+"rate": "250 سم3/فدان",
+"page": 273
+},
+{
+"trade": "كانزا فوب (3) WP%15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "كذروبات (3) WP %15",
+"active": "Clodinafop propargyl",
+"rate": "140 جم/فدان",
+"page": 272
+},
+{
+"trade": "كشروكال (3) EC %10",
+"active": "Carfentrazone-ethyl 6% + Pinoxaden 4%",
+"rate": "350 سم3/فدان",
+"page": 273
+},
+{
+"trade": "كوبان (3) EC%24",
+"active": "Clodinafop-propargyl",
+"rate": "100 سم3/فدان",
+"page": 273
+},
+{
+"trade": "كوبيك سوير (3) EC %24",
+"active": "Clodinafop propargyl",
+"rate": "100 سم3/فدان",
+"page": 272
+},
+{
+"trade": "هاى تاتش (3) WP%15",
+"active": "Clodinafop-propargyl",
+"rate": "140 جم/فدان",
+"page": 273
+},
+{
+"trade": "هاى تشانج (2) EC %5",
+"active": "Pinoxaden",
+"rate": "500 سم3/فدان",
+"page": 272
+},
+{
+"trade": "هربيئو (3) EC%24",
+"active": "Clodinafop-propargyl",
+"rate": "100 سم3/فدان",
+"page": 273
+},
+{
+"trade": "هودن (3) WP%15",
+"active": "Clodinafop-propargyl",
+"rate": "140 جم/فدان",
+"page": 273
+},
+{
+"trade": "هورى بيك (2) EC %5",
+"active": "Pinoxaden",
+"rate": "500 سم3/فدان",
+"page": 272
+},
+{
+"trade": "هيرو (3) WP%15",
+"active": "Clodinafop-propargyl",
+"rate": "140 جم/فدان",
+"page": 273
+},
+{
+"trade": "وان تاتش (3) WP%15",
+"active": "Clodinafop-propargyl",
+"rate": "140 جم/فدان",
+"page": 273
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق",
+"rows": [
+{
+"trade": "الييسش (2) WG %66",
+"active": "Diflufenican 60% + Metsulfuron-methyl 6%",
+"rate": "40 جم/فدان",
+"page": 270
+},
+{
+"trade": "اونوستار (1) DF %75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 269
+},
+{
+"trade": "بانيو (1) SC % 17.5",
+"active": "Florasulam 7.5% + Flumetsulam 10%",
+"rate": "30 سم3/فدان",
+"page": 269
+},
+{
+"trade": "برومو كانزا (2) EC%25",
+"active": "Bromoxynil octanoate",
+"rate": "1 لتر/فدان",
+"page": 269
+},
+{
+"trade": "بروموزد (2) EC %24",
+"active": "Bromoxynil octanoate",
+"rate": "1 لتر/فدان",
+"page": 270
+},
+{
+"trade": "برومينال دبليو (2) EC %24",
+"active": "Bromoxynil octanoate",
+"rate": "1 لتر/فدان",
+"page": 269
+},
+{
+"trade": "بروناتس (2) EC %24",
+"active": "Bromoxynil octanoate",
+"rate": "1 لتر/فدان",
+"page": 270
+},
+{
+"trade": "بريوفالى ستار (4) WG % 8.5",
+"active": "Florasulam 1.42% + Pyroxysulam 7.08%",
+"rate": "90 جم/فدان + 200 سم3 مادة ناشرة",
+"page": 269
+},
+{
+"trade": "بريومو يلس (2) EC%24",
+"active": "Bromoxynil octanoate",
+"rate": "1 لتر/فدان",
+"page": 269
+},
+{
+"trade": "بيست ميكس (1) SC %17.5",
+"active": "Florasulam 7.5% + Flumetsulam 10%",
+"rate": "30 سم3/فدان",
+"page": 270
+},
+{
+"trade": "تريجوس (1) OD %36",
+"active": "Florasulam 1% + MCPA-sodium 35%",
+"rate": "250 سم3/فدان",
+"page": 269
+},
+{
+"trade": "تونست (1) OD %1.125",
+"active": "Florasulam 0.5% + Halauxifen-methyl 0.625%",
+"rate": "400 سم3/فدان",
+"page": 270
+},
+{
+"trade": "جارنيزر (1) WG %75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 270
+},
+{
+"trade": "جروس بلس (1) WG %75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 270
+},
+{
+"trade": "جورانارى (1) DF % 75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 269
+},
+{
+"trade": "جوهارات (1) SC %46",
+"active": "MCPA. Isooctyl 45.4% + Florasulam 0.6%",
+"rate": "250 سم3/فدان",
+"page": 270
+},
+{
+"trade": "جيروستار (1) WG %75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 269
+},
+{
+"trade": "دربى (3) SC%17.5",
+"active": "Florasulam 7.5% + Flumetsulam 10%",
+"rate": "30 سم3/فدان",
+"page": 269
+},
+{
+"trade": "دولفيك (1) OD %1",
+"active": "Florasulam 0.25% + Mesosulfuron-methyl 0.75%",
+"rate": "750 سم3/فدان",
+"page": 269
+},
+{
+"trade": "ديكس مالك (1) SC % 17.5",
+"active": "Florasulam 7.5% + Flumetsulam 10%",
+"rate": "30 سم3/فدان",
+"page": 269
+},
+{
+"trade": "ديمو آب (1) SL % 48",
+"active": "Dicamba",
+"rate": "250 سم3/فدان",
+"page": 269
+},
+{
+"trade": "ديموكس (1) SC %6",
+"active": "Florasulam 2.5% + Flumetsulam 3.5%",
+"rate": "90 سم3/فدان",
+"page": 270
+},
+{
+"trade": "روندو (1) SP %40",
+"active": "Bromoxynil 20% + MCPA-sodium 20%",
+"rate": "600 جم/فدان",
+"page": 269
+},
+{
+"trade": "زين ستار (1) DF%75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 270
+},
+{
+"trade": "سكايال (1) WG%75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 270
+},
+{
+"trade": "سيلفرتى (1) WG%75",
+"active": "Tribenuron-methyl",
+"rate": "8 جم/فدان",
+"page": 270
+},
+{
+"trade": "شاينسو (1) EC % 21.5",
+"active": "Carfentrazone-ethyl 4% + Fenoxaprop-P-ethyl 7.5% + Tralkoxydim 10%",
+"rate": "400 سم3/فدان",
+"page": 270
+},
+{
+"trade": "شتان (1) EC %40",
+"active": "Carfentrazone-ethyl",
+"rate": "20 سم3/فدان",
+"page": 270
+},
+{
+"trade": "فوكس (1) SL % 48",
+"active": "Dicamba",
+"rate": "250 سم3/فدان",
+"page": 270
+},
+{
+"trade": "فوكس - اكسترا (1) SL % 48",
+"active": "Dicamba",
+"rate": "250 سم3/فدان",
+"page": 270
+},
+{
+"trade": "فوندكس (1) WP % 28",
+"active": "Carfentrazone-ethyl 12% + Tribenuron-methyl 16%",
+"rate": "35 جم/فدان",
+"page": 270
+},
+{
+"trade": "فيكس - اكسترا (1) EC % 12",
+"active": "Carfentrazone-ethyl 2% + Tralkoxydim 10%",
+"rate": "1 لتر/فدان",
+"page": 270
+},
+{
+"trade": "فيوتشر اكسترا (1) EC %9.5",
+"active": "Carfentrazone-ethyl 2% + Fenoxaprop-P.ethyl 7.5%",
+"rate": "600 سم3/فدان",
+"page": 270
+},
+{
+"trade": "كاندى بلس (1) WG %80",
+"active": "Flumetsulam",
+"rate": "30 جم/فدان",
+"page": 269
+},
+{
+"trade": "كروما سلفرين (1) WG %75",
+"active": "Sulfosulfuron",
+"rate": "15 جم/فدان",
+"page": 270
+},
+{
+"trade": "كوبيلينكس (2) WG % 20.4",
+"active": "Florasulam 10% + Halauxifen-methyl 10.4%",
+"rate": "20 جم/فدان",
+"page": 270
+},
+{
+"trade": "هايكتر (2) EC %25",
+"active": "Bromoxynil octanoate",
+"rate": "1 لتر/فدان",
+"page": 270
+},
+{
+"trade": "هيربى آب (3) SC %17.5",
+"active": "Florasulam 5.7% + Flumetsulam 10%",
+"rate": "30 سم3/فدان",
+"page": 270
+},
+{
+"trade": "وايزواى (1) SL % 48",
+"active": "Dicamba",
+"rate": "250 سم3/فدان",
+"page": 270
+}
+]
+},
+{
+"cat": "الحشائش الحولية عريضة الأوراق والنجيلية",
+"rows": [
+{
+"trade": "أوفيلو (1) OD %6",
+"active": "Diflufenican 5% + Iodosulfuron-methyl sodium 0.25% + Mesosulfuron methyl 0.75%",
+"rate": "500 سم3/فدان",
+"page": 274
+},
+{
+"trade": "اطلانتس (1) OD % 1.2",
+"active": "Iodosulfuron-methyl sodium 0.2% + Mesosulfuron-methyl sodium 1%",
+"rate": "400 سم3/فدان",
+"page": 274
+},
+{
+"trade": "باتروس بلس (1) OD %1.2",
+"active": "Iodosulfuron-methyl 0.2% + Mesosulfuron methyl 1%",
+"rate": "400 سم3/فدان",
+"page": 274
+},
+{
+"trade": "بكرات (1) WG % 3.6 + انتش دى بى - 80 (1) L % 28",
+"active": "Iodosulfuron-methyl sodium 0.6% + Mesosulfuron-methyl 3%",
+"rate": "160 سم3/فدان + 500 سم3/فدان (مادة ناشرة)",
+"page": 274
+},
+{
+"trade": "بلاس (2) OD % 4.5",
+"active": "Pyroxysulam",
+"rate": "160 سم3/فدان",
+"page": 274
+},
+{
+"trade": "تارزيك (2) WG % 31.95 + سيرفر SL % 72",
+"active": "Florasulam 25% + Halauxifen-methyl 6.95%",
+"rate": "37.5 جم/فدان + 300 سم3 سيرفر",
+"page": 274
+},
+{
+"trade": "تايم لاين (3) EC %6.75",
+"active": "Clodinafop-propargyl 3% + Pinoxaden 3% + Florasulam 0.75%",
+"rate": "500 سم3/فدان",
+"page": 274
+},
+{
+"trade": "ديسيلين (1) OD %6",
+"active": "Diflufenican 5% + Iodosulfuron-methyl-sodium 0.25% + Mesosulfuron methyl 0.75% + Mefenpyr-diethyl (saferer) 2.25%",
+"rate": "600 سم3/فدان",
+"page": 275
+},
+{
+"trade": "كاندى (1) WG % 80",
+"active": "Flumetsulam",
+"rate": "30 جم/فدان",
+"page": 274
+},
+{
+"trade": "كانزا تنس (1) OD %1.2",
+"active": "Iodosulfuron-methyl 0.2% + Mesosulfuron methyl 1%",
+"rate": "400 سم3/فدان",
+"page": 274
+},
+{
+"trade": "هيرولند (1) SC %60",
+"active": "Diflufenican 20% + Flufenacet 40%",
+"rate": "250 سم3/فدان",
+"page": 274
+}
+]
+},
+{
+"cat": "حشيشة الصامة",
+"rows": [
+{
+"trade": "بوكسر جولد EC % 92",
+"active": "Prosulfocarb 80% + S-metolachlor 12%",
+"rate": "1 لتر/فدان",
+"page": 271
+}
+]
+}
+]
+}
+],
+"species": [
+{
+"ar": "الحماض",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/dock.jpg",
+"latin": "Rumex dentatus"
+},
+{
+"ar": "الحندقوق",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/sweetclover.jpg",
+"latin": "Melilotus indicus"
+},
+{
+"ar": "الخبيزة",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/mallow.jpg",
+"latin": "Malva parviflora"
+},
+{
+"ar": "الخرفيش",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/milk-thistle.jpg",
+"latin": "Silybum marianum"
+},
+{
+"ar": "الرمرام",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/lambsquarters.jpg",
+"latin": "Chenopodium album"
+},
+{
+"ar": "عصا الراعي",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/knotweed.jpg",
+"latin": "Polygonum aviculare"
+},
+{
+"ar": "عيون القط",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/pimpernel.jpg",
+"latin": "Anagallis arvensis"
+},
+{
+"ar": "كيس الراعي",
+"cat": "عريضة الأوراق",
+"cat_book": "الحشائش الحولية عريضة الأوراق",
+"specific": true,
+"n": 39,
+"img": "images/weeds/shepherds-purse.jpg",
+"latin": "Capsella bursa-pastoris"
+},
+{
+"ar": "الخرطال",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 33,
+"img": "images/weeds/wild-oat.jpg",
+"latin": "Avena fatua"
+},
+{
+"ar": "الزوان",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 33,
+"img": "images/weeds/darnel.jpg",
+"latin": "Lolium temulentum"
+},
+{
+"ar": "القنيطرة",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 33,
+"img": "images/weeds/canarygrass.jpg",
+"latin": "Phalaris minor"
+},
+{
+"ar": "النجيل",
+"cat": "نجيلية",
+"cat_book": "الحشائش الحولية النجيلية",
+"specific": true,
+"n": 33,
+"img": "images/weeds/bermudagrass.jpg",
+"latin": "Cynodon dactylon"
+}
+],
+"name": "القمح",
+"rows": 84
+}
+}
