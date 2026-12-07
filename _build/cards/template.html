@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>بطاقة رش — {crop}</title>
+<style>
+@page {{ size: A4; margin: 12mm 10mm; }}
+* {{ box-sizing: border-box; }}
+body {{ font-family: "Noto Naskh Arabic","Noto Sans Arabic","Cairo",sans-serif; margin:0; color:#10241b; }}
+.hd {{ border-bottom:3px solid #0b2e22; padding-bottom:8px; margin-bottom:10px; }}
+.brand {{ font-size:11px; color:#4b7a4b; letter-spacing:.5px; }}
+h1 {{ font-size:22px; margin:4px 0 2px; }}
+.sub {{ font-size:11px; color:#5a6b5f; }}
+.meta {{ display:flex; gap:14px; font-size:10.5px; color:#3d5145; margin-top:6px; flex-wrap:wrap; }}
+.meta b {{ color:#0b2e22; }}
+.pest {{ margin:12px 0 4px; page-break-inside:avoid; }}
+.pest h2 {{ font-size:14px; margin:0 0 2px; background:#eef4ee; border-right:4px solid #2f6b45; padding:5px 8px; }}
+.time {{ font-size:10px; color:#5a6b5f; margin:2px 8px 5px; line-height:1.6; }}
+table {{ width:100%; border-collapse:collapse; font-size:10.5px; }}
+th {{ background:#0b2e22; color:#fff; font-weight:600; padding:5px 6px; text-align:right; font-size:10px; }}
+td {{ border-bottom:1px solid #dfe7df; padding:5px 6px; vertical-align:top; }}
+tr:nth-child(even) td {{ background:#f7faf7; }}
+.note {{ margin-top:12px; border-top:1px solid #cfdccf; padding-top:8px; font-size:9.5px; color:#4b5a4f; line-height:1.7; }}
+.foot {{ position:fixed; bottom:6mm; left:0; right:0; text-align:center; font-size:9px; color:#8a978c; }}
+</style></head><body>
+<div class="hd">
+  <div class="brand">أجرو تيك للتنمية الزراعية — م. كريم ربيع</div>
+  <h1>بطاقة رش — {crop}</h1>
+  <div class="sub">{npests} آفة · {nprod} مستحضر مسجّل — المعدل وفترة الأمان (PHI) من توصيات لجنة المبيدات</div>
+  <div class="meta"><span><b>المصدر:</b> {source}</span><span><b>إصدار:</b> {year}</span><span><b>صفحات الكتاب:</b> {pages}</span></div>
+</div>
+{body}
+<div class="note">
+  فترة الأمان (PHI) = أقل مدة بين آخر رشة والحصاد، بالأيام، زي ما هي في عمود «فترة الأمان» بالكتاب. الخانة الفاضية معناها إن القيمة مش مقروءة من المصدر — راجع ملصق العبوة.
+  المعدلات منقولة كما وردت في الجداول؛ الجرعة النهائية حسب ملصق العبوة وحالة الإصابة. المادة الفعالة مكتوبة زي ما هي في الجدول، والاسم التجاري كما هو منشور.
+</div>
+<div class="foot">karim-rabie-4172.github.io/agrotech-diagnose — بطاقة رش {crop} · تُراجع قبل الاستخدام</div>
+</body></html>
