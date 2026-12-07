@@ -6,7 +6,7 @@ const V='255';
 const CORE=[
   './','./index.html','./crop.html','./crops.html','./diseases.html','./diseases-index.html',
   './library.html','./program.html','./spray.html','./tank.html','./weeds.html','./myfarm.html',
-  './calendar.html','./when.html','./phi.html','./farm.html','./mix.html','./questions.html','./banned.html','./actives.html','./products.html','./camera.html',
+  './calendar.html','./when.html','./phi.html','./gallery.html','./farm.html','./mix.html','./questions.html','./banned.html','./actives.html','./products.html','./camera.html',
   './spray-weather.html','./reports.html','./rotation.html','./today.html','./quiz.html','./diagnose.html','./nutrients.html','./compare.html',
   './terms.html','./audio.html','./about.html','./sources.html','./stats.html','./log.html','./fert.html',
   './styles.css?v='+V,'./manifest.json','./icons/agrotech-icon.svg','./favicon.ico','./icons/agrotech-32.png','./icons/agrotech-180.png','./icons/brand/logo-emblem-sm.png',
