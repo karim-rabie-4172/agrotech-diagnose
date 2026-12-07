@@ -734,3 +734,13 @@ section[id]{scroll-margin-top:118px}
 .wa-float:active{transform:scale(.97)}
 @media(max-width:420px){.wa-float span{display:none}.wa-float{padding:12px;border-radius:50%}}
 footer{padding-bottom:70px}
+
+/* ---- visit form ---- */
+.visit-form{display:grid;gap:14px;max-width:560px;background:#fff;border:1px solid #e3ece5;border-radius:18px;padding:18px}
+.visit-form label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color:#12513a}
+.visit-form input,.visit-form textarea{font-family:inherit;font-size:14px;padding:11px 12px;border:1px solid #cfd8cf;border-radius:12px;background:#fff;color:#0b2e22}
+.visit-form textarea{resize:vertical}
+.visit-note{margin:0;font-size:12.5px;color:#6b7c70;line-height:1.7}
+.visit-err{margin:0;font-size:13px;font-weight:700;color:#a4262c}
+.visit-thanks{background:#fff;border:1px solid #e3ece5;border-radius:18px;padding:20px;max-width:560px}
+.visit-thanks h2{margin:0 0 8px;font-size:19px;color:#0b2e22}
