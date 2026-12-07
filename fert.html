@@ -30,22 +30,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=290">
+<link rel="stylesheet" href="styles.css?v=291">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=290">
+    <a class="brand" href="index.html?v=291">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=290"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=290">المعرض</a>
-      <a class="nav-cta" href="index.html?v=290#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=290">امتحن نفسك</a><a href="today.html?v=290">النهاردة</a><a href="rotation.html?v=290">الدورة الزراعية</a><a href="reports.html?v=290">البلاغات</a><a href="myfarm.html?v=290">مزرعتي</a><a href="weeds.html?v=290">الحشائش</a><a href="about.html?v=290">CV</a><a href="banned.html?v=290">الممنوعات</a><a href="audio.html?v=290">الصوتيات</a><a href="videos.html?v=290">الفيديوهات</a><a href="sources.html?v=290">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=291"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=291">المعرض</a>
+      <a class="nav-cta" href="index.html?v=291#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=291">امتحن نفسك</a><a href="today.html?v=291">النهاردة</a><a href="rotation.html?v=291">الدورة الزراعية</a><a href="reports.html?v=291">البلاغات</a><a href="myfarm.html?v=291">مزرعتي</a><a href="weeds.html?v=291">الحشائش</a><a href="about.html?v=291">CV</a><a href="banned.html?v=291">الممنوعات</a><a href="audio.html?v=291">الصوتيات</a><a href="videos.html?v=291">الفيديوهات</a><a href="sources.html?v=291">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -57,9 +57,9 @@
     <h1>حاسبة ومعدلات التسميد</h1>
     <p>وحدات الآزوت والفوسفور والبوتاسيوم للفدان وبرنامج الإضافة بالمراحل — من نشرات الإرشاد الزراعي المصرية، وكل رقم جانب مصدره.</p>
     <div class="crop-index">
-      <a href="program.html?v=290">برنامج الرش</a>
-      <a href="banned.html?v=290">الممنوعات</a>
-      <a href="spray.html?v=290">حاسبة الرش</a>
+      <a href="program.html?v=291">برنامج الرش</a>
+      <a href="banned.html?v=291">الممنوعات</a>
+      <a href="spray.html?v=291">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -70,8 +70,13 @@
       <label style="display:block">اختار المحصول
         <select id="f-crop" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px"></select>
       </label>
+      <label style="display:block;margin-top:12px">المساحة بالفدان (اختياري)
+        <input id="f-area" type="number" min="0" step="0.25" inputmode="decimal" placeholder="مثال: 5" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+      <p class="calc-disclaimer" style="margin:10px 0 0">لو كتبت المساحة، بتشوف إجمالي الوحدات = وحدة/فدان × المساحة. الناتج وزن العنصر الصافي (كجم)، ومش وزن أكياس السماد — التحويل لكيس بيختلف بحسب نوع السماد وتركيزه، وهو مكتوب في برنامج الإضافة.</p>
     </div>
     <div id="f-out"></div>
+    <div id="f-src"></div>
     <p class="calc-disclaimer">الوحدة السمادية = كجم من العنصر الصافي (وحدة آزوت = كجم N). «غير مذكور في المصدر» معناها إن النشرة ما ذكرتش الرقم، ومحسبناهوش بالنيابة.</p>
   </div>
 </section>
@@ -80,7 +85,7 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=290">فهرس المحاصيل</a> · <a href="diseases-index.html?v=290">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=291">فهرس المحاصيل</a> · <a href="diseases-index.html?v=291">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
@@ -290,7 +295,7 @@
 <script>
 (function(){
   var esc=window.__esc, sel=document.getElementById('f-crop'), out=document.getElementById('f-out');
-  fetch('data/fertilization.json?v=290').then(function(r){return r.json()}).then(function(d){
+  fetch('data/fertilization.json?v=291').then(function(r){return r.json()}).then(function(d){
     var crops=d.crops||[], meta=d.meta||{};
     sel.innerHTML=crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.crop_ar)+'</option>'}).join('');
     function unit(v){ return v==null? '<span style="color:#a15c00">غير مذكور في المصدر</span>' : (v+' وحدة/فدان'); }
@@ -306,6 +311,11 @@
         +'<div class="prod"><div class="prod-top"><b>فوسفور P₂O₅</b></div><div class="prod-nums"><span>'+unit(c.p2o5_units_per_feddan)+'</span></div></div>'
         +'<div class="prod"><div class="prod-top"><b>بوتاسيوم K₂O</b></div><div class="prod-nums"><span>'+unit(c.k2o_units_per_feddan)+'</span></div></div>'
         +'</div>';
+      var areaEl=document.getElementById('f-area'), area=areaEl?parseFloat(areaEl.value):NaN;
+      if(area>0){
+        function tot(v){ return v==null? '<span style="color:#a15c00">غير مذكور في المصدر</span>' : (Math.round(v*area*100)/100)+' كجم عنصر صافي'; }
+        html+='<div class="calc-card" style="margin-bottom:16px;font-size:13.5px;line-height:1.9"><b>لـ '+area+' فدان:</b><br>آزوت N: '+tot(c.n_units_per_feddan)+'<br>فوسفور P₂O₅: '+tot(c.p2o5_units_per_feddan)+'<br>بوتاسيوم K₂O: '+tot(c.k2o_units_per_feddan)+'<div style="color:#4a6156;font-size:12.5px;margin-top:4px">الحساب: وحدة/فدان × المساحة.</div></div>';
+      }
       html+='<div class="group-head"><h3>برنامج الإضافة بالمراحل</h3><span class="group-count">'+((c.program||[]).length)+' مرحلة</span></div><div class="act-list">';
       (c.program||[]).forEach(function(p){
         html+='<div class="act-row" style="flex-wrap:wrap"><div class="act-main"><b>'+esc(p.stage)+'</b><span class="act-meta">'+esc(p.treatment)+'</span></div></div>';
@@ -316,17 +326,27 @@
         +'</div>';
       out.innerHTML=html;
     }
-    sel.addEventListener('change',render); render();
+    var m=d.meta||{}, srcBox=document.getElementById('f-src');
+    if(srcBox){
+      srcBox.innerHTML='<h3 style="margin-top:24px">مصادر الصفحة</h3><div class="calc-card" style="font-size:13px;line-height:1.9">'
+        +(m.coverage_note?'<p style="margin:0 0 8px">'+esc(m.coverage_note)+'</p>':'')
+        +'<ul style="margin:0;padding-inline-start:18px">'+(m.sources_used||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>'
+        +(m.disclaimer?'<p style="margin:8px 0 0;color:#4a6156">'+esc(m.disclaimer)+'</p>':'')
+        +'</div>';
+    }
+    sel.addEventListener('change',render);
+    var ae=document.getElementById('f-area'); if(ae) ae.addEventListener('input',render);
+    render();
   }).catch(function(){ out.innerHTML='<p class="calc-out">مش قادر أحمّل البيانات.</p>'; });
 })();
 </script>
-<script src="js/defs.js?v=290"></script>
-<script src="js/site-widgets.js?v=290" defer></script>
-<script src="js/pwa-install.js?v=290" defer></script>
-<script src="js/agro-chat.js?v=290" defer></script>
-<script src="js/crop-tiles.js?v=290" defer></script>
-<script src="js/share.js?v=290" defer></script>
-<script src="js/splash.js?v=290" defer></script>
-<script src="js/visits.js?v=290" defer></script>
+<script src="js/defs.js?v=291"></script>
+<script src="js/site-widgets.js?v=291" defer></script>
+<script src="js/pwa-install.js?v=291" defer></script>
+<script src="js/agro-chat.js?v=291" defer></script>
+<script src="js/crop-tiles.js?v=291" defer></script>
+<script src="js/share.js?v=291" defer></script>
+<script src="js/splash.js?v=291" defer></script>
+<script src="js/visits.js?v=291" defer></script>
 </body>
 </html>
