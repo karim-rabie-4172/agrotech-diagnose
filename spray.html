@@ -23,22 +23,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=171">
+<link rel="stylesheet" href="styles.css?v=172">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=171">
+    <a class="brand" href="index.html?v=172">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=171"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=171">المعرض</a>
-      <a class="nav-cta" href="index.html?v=171#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=171">CV</a><a href="banned.html?v=171">الممنوعات</a><a href="audio.html?v=171">الصوتيات</a><a href="sources.html?v=171">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=172"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=172">المعرض</a>
+      <a class="nav-cta" href="index.html?v=172#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=172">CV</a><a href="banned.html?v=172">الممنوعات</a><a href="audio.html?v=172">الصوتيات</a><a href="sources.html?v=172">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -53,8 +53,8 @@
       <a href="#area">حاسبة المساحة</a>
       <a href="#mix">حاسبة التنك</a>
       <a href="#phi">حاسبة فترة الأمان</a>
-      <a href="crop.html?v=171">المحاصيل</a>
-      <a href="library.html?v=171">المكتبة</a>
+      <a href="crop.html?v=172">المحاصيل</a>
+      <a href="library.html?v=172">المكتبة</a>
     </div>
   </div>
 </div>
@@ -237,7 +237,14 @@
         var packBase=toBase(pack, pu);
         var pricePerBase=price/packBase;
         var cost=amtBase*pricePerBase;
-        txt+='<br><b>التكلفة: '+fmt(cost)+' جنيه</b> <span class="muted">('+ (r.rate.basis==='per100L'? 'للتنك '+fmt(tank)+' لتر' : 'لـ'+fmt(fed)+' فدان') +')</span>';
+        var packs=packBase>0? amtBase/packBase : 0;
+        var costFed=null;
+        if(r.rate.basis==='per100L' && tank>0 && fed>0){ costFed = cost/(tank/100*fed) ; }
+        else if(r.rate.basis==='perFeddan' && fed>0){ costFed = cost/fed; }
+        txt+='<br><b>التكلفة التقديرية: '+fmt(cost)+' جنيه</b> <span class="muted">('+ (r.rate.basis==='per100L'? 'للتنك '+fmt(tank)+' لتر' : 'لـ'+fmt(fed)+' فدان') +')</span>';
+        txt+='<br><b>عدد العبوات المطلوبة: '+Math.ceil(packs*100)/100+' عبوة</b> <span class="muted">(العبوة '+fmt(pack)+' '+pu+')</span>';
+        if(costFed!==null) txt+='<br><b>تكلفة الفدان: '+fmt(costFed)+' جنيه</b>';
+        txt+='<br><span class="muted">السعر تقديري على أساس اللي كتبته — أكّد السعر من التاجر قبل الشراء.</span>';
       }
     }
     out.innerHTML=txt;
@@ -373,7 +380,7 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=171"></script>
-<script src="js/site-widgets.js?v=171" defer></script>
+<script src="js/defs.js?v=172"></script>
+<script src="js/site-widgets.js?v=172" defer></script>
 </body>
 </html>
