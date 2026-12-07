@@ -18,7 +18,7 @@
   function tryAudio(){
     try{
       audio=new Audio('audio/intro.mp3');
-      audio.preload='auto';
+      audio.preload='auto'; window.__agIntro=audio;
       audio.addEventListener('error',function(){ if(!done) setTimeout(hide,900); });
       audio.addEventListener('canplaythrough',showButton);
       audio.addEventListener('loadedmetadata',showButton);
