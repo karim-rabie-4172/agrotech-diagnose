@@ -64,7 +64,7 @@
     });
   }
 
-  fetch('data/products.json?v=196').then(function(r){return r.json()}).then(function(d){
+  fetch('data/products.json?v=197').then(function(r){return r.json()}).then(function(d){
     ALL=d.products||[];
     var qs=new URLSearchParams(location.search), a=qs.get('a'), b=qs.get('b');
     if(a) picks[0]=ALL.filter(function(p){return p.id===a})[0]||null;

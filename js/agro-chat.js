@@ -115,7 +115,7 @@
   style.textContent=''
   +'#ac-btn{position:fixed;bottom:16px;right:16px;z-index:9000;width:56px;height:56px;border-radius:50%;border:0;background:#0b2e22;color:#fff;box-shadow:0 8px 22px rgba(11,46,34,.35);display:flex;align-items:center;justify-content:center;cursor:pointer}'
   +'#ac-btn svg{width:26px;height:26px}'
-  +'#ac-panel{position:fixed;bottom:16px;right:16px;z-index:9001;width:min(380px,calc(100vw - 24px));max-height:min(78vh,640px);background:#fff;border:1px solid #d7e6d9;border-radius:18px;box-shadow:0 18px 50px rgba(11,46,34,.28);display:flex;flex-direction:column;overflow:hidden;font-family:inherit;direction:rtl}'
+  +'#ac-panel{position:fixed;bottom:16px;right:16px;padding:0;margin:0;z-index:9001;width:min(380px,calc(100vw - 24px));max-height:min(78vh,640px);background:#fff;border:1px solid #d7e6d9;border-radius:18px;box-shadow:0 18px 50px rgba(11,46,34,.28);display:flex;flex-direction:column;overflow:hidden;font-family:inherit;direction:rtl;box-sizing:border-box}'
   +'.ac-head{display:flex;align-items:center;gap:8px;padding:12px 14px;background:#0b2e22;color:#fff}'
   +'.ac-title{display:flex;flex-direction:column;line-height:1.35;flex:1}'
   +'.ac-title b{font-size:14px}.ac-title span{font-size:11.5px;opacity:.8}'
@@ -356,7 +356,7 @@
       }
     }
     loadData().catch(function(){ bot('مش قادر أحمّل البيانات دلوقتي. جرّب تحديث الصفحة.'); });
-    setTimeout(function(){ try{ input.focus(); }catch(e){} },120);
+    setTimeout(function(){ try{ input.focus({preventScroll:true}); }catch(e){ try{ input.focus(); }catch(e2){} } },120);
   }
   function close(){ panel.hidden=true; btn.style.display='flex'; }
   btn.addEventListener('click',open);
