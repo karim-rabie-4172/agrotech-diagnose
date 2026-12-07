@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>السيرة الذاتية (CV) — كريم ربيع، مهندس مكافحة آفات | أجرو تيك</title>
-<meta name="description" content="السيرة الذاتية لكريم ربيع، مهندس مكافحة آفات: التعليم، الخبرة العملية في معمل تحاليل الأعلاف، المهارات، وأماكن الشغل.">
+<meta name="description" content="السيرة الذاتية لكريم ربيع، مهندس مكافحة آفات: التعليم، مجالات الخبرة في تشخيص الآفات والأمراض وبرامج الرش، المهارات، والمحتوى العلمي.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/about.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="أجرو تيك للتنمية الزراعية">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="السيرة الذاتية (CV) — كريم ربيع، مهندس مكافحة آفات | أجرو تيك">
-<meta property="og:description" content="السيرة الذاتية لكريم ربيع، مهندس مكافحة آفات: التعليم، الخبرة العملية في معمل تحاليل الأعلاف، المهارات، وأماكن الشغل.">
+<meta property="og:description" content="السيرة الذاتية لكريم ربيع، مهندس مكافحة آفات: التعليم، مجالات الخبرة في تشخيص الآفات والأمراض وبرامج الرش، المهارات، والمحتوى العلمي.">
 <meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/about.html">
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -75,8 +75,8 @@
     </div>
 
     <div class="cv-block" id="cv-experience">
-      <h2 class="cv-h">الخبرة العملية</h2>
-      <div class="cv-exp" id="cv-exp-list"></div>
+      <h2 class="cv-h">مجالات الخبرة</h2>
+      <div class="cv-chips" id="cv-exp-list"></div>
     </div>
 
     <div class="cv-block" id="cv-skills">
@@ -84,13 +84,8 @@
       <div class="cv-chips" id="cv-skill-list"></div>
     </div>
 
-    <div class="cv-block" id="cv-places">
-      <h2 class="cv-h">أماكن الشغل</h2>
-      <div class="who-fields" id="cv-place-rows"></div>
-    </div>
-
     <div class="cv-block" id="cv-content">
-      <h2 class="cv-h">محتوى</h2>
+      <h2 class="cv-h">المحتوى العلمي</h2>
       <div class="cv-chips" id="cv-content-list"></div>
     </div>
 
@@ -125,12 +120,9 @@
       document.getElementById('cv-education').hidden=false;
     }
 
-    var exp=(p.experience||[]).filter(function(x){return x&&x.title});
-    document.getElementById('cv-exp-list').innerHTML=exp.map(function(x){
-      var m=(x.methods||[]).map(function(t){return '<span class="cv-chip">'+esc(t)+'</span>'}).join('');
-      return '<div class="cv-exp-item"><b>'+esc(x.title)+'</b>'+(x.place?'<span class="cv-place">'+esc(x.place)+'</span>':'')+
-             (m?'<div class="cv-chips">'+m+'</div>':'')+'</div>';
-    }).join('');
+    var focus=(p.focus||[]).filter(Boolean);
+    document.getElementById('cv-exp-list').innerHTML=focus.map(function(t){return '<span class="cv-chip">'+esc(t)+'</span>'}).join('');
+    if(!focus.length) document.getElementById('cv-experience').hidden=true;
 
     var sk=(p.skills||[]);
     document.getElementById('cv-skill-list').innerHTML=sk.map(function(t){return '<span class="cv-chip">'+esc(t)+'</span>'}).join('');
@@ -138,12 +130,6 @@
     var content=(p.content||[]).filter(Boolean);
     document.getElementById('cv-content-list').innerHTML=content.map(function(t){return '<span class="cv-chip">'+esc(t)+'</span>'}).join('');
     if(!content.length) document.getElementById('cv-content').hidden=true;
-
-    var places=(p.workplaces||[]).filter(Boolean);
-    document.getElementById('cv-place-rows').innerHTML=places.map(function(t){
-      return '<div class="who-row"><b>مكان عمل</b><span>'+esc(t)+'</span></div>';
-    }).join('');
-    if(!places.length) document.getElementById('cv-places').hidden=true;
 
     document.getElementById('who-stats').innerHTML=(d.stats||[]).map(function(s){
       return '<div class="who-stat"><b>'+esc(s.n)+'</b><span>'+esc(s.label)+'</span></div>';
