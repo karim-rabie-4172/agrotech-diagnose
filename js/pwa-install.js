@@ -46,7 +46,7 @@
   function bodyFor(mode){
     if(mode==='ios') return '<span class="pwa-lead">من سفاري على الآيفون، خطوتين وبس:</span>'
       +'<span class="pwa-steps">'
-      +'<span class="pwa-step"><span class="pwa-ico">'+ICO_SHARE+'</span><b class="pwa-n">١</b><span class="pwa-t">دوس زر المشاركة<br><em>في شريط سفاري اللي تحت</em></span></span>'
+      +'<span class="pwa-step"><span class="pwa-ico">'+ICO_SHARE+'</span><b class="pwa-n">١</b><span class="pwa-t">اضغط زر المشاركة<br><em>في شريط سفاري اللي تحت</em></span></span>'
       +'<span class="pwa-arrow">&#8592;</span>'
       +'<span class="pwa-step"><span class="pwa-ico">'+ICO_ADD+'</span><b class="pwa-n">٢</b><span class="pwa-t">اختار<br><em>«إضافة إلى الشاشة الرئيسية»</em></span></span>'
       +'</span>';

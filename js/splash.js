@@ -36,7 +36,7 @@
         if(p&&p.catch) p.catch(function(){});
       }
     }catch(e){}
-    /* الرئيسية تفتح بعد الدوسة، والصوت يكمّل لوحده */
+    /* الرئيسية تفتح بعد الضغطة، والصوت يكمّل لوحده */
     if(hint) hint.textContent='';
     setTimeout(hide,400);
   }

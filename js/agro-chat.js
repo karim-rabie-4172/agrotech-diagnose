@@ -308,7 +308,7 @@
       bot(links([['كلّم المهندس على واتساب',WA,'wa'],['صفحة الأمراض','diseases.html']]),true);
       return;
     }
-    bot('<b>إصابات الجذور والشتلات المسجّلة على '+esc(S.crop)+'</b><br><span class="m">دوس على الاسم اللي أقرب لحالتك:</span>'
+    bot('<b>إصابات الجذور والشتلات المسجّلة على '+esc(S.crop)+'</b><br><span class="m">اضغط على الاسم اللي أقرب لحالتك:</span>'
       + c.slice(0,6).map(function(x){ return '<div class="ac-prod"><span class="n">'+esc(x.name)+'</span> — <span class="m">'+x.n+' مستحضر</span></div>' }).join(''),true);
     chips(c.slice(0,6).map(function(x){ return x.name }).concat(['كلّم المهندس']));
   }
@@ -317,7 +317,7 @@
     var ty=typeFromText(text);
     var cand=ty?candidatesOfType(ty).slice(0,6).map(function(x){ return x.n }) : findPest(text).slice(0,3).map(function(x){ return x.p.name });
     if(ty && cand.length){
-      bot('الكلام اللي كتبته بيشبه مشاكل من نوع «'+esc(ty)+'». دي المسجّلة على '+esc(S.crop)+' — دوس على الاسم اللي أقرب لحالتك:');
+      bot('الكلام اللي كتبته بيشبه مشاكل من نوع «'+esc(ty)+'». دي المسجّلة على '+esc(S.crop)+' — اضغط على الاسم اللي أقرب لحالتك:');
     }
     chips(cand.concat(['كلّم المهندس']).slice(0,7));
     bot(links([['كلّم المهندس على واتساب',WA,'wa'],['صفحة الأمراض','diseases.html']]),true);
