@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=284">
+<link rel="stylesheet" href="styles.css?v=285">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 #pr-crops{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 6px}
@@ -45,15 +45,15 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=284">
+    <a class="brand" href="index.html?v=285">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=284"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=284">المعرض</a>
-      <a class="nav-cta" href="index.html?v=284#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=284">امتحن نفسك</a><a href="today.html?v=284">النهاردة</a><a href="rotation.html?v=284">الدورة الزراعية</a><a href="reports.html?v=284">البلاغات</a><a href="myfarm.html?v=284">مزرعتي</a><a href="weeds.html?v=284">الحشائش</a><a href="about.html?v=284">CV</a><a href="banned.html?v=284">الممنوعات</a><a href="audio.html?v=284">الصوتيات</a><a href="videos.html?v=284">الفيديوهات</a><a href="sources.html?v=284">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=285"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=285">المعرض</a>
+      <a class="nav-cta" href="index.html?v=285#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=285">امتحن نفسك</a><a href="today.html?v=285">النهاردة</a><a href="rotation.html?v=285">الدورة الزراعية</a><a href="reports.html?v=285">البلاغات</a><a href="myfarm.html?v=285">مزرعتي</a><a href="weeds.html?v=285">الحشائش</a><a href="about.html?v=285">CV</a><a href="banned.html?v=285">الممنوعات</a><a href="audio.html?v=285">الصوتيات</a><a href="videos.html?v=285">الفيديوهات</a><a href="sources.html?v=285">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -82,7 +82,7 @@
   }
   document.addEventListener('DOMContentLoaded',function(){
     var A=document.getElementById('m-a'), B=document.getElementById('m-b');
-    fetch('data/mix.json?v=284').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
+    fetch('data/mix.json?v=285').then(function(r){ if(!r.ok) throw 0; return r.json(); }).then(function(d){
       PAIRS=d;
       var names={};
       d.pairs.forEach(function(p){ names[p.a_ar]=p.a; names[p.b_ar]=p.b; });
@@ -153,7 +153,7 @@
   <div class="calc-card" style="max-width:600px">
     <p>اقرا بطاقة كل مستحضر قبل الخلط. لو البطاقة بتقول متخلطش مع حاجة معيّنة، الكلام ده بيسبق أي حاجة تانية.</p>
     <p>اعمل اختبار صغير في رطمان قبل ما تعمّم على التانك كله.</p>
-    <p style="margin-bottom:0">سجّل اللي خلطته في <a href="farm.html?v=284">سجل المزرعة</a> — لو حصلت مشكلة ترجع تعرف السبب.</p>
+    <p style="margin-bottom:0">سجّل اللي خلطته في <a href="farm.html?v=285">سجل المزرعة</a> — لو حصلت مشكلة ترجع تعرف السبب.</p>
   </div>
   <p class="calc-disclaimer" style="max-width:600px">الحاسبة بتعرض قاعدة بيانات الخلط زي ما هي، من غير إضافة. مفيش جرعات ولا معدلات هنا — المعدل مكانه جدول المحصول.</p>
 </div></section>
@@ -162,17 +162,17 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=284">فهرس المحاصيل</a> · <a href="diseases-index.html?v=284">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=285">فهرس المحاصيل</a> · <a href="diseases-index.html?v=285">فهرس الأمراض</a></span>
   </div>
-  <span class="site-ver" id="site-ver">v=284</span>
+  <span class="site-ver" id="site-ver">v=285</span>
 </footer>
-<script src="js/agro-search.js?v=284"></script>
-<script src="js/defs.js?v=284"></script>
-<script src="js/site-widgets.js?v=284" defer></script>
-<script src="js/pwa-install.js?v=284" defer></script>
-<script src="js/agro-chat.js?v=284" defer></script>
-<script src="js/share.js?v=284" defer></script>
-<script src="js/splash.js?v=284" defer></script>
-<script src="js/visits.js?v=284" defer></script>
+<script src="js/agro-search.js?v=285"></script>
+<script src="js/defs.js?v=285"></script>
+<script src="js/site-widgets.js?v=285" defer></script>
+<script src="js/pwa-install.js?v=285" defer></script>
+<script src="js/agro-chat.js?v=285" defer></script>
+<script src="js/share.js?v=285" defer></script>
+<script src="js/splash.js?v=285" defer></script>
+<script src="js/visits.js?v=285" defer></script>
 </body>
 </html>
