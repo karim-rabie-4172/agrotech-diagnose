@@ -876,3 +876,7 @@ footer{padding-bottom:70px}
 .lib-table th{background:#0b2e22;color:#fff;font-weight:700;font-size:12.5px;white-space:nowrap}
 .lib-table tbody tr:nth-child(even){background:#f7faf7}
 .lib-table td:first-child{font-weight:600;color:#0b2e22}
+
+/* شرائح الروابط داخل الأقسام الفاتحة (الصفحات الثابتة) */
+.library-page .crop-index a{background:#fff;border:1px solid #cfe0d0;color:#0b2e22}
+.library-page .crop-index a:hover{background:#eef4ee}
