@@ -73,6 +73,7 @@
 (function(){
   var DATA=null, byCrop={};
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function label(r){ var t=(r.trade||'').trim(); return (t && t!=='—' && t!=='-') ? t : ((r.active_ar||r.active||'').trim()||'—'); }
   function load(){
     if(DATA) return Promise.resolve(DATA);
     return fetch('data/phi.json?v=255').then(function(r){return r.json()}).then(function(d){
@@ -83,7 +84,7 @@
     var sel=document.getElementById('phi-crop');
     load().then(function(){
       var crops=Object.keys(byCrop).sort(function(a,b){return byCrop[b].length-byCrop[a].length});
-      sel.innerHTML=crops.map(function(c){return '<option value="'+esc(c)+'">'+esc(c)+' ('+byCrop[c].length+')</option>'}).join('');
+      sel.innerHTML=crops.map(function(c){return '<option value="'+esc(c)+'">'+esc(c)+'</option>'}).join('');
       fillProds();
     });
   }
@@ -91,8 +92,8 @@
     var crop=document.getElementById('phi-crop').value, sel=document.getElementById('phi-prod');
     var rows=(byCrop[crop]||[]).slice().sort(function(a,b){return a.trade.localeCompare(b.trade,'ar')});
     var seen={}, out=[];
-    rows.forEach(function(r){ var k=r.trade+'|'+r.pest; if(!seen[k]){seen[k]=1; out.push(r);} });
-    sel.innerHTML=out.map(function(r,i){return '<option value="'+i+'">'+esc(r.trade)+' — '+esc(r.pest||'')+'</option>'}).join('');
+    rows.forEach(function(r){ var k=label(r)+'|'+r.pest; if(!seen[k]){seen[k]=1; out.push(r);} });
+    sel.innerHTML=out.map(function(r,i){return '<option value="'+i+'">'+esc(label(r))+(r.pest?' — '+esc(r.pest):'')+'</option>'}).join('');
     sel._rows=out;
   }
   function calc(){
