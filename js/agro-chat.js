@@ -30,12 +30,12 @@
     return 99;
   }
 
-  var D={pests:[], crops:[], products:[], ready:false, loading:false};
+  var D={pests:[], crops:[], products:[], ready:false, promise:null};
   function loadData(){
-    if(D.ready||D.loading) return Promise.resolve(D);
-    D.loading=true;
+    if(D.ready) return Promise.resolve(D);
+    if(D.promise) return D.promise;   /* نفس الوعد — عشان مايتكررش التحميل ولا النداء */
     var files=['data/products.json','data/crops.json','data/disease-images.json','data/extra-pests.json','data/gallery.json'];
-    return Promise.all(files.map(function(f){
+    D.promise=Promise.all(files.map(function(f){
       return fetch(f).then(function(r){ return r.json() }).catch(function(){ return null });
     })).then(function(res){
       var prods=res[0]||{}, crops=res[1]||[], dis=res[2]||[], extra=res[3]||[], gal=res[4]||[];
@@ -48,12 +48,12 @@
         var k=norm(name); if(!k) return;
         if(!idx[k]) idx[k]={name:name, aliases:[], type:o.type||'', crops:[], img:o.img||'', symptoms:[], file:o.file||''};
         var e=idx[k];
-        if(o.alias) e.aliases.push(o.alias);
+        var al=o.alias; if(al){ [].concat(al).forEach(function(a){ if(a) e.aliases.push(String(a)) }) }
         if(o.type && !e.type) e.type=o.type;
         if(o.img && !e.img) e.img=o.img;
         if(o.file && !e.file) e.file=o.file;
-        (o.crops||[]).forEach(function(c){ if(c && e.crops.indexOf(c)<0) e.crops.push(c) });
-        (o.symptoms||[]).forEach(function(s){ if(s && e.symptoms.indexOf(s)<0) e.symptoms.push(s) });
+        [].concat(o.crops||[]).forEach(function(c){ if(c && e.crops.indexOf(c)<0) e.crops.push(c) });
+        [].concat(o.symptoms||[]).forEach(function(s){ if(s && e.symptoms.indexOf(s)<0) e.symptoms.push(String(s)) });
       }
       dis.forEach(function(d){ add(d.disease,{alias:(d.aliases||[]).join(' '),crops:[d.crop],img:d.img,file:d.file}) });
       gal.forEach(function(g){ add(g.name,{type:g.type,crops:g.crops,img:g.img,file:g.file}) });
@@ -64,9 +64,10 @@
       D.products.forEach(function(p){ p.crops.forEach(function(c){ cnt[c.crop]=(cnt[c.crop]||0)+1 }) });
       D.crops.forEach(function(c){ c.n=cnt[c.name]||0 });
       D.crops.sort(function(a,b){ return b.n-a.n });
-      D.ready=true; D.loading=false;
+      D.ready=true;
       return D;
     });
+    return D.promise;
   }
   function productsFor(crop, pest){
     var out=[];
@@ -184,6 +185,7 @@
     if(/وبعدين|بعد كده|اعمل ايه|ازاي اعالج|العلاج|المكافحه/.test(s)) return 'next';
     if(/مبيد تاني|مبيدات تانيه|بديل|بدايل|حاجه تانيه|اكتر/.test(s)) return 'more';
     if(/محصول تاني|محصول اخر|غير المحصول/.test(s)) return 'crop';
+    if(/عندي مشكله|في مشكله|مشكله في|عايز اسال|محتاج مساعده|ابدا/.test(s)) return 'start';
     return '';
   }
 
@@ -239,10 +241,41 @@
     chips(rows.length>5?['مبيدات تانية','فترة الأمان كام','أرش إمتى','وبعدين','محصول تاني','خلاص']
                       :['فترة الأمان كام','أرش إمتى','وبعدين','محصول تاني','خلاص']);
   }
+  /* نوع الإصابة من كلمات الأعراض — تصنيف نوع، مش تشخيص */
+  var TYPE_WORDS=[
+    ['فطريات',/بقع|عفن|تعفن|بياض|صدا|لفحه|ذبول|انثراكنوز|موت البادرات|تجعد|تقصف|لطخه/],
+    ['حشرات',/دود|دوده|يرق|حشر|ذباب|ذبابه|نطاط|ثقب|تقرض|سوسه|نمل/],
+    ['أكاروسات',/عنكبوت|اكاروس|نسيج|خيوط|حلم/],
+    ['نيماتودا',/نيماتود|تعقد الجذور|جذور متورمه/],
+    ['حشائش',/حشيش|عشب|حشائش/]
+  ];
+  function typeFromText(text){
+    var t=delAl(norm(text));
+    for(var i=0;i<TYPE_WORDS.length;i++){ if(TYPE_WORDS[i][1].test(t)) return TYPE_WORDS[i][0] }
+    return '';
+  }
+  var TYPEMAP={'فطري':'فطريات','فطر':'فطريات','مرضي':'فطريات','فيروسي':'فطريات','بكتيريا':'فطريات',
+               'حشري':'حشرات','حشرة':'حشرات','أكاروس':'أكاروسات','اكاروس':'أكاروسات','نيماتودا':'نيماتودا','حشائش':'حشائش'};
+  function typeKey(t){ return TYPEMAP[String(t||'').trim()]||String(t||'').trim() }
+  function candidatesOfType(type){
+    var out=[];
+    D.pests.forEach(function(p){
+      if(typeKey(p.type)!==type) return;
+      var n=productsFor(S.crop,p.name).length;
+      if(!n) return;                       /* لازم يكون له مستحضر مسجّل على المحصول ده */
+      out.push({n:p.name, c:n});
+    });
+    out.sort(function(a,b){ return b.c-a.c });
+    return out;
+  }
   function noMatch(text){
     bot('مش لاقي مطابقة واضحة لكلامك في بيانات '+esc(S.crop)+'. مش هخمّن — يا تكتب اسم المرض/الآفة، يا إما تكلّم المهندس كريم على واتساب وابعتله صورة الورقة.');
-    var cand=findPest(text).slice(0,3).map(function(x){ return x.p.name });
-    chips(cand.concat(['كلّم المهندس']).slice(0,4));
+    var ty=typeFromText(text);
+    var cand=ty?candidatesOfType(ty).slice(0,6).map(function(x){ return x.n }) : findPest(text).slice(0,3).map(function(x){ return x.p.name });
+    if(ty && cand.length){
+      bot('الكلام اللي كتبته بيشبه مشاكل من نوع «'+esc(ty)+'». دي المسجّلة على '+esc(S.crop)+' — دوس على الاسم اللي أقرب لحالتك:');
+    }
+    chips(cand.concat(['كلّم المهندس']).slice(0,7));
     bot(links([['كلّم المهندس على واتساب',WA,'wa'],['صفحة الأمراض','diseases.html']]),true);
   }
 
@@ -255,7 +288,7 @@
     var it=intentOf(text);
 
     if(it==='done'){ S.step='greet'; S.done=true; save(); bot('تحت أمرك يا هندسة 🌱 لو احتجت حاجة تانية أنا هنا.'); chips(['عندي مشكلة في محصول','أرش إمتى؟']); return; }
-    if(it==='crop'){ askCrop(); return; }
+    if(it==='start'||it==='crop'){ askCrop(); return; }
     if(it==='when'){
       bot('أفضل وقت للرش: بعد ما الندى يطير (الصبح بدري) أو قبل المغرب، بعيد عن الظهيرة. ماترشّش والرياح قوية، ولا قبل مطر، ولا على أرض رطبة زيادة.'
         +links([['إمتى ترش؟','when.html'],['حاسبة التنك','tank.html']]),true); return;
