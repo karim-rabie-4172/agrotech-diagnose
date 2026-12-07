@@ -31,6 +31,7 @@
     if(p.who){ h.push(norm(p.who)); }
     (p.pest_types||[]).forEach(function(t){ h.push(norm(t)); });
     if(p.x){ Object.keys(p.x).forEach(function(k){ var v=p.x[k]; if(v){ h.push(norm(v)); h.push(squash(v)); } }); }
+    (ARI[norm(p.active)]||[]).forEach(function(a){ h.push(norm(a)); h.push(squash(a)); });
     p.__hay=h; return h;
   }
   /* بيشيل "ال" من أول الكلمات عشان «ذبابة بيضاء» تلاقي «الذبابة البيضاء» */
@@ -82,7 +83,7 @@
   }
   function card(p){
     var open = p.id===openId;
-    var brief=[p.active_ar, p.active].filter(Boolean).join(' — ');
+    var brief=[(p.active_ar||'—'), p.active].filter(Boolean).join(' — ');
     var crops=p.crops||[];
     var uniqCrops=(p.crop_names||[]).slice();
     var yrTag = p.yr===2026 ? '<span class="yr yr26">٢٠٢٦</span>' : '<span class="yr yr25">٢٠٢٥</span>';
@@ -209,7 +210,7 @@
   function load26(){
     if(b26ready||loading26) return;
     loading26=true;
-    fetch('data/book2026.json?v=194').then(function(r){ return r.json() }).then(function(d){
+    fetch('data/book2026.json?v=195').then(function(r){ return r.json() }).then(function(d){
       meta26=d.meta||{};
       (meta26.sections||[]).forEach(function(s){ SECNAME[s.key]=s.name; });
       b26=(d.products||[]).map(function(p){ p.yr=2026; return p; });
@@ -218,7 +219,15 @@
     }).catch(function(){ loading26=false; });
   }
 
-  fetch('data/products.json?v=194').then(function(r){ return r.json() }).then(function(d){
+  var ARI={};
+  fetch('data/actives-ar.json?v=195').then(function(r){ return r.json() }).then(function(d){
+    Object.keys(d||{}).forEach(function(en){ ARI[norm(en)]=d[en]||[]; });
+    base.forEach(function(p){ p.__hay=null; });
+    b26.forEach(function(p){ p.__hay=null; });
+    run();
+  }).catch(function(){});
+
+  fetch('data/products.json?v=195').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; base=d.products||[];
     refreshAll();
     var qs=new URLSearchParams(location.search);
