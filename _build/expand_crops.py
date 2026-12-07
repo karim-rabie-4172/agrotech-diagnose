@@ -211,7 +211,8 @@ def build_cards(key):
     cd=uniq
     c['cardData'] = cd
     c['cards'] = [x['id'] for x in cd]
-    if not c.get('intro'):
+    if not c.get('intro') or 'مستحضر مسجّل على المحصول' in (c.get('intro') or ''):
+        c['introGen']=True
         np = len(prod_ids.get(key, ()))
         nb = len(book_rows.get(key, []))
         if np or nb:

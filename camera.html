@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=206">
+<link rel="stylesheet" href="styles.css?v=207">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,23 +51,23 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=206#about">عن الشركة</a></li>
-        <li><a href="index.html?v=206#services">خدماتنا</a></li>
-        <li><a href="index.html?v=206#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=206">المحاصيل</a></li>
-        <li><a href="library.html?v=206">المكتبة</a></li>
-        <li><a href="spray.html?v=206">الأدوات</a></li>
-        <li><a href="actives.html?v=206">المادة الفعالة</a></li>
-        <li><a href="control.html?v=206">إرشادات</a></li>
-        <li><a href="gallery.html?v=206">المعرض</a></li>
-        <li><a href="audio.html?v=206">الصوتيات</a></li>
-        <li><a href="banned.html?v=206">الممنوعات</a></li>
-        <li><a href="camera.html?v=206">شخّص نباتك</a></li>
+        <li><a href="index.html?v=207#about">عن الشركة</a></li>
+        <li><a href="index.html?v=207#services">خدماتنا</a></li>
+        <li><a href="index.html?v=207#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=207">المحاصيل</a></li>
+        <li><a href="library.html?v=207">المكتبة</a></li>
+        <li><a href="spray.html?v=207">الأدوات</a></li>
+        <li><a href="actives.html?v=207">المادة الفعالة</a></li>
+        <li><a href="control.html?v=207">إرشادات</a></li>
+        <li><a href="gallery.html?v=207">المعرض</a></li>
+        <li><a href="audio.html?v=207">الصوتيات</a></li>
+        <li><a href="banned.html?v=207">الممنوعات</a></li>
+        <li><a href="camera.html?v=207">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="gallery.html?v=206">المعرض</a>
-      <a class="nav-cta" href="index.html?v=206#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=206">CV</a><a href="banned.html?v=206">الممنوعات</a><a href="audio.html?v=206">الصوتيات</a><a href="sources.html?v=206">المصادر</a></span>
+    <a class="nav-cta" href="gallery.html?v=207">المعرض</a>
+      <a class="nav-cta" href="index.html?v=207#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=207">CV</a><a href="banned.html?v=207">الممنوعات</a><a href="audio.html?v=207">الصوتيات</a><a href="sources.html?v=207">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -287,7 +287,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=206">شوف المكتبة</a>';
+          : ' <a href="library.html?v=207">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
@@ -371,8 +371,8 @@
   }
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=206" defer></script>
-<script src="js/agro-chat.js?v=206" defer></script>
-<script src="js/crop-tiles.js?v=206" defer></script>
+<script src="js/site-widgets.js?v=207" defer></script>
+<script src="js/agro-chat.js?v=207" defer></script>
+<script src="js/crop-tiles.js?v=207" defer></script>
 </body>
 </html>
