@@ -383,12 +383,14 @@
     var vs=variants(name);
     vs.forEach(function(v){ if(!hit&&cache.__pidxBy[v]) hit=cache.__pidxBy[v]; });
     if(hit) return hit;
+    var dropH=function(x){ return x.split(' ').map(function(w){ return w.length>3? w.replace(/ه$/,'') : w; }).join(' '); };
     var tries=[k,kk].concat(vs.map(function(v){ return v.replace(/^ال/,''); }))
               .filter(function(t,i,a){ return t.length>=3 && a.indexOf(t)===i; });
+    tries=tries.concat(tries.map(dropH)).filter(function(t,i,a){ return t.length>=3 && a.indexOf(t)===i; });
     pestIndex().forEach(function(e){
       if(hit) return;
-      var ek=e.key.replace(/^ال/,'');
-      if(tries.some(function(t){ return ek.indexOf(t)>-1 || t.indexOf(ek)>-1; })) hit=e;
+      var ek=e.key.replace(/^ال/,''), ek2=dropH(ek);
+      if(tries.some(function(t){ return ek.indexOf(t)>-1 || t.indexOf(ek)>-1 || ek2.indexOf(dropH(t))>-1; })) hit=e;
     });
     return hit;
   }
@@ -407,7 +409,7 @@
       var img=(e&&e.img)||d.img||'';
       var cl=(e&&e.cropList)||[], cc=(e&&e.cropCount)||cl.length;
       var crops=cl.slice(0,3).map(function(c){ return c.name; }).join(' · ');
-      var more=cc>3? ' +'+cc+' محصول':'';
+      var more=cc>3? ' +'+(cc-3)+' محصول تاني':'';
       var trades=((e&&e.trades)||d.trades||[]).slice(0,3).join('، ');
       var acts=((e&&e.actives)||d.actives||[]).slice(0,2).join('، ');
       html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(nm)+'">'
