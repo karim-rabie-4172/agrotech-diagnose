@@ -217,7 +217,7 @@
     }
   }
   fetch('data/disease-images.json?v=5').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
-  fetch('data/library.json?v=14').then(function(r){return r.json()}).then(function(raw){
+  fetch('data/library.json?v=13').then(function(r){return r.json()}).then(function(raw){
     var rows=(raw||[]).map(libRow);
     rows.forEach(function(r){
       if(!r.pest) return;
