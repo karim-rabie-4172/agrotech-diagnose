@@ -409,6 +409,13 @@
     var vs=variants(name);
     vs.forEach(function(v){ if(!hit&&cache.__pidxBy[v]) hit=cache.__pidxBy[v]; });
     if(hit) return hit;
+    var exHit=null;
+    (cache.extra||[]).forEach(function(x){
+      if(exHit||!x||!x.name) return;
+      var names=[x.name].concat(x.aliases||[]);
+      if(names.some(function(n){ var nn=norm(n); return nn && (nn===k||nn===kk||vs.indexOf(nn)>-1); })) exHit=x;
+    });
+    if(exHit && cache.__pidxBy[norm(exHit.name)]) return cache.__pidxBy[norm(exHit.name)];
     var core=k.replace(/\([^)]*\)/g,' ').replace(/\s+/g,' ').trim();
     var best=null, bestScore=0;
     pestIndex().forEach(function(e){
