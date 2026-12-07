@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=180">
+<link rel="stylesheet" href="styles.css?v=181">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -51,23 +51,23 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=180#about">عن الشركة</a></li>
-        <li><a href="index.html?v=180#services">خدماتنا</a></li>
-        <li><a href="index.html?v=180#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=180">المحاصيل</a></li>
-        <li><a href="library.html?v=180">المكتبة</a></li>
-        <li><a href="spray.html?v=180">الأدوات</a></li>
-        <li><a href="actives.html?v=180">المادة الفعالة</a></li>
-        <li><a href="control.html?v=180">إرشادات</a></li>
-        <li><a href="gallery.html?v=180">المعرض</a></li>
-        <li><a href="audio.html?v=180">الصوتيات</a></li>
-        <li><a href="banned.html?v=180">الممنوعات</a></li>
-        <li><a href="camera.html?v=180">شخّص نباتك</a></li>
+        <li><a href="index.html?v=181#about">عن الشركة</a></li>
+        <li><a href="index.html?v=181#services">خدماتنا</a></li>
+        <li><a href="index.html?v=181#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=181">المحاصيل</a></li>
+        <li><a href="library.html?v=181">المكتبة</a></li>
+        <li><a href="spray.html?v=181">الأدوات</a></li>
+        <li><a href="actives.html?v=181">المادة الفعالة</a></li>
+        <li><a href="control.html?v=181">إرشادات</a></li>
+        <li><a href="gallery.html?v=181">المعرض</a></li>
+        <li><a href="audio.html?v=181">الصوتيات</a></li>
+        <li><a href="banned.html?v=181">الممنوعات</a></li>
+        <li><a href="camera.html?v=181">شخّص نباتك</a></li>
       </ul>
     </nav>
-    <a class="nav-cta" href="gallery.html?v=180">المعرض</a>
-      <a class="nav-cta" href="index.html?v=180#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="about.html?v=180">CV</a><a href="banned.html?v=180">الممنوعات</a><a href="audio.html?v=180">الصوتيات</a><a href="sources.html?v=180">المصادر</a></span>
+    <a class="nav-cta" href="gallery.html?v=181">المعرض</a>
+      <a class="nav-cta" href="index.html?v=181#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="about.html?v=181">CV</a><a href="banned.html?v=181">الممنوعات</a><a href="audio.html?v=181">الصوتيات</a><a href="sources.html?v=181">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
   </div>
 </header>
@@ -287,7 +287,7 @@
         const cropFile = (library || []).find(r => norm(r.crop).includes(norm(crop)) || norm(crop).includes(norm(r.crop)));
         const link = cropFile
           ? ' <a href="pdf/' + cropFile.file + '" target="_blank" rel="noopener">افتح ملف أمراض ' + cropFile.crop + '</a>'
-          : ' <a href="library.html?v=180">شوف المكتبة</a>';
+          : ' <a href="library.html?v=181">شوف المكتبة</a>';
         box.innerHTML = '<h4>' + c.disease + '</h4><p class="pest-none">الحالة دي مش متسجلة في مكتبتنا لحد الآن.' + link + ' أو راجع المهندس.</p>';
       } else {
         const m = matches[0];
@@ -371,6 +371,6 @@
   }
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=180" defer></script>
+<script src="js/site-widgets.js?v=181" defer></script>
 </body>
 </html>
