@@ -796,3 +796,23 @@ footer{padding-bottom:70px}
 .season-worst{background:#e0913a;color:#2a1602;font-style:normal;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
 .season-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
 .season-note{font-size:11px;color:#9dba9d;margin:10px 0 0}
+
+/* صفحة الأسئلة */
+.faq-list{display:grid;gap:10px;margin:14px 0 22px}
+.faq-item{border:1px solid #d7e2d7;border-radius:14px;background:#fff;overflow:hidden}
+.faq-item summary{cursor:pointer;padding:14px 16px;font-weight:700;font-size:14.5px;color:#0b2e22;list-style:none;position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:'+';position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:18px;color:#2f6b45;font-weight:400}
+.faq-item[open] summary:after{content:'\2212'}
+.faq-item[open] summary{background:#f3f8f3}
+.faq-a{padding:2px 16px 14px;font-size:13.5px;line-height:1.95;color:#3d5145}
+.faq-a p{margin:0 0 8px}
+.faq-link{color:#2f6b45;font-weight:700;text-decoration:none;font-size:12.5px}
+.faq-link:hover{text-decoration:underline}
+/* لوحة الزيارات */
+.stats-table{width:100%;border-collapse:collapse;font-size:13px;margin:14px 0 8px}
+.stats-table th{background:#0b2e22;color:#fff;padding:8px;text-align:right;font-size:12px}
+.stats-table td{border-bottom:1px solid #e2e8e2;padding:8px}
+.stats-table td.n{font-weight:700;color:#0b2e22;text-align:left;direction:ltr}
+.stats-bar{height:6px;background:#e6efe6;border-radius:999px;overflow:hidden;min-width:60px}
+.stats-bar i{display:block;height:100%;background:#2f6b45}

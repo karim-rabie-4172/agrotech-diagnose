@@ -52,6 +52,16 @@
     if(hero&&hero.parentNode){ hero.parentNode.insertBefore(bar,hero.nextSibling); }
     else document.body.insertBefore(bar,document.body.firstChild);
   }
-  function boot(){ build(); shareBlock(); }
+  /* عدّاد زيارات بسيط: خدمة عدّاد خارجية مجانية بدون تسجيل — بيبدأ العد من يوم التركيب */
+  function countHit(){
+    try{
+      var f=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+      if(!f || f.indexOf('agrotech-diagnose')>-1) f='index';
+      if(f==='' ) f='index';
+      var u='https://abacus.jasoncameron.dev/hit/agrotech-karim-4172/'+encodeURIComponent(f);
+      if(navigator.sendBeacon){ navigator.sendBeacon(u); } else { fetch(u).catch(function(){}); }
+    }catch(e){}
+  }
+  function boot(){ build(); shareBlock(); countHit(); }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
 })();
