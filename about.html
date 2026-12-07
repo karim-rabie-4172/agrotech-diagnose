@@ -23,21 +23,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=152">
+<link rel="stylesheet" href="styles.css?v=153">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=152">
+    <a class="brand" href="index.html?v=153">
       <span class="brand-mark"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 14c-3 0-5-1.8-5-4.5C10 9.5 12 11 12 14z"/><path d="M12 16c3 0 5-1.8 5-4.5C14 11.5 12 13 12 16z"/><path d="M8 21h8"/></svg></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=152"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=152">المعرض</a>
-      <a class="nav-cta" href="index.html?v=152#contact">تواصل معنا</a>
+      <a class="nav-cam" href="camera.html?v=153"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=153">المعرض</a>
+      <a class="nav-cta" href="index.html?v=153#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -49,9 +49,9 @@
     <h1>كريم ربيع — مهندس مكافحة آفات</h1>
     <p>شغل بين الحقل والمعمل: تشخيص في الأرض، وتأكيد بالتحليل قبل أي توصية.</p>
     <div class="crop-index">
-      <a href="diagnose.html?v=152">التشخيص بالخطوات</a>
-      <a href="library.html?v=152">المكتبة</a>
-      <a href="program.html?v=152">برنامج الرش</a>
+      <a href="diagnose.html?v=153">التشخيص بالخطوات</a>
+      <a href="library.html?v=153">المكتبة</a>
+      <a href="program.html?v=153">برنامج الرش</a>
     </div>
   </div>
 </div>
@@ -64,6 +64,7 @@
       <div class="who-text">
         <h2 id="who-name">كريم ربيع</h2>
         <p class="who-role" id="who-role">مهندس مكافحة آفات</p>
+        <p class="who-loc" id="who-loc"></p>
         <div id="who-bio"></div>
       </div>
     </div>
@@ -88,6 +89,11 @@
       <div class="who-fields" id="cv-place-rows"></div>
     </div>
 
+    <div class="cv-block" id="cv-content">
+      <h2 class="cv-h">محتوى</h2>
+      <div class="cv-chips" id="cv-content-list"></div>
+    </div>
+
     <div class="who-rule" id="who-rule"></div>
     <div class="who-stats" id="who-stats"></div>
   </div>
@@ -96,18 +102,20 @@
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  fetch('data/about.json?v=152').then(function(r){return r.json()}).then(function(d){
+  fetch('data/about.json?v=153').then(function(r){return r.json()}).then(function(d){
     var p=d.profile||{}, e=p.education||{};
     document.getElementById('who-name').textContent=p.name||'';
     document.getElementById('who-role').textContent=p.role||'';
+    if(p.governorate) document.getElementById('who-loc').textContent='المحافظة: '+p.governorate;
     if(p.name) document.getElementById('who-photo').textContent=p.name.trim().charAt(0);
     document.getElementById('who-bio').innerHTML=(p.bio||[]).map(function(x){return '<p>'+esc(x)+'</p>'}).join('');
     if(p.rule) document.getElementById('who-rule').innerHTML='<p>'+esc(p.rule)+'</p>';
 
     // التعليم: يظهر بس لو فيه قيمة واحدة على الأقل — غير كده القسم كله مخفي
     var edu=[];
-    if(e.faculty) edu.push(['الكلية',e.faculty]);
-    if(e.department) edu.push(['القسم',e.department]);
+    if(e.degree) edu.push(['المؤهل',e.degree]);
+    if(e.specialization) edu.push(['التخصص',e.specialization]);
+    if(e.university) edu.push(['الجامعة',e.university]);
     if(e.graduation_year) edu.push(['سنة التخرج',e.graduation_year]);
     if(e.grade) edu.push(['التقدير',e.grade]);
     if(edu.length){
@@ -127,6 +135,10 @@
     var sk=(p.skills||[]);
     document.getElementById('cv-skill-list').innerHTML=sk.map(function(t){return '<span class="cv-chip">'+esc(t)+'</span>'}).join('');
 
+    var content=(p.content||[]).filter(Boolean);
+    document.getElementById('cv-content-list').innerHTML=content.map(function(t){return '<span class="cv-chip">'+esc(t)+'</span>'}).join('');
+    if(!content.length) document.getElementById('cv-content').hidden=true;
+
     var places=(p.workplaces||[]).filter(Boolean);
     document.getElementById('cv-place-rows').innerHTML=places.map(function(t){
       return '<div class="who-row"><b>مكان عمل</b><span>'+esc(t)+'</span></div>';
@@ -144,7 +156,7 @@
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
   </div>
-  <span class="site-ver" id="site-ver">v=152</span>
+  <span class="site-ver" id="site-ver">v=153</span>
 </footer>
 
 <script>
@@ -341,9 +353,9 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=152"></script>
+<script src="js/defs.js?v=153"></script>
 
 </html>
-<script src="js/defs.js?v=152"></script>
+<script src="js/defs.js?v=153"></script>
 </body>
 </html>
