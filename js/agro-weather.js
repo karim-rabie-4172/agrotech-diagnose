@@ -147,9 +147,9 @@
     box.innerHTML='<p class="wx-why" style="margin:0">بجيب مستحضرات محاصيلك…</p>';
     sec.querySelector('.wx-wrap').appendChild(box);
     Promise.all([
-      fetch('data/calendar.json?v=259').then(function(x){return x.json()}).catch(function(){return {crops:[]}}),
-      fetch('data/library.json?v=259').then(function(x){return x.json()}).catch(function(){return []}),
-      fetch('data/crops.json?v=259').then(function(x){return x.json()}).catch(function(){return []})
+      fetch('data/calendar.json?v=260').then(function(x){return x.json()}).catch(function(){return {crops:[]}}),
+      fetch('data/library.json?v=260').then(function(x){return x.json()}).catch(function(){return []}),
+      fetch('data/crops.json?v=260').then(function(x){return x.json()}).catch(function(){return []})
     ]).then(function(a){
       var cal=(a[0]&&a[0].crops)||[], lib=a[1]||[], crops=a[2]||[];
       var m=new Date().getMonth(), out='', total=0;

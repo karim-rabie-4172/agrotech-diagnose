@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=259">
+<link rel="stylesheet" href="styles.css?v=260">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 <style>
 .qz-card{background:#fff;border:1px solid #e2e6df;border-radius:16px;padding:14px;margin:14px 0}
@@ -58,15 +58,15 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=259">
+    <a class="brand" href="index.html?v=260">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=259"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=259">المعرض</a>
-      <a class="nav-cta" href="index.html?v=259#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="today.html?v=259">النهاردة</a><a href="rotation.html?v=259">الدورة الزراعية</a><a href="reports.html?v=259">البلاغات</a><a href="myfarm.html?v=259">مزرعتي</a><a href="weeds.html?v=259">الحشائش</a><a href="about.html?v=259">CV</a><a href="banned.html?v=259">الممنوعات</a><a href="audio.html?v=259">الصوتيات</a><a href="sources.html?v=259">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=260"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=260">المعرض</a>
+      <a class="nav-cta" href="index.html?v=260#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="today.html?v=260">النهاردة</a><a href="rotation.html?v=260">الدورة الزراعية</a><a href="reports.html?v=260">البلاغات</a><a href="myfarm.html?v=260">مزرعتي</a><a href="weeds.html?v=260">الحشائش</a><a href="about.html?v=260">CV</a><a href="banned.html?v=260">الممنوعات</a><a href="audio.html?v=260">الصوتيات</a><a href="sources.html?v=260">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -76,7 +76,7 @@
   <p class="kicker">امتحن نفسك</p>
   <h1>شوف الصورة واختار الإجابة</h1>
   <p>أسئلة من صور مكتبة أجرو تيك نفسها (من صفحات الكتاب). كل إجابة بتفتحلك صفحة المرض أو الآفة بمصدرها.</p>
-  <div class="crop-index"><a href="gallery.html?v=259">مكتبة الصور</a><a href="diseases.html?v=259">الأمراض</a><a href="diagnose.html?v=259">شخّص</a></div>
+  <div class="crop-index"><a href="gallery.html?v=260">مكتبة الصور</a><a href="diseases.html?v=260">الأمراض</a><a href="diagnose.html?v=260">شخّص</a></div>
 </div></div>
 
 <section class="library-page"><div class="wrap">
@@ -95,7 +95,7 @@
 
 <div class="qz-zoom" id="qz-zoom"><img alt="صورة مكبّرة" id="qz-zoom-img"></div>
 
-<script src="js/defs.js?v=259"></script>
+<script src="js/defs.js?v=260"></script>
 <script>
 (function(){
   var POOL=null, N=10, mode='disease', qs=[], idx=0, score=0, wrong=[], answered=false;
@@ -105,7 +105,7 @@
   function rnd(n){return Math.floor(Math.random()*n);}
   function shuffle(a){for(var i=a.length-1;i>0;i--){var j=rnd(i+1),t=a[i];a[i]=a[j];a[j]=t;} return a;}
 
-  fetch('data/quiz-pool.json?v=259').then(function(r){return r.json();}).then(function(d){
+  fetch('data/quiz-pool.json?v=260').then(function(r){return r.json();}).then(function(d){
     POOL=d; bindMode();
   }).catch(function(){
     root.innerHTML='<div class="qz-card">مش قادر أحمّل بيانات الكويز دلوقتي. جرّب تحدّث الصفحة، ولو كملت جرّب من نت.</div>';
@@ -233,7 +233,7 @@
     var again=el('button','qz-start','جرّب تاني (١٠ أسئلة جديدة)'); again.type='button';
     again.onclick=function(){ start(); };
     card.appendChild(again);
-    var gal=el('a','qz-next','اتفرج على مكتبة الصور'); gal.href='gallery.html?v=259'; gal.style.textAlign='center'; gal.style.textDecoration='none'; gal.style.display='block';
+    var gal=el('a','qz-next','اتفرج على مكتبة الصور'); gal.href='gallery.html?v=260'; gal.style.textAlign='center'; gal.style.textDecoration='none'; gal.style.display='block';
     card.appendChild(gal);
     card.appendChild(el('p','qz-note','الأسئلة بتتغير كل مرة من '+POOL.items.length+' صورة في المكتبة. مفيش نسبة ثقة مخترعة هنا: يا إجابتك مطابقة للاسم المسجل في المكتبة يا لأ.'));
     root.appendChild(card);
@@ -243,10 +243,10 @@
   document.getElementById('qz-zoom').onclick=function(){ this.style.display='none'; };
 })();
 </script>
-<script src="js/site-widgets.js?v=259" defer></script>
-<script src="js/pwa-install.js?v=259" defer></script>
-<script src="js/share.js?v=259" defer></script>
-<script src="js/splash.js?v=259" defer></script>
-<script src="js/visits.js?v=259" defer></script>
+<script src="js/site-widgets.js?v=260" defer></script>
+<script src="js/pwa-install.js?v=260" defer></script>
+<script src="js/share.js?v=260" defer></script>
+<script src="js/splash.js?v=260" defer></script>
+<script src="js/visits.js?v=260" defer></script>
 </body>
 </html>
