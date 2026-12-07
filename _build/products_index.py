@@ -42,7 +42,24 @@ def active_ar(active):
     return ' + '.join(parts)
 
 prods = {}
-def add(trade, active, form, crop, pest, rate, phi, page, src, file=None, pdf_page=None):
+
+# أعمدة إضافية بتيجي من مصادر جديدة (زي كتاب ٢٠٢٦): رقم تسجيل، شركة، مجموعة
+EXTRA_KEYS={
+    'reg_no': ['reg_no','registration','registration_no','رقم التسجيل','reg'],
+    'company': ['company','agent','distributor','الشركة','الوكيل','التوكيل'],
+    'group': ['group','mode_of_action','المجموعة','مجموعة'],
+}
+def extra_of(d):
+    out={}
+    if not isinstance(d, dict):
+        return out
+    for k, aliases in EXTRA_KEYS.items():
+        for a in aliases:
+            if d.get(a) not in (None, '', '-'):
+                out[k]=str(d[a]).strip(); break
+    return out
+
+def add(trade, active, form, crop, pest, rate, phi, page, src, file=None, pdf_page=None, extra=None):
     if not trade or not active:
         return
     key = norm(clean_trade(trade)) + '|' + norm(basekey(active))
@@ -61,6 +78,11 @@ def add(trade, active, form, crop, pest, rate, phi, page, src, file=None, pdf_pa
         p['srcs'].append(src)
     if not p['form'] and (form or form_of(trade)):
         p['form'] = (form or form_of(trade)).strip()
+    if extra:
+        x = p.setdefault('x', {})
+        for k, v in extra.items():
+            if v and not x.get(k):
+                x[k] = v
 
 for c in sp['crops']:
     for pest in c['pests']:

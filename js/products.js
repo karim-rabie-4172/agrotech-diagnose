@@ -11,11 +11,17 @@
   function norm(s){ return AS.norm(s||'') }
   function squash(s){ return norm(s).replace(/[\s\-\/\.\,\%\(\)\[\]]+/g,'') }
 
+  /* فهرس البحث: اسم تجاري + مادة فعالة (عربي/إنجليزي) + محصول + آفة/مرض + معدل + أي أعمدة زيادة (رقم تسجيل، شركة، مجموعة) */
   function hay(p){
     if(p.__hay) return p.__hay;
     var h=[norm(p.trade), squash(p.trade), norm(p.active), squash(p.active), norm(p.active_ar), squash(p.active_ar)];
     (p.crop_names||[]).forEach(function(c){ h.push(norm(c)); h.push(squash(c)); });
-    (p.crops||[]).forEach(function(c){ if(c.pest){ h.push(norm(c.pest)); } });
+    (p.crops||[]).forEach(function(c){
+      if(c.pest){ h.push(norm(c.pest)); h.push(squash(c.pest)); }
+      if(c.rate){ h.push(norm(c.rate)); h.push(squash(c.rate)); }
+    });
+    if(p.form){ h.push(norm(p.form)); }
+    if(p.x){ Object.keys(p.x).forEach(function(k){ var v=p.x[k]; if(v){ h.push(norm(v)); h.push(squash(v)); } }); }
     p.__hay=h; return h;
   }
   function score(p, t, ts, toks){
@@ -50,6 +56,19 @@
       + '<span class="prod-use">'+esc(p.form||'')+(p.form?' · ':'')+uniqCrops.length+' محصول</span></div>'
       + '<span class="acc-caret" aria-hidden="true">'+(open?'−':'+')+'</span></div>'
       + '<div class="acc-brief">'+esc(brief)+'</div>'
+      + (function(){
+          var rates={}, seen=[];
+          crops.forEach(function(c){ if(c.rate && !rates[c.rate]){ rates[c.rate]=1; seen.push(c.rate); } });
+          var extra=[];
+          if(p.x){
+            if(p.x.reg_no) extra.push('تسجيل: '+p.x.reg_no);
+            if(p.x.company) extra.push('الشركة: '+p.x.company);
+            if(p.x.group) extra.push('المجموعة: '+p.x.group);
+          }
+          var line=seen.length?('<span class="acc-rates">المعدل: '+esc(seen.slice(0,3).join(' / '))+(seen.length>3?' …':'')+'</span>'):'';
+          var ex=extra.length?('<span class="acc-rates">'+esc(extra.join(' · '))+'</span>'):'';
+          return line+ex;
+        })()
       + '<div class="acc-panel"'+(open?'':' hidden')+'>'
       + '<div class="prod-active">'+esc(uniqCrops.join(' · '))+'</div>'
       + (crops.length?crops.map(cropRow).join(''):'')
@@ -124,7 +143,7 @@
   elQ.addEventListener('keydown',function(e){ if(e.key==='Escape'){ elQ.value=''; run(); } });
   elCl.addEventListener('click',function(){ elQ.value=''; run(); elQ.focus(); });
 
-  fetch('data/products.json?v=190').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=191').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; all=d.products||[];
     var qs=new URLSearchParams(location.search);
     var pre=qs.get('t')||qs.get('q')||qs.get('a')||'';
