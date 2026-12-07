@@ -144,7 +144,7 @@
       cache.rates = lib.length ? lib : oldR;
       cache.ar=a[2]||{}; cache.nuts=a[3]||[]; cache.dimgs=a[4]||[];
       cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[];
-      cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x.img; });
+      cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x; });
       cache.ready=true;
       cache.nuts.forEach(function(n){
         n.__hay=[norm(n.name),squash(n.name),norm(n.symbol),squash(n.symbol)]
@@ -432,7 +432,10 @@
   function nutrItems(g){
     return (cache.nuts||[]).map(function(n){
       var rs=(cache.rates||[]).filter(function(r){ return norm(r.pest).indexOf(norm(n.name))>-1; });
-      return {name:n.name, n:rs.length, trades:[], crops:(n.crops||[]).slice(0,3), img:(cache.nimgs||{})[norm(n.name)]||'', kind:'nutrient', key:n.key};
+      var ni=(cache.nimgs||{})[norm(n.name)]||null;
+      return {name:n.name, n:rs.length, trades:[], crops:(n.crops||[]).slice(0,3),
+              img:ni?ni.img:'', credit:ni?ni.credit:'', license:ni?ni.license:'', cropOne:ni?ni.crop:'',
+              kind:'nutrient', key:n.key};
     });
   }
   function cardHtml(it){
@@ -445,6 +448,11 @@
       + img
       + '<b style="display:block;margin:8px 0 4px;font-size:14px">'+esc(it.name)+'</b>'
       + '<span style="display:block;font-size:12px;color:#4b7a4b;margin-bottom:4px">'+it.n+' مبيد'+(it.crops.length?' · '+esc(it.crops.join('، ')):'')+'</span>'
+      + (it.kind==='nutrient' && (it.cropOne||it.credit)
+          ? '<span style="display:block;font-size:10.5px;color:#8a978c;line-height:1.5;margin-bottom:4px">'
+            + (it.cropOne?'المحصول: '+esc(it.cropOne)+' · ':'')
+            + esc((it.credit||'') + (it.license?' — '+it.license:'')) + '</span>'
+          : '')
       + '<span style="display:block;font-size:12px;color:#6b7a6b">'+esc(trades)+'</span></a>';
   }
   function groupCards(g){
