@@ -8,7 +8,7 @@
 import json, os, re, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-V = '237'
+V = '238'
 
 def load(p):
     return json.load(open(os.path.join(ROOT, p), encoding='utf-8'))
@@ -28,7 +28,7 @@ lib = load('data/library.json')
 # ---------- ١) الأمراض: بس الصور اللي اسم ملفها مطابق للمحصول (أو اسم بديل معروف)
 ALIAS = {'bean': 'beans', 'lubia': 'cowpea', 'beet': 'sugarbeet',
          'watermelon': 'melon-watermelon', 'corn': 'maize', 'orange': 'citrus'}
-BAD = {'disease-potato-late-blight.html'}   # صورتها طماطم (مراجَعة بالعين)
+BAD = set()   # اتصلحت صورة الندوة المتأخرة (Wikimedia, Howard F. Schwartz)
 
 diseases = []
 for p in pages:
