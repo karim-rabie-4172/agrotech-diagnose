@@ -725,3 +725,12 @@ section[id]{scroll-margin-top:118px}
 /* sticky header + sticky search bar are tall on mobile: give anchors enough clearance */
 @media(max-width:760px){section[id]{scroll-margin-top:300px}}
 @media(min-width:761px){section[id]{scroll-margin-top:180px}}
+
+/* ---- floating WhatsApp button ---- */
+.wa-float{position:fixed;left:14px;bottom:14px;z-index:60;display:flex;align-items:center;gap:6px;
+  background:#25d366;color:#fff;text-decoration:none;border-radius:999px;padding:10px 14px 10px 12px;
+  box-shadow:0 8px 20px rgba(11,46,34,.28);font-size:13px;font-weight:700}
+.wa-float svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.wa-float:active{transform:scale(.97)}
+@media(max-width:420px){.wa-float span{display:none}.wa-float{padding:12px;border-radius:50%}}
+footer{padding-bottom:70px}
