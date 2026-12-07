@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=98">
+<link rel="stylesheet" href="styles.css?v=99">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -56,20 +56,20 @@
     </div>
     <nav>
       <ul>
-        <li><a href="index.html?v=98#about">عن الشركة</a></li>
-        <li><a href="index.html?v=98#services">خدماتنا</a></li>
-        <li><a href="index.html?v=98#method">طريقة عملنا</a></li>
-        <li><a href="crop.html?v=98">المحاصيل</a></li>
-        <li><a href="library.html?v=98">المكتبة</a></li>
-        <li><a href="spray.html?v=98">الأدوات</a></li>
-        <li><a href="actives.html?v=98">المادة الفعالة</a></li>
-        <li><a href="control.html?v=98">إرشادات</a></li>
-        <li><a href="gallery.html?v=98">المعرض</a></li>
-        <li><a href="camera.html?v=98">شخّص نباتك</a></li>
+        <li><a href="index.html?v=99#about">عن الشركة</a></li>
+        <li><a href="index.html?v=99#services">خدماتنا</a></li>
+        <li><a href="index.html?v=99#method">طريقة عملنا</a></li>
+        <li><a href="crop.html?v=99">المحاصيل</a></li>
+        <li><a href="library.html?v=99">المكتبة</a></li>
+        <li><a href="spray.html?v=99">الأدوات</a></li>
+        <li><a href="actives.html?v=99">المادة الفعالة</a></li>
+        <li><a href="control.html?v=99">إرشادات</a></li>
+        <li><a href="gallery.html?v=99">المعرض</a></li>
+        <li><a href="camera.html?v=99">شخّص نباتك</a></li>
       </ul>
     </nav>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=98"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cam" href="camera.html?v=99"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
       <a class="nav-cta" href="#contact">تواصل معنا</a>
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
@@ -84,11 +84,11 @@
       <p>أجرو تيك للتنمية الزراعية: نصل بالمعلومة الزراعية الصحيحة إلى أرض المزارع، ونحوّل العلم إلى تطبيق عملي في الحقل، بمكافحة متكاملة للآفات وبرامج رش مدروسة.</p>
 
       <div class="hero-actions">
-        <a class="btn btn-cam" href="camera.html?v=98"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص نباتك بالكاميرا</span></a>
+        <a class="btn btn-cam" href="camera.html?v=99"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص نباتك بالكاميرا</span></a>
         <a class="btn btn-gold" href="#services">تعرف على خدماتنا</a>
         <a class="btn btn-ghost" href="#about">من نحن</a>
-        <a class="btn btn-ghost" href="nutrients.html?v=98">نقص العناصر</a>
-        <a class="btn btn-ghost" href="diseases.html?v=98">الأمراض والآفات</a>
+        <a class="btn btn-ghost" href="nutrients.html?v=99">نقص العناصر</a>
+        <a class="btn btn-ghost" href="diseases.html?v=99">الأمراض والآفات</a>
       </div>
     </div>
     <div class="hero-card">
@@ -106,7 +106,7 @@
 
 <section class="home-search-section" id="search">
   <div class="wrap">
-    <div class="home-search" id="home-search">
+    <div class="home-search search-sticky" id="home-search">
       <div class="lib-search-inner">
         <svg class="lib-search-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
         <input id="h-q" type="search" inputmode="search" autocomplete="off" spellcheck="false"
@@ -115,12 +115,7 @@
       </div>
       <p class="lib-search-status" id="h-status">اكتب حرفين على الأقل — عربي أو إنجليزي.</p>
     </div>
-  </div>
-</section>
-
-<section class="home-results" id="home-results" hidden>
-  <div class="wrap">
-    <div id="h-results"></div>
+    <div id="h-results" class="search-live"></div>
   </div>
 </section>
 
@@ -332,7 +327,7 @@
       </div>
     </div>
     <div class="lib-more">
-      <a class="btn btn-gold" href="library.html?v=98">كل المكتبة · 84 ملف</a>
+      <a class="btn btn-gold" href="library.html?v=99">كل المكتبة · 84 ملف</a>
       <span>الخضر، المحاصيل الحقلية، مكافحة عامة، ومراجع المبيدات.</span>
     </div>
   </div>
@@ -406,7 +401,7 @@
       </a>
     </div>
   </div>
-  <span class="site-ver" id="site-ver">v98</span>
+  <span class="site-ver" id="site-ver">v99</span>
 </footer>
 
 <script>
@@ -414,7 +409,7 @@
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
 
-<script src="js/agro-search.js?v=98"></script>
+<script src="js/agro-search.js?v=99"></script>
 <script>
 (function(){
   var q=document.getElementById('h-q');
@@ -424,7 +419,6 @@
     clear:document.getElementById('h-clear'),
     status:document.getElementById('h-status'),
     results:document.getElementById('h-results'),
-    box:document.getElementById('home-results'),
     param:'q'
   });
 })();
