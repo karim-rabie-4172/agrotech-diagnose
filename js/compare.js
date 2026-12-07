@@ -25,12 +25,12 @@
     var crops=p.crops||[], rates={}, phis=[], pages=[];
     crops.forEach(function(c){ if(c.rate) rates[c.rate]=1; if(c.phi!=null) phis.push(c.phi); if(c.page) pages.push(c.page) });
     return {
-      trade:p.trade, active:p.active, active_ar:p.active_ar||'—', form:p.form||'—',
-      crops:(p.crop_names||[]).join(' · ')||'—',
+      trade:p.trade, active:p.active, active_ar:p.active_ar||'غير مسجل', form:p.form||'غير مسجل',
+      crops:(p.crop_names||[]).join(' · ')||'غير مسجل',
       n:p.n_crops,
-      rate:Object.keys(rates).slice(0,3).join(' / ')||'—',
-      phi:phis.length?(Math.min.apply(null,phis)+'–'+Math.max.apply(null,phis)+' يوم'):'—',
-      page:pages.length?String(pages[0]):'—',
+      rate:Object.keys(rates).slice(0,3).join(' / ')||'غير مسجل',
+      phi:phis.length?(Math.min.apply(null,phis)+'–'+Math.max.apply(null,phis)+' يوم'):'غير مسجل',
+      page:pages.length?String(pages[0]):'غير مسجل',
       link:'products.html?p='+encodeURIComponent(p.id)
     };
   }
