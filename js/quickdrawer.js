@@ -17,6 +17,19 @@
       +'<a class="qd-link" href="'+q('audio-notes.html')+'">تفريغ الملاحظات<span>نص كل ملاحظة</span></a>'},
     {id:'video',t:'الفيديوهات',icon:IC.video,html:'<p>حلقات فيديو من إنتاج أجرو تيك.</p><div id="qd-vids"><a class="qd-link" href="'+q('videos.html')+'">كل الحلقات</a></div>'}
   ];
+  // qd-groups: البنود الـ12 اللي كانت في شريط الهيدر اتوزّعت على الشرايط التلاتة
+  var QG={
+    enemies:[['weeds.html','الحشائش'],['reports.html','البلاغات'],['myfarm.html','مزرعتي'],['rotation.html','الدورة الزراعية']],
+    audio:[['audio.html','الصوتيات'],['quiz.html','امتحن نفسك'],['today.html','النهاردة']],
+    video:[['videos.html','الفيديوهات'],['banned.html','الممنوعات'],['sources.html','المصادر'],['about.html','CV']]
+  };
+  function grp(id){
+    var list=QG[id]||[];
+    if(!list.length) return '';
+    return '<div class="qd-q"><span class="qd-qt">كل الأدوات</span>'
+      +list.map(function(x){ return '<a class="qd-chip" href="'+q(x[0])+'">'+x[1]+'</a>'; }).join('')
+      +'</div>';
+  }
   var bar=document.createElement('div'); bar.className='qd-bar';
   var back=document.createElement('div'); back.className='qd-back';
   var panel=document.createElement('div'); panel.className='qd-panel';
@@ -29,7 +42,7 @@
   });
   function open(t,btn){
     document.getElementById('qd-title').textContent=t.t;
-    document.getElementById('qd-body').innerHTML=t.html;
+    document.getElementById('qd-body').innerHTML=t.html+grp(t.id);
     panel.classList.add('on'); back.classList.add('on');
     document.querySelectorAll('.qd-btn').forEach(function(x){x.setAttribute('aria-expanded','false')});
     if(btn) btn.setAttribute('aria-expanded','true');

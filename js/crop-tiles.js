@@ -23,6 +23,7 @@
    +'.ct-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px 6px;background:#fff;border:1px solid #e3ece5;border-radius:14px;text-decoration:none;color:#0b2e22;text-align:center;box-shadow:0 2px 6px rgba(15,81,50,.04)}'
    +'.ct-tile b{font-size:13px;line-height:1.4;font-weight:700}'
    +'.ct-tile span{font-size:10.5px;color:#6b7a6b}'
+   +'.ct-ico{width:25px;height:25px;flex:0 0 auto;color:#f0d79a}'
    +'.ct-more{display:inline-block;margin-top:10px;font-size:12.5px;color:#12513a;font-weight:700;text-decoration:none}';
   var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
 
@@ -33,6 +34,7 @@
     var crops=res[0]||[], counts=res[1]||{};
     if(!crops.length) return;
     var SECS=[['veg','الخضر'],['fruit','الفاكهة'],['field','المحاصيل الحقلية']];
+    var ICON={"veg": "<svg class=\"ct-ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"14\" r=\"6.2\"/><path d=\"M12 7.8V5.2\"/><path d=\"M9.3 6.5 12 7.9l2.7-1.4\"/></svg>", "fruit": "<svg class=\"ct-ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 7.2V4.4\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/><circle cx=\"9.3\" cy=\"14.2\" r=\"2.5\"/><circle cx=\"14.7\" cy=\"14.2\" r=\"2.5\"/><circle cx=\"12\" cy=\"18.4\" r=\"2.5\"/></svg>", "field": "<svg class=\"ct-ico\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 21V7\"/><path d=\"M12 9c-2.2 0-3.4-1.3-3.4-3.4C10.8 5.6 12 6.9 12 9z\"/><path d=\"M12 9c2.2 0 3.4-1.3 3.4-3.4C13.2 5.6 12 6.9 12 9z\"/><path d=\"M12 14c-2.2 0-3.4-1.3-3.4-3.4C10.8 10.6 12 11.9 12 14z\"/><path d=\"M12 14c2.2 0 3.4-1.3 3.4-3.4C13.2 10.6 12 11.9 12 14z\"/><path d=\"M12 19c-2.2 0-3.4-1.3-3.4-3.4C10.8 15.6 12 16.9 12 19z\"/><path d=\"M12 19c2.2 0 3.4-1.3 3.4-3.4C13.2 15.6 12 16.9 12 19z\"/></svg>"};
     var sec=document.createElement('section'); sec.id='ct-sec';
     sec.innerHTML='<div class="ct-wrap"><h2>تصفّح بالمحصول</h2>'
       +'<p class="ct-sub">افتح القسم اللي محتاجه — تلاقي أمراض وآفات المحصول وبرنامج المكافحة والمستحضرات المسجّلة عليه بالمعدلات.</p>'
@@ -53,7 +55,7 @@
         return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'"><b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
       return '<div class="ct-box" data-s="'+s[0]+'">'
-        +'<button type="button" class="ct-head" aria-expanded="false"><span class="ct-nm">'+s[1]+'</span><span class="ct-cnt">'+list.length+' محصول</span><span class="ct-ar">▼</span></button>'
+        +'<button type="button" class="ct-head" aria-expanded="false">'+(ICON[s[0]]||'')+'<span class="ct-nm">'+s[1]+'</span><span class="ct-cnt">'+list.length+' محصول</span><span class="ct-ar">▼</span></button>'
         +'<div class="ct-body" hidden><div class="ct-grid">'+tiles+'</div></div>'
         +'</div>';
     }).join('');

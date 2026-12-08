@@ -957,3 +957,18 @@ footer{padding-bottom:70px}
 .qd-link{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin:0 0 8px;text-decoration:none;color:var(--g900);font-weight:900;font-size:13.5px}
 .qd-link span{display:block;font-weight:600;font-size:11.5px;color:#6b7f72;margin-top:3px}
 .qd-all{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:900;color:var(--g700);text-decoration:none}
+
+/* hero-fullbleed-all: الهيرو يلزق في حدود الشاشة على كل الصفحات + عرض السيكشنات 11px */
+html,body{max-width:100%;overflow-x:hidden}
+.page-hero{width:100vw;max-width:100vw;margin-inline:calc(50% - 50vw);margin-block:0;border-radius:0}
+.page-hero>.wrap{padding-inline:11px}
+@media(max-width:620px){
+  .page-hero>.wrap{padding-inline:11px}
+  .page-hero .crop-index,.page-hero .chips,.page-hero .chip-row{margin-inline:-5px;gap:5px}
+}
+
+/* nav-quick-off: البنود الـ12 بقت جوه الشرايط التلاتة، فشريط الهيدر اتشال */
+.nav-quick{display:none!important}
+.qd-q{margin:14px 0 0;padding:12px 0 0;border-top:1px solid rgba(11,46,34,.12)}
+.qd-qt{display:block;font-size:11.5px;font-weight:900;color:#6b7f72;margin:0 0 8px}
+.qd-chip{display:inline-block;margin:0 0 6px 6px;padding:8px 13px;border-radius:999px;background:#f2f6f1;border:1px solid #dfe9dd;color:#12513a;font-size:12.5px;font-weight:800;text-decoration:none}
