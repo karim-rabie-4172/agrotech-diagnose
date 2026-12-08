@@ -8,6 +8,9 @@
   var DATA=[
     {
       name:'أبو العيد (الدعسوقة)',
+      img:'images/enemies/ladybird.jpg',
+      cred:'الصورة: James K. Lindsey — CC BY-SA 3.0 — ويكيميديا كومنز. النوع في الصورة: Coccinella septempunctata',
+      credUrl:'https://commons.wikimedia.org/wiki/File:Coccinella.7-punctata.adult.jpg',
       latin:'',
       pest:'المنّ أساسًا، وكمان الحلم والحشرات الصغيرة وبيض الحشرات.',
       tag:'ext',
@@ -17,6 +20,9 @@
     },
     {
       name:'خنفساء الروداليا',
+      img:'images/enemies/rodolia.jpg',
+      cred:'الصورة: Gilles San Martin — CC BY-SA 4.0 — ويكيميديا كومنز. النوع في الصورة: Novius cardinalis (Rodolia cardinalis)',
+      credUrl:'https://commons.wikimedia.org/wiki/File:Novius_cardinalis_384959276.jpg',
       latin:'Rodolia cardinalis',
       pest:'الحشرة القشرية الرخوة (Icerya purchasi). الكبار واليرقات الكبيرة بتتغذى على كل أطوار الحشرة، والصغار على البيض.',
       tag:'ext',
@@ -26,6 +32,9 @@
     },
     {
       name:'خنفساء الكالوسوما',
+      img:'images/enemies/calosoma.jpg',
+      cred:'الصورة: Maurice Flesier — CC BY-SA 4.0 — ويكيميديا كومنز. النوع في الصورة: Calosoma sycophanta',
+      credUrl:'https://commons.wikimedia.org/wiki/File:A_Calosoma_sycophanta_eating_Thaumetopoea_pityocampa.jpg',
       latin:'Calosoma chinense (النوع اللي في الدراسة)',
       pest:'دودة الحشد الخريفية (Spodoptera frugiperda): يرقات وعذارى وحشرات كاملة. الدراسة اتعملت على النوع ده من جنس الكالوسوما.',
       tag:'ext',
@@ -35,6 +44,9 @@
     },
     {
       name:'خنفساء السكمنس',
+      img:'images/enemies/scymnus.jpg',
+      cred:'الصورة: URSchmidt — CC BY-SA 4.0 — ويكيميديا كومنز. النوع في الصورة: Scymnus abietis',
+      credUrl:'https://commons.wikimedia.org/wiki/File:Scymnus_abietis_(Paykull,_1798).png',
       latin:'Scymnus spp.',
       pest:'المنّ أساسًا، وكمان حلم العنكبوت والحشرات القشرية والذبابة البيضاء وبيض الحشرات.',
       tag:'ext',
@@ -44,6 +56,9 @@
     },
     {
       name:'إبرة العجوز (اليعسوب)',
+      img:'images/enemies/dragonfly.jpg',
+      cred:'الصورة: Ian Kirk from Broadstone, Dorset, UK — CC BY 2.0 — ويكيميديا كومنز. النوع في الصورة: Sympetrum striolatum',
+      credUrl:'https://commons.wikimedia.org/wiki/File:A_Common_Darter_-_on_a_reasonable_perch_too!_(10224492064).jpg',
       latin:'',
       pest:'البعوض وحشرات طايرة صغيرة. الحوريات المائية بتتغذى على يرقات البعوض.',
       tag:'ext',
@@ -53,6 +68,9 @@
     },
     {
       name:'أسد النمل',
+      img:'images/enemies/antlion.jpg',
+      cred:'الصورة: yakovlev.alexey from Moscow, Russia — CC BY-SA 2.0 — ويكيميديا كومنز. النوع في الصورة: Myrmeleontidae',
+      credUrl:'https://commons.wikimedia.org/wiki/File:Antlion_(Myrmeleontidae)_(6227484425).jpg',
       latin:'',
       pest:'',
       tag:'na',
@@ -69,7 +87,12 @@
   var TAG={ext:'مصدر خارجي مقروء', na:'غير متوفر', wait:'بانتظار تأكيد'};
 
   function card(r){
-    var html='<div class="en-card"><div class="en-top"><span class="en-name">'+esc(r.name)+'</span>'
+    var html='<div class="en-card">';
+    if(r.img){
+      html+='<div class="en-photo"><img src="'+esc(r.img)+'" alt="'+esc(r.name)+'" loading="lazy" decoding="async">'
+        +'<span class="en-cred">'+esc(r.cred)+' — <a href="'+esc(r.credUrl)+'" target="_blank" rel="noopener">صفحة الصورة</a></span></div>';
+    }
+    html+='<div class="en-top"><span class="en-name">'+esc(r.name)+'</span>'
       +(r.latin?'<span class="en-latin">'+esc(r.latin)+'</span>':'')
       +'<span class="en-tag '+r.tag+'">'+TAG[r.tag]+'</span></div>';
     if(r.tag==='na'){
