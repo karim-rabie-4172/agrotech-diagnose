@@ -17,7 +17,7 @@
   }
   function row(k,v){ return v?('<div class="daily-row"><span>'+k+'</span><b>'+esc(v)+'</b></div>'):''; }
 
-  fetch('data/daily-pool.json?v=342').then(function(r){ return r.json() }).then(function(P){
+  fetch('data/daily-pool.json?v=343').then(function(r){ return r.json() }).then(function(P){
     var i=idx(), out='';
     var dz=pick(P.diseases,i);
     if(dz){
@@ -37,7 +37,7 @@
         row('مواد فعالة من الكتاب في المجموعة',g[3])+
         (acts?'<p class="daily-note">أمثلة: '+acts+'</p>':'')+
         '<p class="daily-note">قاعدة المقاومة: متكررش نفس المجموعة أكتر من ٣ مرات في الموسم.</p>';
-      out+=card('group','مجموعة كيميائية النهاردة',body2,'program.html?v=342#res-warn','برنامج الرش وتدوير المجموعات');
+      out+=card('group','مجموعة كيميائية النهاردة',body2,'program.html?v=343#res-warn','برنامج الرش وتدوير المجموعات');
     }
     var a=pick(P.actives,i);
     if(a){
@@ -47,7 +47,7 @@
         row('المجموعة',grp)+row('المعدل',a[5])+row('فترة الأمان',a[6]?(a[6]+' يوم'):'')+
         row('محاصيل في الكتاب',a[8])+
         (a[7]&&a[7].length?'<p class="daily-note">أسماء تجارية من توصيات لجنة المبيدات: '+a[7].map(esc).join(' · ')+'</p>':'');
-      out+=card('active','مادة فعالة النهاردة',body3,'actives.html?v=342&a='+encodeURIComponent(a[0]),'دليل المادة الفعالة');
+      out+=card('active','مادة فعالة النهاردة',body3,'actives.html?v=343&a='+encodeURIComponent(a[0]),'دليل المادة الفعالة');
     }
     var pr=pick(P.products,i);
     if(pr){
@@ -58,7 +58,7 @@
         row('فترة الأمان',pr[7]!==''?(pr[7]+' يوم'):'')+row('رقم التسجيل',pr[5])+
         row('عدد الاستخدامات في الكتاب',pr[11])+
         '<p class="daily-note">الشركة المصنّعة: غير متوفر في البيانات.</p>';
-      out+=card('product','مستحضر النهاردة',body4,'products.html?v=342&t='+encodeURIComponent(pr[0]),'صفحة المستحضر');
+      out+=card('product','مستحضر النهاردة',body4,'products.html?v=343&t='+encodeURIComponent(pr[0]),'صفحة المستحضر');
     }
     D.innerHTML=out;
     var dt=document.getElementById('daily-date'); if(dt) dt.textContent=dateTxt();

@@ -30,22 +30,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=342">
+<link rel="stylesheet" href="styles.css?v=343">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=342">
+    <a class="brand" href="index.html?v=343">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=342"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=342">المعرض</a>
-      <a class="nav-cta" href="index.html?v=342#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=342">امتحن نفسك</a><a href="today.html?v=342">النهاردة</a><a href="rotation.html?v=342">الدورة الزراعية</a><a href="reports.html?v=342">البلاغات</a><a href="myfarm.html?v=342">مزرعتي</a><a href="weeds.html?v=342">الحشائش</a><a href="about.html?v=342">CV</a><a href="banned.html?v=342">الممنوعات</a><a href="audio.html?v=342">الصوتيات</a><a href="videos.html?v=342">الفيديوهات</a><a href="sources.html?v=342">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=343"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=343">المعرض</a>
+      <a class="nav-cta" href="index.html?v=343#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=343">امتحن نفسك</a><a href="today.html?v=343">النهاردة</a><a href="rotation.html?v=343">الدورة الزراعية</a><a href="reports.html?v=343">البلاغات</a><a href="myfarm.html?v=343">مزرعتي</a><a href="weeds.html?v=343">الحشائش</a><a href="about.html?v=343">CV</a><a href="banned.html?v=343">الممنوعات</a><a href="audio.html?v=343">الصوتيات</a><a href="videos.html?v=343">الفيديوهات</a><a href="sources.html?v=343">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -60,8 +60,8 @@
       <a href="#area">حاسبة المساحة</a>
       <a href="#mix">حاسبة التنك</a>
       <a href="#phi">حاسبة فترة الأمان</a>
-      <a href="crop.html?v=342">المحاصيل</a>
-      <a href="library.html?v=342">المكتبة</a>
+      <a href="crop.html?v=343">المحاصيل</a>
+      <a href="library.html?v=343">المكتبة</a>
     </div>
   </div>
 </div>
@@ -88,10 +88,17 @@
         <label>الماء لكل فدان (لتر)
           <input id="a-water" type="number" inputmode="decimal" min="10" step="10" placeholder="حسب رشاشتك">
         </label>
+        <label>الجرعة اللي بتستخدمها — اختياري
+          <span class="pack-row">
+            <input id="a-dose" type="number" inputmode="decimal" min="0" step="0.1" placeholder="اكتب الجرعة">
+            <span id="a-dose-unit" style="align-self:center;font-size:12.5px;color:#5a6f63">—</span>
+          </span>
+        </label>
         <label>تاريخ الرش (اختياري)
           <input id="a-date" type="date">
         </label>
       </div>
+      <style>.dose-warn{background:#fdeaea;border:2px solid #c33;border-radius:12px;padding:10px 12px;color:#8a1414;font-weight:800;font-size:14px;line-height:1.8;margin:0 0 10px}.dose-ok{background:#eef6ec;border:1px solid #cfe3cd;border-radius:10px;padding:6px 10px;color:#1f6b3a;font-weight:700;font-size:12.5px;margin:0 0 8px}</style>
       <div class="calc-out" id="a-out">اختار المحصول والآفة والمبيد، واكتب المساحة وكمية الماء لكل فدان.</div>
       <p class="calc-note" id="a-src"></p>
     </div>
@@ -110,6 +117,12 @@
         </label>
         <label>حجم التنك (لتر)
           <input id="c-tank" type="number" inputmode="decimal" min="1" step="1" value="100">
+        </label>
+        <label>الجرعة اللي بتستخدمها — اختياري
+          <span class="pack-row">
+            <input id="c-dose" type="number" inputmode="decimal" min="0" step="0.1" placeholder="اكتب الجرعة">
+            <span id="c-dose-unit" style="align-self:center;font-size:12.5px;color:#5a6f63">—</span>
+          </span>
         </label>
         <label id="c-feddan-wrap" hidden>المساحة (فدان)
           <input id="c-feddan" type="number" inputmode="decimal" min="0.25" step="0.25" value="1">
@@ -183,11 +196,12 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=342">فهرس المحاصيل</a> · <a href="diseases-index.html?v=342">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=343">فهرس المحاصيل</a> · <a href="diseases-index.html?v=343">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
 
+<script src="js/rate-unclear.js?v=343"></script>
 <script>
 (function(){
   var data=null;
@@ -204,6 +218,30 @@
   function rowsFor(crop,pest,trade){
     return data.filter(function(r){return (!crop||r.crop===crop)&&(!pest||r.pest===pest)&&(!trade||r.trade===trade)});
   }
+  function rateUnclear(r){
+    var raw=(r&&r.rate&&r.rate.raw)||'';
+    if(/لرت|لرتماء/.test(raw)) return true;
+    var map=window.AGRO_RATE_UNCLEAR||{};
+    return !!(map[(r.trade||'')+'||'+raw]);
+  }
+  function doseUnitText(r){
+    if(!r||!r.rate) return '—';
+    var u=unitLabel(r.rate.unit);
+    if(r.rate.basis==='per100L') return u+' لكل ١٠٠ لتر ماء';
+    if(r.rate.basis==='perFeddan') return u+' لكل فدان';
+    if(r.rate.basis==='perKgSeed') return u+' لكل كجم تقاوى';
+    if(r.rate.basis==='perTonSeed') return u+' لكل طن تقاوى';
+    return u;
+  }
+  function doseWarn(r, dose){
+    if(!(dose>0)) return '';
+    if(!r||!r.rate||!(r.rate.value>0)) return '';
+    if(rateUnclear(r)) return '';
+    if(dose > r.rate.value + 1e-9){
+      return '<div class="dose-warn">⚠ الجرعة اللي كتبتها أعلى من المعدل الموصى بيه في البيانات: <b>'+r.rate.raw+'</b><br><span style="font-weight:600">راجع العبوة والكتاب قبل الرش. الجرعة الزيادة مش بتنفع أكتر — بتزوّد المقاومة والأثر على المحصول.</span></div>';
+    }
+    return '<div class="dose-ok">✓ الجرعة اللي كتبتها في حدود المعدل الموصى بيه ('+r.rate.raw+').</div>';
+  }
   function fmt(n){
     var s=(Math.round(n*100)/100).toString();
     return s;
@@ -218,7 +256,9 @@
     var out=$('c-out'), src=$('c-src');
     var r=rowsFor(crop,pest,trade)[0];
     $('c-feddan-wrap').hidden = !(r && r.rate.basis==='perFeddan');
+    var du=$('c-dose-unit'); if(du) du.textContent=doseUnitText(r);
     if(!r){ out.textContent='اختار المبيد وحجم التنك.'; src.textContent=''; return; }
+    var warn=doseWarn(r, parseFloat($('c-dose').value||'0'));
     var v=r.rate.value, u=unitLabel(r.rate.unit), txt='';
     if(r.rate.basis==='per100L'){
       var amt=v*tank/100;
@@ -256,7 +296,7 @@
         txt+='<br><span class="muted">السعر تقديري على أساس اللي كتبته — أكّد السعر من التاجر قبل الشراء.</span>';
       }
     }
-    out.innerHTML=txt;
+    out.innerHTML=warn+txt;
     src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
   }
 
@@ -268,7 +308,9 @@
     var water=parseFloat($('a-water').value||'0');
     var out=$('a-out'), src=$('a-src');
     var r=rowsFor(crop,pest,trade)[0];
+    var du2=$('a-dose-unit'); if(du2) du2.textContent=doseUnitText(r);
     if(!r){ out.textContent='اختار المحصول والآفة والمبيد، واكتب المساحة وكمية الماء لكل فدان.'; src.textContent=''; return; }
+    var warn2=doseWarn(r, parseFloat($('a-dose').value||'0'));
     var v=r.rate.value, u=unitLabel(r.rate.unit);
     var parts=[];
     var totalWater = (water>0 && area>0) ? water*area : null;
@@ -293,7 +335,7 @@
     }
     if(r.rate.note) parts.push('<span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>');
     parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
-    out.innerHTML=parts.join('<br>');
+    out.innerHTML=warn2+parts.join('<br>');
     var cur=CURFILE[r.file]||r.file, moved=cur!==r.file;
     src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش من الكتاب — بتتكتب حسب الرشاشة.';
   }
@@ -350,10 +392,10 @@
     cascade('a', areaUpdate);
     cascade('c', mixUpdate);
     cascade('p', phiUpdate);
-    ['a-area','a-water','a-date'].forEach(function(id){ $(id).addEventListener('input', areaUpdate); $(id).addEventListener('change', areaUpdate); });
+    ['a-area','a-water','a-date','a-dose'].forEach(function(id){ $(id).addEventListener('input', areaUpdate); $(id).addEventListener('change', areaUpdate); });
     $('c-tank').addEventListener('input', mixUpdate);
     $('c-feddan').addEventListener('input', mixUpdate);
-    ['c-price','c-pack','c-pack-unit'].forEach(function(id){ $(id).addEventListener('input', mixUpdate); $(id).addEventListener('change', mixUpdate); });
+    ['c-price','c-pack','c-pack-unit','c-dose'].forEach(function(id){ $(id).addEventListener('input', mixUpdate); $(id).addEventListener('change', mixUpdate); });
     var td=new Date();
     $('p-date').value=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
     $('p-date').addEventListener('change', phiUpdate);
@@ -396,13 +438,13 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=342"></script>
-<script src="js/site-widgets.js?v=342" defer></script>
-<script src="js/pwa-install.js?v=342" defer></script>
-<script src="js/agro-chat.js?v=342" defer></script>
-<script src="js/crop-tiles.js?v=342" defer></script>
-<script src="js/share.js?v=342" defer></script>
-<script src="js/splash.js?v=342" defer></script>
-<script src="js/visits.js?v=342" defer></script>
+<script src="js/defs.js?v=343"></script>
+<script src="js/site-widgets.js?v=343" defer></script>
+<script src="js/pwa-install.js?v=343" defer></script>
+<script src="js/agro-chat.js?v=343" defer></script>
+<script src="js/crop-tiles.js?v=343" defer></script>
+<script src="js/share.js?v=343" defer></script>
+<script src="js/splash.js?v=343" defer></script>
+<script src="js/visits.js?v=343" defer></script>
 </body>
 </html>
