@@ -465,6 +465,16 @@
   body.read-mode .act-row{padding:16px 18px}
   body.read-mode .page-hero p{font-size:17px}
   @media (max-width:620px){ .read-btn{width:34px;height:34px;font-size:13px} }
+  /* ---------- وضع الشمس: خط أكبر وتباين أعلى ---------- */
+  .read-btn[aria-pressed="true"]{background:#c8a24a;color:#1b1405;border-color:#a8842f}
+  body.read-mode{--muted:#22302a}
+  body.read-mode section{zoom:1.13}
+  body.read-mode .muted,body.read-mode .calc-note,body.read-mode .group-count,body.read-mode .prod-src{color:#26332c}
+  body.read-mode .lib-card,body.read-mode .calc-card,body.read-mode .prod,body.read-mode .act-row{border-color:#8a9a92;background:#fff}
+  body.read-mode .calc-out{background:#fff;border-color:#8a9a92}
+  body.read-mode .site-foot,body.read-mode footer{color:#e3ece6}
+  @media (max-width:620px){ body.read-mode section{zoom:1.11} }
+
 
   /* ---------- disease photos ---------- */
   .dis-imgs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:6px 0 20px}
