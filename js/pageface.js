@@ -41,3 +41,25 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
 })();
+
+/* صورة المحصول على كارت المكتبة */
+(function(){
+  function run(){
+    if(!document.querySelector('.lib-card')) return;
+    fetch('data/crops.json').then(function(r){return r.json()}).then(function(list){
+      var keys=list.map(function(c){return c.key}).sort(function(a,b){return b.length-a.length});
+      [].forEach.call(document.querySelectorAll('.lib-card'), function(card){
+        if(card.querySelector('img.lib-photo')) return;
+        var id=card.id||''; var k=null;
+        for(var i=0;i<keys.length;i++){ if(id.indexOf(keys[i])>=0){ k=keys[i]; break; } }
+        if(!k) return;
+        var im=document.createElement('img');
+        im.className='lib-photo'; im.src='images/heroes/'+k+'.jpg'; im.alt=''; im.loading='lazy'; im.decoding='async';
+        im.onerror=function(){ this.remove(); };
+        var top=card.querySelector('.lib-top');
+        if(top) top.parentNode.insertBefore(im, top); else card.insertBefore(im, card.firstChild);
+      });
+    }).catch(function(){});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+})();

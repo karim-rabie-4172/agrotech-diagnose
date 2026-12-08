@@ -1133,5 +1133,23 @@ html,body{max-width:100%;overflow-x:hidden}
 @media(max-width:760px){body{padding-bottom:96px}}
 
 /* شيبس ومربعات الموقع: أخضر غامق شفاف موحّد زي شريط الأقسام */
-a.crop-chip{background:linear-gradient(180deg,rgba(22,92,66,.92),rgba(11,46,34,.86));color:#f6f2e6;border:1px solid rgba(246,242,230,.18);text-shadow:0 1px 3px rgba(0,0,0,.45)}
-a.crop-chip:hover{background:linear-gradient(180deg,rgba(28,110,79,.95),rgba(13,55,41,.9))}
+html[data-face] a.crop-chip,html a.crop-chip,html .crop-chip{background:linear-gradient(180deg,rgba(22,92,66,.92),rgba(11,46,34,.86));color:#f6f2e6;border:1px solid rgba(246,242,230,.18);text-shadow:0 1px 3px rgba(0,0,0,.45)}
+html a.crop-chip:hover,html .crop-chip:hover{background:linear-gradient(180deg,rgba(28,110,79,.95),rgba(13,55,41,.9));border-color:rgba(246,242,230,.34)}
+.crop-grid .crop-chip.has-img{flex-direction:column;justify-content:flex-start;padding:6px 6px 10px;gap:3px}
+.crop-grid .crop-chip .cc-img{width:100%;height:58px;object-fit:cover;border-radius:10px;display:block;margin:0 0 3px;background:#0d3527}
+
+/* كروت المكتبة: أخضر غامق شفاف ونص أبيض مقروء + صورة المحصول */
+.lib-card{background:linear-gradient(180deg,rgba(22,92,66,.94),rgba(11,46,34,.9));border:1px solid rgba(246,242,230,.16)}
+.lib-card h3{color:#f6f2e6}
+.lib-card p{color:#dbe9dd}
+.lib-card .count{color:#dbe9dd}
+.lib-card .tag{background:rgba(246,242,230,.16);color:#f6f2e6;border:1px solid rgba(246,242,230,.22)}
+.lib-card .ico{color:#f0d79a;background:rgba(246,242,230,.16)}
+.lib-card .ico svg{stroke:#f0d79a}
+.lib-card .card-actions .view,.lib-card .card-actions a{color:#f6f2e6}
+.lib-card .count{background:rgba(246,242,230,.16);border-color:rgba(246,242,230,.24)}
+.lib-card .card-actions .view{background:#f6f2e6;color:#0b2e22;border-color:transparent}
+.lib-card .card-actions .view svg{stroke:#0b2e22}
+.lib-card .card-actions a:not(.view){background:rgba(246,242,230,.12);border:1px solid rgba(246,242,230,.28);color:#f6f2e6}
+.lib-card .card-actions a:not(.view) svg{stroke:#f6f2e6}
+.lib-card .lib-photo{width:100%;height:104px;object-fit:cover;border-radius:10px;margin:0 0 9px;display:block}
