@@ -1,12 +1,18 @@
 /* تصنيف مجموعات المقاومة (FRAC / IRAC / HRAC) لكل مادة فعالة — من القوائم الرسمية */
 (function(){
   if(window.AgroGroups) return;
-  var data=null, ready=false, p=null;
+  var data=null, ready=false, p=null, alias={};
   function norm(s){ return String(s||'').replace(/\s+/g,' ').trim().toLowerCase() }
   function load(){
     if(p) return p;
-    p=fetch('data/active-groups.json').then(function(r){ return r.json() }).then(function(d){
-      data=d; ready=true; return d;
+    p=Promise.all([
+      fetch('data/active-groups.json').then(function(r){ return r.json() }),
+      fetch('data/active-aliases.json').then(function(r){ return r.json() }).catch(function(){ return null })
+    ]).then(function(res){
+      var d=res[0], al=res[1];
+      data=d;
+      if(al&&al.aliases) alias=al.aliases;
+      ready=true; return d;
     }).catch(function(){ data={by_active:{},canonical:{}}; ready=true; return data });
     return p;
   }
@@ -18,7 +24,7 @@
     var out=[], seen={};
     splitActives(activeStr).forEach(function(a){
       var k=norm(a), c=(data.canonical||{})[k];
-      var g=(data.by_active||{})[c||k]||[];
+      var g=(data.by_active||{})[alias[k]||c||k]||[];
       g.forEach(function(x){
         var id=x.committee+' '+x.code;
         if(seen[id]) return; seen[id]=1;
