@@ -1124,9 +1124,10 @@ html,body{max-width:100%;overflow-x:hidden}
 
 /* هيدر شفاف: صورة محصول/مرض تحت طبقة خضرا شفافة، والكلام يفضل مقروء */
 .page-hero.ph-hero,.hp-hero.ph-hero{position:relative;overflow:hidden;background:#08251b}
-.page-hero.ph-hero::before,.hp-hero.ph-hero::before{content:"";position:absolute;inset:0;background-image:var(--ph);background-size:cover;background-position:center;opacity:.45}
-.page-hero.ph-hero::after,.hp-hero.ph-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,37,27,.58) 0%,rgba(8,37,27,.9) 100%)}
+.page-hero.ph-hero::before,.hp-hero.ph-hero::before{content:"";position:absolute;inset:0;background-image:var(--ph);background-size:cover;background-position:center;opacity:.62}
+.page-hero.ph-hero::after,.hp-hero.ph-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,37,27,.46) 0%,rgba(8,37,27,.72) 100%)}
 .page-hero.ph-hero>*,.hp-hero.ph-hero>*{position:relative;z-index:2}
+.page-hero.ph-hero h1,.hp-hero.ph-hero h1,.page-hero.ph-hero p,.hp-hero.ph-hero p{text-shadow:0 1px 5px rgba(0,0,0,.55)}
 .ph-strip{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .ph-strip img{width:52px;height:52px;border-radius:12px;object-fit:cover;border:1px solid rgba(246,242,230,.4);box-shadow:0 4px 12px rgba(0,0,0,.28);background:#0d3527}
 @media(max-width:760px){body{padding-bottom:96px}}
