@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة محلول الرش — كمية المبيد والمية وعدد التانكات | أجرو تيك</title>
+<meta name="description" content="حاسبة محلول الرش: تدخل المساحة وحجم المحلول لكل فدان والمعدل من ملصق العبوة، وتطلع كمية المبيد وكمية المية وعدد التانكات (200 لتر). المعدل بيتسحب من جداول المبيدات في الموقع.">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32.png">
+<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=352">
+<style>
+.sp-card{background:#fff;border:1px solid #dbe4dd;border-radius:16px;padding:14px;margin:0 0 14px}
+.sp-lab{display:block;font-size:12.5px;font-weight:900;color:#0b2e22;margin:0 0 6px}
+.sp-in{width:100%;box-sizing:border-box;font-family:inherit;font-size:16px;font-weight:800;color:#0b2e22;background:#f7f9f7;border:1.5px solid #cfdccf;border-radius:12px;padding:11px 12px}
+.sp-in:focus{outline:none;border-color:#2f6b45;background:#fff}
+.sp-row{display:flex;gap:8px;margin:0 0 12px}
+.sp-row>*{flex:1 1 0}
+.sp-seg{display:flex;gap:6px;margin:0 0 12px}
+.sp-seg button{flex:1 1 0;font-family:inherit;font-size:13px;font-weight:900;padding:10px 6px;border-radius:12px;border:1.5px solid #cfdccf;background:#fff;color:#0b2e22;cursor:pointer}
+.sp-seg button.on{background:#0b2e22;border-color:#0b2e22;color:#fff}
+.sp-hit{display:block;width:100%;text-align:right;font-family:inherit;background:#f7f9f7;border:1px solid #dbe4dd;border-radius:12px;padding:10px 12px;margin:0 0 8px;cursor:pointer}
+.sp-hit b{display:block;font-size:13.5px;color:#0b2e22}
+.sp-hit span{display:block;font-size:11.5px;color:#6b7f72;margin-top:2px}
+.sp-rate{background:#eef4ef;border:1px dashed #b9d2c1;border-radius:12px;padding:10px 12px;font-size:13px;font-weight:800;color:#0b2e22;margin:0 0 12px;line-height:1.9}
+.sp-out{background:#0b2e22;border-radius:16px;padding:16px 14px;color:#fff}
+.sp-out h3{margin:0 0 10px;font-size:15px;color:#e8c76a}
+.sp-out .ln{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:13.5px;font-weight:800}
+.sp-out .ln:last-child{border-bottom:0}
+.sp-out .ln b{font-size:19px;font-weight:900;color:#fff}
+.sp-warn{background:#fff7e6;border:1px solid #f0dcae;border-radius:12px;padding:11px 12px;font-size:13px;font-weight:800;color:#6a4b00;line-height:1.9;margin:0 0 12px}
+.sp-err{background:#fdecec;border:1px solid #f3c9c9;border-radius:12px;padding:11px 12px;font-size:13px;font-weight:800;color:#a51f1f;line-height:1.9;margin:0 0 12px}
+.sp-go{display:block;width:100%;font-family:inherit;font-size:16px;font-weight:900;padding:15px;border:0;border-radius:14px;background:#c8a24a;color:#1b1405;cursor:pointer;margin:0 0 12px}
+</style>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+</head>
+<body data-share="1">
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=352">
+      <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=352"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=352">المعرض</a>
+      <a class="nav-cta" href="index.html?v=352#contact">تواصل معنا</a>
+      <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس" aria-label="وضع الشمس"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero"><div class="wrap">
+<p class="kicker">حاسبة</p>
+<h1>حاسبة محلول الرش</h1>
+<p>اكتب المساحة وحجم المحلول لكل فدان، واختار المبيد من الجداول عشان المعدل يتسحب من البيانات — وتطلع كمية المبيد والمية وعدد التانكات.</p>
+</div></div>
+
+<section class="library-page"><div class="wrap">
+
+<div class="sp-card">
+  <label class="sp-lab" for="sp-q">١) دوّر على المبيد (اسم تجاري أو مادة فعالة)</label>
+  <input class="sp-in" id="sp-q" type="search" autocomplete="off" spellcheck="false" placeholder="مثال: توباس">
+  <div id="sp-hits" style="margin-top:10px"></div>
+  <div id="sp-rate" class="sp-rate" hidden></div>
+</div>
+
+<div class="sp-card">
+  <label class="sp-lab" for="sp-area">٢) مساحة الرش</label>
+  <div class="sp-row">
+    <input class="sp-in" id="sp-area" type="number" inputmode="decimal" min="0" step="0.25" placeholder="مثال: 2">
+    <div class="sp-seg" id="sp-unit" style="margin:0">
+      <button type="button" class="on" data-u="fed">فدان</button>
+      <button type="button" data-u="qir">قيراط</button>
+    </div>
+  </div>
+
+  <label class="sp-lab" for="sp-vol">٣) حجم محلول الرش لكل فدان (لتر)</label>
+  <input class="sp-in" id="sp-vol" type="number" inputmode="decimal" min="0" step="10" placeholder="مثال: 200">
+
+  <label class="sp-lab" for="sp-rate-n" style="margin-top:12px">٤) المعدل الموصى به (من ملصق العبوة أو من الجداول فوق)</label>
+  <div class="sp-row">
+    <input class="sp-in" id="sp-rate-n" type="number" inputmode="decimal" min="0" step="0.5" placeholder="مثال: 25">
+    <select class="sp-in" id="sp-rate-u" style="flex:0 0 42%">
+      <option value="ml">سم3</option>
+      <option value="g">جم</option>
+      <option value="l">لتر</option>
+      <option value="kg">كجم</option>
+    </select>
+  </div>
+  <div class="sp-seg" id="sp-basis" style="margin-top:8px">
+    <button type="button" class="on" data-b="fed">لكل فدان</button>
+    <button type="button" data-b="100l">لكل 100 لتر ماء</button>
+  </div>
+</div>
+
+<button class="sp-go" id="sp-go" type="button">احسب</button>
+
+<div id="sp-msg"></div>
+<div id="sp-out" hidden></div>
+
+<p class="calc-disclaimer">الحساب: المساحة بالقيراط بتتحوّل فدان (24 قيراط = فدان). كمية المبيد = المعدل × المساحة لو المعدل لكل فدان، أو المعدل × (إجمالي المية ÷ 100) لو المعدل لكل 100 لتر. عدد التانكات = إجمالي المية ÷ 200 لتر، وبيتقرّب لفوق. الحاسبة مش بتفتي في المعدل نفسه: المعدل من ملصق العبوة أو من جداول الموقع، وراجع الملصق قبل أي استخدام.</p>
+
+</div></section>
+
+<footer>
+  <div class="wrap foot">
+    <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+    <span><a href="library.html?v=352">المكتبة</a> · <a href="program.html?v=352">برنامج الرش</a> · <a href="weeds.html?v=352">الحشائش</a></span>
+  </div>
+  <span class="site-ver">v=352</span>
+</footer>
+<script src="js/agro-search.js?v=352"></script>
+<script>
+(function(){
+  var q=document.getElementById('sp-q'), hits=document.getElementById('sp-hits'),
+      rateBox=document.getElementById('sp-rate'), area=document.getElementById('sp-area'),
+      vol=document.getElementById('sp-vol'), rateN=document.getElementById('sp-rate-n'),
+      rateU=document.getElementById('sp-rate-u'), unitBox=document.getElementById('sp-unit'),
+      basisBox=document.getElementById('sp-basis'), out=document.getElementById('sp-out'),
+      msg=document.getElementById('sp-msg'), go=document.getElementById('sp-go');
+  var unit='fed', basis='fed', picked=null, timer=null;
+
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function num(x){ return (Math.round(x*100)/100).toString(); }
+  function arDigits(s){ return String(s).replace(/[0-9]/g,function(d){ return '٠١٢٣٤٥٦٧٨٩'[+d]; }); }
+
+  /* قراءة المعدل من نص الجدول: 240 سم3/فدان · 25 جم/100 لتر ماء · 1.5 لتر/فدان */
+  var U={'سم3':'ml','سم٣':'ml','مل':'ml','جم':'g','جرام':'g','كجم':'kg','كج':'kg','لتر':'l','ل':'l'};
+  function parseRate(txt){
+    if(!txt) return null;
+    var t=String(txt).replace(/[٠-٩]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'.indexOf(d)}).replace(/٫/g,'.');
+    var m=t.match(/([0-9]+(?:\.[0-9]+)?)\s*(سم3|سم٣|مل|جم|جرام|كجم|كج|لتر|ل)\s*\/\s*(فدان|100\s*لتر|١٠٠\s*لتر|لتر)/);
+    if(!m) return null;
+    var val=parseFloat(m[1]), u=U[m[2]]||'ml', b=m[3].indexOf('100')>-1||m[3].indexOf('١٠٠')>-1?'100l':(m[3]==='فدان'?'fed':'l');
+    return {v:val,u:u,b:b,raw:txt};
+  }
+
+  function pick(row){
+    picked=row;
+    var p=parseRate(typeof row.rate==='string'?row.rate:(row.rate&&row.rate.raw)||'');
+    rateBox.hidden=false;
+    rateBox.innerHTML='المختار: <b>'+esc(row.trade)+'</b> — '+esc(row.active)
+      +'<br>المحصول/الآفة: '+esc(row.crop||'—')+(row.pest?(' · '+esc(row.pest)):'')
+      +'<br>المعدل في الجدول: <b>'+esc((row.rate&&row.rate.raw)||row.rate||'غير متوفر في البيانات')+'</b>'
+      +(p?('':'<br><span style="color:#a51f1f">مش قادر أقرأ المعدل ده آليًا — اكتبه بإيدك من ملصق العبوة.</span>'));
+    if(p){
+      rateN.value=p.v;
+      rateU.value=p.u;
+      setSeg(basisBox,'b',p.b);
+      basis=p.b;
+    }
+    hits.innerHTML='';
+    calc();
+  }
+
+  function setSeg(box,attr,val){
+    Array.prototype.forEach.call(box.querySelectorAll('button'),function(b){
+      b.classList.toggle('on', b.getAttribute('data-'+attr)===val);
+    });
+  }
+
+  function search(){
+    var term=(q.value||'').trim();
+    if(term.length<2){ hits.innerHTML=''; return; }
+    if(!window.AgroSearch){ hits.innerHTML='<p class="sp-err">البحث مش محمّل — حدّث الصفحة.</p>'; return; }
+    AgroSearch.load().then(function(){
+      var rows=AgroSearch.rows(term,6);
+      if(!rows.length){ hits.innerHTML='<p class="sp-hit" style="cursor:default">مفيش نتايج للاسم ده في جداول المبيدات. جرّب اسم تاني أو اكتب المعدل من الملصق.</p>'; return; }
+      hits.innerHTML=rows.map(function(r,i){
+        return '<button type="button" class="sp-hit" data-i="'+i+'"><b>'+esc(r.trade)+'</b>'
+          +'<span>'+esc(r.active)+' · '+esc(r.crop||'')+(r.pest?(' · '+esc(r.pest)):'')+'</span>'
+          +'<span style="color:#2f6b45;font-weight:900">'+esc((r.rate&&r.rate.raw)||r.rate||'')+'</span></button>';
+      }).join('');
+      Array.prototype.forEach.call(hits.querySelectorAll('.sp-hit'),function(b){
+        b.addEventListener('click',function(){ pick(rows[+b.getAttribute('data-i')]); });
+      });
+    });
+  }
+
+  function calc(){
+    var a=parseFloat(area.value), v=parseFloat(vol.value), r=parseFloat(rateN.value);
+    msg.innerHTML=''; out.hidden=true; out.innerHTML='';
+    if(!(a>0) || !(v>0)) return;
+    if(!(r>0)){
+      msg.innerHTML='<div class="sp-warn">لازم تدخل المعدل الموصى به من ملصق العبوة (أو تختار المبيد من الجداول فوق عشان المعدل يتسحب لوحده). من غير المعدل مفيش حساب.</div>';
+      return;
+    }
+    var fed = unit==='fed' ? a : a/24;
+    var water = v*fed;                 /* إجمالي المية باللتر */
+    var amount;
+    if(basis==='fed') amount = r*fed;
+    else if(basis==='100l') amount = r*(water/100);
+    else amount = r*water;
+
+    var u=rateU.value, factor=1, unitAr='سم3';
+    if(u==='l'){ factor=1000; unitAr='سم3'; }
+    if(u==='kg'){ factor=1000; unitAr='جم'; }
+    if(u==='g'){ unitAr='جم'; }
+    var base=amount*factor;            /* بالوحدة الصغيرة: سم3 أو جم */
+    var big = base>=1000 ? (base/1000) : null;
+
+    var tanks=Math.ceil(water/200);
+    out.hidden=false;
+    out.innerHTML='<h3>النتيجة</h3>'
+      +'<div class="ln"><span>كمية المبيد المطلوبة</span><b>'+arDigits(num(base))+' '+unitAr+(big?' ≈ '+arDigits(num(big))+(u==='kg'?' كجم':' لتر'):'')+'</b></div>'
+      +'<div class="ln"><span>إجمالي المية</span><b>'+arDigits(num(water))+' لتر</b></div>'
+      +'<div class="ln"><span>عدد التانكات (200 لتر)</span><b>'+arDigits(tanks)+' تانك</b></div>'
+      +'<div class="ln"><span>المساحة بالفدان</span><b>'+arDigits(num(fed))+' فدان</b></div>';
+  }
+
+  q.addEventListener('input',function(){ clearTimeout(timer); timer=setTimeout(search,180); });
+  Array.prototype.forEach.call(unitBox.querySelectorAll('button'),function(b){
+    b.addEventListener('click',function(){ unit=b.getAttribute('data-u'); setSeg(unitBox,'u',unit); calc(); });
+  });
+  Array.prototype.forEach.call(basisBox.querySelectorAll('button'),function(b){
+    b.addEventListener('click',function(){ basis=b.getAttribute('data-b'); setSeg(basisBox,'b',basis); calc(); });
+  });
+  [area,vol,rateN,rateU].forEach(function(el){ el.addEventListener('input',calc); el.addEventListener('change',calc); });
+  go.addEventListener('click',calc);
+})();
+</script>
+<script src="js/pwa-install.js?v=352" defer></script>
+<script src="js/share.js?v=352" defer></script>
+<script src="js/splash.js?v=352" defer></script>
+<script src="js/visits.js?v=352" defer></script>
+</body>
+</html>

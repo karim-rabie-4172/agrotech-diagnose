@@ -131,16 +131,16 @@
     if(cache.ready) return Promise.resolve(cache);
     if(cache.loading) return cache.loading;
     cache.loading = Promise.all([
-      fetch('data/library.json?v=351').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/library.json?v=352').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/actives-ar.json?v=351').then(function(r){return r.json()}).catch(function(){return {}}),
-      fetch('data/nutrients.json?v=351').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=351').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/growth.json?v=351').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
-      fetch('data/crops.json?v=351').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/nutrient-images.json?v=351').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=351').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/book2026.json?v=351').then(function(r){return r.json()}).catch(function(){return {products:[]}})
+      fetch('data/actives-ar.json?v=352').then(function(r){return r.json()}).catch(function(){return {}}),
+      fetch('data/nutrients.json?v=352').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=352').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/growth.json?v=352').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
+      fetch('data/crops.json?v=352').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/nutrient-images.json?v=352').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
+      fetch('data/extra-pests.json?v=352').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/book2026.json?v=352').then(function(r){return r.json()}).catch(function(){return {products:[]}})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
       cache.rates = lib.length ? lib : oldR;
@@ -207,6 +207,25 @@
     return cache.loading;
   }
 
+  /* كل كلمات البحث موجودة في نفس الاسم بأي ترتيب */
+  function tokensScore(r, toks){
+    if(!toks.length) return 99;
+    var all=(r.__hay||[]).join(' ')+' '+(r.__weak||[]).join(' ');
+    var words=all.split(/\s+/).map(stripAl).filter(Boolean);
+    for(var i=0;i<toks.length;i++){
+      var tk=toks[i];
+      if(all.indexOf(tk)>-1) continue;
+      var hit=false;
+      for(var j=0;j<words.length;j++){
+        var w=words[j];
+        if(Math.abs(w.length-tk.length)>1) continue;
+        if(lev(tk,w,1)<=1){ hit=true; break; }
+      }
+      if(!hit) return 99;
+    }
+    return 4;
+  }
+
   function scoreRow(r,t,ts){
     var best=99,i,h,hs;
     if(r.__weak){
@@ -228,10 +247,12 @@
   function rows(term, limit){
     var t=norm(term), ts=squash(term), out=[], seen={};
     if(t.length<2) return out;
-    var vs=variants(term).map(function(v){ return {v:v, s:squash(v)} });
+    var toks=tokensOf(t);
+    var vs=allVariants(term).map(function(v){ return {v:v, s:squash(v)} });
     (cache.rates||[]).forEach(function(r){
       var s=99;
       vs.forEach(function(x){ var sc=scoreRow(r,x.v,x.s); if(sc<s) s=sc; });
+      if(s===99 && toks.length>1) s=tokensScore(r, toks);
       if(s<99){
         var k=r.trade+'|'+(r.rate&&r.rate.raw||'')+'|'+r.crop;
         if(!seen[k]){ seen[k]=1; out.push({s:s, r:r}); }
@@ -240,6 +261,7 @@
     (cache.b26||[]).forEach(function(r){
       var s=99;
       vs.forEach(function(x){ var sc=scoreRow(r,x.v,x.s); if(sc<s) s=sc; });
+      if(s===99 && toks.length>1) s=tokensScore(r, toks);
       if(s<99){
         var k=r.trade+'|'+(r.rate&&r.rate.raw||'')+'|'+r.crop;
         if(!seen[k]){ seen[k]=1; out.push({s:s, r:r}); }
@@ -367,7 +389,7 @@
     if(!cache.ready) return [];
     var t=norm(term);
     if(t.length<2) return [];
-    var vs=variants(term), toks=t.split(/\s+/).map(stripAl).filter(function(w){return w.length>=2 && !NUT_STOP[w]});
+    var vs=allVariants(term), toks=t.split(/\s+/).map(stripAl).filter(function(w){return w.length>=2 && !NUT_STOP[w]});
     var out=[], seen={};
     diseaseIndex().forEach(function(d){
       var name=norm(d.name), sn=squash(d.name), best=99;
@@ -719,7 +741,51 @@
     ['اللفحة','لفحة','blight','alternaria','phytophthora'],
     ['الذبول','ذبول','wilt','fusarium'],
     ['الحلزون','القواقع','قواقع','snail','snails'],
-    ['الفئران','فئران','rats','rodents']
+    ['الفئران','فئران','rats','rodents'],
+    /* أسماء المحاصيل الدارجة والأخطاء الشائعة في كتابتها */
+    ['الطماطم','طماطم','بندوره','بندورة','طماطه','tomato'],
+    ['الباذنجان','باذنجان','بتنجان','بادنجان','eggplant','aubergine'],
+    ['الكوسة','كوسه','كوسا','zucchini','courgette'],
+    ['الخيار','خيار','خياره','cucumber'],
+    ['الفلفل','فلفل','فلفل رومي','شطه','شطة','pepper','capsicum'],
+    ['البسلة','بسله','بازلاء','pea'],
+    ['الفاصوليا','فاصوليا','فصوليا','فاصوليه','bean'],
+    ['اللوبيا','لوبيا','لوبيه','cowpea'],
+    ['البامية','باميه','okra'],
+    ['الفراولة','فراوله','strawberry'],
+    ['المانجو','مانجو','مانجا','مانجه','mango'],
+    ['الجوافة','جوافه','جوافة','guava'],
+    ['البطيخ والشمام','بطيخ','شمام','watermelon','melon'],
+    ['الكنتالوب','كنتالوب','cantaloupe'],
+    ['الأرز','ارز','رز','rice'],
+    ['الذرة','ذره','ذرة شاميه','maize','corn'],
+    ['القمح','قمح','wheat'],
+    ['الشعير','شعير','barley'],
+    ['قصب السكر','قصب','sugarcane'],
+    ['بنجر السكر','بنجر','beet'],
+    ['البرسيم','برسيم','clover'],
+    ['الفول البلدي','فول','فول بلدي','faba','broad bean'],
+    ['الفول السوداني','فول سوداني','سوداني','peanut','groundnut'],
+    ['العدس','عدس','lentil'],
+    ['الحمص','حمص','chickpea'],
+    ['السمسم','سمسم','sesame'],
+    ['الكتان','كتان','flax'],
+    ['دوار الشمس','عباد الشمس','sunflower'],
+    ['فول الصويا','صويا','soybean','soya'],
+    ['القطن','قطن','cotton'],
+    ['الكركديه','كركديه','كركدية','hibiscus'],
+    ['النخيل','نخيل','بلح','تمر','date palm'],
+    ['الموز','موز','banana'],
+    ['العنب','عنب','grape'],
+    ['الكرنب','كرنب','ملفوف','cabbage'],
+    ['القرنبيط','قرنبيط','قنبيط','cauliflower'],
+    ['البروكلي','بروكلي','broccoli'],
+    ['اللفت','لفت','turnip'],
+    ['الخرشوف','خرشوف','ارضي شوكي','artichoke'],
+    ['البطاطس','بطاطس','potato'],
+    ['البطاطا','بطاطا','sweet potato','sweetpotato'],
+    ['ذبابة الفاكهة','ذباب الفاكهة','fruit fly','ceratitis'],
+    ['الندوة المبكرة','البدرية','الندوه المبكره','early blight']
   ];
   function variants(term){
     var t=norm(term), out=[t];
@@ -731,6 +797,114 @@
       if(hit) gs.forEach(function(nx){ if(out.indexOf(nx)<0) out.push(nx) });
     });
     return out;
+  }
+
+  /* ---------- مطابقة تقريبية: أخطاء إملائية + ترتيب كلمات ---------- */
+  var VOCAB=null, FUZZ={};
+  function addWords(set, str){
+    norm(str).split(/[^\u0621-\u064aa-z0-9]+/).forEach(function(w){
+      if(w.length>=3) set[w]=1;
+      var b=w.replace(/^ال/,'');
+      if(b.length>=3) set[b]=1;
+    });
+  }
+  function buildVocab(){
+    if(VOCAB) return VOCAB;
+    var set={};
+    (cache.crops||[]).forEach(function(c){ addWords(set, c.name); });
+    (cache.rates||[]).concat(cache.b26||[]).forEach(function(r){
+      addWords(set, r.crop); addWords(set, r.pest); addWords(set, r.trade); addWords(set, r.active);
+      if(r.__ar) addWords(set, r.__ar);
+      (r.__hay||[]).forEach(function(h){ addWords(set, h); });
+      (r.__weak||[]).forEach(function(h){ addWords(set, h); });
+    });
+    (cache.dimgs||[]).forEach(function(d){
+      if(d.disease) addWords(set, d.disease);
+      (d.aliases||[]).forEach(function(a){ addWords(set, a); });
+    });
+    (cache.extra||[]).forEach(function(x){
+      addWords(set, x.name); if(x.name_en) addWords(set, x.name_en);
+      (x.aliases||[]).forEach(function(a){ addWords(set, a); });
+    });
+    SYN.forEach(function(g){ g.forEach(function(x){ addWords(set, x); }); });
+    VOCAB=Object.keys(set);
+    return VOCAB;
+  }
+  /* مسافة تعديل محدودة — بترجع cap+1 لو بعدت أكتر */
+  function lev(a, b, cap){
+    if(a===b) return 0;
+    var la=a.length, lb=b.length;
+    if(Math.abs(la-lb)>cap) return cap+1;
+    var prev=[], cur=[], i, j;
+    for(j=0;j<=lb;j++) prev[j]=j;
+    for(i=1;i<=la;i++){
+      cur=[i];
+      var best=i;
+      for(j=1;j<=lb;j++){
+        var cost=(a.charAt(i-1)===b.charAt(j-1))?0:1;
+        var v=Math.min(prev[j]+1, cur[j-1]+1, prev[j-1]+cost);
+        cur[j]=v; if(v<best) best=v;
+      }
+      if(best>cap) return cap+1;
+      prev=cur;
+    }
+    return prev[lb];
+  }
+  /* أقرب كلمة في القاموس لكلمة مكتوبة غلط */
+  function wordFixes(w){
+    var V=buildVocab(), out=[], lim;
+    if(w.length<=2) return out;
+    if(w.length===3) lim=1;
+    else if(w.length<=5) lim=1;
+    else lim=2;
+    var i, v, d, l1=w.charAt(0), l2=w.charAt(1);
+    for(i=0;i<V.length;i++){
+      v=V[i];
+      if(Math.abs(v.length-w.length)>lim) continue;
+      if(v.charAt(0)!==l1 && v.charAt(1)!==l2) continue;
+      if(w.length===3 && Math.abs(v.length-w.length)>1) continue;
+      d=lev(w, v, lim);
+      if(d<=lim) out.push({w:v, d:d});
+    }
+    out.sort(function(a,b){ return a.d-b.d || b.w.length-a.w.length; });
+    return out.slice(0,2).map(function(x){ return x.w; });
+  }
+  /* جمل بديلة بتصحيح الأخطاء الإملائية (مرة واحدة لكل كلمة بحث) */
+  function fuzzyTerms(term){
+    var t=norm(term);
+    if(!t || t.length<3) return [];
+    if(FUZZ[t]) return FUZZ[t];
+    var V=buildVocab(), has={};
+    for(var i=0;i<V.length;i++) has[V[i]]=1;
+    var words=t.split(/\s+/).filter(Boolean), alts=[], changed=false;
+    words.forEach(function(w){
+      var opts=[w];
+      if(!has[w] && !has[w.replace(/^ال/,'')]){
+        var fx=wordFixes(w);
+        if(fx.length){ fx.forEach(function(f){ opts.push(f); }); changed=true; }
+      }
+      alts.push(opts);
+    });
+    var out=[];
+    if(changed){
+      /* نجرّب تبديل كلمة واحدة بس في كل مرة — أقل ضوضاء */
+      for(var k=0;k<words.length;k++){
+        for(var m=1;m<alts[k].length;m++){
+          var copy=words.slice(); copy[k]=alts[k][m];
+          var ph=copy.join(' ');
+          if(ph!==t && out.indexOf(ph)<0) out.push(ph);
+        }
+      }
+    }
+    FUZZ[t]=out.slice(0,3);
+    return FUZZ[t];
+  }
+  function tokensOf(t){
+    return t.split(/\s+/).map(stripAl).filter(function(w){ return w.length>=3 && !NUT_STOP[w]; });
+  }
+  /* كل الصيغ اللي البحث بيدوّر بيها: الكلمة + المرادفات + التصحيح التقريبي */
+  function allVariants(term){
+    return variants(term);
   }
 
   function matchName(name, t, ts){
@@ -745,7 +919,7 @@
   function extraMatch(term, limit){
     var t=norm(term), out=[];
     if(!t||t.length<2) return out;
-    var vs=variants(term);
+    var vs=allVariants(term);
     (cache.extra||[]).forEach(function(x){
       if(!x||!x.name) return;
       var names=[x.name].concat(x.aliases||[]);
@@ -783,12 +957,18 @@
     opts=opts||{};
     var t=norm(term), ts=squash(term);
     if(t.length<2) return {html:'', total:0};
+    var avs=allVariants(term).map(function(v){ return {v:norm(v), s:squash(v)} });
+    var note='';
     var prods=rows(term,40), nut=nutrients(term,6), dis=diseases(term,6), grow=growth(term,30);
     extraMatch(term,4).forEach(function(x){ dis.push({name:x.name}); });
     var grp=groupFor(term), gres=grp?groupCards(grp):null;
 
     /* المحصول الأول: أول ما تدوّر باسم محصول، تشوف مستحضراته على طول */
-    var crops=(cache.crops||[]).map(function(c){ return {c:c,s:matchName(c.name,t,ts)} })
+    var crops=(cache.crops||[]).map(function(c){
+                var sc=matchName(c.name,t,ts);
+                if(sc===99) avs.forEach(function(x){ var q=matchName(c.name,x.v,x.s); if(q<sc) sc=q; });
+                return {c:c,s:sc};
+              })
               .filter(function(x){ return x.s<99 }).sort(function(a,b){ return a.s-b.s }).map(function(x){ return x.c });
     var cropHtml='';
     if(crops.length){
@@ -820,7 +1000,11 @@
       if(prods.length>8) html+='<p class="h-more"><a href="products.html?t='+encodeURIComponent(term)+'">شوف الـ'+prods.length+' نتيجة كلها في دليل المستحضرات</a> · <a href="actives.html?a='+encodeURIComponent(term)+'">المادة الفعالة</a></p>';
     }
     if(!dis.length){
-      var ph=(pestsList()||[]).map(function(p){ return {p:p,s:matchName(p.name,t,ts)} })
+      var ph=(pestsList()||[]).map(function(p){
+               var sc=matchName(p.name,t,ts);
+               if(sc===99) avs.forEach(function(x){ var q=matchName(p.name,x.v,x.s); if(q<sc) sc=q; });
+               return {p:p,s:sc};
+             })
              .filter(function(x){ return x.s<99 }).sort(function(a,b){ return a.s-b.s||b.p.n-a.p.n }).map(function(x){ return x.p });
       if(ph.length){
         html+='<div class="h-group"><h4>مرض أو آفة <span>'+ph.length+'</span></h4><div class="h-list">';
@@ -831,7 +1015,22 @@
         total+=ph.length;
       }
     }
-    return {html:html, total:total};
+    /* مفيش نتايج خالص: نجرّب تصحيح الأخطاء الإملائية وندوّر تاني */
+    if(!total && !opts.__noFuzzy){
+      var alts=fuzzyTerms(term);
+      var bestAlt=null, bestN=0;
+      for(var i=0;i<alts.length;i++){
+        var alt=searchBlock(alts[i], {products:opts.products, __noFuzzy:true});
+        if(alt && alt.total>bestN){ bestAlt=alt; bestN=alt.total; bestAlt.corrected=alts[i]; }
+      }
+      if(bestAlt){
+        bestAlt.note='\u0645\u0641\u064a\u0634 \u0646\u062a\u0627\u064a\u062c \u0628\u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u062f\u064a \u2014 \u062f\u064a \u0646\u062a\u0627\u064a\u062c \u00ab'+bestAlt.corrected+'\u00bb';
+        bestAlt.html='<div style="background:#fdf5e3;border:1px solid #f0dcae;border-radius:10px;padding:9px 11px;margin:8px 0;font-size:12px;font-weight:800;color:#8a6413;line-height:1.8">'
+          + '\u0645\u0641\u064a\u0634 \u0646\u062a\u0627\u064a\u062c \u0628\u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u062f\u064a \u2014 \u062f\u064a \u0646\u062a\u0627\u064a\u062c \u00ab' + esc(bestAlt.corrected) + '\u00bb</div>' + bestAlt.html;
+        return bestAlt;
+      }
+    }
+    return {html:html, total:total, note:note};
   }
 
   /* ربط أي خانة بحث بالنتيجة الموحّدة (تحديث فوري أثناء الكتابة) */
@@ -860,7 +1059,7 @@
       var b=searchBlock(term,o.opts||{});
       if(res) res.innerHTML=b.html;
       if(box) box.hidden=!b.html;
-      if(st) st.textContent = b.total? (b.total+' نتيجة') : 'مفيش نتايج. جرّب اسم تاني.';
+      if(st) st.textContent = b.total? (b.total+' نتيجة'+(b.note?' \u00b7 '+b.note:'')) : 'مفيش نتايج. جرّب اسم تاني.';
       if(o.onResults) o.onResults(term,b);
     }
     function kick(){ clearTimeout(timer); timer=setTimeout(show,110); }
@@ -876,5 +1075,5 @@
     return {show:show};
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, typeOf:typeOf, nutrientList:nutrientList, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
+  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, variants:variants, allVariants:allVariants, fuzzyTerms:fuzzyTerms, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, typeOf:typeOf, nutrientList:nutrientList, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
 })();

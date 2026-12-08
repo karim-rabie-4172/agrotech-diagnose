@@ -45,7 +45,13 @@
   var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
 
   function insertCard(){
-    if(document.getElementById('wx-sec')) return null;
+    var host=document.getElementById('wx-sec');
+    if(host){
+      if(host.querySelector('.wx-card')) return null;
+      host.innerHTML='<div class="wx-wrap"><h2>طقس اليوم وقرار الرش</h2>'
+        +'<div class="wx-card" id="wx-card"><p class="wx-why" style="margin:0">بجيب الطقس…</p></div></div>';
+      return host;
+    }
     var hero=document.querySelector('.page-hero')||document.querySelector('.hero')||document.querySelector('main')||document.querySelector('body > section');
     if(!hero) return null;
     var sec=document.createElement('section'); sec.id='wx-sec';
@@ -147,9 +153,9 @@
     box.innerHTML='<p class="wx-why" style="margin:0">بجيب مستحضرات محاصيلك…</p>';
     sec.querySelector('.wx-wrap').appendChild(box);
     Promise.all([
-      fetch('data/calendar.json?v=351').then(function(x){return x.json()}).catch(function(){return {crops:[]}}),
-      fetch('data/library.json?v=351').then(function(x){return x.json()}).catch(function(){return []}),
-      fetch('data/crops.json?v=351').then(function(x){return x.json()}).catch(function(){return []})
+      fetch('data/calendar.json?v=352').then(function(x){return x.json()}).catch(function(){return {crops:[]}}),
+      fetch('data/library.json?v=352').then(function(x){return x.json()}).catch(function(){return []}),
+      fetch('data/crops.json?v=352').then(function(x){return x.json()}).catch(function(){return []})
     ]).then(function(a){
       var cal=(a[0]&&a[0].crops)||[], lib=a[1]||[], crops=a[2]||[];
       var m=new Date().getMonth(), out='', total=0;
