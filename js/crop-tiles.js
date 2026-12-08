@@ -24,7 +24,9 @@
    +'.ct-tile b{font-size:13px;line-height:1.4;font-weight:700}'
    +'.ct-tile span{font-size:10.5px;color:#6b7a6b}'
    +'.ct-ico{width:25px;height:25px;flex:0 0 auto;color:#f0d79a}'
-   +'.ct-more{display:inline-block;margin-top:10px;font-size:12.5px;color:#12513a;font-weight:700;text-decoration:none}';
+   +'.ct-more{display:inline-block;margin-top:10px;font-size:12.5px;color:#12513a;font-weight:700;text-decoration:none}'
+   +'.ct-head{background-image:linear-gradient(90deg,rgba(11,46,34,.92),rgba(11,46,34,.7)),var(--cth);background-size:cover;background-position:center}'
+   +'.ct-img{width:46px;height:46px;border-radius:12px;object-fit:cover;display:block;margin-bottom:5px;background:#eef4ef}';
   var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
 
   Promise.all([
@@ -52,9 +54,12 @@
         .sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar') });
       var tiles=list.map(function(c){
         var n=nOf(c);
-        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'"><b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
+        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'">'
+          +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">'
+          +'<b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
-      return '<div class="ct-box" data-s="'+s[0]+'">'
+      var HIMG={"veg":"tomato","fruit":"citrus","field":"wheat"};
+      return '<div class="ct-box" data-s="'+s[0]+'" style="--cth:url(\'images/heroes/'+HIMG[s[0]]+'.jpg\')">'
         +'<button type="button" class="ct-head" aria-expanded="false">'+(ICON[s[0]]||'')+'<span class="ct-nm">'+s[1]+'</span><span class="ct-cnt">'+list.length+' محصول</span><span class="ct-ar">▼</span></button>'
         +'<div class="ct-body" hidden><div class="ct-grid">'+tiles+'</div></div>'
         +'</div>';
