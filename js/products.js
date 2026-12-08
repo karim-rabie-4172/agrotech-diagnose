@@ -224,7 +224,7 @@
   function load26(){
     if(b26ready||loading26) return;
     loading26=true;
-    fetch('data/book2026.json?v=374').then(function(r){ return r.json() }).then(function(d){
+    fetch('data/book2026.json?v=375').then(function(r){ return r.json() }).then(function(d){
       meta26=d.meta||{};
       (meta26.sections||[]).forEach(function(s){ SECNAME[s.key]=s.name; });
       b26=(d.products||[]).map(function(p){ p.yr=2026; return p; });
@@ -234,7 +234,7 @@
   }
 
   var ARI={};
-  fetch('data/actives-ar.json?v=374').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/actives-ar.json?v=375').then(function(r){ return r.json() }).then(function(d){
     Object.keys(d||{}).forEach(function(en){ ARI[norm(en)]=d[en]||[]; });
     base.forEach(function(p){ p.__hay=null; });
     b26.forEach(function(p){ p.__hay=null; });
@@ -247,7 +247,7 @@
     if(base.length){ renderCrops(); run(); }
   }); }
 
-  fetch('data/products.json?v=374').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=375').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; base=d.products||[];
     refreshAll();
     var qs=new URLSearchParams(location.search);
