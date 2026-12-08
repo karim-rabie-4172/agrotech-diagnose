@@ -93,15 +93,46 @@
       list=sc.map(function(x){ return x.r });
     }
     var shown=list.slice(0,LIMIT);
-    elRes.innerHTML = shown.length
-      ? '<div class="rate-head"><h3>'+(t.length>=2?'نتايج البحث':'صفوف الكتاب')+'</h3><span>'+list.length+' صف</span></div>'
+    if(!shown.length){
+      elRes.innerHTML='<p class="calc-out">مفيش صف مطابق. جرّب اسم تجاري أو مادة فعالة أو آفة.</p>';
+      elSt.textContent='0 صف';
+      return;
+    }
+    if(t.length<2 && !typeFilter){
+      var ORDER=['حشرات','فطريات','حشائش','أكاروسات','نيماتودا',''];
+      var byType={};
+      list.forEach(function(r){ var k=r.pest_type||''; (byType[k]=byType[k]||[]).push(r); });
+      var keys=Object.keys(byType).sort(function(a,b){
+        var ia=ORDER.indexOf(a), ib=ORDER.indexOf(b); if(ia<0) ia=90; if(ib<0) ib=90;
+        return ia-ib || byType[b].length-byType[a].length;
+      });
+      var html='<div class="rate-head"><h3>صفوف الكتاب</h3><span>'+list.length+' صف</span></div>';
+      keys.forEach(function(k,i){
+        var g=byType[k], gs=g.slice(0,LIMIT), nm=k||'بدون نوع آفة';
+        html+='<div class="group-head acc-toggle bk-acc"><h3>'+esc(nm)+'</h3><span class="group-count">'+g.length+' صف</span>'
+          + '<button type="button" class="acc-hit" aria-expanded="false" aria-controls="bk-acc-'+i+'" aria-label="افتح أو اقفل '+esc(nm)+'"><span class="acc-arrow" aria-hidden="true"></span></button></div>'
+          + '<div class="acc-panel" id="bk-acc-'+i+'"><div class="acc-inner"><div class="bk-grid">'+gs.map(card).join('')+'</div>'
+          + (g.length>gs.length?'<p class="h-more">بيظهر أول '+gs.length+' من '+g.length+' — ضيّق البحث أو اختار محصول.</p>':'')
+          + '</div></div>';
+      });
+      elRes.innerHTML=html;
+      elRes.querySelectorAll('.bk-acc .acc-hit').forEach(function(btn){
+        btn.addEventListener('click',function(){
+          var open=btn.getAttribute('aria-expanded')==='true';
+          btn.setAttribute('aria-expanded',open?'false':'true');
+          var pnl=document.getElementById(btn.getAttribute('aria-controls'));
+          if(pnl) pnl.classList.toggle('open',!open);
+        });
+      });
+    } else {
+      elRes.innerHTML='<div class="rate-head"><h3>'+(t.length>=2?'نتايج البحث':'صفوف الكتاب')+'</h3><span>'+list.length+' صف</span></div>'
         + '<div class="bk-grid">'+shown.map(card).join('')+'</div>'
-        + (list.length>shown.length?'<p class="h-more">بيظهر أول '+shown.length+' من '+list.length+' — ضيّق البحث أو اختار محصول/نوع آفة.</p>':'')
-      : '<p class="calc-out">مفيش صف مطابق. جرّب اسم تجاري أو مادة فعالة أو آفة.</p>';
+        + (list.length>shown.length?'<p class="h-more">بيظهر أول '+shown.length+' من '+list.length+' — ضيّق البحث أو اختار محصول/نوع آفة.</p>':'');
+    }
     elSt.textContent=list.length+' صف';
   }
 
-  fetch('data/book2026.json?v=379').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/book2026.json?v=380').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{};
     rows=[];
     (d.products||[]).forEach(function(p){
