@@ -130,18 +130,29 @@
       + '</div></div>';
   }
 
+  var SECMAP={}, secFilter='';
   function renderCrops(){
     if(!elCrops) return;
     var counts={}, keys={};
     all.forEach(function(p){ (p.crops||[]).forEach(function(c){ if(!c.crop) return; counts[c.crop]=(counts[c.crop]||0)+1; if(c.crop_key) keys[c.crop]=c.crop_key; }) });
     var list=Object.keys(counts).sort(function(a,b){ return counts[b]-counts[a] });
-    var html='<a href="#" data-crop="" class="'+(cropFilter?'':'active')+'">كل المحاصيل <span style="opacity:.7">('+all.length+')</span></a>';
-    list.slice(0,28).forEach(function(c){
+    var shown=secFilter ? list.filter(function(c){ return SECMAP[norm(c)]===secFilter; }) : list.slice(0,28);
+    var secs=[['','كل الأقسام'],['veg','خضر'],['fruit','فاكهة'],['field','حقلية']];
+    var html='<span class="pr-sec-row">'+secs.map(function(x){
+      return '<a href="#" data-sec="'+x[0]+'" class="'+(secFilter===x[0]?'active':'')+'">'+x[1]+'</a>';
+    }).join('')+'</span>';
+    html+='<a href="#" data-crop="" class="'+(cropFilter?'':'active')+'">كل المحاصيل <span style="opacity:.7">('+all.length+')</span></a>';
+    shown.forEach(function(c){
       html+='<a href="#" data-crop="'+esc(c)+'" class="'+(cropFilter===c?'active':'')+'">'+esc(c)+' <span style="opacity:.7">('+counts[c]+')</span></a>';
     });
     elCrops.innerHTML=html;
     elCrops.querySelectorAll('a').forEach(function(a){
-      a.addEventListener('click',function(e){ e.preventDefault(); cropFilter=a.getAttribute('data-crop')||''; openId=''; renderCrops(); run(); });
+      a.addEventListener('click',function(e){
+        e.preventDefault();
+        var sec=a.getAttribute('data-sec');
+        if(sec!==null){ secFilter=sec||''; openId=''; renderCrops(); return; }
+        cropFilter=a.getAttribute('data-crop')||''; openId=''; renderCrops(); run();
+      });
     });
   }
 
@@ -224,7 +235,7 @@
   function load26(){
     if(b26ready||loading26) return;
     loading26=true;
-    fetch('data/book2026.json?v=376').then(function(r){ return r.json() }).then(function(d){
+    fetch('data/book2026.json?v=377').then(function(r){ return r.json() }).then(function(d){
       meta26=d.meta||{};
       (meta26.sections||[]).forEach(function(s){ SECNAME[s.key]=s.name; });
       b26=(d.products||[]).map(function(p){ p.yr=2026; return p; });
@@ -233,8 +244,13 @@
     }).catch(function(){ loading26=false; });
   }
 
+  fetch('data/crops.json?v=377').then(function(r){ return r.json() }).then(function(list){
+    (list||[]).forEach(function(c){ if(c&&c.name) SECMAP[norm(c.name)]=c.section||'veg'; });
+    renderCrops();
+  }).catch(function(){});
+
   var ARI={};
-  fetch('data/actives-ar.json?v=376').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/actives-ar.json?v=377').then(function(r){ return r.json() }).then(function(d){
     Object.keys(d||{}).forEach(function(en){ ARI[norm(en)]=d[en]||[]; });
     base.forEach(function(p){ p.__hay=null; });
     b26.forEach(function(p){ p.__hay=null; });
@@ -247,7 +263,7 @@
     if(base.length){ renderCrops(); run(); }
   }); }
 
-  fetch('data/products.json?v=376').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=377').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; base=d.products||[];
     refreshAll();
     var qs=new URLSearchParams(location.search);
