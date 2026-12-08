@@ -713,7 +713,7 @@ section[id]{scroll-margin-top:118px}
   .nav{flex-wrap:wrap;row-gap:6px}
   .nav-right{flex:1 1 100%;flex-wrap:wrap;justify-content:flex-end;min-width:0;max-width:100%}
   .nav-quick{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-start;flex:1 1 100%;width:100%;margin-top:6px;overflow-x:visible}
-  .nav-quick a{padding:8px 13px;font-size:12.5px;white-space:nowrap;flex:1 1 auto;text-align:center;min-width:72px}
+  .nav-quick a{padding:8px 13px;font-size:12.5px;white-space:nowrap;flex:0 0 auto;text-align:center;min-width:78px}
 }
 
 /* keep section/card headings clear of the sticky search bar when jumped to */
