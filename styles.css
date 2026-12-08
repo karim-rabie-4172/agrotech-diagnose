@@ -1131,3 +1131,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .ph-strip{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
 .ph-strip img{width:52px;height:52px;border-radius:12px;object-fit:cover;border:1px solid rgba(246,242,230,.4);box-shadow:0 4px 12px rgba(0,0,0,.28);background:#0d3527}
 @media(max-width:760px){body{padding-bottom:96px}}
+
+/* شيبس ومربعات الموقع: أخضر غامق شفاف موحّد زي شريط الأقسام */
+a.crop-chip{background:linear-gradient(180deg,rgba(22,92,66,.92),rgba(11,46,34,.86));color:#f6f2e6;border:1px solid rgba(246,242,230,.18);text-shadow:0 1px 3px rgba(0,0,0,.45)}
+a.crop-chip:hover{background:linear-gradient(180deg,rgba(28,110,79,.95),rgba(13,55,41,.9))}
