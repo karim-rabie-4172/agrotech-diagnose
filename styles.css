@@ -939,3 +939,21 @@ footer{padding-bottom:70px}
 .group-head.on-dark .group-count{background:rgba(230,205,141,.16);color:#e6cd8d;border:1px solid rgba(230,205,141,.4)}
 
 .eq-line{display:block;direction:ltr;unicode-bidi:isolate;text-align:left;margin-top:2px;font-variant-numeric:tabular-nums}
+
+/* ---------- شرايط سريعة (drawer من اليمين) ---------- */
+.qd-bar{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;background:#f2efe3;border-bottom:1px solid var(--line);scrollbar-width:none}
+.qd-bar::-webkit-scrollbar{display:none}
+.qd-btn{flex:0 0 auto;font-family:inherit;font-size:12.5px;font-weight:900;padding:9px 16px;border-radius:999px;border:1px solid rgba(11,46,34,.18);background:#fff;color:var(--g900);cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.qd-btn svg{width:15px;height:15px}
+.qd-back{position:fixed;inset:0;background:rgba(6,26,19,.45);opacity:0;pointer-events:none;transition:opacity .2s;z-index:9998}
+.qd-back.on{opacity:1;pointer-events:auto}
+.qd-panel{position:fixed;top:0;right:0;height:100%;width:min(86vw,360px);background:#fff;z-index:9999;transform:translateX(100%);transition:transform .24s ease;display:flex;flex-direction:column;box-shadow:-18px 0 40px -24px rgba(0,0,0,.5)}
+.qd-panel.on{transform:translateX(0)}
+.qd-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:#0b2e22;color:#f6f2e6}
+.qd-head b{font-size:15px;font-weight:900}
+.qd-x{border:0;background:rgba(255,255,255,.12);color:#fff;width:32px;height:32px;border-radius:10px;font-size:18px;line-height:1;cursor:pointer}
+.qd-body{padding:14px 16px 22px;overflow:auto}
+.qd-body p{margin:0 0 12px;font-size:13px;line-height:1.85;color:#5a6b5f}
+.qd-link{display:block;padding:12px 14px;border:1px solid var(--line);border-radius:12px;margin:0 0 8px;text-decoration:none;color:var(--g900);font-weight:900;font-size:13.5px}
+.qd-link span{display:block;font-weight:600;font-size:11.5px;color:#6b7f72;margin-top:3px}
+.qd-all{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:900;color:var(--g700);text-decoration:none}
