@@ -12,7 +12,7 @@
   }
   function load(){
     if(cache) return Promise.resolve(cache);
-    return fetch('data/actives-index.json?v=340').then(function(r){return r.json()})
+    return fetch('data/actives-index.json?v=341').then(function(r){return r.json()})
       .then(function(d){ cache=(d&&d.rows)||[]; return cache; })
       .catch(function(){ cache=[]; return cache; });
   }
