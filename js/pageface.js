@@ -48,10 +48,13 @@
     if(!document.querySelector('.lib-card')) return;
     fetch('data/crops.json').then(function(r){return r.json()}).then(function(list){
       var keys=list.map(function(c){return c.key}).sort(function(a,b){return b.length-a.length});
+      var ALIAS={'c-pest-kousa':'zucchini','c-pest-melon':'melon-watermelon','c-pest-shahd':'shahd','c-pest-bean':'beans','c-pest-lubia':'cowpea','c-pest-corn':'maize','c-pest-beet':'sugarbeet','c-pest-orange':'citrus','c-pest-watermelon':'melon-watermelon'};
+      var akeys=Object.keys(ALIAS).sort(function(a,b){return b.length-a.length});
       [].forEach.call(document.querySelectorAll('.lib-card'), function(card){
         if(card.querySelector('img.lib-photo')) return;
         var id=card.id||''; var k=null;
-        for(var i=0;i<keys.length;i++){ if(id.indexOf(keys[i])>=0){ k=keys[i]; break; } }
+        for(var j=0;j<akeys.length;j++){ if(id.indexOf(akeys[j])===0){ k=ALIAS[akeys[j]]; break; } }
+        if(!k){ for(var i=0;i<keys.length;i++){ if(id.indexOf(keys[i])>=0){ k=keys[i]; break; } } }
         if(!k) return;
         var im=document.createElement('img');
         im.className='lib-photo'; im.src='images/heroes/'+k+'.jpg'; im.alt=''; im.loading='lazy'; im.decoding='async';

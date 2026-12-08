@@ -20,7 +20,11 @@
     var span=document.createElement('span');
     span.className='act-ar';
     span.textContent=out.join(' + ');
+    var enSpan=document.createElement('span');
+    enSpan.className='act-en';
+    while(cell.firstChild){ enSpan.appendChild(cell.firstChild); }
     cell.appendChild(span);
+    cell.appendChild(enSpan);
     cell.dataset.arDone='1';
   }
   function scan(){

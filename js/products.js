@@ -85,7 +85,11 @@
   }
   function card(p){
     var open = p.id===openId;
-    var brief=[(p.active_ar||'—'), p.active].filter(Boolean).join(' — ');
+    var arName=p.active_ar||(ARI[norm(p.active)]||[])[0]||'';
+    var brief=[(arName||'—'), p.active].filter(Boolean).join(' — ');
+    var briefHtml=arName
+      ? '<span class="p-act-ar">'+esc(arName)+'</span><span class="p-act-en">'+esc(p.active||'')+'</span>'
+      : '<span class="p-act-en only">'+esc(p.active||'—')+'</span>';
     var crops=p.crops||[];
     var uniqCrops=(p.crop_names||[]).slice();
     var yrTag = p.yr===2026 ? '<span class="yr yr26">٢٠٢٦</span>' : '<span class="yr yr25">٢٠٢٥</span>';
@@ -117,7 +121,7 @@
       + '<div class="acc-head"><div class="prod-top"><b>'+esc(p.trade)+'</b>'+yrTag
       + '<span class="prod-use">'+(p.form?esc(p.form)+' · ':'')+uniqCrops.length+' محصول</span></div>'
       + '<span class="acc-caret" aria-hidden="true">'+(open?'−':'+')+'</span></div>'
-      + '<div class="acc-brief">'+esc(brief)+'</div>'
+      + '<div class="acc-brief">'+briefHtml+'</div>'
       + line + ex
       + (p.conf&&p.conf!=='high'?'<div class="acc-brief">'+confTag(p.conf)+'</div>':'')
       + '<div class="acc-panel"'+(open?'':' hidden')+'>'
@@ -220,7 +224,7 @@
   function load26(){
     if(b26ready||loading26) return;
     loading26=true;
-    fetch('data/book2026.json?v=372').then(function(r){ return r.json() }).then(function(d){
+    fetch('data/book2026.json?v=374').then(function(r){ return r.json() }).then(function(d){
       meta26=d.meta||{};
       (meta26.sections||[]).forEach(function(s){ SECNAME[s.key]=s.name; });
       b26=(d.products||[]).map(function(p){ p.yr=2026; return p; });
@@ -230,7 +234,7 @@
   }
 
   var ARI={};
-  fetch('data/actives-ar.json?v=372').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/actives-ar.json?v=374').then(function(r){ return r.json() }).then(function(d){
     Object.keys(d||{}).forEach(function(en){ ARI[norm(en)]=d[en]||[]; });
     base.forEach(function(p){ p.__hay=null; });
     b26.forEach(function(p){ p.__hay=null; });
@@ -243,7 +247,7 @@
     if(base.length){ renderCrops(); run(); }
   }); }
 
-  fetch('data/products.json?v=372').then(function(r){ return r.json() }).then(function(d){
+  fetch('data/products.json?v=374').then(function(r){ return r.json() }).then(function(d){
     meta=d.meta||{}; base=d.products||[];
     refreshAll();
     var qs=new URLSearchParams(location.search);
