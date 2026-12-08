@@ -30,22 +30,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=341">
+<link rel="stylesheet" href="styles.css?v=342">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=341">
+    <a class="brand" href="index.html?v=342">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=341"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=341">المعرض</a>
-      <a class="nav-cta" href="index.html?v=341#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="quiz.html?v=341">امتحن نفسك</a><a href="today.html?v=341">النهاردة</a><a href="rotation.html?v=341">الدورة الزراعية</a><a href="reports.html?v=341">البلاغات</a><a href="myfarm.html?v=341">مزرعتي</a><a href="weeds.html?v=341">الحشائش</a><a href="about.html?v=341">CV</a><a href="banned.html?v=341">الممنوعات</a><a href="audio.html?v=341">الصوتيات</a><a href="videos.html?v=341">الفيديوهات</a><a href="sources.html?v=341">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=342"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=342">المعرض</a>
+      <a class="nav-cta" href="index.html?v=342#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="quiz.html?v=342">امتحن نفسك</a><a href="today.html?v=342">النهاردة</a><a href="rotation.html?v=342">الدورة الزراعية</a><a href="reports.html?v=342">البلاغات</a><a href="myfarm.html?v=342">مزرعتي</a><a href="weeds.html?v=342">الحشائش</a><a href="about.html?v=342">CV</a><a href="banned.html?v=342">الممنوعات</a><a href="audio.html?v=342">الصوتيات</a><a href="videos.html?v=342">الفيديوهات</a><a href="sources.html?v=342">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع قراءة مريح" aria-label="وضع قراءة مريح">أ+</button>
     </div>
   </div>
@@ -57,9 +57,9 @@
     <h1>المبيدات الممنوعة والمقيّدة</h1>
     <p>قرارات لجنة المبيدات المنشورة: مواد اتلغى تسجيلها أو اتحظر تداولها، ومواد مقيّدة الاستخدام — كل قسم بقراره وتاريخه ومصدره الرسمي.</p>
     <div class="crop-index">
-      <a href="program.html?v=341">برنامج الرش</a>
-      <a href="fert.html?v=341">التسميد</a>
-      <a href="spray.html?v=341">حاسبة الرش</a>
+      <a href="program.html?v=342">برنامج الرش</a>
+      <a href="fert.html?v=342">التسميد</a>
+      <a href="spray.html?v=342">حاسبة الرش</a>
     </div>
   </div>
 </div>
@@ -89,7 +89,7 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=341">فهرس المحاصيل</a> · <a href="diseases-index.html?v=341">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=342">فهرس المحاصيل</a> · <a href="diseases-index.html?v=342">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
@@ -307,7 +307,7 @@
     if(!arr.length) return '';
     return '<div><b>المصادر:</b> '+arr.map(function(u){return link(u)}).join(' · ')+'</div>';
   }
-  fetch('data/banned-pesticides.json?v=341').then(function(r){return r.json()}).then(function(d){
+  fetch('data/banned-pesticides.json?v=342').then(function(r){return r.json()}).then(function(d){
     var meta=d.meta||{}, groups=d.groups||[];
     document.getElementById('b-meta').innerHTML='الجهة: '+esc(meta.official_body||'')+' · تجميع بتاريخ '+esc(meta.compiled_at||'')+' · '+(meta.official_site?link(meta.official_site,'موقع لجنة المبيدات'):'');
     var restricted=groups.filter(function(g){return g.status==='restricted'});
@@ -369,13 +369,13 @@
   }).catch(function(e){ st.textContent='مش قادر أحمّل البيانات.'; });
 })();
 </script>
-<script src="js/defs.js?v=341"></script>
-<script src="js/site-widgets.js?v=341" defer></script>
-<script src="js/pwa-install.js?v=341" defer></script>
-<script src="js/agro-chat.js?v=341" defer></script>
-<script src="js/crop-tiles.js?v=341" defer></script>
-<script src="js/share.js?v=341" defer></script>
-<script src="js/splash.js?v=341" defer></script>
-<script src="js/visits.js?v=341" defer></script>
+<script src="js/defs.js?v=342"></script>
+<script src="js/site-widgets.js?v=342" defer></script>
+<script src="js/pwa-install.js?v=342" defer></script>
+<script src="js/agro-chat.js?v=342" defer></script>
+<script src="js/crop-tiles.js?v=342" defer></script>
+<script src="js/share.js?v=342" defer></script>
+<script src="js/splash.js?v=342" defer></script>
+<script src="js/visits.js?v=342" defer></script>
 </body>
 </html>

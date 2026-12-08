@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ملاحظات بالصوت في الحقل | أجرو تيك</title>
+<meta name="description" content="سجّل ملاحظة صوتية في الحقل وأنت واقف على الإصابة: صوت + محصول + تاريخ، محفوظة على جهازك نفسه من غير إنترنت ومن غير رفع لأي سيرفر.">
+<meta name="theme-color" content="#0b2e22">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=338">
+<style>
+.an-card{background:#fff;border:1px solid #e3ece5;border-radius:18px;padding:16px;margin:0 0 14px}
+.an-rec{width:100%;border:none;border-radius:16px;background:#0b2e22;color:#fff;font-family:inherit;font-weight:900;font-size:17px;padding:18px 14px;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer}
+.an-rec.on{background:#a12626}
+.an-rec svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2}
+.an-timer{text-align:center;font-weight:900;font-size:22px;color:#0b2e22;margin:10px 0 0;font-variant-numeric:tabular-nums}
+.an-hint{font-size:12.5px;color:#5a6f63;line-height:1.9;margin:8px 0 0}
+.an-lab{display:block;font-weight:800;font-size:13.5px;margin:14px 0 6px;color:#0b2e22}
+.an-sel,.an-txt{width:100%;padding:11px;border-radius:12px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px;background:#fff}
+.an-item{display:flex;align-items:center;gap:10px;border:1px solid #e3ece5;border-radius:14px;padding:10px;margin:0 0 10px;background:#fff}
+.an-item b{display:block;font-size:14px;color:#0b2e22}
+.an-item small{display:block;color:#5a6f63;font-size:12px;margin-top:2px}
+.an-play{flex:0 0 auto;width:42px;height:42px;border-radius:50%;border:none;background:#eef6ec;color:#0b6b3a;font-size:17px;cursor:pointer}
+.an-del{flex:0 0 auto;background:none;border:none;color:#a12626;font-size:13px;font-weight:700;cursor:pointer;padding:6px}
+.an-empty{color:#5a6f63;font-size:13px;text-align:center;padding:14px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=338">
+      <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
+      <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=338"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="farm.html?v=338">سجل المزرعة</a>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    <p class="kicker">ملاحظات الحقل</p>
+    <h1>سجّل ملاحظتك بالصوت وأنت واقف على الإصابة</h1>
+    <p>اضغط الزرار، اتكلم، واقفل. الملاحظة بتتحفظ على جهازك نفسه — من غير إنترنت ومن غير ما تترفع لأي سيرفر. ترجع تسمعها أو تنزّلها أو تمسحها في أي وقت.</p>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap" style="max-width:620px">
+    <div class="an-card">
+      <button class="an-rec" id="an-rec" type="button"><svg viewBox="0 0 24 24"><path d="M12 4a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V7a3 3 0 0 1 3-3z"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span id="an-rec-txt">ابدأ التسجيل</span></button>
+      <p class="an-timer" id="an-timer" hidden>00:00</p>
+      <label class="an-lab" for="an-crop">المحصول (اختياري)</label>
+      <select class="an-sel" id="an-crop"><option value="">— من غير محصول —</option></select>
+      <label class="an-lab" for="an-note">ملاحظة قصيرة (اختياري)</label>
+      <input class="an-txt" id="an-note" type="text" maxlength="80" placeholder="مثال: بق على ظهر الورقة + حتة صفراء">
+      <p class="an-hint" id="an-status">أول مرة هيسألك المتصفح إذن المايك — وافق مرة واحدة وخلاص.</p>
+    </div>
+    <div class="an-card">
+      <h2 style="font-size:15.5px;font-weight:900;color:#0b2e22;margin:0 0 10px">ملاحظاتك المحفوظة</h2>
+      <div id="an-list"><p class="an-empty">لسه مفيش ملاحظات.</p></div>
+      <p class="an-hint">الملاحظات دي على الجهاز ده بس. لو مسحت بيانات المتصفح أو غيّرت الموبايل مش هتلاقيها.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
+    <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+  </div>
+  <span class="site-ver" id="site-ver">v=338</span>
+</footer>
+<script src="js/defs.js?v=338"></script>
+<script src="js/audio-notes.js?v=338"></script>
+</body>
+</html>
