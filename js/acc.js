@@ -124,8 +124,10 @@
   function convert(h){
     if(!h || h.classList.contains('acc-toggle')) return;
     var start=h.nextElementSibling;
-    if(!start || !start.classList.contains('sl-rows')) return;
-    var rows=start.querySelectorAll('.sl-row').length;
+    if(!start) return;
+    var isGrid=start.classList.contains('crop-grid');
+    if(!start.classList.contains('sl-rows') && !isGrid) return;
+    var rows=start.querySelectorAll(isGrid?'.crop-chip':'.sl-row').length;
     var stop=null, s=start;
     while(s){ if(s.tagName==='H2' || s.tagName==='FOOTER' || s.tagName==='SCRIPT'){ stop=s; break; } s=s.nextElementSibling; }
     var panel=document.createElement('div'); panel.className='acc-panel';
@@ -141,8 +143,11 @@
     btn.setAttribute('aria-controls', panel.id);
     btn.setAttribute('aria-label','افتح أو اقفل '+t(h));
     btn.innerHTML='<span class="acc-arrow" aria-hidden="true"></span>';
-    var badge=document.createElement('span'); badge.className='group-count'; badge.textContent=rows;
-    h.appendChild(badge); h.appendChild(btn);
+    if(!/\(\s*[0-9٠-٩]+\s*\)/.test(t(h))){
+      var badge=document.createElement('span'); badge.className='group-count'; badge.textContent=rows;
+      h.appendChild(badge);
+    }
+    h.appendChild(btn);
     h.classList.add('acc-toggle');
     btn.addEventListener('click', function(){
       var open = btn.getAttribute('aria-expanded')==='true';
@@ -151,7 +156,7 @@
     });
   }
   function init(){
-    var heads=[].slice.call(document.querySelectorAll('h2#new-diseases, h2[data-acc]'));
+    var heads=[].slice.call(document.querySelectorAll('h2#new-diseases, h2[data-acc], .library-page h2'));
     heads.forEach(convert);
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init);
