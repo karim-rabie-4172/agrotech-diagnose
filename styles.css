@@ -876,6 +876,7 @@ footer{padding-bottom:70px}
 .tk-cell span{display:block;font-size:11px;color:#5a6b5f;margin-top:2px}
 
 /* سطر المعدلات في كارت المستحضر */
+.rate-uncertain{display:block;margin-top:5px;font-size:11.5px;font-weight:700;color:#8a5b00;background:#fff4e0;border:1px solid #f0d8a8;border-radius:8px;padding:4px 8px;line-height:1.6}
 .acc-extra{display:block;font-size:11.5px;color:#4b7a4b;margin-top:3px;line-height:1.6}
 .acc-rates{display:block;font-size:15px;font-weight:800;color:#0b2e22;margin-top:6px;line-height:1.65;background:#eef6ec;border:1px solid #cfe3cd;border-radius:10px;padding:6px 10px;letter-spacing:0}
 

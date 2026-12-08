@@ -73,5 +73,5 @@
   });
   tank.addEventListener('input',render); fed.addEventListener('input',render);
 
-  fetch('data/products.json?v=337').then(function(r){return r.json()}).then(function(d){ ALL=d.products||[]; }).catch(function(){ out.textContent='مش قادر أحمّل بيانات المستحضرات.' });
+  fetch('data/products.json?v=338').then(function(r){return r.json()}).then(function(d){ ALL=d.products||[]; }).catch(function(){ out.textContent='مش قادر أحمّل بيانات المستحضرات.' });
 })();
