@@ -36,6 +36,19 @@
       var panel=wrapFirst(w);
       addToggle(h, panel, h.textContent.trim());
     }
+    var weeds=[].slice.call(document.querySelectorAll('h2')).filter(function(h){
+      return /^الحشائش في/.test((h.textContent||'').trim()) && !h.classList.contains('acc-toggle');
+    });
+    weeds.forEach(function(h){
+      var panel=document.createElement('div'); panel.className='acc-panel';
+      var inner=document.createElement('div'); inner.className='acc-inner';
+      panel.appendChild(inner);
+      h.parentNode.insertBefore(panel, h.nextSibling);
+      var cur=panel.nextElementSibling;
+      while(cur && !/^H2$/.test(cur.tagName)){ var nx=cur.nextElementSibling; inner.appendChild(cur); cur=nx; }
+      if(inner.children.length) addToggle(h, panel, (h.textContent||'').trim());
+      else panel.parentNode.removeChild(panel);
+    });
     var card=document.getElementById('who-profile');
     if(card){
       var loc=card.querySelector('.who-loc');

@@ -64,3 +64,55 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
+/* «برنامج الإضافة بالمراحل» في صفحة التسميد بيترسم بالجافاسكربت — بنعمله زرار برضه */
+(function(){
+  var seq=0;
+  function t(el){ return (el && el.textContent || '').replace(/\s+/g,' ').trim(); }
+  function convert(head){
+    if(!head || head.classList.contains('acc-toggle')) return;
+    var h3=head.querySelector('h3'); if(!h3) return;
+    if(t(h3).indexOf('برنامج الإضافة')!==0) return;
+    var start=head.nextElementSibling, stop=null, s=start;
+    while(s){ if(s.classList && s.classList.contains('group-head')){ stop=s; break; } s=s.nextElementSibling; }
+    if(!start) return;
+    var panel=document.createElement('div'); panel.className='acc-panel';
+    panel.id='acc-prog-'+(++seq);
+    var inner=document.createElement('div'); inner.className='acc-inner';
+    panel.appendChild(inner);
+    head.parentNode.insertBefore(panel, head.nextSibling);
+    var cur=start;
+    while(cur && cur!==stop){ var nx=cur.nextElementSibling; inner.appendChild(cur); cur=nx; }
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='acc-hit';
+    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-controls', panel.id);
+    btn.setAttribute('aria-label','افتح أو اقفل برنامج الإضافة بالمراحل');
+    btn.innerHTML='<span class="acc-arrow" aria-hidden="true"></span>';
+    head.appendChild(btn);
+    head.classList.add('acc-toggle');
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded', open?'false':'true');
+      panel.classList.toggle('open', !open);
+    });
+  }
+  function scan(root){
+    var list=root.querySelectorAll ? root.querySelectorAll('.group-head') : [];
+    for(var i=0;i<list.length;i++) convert(list[i]);
+  }
+  function start(){
+    scan(document);
+    var mo=new MutationObserver(function(muts){
+      muts.forEach(function(m){
+        Array.prototype.forEach.call(m.addedNodes, function(nd){
+          if(nd.nodeType!==1) return;
+          if(nd.classList && nd.classList.contains('group-head')) convert(nd);
+          scan(nd);
+        });
+      });
+    });
+    mo.observe(document.body,{childList:true,subtree:true});
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
+})();
