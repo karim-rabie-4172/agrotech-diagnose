@@ -116,3 +116,44 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',start); else start();
 })();
+
+/* فهرس الأمراض: قايمة «أمراض الخيار والباذنجان والخس والكوسة» تبقى زرار واحد والمحتوى يفضل في الـHTML */
+(function(){
+  var seq=0;
+  function t(el){ return (el && el.textContent || '').replace(/\s+/g,' ').trim(); }
+  function convert(h){
+    if(!h || h.classList.contains('acc-toggle')) return;
+    var start=h.nextElementSibling;
+    if(!start || !start.classList.contains('sl-rows')) return;
+    var rows=start.querySelectorAll('.sl-row').length;
+    var stop=null, s=start;
+    while(s){ if(s.tagName==='H2' || s.tagName==='FOOTER' || s.tagName==='SCRIPT'){ stop=s; break; } s=s.nextElementSibling; }
+    var panel=document.createElement('div'); panel.className='acc-panel';
+    panel.id='acc-dix-'+(++seq);
+    var inner=document.createElement('div'); inner.className='acc-inner';
+    panel.appendChild(inner);
+    h.parentNode.insertBefore(panel, start);
+    var cur=start;
+    while(cur && cur!==stop){ var nx=cur.nextElementSibling; inner.appendChild(cur); cur=nx; }
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='acc-hit';
+    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-controls', panel.id);
+    btn.setAttribute('aria-label','افتح أو اقفل '+t(h));
+    btn.innerHTML='<span class="acc-arrow" aria-hidden="true"></span>';
+    var badge=document.createElement('span'); badge.className='group-count'; badge.textContent=rows;
+    h.appendChild(badge); h.appendChild(btn);
+    h.classList.add('acc-toggle');
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded', open?'false':'true');
+      panel.classList.toggle('open', !open);
+    });
+  }
+  function init(){
+    var heads=[].slice.call(document.querySelectorAll('h2#new-diseases, h2[data-acc]'));
+    heads.forEach(convert);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();

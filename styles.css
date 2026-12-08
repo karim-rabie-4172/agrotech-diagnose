@@ -1117,3 +1117,16 @@ html,body{max-width:100%;overflow-x:hidden}
 .cv-h.acc-toggle::after{display:none}
 
 .act-ar{display:block;margin-top:3px;color:#3f5a4c;font-size:12px;font-weight:700;line-height:1.7}
+
+/* صفوف فهرس الأمراض: الصف كله يتضغط، مش النص بس */
+.sl-row{position:relative;cursor:pointer}
+.sl-row .sl-main b>a::after{content:"";position:absolute;inset:0;border-radius:14px}
+
+/* هيدر شفاف: صورة محصول/مرض تحت طبقة خضرا شفافة، والكلام يفضل مقروء */
+.page-hero.ph-hero,.hp-hero.ph-hero{position:relative;overflow:hidden;background:#08251b}
+.page-hero.ph-hero::before,.hp-hero.ph-hero::before{content:"";position:absolute;inset:0;background-image:var(--ph);background-size:cover;background-position:center;opacity:.45}
+.page-hero.ph-hero::after,.hp-hero.ph-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,37,27,.58) 0%,rgba(8,37,27,.9) 100%)}
+.page-hero.ph-hero>*,.hp-hero.ph-hero>*{position:relative;z-index:2}
+.ph-strip{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.ph-strip img{width:52px;height:52px;border-radius:12px;object-fit:cover;border:1px solid rgba(246,242,230,.4);box-shadow:0 4px 12px rgba(0,0,0,.28);background:#0d3527}
+@media(max-width:760px){body{padding-bottom:96px}}

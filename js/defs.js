@@ -1,6 +1,6 @@
 /* أجرو تيك — طبقة التعريفات: قاموس المصطلحات + شيت الكروت */
 (function(){
-  var V='363';
+  var V='364';
   var S={terms:[],byId:{},cards:{},used:{},loaded:false};
   var popEl=null,curAnchor=null;
 
@@ -148,6 +148,9 @@
   document.addEventListener('click',function(e){
     if(e.target.closest('.acc-open')||e.target.closest('.prod-def')) return;
     var card=e.target.closest('.acc'); if(!card) return;
+    /* متلمسش لينكات ولا أكورديونات <details>: كان بيقتل الضغط على الرئيسية */
+    if(e.target.closest('a[href],button,summary,details,label,input,select,textarea')) return;
+    if(!card.querySelector(':scope > .acc-head')) return;
     e.preventDefault();
     var was=card.classList.contains('open');
     var grid=card.parentNode;
