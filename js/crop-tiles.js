@@ -20,9 +20,9 @@
    +'.ct-box.open .ct-head .ct-ar{transform:rotate(180deg)}'
    +'.ct-body{padding:10px 10px 12px;border-top:1px solid #e3ece5}'
    +'.ct-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}'
-   +'.ct-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px 6px;background:linear-gradient(180deg,rgba(223,240,226,.92),rgba(238,246,236,.78));border:1px solid rgba(11,46,34,.14);border-radius:14px;text-decoration:none;color:#0b2e22;text-align:center;box-shadow:0 2px 6px rgba(15,81,50,.05)}'
-   +'.ct-tile b{font-size:13px;line-height:1.4;font-weight:700}'
-   +'.ct-tile span{font-size:10.5px;color:#6b7a6b}'
+   +'.ct-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px 6px;background-image:linear-gradient(180deg,rgba(11,46,34,.9),rgba(11,46,34,.74)),var(--ti);background-size:cover;background-position:center;border:1px solid rgba(246,242,230,.18);border-radius:14px;text-decoration:none;color:#f6f2e6;text-align:center;box-shadow:0 2px 8px rgba(15,81,50,.14)}'
+   +'.ct-tile b{font-size:13px;line-height:1.4;font-weight:700;color:#f6f2e6}'
+   +'.ct-tile span{font-size:10.5px;color:#cfe0d2}'
    +'.ct-ico{width:25px;height:25px;flex:0 0 auto;color:#f0d79a}'
    +'.ct-more{display:inline-block;margin-top:10px;font-size:12.5px;color:#12513a;font-weight:700;text-decoration:none}'
    +'.ct-head{background-image:linear-gradient(90deg,rgba(11,46,34,.92),rgba(11,46,34,.7)),var(--cth);background-size:cover;background-position:center}'
@@ -54,8 +54,8 @@
         .sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar') });
       var tiles=list.map(function(c){
         var n=nOf(c);
-        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'">'
-          +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">'
+        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'" style="--ti:url(\'images/heroes/'+encodeURIComponent(c.key)+'.jpg\')">'
+          +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" style="--ti:url(\'images/heroes/'+encodeURIComponent(c.key)+'.jpg\')">'
           +'<b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
       var HIMG={"veg":"tomato","fruit":"citrus","field":"wheat"};
