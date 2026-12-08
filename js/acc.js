@@ -155,8 +155,40 @@
       panel.classList.toggle('open', !open);
     });
   }
+  function oneAccordion(heads){
+    var first=heads[0];
+    var total=0;
+    heads.forEach(function(h){ var g=h.nextElementSibling; if(g) total+=g.querySelectorAll('.crop-chip').length; });
+    var head=document.createElement('div'); head.className='group-head acc-toggle';
+    var h3=document.createElement('h3'); h3.textContent='الأمراض';
+    var badge=document.createElement('span'); badge.className='group-count'; badge.textContent=total;
+    head.appendChild(h3); head.appendChild(badge);
+    var panel=document.createElement('div'); panel.className='acc-panel'; panel.id='acc-dix-all';
+    var inner=document.createElement('div'); inner.className='acc-inner';
+    panel.appendChild(inner);
+    first.parentNode.insertBefore(head, first);
+    first.parentNode.insertBefore(panel, first);
+    var lastGrid=heads[heads.length-1].nextElementSibling;
+    var cur=first;
+    while(cur){ var nx=cur.nextElementSibling; inner.appendChild(cur); if(cur===lastGrid) break; cur=nx; }
+    var btn=document.createElement('button');
+    btn.type='button'; btn.className='acc-hit';
+    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-controls',panel.id);
+    btn.setAttribute('aria-label','افتح أو اقفل كل الأمراض');
+    btn.innerHTML='<span class="acc-arrow" aria-hidden="true"></span>';
+    head.appendChild(btn);
+    btn.addEventListener('click', function(){
+      var open=btn.getAttribute('aria-expanded')==='true';
+      btn.setAttribute('aria-expanded', open?'false':'true');
+      panel.classList.toggle('open', !open);
+    });
+  }
   function init(){
-    var heads=[].slice.call(document.querySelectorAll('h2#new-diseases, h2[data-acc], .library-page h2'));
+    var heads=[].slice.call(document.querySelectorAll('h2#new-diseases, h2[data-acc], .library-page h2')).filter(function(h){
+      var n=h.nextElementSibling; return n && (n.classList.contains('crop-grid') || n.classList.contains('sl-rows'));
+    });
+    if(heads.length>1){ oneAccordion(heads); return; }
     heads.forEach(convert);
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init);
