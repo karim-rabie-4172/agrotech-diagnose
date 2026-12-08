@@ -8,7 +8,7 @@
       statEl=document.getElementById('sl-status');
   var KEY='agrotech-spray-log-v1';
   var DATA=null, byCrop={}, crops=[];
-  var byActive=null, canon={};
+  var byActive=null, canon={}, aliases={};
 
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}) }
   function load(){ try{ return JSON.parse(localStorage.getItem(KEY)||'[]') }catch(e){ return [] } }
@@ -17,7 +17,7 @@
   function addDays(iso,n){ var d=new Date(iso+'T00:00:00'); d.setDate(d.getDate()+n); return d }
 
   /* ---- مجموعات المقاومة (FRAC / IRAC / HRAC) من بيانات الموقع ---- */
-  function normActive(a){ a=String(a||'').trim().toLowerCase(); return canon[a]||a }
+  function normActive(a){ a=String(a||'').trim().toLowerCase(); if(aliases[a]) return aliases[a]; return canon[a]||a }
   function splitActive(active){
     return String(active||'').replace(/[–—]/g,'+').split('+').map(function(t){
       return t.replace(/\s*\d+([.,]\d+)?\s*%?\s*$/,'').replace(/\s*EC\s*$/i,'').trim();
@@ -164,12 +164,14 @@
   });
   var t=new Date(); dateIn.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
   Promise.all([
-    fetch('data/products.json?v=348').then(function(r){return r.json()}),
-    fetch('data/active-groups.json?v=348').then(function(r){return r.json()}).catch(function(){return null})
+    fetch('data/products.json?v=349').then(function(r){return r.json()}),
+    fetch('data/active-groups.json?v=349').then(function(r){return r.json()}).catch(function(){return null}),
+    fetch('data/active-aliases.json?v=349').then(function(r){return r.json()}).catch(function(){return null})
   ]).then(function(res){
     DATA=res[0];
-    var g=res[1];
+    var g=res[1], al=res[2];
     if(g&&g.by_active){ byActive=g.by_active; canon=g.canonical||{} }
+    if(al&&al.aliases){ aliases=al.aliases }
     build(); fillProds(); preview(); render();
     statEl.textContent='السجل محفوظ على جهازك انت بس — مفيش حاجة بتتبعت للسيرفر.';
   }).catch(function(){ statEl.textContent='مش قادر أحمّل بيانات المستحضرات.' });
