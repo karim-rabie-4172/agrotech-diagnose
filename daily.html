@@ -138,7 +138,7 @@
       h+='<div class="art-sec">صفحات مرتبطة</div><div class="art-links">';
       (a.links||[]).forEach(function(l){h+='<a href="'+esc(l[1])+'?v=394">'+esc(l[0])+'</a>'});
       h+='</div>';
-      h+='<p class="art-note">المقال مكتوب من بيانات الموقع: كتاب لجنة المبيدات وأدلة الزراعة. أي رقم أو توصية مش موجودة في البيانات مش مكتوبة هنا. المقال رأي إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة.</p>';
+      h+='<p class="art-note">أي رقم أو توصية مش موجودة في بيانات الموقع مش مكتوبة هنا. المقال رأي إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة.</p>';
       document.getElementById('art-body').innerHTML=h;
       var nxt=list[(i+1)%list.length];
       document.getElementById('art-list').innerHTML='<div class="art-sec" style="margin-top:6px">بكرة: '+esc(nxt.title)+'</div>'
