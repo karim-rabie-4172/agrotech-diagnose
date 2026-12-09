@@ -65,7 +65,8 @@
       var akeys=Object.keys(ALIAS).sort(function(a,b){return b.length-a.length});
       function paintCards(){
       [].forEach.call(document.querySelectorAll('.lib-card'), function(card){
-        if(card.querySelector('img.lib-photo')) return;
+        if(card.querySelector('img.lib-photo,img.lib-cover')) return;
+        if(card.classList.contains('lib-ref')) return;
         var id=card.id||''; var k=card.getAttribute('data-crop')||null;
         if(!k){ for(var j=0;j<akeys.length;j++){ if(id.indexOf(akeys[j])===0){ k=ALIAS[akeys[j]]; break; } } }
         if(!k){ for(var i=0;i<keys.length;i++){ if(id.indexOf(keys[i])>=0){ k=keys[i]; break; } } }
