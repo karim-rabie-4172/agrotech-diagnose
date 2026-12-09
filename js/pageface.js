@@ -148,3 +148,18 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
 })();
+
+/* v516: خلي المتغير --hdr-h يساوي ارتفاع الهيدر الحقيقي عشان أي قفزة لعنوان ما تيجيش تحته */
+(function(){
+  function setH(){
+    var hd=document.querySelector('header');
+    if(!hd) return;
+    var h=Math.round(hd.getBoundingClientRect().height);
+    if(h>0) document.documentElement.style.setProperty('--hdr-h',h+'px');
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',setH); else setH();
+  window.addEventListener('load',setH);
+  window.addEventListener('resize',setH);
+  window.addEventListener('orientationchange',setH);
+  setTimeout(setH,400);
+})();
