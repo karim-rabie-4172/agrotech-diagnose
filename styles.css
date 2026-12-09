@@ -1432,3 +1432,31 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 #all-links .ag-allgrid .ag-toggle .ar{font-size:11px !important;color:#0b2e22 !important}
 #all-links .ag-allgrid .ag-sub{margin-top:-2px !important;gap:6px !important}
 #all-links .ag-allgrid .ag-sub a{min-height:38px !important;font-size:12.5px !important}
+
+/* ===== v499: شريط البحث — الغلاف شفاف والـinput نفسه بدون خلفية ===== */
+.hp-hero .hp-search{
+  background:rgba(255,255,255,.40) !important;
+  border:1px solid rgba(255,255,255,.55) !important;
+  -webkit-backdrop-filter:blur(7px) !important;backdrop-filter:blur(7px) !important;
+  box-shadow:0 10px 26px -20px rgba(0,0,0,.65) !important;
+}
+.hp-hero .hp-search input#hp-q,.hp-hero .hp-search input[type="search"],.hp-hero .hp-search input{
+  background:transparent !important;
+  background-color:transparent !important;
+  border:0 !important;
+  box-shadow:none !important;
+  color:#0b2e22 !important;
+  font-weight:800 !important;
+  text-shadow:none !important;
+  caret-color:#0b2e22 !important;
+}
+.hp-hero .hp-search input#hp-q::placeholder,.hp-hero .hp-search input::placeholder{
+  color:rgba(11,46,34,.62) !important;opacity:1 !important;text-shadow:none !important;
+}
+
+/* ===== v499b: إجبار الـinput على عدم الرسم بخلفية المتصفح ===== */
+.hp-hero .hp-search input#hp-q{
+  -webkit-appearance:none !important;appearance:none !important;
+  background:transparent !important;background-color:transparent !important;
+  background-image:none !important;
+}
