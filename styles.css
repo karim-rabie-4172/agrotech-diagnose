@@ -1211,3 +1211,6 @@ body.read-mode .calc-card p,body.read-mode .prod p,body.read-mode .act-row p,bod
   border:1px solid #0b2e22 !important;font-weight:700 !important;text-shadow:none !important;opacity:1 !important}
 .page-hero .crop-index a:hover{background:#fff !important}
 .page-hero .kicker{color:#f2d9a0 !important;text-shadow:0 1px 6px rgba(0,0,0,.7) !important}
+
+/* v463: neutral editorial label (no source names) */
+.g5lab{display:inline-block;font-size:12px;font-weight:700;color:#3f554c;background:#eef1ea;border:1px solid #cdd6cd;border-radius:7px;padding:2px 8px;margin:6px 0 0}
