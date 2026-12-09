@@ -1354,3 +1354,10 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 #hp-about p{color:#31473b !important;text-shadow:none !important}
 #hp-about .quote{color:#8a6b12 !important;text-shadow:none !important}
 #hp-about .btn-ghost{color:#0b2e22 !important;border-color:rgba(11,46,34,.3) !important}
+
+/* ===== v492: أزرار الهيرو شفافة في كل الصفحات ===== */
+.page-hero a:not(.btn-gold),.pC-hero a:not(.btn-gold),.pB-hero a:not(.btn-gold),.hp-hero .crop-index a{
+  background:rgba(255,255,255,.22) !important;border:1px solid rgba(255,255,255,.5) !important;color:#fff !important;
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);text-shadow:0 1px 6px rgba(0,0,0,.5)
+}
+.page-hero a:not(.btn-gold):hover,.pC-hero a:not(.btn-gold):hover,.pB-hero a:not(.btn-gold):hover{background:rgba(255,255,255,.3) !important}

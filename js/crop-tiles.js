@@ -4,7 +4,7 @@
   var hero=document.querySelector('.page-hero');
   if(!hero) return;
   var isCrops=/crops\.html$/.test(location.pathname);
-  if(document.querySelector('.crop-grid') && !isCrops) return;
+  if(!isCrops) return;
   if(/crop\.html$/.test(location.pathname)) return;
   var css=''
    +'#ct-sec{padding:22px 0 6px;background:#f7f5ee;border-bottom:1px solid rgba(11,46,34,.07)}'
