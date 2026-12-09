@@ -1539,3 +1539,6 @@ html,body{overflow-x:hidden;max-width:100%}
 .lib-panel[hidden]{display:none !important}
 .lib-dl{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
 .lib-dl .zip-btn{flex:0 1 auto;min-width:0;max-width:100%}
+
+/* ===== v533: اسم المهندس واضح على الهيرو الغامق ===== */
+.lib-hero-bg .lib-byline{color:#0b2e22 !important;text-shadow:none !important;background:#f7f1e2;border:1px solid #cfc0a2;box-shadow:0 1px 0 rgba(0,0,0,.15)}
