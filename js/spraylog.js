@@ -164,9 +164,9 @@
   });
   var t=new Date(); dateIn.value=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
   Promise.all([
-    fetch('data/products.json?v=488').then(function(r){return r.json()}),
-    fetch('data/active-groups.json?v=488').then(function(r){return r.json()}).catch(function(){return null}),
-    fetch('data/active-aliases.json?v=488').then(function(r){return r.json()}).catch(function(){return null})
+    fetch('data/products.json?v=489').then(function(r){return r.json()}),
+    fetch('data/active-groups.json?v=489').then(function(r){return r.json()}).catch(function(){return null}),
+    fetch('data/active-aliases.json?v=489').then(function(r){return r.json()}).catch(function(){return null})
   ]).then(function(res){
     DATA=res[0];
     var g=res[1], al=res[2];

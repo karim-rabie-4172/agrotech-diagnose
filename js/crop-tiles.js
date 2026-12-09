@@ -57,7 +57,7 @@
       var tiles=list.map(function(c){
         var n=nOf(c);
         return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'" aria-label="'+c.name+' — افتح صفحة المحصول" >'
-          +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" >'
+          +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" decoding="async" onerror="this.remove()" >'
           +'<b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
       var HIMG={"veg":"tomato","fruit":"citrus","field":"wheat"};

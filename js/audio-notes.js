@@ -26,7 +26,7 @@
 
   function fillCrops(){
     var sel=el('an-crop'); if(!sel) return;
-    fetch('data/crops.json?v=488').then(function(r){return r.json()}).then(function(list){
+    fetch('data/crops.json?v=489').then(function(r){return r.json()}).then(function(list){
       var seen={}, opts=['<option value="">— من غير محصول —</option>'];
       (list||[]).forEach(function(c){
         var n=(c&&c.name)||''; if(!n||seen[n]) return; seen[n]=1;

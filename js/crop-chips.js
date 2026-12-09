@@ -15,7 +15,7 @@
       var k=keyOf(a.getAttribute('href'));
       if(!k) continue;
       var im=document.createElement('img');
-      im.className='cc-img'; im.alt=''; im.loading='lazy'; im.decoding='async';
+      im.className='cc-img'; im.alt='';  im.decoding='async';
       im.src='images/heroes/'+k+'.jpg';
       im.onerror=function(){
         var p=this.parentNode;
