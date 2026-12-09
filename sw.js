@@ -9,6 +9,7 @@ const CORE=[
   './calendar.html','./when.html','./phi.html','./gallery.html','./usage.html','./farm.html','./mix.html','./questions.html','./daily.html','./rx.html','./videos.html','./banned.html','./actives.html','./products.html','./camera.html',
   './spray-weather.html','./reports.html','./rotation.html','./today.html','./quiz.html','./diagnose.html','./nutrients.html','./compare.html',
   './symptoms.html','./terms.html','./audio.html','./about.html','./sources.html','./stats.html','./log.html','./fert.html',
+  './fonts/cairo.css?v='+V,'./fonts/cairo/cairo-cQyyS4J0.woff2','./fonts/cairo/cairo-kSscRiyS.woff2','./fonts/cairo/cairo-cSCyS4J0.woff2',
   './styles.css?v='+V,'./manifest.json','./icons/agrotech-icon.svg','./favicon.ico','./icons/agrotech-32.png','./icons/agrotech-180.png','./icons/brand/logo-emblem-sm.png','./audio/intro.mp3?v='+V,
   './js/defs.js?v='+V,'./js/site-widgets.js?v='+V,'./js/pwa-install.js?v='+V,'./js/agro-search.js?v='+V,'./js/agro-groups.js?v='+V,
   './js/agro-weather.js?v='+V,'./js/book2026.js?v='+V,'./js/crop-tiles.js?v='+V,'./js/splash.js?v='+V,'./js/share.js?v='+V,'./js/visits.js?v='+V,'./js/season.js?v='+V,
