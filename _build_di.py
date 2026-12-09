@@ -32,7 +32,7 @@ rx = load('data/rx.json')['crops']
 actives_ar = load('data/actives-ar.json')
 sym = load('data/symptom-index.json')
 
-page = open(BASE + 'diseases-index.html', encoding='utf-8').read()
+page = open('/tmp/old_di.html', encoding='utf-8').read()
 blocks = re.findall(r'<h2>([^<]+) \((\d+)\)</h2><div class="crop-grid">(.*?)</div>', page, re.S)
 
 disease_links = {}
@@ -57,6 +57,16 @@ for key, groups in sym.get('byCrop', {}).items():
             if e.get('desc'):
                 desc_by_name.setdefault(n, e['desc'])
 
+JUNK = re.compile(r'—|\(ص\s*\d+\)|^معاملة|^الإجذار$')
+
+def is_junk(name):
+    n = (name or '').strip()
+    if not n or JUNK.search(n):
+        return True
+    if re.match(r'^[\u0621-\u064A]\s*$', n):
+        return True
+    return False
+
 def classify(name):
     n = name
     if re.search(r'نيماتود|نماتود', n):
@@ -67,9 +77,9 @@ def classify(name):
         return 'فيروسي'
     if re.search(r'بكتير|بكتريا', n):
         return 'بكتيري'
-    if re.search(r'دود|حشر|ذباب|المن|تربس|حفار|سوسة|دقيق|فراش|خنفس|نطاط|جاسد|صرصور|نمل|بعوض|قوقع|حلزون|من ', n):
+    if re.search(r'دود|حشر|ذباب|المن|تربس|حفار|سوسة|دقيق|فراش|خنفس|نطاط|جاسد|صرصور|نمل|بعوض|قوقع|حلزون|من |ابسليوتا|أبسليوتا', n):
         return 'حشري'
-    if re.search(r'بياض|صدأ|عفن|لفح|تبقع|ذبول|نثراكنوز|جرب|تفحم|سكلروت|فيوزار|فرتيسيل|بيثيوم|ريزوكتونيا|البادر|تقزم|تجعد|تصلب|لطعة|قشرة|تدهور|تقرح|سخون|اشن|أشن', n):
+    if re.search(r'بياض|صدأ|عفن|لفح|ندوة|تبقع|ذبول|نثراكنوز|جرب|تفحم|سكلروت|فيوزار|فرتيسيل|بيثيوم|ريزوكتونيا|البادر|تقزم|تجعد|تصلب|لطعة|قشرة|تدهور|تقرح|سخون|اشن|أشن|تصمغ|كاذب|قرنفل|أعفان|تعفن', n):
         return 'فطري'
     return ''
 
@@ -133,6 +143,8 @@ for crop in universe:
     items, index = [], {}
     # 1) diseases that have their own page
     for dname, href in disease_links.get(crop, []):
+        if is_junk(dname):
+            continue
         c0 = canon(dname, crop)
         n = norm(c0)
         if n in index:
@@ -152,7 +164,7 @@ for crop in universe:
     for c in rx_for(crop):
         for p in c.get('pests', []):
             pname = (p.get('name') or '').strip()
-            if not pname:
+            if not pname or is_junk(pname):
                 continue
             c0 = canon(pname, crop)
             n = norm(c0)
