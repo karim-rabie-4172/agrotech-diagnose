@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <script>if("serviceWorker" in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})}).catch(function(){});}if(window.caches&&caches.keys){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k)})}).catch(function(){})}</script>
 
-<script src="js/pageface.js?v=546"></script>
+<script src="js/pageface.js?v=547"></script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الشرح الصوتي — أمراض المحاصيل والمكافحة | أجروتك</title>
@@ -26,23 +26,23 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32.png">
 <link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon.svg">
 <link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
-<link rel="stylesheet" href="fonts/cairo.css?v=546">
-<link rel="stylesheet" href="styles.css?v=546">
+<link rel="stylesheet" href="fonts/cairo.css?v=547">
+<link rel="stylesheet" href="styles.css?v=547">
 
 </head>
 <body>
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=546">
+    <a class="brand" href="index.html?v=547">
       <img class="brand-logo" src="images/brand/logo-2026.jpg" alt="أجرو تيك للتنمية الزراعية" width="88" height="88" decoding="async"><span class="brand-name"><b>أجرو</b>تك</span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=546"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=546">المعرض</a>
-      <a class="nav-cta" href="index.html?v=546#contact">تواصل معنا</a>
-            <span class="nav-quick"><a href="safety.html?v=546">السلامة والإسعاف</a><a href="enemies.html?v=546">الأعداء الطبيعية</a><a href="audio.html?v=546">الصوتيات</a><a href="videos.html?v=546">الفيديوهات</a></span>
-      <a class="wx-btn" id="wx-chip" href="today.html?v=546"><span>طقس اليوم</span><b id="wx-chip-t">—</b></a>
+      <a class="nav-cam" href="camera.html?v=547"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=547">المعرض</a>
+      <a class="nav-cta" href="index.html?v=547#contact">تواصل معنا</a>
+            <span class="nav-quick"><a href="safety.html?v=547">السلامة والإسعاف</a><a href="enemies.html?v=547">الأعداء الطبيعية</a><a href="audio.html?v=547">الصوتيات</a><a href="videos.html?v=547">الفيديوهات</a></span>
+      <a class="wx-btn" id="wx-chip" href="today.html?v=547"><span>طقس اليوم</span><b id="wx-chip-t">—</b></a>
                 </div>
   </div>
 </header>
@@ -53,9 +53,9 @@
     <h1>أمراض المحاصيل — اسمعها بدل ما تقراها</h1>
     <p>مقاطع قصيرة (من دقيقتين لتلاتة تقريبًا) لكل محصول: أشهر الأمراض والآفات، الأعراض اللي تشوفها في الحقل، والمكافحة بالاسم التجاري والمادة الفعالة والمعدل وفترة الأمان. تشتغل من الموبايل بالضغط على التشغيل، ومتاحة للتحميل.</p>
     <div class="crop-index">
-      <a href="crop.html?v=546">المحاصيل</a>
-      <a href="diseases.html?v=546">الأمراض والآفات</a>
-      <a href="library.html?v=546">المكتبة</a>
+      <a href="crop.html?v=547">المحاصيل</a>
+      <a href="diseases.html?v=547">الأمراض والآفات</a>
+      <a href="library.html?v=547">المكتبة</a>
     </div>
   </div>
 </div>
@@ -370,9 +370,9 @@
     <img class="foot-logo" src="images/brand/logo-2026.jpg" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=546">فهرس المحاصيل</a> · <a href="diseases-index.html?v=546">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=547">فهرس المحاصيل</a> · <a href="diseases-index.html?v=547">فهرس الأمراض</a></span>
   </div>
-  <span class="site-ver" id="site-ver">v=546</span>
+  <span class="site-ver" id="site-ver">v=547</span>
 </footer>
 
 <script>
@@ -467,8 +467,8 @@
       });
     }
   }
-  fetch('data/disease-images.json?v=546').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
-  fetch('data/library.json?v=546').then(function(r){return r.json()}).then(function(raw){
+  fetch('data/disease-images.json?v=547').then(function(r){return r.json()}).then(function(x){ IMGS=x; if(q.value.trim()) search(); }).catch(function(){});
+  fetch('data/library.json?v=547').then(function(r){return r.json()}).then(function(raw){
     var rows=(raw||[]).map(libRow);
     rows.forEach(function(r){
       if(!r.pest) return;
@@ -485,16 +485,16 @@
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/site-widgets.js?v=546" defer></script>
-<script src="js/pwa-install.js?v=546" defer></script>
-<script src="js/agro-chat.js?v=546" defer></script>
-<script src="js/crop-tiles.js?v=546" defer></script>
-<script src="js/share.js?v=546" defer></script>
-<script src="js/splash.js?v=546" defer></script>
-<script src="js/visits.js?v=546" defer></script>
-<script src="js/quickdrawer.js?v=546" defer></script>
-<script src="js/bidi.js?v=546" defer></script>
-<script src="js/actives-ar.js?v=546" defer></script>
-<script src="js/wx-chip.js?v=546" defer></script>
+<script src="js/site-widgets.js?v=547" defer></script>
+<script src="js/pwa-install.js?v=547" defer></script>
+<script src="js/agro-chat.js?v=547" defer></script>
+<script src="js/crop-tiles.js?v=547" defer></script>
+<script src="js/share.js?v=547" defer></script>
+<script src="js/splash.js?v=547" defer></script>
+<script src="js/visits.js?v=547" defer></script>
+<script src="js/quickdrawer.js?v=547" defer></script>
+<script src="js/bidi.js?v=547" defer></script>
+<script src="js/actives-ar.js?v=547" defer></script>
+<script src="js/wx-chip.js?v=547" defer></script>
 </body>
 </html>
