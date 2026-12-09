@@ -1301,3 +1301,14 @@ header .brand-text span{display:block}
 footer .foot-logo,.site-foot .foot-logo{position:static !important;float:none !important;width:26px !important;height:25px !important;display:inline-block !important;vertical-align:middle;margin:0 6px 0 0 !important;inset:auto !important}
 footer .foot,footer .site-foot{display:flex !important;flex-wrap:wrap !important;align-items:center;gap:6px 10px;padding:16px}
 footer .foot span,footer .site-foot span{position:static !important;white-space:normal !important}
+
+/* ===== v481b: هيدر موبايل — اللوجو والاسم سطرين واضحين ===== */
+@media(max-width:620px){
+  header .nav{flex-wrap:wrap !important;row-gap:8px !important;justify-content:space-between !important}
+  header .brand{display:flex !important;flex:0 0 auto !important;order:1;gap:8px !important;visibility:visible !important;opacity:1 !important}
+  header .brand-text{display:block !important;min-width:0 !important;overflow:visible !important}
+  header .brand-text b{display:block !important;font-size:15px !important;line-height:1.2 !important;white-space:nowrap !important}
+  header .brand-text span{display:block !important;font-size:10.5px !important;line-height:1.2 !important;white-space:nowrap !important}
+  header .brand-mark img{width:34px !important;height:33px !important}
+  header .nav-right{order:2;flex:1 1 100%;justify-content:flex-start;flex-wrap:wrap}
+}
