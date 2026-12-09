@@ -51,8 +51,6 @@
     hero.insertAdjacentElement('afterend', sec);
     var host=sec.querySelector('#ct-secs');
     function nOf(c){ return (counts[c.key]||{}).n||0; }
-    function dOf(c){ return (counts[c.key]||{}).d||0; }
-    function lineOf(c){ var n=nOf(c), d=dOf(c); if(n>0) return n+' مستحضر'; if(d>0) return d+' مرض'; return ''; }
     host.innerHTML=SECS.map(function(s){
       var list=crops.filter(function(c){ return (c.section||'veg')===s[0] })
         .sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar') });
@@ -60,7 +58,7 @@
         var n=nOf(c);
         return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'" aria-label="'+c.name+' — افتح صفحة المحصول" >'
           +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" decoding="async" onerror="this.remove()" >'
-          +'<b>'+c.name+'</b>'+((lineOf(c))?'<span>'+lineOf(c)+'</span>':'')+'</a>';
+          +'<b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
       var HIMG={"veg":"tomato","fruit":"citrus","field":"wheat"};
       return '<div class="ct-box" data-s="'+s[0]+'" style="--cth:url(\'images/heroes/'+HIMG[s[0]]+'.jpg\')">'
