@@ -1176,7 +1176,7 @@ html a.crop-chip[href^="disease-"]:hover{background:#eaf3ec;border-color:rgba(21
   header .brand-text span{font-size:11px}
 }
 
-/* ===== v458: readability fixes ===== */
+/* ===== v459: readability fixes ===== */
 /* 1) gallery hero: solid dark panel instead of white text over a photo */
 .page-hero.hero-solid{background:#0b2e22 !important;background-image:none !important;text-shadow:none !important}
 .page-hero.hero-solid::before{display:none !important}
@@ -1190,8 +1190,8 @@ body.read-mode .lib-card .count{color:#0b2e22 !important;background:#efece2 !imp
 body.read-mode .lib-card .tag{color:#6d5418 !important;background:#f7f1de !important;border:1px solid rgba(200,162,74,.65) !important}
 body.read-mode .lib-card .ico{color:#0b2e22 !important;background:#efece2 !important}
 body.read-mode .lib-card .ico svg{stroke:#0b2e22 !important}
-body.read-mode .lib-card .card-actions .view{background:#0b2e22 !important;color:#fff !important;border:1px solid #0b2e22 !important}
-body.read-mode .lib-card .card-actions .view svg{stroke:#fff !important}
+body.read-mode .lib-card .card-actions .view{background:#efece2 !important;color:#0b2e22 !important;border:1px solid #0b2e22 !important;font-weight:800}
+body.read-mode .lib-card .card-actions .view svg{stroke:#0b2e22 !important}
 body.read-mode .lib-card .card-actions a:not(.view){background:#f7f4ec !important;border:1px solid #0b2e22 !important;color:#1b1b1b !important}
 body.read-mode .lib-card .card-actions a:not(.view) svg{stroke:#1b1b1b !important}
 body.read-mode .calc-card,body.read-mode .prod,body.read-mode .act-row,body.read-mode .calc-out{color:#1b1b1b !important}
