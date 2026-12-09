@@ -8,7 +8,7 @@
     return t;
   }
   function waHref(){
-    var msg='مرحبًا، جاي من صفحة «'+pageName()+'» على موقع أجرو تك، وعايز أسأل عن: ';
+    var msg='مرحبًا، جاي من صفحة «'+pageName()+'» على موقع اجرو تيك جروب، وعايز أسأل عن: ';
     return 'https://wa.me/'+PHONE+'?text='+encodeURIComponent(msg);
   }
   function build(){
@@ -28,7 +28,7 @@
   function shareBlock(){
     if(!document.body.hasAttribute('data-share')) return;
     if(document.querySelector('.share-bar')) return;
-    function titleNow(){ return (document.title||'').split('|')[0].trim()||'أجرو تك'; }
+    function titleNow(){ return (document.title||'').split('|')[0].trim()||'اجرو تيك جروب'; }
     var url=location.href.split('#')[0];
     var bar=document.createElement('div');
     bar.className='share-bar';
@@ -37,7 +37,7 @@
       +'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.7-5.2A8.5 8.5 0 1 1 21 11.5z"/><path d="M8.6 9.1c.3 2.4 2.1 4.2 4.5 4.5l1.1-1.2 1.9.8-.4 1.6c-3.6.5-6.9-2.8-6.4-6.4l1.6-.4.8 1.9z"/></svg>واتساب</a>'
       +'<button type="button" class="share-btn share-more" aria-label="مشاركة">مشاركة</button>';
     var wa=bar.querySelector('.share-wa'), more=bar.querySelector('.share-more');
-    function link(){ wa.href='https://wa.me/?text='+encodeURIComponent(titleNow()+' — أجرو تك\n'+url); }
+    function link(){ wa.href='https://wa.me/?text='+encodeURIComponent(titleNow()+' — اجرو تيك جروب\n'+url); }
     link();
     wa.addEventListener('click',link);
     if(navigator.share){

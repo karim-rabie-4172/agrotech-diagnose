@@ -15,7 +15,7 @@
     {id:'audio',t:'الصوتيات',icon:IC.audio,html:'<p>ملاحظات صوتية قصيرة تسمعها في الحقل.</p>'
       +'<a class="qd-link" href="'+q('audio.html')+'">الملاحظات الصوتية<span>مكتبة الصوت</span></a>'
       +'<a class="qd-link" href="'+q('audio-notes.html')+'">تفريغ الملاحظات<span>نص كل ملاحظة</span></a>'},
-    {id:'video',t:'الفيديوهات',icon:IC.video,html:'<p>حلقات فيديو من إنتاج أجرو تيك.</p><div id="qd-vids"><a class="qd-link" href="'+q('videos.html')+'">كل الحلقات</a></div>'}
+    {id:'video',t:'الفيديوهات',icon:IC.video,html:'<p>حلقات فيديو من إنتاج اجرو تيك جروب.</p><div id="qd-vids"><a class="qd-link" href="'+q('videos.html')+'">كل الحلقات</a></div>'}
   ];
   // qd-groups: البنود الـ12 اللي كانت في شريط الهيدر اتوزّعت على الشرايط التلاتة
   var QG={

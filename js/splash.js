@@ -4,8 +4,8 @@
   el.id='ag-splash';
   el.style.cssText='position:fixed;inset:0;z-index:9999;background:#0b2e22;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;transition:opacity .3s ease;padding:24px;text-align:center';
   el.innerHTML='<div style="color:#e8d9a8;font-family:inherit;font-size:17px;font-weight:700">بسم الله الرحمن الرحيم</div>'
-    +'<img src="images/brand/logo-2026.jpg" alt="أجرو تيك" width="96" height="94" style="width:96px;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35));margin-top:6px">'
-    +'<div style="color:#fff;font-family:inherit;font-weight:900;font-size:26px">أجرو تيك</div>'
+    +'<img src="images/brand/logo-2026.jpg" alt="اجرو تيك جروب" width="96" height="94" style="width:96px;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35));margin-top:6px">'
+    +'<div style="color:#fff;font-family:inherit;font-weight:900;font-size:26px">اجرو تيك جروب</div>'
     +'<div style="color:#cfe0d4;font-family:inherit;font-size:13.5px;margin-top:-6px">للتنمية الزراعية</div>'
     +'<img src="images/brand/kareem-avatar.webp" alt="م. كريم ربيع" width="116" height="116" style="width:116px;height:116px;border-radius:50%;object-fit:cover;border:2px solid rgba(201,162,39,.7);margin-top:12px;box-shadow:0 8px 24px rgba(0,0,0,.4)">'
     +'<div style="color:#fff;font-family:inherit;font-weight:800;font-size:15px;margin-top:0">م. كريم ربيع</div>'

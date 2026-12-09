@@ -1,4 +1,4 @@
-/* مساعد أجرو تيك: شات جوه الموقع بيرد من بيانات الموقع نفسها (بدون سيرفر).
+/* مساعد اجرو تيك جروب: شات جوه الموقع بيرد من بيانات الموقع نفسها (بدون سيرفر).
    المحصول -> الأعراض/المرض -> التشخيص المرجّح + المبيدات المسجلة بالمعدلات وفترة الأمان.
    المحادثة محفوظة على جهاز الزائر بس. */
 (function(){
@@ -98,12 +98,12 @@
 
   var root=document.createElement('div'); root.id='ac-root';
   var btn=document.createElement('button'); btn.id='ac-btn'; btn.type='button';
-  btn.setAttribute('aria-label','مساعد أجرو تيك');
+  btn.setAttribute('aria-label','مساعد اجرو تيك جروب');
   btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3v-6a8 8 0 0 1 8-8h2a8 8 0 0 1 8 3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>';
   var panel=document.createElement('section'); panel.id='ac-panel'; panel.hidden=true;
-  panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد أجرو تيك');
+  panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد اجرو تيك جروب');
   panel.innerHTML=
-    '<div class="ac-head"><div class="ac-title"><b>مساعد أجرو تيك</b><span>تشخيص ومبيدات من بيانات الموقع</span></div>'
+    '<div class="ac-head"><div class="ac-title"><b>مساعد اجرو تيك جروب</b><span>تشخيص ومبيدات من بيانات الموقع</span></div>'
     + '<button class="ac-close" type="button" aria-label="إغلاق">&times;</button></div>'
     + '<div class="ac-body" id="ac-body"></div>'
     + '<div class="ac-chips" id="ac-chips"></div>'
@@ -402,7 +402,7 @@
   function open(){
     panel.hidden=false; btn.style.display='none';
     if(!body.childElementCount){
-      bot('أهلاً 🌱 أنا مساعد أجرو تيك. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
+      bot('أهلاً 🌱 أنا مساعد اجرو تيك جروب. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
       if(S.crop && S.step!=='greet'){
         bot('كنا واقفين عند: '+esc(S.crop)+(S.pest?' — '+esc(S.pest):'')+'. تحب نكمل؟');
         chips(['نكمل','محصول تاني','خلاص']);

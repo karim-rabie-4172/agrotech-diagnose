@@ -23,7 +23,7 @@
       io.observe(foot);
     }
     a.addEventListener('click',function(){
-      var msg='جرّب موقع أجرو تيك للتنمية الزراعية — أمراض ومبيدات ومعدلات فترة الأمان:\n'+url();
+      var msg='جرّب موقع اجرو تيك جروب — أمراض ومبيدات ومعدلات فترة الأمان:\n'+url();
       window.open(WA+encodeURIComponent(msg),'_blank');
     });
     document.body.appendChild(a);
