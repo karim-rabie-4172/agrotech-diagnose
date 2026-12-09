@@ -218,6 +218,7 @@
     background:var(--white);border:1px solid rgba(11,46,34,.07);border-radius:18px;
     padding:24px 22px;box-shadow:0 14px 34px -32px rgba(11,46,34,.8);display:flex;flex-direction:column;gap:10px;
   }
+  .lib-cover{display:block;width:100%;height:150px;object-fit:cover;object-position:top center;border:1px solid #e3ece5;border-radius:10px;margin:0 0 10px;background:#f6faf6}
   .lib-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
   .lib-card .ico{
     width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
