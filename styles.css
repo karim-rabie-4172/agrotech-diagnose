@@ -1585,3 +1585,17 @@ header .brand-logo{height:54px}
   header .nav-cam{gap:4px !important}
   header .nav-cam svg{width:13px !important;height:13px !important}
 }
+
+/* ===== v539: اللوجو + كلمة AgroTech كنص جانبها ===== */
+header .brand{display:flex !important;align-items:center !important;gap:8px !important}
+header .brand-logo{height:38px !important;width:auto !important;max-width:100% !important}
+header .brand-name{font-weight:900 !important;font-size:20px !important;line-height:1 !important;letter-spacing:-.2px !important;color:#101010 !important;white-space:nowrap !important}
+header .brand-name b{color:#0a6b3d !important;font-weight:900 !important}
+@media(max-width:430px){
+  header .brand-logo{height:34px !important}
+  header .brand-name{font-size:18px !important}
+}
+@media(max-width:360px){
+  header .brand-logo{height:30px !important}
+  header .brand-name{font-size:16px !important}
+}
