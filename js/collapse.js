@@ -1,12 +1,13 @@
 /* collapsible blocks: crop product tables + the CV card on about.html. Content stays in the HTML. */
 (function(){
   var n=0;
-  function addToggle(head, panel, label){
+  function addToggle(head, panel, label, openByDefault){
     n++;
     panel.id = panel.id || ('cl-panel-'+n);
     var btn=document.createElement('button');
     btn.type='button'; btn.className='acc-hit';
-    btn.setAttribute('aria-expanded','false');
+    btn.setAttribute('aria-expanded', openByDefault?'true':'false');
+    if(openByDefault) panel.classList.add('open');
     btn.setAttribute('aria-controls', panel.id);
     btn.setAttribute('aria-label','افتح أو اقفل '+label);
     btn.innerHTML='<span class="acc-arrow" aria-hidden="true"></span>';
@@ -73,7 +74,7 @@
       p.appendChild(inn); h.parentNode.insertBefore(p, start);
       var cur=start;
       while(cur && cur!==stop){ var nx=cur.nextElementSibling; inn.appendChild(cur); cur=nx; }
-      addToggle(h, p, h.textContent.trim());
+      addToggle(h, p, h.textContent.trim(), true);
     });
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', init);
