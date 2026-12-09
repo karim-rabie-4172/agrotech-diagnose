@@ -1143,8 +1143,8 @@ html,body{max-width:100%;overflow-x:hidden}
 
 /* زجاج موحّد: نفس درجة شفافية هيدر صفحة المحصول على مستوى الموقع */
 :root{--glass-a:rgba(15,72,52,.74);--glass-b:rgba(8,34,24,.64);--glass-line:rgba(246,242,230,.34);--glass-txt:#fff;--glass-shadow:0 1px 7px rgba(0,0,0,.85),0 0 4px rgba(0,0,0,.7)}
-html[data-face] a.crop-chip,html a.crop-chip,html .crop-chip{background:linear-gradient(180deg,var(--glass-a),var(--glass-b));color:var(--glass-txt);border:1px solid var(--glass-line);text-shadow:var(--glass-shadow)}
-html a.crop-chip:hover,html .crop-chip:hover{background:linear-gradient(180deg,rgba(28,110,79,.78),rgba(13,55,41,.66));border-color:rgba(246,242,230,.42)}
+html[data-face] a.crop-chip,html a.crop-chip,html .crop-chip{background:linear-gradient(180deg,#14503a 0%,#0a2e21 100%);color:var(--glass-txt);border:1px solid var(--glass-line);text-shadow:none}
+html a.crop-chip:hover,html .crop-chip:hover{background:linear-gradient(180deg,#1a6349 0%,#0d3a29 100%);border-color:rgba(246,242,230,.5)}
 /* فهرس الأمراض: أزرار الأمراض ترجع لألوانها الأصلية الفاتحة */
 html a.crop-chip[href^="disease-"]{background:#f2f6f2;color:#2b4a3c;text-shadow:none;border:1px solid rgba(21,95,69,.12)}
 html[data-face="3"] a.crop-chip[href^="disease-"]{border-color:#c8a24a}
@@ -1153,17 +1153,16 @@ html a.crop-chip[href^="disease-"]:hover{background:#eaf3ec;border-color:rgba(21
 .crop-grid .crop-chip .cc-img{width:100%;height:58px;object-fit:cover;border-radius:10px;display:block;margin:0 0 3px;background:#0d3527}
 
 /* كروت المكتبة: أخضر غامق شفاف ونص أبيض مقروء + صورة المحصول */
-.lib-card{background:linear-gradient(180deg,var(--glass-a),var(--glass-b));border:1px solid var(--glass-line)}
-.lib-card h3{color:#fff;text-shadow:var(--glass-shadow)}
-.lib-card p{color:#eef6f0;text-shadow:0 1px 4px rgba(0,0,0,.6)}
-.lib-card .count{color:#dbe9dd}
-.lib-card .tag{background:rgba(246,242,230,.16);color:#f6f2e6;border:1px solid rgba(246,242,230,.22)}
-.lib-card .ico{color:#f0d79a;background:rgba(246,242,230,.16)}
+/* كروت المكتبة: الخلفية معتمة (مش شفافة) — الطبقة الشفافة كانت بتخلي الأخضر مغسول والنص الأبيض مش مقروء */
+.lib-card{background:linear-gradient(180deg,#14503a 0%,#0a2e21 100%);border:1px solid rgba(246,242,230,.30);box-shadow:0 18px 38px -28px rgba(11,46,34,.9)}
+.lib-card h3{color:#fff;text-shadow:none}
+.lib-card p{color:#e9f3ec;text-shadow:none}
+.lib-card .count{color:#f6f2e6;background:rgba(246,242,230,.18);border-color:rgba(246,242,230,.34)}
+.lib-card .tag{background:#f7f1de;color:#6d5418;border:1px solid rgba(200,162,74,.6)}
+.lib-card .ico{color:#f0d79a;background:rgba(246,242,230,.14)}
 .lib-card .ico svg{stroke:#f0d79a}
-.lib-card .card-actions .view,.lib-card .card-actions a{color:#f6f2e6}
-.lib-card .count{background:rgba(246,242,230,.16);border-color:rgba(246,242,230,.24)}
 .lib-card .card-actions .view{background:#f6f2e6;color:#0b2e22;border-color:transparent}
 .lib-card .card-actions .view svg{stroke:#0b2e22}
-.lib-card .card-actions a:not(.view){background:rgba(246,242,230,.12);border:1px solid rgba(246,242,230,.28);color:#f6f2e6}
-.lib-card .card-actions a:not(.view) svg{stroke:#f6f2e6}
+.lib-card .card-actions a:not(.view){background:rgba(246,242,230,.16);border:1px solid rgba(246,242,230,.44);color:#fff}
+.lib-card .card-actions a:not(.view) svg{stroke:#fff}
 .lib-card .lib-photo{width:100%;height:104px;object-fit:cover;border-radius:10px;margin:0 0 9px;display:block}
