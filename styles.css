@@ -1256,14 +1256,14 @@ header .nav,header .wrap.nav{background:transparent !important}
 #hp-about .about-grid{display:block}
 
 /* ===== v478: سكريم غامق فوق صورة الهيرو عشان النص يبان ===== */
-.page-hero.ph-hero::before,.hp-hero.ph-hero::before{opacity:.90 !important}
-.page-hero.ph-hero::after{content:"" !important;position:absolute !important;inset:0 !important;background:linear-gradient(180deg,rgba(6,26,19,.82) 0%,rgba(6,26,19,.62) 50%,rgba(6,26,19,.72) 100%) !important;pointer-events:none;z-index:0}
+.page-hero.ph-hero::before,.hp-hero.ph-hero::before{opacity:1 !important}
+.page-hero.ph-hero::after{content:"" !important;position:absolute !important;inset:0 !important;background:linear-gradient(180deg,rgba(11,46,34,.60) 0%,rgba(11,46,34,.74) 55%,rgba(11,46,34,.84) 100%) !important;pointer-events:none;z-index:0}
 .page-hero.ph-hero>*{position:relative;z-index:1}
 
 /* ===== v479: كل هيرو شفاف — صورة محصول ورا + طبقة غامقة شفافة فوقها ===== */
 .page-hero,.hp-hero,.pC-hero,.pB-hero{position:relative !important;overflow:hidden !important;background-color:#0b2e22 !important;background-image:none !important}
 .page-hero::before,.pC-hero::before,.pB-hero::before{content:"" !important;position:absolute !important;inset:0 !important;display:block !important;opacity:1 !important;background-image:var(--ph,url("images/heroes/wheat.jpg")) !important;background-size:cover !important;background-position:center !important;background-repeat:no-repeat !important;z-index:0 !important;pointer-events:none}
-.page-hero::after,.pC-hero::after,.pB-hero::after{content:"" !important;position:absolute !important;inset:0 !important;display:block !important;background:linear-gradient(180deg,rgba(11,46,34,.72) 0%,rgba(11,46,34,.88) 100%) !important;z-index:0 !important;pointer-events:none}
+.page-hero::after,.pC-hero::after,.pB-hero::after{content:"" !important;position:absolute !important;inset:0 !important;display:block !important;background:linear-gradient(180deg,rgba(11,46,34,.62) 0%,rgba(11,46,34,.84) 100%) !important;z-index:0 !important;pointer-events:none}
 .page-hero>*, .pC-hero>*, .pB-hero>*{position:relative;z-index:1}
 .page-hero h1,.page-hero h2,.page-hero h3,.pC-hero h1,.pB-hero h1{color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.7) !important}
 .page-hero p,.page-hero li,.pC-hero p,.pB-hero p{color:#eef6f0 !important;text-shadow:0 1px 8px rgba(0,0,0,.8) !important}

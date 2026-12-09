@@ -22,7 +22,8 @@
    +'.ct-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}'
    +'.ct-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:12px 6px;background:linear-gradient(180deg,rgba(15,72,52,.74),rgba(8,34,24,.64));border:1px solid rgba(246,242,230,.34);border-radius:14px;text-decoration:none;color:#f8f6ef;text-align:center;box-shadow:0 2px 8px rgba(15,81,50,.14)}'
    +'.ct-tile b{font-size:13px;line-height:1.4;font-weight:700;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.72),0 0 3px rgba(0,0,0,.55)}'
-   +'.ct-tile span{font-size:10.5px;color:#dbe9dd}'
+   +'.ct-tile span{font-size:10.5px;color:#dbe9dd}
+   +'.ct-tile:active{transform:scale(.96);background:rgba(15,72,52,.95);border-color:#c8a24a}''
    +'.ct-ico{width:25px;height:25px;flex:0 0 auto;color:#f0d79a}'
    +'.ct-more{display:inline-block;margin-top:10px;font-size:12.5px;color:#12513a;font-weight:700;text-decoration:none}'
    +'.ct-head{background-image:linear-gradient(90deg,rgba(8,34,24,.24),rgba(8,34,24,.14)),var(--cth);background-size:cover;background-position:center}'
@@ -54,7 +55,7 @@
         .sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar') });
       var tiles=list.map(function(c){
         var n=nOf(c);
-        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'" >'
+        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'" aria-label="'+c.name+' — افتح صفحة المحصول" >'
           +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()" >'
           +'<b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
       }).join('');
