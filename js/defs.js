@@ -94,7 +94,7 @@
       if(m2[1]) frag.appendChild(document.createTextNode(m2[1]));
       var span=document.createElement('span'); span.className='gl-term'; span.appendChild(document.createTextNode(m2[2]));
       var b=document.createElement('button'); b.type='button'; b.className='gl-q'; b.setAttribute('data-gl',best.t.id);
-      b.setAttribute('aria-label','تعريف مصطلح: '+best.t.term_ar); b.setAttribute('aria-expanded','false'); b.textContent='؟';
+      b.setAttribute('aria-label','تعريف مصطلح: '+(best.t.term_ar||best.t.term||best.t.term_en||m2[2])); b.setAttribute('aria-expanded','false'); b.textContent='؟';
       span.appendChild(b); frag.appendChild(span);
       if(val.length>end) frag.appendChild(document.createTextNode(val.slice(end)));
       node.parentNode.replaceChild(frag,node);
