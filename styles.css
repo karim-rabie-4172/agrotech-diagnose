@@ -1605,3 +1605,12 @@ header .brand-name b{color:#0a6b3d !important;font-weight:900 !important}
   .qd-bar{flex-wrap:wrap !important;overflow:visible !important;justify-content:center !important;align-items:center !important;gap:6px !important;padding:8px 11px !important;box-sizing:border-box !important;width:100% !important;max-width:100% !important}
   .qd-bar .qd-btn{flex:0 0 auto !important;min-width:0 !important;max-width:none !important;white-space:nowrap !important;overflow:visible !important;text-overflow:clip !important;font-size:11.5px !important;padding:7px 11px !important;gap:5px !important}
 }
+
+/* ===== v542: شريحة «طقس اليوم» في هيدر الصفحات الداخلية ===== */
+header .wx-btn{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid rgba(11,46,34,.14);border-radius:12px;padding:8px 12px;text-decoration:none;color:#0b2e22;font-size:12.5px;font-weight:800;white-space:nowrap}
+header .wx-btn b{font-size:14px;font-weight:900;color:#155f45}
+@media(max-width:620px){
+  header .nav-right{flex-wrap:wrap !important;row-gap:6px !important}
+  header .wx-btn{padding:6px 8px !important;font-size:11px !important;gap:4px !important}
+  header .wx-btn b{font-size:13px !important}
+}
