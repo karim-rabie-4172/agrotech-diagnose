@@ -21,14 +21,14 @@
     +'#ag-splash .ag-lockup img{width:40px;height:40px;border-radius:9px;background:#fff;object-fit:contain;display:block}'
     +'#ag-splash .ag-lockup span{color:#f4e6b8;font-weight:900;font-size:18px;line-height:1.2;text-shadow:0 2px 8px rgba(0,0,0,.6)}'
     +'#ag-splash .ag-tel{color:#fff;font-weight:900;font-size:16px;letter-spacing:.6px;direction:ltr;text-decoration:none;opacity:.95;text-shadow:0 2px 8px rgba(0,0,0,.6)}'
-    +'#ag-splash .ag-corner{position:absolute;top:12px;right:12px;z-index:3;width:min(46px,13vw);height:auto;border-radius:10px;background:#fff;object-fit:contain;display:block;box-shadow:0 4px 12px rgba(0,0,0,.25)}'
+    +'#ag-splash .ag-corner{position:absolute;top:12px;right:12px;z-index:3;width:min(58px,15vw);height:auto;border-radius:12px;background:#fff;object-fit:contain;display:block;box-shadow:0 4px 14px rgba(0,0,0,.3)}'
     +'@media(max-width:360px){#ag-splash .ag-role{font-size:13.5px}#ag-splash .ag-name{font-size:23px}#ag-splash .ag-tel{font-size:15px}}'
     +'#ag-splash .ag-btn{background:#c9a227;color:#0b2e22;border:none;border-radius:999px;padding:11px 26px;font-family:inherit;font-weight:900;font-size:15px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.35)}';
 
   var el=document.createElement('div');
   el.id='ag-splash';
   el.innerHTML='<div class="ag-bg"></div><div class="ag-mango"></div><div class="ag-veil"></div>'
-    +'<img class="ag-corner" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="46" height="46">'
+    +'<img class="ag-corner" src="images/brand/logo-corner-120.png" alt="اجرو تيك جروب" width="58" height="58">'
     +'<div class="ag-in">'
     +'<div class="ag-row ag-bism">بسم الله الرحمن الرحيم</div>'
     +'<div class="ag-row"><img class="ag-photo" src="images/brand/kareem-portrait-2026b.webp" alt="م. كريم ربيع" width="196" height="196"></div>'
