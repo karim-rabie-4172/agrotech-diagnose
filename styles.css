@@ -1214,3 +1214,6 @@ body.read-mode .calc-card p,body.read-mode .prod p,body.read-mode .act-row p,bod
 
 /* v463: neutral editorial label (no source names) */
 .g5lab{display:inline-block;font-size:12px;font-weight:700;color:#3f554c;background:#eef1ea;border:1px solid #cdd6cd;border-radius:7px;padding:2px 8px;margin:6px 0 0}
+
+/* v467: one small line when no verified products exist */
+.g5miss{font-size:12.5px;font-weight:700;color:#6b5a2a;background:#fdf8e8;border:1px solid #e4d9b4;border-radius:8px;padding:4px 10px;margin:8px 0 0;display:inline-block}
