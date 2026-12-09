@@ -1361,3 +1361,11 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);text-shadow:0 1px 6px rgba(0,0,0,.5)
 }
 .page-hero a:not(.btn-gold):hover,.pC-hero a:not(.btn-gold):hover,.pB-hero a:not(.btn-gold):hover{background:rgba(255,255,255,.3) !important}
+/* ===== v493: جريد الرئيسية ٣ أزرار ===== */
+#all-links .ag-allgrid{display:flex;flex-direction:column;gap:10px}
+#all-links .ag-toggle{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:54px;padding:14px 18px;border-radius:14px;border:1px solid rgba(11,46,34,.18);background:#0b2e22;color:#fff;font-family:inherit;font-size:16px;font-weight:900;cursor:pointer}
+#all-links .ag-toggle .ar{transition:transform .18s ease;font-size:13px}
+#all-links .ag-toggle[aria-expanded="true"]{background:#12513a}
+#all-links .ag-toggle[aria-expanded="true"] .ar{transform:rotate(180deg)}
+#all-links .ag-sub{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 6px}
+#all-links .ag-sub a{flex:1 1 calc(50% - 8px);min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#fff;border:1px solid rgba(11,46,34,.16);color:#0b2e22;font-weight:800;font-size:14px;text-decoration:none}
