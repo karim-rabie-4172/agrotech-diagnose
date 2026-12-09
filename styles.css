@@ -1576,3 +1576,12 @@ header .brand-logo{height:54px}
 @media(max-width:430px){header .brand-logo{height:46px}}
 @media(max-width:360px){header .brand-logo{height:40px}}
 .foot-logo{width:34px;height:auto}
+
+/* ===== v538: صف أزرار الهيدر يدخل في الشاشة على 320 من غير قص ===== */
+@media(max-width:400px){
+  header .nav-right{flex-wrap:wrap !important;row-gap:6px !important;column-gap:6px !important;justify-content:center !important;overflow:visible !important}
+  header .nav-right > a{flex:1 1 auto !important;min-width:0 !important;white-space:normal !important;font-size:11.5px !important;line-height:1.15 !important;padding:8px 9px !important;text-align:center !important}
+  header .nav-right > button,header .nav-right > .read-btn{flex:0 0 38px !important;width:38px !important;min-width:38px !important;max-width:38px !important;height:38px !important}
+  header .nav-cam{gap:4px !important}
+  header .nav-cam svg{width:13px !important;height:13px !important}
+}
