@@ -1107,7 +1107,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .acc-hit[aria-expanded="true"] .acc-arrow{transform:rotate(180deg)}
 .acc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
 .acc-panel.open{grid-template-rows:1fr}
-.acc-inner{min-height:0;overflow:hidden}
+.acc-inner{min-height:0;overflow:hidden;overflow:clip}
 .acc-inner>.calc-card{margin-top:14px}
 
 /* collapsible crop product table + CV card */
