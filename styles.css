@@ -1570,3 +1570,9 @@ a.di-name{text-decoration:underline}
 header .brand-logo{display:block;height:46px;width:auto;max-width:100%;object-fit:contain}
 @media(max-width:430px){header .brand-logo{height:40px}}
 @media(max-width:360px){header .brand-logo{height:34px}}
+
+/* ===== v537: اللوجو أوضح شوية في الهيدر ===== */
+header .brand-logo{height:54px}
+@media(max-width:430px){header .brand-logo{height:46px}}
+@media(max-width:360px){header .brand-logo{height:40px}}
+.foot-logo{width:34px;height:auto}
