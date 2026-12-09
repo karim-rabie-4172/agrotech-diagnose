@@ -123,14 +123,14 @@
     margin:26px 0 0;padding:22px 24px;border-radius:16px;background:var(--cream);
     border-inline-start:4px solid var(--gold);font-weight:700;color:var(--green-800);font-size:16px;
   }
-  .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
   .feature{
     background:linear-gradient(160deg,#f3f8f4,#eaf2ec);border:1px solid rgba(21,95,69,.10);
-    border-radius:18px;padding:22px 20px;
+    border-radius:14px;padding:13px 13px;
   }
-  .feature svg{width:30px;height:30px;stroke:var(--green-700);fill:none;stroke-width:1.7;margin-bottom:12px}
-  .feature b{display:block;font-size:15.5px;color:var(--green-900);margin-bottom:4px}
-  .feature span{font-size:13.5px;color:var(--muted);line-height:1.75}
+  .feature svg{width:22px;height:22px;stroke:var(--green-700);fill:none;stroke-width:1.7;margin-bottom:7px}
+  .feature b{display:block;font-size:14px;color:var(--green-900);margin-bottom:3px}
+  .feature span{font-size:12.5px;color:var(--muted);line-height:1.6}
   @media (max-width:860px){ .about-grid{grid-template-columns:1fr;gap:34px} }
 
   /* ---------- services ---------- */
