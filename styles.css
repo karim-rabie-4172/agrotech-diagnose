@@ -1499,3 +1499,10 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   .group-head::after{flex:1 1 10px !important;min-width:10px !important}
 }
 html{scroll-padding-top:calc(var(--hdr-h,200px) + 14px) !important}
+
+/* ===== v525: المكتبة — مجموعات مقفولة + إخفاء عدادات الملفات ===== */
+.group-count{display:none !important}
+.group-head{cursor:pointer;user-select:none}
+.group-head .lib-chev{flex:0 0 auto;font-size:15px;color:#5c6f63;transition:transform .18s;margin-inline-start:6px}
+.group-head.is-open .lib-chev{transform:rotate(180deg)}
+.lib-panel[hidden]{display:none !important}
