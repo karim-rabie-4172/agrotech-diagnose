@@ -1373,3 +1373,13 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 /* ===== v494: القوائم المنسدلة في الرئيسية تقفل صح ===== */
 #all-links .ag-sub[hidden]{display:none !important}
 @media(max-width:620px){#all-links .ag-sub[hidden]{display:none !important}}
+
+/* ===== v495: أزرار الهيرو (التشخيص / المكتبة) شفافة زي الشرائح ===== */
+.hp-hero .hp-b2,.hp-hero .hp-b3{
+  background:rgba(255,255,255,.22) !important;
+  border:1px solid rgba(255,255,255,.55) !important;
+  color:#fff !important;
+  text-shadow:0 1px 6px rgba(0,0,0,.55) !important;
+  -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+}
+.hp-hero .hp-b2:hover,.hp-hero .hp-b3:hover{background:rgba(255,255,255,.3) !important}
