@@ -1223,24 +1223,20 @@ header{background:#f7f4ec !important;-webkit-backdrop-filter:none !important;bac
 header .qd-bar,.qd-bar{background:#f7f4ec !important}
 header .nav,header .wrap.nav{background:transparent !important}
 
-/* ===== v474: الهيرو خلفية صلبة — ممنوع أي نص فوق صورة ===== */
-.page-hero,.hp-hero,.pC-hero,.pB-hero,.lib-hero-bg{background:#0b2e22 !important;background-image:none !important;text-shadow:none !important;color:#fff}
-.page-hero::before,.hp-hero::before,.pC-hero::before,.pB-hero::before,.page-hero.ph-hero::before,.hp-hero.ph-hero::before,.page-hero::after,.lib-hero-bg::before,.lib-hero-bg::after{display:none !important;background-image:none !important}
-.page-hero h1,.page-hero h2,.page-hero h3,.hp-hero h1,.hp-hero h2,.pC-hero h1,.pB-hero h1{color:#fff !important;text-shadow:none !important}
-.page-hero p,.page-hero li,.hp-hero p{color:#eaf3ec !important;text-shadow:none !important}
+/* ===== v478: الهيرو شفاف — الصورة تبان، والتدرّج الغامق يحمي النص ===== */
+.page-hero,.hp-hero,.pC-hero,.pB-hero{text-shadow:0 2px 10px rgba(0,0,0,.62)}
+.page-hero h1,.page-hero h2,.page-hero h3,.hp-hero h1,.hp-hero h2{color:#fff !important;text-shadow:0 2px 12px rgba(0,0,0,.72)}
+.page-hero p,.page-hero li,.hp-hero p{color:#eef6f0 !important;text-shadow:0 1px 8px rgba(0,0,0,.8)}
 .page-hero .kicker{color:#e6cd8d !important}
-.page-hero [style*="color:#4a6156"],.page-hero [style*="color:#5b6b62"],.page-hero [style*="color:#0f5132"],.page-hero [style*="color:#0b2e22"]{color:#d7e3d9 !important}
+.page-hero [style*="color:#4a6156"],.page-hero [style*="color:#5b6b62"],.page-hero [style*="color:#0f5132"],.page-hero [style*="color:#0b2e22"]{color:#e8f0ea !important}
+.page-hero.ph-hero::before,.hp-hero.ph-hero::before{opacity:.55 !important}
 /* ===== v474: كل زرار ونص واضح — مفيش opacity أقل من ١ على نص أو زرار ===== */
 .btn,.btn-gold,.btn-ghost,a.btn,button.btn{opacity:1 !important;filter:none !important;font-weight:700 !important}
 .btn-gold{color:#1c1503 !important;background:linear-gradient(135deg,#e2c273,#c79c42) !important}
 .btn-ghost{color:#fff !important;border-color:rgba(255,255,255,.55) !important}
 .g5trh{opacity:1 !important;color:#3c4a42 !important}
 .group-head h3 .group-ar,.prod-head span{opacity:1 !important;color:#4a6156 !important}
-
 /* ===== v474b: هيرو الرئيسية والمكتبة — خلفية صلبة، مفيش صورة ورا النص ===== */
-.hp-hero>img{display:none !important}
-.hp-hero .scrim{display:none !important}
-.hp-hero{background:#0b2e22 !important}
 .hp-hero h1,.hp-hero h1 span,.hp-hero .hp-sub{text-shadow:none !important}
 .hp-btns .hp-b1{background:#e2c273 !important;color:#1b1405 !important;font-weight:800 !important;opacity:1 !important}
 .hp-btns .hp-b2,.hp-btns .hp-b3{background:#f7f4ec !important;color:#0b2e22 !important;border:1.5px solid #0b2e22 !important;font-weight:800 !important;opacity:1 !important}
@@ -1250,3 +1246,16 @@ header .nav,header .wrap.nav{background:transparent !important}
 /* هيرو الصفحات: مفيش فراغ كبير جوه الهيرو */
 .page-hero>section,.page-hero section{padding:0 !important;margin:0 !important}
 @media(max-width:620px){.page-hero{padding:34px 0 30px}}
+
+/* ===== v478: بلوك «أجرو تيك للتنمية الزراعية» جوه الهيرو الشفاف ===== */
+#hp-about{padding:18px 0 6px;background:transparent !important}
+#hp-about .hp-h2,#hp-about h2{color:#fff !important;text-shadow:0 2px 10px rgba(0,0,0,.8);font-size:17px;margin:0 0 8px}
+#hp-about p{color:#f0f6f2 !important;text-shadow:0 1px 8px rgba(0,0,0,.85);font-size:14px;line-height:1.95;margin:0 0 10px}
+#hp-about .quote{background:transparent !important;border:0 !important;padding:0 !important;box-shadow:none !important;color:#f0d79a !important;text-shadow:0 1px 8px rgba(0,0,0,.9);font-weight:900;font-size:16px;margin:12px 0 6px}
+#hp-about .btn-ghost{color:#fff !important;border-color:rgba(255,255,255,.6) !important;background:rgba(255,255,255,.10) !important}
+#hp-about .about-grid{display:block}
+
+/* ===== v478: سكريم غامق فوق صورة الهيرو عشان النص يبان ===== */
+.page-hero.ph-hero::before,.hp-hero.ph-hero::before{opacity:.90 !important}
+.page-hero.ph-hero::after{content:"" !important;position:absolute !important;inset:0 !important;background:linear-gradient(180deg,rgba(6,26,19,.82) 0%,rgba(6,26,19,.62) 50%,rgba(6,26,19,.72) 100%) !important;pointer-events:none;z-index:0}
+.page-hero.ph-hero>*{position:relative;z-index:1}
