@@ -1468,3 +1468,9 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   .qd-bar{justify-content:space-between !important;gap:6px !important}
   .qd-bar .qd-btn{flex:1 1 0 !important;min-width:0 !important;justify-content:center !important}
 }
+
+/* ===== v508: شريط الشرايط من غير سكرول ===== */
+@media(max-width:620px){
+  .qd-bar{overflow:hidden !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important;padding-inline:11px !important;flex-wrap:nowrap !important;justify-content:space-between !important;gap:6px !important}
+  .qd-bar .qd-btn{flex:1 1 0 !important;min-width:0 !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;justify-content:center !important}
+}
