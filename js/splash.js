@@ -20,7 +20,12 @@
   }
   function mount(){
     document.body.appendChild(el);
-    document.getElementById('ag-splash-enter').addEventListener('click',hide);
+    var btn=document.getElementById('ag-splash-enter');
+    if(btn) btn.addEventListener('click',hide);
+    setTimeout(hide,1200);
+    ['scroll','touchstart','wheel','keydown','pointerdown'].forEach(function(ev){
+      window.addEventListener(ev,hide,{once:true,passive:true});
+    });
   }
   if(document.body) mount(); else document.addEventListener('DOMContentLoaded',mount);
 })();
