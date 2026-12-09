@@ -5,14 +5,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>برنامج الرش الموسمي لكل محصول | أجروتك</title>
-<meta name="description" content="أجروتك — برنامج رش موسمي لـ12 محصول: توقيت المكافحة لكل آفة والمستحضرات والمعدلات وفترات الأمان من توصيات لجنة المبيدات 2025 — م. كريم ربيع، مكافحة آفات.">
+<meta name="description" content="أجروتك — برنامج رش موسمي لـ12 محصول: توقيت المكافحة لكل آفة والمستحضرات والمعدلات وفترات الأمان من توصيات بيانات الموقع 2025 — م. كريم ربيع، مكافحة آفات.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/program.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="أجروتك">>
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="برنامج الرش الموسمي لكل محصول | أجروتك">
-<meta property="og:description" content="برنامج رش موسمي لـ12 محصول: توقيت المكافحة لكل آفة والمستحضرات والمعدلات وفترات الأمان من توصيات لجنة المبيدات 2025.">
+<meta property="og:description" content="برنامج رش موسمي لـ12 محصول: توقيت المكافحة لكل آفة والمستحضرات والمعدلات وفترات الأمان من توصيات بيانات الموقع 2025.">
 <meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/program.html">
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -108,7 +108,7 @@
   </p>
   <div id="res-warn"></div>
   <div id="plan-out"></div>
-    <p class="calc-disclaimer">التوقيتات والمعدلات وفترات الأمان منقولة من «التوصيات المعتمدة لمكافحة الآفات الزراعية — لجنة المبيدات 2025». راجع ملصق العبوة قبل الاستخدام.</p>
+    <p class="calc-disclaimer">التوقيتات والمعدلات وفترات الأمان منقولة من «التوصيات المعتمدة لمكافحة الآفات الزراعية — بيانات الموقع 2025». راجع ملصق العبوة قبل الاستخدام.</p>
   </div>
 </section>
 <footer>
@@ -353,7 +353,7 @@
         +'<span class="act-meta">'+esc(p.active_ingredient||'')+(p.concentration_formulation?' · '+esc(p.concentration_formulation):'')+(p.rate?' · '+esc(p.rate):'')+'</span></div>'
         +'<div class="act-nums"><span>أمان '+(p.phi_days?p.phi_days+' يوم':'—')+'</span><span class="grp-chip">'+g+'</span>'
         +'<a class="wa-mini" href="'+waLink(txt)+'" target="_blank" rel="noopener" title="ابعت التوصية واتساب">واتساب</a></div>'
-        +'<div style="flex-basis:100%;font-size:11.5px;color:#5d7a5d">توصيات لجنة المبيدات 2025 — ص '+esc(p.page)+'</div></div>';
+        +'<div style="flex-basis:100%;font-size:11.5px;color:#5d7a5d">توصيات بيانات الموقع 2025 — ص '+esc(p.page)+'</div></div>';
     }
 
     function stepsOf(c){
@@ -509,7 +509,7 @@
       return '<div class="act-row"><div class="act-main"><b>'+esc(p.trade_name)+'</b>'
         +'<span class="act-meta">'+esc(p.active_ingredient||'')+(p.concentration_formulation?' · '+esc(p.concentration_formulation):'')+(p.rate?' · '+esc(p.rate):'')+'</span></div>'
         +'<div class="act-nums"><span>أمان '+(p.phi_days?p.phi_days+' يوم':'—')+'</span></div>'
-        +'<div style="flex-basis:100%;font-size:11.5px;color:#5d7a5d">توصيات لجنة المبيدات 2025 — ص '+esc(p.page)+'</div></div>';
+        +'<div style="flex-basis:100%;font-size:11.5px;color:#5d7a5d">توصيات بيانات الموقع 2025 — ص '+esc(p.page)+'</div></div>';
     }
     function render(){
       var c=crops[+sel.value||0]; if(!c) return;

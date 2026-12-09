@@ -121,7 +121,7 @@
     var w=WEEDS[c.key];
     var head='<div class="group-head" id="weeds"><h3>الحشائش</h3><span class="group-count">'+(w?'من جداول الكتاب':'')+'</span></div>';
     if(!w){
-      return head+'<div class="calc-card"><p style="margin:0 0 8px">مفيش حشائش مسجلة للمحصول ده في الكتاب — المحصول مش موجود في جداول الحشائش بكتاب لجنة المبيدات، ومش بنكتب حاجة من عندنا.</p>'
+      return head+'<div class="calc-card"><p style="margin:0 0 8px">مفيش حشائش مسجلة للمحصول ده في الكتاب — المحصول مش موجود في جداول الحشائش ببيانات الموقع، ومش بنكتب حاجة من عندنا.</p>'
         +'<div class="card-actions"><a class="view" href="weeds.html"><span>باقي الحشائش في الكتاب</span></a></div></div>';
     }
     var ncat=0; w.groups.forEach(function(g){ncat+=g.cats.length});
@@ -172,7 +172,7 @@
         +'<audio controls preload="none" src="assets/audio/'+au.f+'"></audio>'
         +'<p class="audio-link"><a href="audio.html?v=394">كل الشرح الصوتي</a></p></div>';
     }
-    html+=group('جدول المبيدات المعتمدة',pest,'من توصيات لجنة المبيدات 2025');
+    html+=group('جدول المبيدات المعتمدة',pest,'من توصيات بيانات الموقع 2025');
     html+=group('ملفات أخرى للمحصول',rest,'');
     if(c.images&&c.images.length){
       html+='<div class="group-head" id="photos"><h3>صور الآفات</h3><span class="group-count">'+c.images.length+' صورة</span></div>'

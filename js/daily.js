@@ -47,7 +47,7 @@
       var body3='<h4 class="daily-name">'+esc(a[1])+'</h4>'+(a[1]===a[0]?'':('<p class="daily-sub daily-en">'+esc(a[0])+'</p>'))+
         row('المجموعة',grp)+row('المعدل',a[5]&&num(a[5]),1)+row('فترة الأمان',a[6]?(a[6]+' يوم'):'')+
         row('محاصيل في الكتاب',a[8])+
-        (a[7]&&a[7].length?'<p class="daily-note">أسماء تجارية من توصيات لجنة المبيدات: '+a[7].map(esc).join(' · ')+'</p>':'');
+        (a[7]&&a[7].length?'<p class="daily-note">أسماء تجارية من توصيات بيانات الموقع: '+a[7].map(esc).join(' · ')+'</p>':'');
       out+=card('active','مادة فعالة النهاردة',body3,'actives.html?v=388&a='+encodeURIComponent(a[0]),'دليل المادة الفعالة');
     }
     var pr=pick(P.products,i);

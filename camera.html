@@ -131,7 +131,7 @@
       <div class="pest-block" id="pests"></div>
       <div class="warn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.8 20h18.4z"/><path d="M12 10v4"/><path d="M12 17.2v.1"/></svg>
-        <span><b>راجع مهندس قبل الرش.</b> التشخيص من صورة استرشادي، والجرعة بتتحدد من ملصق المنتج وتوصية لجنة المبيدات.</span>
+        <span><b>راجع مهندس قبل الرش.</b> التشخيص من صورة استرشادي، والجرعة بتتحدد من ملصق المنتج وتوصية بيانات الموقع.</span>
       </div>
       <p class="diag-notes" id="resNotes"></p>
     </div>
@@ -307,7 +307,7 @@
         const grp = (m.groups || []).length ? '<p class="pest-groups">مجموعات FRAC/IRAC المذكورة: ' + m.groups.join(' · ') + '</p>' : '';
         box.innerHTML = '<h4>' + c.disease + '</h4>' +
           '<div class="pest-actives">' + act + '</div>' + grp +
-          '<p class="pest-rate">المعدل: من ملصق المنتج وتوصية لجنة المبيدات — مفيش رقم ثابت هنا.</p>' +
+          '<p class="pest-rate">المعدل: من ملصق المنتج وتوصية بيانات الموقع — مفيش رقم ثابت هنا.</p>' +
           '<p class="pest-src">المصدر: <a href="pdf/' + m.file + '#page=' + m.page + '" target="_blank" rel="noopener">' +
           m.file + ' — صفحة ' + m.page + '</a></p>';
       }

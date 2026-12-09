@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>تقويم الرش الشهري — أجروتك</title>
-<meta name="description" content="أجروتك — تقويم الرش الشهري لكل محصول: الشهور اللي بتظهر فيها الإصابة والأخطر فيها، من توصيات لجنة المبيدات المنشورة في المكتبة — م. كريم ربيع، مكافحة آفات.">
+<meta name="description" content="أجروتك — تقويم الرش الشهري لكل محصول: الشهور اللي بتظهر فيها الإصابة والأخطر فيها، من توصيات بيانات الموقع المنشورة في المكتبة — م. كريم ربيع، مكافحة آفات.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/calendar.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
@@ -68,7 +68,7 @@
 <section class="library-page">
   <div class="wrap">
     <p class="cal-note">التقويم مبني على ١٢ محصول بس، لأن دول اللي نص توقيت المكافحة بتاعهم موجود في المكتبة. أي محصول تاني مفيش له توقيت في البيانات، ومفيش شهر بنضيفه من عندنا.</p>
-    <p class="cal-note">الشهور مستخرجة من نص توقيت المكافحة في توصيات لجنة المبيدات زي ما هو منشور في المكتبة — مفيش شهر مضاف من عندنا. الآفة اللي نصها مش بيذكر شهر مكتوبة تحت «طول الموسم / عند ظهور الإصابة».</p>
+    <p class="cal-note">الشهور مستخرجة من نص توقيت المكافحة في توصيات بيانات الموقع زي ما هو منشور في المكتبة — مفيش شهر مضاف من عندنا. الآفة اللي نصها مش بيذكر شهر مكتوبة تحت «طول الموسم / عند ظهور الإصابة».</p>
     <div class="cal-pick" id="cal-pick"></div>
     <div id="cal-body"></div>
   </div>
@@ -108,7 +108,7 @@
       var m=c.months[i];
       if(!m.length){ list.innerHTML='<p class="cal-empty">مفيش توقيت في البيانات للشهر ده — نص التوصية مش بيذكر شهر لإصابة في المحصول ده.</p>'; return; }
       list.innerHTML='<h3>'+MONTHS[i]+'</h3>'+m.map(function(p){
-        return '<div class="cal-item"><b>'+esc(p.pest)+'</b><span class="cal-prod">'+p.products+' مستحضر · المصدر: توصيات لجنة المبيدات، صفحة '+esc(p.timing_page||'—')+'</span>'
+        return '<div class="cal-item"><b>'+esc(p.pest)+'</b><span class="cal-prod">'+p.products+' مستحضر · المصدر: توصيات بيانات الموقع، صفحة '+esc(p.timing_page||'—')+'</span>'
           +'<p>'+esc(p.timing)+'</p><a href="diseases.html?q='+encodeURIComponent(p.pest)+'">افتح صفحة الآفة ←</a></div>';
       }).join('');
     }

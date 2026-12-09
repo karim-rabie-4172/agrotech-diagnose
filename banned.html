@@ -5,14 +5,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المبيدات الممنوعة والمقيّدة في مصر | أجروتك</title>
-<meta name="description" content="أجروتك — قرارات لجنة المبيدات المنشورة: مواد محظورة ومواد مقيّدة الاستخدام، بقرارها وتاريخها ومصدرها الرسمي — م. كريم ربيع، مكافحة آفات.">
+<meta name="description" content="أجروتك — قرارات بيانات الموقع المنشورة: مواد محظورة ومواد مقيّدة الاستخدام، بقرارها وتاريخها ومصدرها الرسمي — م. كريم ربيع، مكافحة آفات.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/banned.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="أجروتك">>
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="المبيدات الممنوعة والمقيّدة في مصر | أجروتك">
-<meta property="og:description" content="قرارات لجنة المبيدات المنشورة: مواد محظورة ومواد مقيّدة الاستخدام، بقرارها وتاريخها ومصدرها الرسمي.">
+<meta property="og:description" content="قرارات بيانات الموقع المنشورة: مواد محظورة ومواد مقيّدة الاستخدام، بقرارها وتاريخها ومصدرها الرسمي.">
 <meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/banned.html">
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -56,7 +56,7 @@
   <div class="wrap">
     <p class="kicker">أدوات ومراجع</p>
     <h1>المبيدات الممنوعة والمقيّدة</h1>
-    <p>قرارات لجنة المبيدات المنشورة: مواد اتلغى تسجيلها أو اتحظر تداولها، ومواد مقيّدة الاستخدام — كل قسم بقراره وتاريخه ومصدره الرسمي.</p>
+    <p>قرارات بيانات الموقع المنشورة: مواد اتلغى تسجيلها أو اتحظر تداولها، ومواد مقيّدة الاستخدام — كل قسم بقراره وتاريخه ومصدره الرسمي.</p>
     <div class="crop-index">
       <a href="program.html?v=394">برنامج الرش</a>
       <a href="fert.html?v=394">التسميد</a>
@@ -310,7 +310,7 @@
   }
   fetch('data/banned-pesticides.json?v=394').then(function(r){return r.json()}).then(function(d){
     var meta=d.meta||{}, groups=d.groups||[];
-    document.getElementById('b-meta').innerHTML='الجهة: '+esc(meta.official_body||'')+' · تجميع بتاريخ '+esc(meta.compiled_at||'')+' · '+(meta.official_site?link(meta.official_site,'موقع لجنة المبيدات'):'');
+    document.getElementById('b-meta').innerHTML='الجهة: '+esc(meta.official_body||'')+' · تجميع بتاريخ '+esc(meta.compiled_at||'')+' · '+(meta.official_site?link(meta.official_site,'موقع بيانات الموقع'):'');
     var restricted=groups.filter(function(g){return g.status==='restricted'});
     var banned=groups.filter(function(g){return g.status!=='restricted'});
     var ordered=restricted.concat(banned);

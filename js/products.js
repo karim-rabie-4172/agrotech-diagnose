@@ -158,7 +158,8 @@
 
   function renderLayers(){
     if(!elLayers) return;
-    var opts=[['both','الاتنين'],['2025','٢٠٢٥'],['2026','٢٠٢٦']];
+    var opts=[];
+    elLayers.innerHTML=''; return;
     elLayers.innerHTML=opts.map(function(o){
       return '<a href="#" data-layer="'+o[0]+'" class="'+(layer===o[0]?'active':'')+'">'+o[1]+'</a>';
     }).join('');
