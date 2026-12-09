@@ -1474,3 +1474,11 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   .qd-bar{overflow:hidden !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important;padding-inline:11px !important;flex-wrap:nowrap !important;justify-content:space-between !important;gap:6px !important}
   .qd-bar .qd-btn{flex:1 1 0 !important;min-width:0 !important;white-space:nowrap !important;overflow:hidden !important;text-overflow:ellipsis !important;justify-content:center !important}
 }
+
+/* ===== v509: صف أزرار الهيدر — مفيش بيضة فاضية: زرار الشمس دايرة صغيرة والباقي ياخد العرض ===== */
+@media(max-width:620px){
+  header .nav-right{align-items:center !important;justify-content:space-between !important;gap:8px !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important;flex-wrap:nowrap !important}
+  header .nav-right > a{flex:1 1 auto !important;min-width:0 !important;justify-content:center !important;text-align:center !important;white-space:nowrap !important}
+  header .nav-right > button,header .nav-right > .read-btn{flex:0 0 42px !important;width:42px !important;min-width:42px !important;max-width:42px !important;height:42px !important;padding:0 !important;margin:0 !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;border-radius:999px !important;box-sizing:border-box !important}
+  header .nav-right > .read-btn svg{width:19px !important;height:19px !important;flex:0 0 auto !important}
+}
