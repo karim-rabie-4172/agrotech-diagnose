@@ -1614,3 +1614,6 @@ header .wx-btn b{font-size:14px;font-weight:900;color:#155f45}
   header .wx-btn{padding:6px 8px !important;font-size:11px !important;gap:4px !important}
   header .wx-btn b{font-size:13px !important}
 }
+
+/* ===== v543: أيقونات الشرايط التلاتة بتتشال — كانت بتتقري كعدّاد «(٠)» على الخط الصغير ===== */
+.qd-bar .qd-btn svg{display:none !important}
