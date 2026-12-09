@@ -1656,3 +1656,6 @@ footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !impor
   .who-card{flex-direction:column}
   .who-photo{align-self:center;width:104px;height:104px;margin-bottom:2px}
 }
+
+/* v560: CV avatar uses the wider portrait (head, shoulders, chest) */
+.who-photo img{object-position:50% 42% !important}
