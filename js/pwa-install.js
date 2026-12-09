@@ -74,7 +74,7 @@
     card=document.createElement('div');
     card.id='pwa-card'; card.setAttribute('role','dialog'); card.setAttribute('dir','rtl');
     var h=document.createElement('div'); h.className='pwa-h';
-    var img=document.createElement('img'); img.src='icons/brand/logo-emblem-sm.png'; img.alt='';
+    var img=document.createElement('img'); img.src='images/brand/logo-2026.jpg'; img.alt='';
     var b=document.createElement('b'); b.textContent='ثبّت التطبيق';
     h.appendChild(img); h.appendChild(b);
     var p=document.createElement('p'); p.innerHTML=bodyFor(mode); if(mode==='ios') p.className='pwa-ios';
@@ -113,7 +113,7 @@
     var wrap=document.createElement('section');
     wrap.id='inst-block'; wrap.setAttribute('dir','rtl');
     var box=document.createElement('div'); box.className='inst-in';
-    var img=document.createElement('img'); img.src='icons/brand/logo-emblem-sm.png'; img.alt='';
+    var img=document.createElement('img'); img.src='images/brand/logo-2026.jpg'; img.alt='';
     var tx=document.createElement('div'); tx.className='inst-t';
     var bb=document.createElement('b'); bb.textContent='ثبّت التطبيق';
     var sp=document.createElement('span');

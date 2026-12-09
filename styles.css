@@ -1620,3 +1620,8 @@ header .wx-btn b{font-size:14px;font-weight:900;color:#155f45}
 
 /* ===== v544: كلمة الهيدر بالعربي «أجروتك» — بدون تقارب حروف ===== */
 .brand-name{letter-spacing:0 !important}
+
+/* ===== v546: اللوجو الجديد زي ما هو — خلفية بيضا مدوّرة حواليه، وكلمة «أجروتك» بالعربي ===== */
+.brand-logo{border-radius:9px !important;background:#fff !important}
+.foot-logo{border-radius:6px !important;background:#fff !important}
+.brand-name{letter-spacing:0 !important}
