@@ -37,7 +37,14 @@
     +'#pwa-card .pwa-t{font-size:11.5px;line-height:1.6;color:#f2ecdc;font-weight:700}'
     +'#pwa-card .pwa-t em{font-style:normal;font-weight:600;color:#b9cbbf;font-size:10.5px}'
     +'#pwa-card .pwa-arrow{color:#e6cd8d;font-size:15px;align-self:center;flex:0 0 auto}'
-    +'.foot-install{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:rgba(230,205,141,.14);border:1px solid rgba(230,205,141,.38);color:#f2ecdc !important;font-weight:800;font-size:13px;text-decoration:none}'
+    +'.inst-block{max-width:760px;margin:26px auto 10px;padding:0 16px}'
++'#inst-block .inst-in{display:flex;align-items:center;gap:12px;background:linear-gradient(150deg,#0b2e22,#123f2f);color:#f2ecdc;border:1px solid rgba(230,205,141,.4);border-radius:18px;padding:14px 16px;box-shadow:0 12px 28px -22px rgba(11,46,34,.9)}'
++'#inst-block .inst-in img{width:40px;height:40px;border-radius:10px;flex:0 0 auto}'
++'#inst-block .inst-t{flex:1;min-width:0}'
++'#inst-block .inst-t b{display:block;font-size:15.5px;font-weight:900;color:#e6cd8d;margin-bottom:3px}'
++'#inst-block .inst-t span{display:block;font-size:12.5px;line-height:1.7;color:#dfe8e1}'
++'#inst-block button{font-family:inherit;font-weight:900;font-size:13.5px;border-radius:999px;padding:10px 18px;border:0;background:#e6cd8d;color:#0b2e22;cursor:pointer;flex:0 0 auto}'
++'.foot-install{display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;background:rgba(230,205,141,.14);border:1px solid rgba(230,205,141,.38);color:#f2ecdc !important;font-weight:800;font-size:13px;text-decoration:none}'
     +'.foot-install:hover{background:rgba(230,205,141,.26)}';
     document.head.appendChild(st);
   }
@@ -98,6 +105,26 @@
     if(ios()) return show('ios');
     return show('generic');
   }
+  function installBlock(){
+    if(document.getElementById('inst-block')) return;
+    var foot=document.querySelector('footer');
+    if(!foot) return;
+    css();
+    var wrap=document.createElement('section');
+    wrap.id='inst-block'; wrap.setAttribute('dir','rtl');
+    var box=document.createElement('div'); box.className='inst-in';
+    var img=document.createElement('img'); img.src='icons/brand/logo-emblem-sm.png'; img.alt='';
+    var tx=document.createElement('div'); tx.className='inst-t';
+    var bb=document.createElement('b'); bb.textContent='ثبّت التطبيق';
+    var sp=document.createElement('span');
+    sp.textContent=(ios()?'على الآيفون: من سفاري، خطوتين وتلاقي أجرو تيك على الشاشة الرئيسية.':'خلي أجرو تيك على شاشة تليفونك — بيفتح أسرع، وبيشتغل من غير نت.');
+    tx.appendChild(bb); tx.appendChild(sp);
+    var bt=document.createElement('button'); bt.type='button'; bt.textContent=(deferred?'ثبّت':'إزاي أثبّت؟');
+    bt.addEventListener('click',function(){ openFromMenu(); });
+    box.appendChild(img); box.appendChild(tx); box.appendChild(bt);
+    wrap.appendChild(box);
+    foot.parentNode.insertBefore(wrap, foot);
+  }
   function footLink(){
     var foot=document.querySelector('footer .foot')||document.querySelector('footer');
     if(!foot||document.getElementById('pwa-foot')) return;
@@ -107,11 +134,12 @@
     a.addEventListener('click',function(e){ e.preventDefault(); openFromMenu(); });
     foot.appendChild(a);
   }
-  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e; if(ios()||inapp()) return; if(!dismissed()&&!standalone()) show('android'); });
+  window.addEventListener('beforeinstallprompt',function(e){ e.preventDefault(); deferred=e;
+    var bt=document.querySelector('#inst-block button'); if(bt) bt.textContent='ثبّت'; });
   window.addEventListener('appinstalled',function(){ if(card) card.classList.remove('on'); deferred=null; });
   window.pwaInstallOpen=openFromMenu;
   window.addEventListener('load',function(){
-    footLink();
+    footLink(); installBlock();
     var ob=document.getElementById('pwa-open'); if(ob) ob.addEventListener('click',function(e){ e.preventDefault(); openFromMenu(); });
     if(preview){
       if(qs.indexOf('pwa-preview=ios')>-1) show('ios');
@@ -121,7 +149,6 @@
       return;
     }
     if(standalone()||dismissed()) return;
-    if(inapp()){ setTimeout(function(){ show('inapp'); },3000); return; }
-    if(ios()){ var k='agrotech-install-shown'; var seen=false; try{ seen=sessionStorage.getItem(k)==='1'; }catch(e){} if(!seen){ setTimeout(function(){ try{ sessionStorage.setItem(k,'1'); }catch(e){} show('ios'); },2500); } return; }
+    /* مفيش بوب أب تلقائي: التثبيت بقى بلوك تحت الصفحة قبل الفوتر، وبيفتح بالزرار بس */
   });
 })();
