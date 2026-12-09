@@ -1482,3 +1482,9 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   header .nav-right > button,header .nav-right > .read-btn{flex:0 0 42px !important;width:42px !important;min-width:42px !important;max-width:42px !important;height:42px !important;padding:0 !important;margin:0 !important;display:inline-flex !important;align-items:center !important;justify-content:center !important;border-radius:999px !important;box-sizing:border-box !important}
   header .nav-right > .read-btn svg{width:19px !important;height:19px !important;flex:0 0 auto !important}
 }
+
+/* ===== v510: اللوجو والاسم يمين الهيدر مش في النص ===== */
+@media(max-width:620px){
+  header .brand{flex:1 1 100% !important;justify-content:flex-start !important;align-items:center !important;text-align:right !important;margin:0 !important}
+  header .brand-text{text-align:right !important}
+}
