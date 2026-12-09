@@ -1390,15 +1390,29 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   width:100% !important;height:78px !important;min-height:78px !important;box-sizing:border-box !important;
   display:flex !important;align-items:center !important;justify-content:space-between !important;
   padding:0 22px !important;border-radius:18px !important;
-  background:#f3ecdc !important;color:#0b2e22 !important;
+  background:#efe6d2 !important;color:#0b2e22 !important;
   border:1px solid rgba(11,46,34,.18) !important;
   font-size:20px !important;font-weight:900 !important;letter-spacing:0 !important;
   box-shadow:0 2px 10px rgba(15,81,50,.08)
 }
 #all-links .ag-allgrid .ag-toggle span:first-child{flex:1 1 auto;text-align:right}
-#all-links .ag-allgrid .ag-toggle[aria-expanded="true"]{background:#e9dfc8 !important}
+#all-links .ag-allgrid .ag-toggle[aria-expanded="true"]{background:#e3d7ba !important}
 #all-links .ag-allgrid .ag-toggle .ar{font-size:16px !important;color:#0b2e22 !important;flex:0 0 auto}
 #all-links .ag-allgrid .ag-sub{margin-top:-4px}
 @media(max-width:360px){
   #all-links .ag-allgrid .ag-toggle{height:70px !important;min-height:70px !important;font-size:18px !important;padding:0 18px !important}
+}
+
+/* ===== v497: صندوق البحث في الهيرو شفاف زي الشرائح ===== */
+.hp-hero .hp-search input,.hp-hero .hp-search input[type="search"],.hp-hero input#hp-q{
+  background:rgba(255,255,255,.45) !important;
+  color:#fff !important;
+  border:1px solid rgba(255,255,255,.55) !important;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  text-shadow:0 1px 5px rgba(0,0,0,.45) !important;
+  caret-color:#fff !important;
+}
+.hp-hero .hp-search input::placeholder,.hp-hero input#hp-q::placeholder{
+  color:rgba(255,255,255,.92) !important;opacity:1 !important;
+  text-shadow:0 1px 5px rgba(0,0,0,.5)
 }
