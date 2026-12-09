@@ -1416,3 +1416,19 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   color:rgba(255,255,255,.92) !important;opacity:1 !important;
   text-shadow:0 1px 5px rgba(0,0,0,.5)
 }
+
+/* ===== v498: أزرار الجريد صغيرة وبيج ===== */
+#all-links .ag-allgrid{gap:8px !important}
+#all-links .ag-allgrid .ag-toggle{
+  height:42px !important;min-height:42px !important;
+  padding:0 14px !important;border-radius:12px !important;
+  background:#efe6d2 !important;color:#0b2e22 !important;
+  border:1px solid rgba(11,46,34,.18) !important;
+  font-size:14px !important;font-weight:800 !important;
+  box-shadow:0 1px 4px rgba(15,81,50,.06) !important;
+  justify-content:space-between !important
+}
+#all-links .ag-allgrid .ag-toggle[aria-expanded="true"]{background:#e3d7ba !important}
+#all-links .ag-allgrid .ag-toggle .ar{font-size:11px !important;color:#0b2e22 !important}
+#all-links .ag-allgrid .ag-sub{margin-top:-2px !important;gap:6px !important}
+#all-links .ag-allgrid .ag-sub a{min-height:38px !important;font-size:12.5px !important}
