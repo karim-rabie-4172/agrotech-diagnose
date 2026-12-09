@@ -1,6 +1,7 @@
 /* مقارنة مبيدين جنب بعض — من data/products.json */
 (function(){
   var root=document.getElementById('cmp'); if(!root) return;
+  var st=document.createElement('style'); st.textContent='.cmp-open{display:inline-block;padding:3px 10px;border-radius:999px;background:#12513a;color:#fff;font-weight:800;font-size:12px;text-decoration:none}'; document.head.appendChild(st);
   var ALL=[], picks=[null,null];
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]}) }
   function norm(s){ return String(s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\s+/g,' ').trim() }
@@ -22,8 +23,13 @@
   }
   function rowsOf(p){
     if(!p) return {};
-    var crops=p.crops||[], rates={}, phis=[], pages=[];
-    crops.forEach(function(c){ if(c.rate) rates[c.rate]=1; if(c.phi!=null) phis.push(c.phi); if(c.page) pages.push(c.page) });
+    var crops=p.crops||[], rates={}, phis=[], pages=[], pfile='', ppage='';
+    crops.forEach(function(c){
+      if(c.rate) rates[c.rate]=1;
+      if(c.phi!=null) phis.push(c.phi);
+      if(c.page) pages.push(c.page);
+      if(!pfile && c.file){ pfile=c.file; ppage=c.pdf_page||1; }
+    });
     return {
       trade:p.trade, active:p.active, active_ar:p.active_ar||'غير مسجل', form:p.form||'غير مسجل',
       crops:(p.crop_names||[]).join(' · ')||'غير مسجل',
@@ -31,6 +37,7 @@
       rate:Object.keys(rates).slice(0,3).join(' / ')||'غير مسجل',
       phi:phis.length?(Math.min.apply(null,phis)+'–'+Math.max.apply(null,phis)+' يوم'):'غير مسجل',
       page:pages.length?String(pages[0]):'غير مسجل',
+      pageLink:pfile?('<a class="cmp-open" href="pdf/'+encodeURIComponent(pfile)+'#page='+encodeURIComponent(ppage)+'" target="_blank" rel="noopener">افتح</a>'):'غير مسجل',
       link:'products.html?p='+encodeURIComponent(p.id)
     };
   }
@@ -44,7 +51,9 @@
         var g1=(picks[1]&&window.AgroGroups)?AgroGroups.html(picks[1].active,[]):'—';
         return '<tr><th>'+d[0]+'</th><td>'+g0+'</td><td>'+g1+'</td></tr>';
       }
-      return '<tr><th>'+d[0]+'</th><td>'+(picks[0]?esc(a[d[1]]):'—')+'</td><td>'+(picks[1]?esc(b[d[1]]):'—')+'</td></tr>';
+      var va=picks[0]?(d[1]==='page'?a.pageLink:esc(a[d[1]])):'—';
+      var vb=picks[1]?(d[1]==='page'?b.pageLink:esc(b[d[1]])):'—';
+      return '<tr><th>'+d[0]+'</th><td>'+va+'</td><td>'+vb+'</td></tr>';
     }).join('');
     root.innerHTML='<div class="cmp-heads">'+panel(0)+panel(1)+'</div>'
       +'<table class="cmp-table"><thead><tr><th>البند</th><th>'+(picks[0]?esc(picks[0].trade):'—')+'</th><th>'+(picks[1]?esc(picks[1].trade):'—')+'</th></tr></thead><tbody>'+body+'</tbody></table>'
