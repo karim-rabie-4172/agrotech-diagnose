@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<script src="js/pageface.js?v=383"></script>
+<script src="js/pageface.js?v=384"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>نقص العناصر الغذائية في النبات — الأعراض والعلاج | أجروتك</title>
@@ -31,21 +31,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=383">
+<link rel="stylesheet" href="styles.css?v=384">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",()=>navigator.serviceWorker.register("/agrotech-diagnose/sw.js").catch(()=>{}));}</script>
+<style>
+.nut-head{cursor:pointer;justify-content:space-between;padding:2px 0}
+.nut-head .nut-arrow{font-size:14px;color:#2f6b3a;transition:transform .25s;margin-inline-start:auto}
+.nut-card:not(.collapsed) .nut-head .nut-arrow{transform:rotate(180deg)}
+.nut-card.collapsed .nut-body{display:none}
+.nut-more-wrap{text-align:center;margin:2px 0 22px}
+.nut-more{background:#0b2e22;color:#fff;border:0;border-radius:999px;padding:13px 28px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 10px 24px -18px rgba(11,46,34,.9)}
+.nut-more:active{transform:translateY(1px)}
+</style>
 </head>
 <body>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="index.html?v=383">
+    <a class="brand" href="index.html?v=384">
       <span class="brand-mark"><img src="icons/brand/logo-emblem-sm.png" alt="" width="44" height="43" decoding="async"></span>
       <span class="brand-text">أجرو تيك<span>للتنمية الزراعية</span></span>
     </a>
     <div class="nav-right">
-      <a class="nav-cam" href="camera.html?v=383"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
-      <a class="nav-cta" href="gallery.html?v=383">المعرض</a>
-      <a class="nav-cta" href="index.html?v=383#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="enemies.html?v=383">الأعداء الطبيعية</a><a href="quiz.html?v=383">امتحن نفسك</a><a href="today.html?v=383">النهاردة</a><a href="rotation.html?v=383">الدورة الزراعية</a><a href="reports.html?v=383">البلاغات</a><a href="myfarm.html?v=383">مزرعتي</a><a href="weeds.html?v=383">الحشائش</a><a href="about.html?v=383">CV</a><a href="banned.html?v=383">الممنوعات</a><a href="audio.html?v=383">الصوتيات</a><a href="videos.html?v=383">الفيديوهات</a><a href="sources.html?v=383">المصادر</a></span>
+      <a class="nav-cam" href="camera.html?v=384"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=384">المعرض</a>
+      <a class="nav-cta" href="index.html?v=384#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="enemies.html?v=384">الأعداء الطبيعية</a><a href="quiz.html?v=384">امتحن نفسك</a><a href="today.html?v=384">النهاردة</a><a href="rotation.html?v=384">الدورة الزراعية</a><a href="reports.html?v=384">البلاغات</a><a href="myfarm.html?v=384">مزرعتي</a><a href="weeds.html?v=384">الحشائش</a><a href="about.html?v=384">CV</a><a href="banned.html?v=384">الممنوعات</a><a href="audio.html?v=384">الصوتيات</a><a href="videos.html?v=384">الفيديوهات</a><a href="sources.html?v=384">المصادر</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
     </div>
   </div>
@@ -73,14 +82,14 @@
     <img class="foot-logo" src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك للتنمية الزراعية" width="34" height="33" loading="lazy" decoding="async">
     <span><b>أجرو تيك للتنمية الزراعية</b> — معًا نحو زراعة أفضل.</span>
     <span>م. كريم ربيع</span>
-    <span><a href="crops.html?v=383">فهرس المحاصيل</a> · <a href="diseases-index.html?v=383">فهرس الأمراض</a></span>
+    <span><a href="crops.html?v=384">فهرس المحاصيل</a> · <a href="diseases-index.html?v=384">فهرس الأمراض</a></span>
   </div>
   <span class="site-ver" id="site-ver">v=136</span>
 </footer>
 <script>
 (function(){
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  fetch('data/nutrients.json?v=383').then(function(r){return r.json()}).then(function(list){
+  fetch('data/nutrients.json?v=384').then(function(r){return r.json()}).then(function(list){
     list.sort(function(a,b){return a.order-b.order});
     document.getElementById('nut-index').innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
     document.getElementById('nut-list').innerHTML=list.map(function(n){
@@ -90,31 +99,60 @@
       }).join('');
       if(!imgs && n.image_pending) imgs='<p class="nut-pending">'+esc(n.image_pending)+'</p>';
       return '<div class="nut-card" id="n-'+n.key+'">'
-        +'<div class="nut-head"><span class="nut-sym">'+esc(n.symbol)+'</span><h2>'+esc(n.name)+'</h2></div>'
+        +'<div class="nut-head" role="button" tabindex="0" aria-label="فتح تفاصيل '+esc(n.name)+'"><span class="nut-sym">'+esc(n.symbol)+'</span><h2>'+esc(n.name)+'</h2><span class="nut-arrow" aria-hidden="true">▾</span></div><div class="nut-body">'
         +(imgs?'<div class="nut-figs">'+imgs+'</div>':'')
         +'<h3>الأعراض</h3><ul>'+n.symptoms.map(function(s){return '<li>'+esc(s)+'</li>'}).join('')+'</ul>'
         +'<h3>المحاصيل اللي بتظهر فيها أكتر</h3><p>'+n.crops.map(esc).join(' · ')+'</p>'
         +'<h3>العلاج</h3><ul>'+n.treatment.map(function(s){return '<li>'+esc(s)+'</li>'}).join('')+'</ul>'
         +'<p class="nut-source">المصدر: '+esc(n.source.name)+' — <a href="'+esc(n.source.url)+'" target="_blank" rel="noopener">الرابط</a>'
         +(n.source2?'<br>'+esc(n.source2.name)+' — <a href="'+esc(n.source2.url)+'" target="_blank" rel="noopener">الرابط</a>':'')+'</p>'
-        +'</div>';
+        +'</div></div>';
     }).join('');
+    var cards=[].slice.call(document.querySelectorAll('#nut-list .nut-card'));
+    cards.forEach(function(c,i){ if(i>0){ c.classList.add('collapsed'); c.style.display='none'; } });
+    if(cards.length>1){
+      var wrap=document.createElement('div'); wrap.className='nut-more-wrap';
+      wrap.innerHTML='<button class="nut-more" type="button">عرض المزيد ('+(cards.length-1)+' عنصر)</button>';
+      document.getElementById('nut-list').appendChild(wrap);
+      wrap.querySelector('button').addEventListener('click',function(){
+        cards.forEach(function(c,i){ if(i>0) c.style.display=''; });
+        wrap.style.display='none';
+      });
+    }
+    document.getElementById('nut-list').addEventListener('click',function(e){
+      var h=e.target.closest?e.target.closest('.nut-head'):null; if(!h) return;
+      h.parentElement.classList.toggle('collapsed');
+    });
+    document.getElementById('nut-list').addEventListener('keydown',function(e){
+      if(e.key!=='Enter'&&e.key!==' ') return;
+      var h=e.target.closest?e.target.closest('.nut-head'):null; if(!h) return;
+      e.preventDefault(); h.parentElement.classList.toggle('collapsed');
+    });
+    var idx=document.getElementById('nut-index');
+    if(idx) idx.addEventListener('click',function(e){
+      var a=e.target.closest?e.target.closest('a'):null; if(!a) return;
+      var id=(a.getAttribute('href')||'').replace('#',''); var card=document.getElementById(id);
+      if(!card) return;
+      cards.forEach(function(c){ if(c.style.display==='none') c.style.display=''; });
+      var w=document.querySelector('.nut-more-wrap'); if(w) w.style.display='none';
+      card.classList.remove('collapsed');
+    });
   }).catch(function(){
     document.getElementById('nut-list').innerHTML='<p class="lib-search-status">مش قادر أحمّل بيانات العناصر. جرّب تحديث الصفحة.</p>';
   });
 })();
 </script>
 <script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
-<script src="js/defs.js?v=383"></script>
-<script src="js/site-widgets.js?v=383" defer></script>
-<script src="js/pwa-install.js?v=383" defer></script>
-<script src="js/agro-chat.js?v=383" defer></script>
-<script src="js/crop-tiles.js?v=383" defer></script>
-<script src="js/share.js?v=383" defer></script>
-<script src="js/splash.js?v=383" defer></script>
-<script src="js/visits.js?v=383" defer></script>
-<script src="js/quickdrawer.js?v=383" defer></script>
-<script src="js/bidi.js?v=383" defer></script>
-<script src="js/actives-ar.js?v=383" defer></script>
+<script src="js/defs.js?v=384"></script>
+<script src="js/site-widgets.js?v=384" defer></script>
+<script src="js/pwa-install.js?v=384" defer></script>
+<script src="js/agro-chat.js?v=384" defer></script>
+<script src="js/crop-tiles.js?v=384" defer></script>
+<script src="js/share.js?v=384" defer></script>
+<script src="js/splash.js?v=384" defer></script>
+<script src="js/visits.js?v=384" defer></script>
+<script src="js/quickdrawer.js?v=384" defer></script>
+<script src="js/bidi.js?v=384" defer></script>
+<script src="js/actives-ar.js?v=384" defer></script>
 </body>
 </html>
