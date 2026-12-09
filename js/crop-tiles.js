@@ -31,9 +31,11 @@
    +'.ct-img{width:46px;height:46px;border-radius:12px;object-fit:cover;display:block;margin-bottom:5px;background:#eef4ef}';
   var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
 
+  function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
+  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,700)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})});}
   Promise.all([
-    fetch('data/crops.json').then(function(r){return r.json()}).catch(function(){return []}),
-    fetch('data/crop-counts.json').then(function(r){return r.json()}).catch(function(){return {}})
+    jget2('data/crops.json?v=514').catch(function(){return []}),
+    jget2('data/crop-counts.json?v=514').catch(function(){return {}})
   ]).then(function(res){
     var crops=res[0]||[], counts=res[1]||{};
     if(!crops.length) return;

@@ -192,7 +192,9 @@
     body.innerHTML=html+tools;
   }
   var WEEDS={};
-  Promise.all([fetch('data/crops.json?v=514').then(function(r){return r.json()}),fetch('data/crop-weeds.json?v=514').then(function(r){return r.json()}).catch(function(){return {}})]).then(function(res){
+  function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
+  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,700)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})});}
+  Promise.all([jget2('data/crops.json?v=514'),jget2('data/crop-weeds.json?v=514').catch(function(){return {}})]).then(function(res){
     var crops=res[0]; WEEDS=res[1]||{};
     var key=new URLSearchParams(location.search).get('c');
     if(!key){ renderList(crops); return; }
