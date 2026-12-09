@@ -7,7 +7,7 @@
     +'<img src="icons/brand/logo-emblem-sm.png" alt="أجرو تيك" width="96" height="94" style="width:96px;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.35));margin-top:6px">'
     +'<div style="color:#fff;font-family:inherit;font-weight:900;font-size:26px">أجرو تيك</div>'
     +'<div style="color:#cfe0d4;font-family:inherit;font-size:13.5px;margin-top:-6px">للتنمية الزراعية</div>'
-    +'<img src="images/brand/kareem-avatar.png" alt="م. كريم ربيع" width="116" height="116" style="width:116px;height:116px;border-radius:50%;object-fit:cover;border:2px solid rgba(201,162,39,.7);margin-top:12px;box-shadow:0 8px 24px rgba(0,0,0,.4)">'
+    +'<img src="images/brand/kareem-avatar.webp" alt="م. كريم ربيع" width="116" height="116" style="width:116px;height:116px;border-radius:50%;object-fit:cover;border:2px solid rgba(201,162,39,.7);margin-top:12px;box-shadow:0 8px 24px rgba(0,0,0,.4)">'
     +'<div style="color:#fff;font-family:inherit;font-weight:800;font-size:15px;margin-top:0">م. كريم ربيع</div>'
     +'<div style="color:#cfe0d4;font-family:inherit;font-size:12.5px;margin-top:-6px">مهندس مكافحة آفات</div>'
     +'<a href="tel:+201101871185" style="color:#e8d9a8;font-family:inherit;font-weight:800;font-size:14px;margin-top:-2px;text-decoration:none;letter-spacing:.6px;direction:ltr">٠١١٠١٨٧١١٨٥</a>'
