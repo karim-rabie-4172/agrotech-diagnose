@@ -1,6 +1,6 @@
 /* اجرو تيك جروب — service worker
    النسخة مرتبطة برقم الموقع (v). لما الرقم يتغير، الكاش القديم بيتمسح بالكامل. */
-const VER = '562';
+const VER = '563';
 const STATIC_CACHE = 'agro-static-' + VER;
 const HTML_CACHE = 'agro-html-' + VER;
 const KEEP = [STATIC_CACHE, HTML_CACHE];
