@@ -1369,3 +1369,7 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 #all-links .ag-toggle[aria-expanded="true"] .ar{transform:rotate(180deg)}
 #all-links .ag-sub{display:flex;flex-wrap:wrap;gap:8px;padding:2px 0 6px}
 #all-links .ag-sub a{flex:1 1 calc(50% - 8px);min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:12px;background:#fff;border:1px solid rgba(11,46,34,.16);color:#0b2e22;font-weight:800;font-size:14px;text-decoration:none}
+
+/* ===== v494: القوائم المنسدلة في الرئيسية تقفل صح ===== */
+#all-links .ag-sub[hidden]{display:none !important}
+@media(max-width:620px){#all-links .ag-sub[hidden]{display:none !important}}
