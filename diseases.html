@@ -374,7 +374,7 @@
           (byKey[k]=byKey[k]||[]).push(r);
           if(!NAME[k]) NAME[k]=e?e.name:r.pest;
         });
-        /* طبقة بيانات الموقع 2026: نفس فهرس الآفات، عشان كل مرض في البيانات يلاقي سطوره */
+        /* طبقة بيانات الموقع: نفس فهرس الآفات، عشان كل مرض في البيانات يلاقي سطوره */
         fetch('data/book2026.json?v=480').then(function(r){return r.json()}).then(function(b){
           ((b&&b.products)||[]).forEach(function(p){
             (p.crops||[]).forEach(function(c){

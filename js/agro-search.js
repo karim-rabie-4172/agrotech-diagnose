@@ -148,7 +148,7 @@
       cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[];
       cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x; });
       cache.extra=(a[8]||[]);
-      /* طبقة بيانات الموقع 2026: كل سطر (محصول × آفة) بيتحوّل لصف بحث زي صفوف المكتبة */
+      /* طبقة بيانات الموقع: كل سطر (محصول × آفة) بيتحوّل لصف بحث زي صفوف المكتبة */
       cache.b26=[];
       var known={}, knownSq={};
       (cache.rates||[]).forEach(function(r){ if(r.pest){ known[norm(r.pest)]=r.pest; knownSq[squash(r.pest)]=r.pest; } });

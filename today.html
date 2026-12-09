@@ -76,7 +76,7 @@
     <p class="calc-disclaimer" id="td-csv-out">الملف بيتولّد من بيانات الموقع على جهازك — مفيش حاجة بتترفع لأي سيرفر.</p>
   </div>
 
-  <p class="calc-disclaimer">كل الأرقام من ملفات بيانات الموقع (توصيات بيانات الموقع 2025 وبيانات الموقع 2026). الخانة الفاضية معناها إن القيمة مش موجودة في البيانات، مش صفر.</p>
+  <p class="calc-disclaimer">كل الأرقام من ملفات بيانات الموقع (توصيات بيانات الموقع 2025 وبيانات الموقع). الخانة الفاضية معناها إن القيمة مش موجودة في البيانات، مش صفر.</p>
 </div></section>
 
 <script>
@@ -190,7 +190,7 @@
       });
       b26.forEach(function(p){ (p.crops||[]).forEach(function(c){
         if(names.indexOf(c.crop)<0) return;
-        rows.push([c.crop,c.pest,p.trade,p.active,c.rate_calc||c.rate||'',(c.phi==null?'':c.phi),c.page||'','بيانات الموقع 2026']);
+        rows.push([c.crop,c.pest,p.trade,p.active,c.rate_calc||c.rate||'',(c.phi==null?'':c.phi),c.page||'','بيانات الموقع']);
       }) });
       var csv='\ufeff'+rows.map(function(r){ return r.map(function(x){ var s=String(x==null?'':x); return /[",\n]/.test(s)? '"'+s.replace(/"/g,'""')+'"': s }).join(',') }).join('\r\n');
       var blob=new Blob([csv],{type:'text/csv;charset=utf-8'});
