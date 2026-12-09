@@ -1428,3 +1428,11 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   header .nav-right{order:3 !important;flex:1 1 100% !important;width:100% !important;max-width:100% !important;flex-wrap:wrap !important;justify-content:flex-start !important;overflow:visible !important}
   header .nav-quick{order:4 !important;flex:1 1 100% !important;width:100% !important;max-width:100% !important;flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto !important;margin-top:2px !important;direction:ltr !important}
 }
+
+/* ===== v505: هيدر الموبايل — اللوجو في النص، والباقي على نفس خط نص الصفحة ===== */
+@media(max-width:620px){
+  header .nav,header .wrap.nav{position:relative !important;padding-inline:11px !important;padding-block:10px !important;justify-content:center !important;row-gap:8px !important}
+  header .brand{order:1 !important;flex:1 1 100% !important;justify-content:center !important;margin:0 !important}
+  header .nav-toggle{order:0 !important;position:absolute !important;inset-inline-start:auto !important;inset-inline-end:11px !important;top:9px !important;margin:0 !important}
+  header .nav-right{order:2 !important;flex:1 1 100% !important;justify-content:flex-start !important;padding-inline:0 !important}
+}
