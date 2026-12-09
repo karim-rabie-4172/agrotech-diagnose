@@ -1175,3 +1175,28 @@ html a.crop-chip[href^="disease-"]:hover{background:#eaf3ec;border-color:rgba(21
   header .brand-text{font-size:15px;line-height:1.15}
   header .brand-text span{font-size:11px}
 }
+
+/* ===== v458: readability fixes ===== */
+/* 1) gallery hero: solid dark panel instead of white text over a photo */
+.page-hero.hero-solid{background:#0b2e22 !important;background-image:none !important;text-shadow:none !important}
+.page-hero.hero-solid::before{display:none !important}
+.page-hero.hero-solid h1,.page-hero.hero-solid h2,.page-hero.hero-solid p{color:#fff !important;text-shadow:none !important}
+.page-hero.hero-solid .g5-src{background:rgba(255,255,255,.10) !important;border:1px solid rgba(255,255,255,.32) !important;color:#f2f7f4 !important}
+/* 2) read-mode turned cards white while their text stayed pale: force dark text */
+body.read-mode .lib-card{background:#fff !important;border:1px solid #0b2e22 !important}
+body.read-mode .lib-card h3{color:#0b2e22 !important;text-shadow:none !important}
+body.read-mode .lib-card p{color:#1b1b1b !important;text-shadow:none !important;font-size:15.5px;font-weight:600}
+body.read-mode .lib-card .count{color:#0b2e22 !important;background:#efece2 !important;border:1px solid rgba(11,46,34,.30) !important}
+body.read-mode .lib-card .tag{color:#6d5418 !important;background:#f7f1de !important;border:1px solid rgba(200,162,74,.65) !important}
+body.read-mode .lib-card .ico{color:#0b2e22 !important;background:#efece2 !important}
+body.read-mode .lib-card .ico svg{stroke:#0b2e22 !important}
+body.read-mode .lib-card .card-actions .view{background:#0b2e22 !important;color:#fff !important;border:1px solid #0b2e22 !important}
+body.read-mode .lib-card .card-actions .view svg{stroke:#fff !important}
+body.read-mode .lib-card .card-actions a:not(.view){background:#f7f4ec !important;border:1px solid #0b2e22 !important;color:#1b1b1b !important}
+body.read-mode .lib-card .card-actions a:not(.view) svg{stroke:#1b1b1b !important}
+body.read-mode .calc-card,body.read-mode .prod,body.read-mode .act-row,body.read-mode .calc-out{color:#1b1b1b !important}
+body.read-mode .calc-card p,body.read-mode .prod p,body.read-mode .act-row p,body.read-mode .act-meta,body.read-mode .calc-note,body.read-mode .group-count{color:#1b1b1b !important}
+/* 3) never drop text below full opacity; keep card copy at a readable size */
+.lib-card .card-actions a,.lib-card p,.lib-card .count,.lib-card .tag{opacity:1 !important}
+.lib-card p{font-size:15px;line-height:1.85}
+.lib-card .card-actions a{border-width:1px !important;font-weight:700}
