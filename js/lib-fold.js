@@ -36,7 +36,18 @@
       var chev = document.createElement('span');
       chev.className = 'lib-chev';
       chev.textContent = '▾';
-      h.appendChild(chev);
+      var ico = h.querySelector('.gh-ico');
+      var title = h.querySelector('h3');
+      if (title) {
+        var line = document.createElement('span');
+        line.className = 'gh-line';
+        if (ico) line.appendChild(ico);
+        line.appendChild(title);
+        line.appendChild(chev);
+        h.insertBefore(line, h.firstChild);
+      } else {
+        h.appendChild(chev);
+      }
 
       function toggle() {
         var open = panel.hidden;

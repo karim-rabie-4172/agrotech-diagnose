@@ -1520,3 +1520,11 @@ html,body{overflow-x:hidden;max-width:100%}
 .group-head .zip-btn{flex:0 1 auto !important;max-width:100% !important;min-width:0 !important;white-space:normal !important}
 .group-head::after{display:none !important}
 .library-page,.lib-wrap,.wrap{max-width:100%;overflow-x:clip}
+
+/* ===== v531: صف المجموعة سليم على الموبايل + اسم المهندس في الهيدر ===== */
+.group-head .gh-line{display:flex;align-items:center;gap:8px;flex:1 1 100%;min-width:0;order:-1}
+.group-head .gh-line h3{min-width:0;overflow-wrap:anywhere}
+.group-head .gh-line .lib-chev{margin-inline-start:2px}
+.group-head .zip-btn{order:1}
+.lib-hero-bg .lib-byline{margin:10px 0 0;font-weight:900;font-size:15px;color:#0b2e22;background:rgba(255,255,255,.82);border:1px solid rgba(11,46,34,.18);border-radius:999px;display:inline-block;padding:7px 14px}
+@media(max-width:620px){.lib-hero-bg .lib-byline{font-size:14px;padding:6px 12px}}
