@@ -1630,3 +1630,11 @@ header .wx-btn b{font-size:14px;font-weight:900;color:#155f45}
 /* ===== v546b: مقاس اللوجو في الهيدر — ٤٠px على ٣٩٠ و٣٤px على ٣٢٠ ===== */
 header .brand-logo{height:40px !important;width:auto !important}
 @media(max-width:360px){header .brand-logo{height:34px !important;width:auto !important}}
+
+/* v553: official AgroTech Group logo lockup in header + footer */
+header .brand-logo{height:54px !important;width:auto !important;border-radius:10px !important;background:#fff !important;object-fit:contain !important}
+.brand-name{font-size:17px !important}
+@media(max-width:430px){header .brand-logo{height:50px !important}.brand-name{font-size:15px !important}}
+@media(max-width:360px){header .brand-logo{height:44px !important}.brand-name{font-size:13px !important}}
+footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !important;border-radius:8px !important;background:#fff !important}
+@media(max-width:430px){footer .foot-logo,.wrap.foot .foot-logo{width:56px !important}}
