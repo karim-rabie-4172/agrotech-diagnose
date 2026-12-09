@@ -258,10 +258,14 @@
   .group-head{scroll-margin-top:calc(var(--hdr-h,64px) + 18px)}
   .library-page .group-head:first-child{margin-top:6px}
   #w-list,#d-all{padding-top:4px}
-  .page-hero{background:radial-gradient(120% 140% at 85% -10%,#1a5c43 0%,#0d3527 45%,#08251b 100%);color:#f6f2e6;padding:64px 0 56px}
+  /* هيدر شفاف موحّد: خضرا غامقة شفافة فوق خلفية الصفحة، نص أبيض مقروء */
+  .page-hero{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(15,72,52,.90) 0%,rgba(8,34,24,.86) 100%);color:#fff;padding:64px 0 56px;border-bottom:1px solid rgba(246,242,230,.16);text-shadow:0 1px 7px rgba(0,0,0,.55)}
+  .page-hero::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(120% 140% at 85% -10%,rgba(34,120,88,.55) 0%,rgba(8,37,27,0) 62%)}
+  .page-hero>*{position:relative;z-index:1}
+  .page-hero.hero-plain{background:radial-gradient(120% 140% at 85% -10%,#1a5c43 0%,#0d3527 45%,#08251b 100%);border-bottom:0;text-shadow:none}
   .page-hero .kicker{color:var(--gold-soft)}
-  .page-hero h1{margin:0 0 14px;font-size:clamp(26px,3.4vw,40px);font-weight:900;color:#f6f2e6;letter-spacing:-.4px}
-  .page-hero p{color:#cfdcd2;font-size:15.5px;max-width:60ch;margin:0 0 26px}
+  .page-hero h1{margin:0 0 14px;font-size:clamp(26px,3.4vw,40px);font-weight:900;color:#fff;letter-spacing:-.4px}
+  .page-hero p{color:#eaf3ec;font-size:15.5px;max-width:60ch;margin:0 0 26px}
   .crop-index{display:flex;flex-wrap:wrap;gap:10px}
   .crop-index a{padding:9px 18px;border-radius:999px;font-size:13.5px;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(230,205,141,.3);color:#f2ecdc}
   .crop-index a:hover{background:rgba(230,205,141,.18)}
