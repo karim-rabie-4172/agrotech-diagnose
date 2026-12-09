@@ -66,6 +66,8 @@
         +'<div class="ct-body" hidden><div class="ct-grid">'+tiles+'</div></div>'
         +'</div>';
     }).join('');
+    var firstBox=host.querySelector('.ct-box');
+    if(firstBox){ firstBox.classList.add('open'); var fb=firstBox.querySelector('.ct-body'); if(fb) fb.hidden=false; var fh=firstBox.querySelector('.ct-head'); if(fh) fh.setAttribute('aria-expanded','true'); }
     [].forEach.call(host.querySelectorAll('.ct-box'),function(box){
       var head=box.querySelector('.ct-head'), body=box.querySelector('.ct-body');
       head.addEventListener('click',function(){
