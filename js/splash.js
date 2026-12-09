@@ -34,7 +34,7 @@
     +'<div class="ag-row"><img class="ag-photo" src="images/brand/kareem-portrait-2026b.webp" alt="م. كريم ربيع" width="196" height="196"></div>'
     +'<div class="ag-card">'
     +'<div class="ag-name">م. كريم ربيع</div>'
-    +'<div class="ag-role">مهندس مكافحة آفات — إنتاج نباتي</div>'
+    +'<div class="ag-role">مهندس مكافحة آفات</div>'
     +'<div class="ag-lockup"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="40" height="40"><span>اجرو تيك جروب</span></div>'
     +'<a class="ag-tel" href="tel:+201101871185">01101871185</a>'
     +'</div>'
