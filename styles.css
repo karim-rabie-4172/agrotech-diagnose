@@ -1648,3 +1648,11 @@ footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !impor
 .cv-sub{margin:10px 0 6px;font-weight:800;color:#0f5132}
 .cv-contact{margin:10px 0 0;font-size:13px;line-height:1.7;word-break:break-word}
 .cv-contact a{color:#0f5132}
+
+/* v558: CV avatar — full face with cap, clear of the floating chat button */
+.who-photo img{width:100% !important;height:100% !important;object-fit:cover !important;object-position:50% 30% !important;transform:none !important;display:block}
+.who-photo{width:84px;height:84px}
+@media(max-width:600px){
+  .who-card{flex-direction:column}
+  .who-photo{align-self:center;width:104px;height:104px;margin-bottom:2px}
+}
