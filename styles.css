@@ -1348,3 +1348,9 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 #hp-about h2,#hp-about p,#hp-about .quote{color:#0b2e22 !important;text-shadow:none !important}
 #hp-about .quote{color:#8a6b12 !important;font-weight:900}
 #hp-about p{color:#31473b !important}
+/* النبذة تحت الهيرو على الكريمي */
+#hp-about{background:#f7f5ee !important}
+#hp-about h2,#hp-about h2.hp-h2{color:#0b2e22 !important;text-shadow:none !important}
+#hp-about p{color:#31473b !important;text-shadow:none !important}
+#hp-about .quote{color:#8a6b12 !important;text-shadow:none !important}
+#hp-about .btn-ghost{color:#0b2e22 !important;border-color:rgba(11,46,34,.3) !important}
