@@ -100,7 +100,7 @@
     h+='<div class="calc-card"><p style="margin:0 0 6px"><b>'+esc(it.t)+'</b></p>';
     h+='<p style="margin:0 0 4px;font-size:13px;color:#4a6156">المادة الفعالة: '+esc(it.a||'—')+'</p>';
     h+='<p style="margin:0 0 4px;font-size:13px;color:#4a6156">المحصول: '+esc(it.c||'—')+' · '+esc(it.p||'')+'</p>';
-    h+='<p style="margin:0 0 10px;font-size:13px;color:#4a6156">صفحة الكتاب: '+esc(it.pg||'—')+'</p>';
+    h+='<p style="margin:0 0 10px;font-size:13px;color:#4a6156">صفحة التفاصيل: '+esc(it.pg||'—')+'</p>';
     h+='<p style="margin:0 0 10px;background:#f4f8f5;border-radius:10px;padding:9px"><b>الجرعة في البيانات:</b> '+esc(it.r)+'<br><span style="font-size:12.5px;color:#4a6156">'+label(n?n.basis:null)+'</span></p>';
     if(!n){ h+='<p style="margin:0;color:#8a2b2b;font-weight:800">مفيش جرعة رقمية للمستحضر ده في البيانات، فمش بنحسب كمية.</p>'; }
     else if(n.basis==='per100L'){

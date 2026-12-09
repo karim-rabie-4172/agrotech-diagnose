@@ -149,7 +149,7 @@
       }
     }
     out.innerHTML=txt;
-    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
+    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
   }
 
   // ---- area calculator ----
@@ -187,7 +187,7 @@
     parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
     out.innerHTML=parts.join('<br>');
     var cur=CURFILE[r.file]||r.file, moved=cur!==r.file;
-    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش من الكتاب — بتتكتب حسب الرشاشة.';
+    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش في بيانات الموقع — بتتكتب حسب الرشاشة.';
   }
 
   // ---- PHI calculator ----
@@ -208,7 +208,7 @@
       msg+='<br><span class="muted">قبل كده ما تحصدش. لو رشت تاني، احسب من تاريخ آخر رشة.</span>';
     }
     out.innerHTML=msg;
-    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'.';
+    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'.';
   }
 
   function cascade(prefix, onChange){

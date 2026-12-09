@@ -35,7 +35,7 @@
       var acts=(g[4]||[]).map(function(a){return a[0]===a[1]?esc(a[0]):(esc(a[0])+' <span class="daily-en">'+esc(a[1])+'</span>')}).join(' · ');
       var body2='<h4 class="daily-name">'+esc(g[2])+'</h4>'+
         '<p class="daily-sub">كود '+esc(g[1])+' — لجنة '+esc(g[0])+'</p>'+
-        row('مواد فعالة من الكتاب في المجموعة',g[3])+
+        row('مواد فعالة في بيانات الموقع في المجموعة',g[3])+
         (acts?'<p class="daily-note">أمثلة: '+acts+'</p>':'')+
         '<p class="daily-note">قاعدة المقاومة: متكررش نفس المجموعة أكتر من ٣ مرات في الموسم.</p>';
       out+=card('group','مجموعة كيميائية النهاردة',body2,'program.html?v=388#res-warn','برنامج الرش وتدوير المجموعات');

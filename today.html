@@ -70,7 +70,7 @@
 
   <div class="group-head" style="margin-top:22px"><h3>تصدير بيانات محاصيلك</h3><span class="group-count">CSV / Excel</span></div>
   <div class="calc-card" style="font-size:13px;line-height:1.9">
-    ملف CSV بكل صفوف المبيدات المسجلة على محاصيلك: المحصول، الآفة، المستحضر، المادة الفعالة، مجموعة المقاومة، المعدل، فترة الأمان، صفحة الكتاب.
+    ملف CSV بكل صفوف المبيدات المسجلة على محاصيلك: المحصول، الآفة، المستحضر، المادة الفعالة، مجموعة المقاومة، المعدل، فترة الأمان، صفحة التفاصيل.
     بيفتح في Excel بالعربي على طول (UTF-8).
     <p style="margin:10px 0 4px"><button type="button" class="btn btn-gold" id="td-csv">نزّل CSV لمحاصيلك</button></p>
     <p class="calc-disclaimer" id="td-csv-out">الملف بيتولّد من بيانات الموقع على جهازك — مفيش حاجة بتترفع لأي سيرفر.</p>
@@ -182,7 +182,7 @@
     ]).then(function(a){
       var lib=a[0], b26=(a[1]&&a[1].products)||[], crops=a[2];
       var names=sel.map(function(k){ var c=crops.filter(function(x){return x.key===k})[0]; return c?c.name:k });
-      var rows=[['المحصول','الآفة/المرض','المستحضر','المادة الفعالة','المعدل','فترة الأمان (يوم)','صفحة الكتاب','المصدر']];
+      var rows=[['المحصول','الآفة/المرض','المستحضر','المادة الفعالة','المعدل','فترة الأمان (يوم)','صفحة التفاصيل','المصدر']];
       lib.forEach(function(r){
         if(names.indexOf(r.crop)<0) return;
         var rate=(r.rate&&typeof r.rate==='object')?(r.rate.raw||''):(r.rate||'');

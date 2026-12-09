@@ -301,7 +301,7 @@ function tidy(s){return String(s).replace(/<b>([^:<>]{1,24}):\s*([^<]*)<\/b>/g,f
       }
     }
     out.innerHTML=tidy(warn+txt);
-    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
+    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
   }
 
   // ---- area calculator ----
@@ -341,7 +341,7 @@ function tidy(s){return String(s).replace(/<b>([^:<>]{1,24}):\s*([^<]*)<\/b>/g,f
     parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
     out.innerHTML=tidy(warn2+parts.join('<br>'));
     var cur=CURFILE[r.file]||r.file, moved=cur!==r.file;
-    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش من الكتاب — بتتكتب حسب الرشاشة.';
+    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش في بيانات الموقع — بتتكتب حسب الرشاشة.';
   }
 
   // ---- PHI calculator ----
@@ -369,7 +369,7 @@ function tidy(s){return String(s).replace(/<b>([^:<>]{1,24}):\s*([^<]*)<\/b>/g,f
       msg+='<br><span class="muted" style="font-size:12.5px">رسالة واحدة من بوت أجرو تيك يوم ما الفترة تخلص — على المحصول ده.</span>';
     }
     out.innerHTML=msg;
-    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة الكتاب '+r.book_page+'.';
+    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'.';
   }
 
   function cascade(prefix, onChange){

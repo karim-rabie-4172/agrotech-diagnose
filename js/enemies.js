@@ -3,7 +3,7 @@
   var listEl=document.getElementById('en-list'); if(!listEl) return;
   var qEl=document.getElementById('en-q'), cntEl=document.getElementById('en-count');
 
-  var BOOK='من الكتاب — الملحق الأول (ص ٣٥٣–٣٥٨)';
+  var BOOK='في بيانات الموقع — الملحق الأول (ص ٣٥٣–٣٥٨)';
 
   var DATA=[
     {

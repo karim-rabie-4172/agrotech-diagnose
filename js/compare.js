@@ -37,7 +37,7 @@
   function render(){
     var a=rowsOf(picks[0]), b=rowsOf(picks[1]);
     var defs=[['الاسم التجاري','trade'],['المادة الفعالة','active'],['المادة الفعالة بالعربي','active_ar'],['مجموعة المقاومة (FRAC/IRAC/HRAC)','group'],['التركيز/التحضير','form'],
-              ['المحاصيل المسجّل عليها','crops'],['عدد المحاصيل','n'],['المعدل','rate'],['فترة الأمان (PHI)','phi'],['صفحة الكتاب','page']];
+              ['المحاصيل المسجّل عليها','crops'],['عدد المحاصيل','n'],['المعدل','rate'],['فترة الأمان (PHI)','phi'],['صفحة التفاصيل','page']];
     var body=defs.map(function(d){
       if(d[1]==='group'){
         var g0=(picks[0]&&window.AgroGroups)?AgroGroups.html(picks[0].active,[]):'—';

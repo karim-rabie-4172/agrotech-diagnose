@@ -436,7 +436,7 @@
     html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>المحاصيل:</b> '+crops.map(esc).join(' · ')+'</p>'
         +'<p style="margin:0"><b>ملفات المصدر:</b> '+(Object.keys(files).length?Object.keys(files).map(function(f){
             return '<a href="pdf/'+esc(f)+'" target="_blank" rel="noopener">'+esc(f)+'</a>';
-          }).join(' · '):'الملف قيد الإضافة — البيانات من الكتاب'+(rows[0]&&rows[0].book_page?' صفحة '+esc(rows[0].book_page):''))+'</p></div>';
+          }).join(' · '):'الملف قيد الإضافة — البيانات في بيانات الموقع'+(rows[0]&&rows[0].book_page?' صفحة '+esc(rows[0].book_page):''))+'</p></div>';
     Object.keys(actives).sort(function(a,b){return actives[b].length-actives[a].length}).forEach(function(a){
       var list=actives[a];
       html+='<div class="group-head"><h3>'+esc(a)+'</h3><span class="group-count">'+list.length+' اسم تجاري</span></div><div class="act-list">';
