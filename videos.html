@@ -119,7 +119,7 @@
     var v=(D.videos||[]).filter(function(x){return x.id===id})[0]; if(!v) return;
     var pl=document.getElementById('v-player');
     pl.poster=v.poster;
-    pl.src=v.file;            /* المصدر بيتحدد عند التشغيل بس */
+    pl.src=v.file;            /* البيانات بيتحدد عند التشغيل بس */
     pl.load();
     document.getElementById('v-mtitle').textContent='حلقة '+v.n+' — '+v.title;
     document.getElementById('v-mdesc').textContent=v.desc;

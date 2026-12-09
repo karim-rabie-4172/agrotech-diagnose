@@ -1,4 +1,4 @@
-/* فهرس كتاب التوصيات 2026: بحث بالمادة الفعالة والاسم التجاري والمحصول والآفة/المرض والمعدل ورقم التسجيل */
+/* فهرس بيانات الموقع التوصيات 2026: بحث بالمادة الفعالة والاسم التجاري والمحصول والآفة/المرض والمعدل ورقم التسجيل */
 (function(){
   var elQ=document.getElementById('bk-q'), elSt=document.getElementById('bk-status'),
       elRes=document.getElementById('bk-results'), elCl=document.getElementById('bk-clear'),
@@ -106,7 +106,7 @@
         var ia=ORDER.indexOf(a), ib=ORDER.indexOf(b); if(ia<0) ia=90; if(ib<0) ib=90;
         return ia-ib || byType[b].length-byType[a].length;
       });
-      var html='<div class="rate-head"><h3>صفوف الكتاب</h3><span>'+list.length+' صف</span></div>';
+      var html='<div class="rate-head"><h3>صفوف البيانات</h3><span>'+list.length+' صف</span></div>';
       keys.forEach(function(k,i){
         var g=byType[k], gs=g.slice(0,LIMIT), nm=k||'بدون نوع آفة';
         html+='<div class="group-head acc-toggle bk-acc"><h3>'+esc(nm)+'</h3><span class="group-count">'+g.length+' صف</span>'
@@ -125,7 +125,7 @@
         });
       });
     } else {
-      elRes.innerHTML='<div class="rate-head"><h3>'+(t.length>=2?'نتايج البحث':'صفوف الكتاب')+'</h3><span>'+list.length+' صف</span></div>'
+      elRes.innerHTML='<div class="rate-head"><h3>'+(t.length>=2?'نتايج البحث':'صفوف البيانات')+'</h3><span>'+list.length+' صف</span></div>'
         + '<div class="bk-grid">'+shown.map(card).join('')+'</div>'
         + (list.length>shown.length?'<p class="h-more">بيظهر أول '+shown.length+' من '+list.length+' — ضيّق البحث أو اختار محصول/نوع آفة.</p>':'');
     }

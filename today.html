@@ -41,7 +41,7 @@
       <a class="nav-cam" href="camera.html?v=480"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
       <a class="nav-cta" href="gallery.html?v=480">المعرض</a>
       <a class="nav-cta" href="index.html?v=480#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المصادر</a></span>
+<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المراجع</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
     </div>
   </div>
@@ -76,7 +76,7 @@
     <p class="calc-disclaimer" id="td-csv-out">الملف بيتولّد من بيانات الموقع على جهازك — مفيش حاجة بتترفع لأي سيرفر.</p>
   </div>
 
-  <p class="calc-disclaimer">كل الأرقام من ملفات بيانات الموقع (توصيات بيانات الموقع 2025 وكتاب 2026). الخانة الفاضية معناها إن القيمة مش موجودة في البيانات، مش صفر.</p>
+  <p class="calc-disclaimer">كل الأرقام من ملفات بيانات الموقع (توصيات بيانات الموقع 2025 وبيانات الموقع 2026). الخانة الفاضية معناها إن القيمة مش موجودة في البيانات، مش صفر.</p>
 </div></section>
 
 <script>
@@ -182,7 +182,7 @@
     ]).then(function(a){
       var lib=a[0], b26=(a[1]&&a[1].products)||[], crops=a[2];
       var names=sel.map(function(k){ var c=crops.filter(function(x){return x.key===k})[0]; return c?c.name:k });
-      var rows=[['المحصول','الآفة/المرض','المستحضر','المادة الفعالة','المعدل','فترة الأمان (يوم)','صفحة التفاصيل','المصدر']];
+      var rows=[['المحصول','الآفة/المرض','المستحضر','المادة الفعالة','المعدل','فترة الأمان (يوم)','صفحة التفاصيل','البيانات']];
       lib.forEach(function(r){
         if(names.indexOf(r.crop)<0) return;
         var rate=(r.rate&&typeof r.rate==='object')?(r.rate.raw||''):(r.rate||'');
@@ -190,7 +190,7 @@
       });
       b26.forEach(function(p){ (p.crops||[]).forEach(function(c){
         if(names.indexOf(c.crop)<0) return;
-        rows.push([c.crop,c.pest,p.trade,p.active,c.rate_calc||c.rate||'',(c.phi==null?'':c.phi),c.page||'','كتاب 2026']);
+        rows.push([c.crop,c.pest,p.trade,p.active,c.rate_calc||c.rate||'',(c.phi==null?'':c.phi),c.page||'','بيانات الموقع 2026']);
       }) });
       var csv='\ufeff'+rows.map(function(r){ return r.map(function(x){ var s=String(x==null?'':x); return /[",\n]/.test(s)? '"'+s.replace(/"/g,'""')+'"': s }).join(',') }).join('\r\n');
       var blob=new Blob([csv],{type:'text/csv;charset=utf-8'});

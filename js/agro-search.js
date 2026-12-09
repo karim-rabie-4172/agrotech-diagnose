@@ -25,7 +25,7 @@
   }
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 
-  /* ملفات الكتاب اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
+  /* ملفات البيانات اللي اتبنت فعلاً على الموقع (المفتاح = اسم الملف في بيانات البحث) */
   var FILE_MAP={
     'annex7.pdf':'annex7-10.pdf',
     'wd_soybean.pdf':'wd-soybean-1.pdf',
@@ -148,7 +148,7 @@
       cache.growth=(a[5]&&a[5].sections)||[]; cache.crops=a[6]||[];
       cache.nimgs={}; ((a[7]&&a[7].items)||[]).forEach(function(x){ if(x&&x.name&&x.img) cache.nimgs[norm(x.name)]=x; });
       cache.extra=(a[8]||[]);
-      /* طبقة كتاب 2026: كل سطر (محصول × آفة) بيتحوّل لصف بحث زي صفوف المكتبة */
+      /* طبقة بيانات الموقع 2026: كل سطر (محصول × آفة) بيتحوّل لصف بحث زي صفوف المكتبة */
       cache.b26=[];
       var known={}, knownSq={};
       (cache.rates||[]).forEach(function(r){ if(r.pest){ known[norm(r.pest)]=r.pest; knownSq[squash(r.pest)]=r.pest; } });
@@ -288,8 +288,8 @@
         + '<div class="prod-active">'+esc(r.active)+(r.__ar?' — '+esc(r.__ar):'')+'</div>'
         + '<div class="prod-nums"><span>'+esc(r.rate.raw||'—')+'</span><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span><span>ص '+esc(r.book_page||'—')+'</span></div>'
         + (pdfHref(r)
-            ? '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">من كتاب أجروتك'+(r.pdf_page?' — صفحة '+esc(r.pdf_page):'')+'</a>'
-            : '<span class="prod-src">الملف قيد الإضافة — المصدر: الكتاب'+(r.book_page?' صفحة '+esc(r.book_page):'')+'</span>')
+            ? '<a class="prod-src" href="'+pdfHref(r)+'" target="_blank" rel="noopener">من بيانات الموقع أجروتك'+(r.pdf_page?' — صفحة '+esc(r.pdf_page):'')+'</a>'
+            : '<span class="prod-src">الملف قيد الإضافة — البيانات'+(r.book_page?' صفحة '+esc(r.book_page):'')+'</span>')
         + '</div>';
     });
     html+='</div>';
@@ -681,7 +681,7 @@
   }
 
 
-  /* ---------- منظمات النمو / التحجيم / التزهير (بيانات الشركات مع المصدر) ---------- */
+  /* ---------- منظمات النمو / التحجيم / التزهير (بيانات الشركات مع البيانات) ---------- */
   var GROWTH_KW={
     pgr:['منظمات النمو','منظم نمو','هرمونات النبات'],
     sizing:['التحجيم','تكبير الثمار','تكبير الحجم','تقصير الساق','الرقاد'],
@@ -1033,7 +1033,7 @@
     return {html:html, total:total, note:note};
   }
 
-  /* ربط أي خانة بحث بالنتيجة الموحّدة (تحديث فوري أثناء الكتابة) */
+  /* ربط أي خانة بحث بالنتيجة الموحّدة (تحديث فوري أثناء البياناتة) */
   function syncHeaderOffset(){
     var h=document.querySelector('header');
     if(!h) return;

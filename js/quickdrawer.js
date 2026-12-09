@@ -21,7 +21,7 @@
   var QG={
     enemies:[['weeds.html','الحشائش'],['reports.html','البلاغات'],['myfarm.html','مزرعتي'],['rotation.html','الدورة الزراعية']],
     audio:[['audio.html','الصوتيات'],['quiz.html','امتحن نفسك'],['today.html','النهاردة']],
-    video:[['videos.html','الفيديوهات'],['banned.html','الممنوعات'],['sources.html','المصادر'],['about.html','CV']]
+    video:[['videos.html','الفيديوهات'],['banned.html','الممنوعات'],['sources.html','المراجع'],['about.html','CV']]
   };
   function grp(id){
     var list=QG[id]||[];

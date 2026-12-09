@@ -104,7 +104,7 @@
     var p=currentProduct(), d=dateIn.value;
     if(!p||!d){ outEl.innerHTML='اختار المحصول والمستحضر والتاريخ عشان يتحسب آخر يوم حصاد مسموح.'; return }
     var warn=repeatWarn(p.active, byCrop[cropSel.value].name);
-    if(p.phi==null){ outEl.innerHTML=warn+'<span>فترة الأمان للمستحضر ده مش محددة في المصدر — راجع ملصق العبوة قبل الحصاد.</span>'; return }
+    if(p.phi==null){ outEl.innerHTML=warn+'<span>فترة الأمان للمستحضر ده مش محددة في البيانات — راجع ملصق العبوة قبل الحصاد.</span>'; return }
     outEl.innerHTML=warn+'آخر يوم حصاد مسموح: <b>'+fmt(addDays(d,p.phi))+'</b> (بعد '+p.phi+' يوم من الرش)';
   }
   function render(){

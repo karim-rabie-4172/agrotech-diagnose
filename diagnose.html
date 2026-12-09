@@ -46,7 +46,7 @@
       <a class="nav-cam" href="camera.html?v=480"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
       <a class="nav-cta" href="gallery.html?v=480">المعرض</a>
       <a class="nav-cta" href="index.html?v=480#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المصادر</a></span>
+<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المراجع</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
     </div>
   </div>
@@ -93,7 +93,7 @@
 
     <div class="group-head" id="g-res"><h3>٣ — النتيجة</h3><span class="group-count" id="g-count">—</span></div>
     <div id="g-out"><p class="calc-out">اختار المحصول ونوع المشكلة.</p></div>
-    <p class="calc-disclaimer">النتايج متجمّعة من جداول المبيدات المعتمدة وكتاب أجروتك وصور المعرض — مش تشخيص نهائي. طابق الصورة والأعراض، ولو مش متأكد اسأل مهندس مكافحة قبل الرش.</p>
+    <p class="calc-disclaimer">النتايج متجمّعة من جداول المبيدات المعتمدة وبيانات الموقع أجروتك وصور المعرض — مش تشخيص نهائي. طابق الصورة والأعراض، ولو مش متأكد اسأل مهندس مكافحة قبل الرش.</p>
   </div>
 </section>
 
@@ -169,7 +169,7 @@
       }
     }
     out.innerHTML=txt;
-    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
+    src.textContent='جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
   }
 
   // ---- area calculator ----
@@ -207,7 +207,7 @@
     parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
     out.innerHTML=parts.join('<br>');
     var cur=CURFILE[r.file]||r.file, moved=cur!==r.file;
-    src.innerHTML='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش في بيانات الموقع — بتتكتب حسب الرشاشة.';
+    src.innerHTML='جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش في بيانات الموقع — بتتكتب حسب الرشاشة.';
   }
 
   // ---- PHI calculator ----
@@ -228,7 +228,7 @@
       msg+='<br><span class="muted">قبل كده ما تحصدش. لو رشت تاني، احسب من تاريخ آخر رشة.</span>';
     }
     out.innerHTML=msg;
-    src.textContent='المصدر: جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'.';
+    src.textContent='جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'.';
   }
 
   function cascade(prefix, onChange){

@@ -1,4 +1,4 @@
-/* طقس اليوم وقرار الرش — Open-Meteo (مجاني، بدون مفتاح). لو المصدر وقع بنقول «تعذر جلب الطقس» ومفيش أرقام مخترعة. */
+/* طقس اليوم وقرار الرش — Open-Meteo (مجاني، بدون مفتاح). لو البيانات وقع بنقول «تعذر جلب الطقس» ومفيش أرقام مخترعة. */
 (function(){
   var KEY='agrotech.weather.place';
   var PLACES=[
@@ -105,7 +105,7 @@
       +'<span>رطوبة <b>'+Math.round(r.rh)+'%</b></span><span>مطر دلوقتي <b>'+(r.rain>0?Math.round(r.rain*10)/10+' مم':'مفيش')+'</b></span></div>'
       +'<p class="wx-why">'+r.reasons.map(function(x){return '• '+esc(x)}).join('<br>')+'</p>'
       +'<p class="wx-pick">'+esc(bestTxt)+'</p>'
-      +'<p class="wx-why" style="color:#8a978c;font-size:11.5px">المصدر: Open-Meteo — الطقس بيتحدّث كل ساعة. القرار إرشادي، والملصق والتوصية هما المرجع.</p>';
+      +'<p class="wx-why" style="color:#8a978c;font-size:11.5px">Open-Meteo — الطقس بيتحدّث كل ساعة. القرار إرشادي، والملصق والتوصية هما المرجع.</p>';
     var sel=card.querySelector('#wx-place');
     sel.addEventListener('change',function(){
       var v=sel.value.split(','), p=null;
@@ -189,7 +189,7 @@
             +dropped.slice(0,5).map(function(dd){ return '<p style="margin:0 0 4px;font-size:12.5px">• '+esc(dd.x.trade||'')+' — '+esc(dd.why)+'</p>'; }).join('')+'</div>';
         }
       });
-      if(!out){ box.innerHTML='<p class="wx-why" style="margin:0">محاصيلك ملهاش بنود مكافحة مكتوبة لشهر '+M[m]+' في الكتاب — مفيش ترشيح من غير قاعدة.</p>'; return; }
+      if(!out){ box.innerHTML='<p class="wx-why" style="margin:0">محاصيلك ملهاش بنود مكافحة مكتوبة لشهر '+M[m]+' في البيانات — مفيش ترشيح من غير قاعدة.</p>'; return; }
       box.innerHTML='<div class="wx-top" style="margin-bottom:6px"><b style="font-size:14px;color:#0b2e22">مستحضرات تناسب ظروف النهاردة</b></div>'
         +'<p class="wx-why" style="margin:0 0 8px">'+total+' مستحضر من بنود شهر '+M[m]+' على محاصيلك. الاستبعاد بقاعدة مكتوبة جنبه، واللي ملهوش قاعدة مسجلة مبيتستبعدش.</p>'+out;
     }).catch(function(){ box.innerHTML='<p class="wx-why" style="margin:0;color:#8a1c1c">تعذر جلب مستحضرات اليوم.</p>'; });

@@ -63,7 +63,7 @@
     return '';
   }
   function cropRow(c){
-    if(c.chapter){ /* صف من كتاب ٢٠٢٦ */
+    if(c.chapter){ /* صف من بيانات الموقع */
       var sec=c.section&&SECNAME[c.section] ? ' · '+esc(SECNAME[c.section]) : '';
       return '<div class="act-row" style="align-items:flex-start">'
         + '<div class="act-main"><b>'+esc(c.crop||'—')+'</b>'
@@ -72,11 +72,11 @@
         + '<span>أمان '+(c.phi!=null?c.phi+' يوم':'—')+'</span>'
         + '<span>تسجيل '+(c.reg_no?esc(c.reg_no):'—')+'</span>'
         + '<span>WHO '+(c.who?esc(c.who):'—')+'</span>'
-        + '<span class="prod-src">الكتاب ٢٠٢٦ — صفحة '+esc(c.page||'—')+'</span>'
+        + '<span class="prod-src">البيانات الموقع — صفحة '+esc(c.page||'—')+'</span>'
         + confTag(c.conf)+'</div></div>';
     }
     var href=c.crop_key ? 'crop.html?c='+encodeURIComponent(c.crop_key) : '';
-    var src=c.file ? '<a class="prod-src" href="pdf/'+encodeURIComponent(c.file)+(c.pdf_page?'#page='+c.pdf_page:'')+'" target="_blank" rel="noopener">من الجدول — صفحة '+esc(c.pdf_page||c.page||'')+'</a>' : '<span class="prod-src">الكتاب — صفحة '+esc(c.page||'—')+'</span>';
+    var src=c.file ? '<a class="prod-src" href="pdf/'+encodeURIComponent(c.file)+(c.pdf_page?'#page='+c.pdf_page:'')+'" target="_blank" rel="noopener">من الجدول — صفحة '+esc(c.pdf_page||c.page||'')+'</a>' : '<span class="prod-src">البيانات — صفحة '+esc(c.page||'—')+'</span>';
     return '<div class="act-row" style="align-items:flex-start">'
       + '<div class="act-main"><b>'+(href?'<a href="'+href+'">'+esc(c.crop)+'</a>':esc(c.crop))+'</b>'
       + '<span class="act-meta">'+esc(c.pest||'')+'</span></div>'
@@ -115,7 +115,7 @@
       else { shown.push(r); }
     });
     var line=shown.length?('<span class="acc-rates">المعدل: '+esc(shown.slice(0,3).join(' / '))+(shown.length>3?' …':'')+'</span>'):'';
-    if(unclear) line+='<span class="rate-uncertain">⚠ المعدل غير واضح في المصدر — راجع العبوة</span>';
+    if(unclear) line+='<span class="rate-uncertain">⚠ المعدل غير واضح في البيانات — راجع العبوة</span>';
     var ex=extra.length?('<span class="acc-extra">'+esc(extra.join(' · '))+'</span>'):'';
     return '<div class="prod acc'+(open?' is-open':'')+'" id="'+esc(p.id)+'" data-id="'+esc(p.id)+'" role="button" tabindex="0" aria-expanded="'+(open?'true':'false')+'">'
       + '<div class="acc-head"><div class="prod-top"><b>'+esc(p.trade)+'</b>'+yrTag
@@ -194,7 +194,7 @@
     var shown=list.slice(0,LIMIT);
     var head='<div class="rate-head"><h3>'+(t.length>=2?'نتايج البحث':'أكتر المستحضرات تسجيلًا على محاصيل')+'</h3><span>'+list.length+' مستحضر</span></div>';
     if(t.length>=2 && layer!=='2025' && !b26ready && loading26){
-      head+='<p class="calc-out" style="margin:0 0 10px">بجهّز طبقة كتاب ٢٠٢٦… النتايج دي من ٢٠٢٥ لحد دلوقتي.</p>';
+      head+='<p class="calc-out" style="margin:0 0 10px">بجهّز طبقة بيانات الموقع… النتايج دي من ٢٠٢٥ لحد دلوقتي.</p>';
     }
     elRes.innerHTML = shown.length
       ? head + '<div class="prod-grid">'+shown.map(card).join('')+'</div>'

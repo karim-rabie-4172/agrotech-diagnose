@@ -101,7 +101,7 @@
       html+='<p class="en-pest"><b>الآفة اللي بيقاومها:</b> '+esc(r.pest)+'</p>';
     }
     if(r.srcUrl){
-      html+='<p class="en-src">المصدر: <a href="'+esc(r.srcUrl)+'" target="_blank" rel="noopener">'+esc(r.srcName)+'</a></p>';
+      html+='<p class="en-src"><a href="'+esc(r.srcUrl)+'" target="_blank" rel="noopener">'+esc(r.srcName)+'</a></p>';
     }
     if(r.note) html+='<p class="en-src" style="color:#8a5a10;font-weight:800">'+esc(r.note)+'</p>';
     html+='<p class="en-bookline">'+esc(r.book)+'</p></div>';

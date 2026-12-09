@@ -108,7 +108,7 @@
     + '<div class="ac-body" id="ac-body"></div>'
     + '<div class="ac-chips" id="ac-chips"></div>'
     + '<form class="ac-form" id="ac-form"><input id="ac-in" type="text" autocomplete="off" placeholder="اكتب سؤالك…" aria-label="رسالتك"><button type="submit" aria-label="إرسال">إرسال</button></form>'
-    + '<p class="ac-note">المحادثة محفوظة على جهازك بس · الإجابات من بيانات الكتاب والمكتبة، مش تشخيص نهائي.</p>';
+    + '<p class="ac-note">المحادثة محفوظة على جهازك بس · الإجابات من بيانات البيانات والمكتبة، مش تشخيص نهائي.</p>';
   root.appendChild(panel); root.appendChild(btn);
   document.body.appendChild(root);
 
@@ -238,7 +238,7 @@
       + links([['صفحة المرض','diseases.html?q='+encodeURIComponent(p.name)],
                ['المحصول','crop.html?c='+encodeURIComponent(ck)],
                ['كل مستحضرات '+S.crop,'products.html?crop='+encodeURIComponent(ck)],
-               ['كتاب ٢٠٢٦','book2026.html?q='+encodeURIComponent(p.name)],
+               ['بيانات الموقع','book2026.html?q='+encodeURIComponent(p.name)],
                ['كلّم المهندس',WA,'wa']]);
     bot(html,true);
     chips(rows.length>5?['مبيدات تانية','فترة الأمان كام','أرش إمتى','وبعدين','محصول تاني','خلاص']
@@ -284,8 +284,8 @@
       +' · فوسفور '+(f.p2o5_units_per_feddan!=null?f.p2o5_units_per_feddan:'—')
       +' · بوتاسيوم '+(f.k2o_units_per_feddan!=null?f.k2o_units_per_feddan:'—');
     bot('<b>تسميد '+esc(f.crop_ar)+'</b><br><span class="m">'+units+'</span>'+rows
-      + (f.gaps&&f.gaps.length?'<div class="ac-prod"><span class="m">⚠ اللي مش مقروء من المصدر: '+esc(f.gaps.slice(0,3).join(' · '))+'</span></div>':'')
-      + '<div class="ac-prod"><span class="m">المصدر: '+esc(f.source||'—')+(f.source_pages?' — صفحة '+esc(f.source_pages):'')+'</span></div>'
+      + (f.gaps&&f.gaps.length?'<div class="ac-prod"><span class="m">⚠ اللي مش مقروء من '+esc(f.gaps.slice(0,3).join(' · '))+'</span></div>':'')
+      + '<div class="ac-prod"><span class="m">'+esc(f.source||'—')+(f.source_pages?' — صفحة '+esc(f.source_pages):'')+'</span></div>'
       + links([['صفحة التسميد','fert.html'],['كلّم المهندس',WA,'wa']]),true);
     chips(['أمراض','محصول تاني','خلاص']);
   }

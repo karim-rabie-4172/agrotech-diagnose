@@ -54,7 +54,7 @@
       <a class="nav-cam" href="camera.html?v=480"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
       <a class="nav-cta" href="gallery.html?v=480">المعرض</a>
       <a class="nav-cta" href="index.html?v=480#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المصادر</a></span>
+<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المراجع</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
     </div>
   </div>
@@ -118,15 +118,15 @@
       else if(st==='بحذر'){ col='warn'; head='يتخلطوا بحذر'; }
       else if(st==='مفيش بيانات'){ col='none'; head='مفيش بيانات موثوقة — اسأل الشركة المصنّعة'; }
       else if(st==='مسموح'){
-        if(general){ col='warn'; head='ملاحظة عامة من المصدر — مش حكم على الزوج ده'; }
+        if(general){ col='warn'; head='ملاحظة عامة من البيانات — مش حكم على الزوج ده'; }
         else { col='ok'; head='ينفعوا يتخلطوا'; }
       } else { col='warn'; head=esc(st); }
       box(col, pair
         +'<p style="margin:0 0 8px;font-weight:900;font-size:17px;color:'+(col==='bad'?'#8a2b2b':col==='ok'?'#1f7a4d':col==='warn'?'#8a6d1a':'#6b7280')+'">'+head+'</p>'
         +'<p style="margin:0 0 6px;line-height:1.85">'+esc(hit.note)+'</p>'
-        +(st==='مسموح'&&general?'<p style="margin:0 0 6px">المصدر بيتكلم عن أغلب المبيدات بشكل عام، ومش بيثبت الزوج المختار بالذات. اتأكد من لافتة العبوة قبل الخلط.</p>':'')
+        +(st==='مسموح'&&general?'<p style="margin:0 0 6px">البيانات بيتكلم عن أغلب المبيدات بشكل عام، ومش بيثبت الزوج المختار بالذات. اتأكد من لافتة العبوة قبل الخلط.</p>':'')
         +(st==='مفيش بيانات'?'<p style="margin:0 0 6px">«مفيش بيانات» مش معناها مسموح. اسأل الشركة المصنّعة أو اعمل اختبار في رطمان صغير.</p>':'')
-        +'<p class="calc-disclaimer" style="margin:8px 0 0">المصدر: قاعدة بيانات الخلط وتوافق المبيدات — وكيل أجرو تيك.</p>'
+        +'<p class="calc-disclaimer" style="margin:8px 0 0">قاعدة بيانات الخلط وتوافق المبيدات — وكيل أجرو تيك.</p>'
         +(col==='bad'?'':ask('سؤال خلط: '+a+' + '+b)));
     });
   });
@@ -147,7 +147,7 @@
     <p><b>ممنوع:</b> الزوج موجود وحالته ممنوع — متخلطهمش.</p>
     <p><b>بحذر:</b> الزوج موجود بس محتاج حذر — اقرا الملاحظة المكتوبة معاه قبل ما تخلط.</p>
     <p><b>مفيش بيانات:</b> الزوج مش موجود في القاعدة، فمفيش حكم. اسأل الشركة المصنّعة أو اعمل اختبار في رطمان صغير.</p>
-    <p style="margin-bottom:0">وفيه صفوف «مسموح» في المصدر وصفها عام — الحاسبة بتعرضها كملاحظة عامة، مش كحكم على الزوج اللي اختَرته.</p>
+    <p style="margin-bottom:0">وفيه صفوف «مسموح» في البيانات وصفها عام — الحاسبة بتعرضها كملاحظة عامة، مش كحكم على الزوج اللي اختَرته.</p>
   </div>
 
   <h2>قبل ما تخلط في التانك</h2>

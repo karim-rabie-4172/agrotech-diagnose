@@ -1,4 +1,4 @@
-/* النشرة الجوية ٧ أيام — Open-Meteo (مجاني، بدون مفتاح). لو المصدر وقع: «غير متاح» ومفيش أرقام مخترعة. */
+/* النشرة الجوية ٧ أيام — Open-Meteo (مجاني، بدون مفتاح). لو البيانات وقع: «غير متاح» ومفيش أرقام مخترعة. */
 (function(){
   var KEY='agrotech.weather.place';
   var PLACES=[
@@ -99,7 +99,7 @@
     }).then(function(j){
       var d=j.daily||{};
       var times=d.time||[];
-      if(!times.length) return fail('النشرة غير متاحة دلوقتي — المصدر رجّع بيانات فاضية.');
+      if(!times.length) return fail('النشرة غير متاحة دلوقتي — البيانات رجّع بيانات فاضية.');
       var days=times.map(function(t,i){
         return {
           date:new Date(t+'T00:00:00'),

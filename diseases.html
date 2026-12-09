@@ -8,7 +8,7 @@
 <meta property="og:site_name" content="أجروتك">
 <meta property="og:title" content="بحث بالمرض — المواد الفعالة والأسماء التجارية | أجروتك">
 
-<meta name="description" content="أجروتك — اكتب اسم المرض أو الحشرة، وتشوف في صفحة واحدة: المواد الفعالة اللي بتشتغل عليه، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب — م. كريم ربيع، مكافحة آفات.">
+<meta name="description" content="أجروتك — اكتب اسم المرض أو الحشرة، وتشوف في صفحة واحدة: المواد الفعالة اللي بتشتغل عليه، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف البيانات — م. كريم ربيع، مكافحة آفات.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/diseases.html">
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -85,7 +85,7 @@
       <a class="nav-cam" href="camera.html?v=480"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
       <a class="nav-cta" href="gallery.html?v=480">المعرض</a>
       <a class="nav-cta" href="index.html?v=480#contact">تواصل معنا</a>
-<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المصادر</a></span>
+<span class="nav-quick"><a href="safety.html?v=480">السلامة والإسعاف</a><a href="enemies.html?v=480">الأعداء الطبيعية</a><a href="quiz.html?v=480">امتحن نفسك</a><a href="today.html?v=480">النهاردة</a><a href="rotation.html?v=480">الدورة الزراعية</a><a href="reports.html?v=480">البلاغات</a><a href="myfarm.html?v=480">مزرعتي</a><a href="weeds.html?v=480">الحشائش</a><a href="about.html?v=480">CV</a><a href="banned.html?v=480">الممنوعات</a><a href="audio.html?v=480">الصوتيات</a><a href="videos.html?v=480">الفيديوهات</a><a href="sources.html?v=480">المراجع</a></span>
             <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
     </div>
   </div>
@@ -95,7 +95,7 @@
   <div class="wrap">
     <p class="kicker">بحث بالمرض</p>
     <h1>المرض أو الحشرة → العلاج كله</h1>
-    <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف الكتاب.</p>
+    <p>اكتب اسم المرض أو الحشرة، وتطلعلك في صفحة واحدة: المواد الفعالة، الأسماء التجارية المتداولة، المعدل وفترة الأمان، والمحاصيل، ورابط ملف البيانات.</p>
     <div class="crop-index">
       <a href="crop.html?v=480">المحاصيل</a>
       <a href="actives.html?v=480">المادة الفعالة</a>
@@ -222,7 +222,7 @@
         + (im.label? '<b>'+esc(im.label)+'</b><br>':'')
         + (im.note? '<b style="color:#a15c00">'+esc(im.note)+'</b><br>':'')
         + (im.credit? 'صورة: '+esc(im.credit)+(im.license?' — '+esc(im.license):''):'')
-        + (im.source? ' · <a href="'+esc(im.source)+'" target="_blank" rel="noopener">المصدر</a>':'')
+        + (im.source? ' · <a href="'+esc(im.source)+'" target="_blank" rel="noopener">البيانات</a>':'')
         + '</figcaption></figure>';
     }).join('');
     var crops=(x.crops||[]);
@@ -260,15 +260,15 @@
       html+='<p style="font-size:13px;color:#4b7a4b;margin:10px 0"><b>مواد فعالة مرتبطة:</b> '+x.actives.map(esc).join(' · ')+'</p>';
     }
     if((x.sources||[]).length){
-      html+='<div class="group-head"><h3>المصادر</h3><span class="group-count">'+x.sources.length+'</span></div><div class="calc-card">';
+      html+='<div class="group-head"><h3>المراجع</h3><span class="group-count">'+x.sources.length+'</span></div><div class="calc-card">';
       x.sources.forEach(function(sr){
         html+='<p style="margin:0 0 6px;font-size:13px">'+esc(sr.title)+(sr.publisher?' — '+esc(sr.publisher):'')
-          +(sr.url?' · <a href="'+esc(sr.url)+'" target="_blank" rel="noopener">المصدر</a>':'')+'</p>';
+          +(sr.url?' · <a href="'+esc(sr.url)+'" target="_blank" rel="noopener">البيانات</a>':'')+'</p>';
       });
       html+='</div>';
     }
     if((x.gaps||[]).length){
-      html+='<div class="group-head"><h3>ملاحظات المصدر</h3><span class="group-count">'+x.gaps.length+'</span></div><div class="calc-card" style="border:1px solid #e0b84c;background:#fff8e6;color:#7a5a00">';
+      html+='<div class="group-head"><h3>ملاحظات البيانات</h3><span class="group-count">'+x.gaps.length+'</span></div><div class="calc-card" style="border:1px solid #e0b84c;background:#fff8e6;color:#7a5a00">';
       x.gaps.forEach(function(g){ html+='<p style="margin:0 0 8px;font-size:12.5px;line-height:1.8">• '+esc(g)+'</p>'; });
       html+='</div>';
     }
@@ -289,8 +289,8 @@
       imgHtml='<div class="dis-imgs">'+imgs.map(function(im){
         return '<figure class="dis-fig"><img src="'+esc(im.img)+'" alt="'+esc(im.disease)+'" loading="lazy">'
           +(im.source
-              ? '<figcaption>صورة: '+esc(im.credit||'')+(im.license?' — '+esc(im.license):'')+' · <a href="'+esc(im.source)+'" target="_blank" rel="noopener">المصدر</a></figcaption>'
-              : '<figcaption>من كتاب أجروتك — صفحة '+im.page+'</figcaption>')+'</figure>';
+              ? '<figcaption>صورة: '+esc(im.credit||'')+(im.license?' — '+esc(im.license):'')+' · <a href="'+esc(im.source)+'" target="_blank" rel="noopener">البيانات</a></figcaption>'
+              : '<figcaption>من بيانات الموقع أجروتك — صفحة '+im.page+'</figcaption>')+'</figure>';
       }).join('')+'</div>';
     }
     var actives={}, crops=e?e.cropList:[];
@@ -299,8 +299,8 @@
     var html=minorWarn+imgHtml
       +'<div class="group-head"><h3>'+esc(nm)+'</h3><span class="group-count">'+rows.length+' مبيد · '+nCrops+' محصول · '+Object.keys(actives).length+' مادة فعالة</span></div>';
     html+='<div class="calc-card" style="margin-bottom:18px"><p style="margin:0 0 8px"><b>موجودة في '+nCrops+' محصول:</b> '+crops.map(function(c){return esc(c.name)}).join(' · ')+'</p>'
-        +'<p style="margin:0"><b>الأقسام في الكتاب:</b> '+(e&&e.fileList.length?e.fileList.map(function(f){
-            return '<a href="pdf/'+esc(f.file)+'" target="_blank" rel="noopener" style="display:inline-block;border:1px solid #cfe0d0;border-radius:8px;padding:2px 10px;margin:0 0 4px 4px;font-size:12px;color:#1f5c3a;text-decoration:none;background:#f6faf5">ملف الكتاب</a>';
+        +'<p style="margin:0"><b>الأقسام في البيانات:</b> '+(e&&e.fileList.length?e.fileList.map(function(f){
+            return '<a href="pdf/'+esc(f.file)+'" target="_blank" rel="noopener" style="display:inline-block;border:1px solid #cfe0d0;border-radius:8px;padding:2px 10px;margin:0 0 4px 4px;font-size:12px;color:#1f5c3a;text-decoration:none;background:#f6faf5">ملف البيانات</a>';
           }).join(' · '):'البيانات في بيانات الموقع'+(rows[0]&&rows[0].book_page?' صفحة '+esc(rows[0].book_page):''))+'</p></div>';
     if(crops.length){
       html+='<div class="group-head"><h3>المحاصيل والصفحات</h3><span class="group-count">'+crops.length+' محصول</span></div><div class="prod-grid">';
@@ -374,7 +374,7 @@
           (byKey[k]=byKey[k]||[]).push(r);
           if(!NAME[k]) NAME[k]=e?e.name:r.pest;
         });
-        /* طبقة كتاب 2026: نفس فهرس الآفات، عشان كل مرض في الكتاب يلاقي سطوره */
+        /* طبقة بيانات الموقع 2026: نفس فهرس الآفات، عشان كل مرض في البيانات يلاقي سطوره */
         fetch('data/book2026.json?v=480').then(function(r){return r.json()}).then(function(b){
           ((b&&b.products)||[]).forEach(function(p){
             (p.crops||[]).forEach(function(c){
