@@ -33,7 +33,7 @@
 
   Promise.all([
     fetch('data/crops.json').then(function(r){return r.json()}).catch(function(){return []}),
-    fetch('data/crop-counts.json').then(function(r){return r.json()}).catch(function(){return {}})
+    fetch('data/crop-counts.json?v=512').then(function(r){return r.json()}).catch(function(){return {}})
   ]).then(function(res){
     var crops=res[0]||[], counts=res[1]||{};
     if(!crops.length) return;
