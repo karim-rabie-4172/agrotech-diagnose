@@ -1460,3 +1460,11 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   .qd-bar{justify-content:flex-start !important;gap:6px !important;padding-inline:11px !important;max-width:100% !important}
   .qd-bar .qd-btn{flex:0 1 auto !important;min-width:0 !important;font-size:11.5px !important;padding:7px 9px !important}
 }
+
+/* ===== v507: صف أزرار الهيدر والشرايط ياخدوا العرض كله من غير فراغ ===== */
+@media(max-width:620px){
+  header .nav-right{justify-content:space-between !important;gap:8px !important;width:100% !important;flex-wrap:nowrap !important}
+  header .nav-right > a,header .nav-right > button{flex:1 1 0 !important;min-width:0 !important;justify-content:center !important;text-align:center !important;padding-inline:6px !important}
+  .qd-bar{justify-content:space-between !important;gap:6px !important}
+  .qd-bar .qd-btn{flex:1 1 0 !important;min-width:0 !important;justify-content:center !important}
+}
