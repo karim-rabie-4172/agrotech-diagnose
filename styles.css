@@ -1542,3 +1542,26 @@ html,body{overflow-x:hidden;max-width:100%}
 
 /* ===== v533: اسم المهندس واضح على الهيرو الغامق ===== */
 .lib-hero-bg .lib-byline{color:#0b2e22 !important;text-shadow:none !important;background:#f7f1e2;border:1px solid #cfc0a2;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+
+/* ===== v534: فهرس الأمراض — أزرار محاصيل وكروت بالمواد الفعالة ===== */
+.di-sec{margin:0 0 12px}
+.di-btn{margin:12px 0 8px}
+.di-count{flex:0 0 auto;font-size:13px;font-weight:900;color:#0b2e22;background:#e7dcc4;border:1px solid #cdbf9f;border-radius:999px;padding:2px 9px;min-width:26px;text-align:center}
+.di-card{border:1px solid #dbe4dc;border-radius:14px;padding:11px 13px;margin:8px 0;background:#fbfcfa}
+.di-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.di-name{font-weight:900;color:#0b2e22;font-size:15px;text-decoration:none}
+a.di-name{text-decoration:underline}
+.di-kind{font-size:12px;font-weight:900;border-radius:999px;padding:2px 9px;border:1px solid transparent}
+.di-k-fungi{background:#eaf3ec;color:#14532d;border-color:#bfd8c5}
+.di-k-insect{background:#fdf1e3;color:#7a3d0a;border-color:#e9cfae}
+.di-k-nema{background:#eef0fb;color:#2b2f6b;border-color:#c8cdf0}
+.di-k-mite{background:#fbeef4;color:#6b1f42;border-color:#eec3d6}
+.di-k-bact{background:#eef7fb;color:#0d4a63;border-color:#bfdcea}
+.di-k-virus{background:#f5eefb;color:#4a1f6b;border-color:#d9c3ec}
+.di-k-none{background:#f1f1ee;color:#5c6f63;border-color:#dcdcd6}
+.di-desc{margin:6px 0 0;font-size:13px;color:#33463a}
+.di-acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.di-act{background:#e8f4ea;border:1px solid #bfdcc4;color:#14532d;border-radius:10px;padding:3px 8px;font-size:12.5px}
+.di-act i{font-style:normal;opacity:.85}
+.di-na{margin-top:8px;font-size:12.5px;color:#5c6f63}
+.di-tr,.di-rate{margin-top:7px;font-size:12.5px;color:#33463a}
