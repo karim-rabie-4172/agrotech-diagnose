@@ -1222,3 +1222,31 @@ body.read-mode .calc-card p,body.read-mode .prod p,body.read-mode .act-row p,bod
 header{background:#f7f4ec !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
 header .qd-bar,.qd-bar{background:#f7f4ec !important}
 header .nav,header .wrap.nav{background:transparent !important}
+
+/* ===== v474: الهيرو خلفية صلبة — ممنوع أي نص فوق صورة ===== */
+.page-hero,.hp-hero,.pC-hero,.pB-hero,.lib-hero-bg{background:#0b2e22 !important;background-image:none !important;text-shadow:none !important;color:#fff}
+.page-hero::before,.hp-hero::before,.pC-hero::before,.pB-hero::before,.page-hero.ph-hero::before,.hp-hero.ph-hero::before,.page-hero::after,.lib-hero-bg::before,.lib-hero-bg::after{display:none !important;background-image:none !important}
+.page-hero h1,.page-hero h2,.page-hero h3,.hp-hero h1,.hp-hero h2,.pC-hero h1,.pB-hero h1{color:#fff !important;text-shadow:none !important}
+.page-hero p,.page-hero li,.hp-hero p{color:#eaf3ec !important;text-shadow:none !important}
+.page-hero .kicker{color:#e6cd8d !important}
+.page-hero [style*="color:#4a6156"],.page-hero [style*="color:#5b6b62"],.page-hero [style*="color:#0f5132"],.page-hero [style*="color:#0b2e22"]{color:#d7e3d9 !important}
+/* ===== v474: كل زرار ونص واضح — مفيش opacity أقل من ١ على نص أو زرار ===== */
+.btn,.btn-gold,.btn-ghost,a.btn,button.btn{opacity:1 !important;filter:none !important;font-weight:700 !important}
+.btn-gold{color:#1c1503 !important;background:linear-gradient(135deg,#e2c273,#c79c42) !important}
+.btn-ghost{color:#fff !important;border-color:rgba(255,255,255,.55) !important}
+.g5trh{opacity:1 !important;color:#3c4a42 !important}
+.group-head h3 .group-ar,.prod-head span{opacity:1 !important;color:#4a6156 !important}
+
+/* ===== v474b: هيرو الرئيسية والمكتبة — خلفية صلبة، مفيش صورة ورا النص ===== */
+.hp-hero>img{display:none !important}
+.hp-hero .scrim{display:none !important}
+.hp-hero{background:#0b2e22 !important}
+.hp-hero h1,.hp-hero h1 span,.hp-hero .hp-sub{text-shadow:none !important}
+.hp-btns .hp-b1{background:#e2c273 !important;color:#1b1405 !important;font-weight:800 !important;opacity:1 !important}
+.hp-btns .hp-b2,.hp-btns .hp-b3{background:#f7f4ec !important;color:#0b2e22 !important;border:1.5px solid #0b2e22 !important;font-weight:800 !important;opacity:1 !important}
+.hp-btns .hp-b3{font-size:13px !important}
+.hp-hero .hp-search input,.hp-hero input[type="search"],.hp-hero input[type="text"]{background:#fff !important;color:#1b1b1b !important;font-weight:600 !important}
+.hp-hero .hp-stats span,.hp-hero .hp-stats b{opacity:1 !important}
+/* هيرو الصفحات: مفيش فراغ كبير جوه الهيرو */
+.page-hero>section,.page-hero section{padding:0 !important;margin:0 !important}
+@media(max-width:620px){.page-hero{padding:34px 0 30px}}
