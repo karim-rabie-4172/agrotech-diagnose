@@ -1638,3 +1638,13 @@ header .brand-logo{height:54px !important;width:auto !important;border-radius:10
 @media(max-width:360px){header .brand-logo{height:44px !important}.brand-name{font-size:13px !important}}
 footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !important;border-radius:8px !important;background:#fff !important}
 @media(max-width:430px){footer .foot-logo,.wrap.foot .foot-logo{width:56px !important}}
+
+/* v555: CV blocks */
+.cv-item{margin:0 0 12px}
+.cv-item-h{margin:0 0 4px;line-height:1.6}
+.cv-date{color:#5b6b60;font-size:12px;white-space:nowrap}
+.cv-list{margin:0;padding-inline-start:18px;line-height:1.75}
+.cv-list li{margin:0 0 4px}
+.cv-sub{margin:10px 0 6px;font-weight:800;color:#0f5132}
+.cv-contact{margin:10px 0 0;font-size:13px;line-height:1.7;word-break:break-word}
+.cv-contact a{color:#0f5132}
