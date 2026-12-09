@@ -1625,3 +1625,7 @@ header .wx-btn b{font-size:14px;font-weight:900;color:#155f45}
 .brand-logo{border-radius:9px !important;background:#fff !important}
 .foot-logo{border-radius:6px !important;background:#fff !important}
 .brand-name{letter-spacing:0 !important}
+
+/* ===== v546b: مقاس اللوجو في الهيدر — ٤٠px على ٣٩٠ و٣٤px على ٣٢٠ ===== */
+header .brand-logo{height:40px !important;width:auto !important}
+@media(max-width:360px){header .brand-logo{height:34px !important;width:auto !important}}
