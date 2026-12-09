@@ -92,7 +92,7 @@
       : '<span class="p-act-en only">'+esc(p.active||'—')+'</span>';
     var crops=p.crops||[];
     var uniqCrops=(p.crop_names||[]).slice();
-    var yrTag = p.yr===2026 ? '<span class="yr yr26">٢٠٢٦</span>' : '<span class="yr yr25">٢٠٢٥</span>';
+    var yrTag = '';
     var rates={}, seen=[];
     crops.forEach(function(c){
       if(!c.rate) return;
@@ -200,7 +200,7 @@
         + (list.length>shown.length?'<p class="h-more">بتشوف أول '+shown.length+' من '+list.length+' — حدّد البحث أو اختار محصول.</p>':'')
       : '<p class="calc-out">مفيش مستحضر مطابق. جرّب جزء من الاسم التجاري أو المادة الفعالة، أو اختار محصول من فوق.</p>';
     elSt.textContent = (t.length>=2 || cropFilter)
-      ? (list.length+' مستحضر'+(cropFilter?' على '+cropFilter:'')+(layer==='2026'?' — كتاب ٢٠٢٦':''))
+      ? (list.length+' مستحضر'+(cropFilter?' على '+cropFilter:''))
       : ('المستحضرات: '+all.length+' — ابحث أو اختار محصول.');
     bindCards();
     if(openId){ var el=document.getElementById(openId); if(el) el.scrollIntoView({block:'center'}); }
