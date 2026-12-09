@@ -852,29 +852,44 @@ html,body{max-width:100%;overflow-x:hidden}
 
 
 <section id="all-links">
-  <style>
-  #all-links{padding:20px 16px 26px}
-  #all-links h2{font-size:17px;font-weight:900;color:#0b2e22;margin:0 0 12px}
-  #all-links .ag-allgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-  #all-links .ag-allgrid a{display:flex;align-items:center;justify-content:center;min-height:46px;padding:10px 12px;border-radius:12px;background:#f2f6f1;border:1px solid #dfe9dd;color:#0b2e22;font-size:14px;font-weight:700;text-decoration:none;text-align:center;line-height:1.35}
-  #all-links .ag-allgrid a:active{background:#0b2e22;color:#fff;border-color:#0b2e22}
-  @media(max-width:360px){#all-links .ag-allgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-  </style>
   <h2>كل حاجة من هنا</h2>
   <div class="ag-allgrid">
     <a href="crops.html?v=480">المحاصيل</a>
+    <a href="diseases-index.html?v=480">الأمراض</a>
     <a href="nutrients.html?v=480">نقص العناصر</a>
     <a href="actives.html?v=480">المواد الفعالة</a>
     <a href="products.html?v=480">المستحضرات</a>
-    <a href="enemies.html?v=480">الحشرات والأعداء الطبيعية</a>
-    <a href="diseases-index.html?v=480">الأمراض</a>
-    <a href="tank.html?v=480">حاسبة التانك</a>
-    <a href="library.html?v=480">المكتبة</a>
-    <a href="videos.html?v=480">الفيديوهات</a>
-    <a href="audio.html?v=480">الصوتيات</a>
-    <a href="questions.html?v=480">الأسئلة</a>
-    <a href="reports.html?v=480">التقارير</a>
+    <a href="enemies.html?v=480">الأعداء الطبيعية</a>
+    <button type="button" class="ag-toggle" data-t="lib" aria-expanded="false">المكتبة <span class="ar">▾</span></button>
+    <button type="button" class="ag-toggle" data-t="calc" aria-expanded="false">الحاسبة <span class="ar">▾</span></button>
+    <div class="ag-sub" id="ag-lib" hidden>
+      <a href="videos.html?v=480">الفيديوهات</a>
+      <a href="audio.html?v=480">الصوتيات</a>
+      <a href="questions.html?v=480">الأسئلة</a>
+      <a href="reports.html?v=480">التقارير</a>
+    </div>
+    <div class="ag-sub" id="ag-calc" hidden>
+      <a href="tank.html?v=480">حاسبة التانك</a>
+      <a href="mix.html?v=480">حاسبة الخلط</a>
+      <a href="spray-calc.html?v=480">حاسبة كثافة الزراعة</a>
+      <a href="fert.html?v=480">حاسبة التسميد</a>
+    </div>
   </div>
+  <script>
+  (function(){
+    var bs=document.querySelectorAll('#all-links .ag-toggle');
+    [].forEach.call(bs,function(b){
+      b.addEventListener('click',function(){
+        var id='ag-'+b.getAttribute('data-t');
+        var box=document.getElementById(id);
+        var open=b.getAttribute('aria-expanded')==='true';
+        [].forEach.call(bs,function(o){ if(o!==b){o.setAttribute('aria-expanded','false'); var x=document.getElementById('ag-'+o.getAttribute('data-t')); if(x)x.hidden=true;} });
+        b.setAttribute('aria-expanded',open?'false':'true');
+        if(box) box.hidden=open;
+      });
+    });
+  })();
+  </script>
 </section>
 <footer>
   <div class="wrap foot">
