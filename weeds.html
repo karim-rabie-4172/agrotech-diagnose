@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=460">
+<link rel="stylesheet" href="styles.css?v=461">
 
 <meta name="theme-color" content="#0b2e22">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -174,7 +174,7 @@
     });
     g.innerHTML=list.map(function(x){
       return '<button type="button" class="wg-card" data-id="'+esc(x.id)+'" style="text-align:right;background:#fff;border:1px solid #dbe4dd;border-radius:14px;padding:0;overflow:hidden;cursor:pointer;font-family:inherit">'
-        +'<img src="'+esc(x.img)+'?v=394" alt="'+esc(x.ar)+'" loading="lazy" style="width:100%;height:110px;object-fit:cover;display:block">'
+        +'<img src="'+esc(x.img)+'?v=394" alt="'+esc(x.ar)+'" loading="lazy" style="width:100%;height:110px;object-fit:contain;display:block">'
         +'<span style="display:block;padding:8px 9px"><b style="display:block;font-size:13.5px;color:#0b2e22">'+esc(x.ar)+'</b>'
         +'<span style="display:block;font-size:11px;color:#6b7f72;direction:ltr;text-align:left">'+esc(x.en)+'</span>'
         +'<span style="display:block;font-size:10.5px;color:#8a9a90;margin-top:2px">'+esc(x.cat)+'</span></span></button>';
@@ -184,7 +184,7 @@
   function detail(id){
     var x=(D.species||[]).filter(function(y){return y.id===id})[0]; if(!x) return;
     var h='<div style="background:#fff;border:1px solid #dbe4dd;border-radius:16px;padding:14px">'
-      +'<img src="'+esc(x.img)+'?v=394" alt="'+esc(x.ar)+'" style="width:100%;max-height:220px;object-fit:cover;border-radius:12px">'
+      +'<img src="'+esc(x.img)+'?v=394" alt="'+esc(x.ar)+'" style="width:100%;max-height:220px;object-fit:contain;border-radius:12px">'
       +'<p style="font-size:11px;color:#6b7f72;margin:6px 0 10px">'+esc(x.license||'')+(x.credit?(' — '+esc(x.credit)):'')+' · <a href="'+esc(x.source||'#')+'" target="_blank" rel="noopener" style="color:#2f6b45">المصدر</a></p>'
       +'<h3 style="margin:0 0 4px;font-size:17px;color:#0b2e22">'+esc(x.ar)+'</h3>'
       +'<p style="margin:0 0 10px;font-size:12.5px;color:#5c7266;direction:ltr;text-align:left">'+esc(x.en)+' — <i>'+esc(x.latin)+'</i></p>';
