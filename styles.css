@@ -1494,7 +1494,7 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 @media(max-width:620px){
   header{background:rgba(247,244,236,.985) !important}
   .page-hero,.page-hero h1,.page-title,h1,h2,h3,section[id],div[id]{scroll-margin-top:calc(var(--hdr-h,200px) + 14px)}
-  .group-head{flex-wrap:nowrap !important;align-items:center !important;gap:10px !important}
+  .group-head{flex-wrap:wrap !important;align-items:center !important;gap:8px 10px !important}
   .group-head h3{flex:0 0 auto !important}
   .group-head::after{flex:1 1 10px !important;min-width:10px !important}
 }
@@ -1512,3 +1512,11 @@ html{scroll-padding-top:calc(var(--hdr-h,200px) + 14px) !important}
 .group-head h3{flex:1 1 auto;min-width:0}
 .group-head .zip-btn{flex:0 1 auto;max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lib-more{max-width:100%}
+
+/* ===== v530: مفيش أي حاجة تتقطع على الشمال في المكتبة ===== */
+html,body{overflow-x:hidden;max-width:100%}
+.group-head{flex-wrap:wrap !important;max-width:100% !important;overflow:visible !important}
+.group-head h3{flex:0 1 auto !important;min-width:0 !important}
+.group-head .zip-btn{flex:0 1 auto !important;max-width:100% !important;min-width:0 !important;white-space:normal !important}
+.group-head::after{display:none !important}
+.library-page,.lib-wrap,.wrap{max-width:100%;overflow-x:clip}
