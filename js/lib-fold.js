@@ -54,7 +54,22 @@
     });
   }
 
-  function boot() { stripCounts(); fold(); }
+  function openHash() {
+    var id = (location.hash || '').slice(1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (!el) return;
+    var panel = el.closest ? el.closest('.lib-panel') : null;
+    if (!panel || !panel.hidden) return;
+    var head = panel.previousElementSibling;
+    if (head && head.classList.contains('group-head')) head.click();
+    el.scrollIntoView({ block: 'start' });
+  }
+
+  function boot() {
+    stripCounts(); fold(); openHash();
+    window.addEventListener('hashchange', openHash);
+  }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
