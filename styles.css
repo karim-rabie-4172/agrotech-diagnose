@@ -1403,20 +1403,6 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   #all-links .ag-allgrid .ag-toggle{height:70px !important;min-height:70px !important;font-size:18px !important;padding:0 18px !important}
 }
 
-/* ===== v497: صندوق البحث في الهيرو شفاف زي الشرائح ===== */
-.hp-hero .hp-search input,.hp-hero .hp-search input[type="search"],.hp-hero input#hp-q{
-  background:rgba(255,255,255,.45) !important;
-  color:#fff !important;
-  border:1px solid rgba(255,255,255,.55) !important;
-  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
-  text-shadow:0 1px 5px rgba(0,0,0,.45) !important;
-  caret-color:#fff !important;
-}
-.hp-hero .hp-search input::placeholder,.hp-hero input#hp-q::placeholder{
-  color:rgba(255,255,255,.92) !important;opacity:1 !important;
-  text-shadow:0 1px 5px rgba(0,0,0,.5)
-}
-
 /* ===== v498: أزرار الجريد صغيرة وبيج ===== */
 #all-links .ag-allgrid{gap:8px !important}
 #all-links .ag-allgrid .ag-toggle{
@@ -1433,30 +1419,12 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
 #all-links .ag-allgrid .ag-sub{margin-top:-2px !important;gap:6px !important}
 #all-links .ag-allgrid .ag-sub a{min-height:38px !important;font-size:12.5px !important}
 
-/* ===== v499: شريط البحث — الغلاف شفاف والـinput نفسه بدون خلفية ===== */
-.hp-hero .hp-search{
-  background:rgba(255,255,255,.40) !important;
-  border:1px solid rgba(255,255,255,.55) !important;
-  -webkit-backdrop-filter:blur(7px) !important;backdrop-filter:blur(7px) !important;
-  box-shadow:0 10px 26px -20px rgba(0,0,0,.65) !important;
-}
-.hp-hero .hp-search input#hp-q,.hp-hero .hp-search input[type="search"],.hp-hero .hp-search input{
-  background:transparent !important;
-  background-color:transparent !important;
-  border:0 !important;
-  box-shadow:none !important;
-  color:#0b2e22 !important;
-  font-weight:800 !important;
-  text-shadow:none !important;
-  caret-color:#0b2e22 !important;
-}
-.hp-hero .hp-search input#hp-q::placeholder,.hp-hero .hp-search input::placeholder{
-  color:rgba(11,46,34,.62) !important;opacity:1 !important;text-shadow:none !important;
-}
 
-/* ===== v499b: إجبار الـinput على عدم الرسم بخلفية المتصفح ===== */
-.hp-hero .hp-search input#hp-q{
-  -webkit-appearance:none !important;appearance:none !important;
-  background:transparent !important;background-color:transparent !important;
-  background-image:none !important;
+/* ===== v501: هيدر الموبايل RTL صح — brand يمين، هامبرجر شمال، الشرائط شمال ===== */
+@media(max-width:620px){
+  header .nav,header .wrap.nav{display:flex !important;flex-wrap:wrap !important;justify-content:space-between !important;row-gap:8px !important;width:100% !important;max-width:100% !important;box-sizing:border-box !important}
+  header .brand{order:1 !important;flex:0 0 auto !important;margin:0 !important}
+  header .nav-toggle{order:2 !important;margin:0 !important;flex:0 0 auto !important}
+  header .nav-right{order:3 !important;flex:1 1 100% !important;width:100% !important;max-width:100% !important;flex-wrap:wrap !important;justify-content:flex-start !important;overflow:visible !important}
+  header .nav-quick{order:4 !important;flex:1 1 100% !important;width:100% !important;max-width:100% !important;flex-wrap:nowrap !important;justify-content:flex-start !important;overflow-x:auto !important;margin-top:2px !important;direction:ltr !important}
 }
