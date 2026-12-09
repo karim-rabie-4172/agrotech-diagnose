@@ -32,7 +32,7 @@
   var st=document.createElement('style'); st.textContent=css; document.head.appendChild(st);
 
   function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
-  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,700)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})});}
+  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
   Promise.all([
     jget2('data/crops.json?v=514').catch(function(){return []}),
     jget2('data/crop-counts.json?v=514').catch(function(){return {}})

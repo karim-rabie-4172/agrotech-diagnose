@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<script src="js/pageface.js?v=517"></script>
 <meta charset="utf-8">
+<script src="js/pageface.js?v=517"></script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المحاصيل | أجروتك</title>
 <meta property="og:site_name" content="أجروتك">
@@ -191,7 +192,7 @@
   }
   var WEEDS={};
   function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
-  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,700)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})});}
+  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
   Promise.all([jget2('data/crops.json?v=517'),jget2('data/crop-weeds.json?v=517').catch(function(){return {}})]).then(function(res){
     var crops=res[0]; WEEDS=res[1]||{};
     var key=new URLSearchParams(location.search).get('c');
