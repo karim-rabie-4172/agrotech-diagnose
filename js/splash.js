@@ -4,7 +4,7 @@
   el.id='ag-splash';
   el.style.cssText='position:fixed;inset:0;z-index:9999;background:#0b2e22;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:opacity .3s ease;padding:20px;text-align:center;overflow:auto';
   el.innerHTML='<div style="color:#e8d9a8;font-family:inherit;font-size:15px;font-weight:700">بسم الله الرحمن الرحيم</div>'
-    +'<img src="images/brand/kareem-portrait-2026.webp" alt="م. كريم ربيع" width="164" height="164" style="width:min(164px,44vh);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid rgba(201,162,39,.75);box-shadow:0 10px 28px rgba(0,0,0,.45);margin-top:4px">'
+    +'<img src="images/brand/kareem-portrait-2026.webp" alt="م. كريم ربيع" width="196" height="196" style="width:min(196px,46vh);height:auto;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid rgba(201,162,39,.75);box-shadow:0 10px 28px rgba(0,0,0,.45);margin-top:4px">'
     +'<div style="color:#fff;font-family:inherit;font-weight:900;font-size:22px;margin-top:4px">م. كريم ربيع</div>'
     +'<div style="color:#cfe0d4;font-family:inherit;font-size:13px;margin-top:-6px">مهندس مكافحة آفات — إنتاج نباتي</div>'
     +'<div style="display:flex;align-items:center;gap:8px;margin-top:6px">'
