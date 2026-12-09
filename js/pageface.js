@@ -93,3 +93,58 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
 })();
+
+/* مسار الرجوع: الرئيسية › القسم › الصفحة — على كل صفحة داخلية */
+(function(){
+  function init(){
+    var p=(location.pathname.split('/').pop()||'index.html');
+    if(!p||p==='index.html') return;
+    var SEC={
+      'actives.html':['المبيدات','المواد الفعالة'],'products.html':['المبيدات','المستحضرات'],
+      'sources.html':['المبيدات','مراجع المبيدات'],'enemies.html':['المبيدات','الأعداء الطبيعية'],
+      'biocontrol.html':['المبيدات','المكافحة الحيوية'],'banned.html':['المبيدات','الممنوعات'],
+      'counterfeit.html':['المبيدات','المقلد'],'companies.html':['المبيدات','الشركات'],
+      'compare.html':['المبيدات','المقارنة'],'mix.html':['المبيدات','الخلط'],
+      'symptoms.html':['المكتبة','دليل الأعراض'],'crops.html':['المكتبة','المحاصيل'],
+      'diseases-index.html':['المكتبة','الأمراض'],'nutrients.html':['المكتبة','نقص العناصر'],
+      'weeds.html':['المكتبة','الحشائش'],'videos.html':['المكتبة','الفيديوهات'],
+      'audio.html':['المكتبة','الصوتيات'],'questions.html':['المكتبة','الأسئلة'],
+      'reports.html':['المكتبة','التقارير'],'gallery.html':['المكتبة','المعرض'],
+      'tank.html':['الحاسبة','حاسبة التانك'],'spray-calc.html':['الحاسبة','حاسبة كثافة الزراعة'],
+      'fert.html':['الحاسبة','حاسبة التسميد'],'convert.html':['الحاسبة','وحدات التحويل'],
+      'calendar.html':['الحاسبة','تقويم الرش'],'spray-weather.html':['الحاسبة','الطقس والرش'],
+      'rotation.html':['الحاسبة','الدورة الزراعية'],'density.html':['الحاسبة','كثافة الزراعة'],
+      'crop.html':['المكتبة','المحاصيل'],'diseases.html':['المكتبة','الأمراض'],
+      'library.html':['المكتبة','المكتبة'],'camera.html':['المكتبة','التشخيص بالكاميرا'],
+      'diagnose.html':['المكتبة','التشخيص'],'cards.html':['المكتبة','كروت المحاصيل']
+    };
+    var sec=SEC[p];
+    if(!sec){
+      if(/^crop-/.test(p)) sec=['المكتبة','المحاصيل'];
+      else if(/^disease-/.test(p)||/^dis-/.test(p)) sec=['المكتبة','الأمراض'];
+      else if(/^weed-/.test(p)) sec=['المكتبة','الحشائش'];
+      else if(/^gallery-/.test(p)) sec=['المكتبة','المعرض'];
+      else if(/^act-/.test(p)) sec=['المبيدات','المواد الفعالة'];
+      else if(/^prod-/.test(p)) sec=['المبيدات','المستحضرات'];
+      else if(/^q-/.test(p)) sec=['المكتبة','الأسئلة'];
+    }
+    if(!sec) return;
+    var h1=document.querySelector('.page-hero h1, .pC-hero h1, .pB-hero h1, main h1, h1');
+    var leaf=SEC[p]?sec[1]:((h1&&h1.textContent.trim())?h1.textContent.trim():sec[1]);
+    if(leaf.length>42) leaf=sec[1];
+    var bar=document.createElement('nav');
+    bar.className='bc-bar';
+    bar.setAttribute('aria-label','مسار الصفحة');
+    bar.innerHTML='<a href="index.html">الرئيسية</a><i>›</i><a href="index.html#all-links">'+sec[0]+'</a><i>›</i><b>'+leaf+'</b>';
+    var st=document.createElement('style');
+    st.textContent='.bc-bar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:8px 11px;background:#f1ece0;border-bottom:1px solid rgba(11,46,34,.10);font-size:12.5px;line-height:1.5}'
+      +'.bc-bar a{color:#12513a;text-decoration:none;font-weight:800}'
+      +'.bc-bar i{font-style:normal;color:#8a9a91}'
+      +'.bc-bar b{color:#0b2e22;font-weight:900}';
+    document.head.appendChild(st);
+    var hd=document.querySelector('header');
+    if(hd&&hd.parentNode) hd.parentNode.insertBefore(bar,hd.nextSibling);
+    else document.body.insertBefore(bar,document.body.firstChild);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
+})();

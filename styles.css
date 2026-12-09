@@ -1436,3 +1436,27 @@ footer .foot span,footer .site-foot span{position:static !important;white-space:
   header .nav-toggle{order:0 !important;position:absolute !important;inset-inline-start:auto !important;inset-inline-end:11px !important;top:9px !important;margin:0 !important}
   header .nav-right{order:2 !important;flex:1 1 100% !important;justify-content:flex-start !important;padding-inline:0 !important}
 }
+
+/* ===== v506: مسافة الشرايط على الطرفين + مساحة تحت الفوتر للزرارين العايمين ===== */
+@media(max-width:620px){
+  header .nav-quick{padding-inline:11px !important;scroll-padding-inline:11px !important;direction:rtl !important;justify-content:flex-start !important}
+  header .nav-quick a:first-child{margin-inline-start:0 !important}
+  footer,footer.site-foot,.site-foot{padding-bottom:96px !important}
+}
+
+/* ===== v506b: شريط الشرايط السريع — مسافة على الطرفين ===== */
+@media(max-width:620px){
+  .qd-bar{padding-inline:11px !important;box-sizing:border-box !important}
+  .qd-bar .qd-btn:first-child{margin-inline-start:0 !important}
+}
+
+/* ===== v506c: قصر شريط الشرايط على عرض الشاشة ===== */
+@media(max-width:620px){
+  .qd-bar{width:100% !important;max-width:100vw !important;overflow-x:auto !important;flex-wrap:nowrap !important}
+}
+
+/* ===== v506d: الشرايط التلاتة تبان كاملة على ٣٩٠ ===== */
+@media(max-width:430px){
+  .qd-bar{justify-content:flex-start !important;gap:6px !important;padding-inline:11px !important;max-width:100% !important}
+  .qd-bar .qd-btn{flex:0 1 auto !important;min-width:0 !important;font-size:11.5px !important;padding:7px 9px !important}
+}
