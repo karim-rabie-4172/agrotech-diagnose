@@ -1528,3 +1528,14 @@ html,body{overflow-x:hidden;max-width:100%}
 .group-head .zip-btn{order:1}
 .lib-hero-bg .lib-byline{margin:10px 0 0;font-weight:900;font-size:15px;color:#0b2e22;background:rgba(255,255,255,.82);border:1px solid rgba(11,46,34,.18);border-radius:999px;display:inline-block;padding:7px 14px}
 @media(max-width:620px){.lib-hero-bg .lib-byline{font-size:14px;padding:6px 12px}}
+
+/* ===== v532: أزرار مجموعات المكتبة (بيج، متساوية، جوّاها القائمة) ===== */
+.lib-btn{display:flex;align-items:center;gap:10px;width:100%;max-width:100%;box-sizing:border-box;margin:26px 0 12px;padding:13px 15px;border-radius:16px;border:1.5px solid #d9cdb2;background:#f6f0e1;color:#0b2e22;font-family:inherit;font-size:17px;font-weight:900;text-align:right;cursor:pointer}
+.lib-btn:active{background:#efe6d1}
+.lib-btn .gh-ico{width:22px;height:22px;flex:0 0 auto;color:#0b2e22}
+.lib-btn .lib-btn-lbl{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
+.lib-btn .lib-chev{flex:0 0 auto;font-size:15px;color:#5c6f63;transition:transform .18s}
+.lib-btn.is-open .lib-chev{transform:rotate(180deg)}
+.lib-panel[hidden]{display:none !important}
+.lib-dl{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.lib-dl .zip-btn{flex:0 1 auto;min-width:0;max-width:100%}
