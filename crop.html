@@ -47,6 +47,14 @@
 .cc-prods table{width:100%;border-collapse:collapse;font-size:12.5px}
 .cc-prods th{background:#f4f7f4;color:#0b2e22;font-weight:800;padding:6px 8px;border-bottom:1px solid #d8e4da;text-align:right;white-space:nowrap}
 .cc-prods td{padding:6px 8px;border-bottom:1px solid #edf1ee;vertical-align:top}
+.cc-pcard{border:1px solid rgba(11,46,34,.14);border-radius:12px;padding:10px 11px;margin:0 0 8px;background:rgba(255,255,255,.55)}
+.cc-ptop{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:4px}
+.cc-ptop b{font-size:13.5px;font-weight:900;color:#0b2e22}
+.cc-phi{font-size:11px;font-style:normal;color:#6b5b2e;background:rgba(200,162,74,.16);border:1px solid rgba(200,162,74,.35);border-radius:8px;padding:2px 6px;white-space:nowrap}
+.cc-pact{font-size:12.5px;font-weight:800;color:#0b6b3a;direction:ltr;text-align:right;line-height:1.35}
+.cc-pact-ar{font-size:12.5px;font-weight:800;color:#0b6b3a;line-height:1.4;margin-top:1px}
+.cc-prate{font-size:12px;color:#4d5c53;margin-top:5px}
+.cc-prate span{color:#8a7a4e;font-weight:700}
 .cc-prods .ac{color:#0b6b3a;font-weight:800;direction:ltr;display:block;text-align:right}
 .cc-prods .ac-ar{color:#0b6b3a;font-weight:700;font-size:12px}
 .cc-none{margin:8px 0 0;font-size:12.5px;color:#7a6a3a;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:10px;padding:8px 10px}
@@ -172,6 +180,19 @@
     }).join('');
     return head+note+'<div class="cc-list">'+body+'</div>';
   }
+  var ACTAR={};
+  function arAct(active){
+    if(!active) return '';
+    var parts=String(active).split('+'), out=[];
+    for(var i=0;i<parts.length;i++){
+      var raw=parts[i].replace(/[0-9.,%\s]+$/g,'').trim();
+      var k=raw.toLowerCase();
+      var v=ACTAR[k]||null;
+      if(!v){var alt=Object.keys(ACTAR).filter(function(x){return k.indexOf(x)===0})[0]; if(alt)v=ACTAR[alt];}
+      if(v&&v[0]) out.push(v[0]);
+    }
+    return out.join(' + ');
+  }
   function contentBlock(key){
     var cc=CC[key];
     if(!cc||!cc.entries||!cc.entries.length) return '';
@@ -182,13 +203,17 @@
     var note='<p class="cc-note">'+sum+' — اضغط على أي مشكلة تشوف الأعراض وظروف ظهورها وطرق المكافحة والمستحضرات المسجّلة عليها.</p>';
     var rows=ent.map(function(e){
       var prods=(e.products||[]).map(function(p){
-        return '<tr><td>'+esc(p.trade||'—')+'</td>'
-          +'<td><span class="ac">'+esc(p.active||'—')+'</span>'+(p.active_ar?'<span class="ac-ar">'+esc(p.active_ar)+'</span>':'')+'</td>'
-          +'<td>'+esc(p.rate||'—')+'</td>'
-          +'<td>'+(p.phi||p.phi===0?(p.phi+' يوم'):'—')+'</td></tr>';
+        var aa=p.active_ar||arAct(p.active);
+        return '<div class="cc-pcard">'
+          +'<div class="cc-ptop"><b>'+esc(p.trade||'—')+'</b>'
+          +(p.phi||p.phi===0?'<i class="cc-phi">أمان '+p.phi+' يوم</i>':'')+'</div>'
+          +'<div class="cc-pact">'+esc(p.active||'—')+'</div>'
+          +(aa?'<div class="cc-pact-ar">'+esc(aa)+'</div>':'')
+          +'<div class="cc-prate"><span>المعدل</span> '+esc(p.rate||'—')+'</div>'
+          +'</div>';
       }).join('');
       var prodsHtml = prods
-        ? '<div class="cc-prods"><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th></tr></thead><tbody>'+prods+'</tbody></table></div>'
+        ? '<span class="cc-h">المستحضرات المسجّلة</span><div class="cc-prods">'+prods+'</div>'
         : '<p class="cc-none">مفيش مستحضر مسجّل بالاسم على المشكلة دي في البيانات.</p>';
       var ctl=e.control||{};
       var ctlHtml=(ctl.cultural?'<span class="cc-h">مكافحة زراعية</span><p>'+esc(ctl.cultural)+'</p>':'')
@@ -304,9 +329,9 @@
   var WEEDS={}, CC={}, GROWTH=[];
   function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
   function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
-  Promise.all([jget2('data/crop-content.json?v=567').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}}),jget2('data/growth.json?v=567').catch(function(){return {sections:[]}})]).then(function(res){
+  Promise.all([jget2('data/crop-content.json?v=567').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}}),jget2('data/growth.json?v=567').catch(function(){return {sections:[]}}),jget2('data/actives-ar.json?v=567').catch(function(){return {}})]).then(function(res){
     var crops=res[1]; CC=res[0]||{};
-    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[];
+    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[]; ACTAR=res[4]||{};
     var key=new URLSearchParams(location.search).get('c');
     if(!key){ renderList(crops); return; }
     var c=crops.filter(function(x){return x.key===key})[0];
