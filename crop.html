@@ -246,7 +246,7 @@
     }).join('');
     var _ks=[]; ent.forEach(function(e){var k=e.kind||'غير محدد'; if(_ks.indexOf(k)<0)_ks.push(k);});
     var _chips=_ks.map(function(k){return '<button type="button" class="cc-kf" data-kf="'+esc(k)+'">'+esc(k)+' <b>'+(kinds[k]||0)+'</b></button>';}).join('');
-    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}.cc-kf{padding:6px 10px;font-size:12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}.cc-kf b{font-weight:800;opacity:.65;font-size:11px}.cc-hint{margin:9px 2px 0;font-size:12.5px;color:#5d6b60}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div><p class="cc-hint" id="cc-hint">اختر النوع الأول عشان تشوف أمراض النوع ده بس.</p></div>';
+    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}.cc-kf{padding:6px 10px;font-size:12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}.cc-kf b{font-weight:800;opacity:.65;font-size:11px}.cc-hint{margin:9px 2px 0;font-size:12.5px;color:#5d6b60}.cc-topwrap{display:flex;gap:8px;background:#fff;border:1px solid rgba(11,46,34,.14);border-radius:16px;padding:6px;margin:0 0 14px;box-shadow:0 10px 26px -22px rgba(0,0,0,.7)}.cc-topwrap input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14.5px;padding:11px 10px;color:#0b2e22}.cc-topwrap a{flex:0 0 auto;background:#c9a227;color:#1b1405;font-weight:900;font-size:13.5px;padding:12px 18px;border-radius:12px;text-decoration:none;display:inline-flex;align-items:center}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div><p class="cc-hint" id="cc-hint">اختر النوع الأول عشان تشوف أمراض النوع ده بس.</p></div>';
     return head+note+tools2+'<div class="cc-list">'+rows+'</div>';
   }
   function ccInit(){
@@ -317,6 +317,7 @@
     var pest=cd.filter(function(x){return x.id===c.pest});
     var rest=cd.filter(function(x){return [c.guide,c.disease,c.pest].indexOf(x.id)<0 && x.tag!=='حشائش'});
     var html='';
+    html+='<div class="cc-topwrap"><input id="c-topq" type="search" inputmode="search" autocomplete="off" placeholder="ابحث في '+esc(c.name)+' — مرض أو حشرة أو مستحضر…" aria-label="بحث في '+esc(c.name)+'"><a id="c-topgo" href="#cc">ابحث</a></div>';
     html+=group('دليل الزراعة',guide,'ملف PDF');
     html+=group('الأمراض والآفات',disease,'ملف PDF');
     html+=contentBlock(c.key);
@@ -361,6 +362,16 @@
       q.addEventListener('input',f);
       [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-kf'); kf=(kf===k)?'':k; try{var u=new URL(location.href); if(kf){u.searchParams.set('k',kf);}else{u.searchParams.delete('k');} history.replaceState(null,'',u.toString());}catch(e){} f();});});
       f();
+      var tq=document.getElementById('c-topq');
+      if(tq){
+        tq.addEventListener('input',function(){
+          kf='';
+          try{var u=new URL(location.href); u.searchParams.delete('k'); history.replaceState(null,'',u.toString());}catch(e){}
+          q.value=tq.value; f();
+        });
+        var tg=document.getElementById('c-topgo');
+        if(tg) tg.addEventListener('click',function(ev){ ev.preventDefault(); q.value=tq.value; f(); var sec=document.getElementById('cc'); if(sec) sec.scrollIntoView({block:'start',behavior:'smooth'}); });
+      }
     })();
     ccInit();
   }
