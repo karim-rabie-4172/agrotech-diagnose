@@ -1242,7 +1242,7 @@ header .nav,header .wrap.nav{background:transparent !important}
 .hp-btns .hp-b1{background:#e2c273 !important;color:#1b1405 !important;font-weight:800 !important;opacity:1 !important}
 .hp-btns .hp-b2,.hp-btns .hp-b3{background:#f7f4ec !important;color:#0b2e22 !important;border:1.5px solid #0b2e22 !important;font-weight:800 !important;opacity:1 !important}
 .hp-btns .hp-b3{font-size:13px !important}
-.hp-hero .hp-search input,.hp-hero input[type="search"],.hp-hero input[type="text"]{background:#fff !important;color:#1b1b1b !important;font-weight:600 !important}
+.hp-hero .hp-search input,.hp-hero input[type="search"],.hp-hero input[type="text"]{background:transparent !important;color:#fff !important;font-weight:600 !important}
 .hp-hero .hp-stats span,.hp-hero .hp-stats b{opacity:1 !important}
 /* هيرو الصفحات: مفيش فراغ كبير جوه الهيرو */
 .page-hero>section,.page-hero section{padding:0 !important;margin:0 !important}

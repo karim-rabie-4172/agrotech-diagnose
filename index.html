@@ -103,9 +103,20 @@ html,body{max-width:100%;overflow-x:hidden}
 .hp-sub .gl-q{display:none!important}
 .hp-hero .gl-q{display:none!important}
 .hp-sub{font-size:13.5px;line-height:1.95;color:#eef6f0;margin:0 0 18px;text-shadow:0 1px 8px rgba(0,0,0,.8)}
-.hp-search{display:flex;gap:8px;background:#fff;border-radius:16px;padding:7px;box-shadow:0 24px 48px -30px rgba(0,0,0,.85)}
-.hp-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14.5px;padding:11px 10px;color:var(--ink)}
-.hp-search a{flex:0 0 auto;background:var(--gold);color:#1b1405;font-weight:900;font-size:13.5px;padding:12px 20px;border-radius:12px;text-decoration:none;display:inline-flex;align-items:center}
+.hp-searchwrap{position:relative;margin:0 0 14px;padding:14px 14px 12px;border-radius:20px;background:linear-gradient(180deg,rgba(18,81,58,.66),rgba(9,38,27,.76));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);border:1px solid rgba(255,255,255,.3);box-shadow:0 18px 44px -24px rgba(0,0,0,.85);transition:border-color .18s,box-shadow .18s}
+.hp-searchwrap:focus-within{border-color:rgba(122,232,175,.92);box-shadow:0 0 0 3px rgba(70,200,140,.22),0 18px 44px -24px rgba(0,0,0,.85)}
+.hp-searchlbl{margin:0 4px 8px;font-size:12.5px;font-weight:800;color:rgba(255,255,255,.85);letter-spacing:.2px}
+.hp-search{display:flex;align-items:center;gap:6px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:5px 10px 5px 6px}
+.hp-search .hp-sicon{flex:0 0 auto;color:#e3c469;font-size:17px;line-height:1;display:inline-flex}
+.hp-search input{flex:1;min-width:0;border:0;outline:0;background:transparent !important;box-shadow:none !important;font-family:inherit;font-size:16px;padding:11px 4px;color:#fff}
+.hp-search input::placeholder{color:rgba(255,255,255,.68);opacity:1}
+.hp-search input::-webkit-search-cancel-button{display:none}
+.hp-search .hp-sclr{flex:0 0 auto;width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.14);color:#fff;font-size:15px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center;font-family:inherit}
+.hp-search .hp-sclr.on{display:inline-flex}
+.hp-search a{flex:0 0 auto;background:#c9a227;color:#1b1405;font-weight:900;font-size:13.5px;padding:11px 18px;border-radius:11px;text-decoration:none;display:inline-flex;align-items:center}
+.hp-searchwrap .hp-box{background:rgba(8,34,24,.94);border:1px solid rgba(255,255,255,.22);border-radius:14px;margin:10px 0 0;padding:8px 6px}
+.hp-searchwrap .hp-box a,.hp-searchwrap .hp-box b{color:#fff}
+.hp-searchwrap .hp-st{color:rgba(255,255,255,.72)}
 .hp-box{margin-top:10px;background:#fff;border-radius:14px;padding:4px 12px 10px;max-height:54vh;overflow:auto;box-shadow:0 24px 48px -34px rgba(0,0,0,.85)}
 .hp-box[hidden]{display:none}
 .hp-st{font-size:11.5px;font-weight:800;color:#6b7a70;margin:8px 2px 0}
@@ -303,13 +314,18 @@ html,body{max-width:100%;overflow-x:hidden}
       <a class="hp-b4" href="gallery-book5.html?v=567">أمراض النبات — موسوعة الصور</a>
       <a class="hp-b4" href="pgrbook.html?v=567">المواد الفعالة والأحماض الأمينية</a>
     </div>
-    <div class="hp-search">
-      <input id="hp-q" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="اسم محصول أو مرض أو حشرة" aria-label="بحث في المكتبة">
-      <a id="hp-go" href="library.html">ابحث</a>
-    </div>
-    <div class="hp-box" id="hp-box" hidden>
-      <div id="hp-res"></div>
-      <p class="hp-st" id="hp-st">اكتب حرفين على الأقل — عربي أو إنجليزي.</p>
+    <div class="hp-searchwrap">
+      <p class="hp-searchlbl">دوّر في مكتبة أجروتك</p>
+      <div class="hp-search">
+        <span class="hp-sicon" aria-hidden="true">⌕</span>
+        <input id="hp-q" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="اسم محصول أو مرض أو حشرة" aria-label="بحث في المكتبة">
+        <button type="button" class="hp-sclr" id="hp-clr" aria-label="مسح">×</button>
+        <a id="hp-go" href="library.html">ابحث</a>
+      </div>
+      <div class="hp-box" id="hp-box" hidden>
+        <div id="hp-res"></div>
+        <p class="hp-st" id="hp-st">اكتب حرفين على الأقل — عربي أو إنجليزي.</p>
+      </div>
     </div>
     <div class="hp-below">
       <div class="hp-chips-row hp-chips-grid"><a href="crops.html">المحاصيل</a><a href="diseases-index.html">الأمراض</a><a href="products.html">المستحضرات</a><a href="actives.html">المواد الفعالة</a></div>
@@ -1058,10 +1074,6 @@ html,body{max-width:100%;overflow-x:hidden}
 /* شرائح وأرقام وبحث الهيرو شفافين زي السكرين */
 .hp-hero .hp-chips-row a{background:rgba(11,46,34,.42) !important;border:1px solid rgba(255,255,255,.45) !important;color:#fff !important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
 .hp-hero .hp-stats a{background:rgba(11,46,34,.38) !important;border:1px solid rgba(255,255,255,.35) !important;color:#fff !important;-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-.hp-hero .hp-search{background:rgba(255,255,255,.86) !important;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 10px 26px -18px rgba(0,0,0,.7) !important}
-.hp-hero .hp-search input{background:transparent !important;color:#1b1b1b !important;font-weight:600 !important}
-.hp-hero .hp-search input::placeholder{color:#6b7a72 !important;opacity:1 !important}
-.hp-hero .hp-search a{background:#c9a227 !important;color:#1b1405 !important}
 .hp-hero .hp-stats b{color:#fff !important;text-shadow:0 1px 6px rgba(0,0,0,.6) !important}
 .hp-hero .hp-stats span{color:#e9f2ec !important;text-shadow:0 1px 6px rgba(0,0,0,.6) !important}
 </style>
@@ -1082,6 +1094,12 @@ html,body{max-width:100%;overflow-x:hidden}
     if(go) go.href='library.html?q='+encodeURIComponent(v);
     if(e) e.preventDefault();
     location.href=go.href;
+  }
+  var clr=document.getElementById('hp-clr');
+  if(clr&&q){
+    function sync(){ if(clr) clr.className='hp-sclr'+(q.value.trim()?' on':''); }
+    q.addEventListener('input',sync); sync();
+    clr.addEventListener('click',function(){ q.value=''; if(box) box.hidden=true; sync(); q.focus(); });
   }
   if(go) go.addEventListener('click',submit);
   if(q) q.addEventListener('keydown',function(e){ if(e.key==='Enter') submit(e); });
