@@ -254,6 +254,18 @@
    "entry": "weed-pigweed",
    "title": "عرف الديك",
    "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/ralstonia-solanacearum.jpg",
+   "entry": "bacterial_wilt",
+   "title": "الذبول البكتيري",
+   "kind": "بكتيريا"
+  },
+  {
+   "src": "images/photos/species/verticillium-dahliae.jpg",
+   "entry": "verticillium_wilt",
+   "title": "ذبول الفرتيسيليوم",
+   "kind": "فطر"
   }
  ],
  "tomato": [
@@ -772,6 +784,18 @@
    "entry": "weed-pigweed",
    "title": "عرف الديك",
    "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/cuscuta-campestris.jpg",
+   "entry": "weed-dodder",
+   "title": "الحامول",
+   "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/eleusine-indica.jpg",
+   "entry": "weed-goosegrass",
+   "title": "نجيل الهند",
+   "kind": "حشيشة"
   }
  ],
  "pepper": [
@@ -801,6 +825,18 @@
    "entry": "green_stink_bug",
    "title": "البق الأخضر",
    "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/ralstonia-solanacearum.jpg",
+   "entry": "bacterial_wilt",
+   "title": "الذبول البكتيري",
+   "kind": "بكتيريا"
+  },
+  {
+   "src": "images/photos/species/verticillium-dahliae.jpg",
+   "entry": "verticillium_wilt",
+   "title": "ذبول الفرتيسيليوم",
+   "kind": "فطر"
   }
  ],
  "onion": [
@@ -1082,6 +1118,12 @@
    "entry": "fruit_fly",
    "title": "ذبابة الفاكهة",
    "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/sorghum-halepense.jpg",
+   "entry": "weed-johnsongrass",
+   "title": "الزمير",
+   "kind": "حشيشة"
   }
  ],
  "mango": [
@@ -1375,6 +1417,12 @@
    "entry": "green_stink_bug",
    "title": "البق الأخضر",
    "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/cuscuta-campestris.jpg",
+   "entry": "weed-dodder",
+   "title": "الحامول",
+   "kind": "حشيشة"
   }
  ],
  "cauliflower": [
@@ -1521,6 +1569,24 @@
    "entry": "weed-pigweed",
    "title": "عرف الديك",
    "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/verticillium-dahliae.jpg",
+   "entry": "verticillium_wilt",
+   "title": "ذبول الفرتيسيليوم",
+   "kind": "فطر"
+  },
+  {
+   "src": "images/photos/species/eleusine-indica.jpg",
+   "entry": "weed-goosegrass",
+   "title": "نجيل الهند",
+   "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/sorghum-halepense.jpg",
+   "entry": "weed-johnsongrass",
+   "title": "الزمير",
+   "kind": "حشيشة"
   }
  ],
  "wheat": [
@@ -1595,6 +1661,12 @@
    "entry": "weed-sweetclover",
    "title": "الحندقوق",
    "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/capsella-bursa-pastoris.jpg",
+   "entry": "weed-shepherds-purse",
+   "title": "كيس الراعي",
+   "kind": "حشيشة"
   }
  ],
  "hibiscus": [
@@ -1651,6 +1723,18 @@
    "entry": "عفن-الجذور-في-قصب-السكر",
    "title": "عفن الجذور فى قصب السكر",
    "kind": "مرض فطري"
+  },
+  {
+   "src": "images/photos/species/sesamia-cretica.jpg",
+   "entry": "corn_stem_borer",
+   "title": "حفار ساق الذرة",
+   "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/sorghum-halepense.jpg",
+   "entry": "weed-johnsongrass",
+   "title": "الزمير",
+   "kind": "حشيشة"
   }
  ],
  "apple": [
@@ -1751,6 +1835,12 @@
    "entry": "دوده-اوراق-الزيتون",
    "title": "دودة أوراق الزيتون",
    "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/verticillium-dahliae.jpg",
+   "entry": "verticillium_wilt",
+   "title": "ذبول الفرتيسيليوم",
+   "kind": "فطر"
   }
  ],
  "pear": [
@@ -1817,6 +1907,24 @@
    "entry": "weed-pigweed",
    "title": "عرف الديك",
    "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/sesamia-cretica.jpg",
+   "entry": "corn_stem_borer",
+   "title": "حفار ساق الذرة",
+   "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/eleusine-indica.jpg",
+   "entry": "weed-goosegrass",
+   "title": "نجيل الهند",
+   "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/sorghum-halepense.jpg",
+   "entry": "weed-johnsongrass",
+   "title": "الزمير",
+   "kind": "حشيشة"
   }
  ],
  "berseem": [
@@ -1842,6 +1950,18 @@
    "src": "images/photos/species/melilotus-indicus.jpg",
    "entry": "weed-sweetclover",
    "title": "الحندقوق",
+   "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/cuscuta-campestris.jpg",
+   "entry": "weed-dodder",
+   "title": "الحامول",
+   "kind": "حشيشة"
+  },
+  {
+   "src": "images/photos/species/capsella-bursa-pastoris.jpg",
+   "entry": "weed-shepherds-purse",
+   "title": "كيس الراعي",
    "kind": "حشيشة"
   }
  ],
@@ -1961,6 +2081,18 @@
    "entry": "green_stink_bug",
    "title": "البق الأخضر",
    "kind": "حشرة"
+  },
+  {
+   "src": "images/photos/species/ralstonia-solanacearum.jpg",
+   "entry": "bacterial_wilt",
+   "title": "الذبول البكتيري",
+   "kind": "بكتيريا"
+  },
+  {
+   "src": "images/photos/species/verticillium-dahliae.jpg",
+   "entry": "verticillium_wilt",
+   "title": "ذبول الفرتيسيليوم",
+   "kind": "فطر"
   }
  ],
  "sweetpotato": [
@@ -2089,6 +2221,14 @@
    "entry": "fruit_fly",
    "title": "ذبابة الفاكهة",
    "kind": "حشرة"
+  }
+ ],
+ "barley": [
+  {
+   "src": "images/photos/species/capsella-bursa-pastoris.jpg",
+   "entry": "weed-shepherds-purse",
+   "title": "كيس الراعي",
+   "kind": "حشيشة"
   }
  ]
 }
