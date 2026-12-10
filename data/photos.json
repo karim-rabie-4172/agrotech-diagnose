@@ -3,35 +3,41 @@
   {
    "src": "images/disease-crops/potato-blackleg-field.webp",
    "entry": "الساق-السوداء-البلاك-ليج",
-   "title": "الساق السوداء (البلاك ليج) — نبات ذابل في الحقل"
+   "title": "الساق السوداء (البلاك ليج) — نبات ذابل في الحقل",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/potato-blackleg-tuber.webp",
    "entry": "الساق-السوداء-البلاك-ليج",
-   "title": "الساق السوداء — إصابة الدرنة"
+   "title": "الساق السوداء — إصابة الدرنة",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/potato-alternaria-slide.webp",
    "entry": "التبقع-البني-الترناريا-الترناتا",
-   "title": "التبقع البني (الترناريا) على أوراق البطاطس"
+   "title": "التبقع البني (الترناريا) على أوراق البطاطس",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/potato-leaf-curl.webp",
    "entry": "products-no-pest",
    "title": "تجعد أوراق البطاطس",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/potato-leaf-spots-mg.webp",
    "entry": "products-no-pest",
    "title": "تبقعات على ورق البطاطس",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/potato-leaf-underside-spots.webp",
    "entry": "products-no-pest",
    "title": "تبقعات على السطح السفلي لورق البطاطس",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/photos/potato/k-bfc1834e.webp",
@@ -43,11 +49,11 @@
    "src": "images/photos/potato/k-caa965d9.webp",
    "entry": "الندوه-المتاخره",
    "title": "الندوة المتأخرة على ورق البطاطس",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-0b5677ec.webp",
-   "entry": "herbicide-injury",
+   "entry": "اضرار-مبيد-الجليفوسيت-Glyphosate-علي-الدرنات",
    "title": "تأثير مبيدات الحشائش على درنات البطاطس",
    "kind": "سمية كيميائية"
   },
@@ -59,19 +65,19 @@
   },
   {
    "src": "images/photos/potato/k-aff2d068.webp",
-   "entry": "التبقع-البني-الترناريا",
+   "entry": "التبقع-البني-الترناريا-الترناتا",
    "title": "التبقع البني (الترناريا) على البطاطس",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-219c89ca.webp",
    "entry": "الريزوكتونيا",
    "title": "تقرحات ريزوكتونيا على الساق",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-c6c82238.webp",
-   "entry": "ozone-injury",
+   "entry": "اضرار-الاوزون-علي-اوراق-البطاطس",
    "title": "تأثير الأوزون على أوراق البطاطس (بيتشابه مع نقص عنصر)",
    "kind": "سمية كيميائية"
   },
@@ -85,13 +91,13 @@
    "src": "images/photos/potato/k-f1acec6b.webp",
    "entry": "الريزوكتونيا",
    "title": "ريزوكتونيا على قاعدة الساق — صورة تانية",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-959ecb0d.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة على البطاطس — صورة تانية",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-a088b11b.webp",
@@ -103,17 +109,17 @@
    "src": "images/photos/potato/k-b0457ce6.webp",
    "entry": "pythium-leak",
    "title": "البثيوم Pythium leak",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-862f5ddc.webp",
    "entry": "spongospora",
    "title": "الجرب المسحوقي Spongospora subterranea",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-e504d14b.webp",
-   "entry": "blackleg",
+   "entry": "الساق-السوداء-البلاك-ليج",
    "title": "عفن الساق الأسود (بكتيري مش فطري)",
    "kind": "بكتيريا"
   },
@@ -121,47 +127,75 @@
    "src": "images/photos/potato/k-cf3caf3c.webp",
    "entry": "الريزوكتونيا",
    "title": "القشرة السوداء وتقرح الساق على الدرنات",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-2064a099.webp",
    "entry": "الندوه-المتاخره",
    "title": "اللفحة المتأخرة على الدرنة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-46d16222.webp",
-   "entry": "fusarium-dry-rot",
+   "entry": "الفيوزاريوم",
    "title": "العفن الجاف (فيوزاريوم) على الدرنة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/potato/k-f0f3f7b9.webp",
    "entry": "الريزوكتونيا",
    "title": "القشرة السوداء على الدرنة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
+  },
+  {
+   "src": "images/photos/potato/k-b15e54ce.webp",
+   "entry": "الجرب-العادي",
+   "title": "الجرب العادي (Streptomyces scabiei) على الدرنة",
+   "kind": "مرض فطري"
+  },
+  {
+   "src": "images/photos/potato/k-019a12a8.webp",
+   "entry": "pink-rot",
+   "title": "العفن الوردي (Phytophthora erythroseptica)",
+   "kind": "مرض فطري"
+  },
+  {
+   "src": "images/photos/potato/k-8f3bcb28.webp",
+   "entry": "الريزوكتونيا",
+   "title": "القشرة السوداء على الدرنة — صورة تالتة",
+   "kind": "مرض فطري"
+  },
+  {
+   "src": "images/photos/potato/k-225a2a3b.webp",
+   "entry": "التبقع-البني-الترناريا-الترناتا",
+   "title": "التبقع البني (الترناريا) — صورة تانية",
+   "kind": "مرض فطري"
   }
  ],
  "tomato": [
   {
    "src": "images/disease-crops/tomato-gray-mold-canker.webp",
    "entry": "العفن-الرمادي-علي-الطماطم",
-   "title": "العفن الرمادي — تقرح على الساق"
+   "title": "العفن الرمادي — تقرح على الساق",
+   "kind": "مرض فطري"
   },
   {
    "src": "images/disease-crops/tomato-gray-mold-ghost.webp",
    "entry": "العفن-الرمادي-علي-الطماطم",
-   "title": "العفن الرمادي — بقعة باهتة على الثمرة"
+   "title": "العفن الرمادي — بقعة باهتة على الثمرة",
+   "kind": "مرض فطري"
   },
   {
    "src": "images/disease-crops/tomato-gray-mold-leaf.webp",
    "entry": "العفن-الرمادي-علي-الطماطم",
-   "title": "العفن الرمادي — إصابة الورقة"
+   "title": "العفن الرمادي — إصابة الورقة",
+   "kind": "مرض فطري"
   },
   {
    "src": "images/disease-crops/tomato-leaf-tswv.webp",
    "entry": "فيروس-تبقع-اوراق-الطماطم-TSWV",
-   "title": "فيروس تبقع أوراق الطماطم (TSWV) على الورقة"
+   "title": "فيروس تبقع أوراق الطماطم (TSWV) على الورقة",
+   "kind": "غير محدد"
   },
   {
    "src": "images/photos/tomato/c-bacterial_wilt.webp",
@@ -263,19 +297,19 @@
    "src": "images/photos/tomato/k-6bffdfc1.webp",
    "entry": "البياض-الدقيقي-علي-الطماطم",
    "title": "البياض الدقيقي على ورق الطماطم",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-c305a20f.webp",
    "entry": "العفن-الرمادي-علي-الطماطم",
    "title": "البوتريتس على ساق الطماطم",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-921fb5be.webp",
    "entry": "البياض-الدقيقي-علي-الطماطم",
    "title": "البياض الدقيقي — صورة تانية",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-663463fd.webp",
@@ -293,7 +327,7 @@
    "src": "images/photos/tomato/k-158d6808.webp",
    "entry": "cladosporium-leaf-mold",
    "title": "التبقع الزيتوني (الكلادوسبوريوم) على الورق",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-f19127a2.webp",
@@ -305,19 +339,19 @@
    "src": "images/photos/tomato/k-1bc779eb.webp",
    "entry": "verticillium_wilt",
    "title": "الفرتسيليوم — احتراق على شكل حرف V",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-d664e21e.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة على الثمرة (مش عفن طرف زهري)",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-7be975fc.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة — بقع على الورق",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-e5525252.webp",
@@ -329,7 +363,7 @@
    "src": "images/photos/tomato/k-05371c87.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة على الثمرة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-c7e3a8fd.webp",
@@ -353,7 +387,7 @@
    "src": "images/photos/tomato/k-7671d017.webp",
    "entry": "انثراكنوز-الطماطم",
    "title": "الأنثراكنوز على الثمار",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-7e3ac165.webp",
@@ -365,7 +399,7 @@
    "src": "images/photos/tomato/k-d773a313.webp",
    "entry": "انثراكنوز-الطماطم",
    "title": "الأنثراكنوز على الطماطم — لقطة قريبة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-9121d7a8.webp",
@@ -377,7 +411,7 @@
    "src": "images/photos/tomato/k-5bc64ef3.webp",
    "entry": "انثراكنوز-الطماطم",
    "title": "الأنثراكنوز على الطماطم — صورة تالتة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-bf60ec0b.webp",
@@ -401,13 +435,13 @@
    "src": "images/photos/tomato/k-baf28863.webp",
    "entry": "انثراكنوز-الطماطم",
    "title": "الأنثراكنوز (Colletotrichum coccodes) على الثمرة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-050f9dac.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة على عنق الثمرة",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-bd691cf6.webp",
@@ -425,19 +459,19 @@
    "src": "images/photos/tomato/k-260af610.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة على الورقة — صورة تانية",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-71943814.webp",
    "entry": "septoria-leaf-spot",
    "title": "تبقع السبتوري (Septoria leaf spot)",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-d1ee2b77.webp",
    "entry": "الندوه-المبكره-البدريه",
    "title": "الندوة المبكرة على الساق",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-a5b937d3.webp",
@@ -455,7 +489,7 @@
    "src": "images/photos/tomato/k-ced71923.webp",
    "entry": "septoria-leaf-spot",
    "title": "التبقع السبتوري على الطماطم — صورة تانية",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-246c25a1.webp",
@@ -467,7 +501,7 @@
    "src": "images/photos/tomato/k-4863eaf7.webp",
    "entry": "العفن-الرمادي-علي-الطماطم",
    "title": "البوترايتس على الطماطم — صورة تانية",
-   "kind": "فطري"
+   "kind": "مرض فطري"
   },
   {
    "src": "images/photos/tomato/k-866ece77.webp",
@@ -480,6 +514,108 @@
    "entry": "tobrfv",
    "title": "ToBRFV — بقع بنية على ثمار خضراء",
    "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-a070cf1d-1.webp",
+   "entry": "torradovirus",
+   "title": "حلقة نخرية على الثمرة (ToANV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-a070cf1d-2.webp",
+   "entry": "torradovirus",
+   "title": "نخر عند قاعدة الوريقات (ToMarV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-a070cf1d-3.webp",
+   "entry": "torradovirus",
+   "title": "نخر في الوريقات على نبات مصاب (ToMarV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-a070cf1d-4.webp",
+   "entry": "torradovirus",
+   "title": "تشوه ونخر الأوراق العلوية (ToMarV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-be220076-1.webp",
+   "entry": "torradovirus",
+   "title": "نخر وتشققات على الثمار (ToTV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-be220076-2.webp",
+   "entry": "torradovirus",
+   "title": "تشقق جلدي على عنقود ثمار (ToTV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-be220076-3.webp",
+   "entry": "torradovirus",
+   "title": "نخر في الوريقات (ToNDV)",
+   "kind": "فيروس"
+  },
+  {
+   "src": "images/photos/tomato/k-1ffa46a2-1.webp",
+   "entry": "fruit-pox",
+   "title": "نقاط خضراء داكنة على ثمرة خضراء — Fruit pox",
+   "kind": "اضطراب وراثي"
+  },
+  {
+   "src": "images/photos/tomato/k-1ffa46a2-2.webp",
+   "entry": "fruit-pox",
+   "title": "بقع نخرية على ثمرة حمراء — Fruit pox",
+   "kind": "اضطراب وراثي"
+  },
+  {
+   "src": "images/photos/tomato/k-1ffa46a2-3.webp",
+   "entry": "gold-fleck",
+   "title": "نقاط داكنة على ثمرة خضراء — Gold fleck",
+   "kind": "اضطراب وراثي"
+  },
+  {
+   "src": "images/photos/tomato/k-1ffa46a2-4.webp",
+   "entry": "gold-fleck",
+   "title": "نقاط ذهبية على ثمرة ناضجة — Gold fleck",
+   "kind": "اضطراب وراثي"
+  },
+  {
+   "src": "images/photos/tomato/k-b8fb3658-1.webp",
+   "entry": "yellow-shoulder",
+   "title": "اصفرار الكتف Yellow shoulder",
+   "kind": "اضطراب بيئي"
+  },
+  {
+   "src": "images/photos/tomato/k-b8fb3658-2.webp",
+   "entry": "zippering",
+   "title": "تشقق Zippering مع بروز المشيمة",
+   "kind": "اضطراب بيئي"
+  },
+  {
+   "src": "images/photos/tomato/k-b8fb3658-3.webp",
+   "entry": "zippering",
+   "title": "ندبة نخرية رفيعة مع بقايا البتلات — Zippering",
+   "kind": "اضطراب بيئي"
+  },
+  {
+   "src": "images/photos/tomato/k-656542cd-1.webp",
+   "entry": "bacterial-canker",
+   "title": "اصفرار ونخر على حواف الورقة — التقرح البكتيري",
+   "kind": "بكتيريا"
+  },
+  {
+   "src": "images/photos/tomato/k-656542cd-2.webp",
+   "entry": "bacterial-canker",
+   "title": "اصفرار ونخر بين العروق في صوبة",
+   "kind": "بكتيريا"
+  },
+  {
+   "src": "images/photos/tomato/k-656542cd-3.webp",
+   "entry": "bacterial-canker",
+   "title": "نخر بين العروق على ورقة",
+   "kind": "بكتيريا"
   }
  ],
  "pepper": [
@@ -487,36 +623,42 @@
    "src": "images/disease-crops/pepper-leaf-white-specks.webp",
    "entry": "products-no-pest",
    "title": "بقع بيضاء على ورق الفلفل",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/pepper-white-patches-leaf.webp",
    "entry": "products-no-pest",
    "title": "بقع بيضاء كبيرة على ورق الفلفل",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/pepper-pod-insects.webp",
    "entry": "products-no-pest",
    "title": "حشرات على قرون الفلفل",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   }
  ],
  "onion": [
   {
    "src": "images/disease-crops/white-rot-field.webp",
    "entry": "العفن-الابيض",
-   "title": "العفن الأبيض — نباتات ذابلة في الحقل"
+   "title": "العفن الأبيض — نباتات ذابلة في الحقل",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/white-rot-bulb-base.webp",
    "entry": "العفن-الابيض",
-   "title": "العفن الأبيض — نمو أبيض على قاعدة البصلة"
+   "title": "العفن الأبيض — نمو أبيض على قاعدة البصلة",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/white-rot-garlic-bulbs.webp",
    "entry": "العفن-الابيض",
-   "title": "العفن الأبيض — إصابة رؤوس الثوم"
+   "title": "العفن الأبيض — إصابة رؤوس الثوم",
+   "kind": "غير محدد"
   }
  ],
  "garlic": [
@@ -524,20 +666,23 @@
    "src": "images/disease-crops/white-rot-garlic-bulbs.webp",
    "entry": "products-no-pest",
    "title": "العفن الأبيض على رؤوس الثوم",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   }
  ],
  "strawberry": [
   {
    "src": "images/disease-crops/strawberry-crown-cut.webp",
    "entry": "اعفان-الجذور",
-   "title": "أعفان الجذور — مقطع في تاج الفراولة"
+   "title": "أعفان الجذور — مقطع في تاج الفراولة",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/strawberry-fruit-insects.webp",
    "entry": "products-no-pest",
    "title": "حشرات على ثمار الفراولة",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   }
  ],
  "beans": [
@@ -545,19 +690,22 @@
    "src": "images/disease-crops/sclerotinia-bean-stem.webp",
    "entry": "products-no-pest",
    "title": "العفن الأبيض (الاسكلروتيني) على ساق الفاصوليا",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/sclerotinia-bean-pods.webp",
    "entry": "products-no-pest",
    "title": "العفن الأبيض على قرون الفاصوليا",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/sclerotinia-field.webp",
    "entry": "products-no-pest",
    "title": "العفن الأبيض — بقع ذابلة في الحقل",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   }
  ],
  "citrus": [
@@ -565,13 +713,15 @@
    "src": "images/disease-crops/citrus-leaf-mines.webp",
    "entry": "products-no-pest",
    "title": "أنفاق على ورق الموالح",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   },
   {
    "src": "images/disease-crops/citrus-yellow-leaves.webp",
    "entry": "products-no-pest",
    "title": "اصفرار ورق الموالح",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   }
  ],
  "mango": [
@@ -579,7 +729,8 @@
    "src": "images/disease-crops/mango-fruit-stem-end.webp",
    "entry": "products-no-pest",
    "title": "نقص الكالسيوم في المانجو",
-   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش"
+   "ctl": "المستحضرات المسجّلة على المحصول (البيانات مش بتسمّي المرض) — التشخيص مش مؤكد، راجع التشخيص قبل الرش",
+   "kind": "غير محدد"
   }
  ]
 }

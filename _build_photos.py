@@ -20,7 +20,7 @@ content = load('crop-content.json')
 photos = load('photos.json') if os.path.exists(os.path.join(DATA, 'photos.json')) else {}
 groups = load('photo-groups.json') if os.path.exists(os.path.join(DATA, 'photo-groups.json')) else {}
 KINDS = load('entry-kinds.json') if os.path.exists(os.path.join(DATA, 'entry-kinds.json')) else {}
-KORDER = ['مرض فطري', 'بكتيريا', 'فيروس', 'نيماتودا', 'أكاروس', 'حشرة', 'نقص عنصري', 'فسيولوجي', 'سمية كيميائية', 'حشيشة', 'غير محدد']
+KORDER = ['مرض فطري', 'بكتيريا', 'فيروس', 'نيماتودا', 'أكاروس', 'حشرة', 'نقص عنصري', 'فسيولوجي', 'اضطراب وراثي', 'اضطراب بيئي', 'سمية كيميائية', 'حشيشة', 'غير محدد']
 
 HEAD = '''<!DOCTYPE html>
 <html lang="ar" dir="rtl">

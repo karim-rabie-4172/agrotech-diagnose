@@ -7178,6 +7178,118 @@
      }
     ],
     "products_note": ""
+   },
+   {
+    "id": "plrv",
+    "name_ar": "فيروس التفاف أوراق البطاطس",
+    "name_en": "Potato leafroll virus (PLRV)",
+    "scientific": "Polerovirus",
+    "kind": "فيروس",
+    "symptoms": "التفاف الأوراق العلوية وتصلبها مع اصفرار الحواف وتقزم النبات. في الدرنات نكروز داخلي بني. ينتقل بالمن.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "pythium-leak",
+    "name_ar": "تسريب الدرنة (البثيوم)",
+    "name_en": "Pythium leak",
+    "scientific": "Pythium spp.",
+    "kind": "فطري",
+    "symptoms": "عفن طري مائي في الدرنة مع رائحة كريهة وسيلان سائل وقشرة سهلة الانفصال.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "spongospora",
+    "name_ar": "الجرب المسحوقي",
+    "name_en": "Powdery scab",
+    "scientific": "Spongospora subterranea",
+    "kind": "فطري",
+    "symptoms": "نتوءات جرب صغيرة على الدرنة تتحول لكتل مسحوقية بنية، مع تقرح في الجذور.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "الجرب-العادي",
+    "name_ar": "الجرب العادي",
+    "name_en": "Common scab",
+    "scientific": "Streptomyces scabiei",
+    "kind": "فطري",
+    "symptoms": "ندب فلينية أو تقرحات سطحية داكنة على الدرنة، سطحية ولا تتغلغل في اللب.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "pink-rot",
+    "name_ar": "العفن الوردي",
+    "name_en": "Pink rot",
+    "scientific": "Phytophthora erythroseptica",
+    "kind": "فطري",
+    "symptoms": "عفن طري في الدرنة يتحول للون الوردي عند تعرض اللحم للهواء بعد القطع مع رائحة كريهة.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "gibberellin-injury",
+    "name_ar": "تأثير الجبريلك على الدرنات",
+    "name_en": "Gibberellic acid injury",
+    "scientific": "سمية هرمونية",
+    "kind": "سمية كيميائية",
+    "symptoms": "إنبات مبكر وتكوين درنات هوائية ونموات على سطح الدرنة الأم.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "نقص-ماغنسيوم",
+    "name_ar": "نقص الماغنسيوم",
+    "name_en": "Magnesium deficiency",
+    "scientific": "نقص عنصري",
+    "kind": "نقص عنصري",
+    "symptoms": "اصفرار بين العروق في الأوراق السفلية مع بقاء العروق خضراء، وقد يظهر تلون بنفسجي مع النقص الشديد.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
    }
   ]
  },
@@ -15821,6 +15933,246 @@
     ],
     "products": [],
     "products_note": ""
+   },
+   {
+    "id": "tobrfv",
+    "name_ar": "تجعد واصفرار ثمار الطماطم البني",
+    "name_en": "Tomato brown rugose fruit virus (ToBRFV)",
+    "scientific": "Tobamovirus",
+    "kind": "فيروس",
+    "symptoms": "بقع بنية أو صفراء غير منتظمة على الثمار مع تجعد وخشونة سطحها، واصفرار أو تبرقش الأوراق وتشوه القمم النامية. الفيروس شديد الانتقال بالمعدات والعصارة.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "cladosporium-leaf-mold",
+    "name_ar": "التبقع الزيتوني (الكلادوسبوريوم)",
+    "name_en": "Tomato leaf mould",
+    "scientific": "Cladosporium fulvum",
+    "kind": "فطري",
+    "symptoms": "بقع صفراء باهتة على السطح العلوي للورقة يقابلها نمو زيتوني مخملي على السطح السفلي، تتسع وتلتحم ثم تجف الورقة.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "phytoplasma",
+    "name_ar": "الفيتوبلازما",
+    "name_en": "Phytoplasma",
+    "scientific": "Candidatus Phytoplasma solani",
+    "kind": "بكتيريا",
+    "symptoms": "اصفرار أو احمرار الأوراق العلوية وانتصابها وتصلبها، تشوه الأزهار (تورد الأزهار) وقلة العقد.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "blossom-end-rot",
+    "name_ar": "عفن الطرف الزهري",
+    "name_en": "Blossom-end rot",
+    "scientific": "نقص كالسيوم (فسيولوجي)",
+    "kind": "نقص عنصري",
+    "symptoms": "بقعة مائية ثم داكنة غائرة في طرف الثمرة المقابل للعنق تتحول لنسيج جلدي أسود. مرتبط بنقص الكالسيوم في الثمرة وتذبذب الري.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "bacterial-canker",
+    "name_ar": "التقرح البكتيري",
+    "name_en": "Bacterial canker",
+    "scientific": "Clavibacter michiganensis subsp. michiganensis",
+    "kind": "بكتيريا",
+    "symptoms": "ذبول طرفي للأوراق مع اصفرار ونخر على الحواف، تقرح بني على الساق والعرق الوسط، وبقع على الثمار بحلقة بيضاء.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "blotchy-ripening",
+    "name_ar": "النضج المتبقع",
+    "name_en": "Blotchy ripening",
+    "scientific": "فسيولوجي (بوتاسيوم/حرارة/نيتروجين)",
+    "kind": "نقص عنصري",
+    "symptoms": "بقع خضراء أو صفراء غير منتظمة على الثمرة الناضجة مع تلين غير متساوٍ. مرتبط بنقص البوتاسيوم والحرارة المرتفعة وزيادة النيتروجين.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "septoria-leaf-spot",
+    "name_ar": "تبقع السبتوري",
+    "name_en": "Septoria leaf spot",
+    "scientific": "Septoria lycopersici",
+    "kind": "فطري",
+    "symptoms": "بقع صغيرة دائرية رمادية بمركز فاتح وحافة داكنة على الأوراق السفلية، تتسع وتندمج ثم يصفر الورق ويجف ويسقط.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "tswv",
+    "name_ar": "الذبول المتبقع",
+    "name_en": "Tomato spotted wilt virus (TSWV)",
+    "scientific": "Orthotospovirus",
+    "kind": "فيروس",
+    "symptoms": "بقع نخرية بنية دائرية على الثمار والأوراق مع تبرقش وذبول القمم. ينتقل بالتربس.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "alfalfa-mosaic-virus",
+    "name_ar": "فيروس الألفا موزايك",
+    "name_en": "Alfalfa mosaic virus (AMV)",
+    "scientific": "Alfamovirus",
+    "kind": "فيروس",
+    "symptoms": "بقع صفراء ليمونية وتبرقش على الأوراق، وتلون بني أو بنفسجي متبقع على الثمار الخضراء.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "torradovirus",
+    "name_ar": "فيروسات التوردادو",
+    "name_en": "Torradoviruses (ToTV / ToANV / ToMarV)",
+    "scientific": "Torradovirus",
+    "kind": "فيروس",
+    "symptoms": "بقع نخرية بنية وتشققات جلدية على الثمار، حلقة نخرية على الثمار الخضراء، ونخر عند قاعدة الوريقات وتشوه القمم.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "fruit-pox",
+    "name_ar": "الفروت بوكس",
+    "name_en": "Fruit pox",
+    "scientific": "اضطراب وراثي",
+    "kind": "اضطراب وراثي",
+    "symptoms": "نقاط خضراء داكنة صغيرة على الثمار الخضراء تتحول لبقع نخرية على الثمار الحمراء. مرتبط بالصنف.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "gold-fleck",
+    "name_ar": "الذهب المتناثر",
+    "name_en": "Gold fleck",
+    "scientific": "اضطراب وراثي",
+    "kind": "اضطراب وراثي",
+    "symptoms": "نقاط داكنة خضراء على الثمار الخضراء تصبح نقاطاً ذهبية على الثمار الناضجة. مرتبط بالصنف.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "yellow-shoulder",
+    "name_ar": "اصفرار الكتف",
+    "name_en": "Yellow shoulder",
+    "scientific": "اضطراب بيئي",
+    "kind": "اضطراب بيئي",
+    "symptoms": "بقاء منطقة الكتف حول العنق صفراء أو خضراء عند نضج الثمرة مع تلين غير متساوٍ. مرتبط بالحرارة المرتفعة والإجهاد المائي ونقص البوتاسيوم.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "zippering",
+    "name_ar": "تشقق الزيبيرينج",
+    "name_en": "Zippering",
+    "scientific": "اضطراب بيئي",
+    "kind": "اضطراب بيئي",
+    "symptoms": "خط بني ضيق يمتد من العنق للطرف الزهري مع بقايا بتلات ملتصقة، وقد يظهر نخر أو شق في جدار الثمرة.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
+   },
+   {
+    "id": "catfacing",
+    "name_ar": "كات فيس (وجه القطة)",
+    "name_en": "Catfacing",
+    "scientific": "فسيولوجي",
+    "kind": "فسيولوجي",
+    "symptoms": "تشوه شديد في شكل الثمرة مع فجوات وتجاعيد في الطرف الزهري. مرتبط ببرودة الجو أثناء التزهير واضطراب التلقيح.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "غير متوفر",
+     "biological": "غير متوفر",
+     "chemical": "غير متوفر"
+    },
+    "control_extra": "",
+    "products": []
    }
   ]
  },
