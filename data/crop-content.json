@@ -1884,9 +1884,9 @@
    {
     "id": "العفن-الابيض",
     "name_ar": "العفن الأبيض",
-    "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
+    "name_en": "White rot",
+    "scientific": "Sclerotium cepivorum",
+    "kind": "فطري",
     "symptoms": "",
     "timing": "",
     "control": {},
@@ -1935,7 +1935,9 @@
       "phi": 10
      }
     ],
-    "products_note": ""
+    "products_note": "",
+    "page": "disease-onion-garlic-white-rot.html",
+    "img": "images/disease-crops/white-rot-onion-bulbs.webp"
    },
    {
     "id": "العفن-الاسود-Black-mold",
