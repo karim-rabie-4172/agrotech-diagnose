@@ -410,135 +410,28 @@ html,body{max-width:100%;overflow-x:hidden}
     <style>
     #hp-lib .lib-wrap{max-width:1100px;margin:0 auto;padding:0 14px}
     #hp-lib .lib-big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 4px}
-    #hp-lib a.lib-big-btn,#hp-lib button.lib-big-btn{display:flex;align-items:center;justify-content:center;min-height:92px;padding:14px 10px;
+    #hp-lib a.lib-big-btn{display:flex;align-items:center;justify-content:center;min-height:96px;padding:14px 10px;
       border-radius:18px;background:rgba(255,255,255,.66);border:1px solid rgba(21,95,69,.2);color:#0b2e22;font-size:19px;font-weight:800;
-      text-decoration:none;cursor:pointer;box-shadow:0 8px 20px -16px rgba(11,46,34,.7);font-family:inherit}
-    #hp-lib button.lib-big-btn[aria-expanded="true"]{background:#eef6ef;border-color:rgba(21,95,69,.4)}
-    #hp-lib .lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;margin:12px 0 6px}
-    #hp-lib a.lib-btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:12px 10px;border-radius:14px;
-      background:rgba(255,255,255,.62);border:1px solid rgba(21,95,69,.18);color:#0b2e22;font-size:15.5px;font-weight:700;line-height:1.25;
-      text-decoration:none}
-    #hp-lib a.lib-btn:hover{background:#eef6ef;border-color:rgba(21,95,69,.34)}
+      text-decoration:none;box-shadow:0 8px 20px -16px rgba(11,46,34,.7)}
+    #hp-lib a.lib-big-btn:hover{background:#eef6ef;border-color:rgba(21,95,69,.4)}
     @media (max-width:620px){
       #hp-lib .lib-big{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-      #hp-lib a.lib-big-btn,#hp-lib button.lib-big-btn{min-height:78px;font-size:17px}
-      #hp-lib .lib-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-      #hp-lib a.lib-btn{min-height:62px;font-size:15px;padding:10px 6px}
+      #hp-lib a.lib-big-btn{min-height:82px;font-size:17.5px}
     }
     </style>
     <h2 class="hp-h2">مكتبة المحاصيل <a href="library.html">المكتبة</a></h2>
     <div class="lib-wrap">
       <div class="lib-big">
-        <button type="button" class="lib-big-btn" data-p="veg" aria-expanded="false">الخضر</button>
-        <button type="button" class="lib-big-btn" data-p="fruit" aria-expanded="false">الفاكهة</button>
-        <button type="button" class="lib-big-btn" data-p="field" aria-expanded="false">المحاصيل</button>
+        <a class="lib-big-btn" href="crops-veg.html">الخضر</a>
+        <a class="lib-big-btn" href="crops-fruit.html">الفاكهة</a>
+        <a class="lib-big-btn" href="crops-field.html">المحاصيل</a>
         <a class="lib-big-btn" href="nutrients.html">نقص العناصر</a>
       </div>
-      <div class="lib-panel" id="lib-veg" hidden><div class="lib-grid">
-        <a class="lib-btn" href="crop.html?c=eggplant&amp;v=470">الباذنجان</a>
-        <a class="lib-btn" href="crop.html?c=okra&amp;v=470">البامية</a>
-        <a class="lib-btn" href="crop.html?c=broccoli&amp;v=470">البروكلي</a>
-        <a class="lib-btn" href="crop.html?c=pea&amp;v=470">البسلة</a>
-        <a class="lib-btn" href="crop.html?c=onion&amp;v=470">البصل</a>
-        <a class="lib-btn" href="crop.html?c=sweetpotato&amp;v=470">البطاطا</a>
-        <a class="lib-btn" href="crop.html?c=potato&amp;v=470">البطاطس</a>
-        <a class="lib-btn" href="crop.html?c=garlic&amp;v=470">الثوم</a>
-        <a class="lib-btn" href="crop.html?c=carrot&amp;v=470">الجزر</a>
-        <a class="lib-btn" href="crop.html?c=artichoke&amp;v=470">الخرشوف</a>
-        <a class="lib-btn" href="crop.html?c=lettuce&amp;v=470">الخس</a>
-        <a class="lib-btn" href="crop.html?c=cucumber&amp;v=470">الخيار</a>
-        <a class="lib-btn" href="crop.html?c=spinach&amp;v=470">السبانخ</a>
-        <a class="lib-btn" href="crop.html?c=shahd&amp;v=470">الشهد</a>
-        <a class="lib-btn" href="crop.html?c=tomato&amp;v=470">الطماطم</a>
-        <a class="lib-btn" href="crop.html?c=beans&amp;v=470">الفاصوليا</a>
-        <a class="lib-btn" href="crop.html?c=pepper&amp;v=470">الفلفل</a>
-        <a class="lib-btn" href="crop.html?c=pumpkin&amp;v=470">القرع العسلي</a>
-        <a class="lib-btn" href="crop.html?c=cauliflower&amp;v=470">القرنبيط</a>
-        <a class="lib-btn" href="crop.html?c=cabbage&amp;v=470">الكرنب</a>
-        <a class="lib-btn" href="crop.html?c=cantaloupe&amp;v=470">الكنتالوب</a>
-        <a class="lib-btn" href="crop.html?c=zucchini&amp;v=470">الكوسة</a>
-        <a class="lib-btn" href="crop.html?c=turnip&amp;v=470">اللفت</a>
-        <a class="lib-btn" href="crop.html?c=kousa-lub&amp;v=470">كوسة اللب</a>
-      </div></div>
-      <div class="lib-panel" id="lib-fruit" hidden><div class="lib-grid">
-        <a class="lib-btn" href="crop.html?c=avocado&amp;v=470">الأفوكادو</a>
-        <a class="lib-btn" href="crop.html?c=papaya&amp;v=470">الباباظ</a>
-        <a class="lib-btn" href="crop.html?c=plum&amp;v=470">البرقوق</a>
-        <a class="lib-btn" href="crop.html?c=melon-watermelon&amp;v=470">البطيخ والشمام</a>
-        <a class="lib-btn" href="crop.html?c=apple&amp;v=470">التفاح</a>
-        <a class="lib-btn" href="crop.html?c=fig&amp;v=470">التين</a>
-        <a class="lib-btn" href="crop.html?c=pricklypear&amp;v=470">التين الشوكي</a>
-        <a class="lib-btn" href="crop.html?c=guava&amp;v=470">الجوافة</a>
-        <a class="lib-btn" href="crop.html?c=peach&amp;v=470">الخوخ</a>
-        <a class="lib-btn" href="crop.html?c=pomegranate&amp;v=470">الرمان</a>
-        <a class="lib-btn" href="crop.html?c=olive&amp;v=470">الزيتون</a>
-        <a class="lib-btn" href="crop.html?c=quince&amp;v=470">السفرجل</a>
-        <a class="lib-btn" href="crop.html?c=grape&amp;v=470">العنب</a>
-        <a class="lib-btn" href="crop.html?c=strawberry&amp;v=470">الفراولة</a>
-        <a class="lib-btn" href="crop.html?c=cherimoya&amp;v=470">القشطة</a>
-        <a class="lib-btn" href="crop.html?c=persimmon&amp;v=470">الكاكا</a>
-        <a class="lib-btn" href="crop.html?c=pear&amp;v=470">الكمثرى</a>
-        <a class="lib-btn" href="crop.html?c=kiwi&amp;v=470">الكيوي</a>
-        <a class="lib-btn" href="crop.html?c=almond&amp;v=470">اللوز</a>
-        <a class="lib-btn" href="crop.html?c=mango&amp;v=470">المانجو</a>
-        <a class="lib-btn" href="crop.html?c=apricot&amp;v=470">المشمش</a>
-        <a class="lib-btn" href="crop.html?c=banana&amp;v=470">الموز</a>
-        <a class="lib-btn" href="crop.html?c=datepalm&amp;v=470">النخيل</a>
-        <a class="lib-btn" href="crop.html?c=minor-fruits&amp;v=470">فاكهة محدودة الانتشار</a>
-        <a class="lib-btn" href="crop.html?c=cycadpalm&amp;v=470">نخيل السايكس</a>
-        <a class="lib-btn" href="crop.html?c=citrus&amp;v=470">الموالح</a>
-      </div></div>
-      <div class="lib-panel" id="lib-field" hidden><div class="lib-grid">
-        <a class="lib-btn" href="crop.html?c=rice&amp;v=470">الأرز</a>
-        <a class="lib-btn" href="crop.html?c=berseem&amp;v=470">البرسيم</a>
-        <a class="lib-btn" href="crop.html?c=chickpea&amp;v=470">الحمص</a>
-        <a class="lib-btn" href="crop.html?c=maize&amp;v=470">الذرة</a>
-        <a class="lib-btn" href="crop.html?c=sesame&amp;v=470">السمسم</a>
-        <a class="lib-btn" href="crop.html?c=barley&amp;v=470">الشعير</a>
-        <a class="lib-btn" href="crop.html?c=lentil&amp;v=470">العدس</a>
-        <a class="lib-btn" href="crop.html?c=faba&amp;v=470">الفول البلدي</a>
-        <a class="lib-btn" href="crop.html?c=peanut&amp;v=470">الفول السوداني</a>
-        <a class="lib-btn" href="crop.html?c=cotton&amp;v=470">القطن</a>
-        <a class="lib-btn" href="crop.html?c=wheat&amp;v=470">القمح</a>
-        <a class="lib-btn" href="crop.html?c=flax&amp;v=470">الكتان</a>
-        <a class="lib-btn" href="crop.html?c=hibiscus&amp;v=470">الكركديه</a>
-        <a class="lib-btn" href="crop.html?c=cowpea&amp;v=470">اللوبيا</a>
-        <a class="lib-btn" href="crop.html?c=seedmelon&amp;v=470">بطيخ اللب</a>
-        <a class="lib-btn" href="crop.html?c=sugarbeet&amp;v=470">بنجر السكر</a>
-        <a class="lib-btn" href="crop.html?c=sunflower&amp;v=470">دوار الشمس</a>
-        <a class="lib-btn" href="crop.html?c=soybean&amp;v=470">فول الصويا</a>
-        <a class="lib-btn" href="crop.html?c=sugarcane&amp;v=470">قصب السكر</a>
-      </div></div>
-    </div>
-    <script>
-    (function(){
-      var sec=document.getElementById('hp-lib'); if(!sec) return;
-      var btns=[].slice.call(sec.querySelectorAll('.lib-big-btn[data-p]'));
-      btns.forEach(function(b){
-        b.addEventListener('click',function(){
-          var key=b.getAttribute('data-p'), pan=document.getElementById('lib-'+key);
-          var open=b.getAttribute('aria-expanded')==='true';
-          btns.forEach(function(o){
-            o.setAttribute('aria-expanded','false');
-            var p=document.getElementById('lib-'+o.getAttribute('data-p')); if(p) p.hidden=true;
-          });
-          if(!open){ b.setAttribute('aria-expanded','true'); if(pan){pan.hidden=false; pan.scrollIntoView({block:'start',behavior:'smooth'})} }
-        });
-      });
-    })();
-    </script>
-  </section>
-
-
-
-  <section class="hp-sec">
-    <h2 class="hp-h2">ابدأ من محصولك <a href="crops.html">كل المحاصيل</a></h2>
-    <div class="rows">
-      <a class="row" href="crops.html"><img src="images/pests/cpb.jpg" alt=""><div><b>البطاطس</b><span>الآفات والأمراض وبرنامج الرش</span></div></a>
-      <a class="row" href="crops.html"><img src="images/pests/cornborer.jpg" alt=""><div><b>الذرة</b><span>دودة الحشد وثاقبات الساق</span></div></a>
-      <a class="row" href="crops.html"><img src="images/pests/citrus-slow-decline-nematode.jpg" alt=""><div><b>الموالح</b><span>النيماتودا وأمراض الجذور</span></div></a>
     </div>
   </section>
+
+
+
 
 </div>
 </div>
