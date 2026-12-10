@@ -59,6 +59,7 @@ def file_meta(src):
             "titles": "File:" + name,
             "prop": "imageinfo",
             "iiprop": "url|extmetadata",
+            "iiurlwidth": 800,
             "format": "json",
         }
     )
@@ -73,7 +74,17 @@ def file_meta(src):
         "page": ii["descriptionurl"],
         "file": "File:" + name,
         "url": ii["url"].split("?")[0],
+        "thumb": (ii.get("thumburl") or "").split("?")[0],
     }
+
+
+def thumb_url(src, width=900):
+    """Commons thumb URL at a standard width (originals draw 429s)."""
+    parts = src.split("/wikipedia/commons/")
+    if len(parts) != 2:
+        return src
+    name = parts[1].split("/")[-1]
+    return f"{parts[0]}/wikipedia/commons/thumb/{parts[1]}/{width}px-{name}"
 
 
 def main(argv):
@@ -88,7 +99,7 @@ def main(argv):
                 print(f"nosrc {key} ({real})")
                 continue
             m = file_meta(src)
-            req = urllib.request.Request(m["url"], headers=BROWSER)
+            req = urllib.request.Request(m.get("thumb") or thumb_url(m["url"], 800), headers=BROWSER)
             blob = urllib.request.urlopen(req, timeout=60).read()
             open(f"{out}/{key}.img", "wb").write(blob)
             m["title"] = real
@@ -96,7 +107,7 @@ def main(argv):
             print(f"ok {key} | {m['lic']} | {m['artist'][:40]} | {len(blob)//1024}KB | {m['url']}")
         except Exception as e:  # noqa: BLE001 - report and continue the batch
             print(f"ERR {key} {e}")
-        time.sleep(2)
+        time.sleep(4)
     path = f"{out}/meta.json"
     old = {}
     if os.path.exists(path):
