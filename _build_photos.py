@@ -141,11 +141,21 @@ def entry_of(crop, eid):
     return None
 
 
+def act_cell(p):
+    ar = (p.get('active_ar') or '').strip()
+    en = (p.get('active') or '').strip()
+    if ar and en and ar != en:
+        return '<b>%s</b><br><span style="font-size:10.5px;color:#7a857e">%s</span>' % (html.escape(ar), html.escape(en))
+    if ar:
+        return '<b>%s</b>' % html.escape(ar)
+    return html.escape(en or '—')
+
+
 def card(crop, eid, ph):
     e = entry_of(crop, eid)
     pe = e if e else entry_of(crop, 'products-no-pest')
     name = ph.get('title') or (e['name_ar'] if e else 'صورة')
-    sym = ph.get('sym') or (e.get('symptoms') if e else '') or 'غير متوفر'
+    sym = ph.get('sym') or (e.get('symptoms') if e else '') or ''
     ctl = ph.get('ctl') or ''
     if not ctl and e:
         c = e.get('control') or {}
@@ -154,8 +164,12 @@ def card(crop, eid, ph):
             if c.get(k):
                 parts.append('%s: %s' % (lbl, c[k]))
         ctl = ' | '.join(parts)
-    ctl = ctl or 'غير متوفر'
+    ctl = ctl or ''
     prods = (pe.get('products') if pe else []) or []
+    if not sym and not prods:
+        sym = 'غير متوفر'
+    if not ctl and not prods:
+        ctl = 'غير متوفر'
     sci = (e.get('scientific') if e else '') or ''
     kind = (e.get('kind') if e else '') or 'غير محدد'
     kind = {'فطر': 'مرض فطري', 'فطري': 'مرض فطري', 'آفة حيوانية': 'حيوان'}.get(kind, kind)
@@ -164,7 +178,7 @@ def card(crop, eid, ph):
     if prods:
         tr = ''.join(
             '<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (
-                html.escape(str(p.get('trade', ''))), html.escape(str(p.get('active_ar') or p.get('active', ''))),
+                html.escape(str(p.get('trade', ''))), act_cell(p),
                 html.escape(str(p.get('rate', '—'))), html.escape(str(p.get('phi', '—'))),
                 html.escape(str(p.get('reg_no', ''))))
             for p in prods[:40])
@@ -174,13 +188,14 @@ def card(crop, eid, ph):
     return '''<article class="pg-card" id="d-{eid}" data-kind="{kind}" data-txt="{txt}" data-name="{name}" data-sym="{sym_a}" data-ctl="{ctl_a}">
 <img class="pg-img" src="{src}" alt="{alt}" loading="lazy" decoding="async">
 <h2>{name}</h2>{sci_line}
-<p class="pg-row"><b>الأعراض:</b> {sym}</p>
-<p class="pg-row"><b>مقترحات مكافحة:</b> {ctl}</p>
+{sym_p}{ctl_p}
 {rows}
 </article>'''.format(eid=eid, name=html.escape(name), sym=html.escape(sym), ctl=html.escape(ctl),
                      sym_a=html.escape(sym, quote=True), ctl_a=html.escape(ctl, quote=True),
                      src=rel, alt=html.escape(ph.get('alt') or name), rows=rows,
                      kind=html.escape(kind, quote=True),
+                     sym_p=('<p class="pg-row"><b>الأعراض:</b> %s</p>' % html.escape(sym)) if sym else '',
+                     ctl_p=('<p class="pg-row"><b>مقترحات مكافحة:</b> %s</p>' % html.escape(ctl)) if ctl else '',
                      sci_line=('<p class="pg-sci">%s</p>' % html.escape(sci)) if sci else '',
                      txt=html.escape(txt, quote=True))
 
