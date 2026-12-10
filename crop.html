@@ -245,8 +245,8 @@
         +'</div></div>';
     }).join('');
     var _ks=[]; ent.forEach(function(e){var k=e.kind||'غير محدد'; if(_ks.indexOf(k)<0)_ks.push(k);});
-    var _chips=_ks.map(function(k){return '<button type="button" class="cc-kf" data-kf="'+esc(k)+'">'+esc(k)+'</button>';}).join('');
-    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 0}.cc-kf{padding:7px 12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div></div>';
+    var _chips=_ks.map(function(k){return '<button type="button" class="cc-kf" data-kf="'+esc(k)+'">'+esc(k)+' <b>'+(kinds[k]||0)+'</b></button>';}).join('');
+    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}.cc-kf{padding:6px 10px;font-size:12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}.cc-kf b{font-weight:800;opacity:.65;font-size:11px}.cc-hint{margin:9px 2px 0;font-size:12.5px;color:#5d6b60}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div><p class="cc-hint" id="cc-hint">اختر النوع الأول عشان تشوف أمراض النوع ده بس.</p></div>';
     return head+note+tools2+'<div class="cc-list">'+rows+'</div>';
   }
   function ccInit(){
@@ -348,10 +348,19 @@
     body.innerHTML=html+tools;
     (function(){
       var q=document.getElementById('cc-q'); if(!q) return;
-      var rows=[].slice.call(document.querySelectorAll('.cc-list .cc-row')); var kf='';
-      function f(){var v=(q.value||'').trim(),n=0; rows.forEach(function(r){var okT=!v||(r.getAttribute('data-t')||'').indexOf(v)>-1; var okK=!kf||r.getAttribute('data-kind')===kf; var ok=okT&&okK; r.style.display=ok?'':'none'; if(ok)n++;});}
+      var rows=[].slice.call(document.querySelectorAll('.cc-list .cc-row'));
+      var sp=new URLSearchParams(location.search); var kf=sp.get('k')||''; var want=sp.get('d');
+      if(!kf&&want){ for(var i=0;i<rows.length;i++){ if(rows[i].getAttribute('data-d')===want){ kf=rows[i].getAttribute('data-kind')||''; break; } } }
+      function f(){
+        var v=(q.value||'').trim(),n=0;
+        rows.forEach(function(r){var okT=!v||(r.getAttribute('data-t')||'').indexOf(v)>-1; var okK=!kf||r.getAttribute('data-kind')===kf; var ok=okT&&okK; r.style.display=ok?'':'none'; if(ok)n++;});
+        var hint=document.getElementById('cc-hint'); if(hint) hint.style.display=(kf||v)?'none':'';
+        var list=document.querySelector('.cc-list'); if(list) list.style.display=(kf||v)?'':'none';
+        [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(x){x.classList.toggle('on',!!kf&&x.getAttribute('data-kf')===kf)});
+      }
       q.addEventListener('input',f);
-      [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-kf'); kf=(kf===k)?'':k; [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(x){x.classList.toggle('on',x.getAttribute('data-kf')===kf)}); f();});});
+      [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-kf'); kf=(kf===k)?'':k; try{var u=new URL(location.href); if(kf){u.searchParams.set('k',kf);}else{u.searchParams.delete('k');} history.replaceState(null,'',u.toString());}catch(e){} f();});});
+      f();
     })();
     ccInit();
   }
