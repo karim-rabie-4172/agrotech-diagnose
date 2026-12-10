@@ -37,6 +37,8 @@
 .cc-btn .cc-k{font-size:11px;font-weight:800;color:#8a6413;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .cc-btn .cc-ico{font-size:11px;color:#5c6f64;transition:transform .18s ease}
 .cc-row.open .cc-btn .cc-ico{transform:rotate(180deg)}
+/* disease photo */
+.cc-img{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 12px;background:#f2efe6}
 .cc-panel{padding:0 12px 12px;font-size:13.5px;line-height:1.85;color:#22322a}
 .cc-panel p{margin:0 0 8px}
 .cc-lat{font-size:12px;color:#5c6f64;direction:ltr;text-align:right;margin:0 0 8px}
@@ -200,6 +202,7 @@
       return '<div class="cc-row"><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
         +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
         +'<div class="cc-panel" hidden>'
+        +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
         +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
         +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+esc(e.symptoms)+'</p>':'')
         +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+esc(e.timing)+'</p>':'')
