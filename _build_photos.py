@@ -150,9 +150,9 @@ def act_cell(p):
         ar = ACT_AR.get((p.get('active') or '').strip().lower(), '')
     en = (p.get('active') or '').strip()
     if ar and en and ar != en:
-        return '<b>%s</b><br><span style="font-size:10.5px;color:#7a857e">%s</span>' % (html.escape(ar), html.escape(en))
+        return '<b style="color:#12513a">%s</b><br><span style="font-size:10.5px;color:#8a938c">%s</span>' % (html.escape(ar), html.escape(en))
     if ar:
-        return '<b>%s</b>' % html.escape(ar)
+        return '<b style="color:#12513a">%s</b>' % html.escape(ar)
     return html.escape(en or '—')
 
 
