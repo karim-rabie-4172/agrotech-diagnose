@@ -197,6 +197,8 @@
     var cc=CC[key];
     if(!cc||!cc.entries||!cc.entries.length) return '';
     var ent=cc.entries.slice();
+    var _by={}; ent.forEach(function(e){var n=(e.name_ar||'').trim(); if(!n) return; var sc=((e.products||[]).length*10)+(e.symptoms||'').length+((e.control&&(e.control.cultural||e.control.chemical))?50:0); if(!_by[n]||sc>_by[n].sc){_by[n]={sc:sc,e:e};}});
+    var _seen={}; ent=ent.filter(function(e){var n=(e.name_ar||'').trim(); if(!n) return true; if(_by[n]&&_by[n].e!==e) return false; if(_seen[n]) return false; _seen[n]=1; return true;});
     var kinds={}; ent.forEach(function(e){var k=e.kind||'غير محدد'; kinds[k]=(kinds[k]||0)+1;});
     var sum=Object.keys(kinds).map(function(k){return k+' '+kinds[k];}).join(' · ');
     var head='<div class="group-head" id="cc"><h3>الأعراض والمكافحة</h3><span class="group-count">'+ent.length+' مشكلة</span></div>';
@@ -224,7 +226,7 @@
       }else if((e.control_extra||[]).length){
         ctlHtml+='<span class="cc-h">إجراءات إضافية</span><ul style="margin:0;padding-inline-start:18px">'+(e.control_extra||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
       }
-      return '<div class="cc-row" id="d-'+esc(e.id)+'" data-d="'+esc(e.id)+'"><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
+      return '<div class="cc-row" id="d-'+esc(e.id)+'" data-d="'+esc(e.id)+'" data-kind="'+esc(e.kind||'غير محدد')+'" data-t="'+esc((e.name_ar||'')+' '+(e.symptoms||'')+' '+(e.kind||'')+' '+(e.name_en||''))+'" data-name="'+esc(e.name_ar||'')+'" data-sym="'+esc(e.symptoms||'')+'" data-ctl="'+esc(((e.control&&(e.control.cultural||' ')+(e.control.chemical||''))||'').slice(0,600))+'"'+'><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
         +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
         +'<div class="cc-panel" hidden>'
         +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
@@ -237,7 +239,10 @@
         +prodsHtml
         +'</div></div>';
     }).join('');
-    return head+note+'<div class="cc-list">'+rows+'</div>';
+    var _ks=[]; ent.forEach(function(e){var k=e.kind||'غير محدد'; if(_ks.indexOf(k)<0)_ks.push(k);});
+    var _chips=_ks.map(function(k){return '<button type="button" class="cc-kf" data-kf="'+esc(k)+'">'+esc(k)+'</button>';}).join('');
+    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 0}.cc-kf{padding:7px 12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div></div>';
+    return head+note+tools2+'<div class="cc-list">'+rows+'</div>';
   }
   function ccInit(){
     var qs=new URLSearchParams(location.search), want=qs.get('d'), ck=qs.get('c');
@@ -336,6 +341,13 @@
       +'<a class="view" href="pdf/crop-sheets/'+encodeURIComponent(c.key)+'.pdf" download><span>ورقة المحصول PDF</span></a>'
       +'<a class="view" href="products.html?crop='+encodeURIComponent(c.key)+'"><span>مستحضرات المحصول</span></a></div></div>';
     body.innerHTML=html+tools;
+    (function(){
+      var q=document.getElementById('cc-q'); if(!q) return;
+      var rows=[].slice.call(document.querySelectorAll('.cc-list .cc-row')); var kf='';
+      function f(){var v=(q.value||'').trim(),n=0; rows.forEach(function(r){var okT=!v||(r.getAttribute('data-t')||'').indexOf(v)>-1; var okK=!kf||r.getAttribute('data-kind')===kf; var ok=okT&&okK; r.style.display=ok?'':'none'; if(ok)n++;});}
+      q.addEventListener('input',f);
+      [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-kf'); kf=(kf===k)?'':k; [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(x){x.classList.toggle('on',x.getAttribute('data-kf')===kf)}); f();});});
+    })();
     ccInit();
   }
   var WEEDS={}, CC={}, GROWTH=[];
