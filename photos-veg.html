@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=567").catch(function(){})})}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الخضر | اجرو تيك جروب | AgroTech Group</title>
+<meta property="og:site_name" content="اجرو تيك جروب | AgroTech Group">
+<meta property="og:title" content="الخضر | اجرو تيك جروب">
+<meta name="description" content="اختار المحصول تشوف صور أمراضه وأعراضها ومقترحات المكافحة.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/photos-veg.html">
+<meta name="theme-color" content="#0b2e22">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32.png">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="styles.css?v=567">
+<style>
+.pg-wrap{max-width:820px;margin:0 auto;padding:14px 14px 60px}
+.pg-lead{font-size:14.5px;line-height:2;color:#3c4a42;margin:6px 0 18px}
+.pg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:0 0 22px}
+.pg-btn{display:block;text-align:center;padding:14px 10px;border-radius:16px;background:rgba(244,241,230,.92);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-weight:700;font-size:15px;text-decoration:none;line-height:1.6}
+.pg-btn span{display:block;font-weight:400;font-size:11.5px;color:#6b7a72;margin-top:4px}
+.pg-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.pg-chip{display:inline-block;padding:8px 13px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:13px;font-weight:700;text-decoration:none;cursor:pointer}
+.pg-card{background:rgba(244,241,230,.55);border:1px solid rgba(11,46,34,.12);border-radius:18px;padding:12px;margin:0 0 18px}
+.pg-card h2{font-size:16px;margin:0 0 8px;color:#0b2e22}
+.pg-img{display:block;width:100%;height:auto;border-radius:14px;cursor:zoom-in;background:#fff}
+.pg-row{font-size:13.5px;line-height:1.95;margin:10px 0 0;color:#28362e}
+.pg-row b{color:#0b2e22}
+.pg-mut{color:#7a857e;font-weight:400}
+.pg-tbl{width:100%;border-collapse:collapse;margin:10px 0 0;font-size:12px}
+.pg-tbl th,.pg-tbl td{border:1px solid rgba(11,46,34,.12);padding:6px 5px;text-align:center}
+.pg-tbl th{background:rgba(11,46,34,.06);font-weight:700}
+.pg-lb{position:fixed;inset:0;background:rgba(8,18,14,.94);display:none;z-index:9999;overflow:auto;padding:12px}
+.pg-lb.on{display:block}
+.pg-lb img{display:block;width:100%;height:auto;max-height:78vh;object-fit:contain;margin:0 auto 10px;border-radius:10px}
+.pg-lb .pg-lbin{max-width:860px;margin:0 auto;color:#f2efe3;padding-bottom:40px}
+.pg-lb h3{font-size:17px;margin:6px 0 8px}
+.pg-lb p{font-size:13.5px;line-height:1.95;margin:6px 0}
+.pg-lb .pg-x{position:sticky;top:0;float:left;background:rgba(244,241,230,.95);color:#0b2e22;border:0;border-radius:999px;width:38px;height:38px;font-size:20px;font-weight:700;cursor:pointer}
+.pg-lb .pg-n{font-size:12px;color:#c9d3cc;margin:2px 0 10px}
+</style>
+</head>
+<body>
+<div class="pg-wrap">
+<p class="pg-lead"><a href="photos.html">صور الأمراض</a> · الخضر</p><h1 style="font-size:20px;margin:0 0 4px">الخضر</h1><p class="pg-lead">اختار المحصول تشوف صور أمراضه وأعراضها ومقترحات المكافحة.</p><div class="pg-grid"><a class="pg-btn" href="photos-tomato.html">الطماطم<span>4 صورة</span></a><a class="pg-btn" href="photos-potato.html">البطاطس<span>7 صورة</span></a><a class="pg-btn" href="photos-pepper.html">الفلفل<span>3 صورة</span></a><a class="pg-btn" href="photos-onion.html">البصل<span>3 صورة</span></a><a class="pg-btn" href="photos-garlic.html">الثوم<span>1 صورة</span></a><a class="pg-btn" href="photos-beans.html">الفاصوليا<span>3 صورة</span></a><a class="pg-btn" href="photos-strawberry.html">الفراولة<span>2 صورة</span></a></div>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('pg-lb');
+  if(!lb) return;
+  var img=lb.querySelector('img'), t=lb.querySelector('h3'), sy=lb.querySelector('.pg-sym'), ct=lb.querySelector('.pg-ctl');
+  function open(card){
+    if(!card) return;
+    var src=card.querySelector('.pg-img').getAttribute('data-full')||card.querySelector('.pg-img').src;
+    img.src=src; t.textContent=card.getAttribute('data-name')||'';
+    sy.textContent=card.getAttribute('data-sym')||'غير متوفر';
+    ct.textContent=card.getAttribute('data-ctl')||'غير متوفر';
+    lb.classList.add('on'); document.body.style.overflow='hidden';
+    var d=card.id.replace(/^d-/,''); if(history.replaceState){history.replaceState(null,'',location.pathname+'?d='+encodeURIComponent(d));}
+    document.title=(card.getAttribute('data-name')||'')+' | اجرو تيك جروب';
+  }
+  function close(){lb.classList.remove('on'); document.body.style.overflow=''; if(history.replaceState){history.replaceState(null,'',location.pathname);}}
+  document.addEventListener('click',function(e){
+    var t2=e.target.closest('[data-open]'); if(t2){e.preventDefault(); open(document.getElementById('d-'+t2.getAttribute('data-open'))); return;}
+    if(e.target.closest('.pg-x')){close();}
+    var im=e.target.closest('.pg-img'); if(im){open(im.closest('.pg-card'));}
+  });
+  var q=new URLSearchParams(location.search).get('d');
+  if(q){open(document.getElementById('d-'+q));}
+})();
+</script>
+</body>
+</html>
