@@ -77,43 +77,6 @@
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/crop-chips.js?v=567" defer></script>
 <script src="js/wx-chip.js?v=567" defer></script>
-<style id="crop-filter-css">
-#crop-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:14px 12px 4px;max-width:1080px;margin:0 auto}
-#crop-chips button{flex:0 0 auto;border:1px solid #d8e4da;background:#fff;color:#0b2e22;font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
-#crop-chips button[aria-pressed="true"]{background:#0b2e22;color:#fff;border-color:#0b2e22}
-.cf-hide,html .crop-chip.cf-hide,html .crop-grid .cf-hide,html h2.cf-hide{display:none!important}
-</style>
-<script>
-(function(){
-  var CIT=/citrus|orange|lemon|mandarin|tangerine|grapefruit|lime|kumquat|\u0628\u0631\u062a\u0642\u0627\u0644|\u0644\u064a\u0645\u0648\u0646|\u064a\u0648\u0633\u0641\u064a|\u0645\u0648\u0627\u0644\u062d|\u0646\u0627\u0631\u0646\u062c|\u062c\u0631\u064a\u0628/i;
-  function build(){
-    var page=document.querySelector('.library-page')||document.body;
-    var heads=[].slice.call(page.querySelectorAll('h2')).filter(function(h){return /\u0627\u0644\u062e\u0636\u0631|\u0627\u0644\u0641\u0627\u0643\u0647\u0629|\u0627\u0644\u0645\u062d\u0627\u0635\u064a\u0644/.test(h.textContent)});
-    if(!heads.length||document.getElementById('crop-chips'))return;
-    function keyOf(h){var t=h.textContent||'';if(t.indexOf('\u0627\u0644\u062e\u0636\u0631')>-1)return 'veg';if(t.indexOf('\u0627\u0644\u0641\u0627\u0643\u0647\u0629')>-1)return 'fruit';if(t.indexOf('\u0627\u0644\u0645\u062d\u0627\u0635\u064a\u0644')>-1)return 'field';return '';}
-    var groups=heads.map(function(h){var g=h.nextElementSibling;while(g&&!g.classList.contains('crop-grid'))g=g.nextElementSibling;return {h:h,g:g,key:keyOf(h)};});
-    var bar=document.createElement('div');bar.id='crop-chips';
-    var opts=[['all','\u0627\u0644\u0642\u0633\u0645 \u0643\u0644\u0647'],['veg','\u0627\u0644\u062e\u0636\u0631'],['fruit','\u0627\u0644\u0641\u0627\u0643\u0647\u0629'],['citrus','\u0627\u0644\u0645\u0648\u0627\u0644\u062d'],['field','\u0627\u0644\u0645\u062d\u0627\u0635\u064a\u0644 \u0627\u0644\u062d\u0642\u0644\u064a\u0629']];
-    opts.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.textContent=o[1];b.setAttribute('aria-pressed',i===0?'true':'false');
-      b.addEventListener('click',function(){apply(o[0],b);});bar.appendChild(b);});
-    heads[0].parentNode.insertBefore(bar,heads[0]);
-    function apply(k,btn){
-      [].forEach.call(bar.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed',x===btn?'true':'false');});
-      groups.forEach(function(o,idx){
-        var key=o.key;
-        var show=(k==='all')||(k===key)||(k==='citrus'&&key==='fruit');
-        if(!key)return;
-        o.h.classList.toggle('cf-hide',!show); if(o.g)o.g.classList.toggle('cf-hide',!show);
-        if(o.g)[].forEach.call(o.g.children,function(t){
-          var hit=(k!=='citrus')||CIT.test(t.getAttribute('href')||'')||CIT.test(t.textContent||'');
-          t.classList.toggle('cf-hide',!hit);
-        });
-      });
-    }
-  }
-  if(document.readyState==='complete')setTimeout(build,80);else window.addEventListener('load',function(){setTimeout(build,80);});
-})();
-</script>
 <style id="acc-css">
 .acc-list{display:block!important;grid-template-columns:none!important;gap:8px}
 .acc-row{background:#f7f5ee;border:1px solid #e0dbcb;border-radius:14px;overflow:hidden;margin:0 0 8px}
@@ -129,25 +92,11 @@
 .acc-b.acc-dl{background:#c9a227;color:#0b2e22}
 .acc-none{margin:0 0 9px;font-size:12.5px;color:#8a8f7f;font-weight:700}
 .acc-page{display:inline-block;font-size:12.5px;font-weight:800;color:#1f7a4d;text-decoration:none;border-bottom:1px dashed #9dc0a9;padding-bottom:1px}
+#crop-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 0 6px}
+#crop-chips button{flex:0 0 auto;border:1px solid #d8e4da;background:#fff;color:#0b2e22;font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+#crop-chips button[aria-pressed="true"]{background:#0b2e22;color:#fff;border-color:#0b2e22}
+.cf-hide{display:none!important}
+.acc-n{font-style:normal;font-size:11.5px;font-weight:800;color:#8a6413;margin-inline-start:6px}
 </style>
-<script>
-(function(){
-  function init(){
-    var rows=document.querySelectorAll('.acc-row');
-    for(var i=0;i<rows.length;i++){
-      (function(r){
-        var b=r.querySelector('.acc-btn'), p=r.querySelector('.acc-panel');
-        if(!b||!p) return;
-        b.addEventListener('click',function(){
-          var open=r.classList.toggle('open');
-          b.setAttribute('aria-expanded',open?'true':'false');
-          p.hidden=!open;
-        });
-      })(rows[i]);
-    }
-  }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
-})();
-</script>
 </body>
 </html>

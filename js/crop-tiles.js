@@ -44,7 +44,7 @@
     var sec=document.createElement('section'); sec.id='ct-sec';
     sec.innerHTML='<div class="ct-wrap"><h2>تصفّح بالمحصول</h2>'
       +'<p class="ct-sub">افتح القسم اللي محتاجه — تلاقي أمراض وآفات المحصول وبرنامج المكافحة والمستحضرات المسجّلة عليه بالمعدلات.</p>'
-      +'<div id="ct-secs"></div>'
+      +'<div id="crop-chips"></div><div id="ct-secs"></div>'
       +'<a class="ct-more" href="library.html">المكتبة كاملة — كل الملفات والجداول ←</a></div>';
     if(isCrops){
       [].forEach.call(document.querySelectorAll('.library-page .crop-grid'), function(e){ e.parentNode.removeChild(e); });
@@ -58,14 +58,25 @@
         .sort(function(a,b){ return nOf(b)-nOf(a) || String(a.name).localeCompare(String(b.name),'ar') });
       var tiles=list.map(function(c){
         var n=nOf(c);
-        return '<a class="ct-tile" href="crop.html?c='+encodeURIComponent(c.key)+'" aria-label="'+c.name+' — افتح صفحة المحصول" >'
-          +'<img class="ct-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="" decoding="async" onerror="this.remove()" >'
-          +'<b>'+c.name+'</b><span>'+(n?n+' مستحضر':'الملف')+'</span></a>';
+        var pdf=c.guidePdf||'';
+        var cnt='';
+        (c.cardData||[]).forEach(function(d){ if(!cnt && d.pdf===pdf && d.count) cnt=d.count; });
+        var acts=pdf
+          ? '<div class="acc-acts"><a class="acc-b" href="'+pdf+'" target="_blank" rel="noopener">عرض PDF</a>'
+            + '<a class="acc-b acc-dl" href="'+pdf+'" download>تحميل PDF'+(cnt?' · '+cnt:'')+'</a></div>'
+          : '<p class="acc-none">ملف PDF غير متوفر</p>';
+        return '<div class="acc-row" data-k="'+c.key+'"><button type="button" class="acc-btn" aria-expanded="false">'
+          + '<span class="acc-name">'+c.name+(n?' <i class="acc-n">'+n+' مستحضر</i>':'')+'</span><i class="acc-ico" aria-hidden="true"></i></button>'
+          + '<div class="acc-panel" hidden>'
+          + '<img class="acc-img" src="images/heroes/'+encodeURIComponent(c.key)+'.jpg" alt="'+c.name+'" loading="lazy" decoding="async" onerror="this.remove()">'
+          + '<p class="acc-desc">'+(c.intro||'')+'</p>'+acts
+          + '<a class="acc-page" href="crop.html?c='+encodeURIComponent(c.key)+'">صفحة المحصول كاملة (الحشائش والأمراض والمستحضرات)</a>'
+          + '</div></div>';
       }).join('');
       var HIMG={"veg":"tomato","fruit":"citrus","field":"wheat"};
       return '<div class="ct-box" data-s="'+s[0]+'" style="--cth:url(\'images/heroes/'+HIMG[s[0]]+'.jpg\')">'
         +'<button type="button" class="ct-head" aria-expanded="false">'+(ICON[s[0]]||'')+'<span class="ct-nm">'+s[1]+'</span><span class="ct-cnt">'+list.length+' محصول</span><span class="ct-ar">▼</span></button>'
-        +'<div class="ct-body" hidden><div class="ct-grid">'+tiles+'</div></div>'
+        +'<div class="ct-body" hidden><div class="acc-list">'+tiles+'</div></div>'
         +'</div>';
     }).join('');
     var firstBox=host.querySelector('.ct-box');
@@ -78,5 +89,54 @@
         head.setAttribute('aria-expanded',open?'true':'false');
       });
     });
+    /* أكورديون المحصول جوه كل قسم */
+    [].forEach.call(host.querySelectorAll('.acc-row'),function(r){
+      var b=r.querySelector('.acc-btn'), p=r.querySelector('.acc-panel');
+      if(!b||!p) return;
+      b.addEventListener('click',function(){
+        var open=r.classList.toggle('open');
+        b.setAttribute('aria-expanded',open?'true':'false');
+        p.hidden=!open;
+      });
+    });
+    /* أزرار التصنيف */
+    var bar=document.getElementById('crop-chips');
+    if(bar){
+      var CIT=/citrus|orange|lemon|mandarin|tangerine|grapefruit|kumquat|برتقال|ليمون|يوسفي|موالح|نارنج|جريب/i;
+      var OPTS=[['all','القسم كله'],['veg','الخضر'],['fruit','الفاكهة'],['citrus','الموالح'],['field','المحاصيل الحقلية']];
+      bar.innerHTML=OPTS.map(function(o,i){ return '<button type="button" data-f="'+o[0]+'" aria-pressed="'+(i===0?'true':'false')+'">'+o[1]+'</button>'; }).join('');
+      function apply(k,btn){
+        [].forEach.call(bar.querySelectorAll('button'),function(x){ x.setAttribute('aria-pressed', x===btn?'true':'false'); });
+        var opened=0;
+        [].forEach.call(host.querySelectorAll('.ct-box'),function(box){
+          var s2=box.getAttribute('data-s');
+          var show = (k==='all') || (k===s2) || (k==='citrus' && s2==='fruit');
+          box.classList.toggle('cf-hide',!show);
+          var vis=0;
+          [].forEach.call(box.querySelectorAll('.acc-row'),function(r){
+            var hit = (k!=='citrus') || CIT.test(r.textContent||'');
+            r.classList.toggle('cf-hide',!hit);
+            if(!hit) return;
+            vis++;
+          });
+          var cnt=box.querySelector('.ct-cnt');
+          if(cnt){
+            if(!cnt.getAttribute('data-full')) cnt.setAttribute('data-full',cnt.textContent);
+            cnt.textContent = (k==='all') ? cnt.getAttribute('data-full') : (vis+' محصول');
+          }
+          var body=box.querySelector('.ct-body'), head=box.querySelector('.ct-head');
+          var wantOpen = show && (k!=='all' ? true : opened===0);
+          if(show && wantOpen) opened++;
+          if(body&&head){
+            box.classList.toggle('open',!!wantOpen);
+            body.hidden=!wantOpen;
+            head.setAttribute('aria-expanded',wantOpen?'true':'false');
+          }
+        });
+      }
+      [].forEach.call(bar.querySelectorAll('button'),function(b){
+        b.addEventListener('click',function(){ apply(b.getAttribute('data-f'),b); });
+      });
+    }
   }).catch(function(){});
 })();
