@@ -228,6 +228,7 @@
         +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
         +'<div class="cc-panel" hidden>'
         +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
+        +(e.img2?'<img class="cc-img" src="'+esc(e.img2)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
         +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
         +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+esc(e.symptoms)+'</p>':'')
         +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+esc(e.timing)+'</p>':'')

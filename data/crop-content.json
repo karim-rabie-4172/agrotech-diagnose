@@ -322,10 +322,20 @@
     "kind": "مرض فطري",
     "symptoms": "تظهر الأعراض أولاً بموت البادرات، وتقرحات بنية أو سوداء على الأجزاء القريبة من سطح التربة، وبقع رطبة زغبية خضراء داكنة على الأوراق والثمار قد يصحبها غطاء أبيض من العفن، المسبب ‏Phytophthora capsici‏ من مملكة البروتوزوا (أشباه الفطريات)، ويصيب الباذنجانيات والقرعيات.",
     "timing": "",
-    "control": {},
-    "control_extra": [],
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "برامج المكافحة: أوكساثيابرولين مع مفينوكسام، أو أوكساثيابرولين مع ماندي بروباميد، أو بيريموكارب هيدروكلوريد مع فلوبيكوليد، أو بيريموكارب هيدروكلوريد مع فوستيل ألومنيوم."
+    },
+    "control_extra": [
+     "أوكساثيابرولين + مفينوكسام",
+     "أوكساثيابرولين + ماندي بروباميد",
+     "بيريموكارب هيدروكلوريد + فلوبيكوليد",
+     "بيريموكارب هيدروكلوريد + فوستيل ألومنيوم"
+    ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/eggplant-phytophthora-blight.webp"
    }
   ]
  },
@@ -1144,7 +1154,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/onion-stemphylium.webp"
    },
    {
     "id": "البياض-الزغبي",
@@ -2039,7 +2050,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/onion-purple-blotch.webp"
    },
    {
     "id": "اللطعه-الارجوانيه-لفحه-الاستيمفيليوم-Purple-blotch-Stemphylium-leaf-blight",
@@ -3470,7 +3482,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/potato-alternaria-brown-spot.webp"
    },
    {
     "id": "الحشائش-النجيليه-الحوليه-واملعمره",
@@ -3962,7 +3975,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/potato-rhizoctonia.webp"
    },
    {
     "id": "الساق-السوداء-البلاك-ليج",
@@ -3975,7 +3989,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/potato-blackleg.webp"
    },
    {
     "id": "العفن-الابيض-الاسكلروتيني",
@@ -6467,11 +6482,21 @@
     "scientific": "",
     "kind": "مرض فطري",
     "symptoms": "مرض فطري حديثًا صنف شبيه فطري، من أخطر أمراض العائلة الباذنجانية وخاصة البطاطس والطماطم، ينتقل بالتقاوي فتظهر الإصابة من قاعدة الساق لأعلى في صورة تقرحات أو تلون بني في السيقان، وينتقل أثناء الموسم بالجراثيم، دورة الحياة تشمل تكاثرًا جنسيًا بجراثيم بيضية تساعد الفطر على البقاء.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
+    "timing": "طور تكاثر جنسي عن طريق جراثيم بيضية تبقى في البقايا، وطور تكاثر لاجنسي عن طريق جراثيم هدبية متحركة وهو الأكثر شيوعاً والمسؤول عن إعادة الإصابة السريعة خلال الموسم. كونه من أشباه الفطريات البيضية يفسر اختلاف سلوكه عن الفطريات الحقيقية وسرعة ظهور مقاومته للمبيدات عند سوء الاستخدام.",
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "برنامج رش وقائي في الجو الرطب البارد، وتقليل الرطوبة داخل البيوت، وإزالة النباتات المصابة."
+    },
+    "control_extra": [
+     "سيموكسانيل + فاموكسادون",
+     "مانديبروباميد + أوكساثيابيرولين",
+     "فلوزينام + دايميثومورف",
+     "فلوزينام + سيموكسانيل"
+    ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/potato-late-blight.webp"
    },
    {
     "id": "تبقع-البني-في-البطاطس",
@@ -6492,14 +6517,15 @@
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
-    "symptoms": "",
+    "symptoms": "بقع بنية داكنة على الساق والأوراق، تتسع وتندمج وتؤدي إلى جفاف الأنسجة.",
     "timing": "",
     "control": {},
     "control_extra": [
      "إضافة سماد بوتاسي للتربة حسب توصية المحصول، مع مراعاة التوازن مع النيتروجين والمغنيسيوم."
     ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/potato-alternaria-alternata.webp"
    },
    {
     "id": "تشقق-الدرنات",
@@ -9213,11 +9239,24 @@
     "scientific": "",
     "kind": "حشرة",
     "symptoms": "العامل المسبب بكتيريا تعيش على بقايا النباتات المصابة أو على بذور الحشائش، الإصابة تحتاج ماء حراً على أسطح النبات يتوافر من تكاثف الماء على البلاستيك من الداخل وسقوطه على الأوراق عند ارتفاع الحرارة، وحرارة من ١٠ إلى ٣٠ درجة مئوية، تدخل البكتيريا من الثغور أسفل الورقة أو من الخدوش وجروح الحشرات، ولا تنتقل إلى الأنسجة الوعائية، والبيانات يوصي بمبيدات تلامسية مع التحصينات بالتبادل مرة كل أسبوعين.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
+    "timing": "توافر الماء الحر على أسطح النبات مهم جداً، ويتوافر من تكاثف الماء على البلاستيك من الداخل وسقوطه على الأوراق عند ارتفاع الحرارة، في مدى ١٠ إلى ٣٠ مئوية.",
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "يفضل استخدام المبيدات التلامسية فقط مع التحصينات بالتبادل، والرش بمركبات مضادات حيوية مثل أكريمياسين أو استربتوماسين."
+    },
+    "control_extra": [
+     "أكريمياسين",
+     "استربتوماسين",
+     "تراى ملتوكس",
+     "كبروزان",
+     "داكوتيل",
+     "أكروبات نحاس",
+     "هيدروكسيد النحاس"
+    ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/cucumber-angular-leaf-spot.webp"
    },
    {
     "id": "التربس",
@@ -9254,11 +9293,17 @@
     "scientific": "",
     "kind": "مرض فطري",
     "symptoms": "ثمرة خيار عليها بقع بيضاء-بنية جافة متقشرة على القشرة.",
-    "timing": "",
-    "control": {},
+    "timing": "درجات الحرارة المنخفضة (حوالي ١٧ إلى ٢٥ مئوية)، الرطوبة العالية، التبابن، الندى، التكثيف أو الأمطار المستمرة، سوء التهوية والزراعة الكثيفة داخل البيوت.",
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "تهوية البيوت وتقليل الكثافة، إزالة المخلفات المصابة، وبرنامج فطري وقائي في الجو البارد."
+    },
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/cucumber-scab-leaf.webp",
+    "img2": "images/disease-crops/cucumber-scab-fruit.webp"
    },
    {
     "id": "الذبابه-البيضاء",
@@ -10223,7 +10268,8 @@
      "كبريتات الزنك أو الزنك المخلّب، رشاً ورقياً أو إضافة للتربة حسب توصية المحصول."
     ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/cucumber-blossom-end-rot.webp"
    },
    {
     "id": "دوده-ورق-القطن",
@@ -10363,7 +10409,8 @@
      "دورة زراعية من 2 إلى 3 سنوات بين القرعيات."
     ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/cucumber-cgmmv.webp"
    },
    {
     "id": "لفحه-الساق-الصمغيه",
@@ -12664,7 +12711,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/tomato-gray-mold.webp"
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -13644,7 +13692,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "",
+    "symptoms": "تقزم النبات وذبول الأوراق مع تلون بني داكن إلى أسود في الساق عند مستوى سطح التربة وما فوقه.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -13969,7 +14017,8 @@
       "reg_no": "410"
      }
     ],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/tomato-phytophthora-stem.webp"
    },
    {
     "id": "النضج-المتبقع-في-الطماطم-Blotchy-Ripening",
@@ -15626,7 +15675,8 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/tomato-tswv.webp"
+    "img": "images/disease-crops/tomato-tswv.webp",
+    "img2": "images/disease-crops/tomato-tswv-fruit.webp"
    },
    {
     "id": "فيروس-تبقع-اوراق-الطماطم-Tomato-Spotted-Wilt",
@@ -15712,8 +15762,12 @@
     "scientific": "",
     "kind": "غير محدد",
     "symptoms": "مرض فسيولوجي سببه فشل التلقيح: حساسية الصنف، الزراعة المبكرة، وارتفاع درجات الحرارة مع رياح مماسيب أثناء التلقيح فيحدث إرباك بالتلقيح.",
-    "timing": "",
-    "control": {},
+    "timing": "الأسباب: ١- التركيب الوراثي: بعض الأصناف حساسة جداً للظاهرة، وتزداد في الأصناف ذات الثمار المفصصة مقارنة بالأصناف محدودة المساكن وخاصة تحت حرارة ليل أقل من ١٢ مئوية. ٢- عند تزهير وعقد الثمار في الجو البارد. ٣- استخدام منظمات النمو في الجو البارد. ٤- مستويات مرتفعة من مبيدات الحشائش.",
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "اختيار أصناف غير حساسة، تجنب العقد في الجو البارد، وتجنب منظمات النمو في البرد."
+    },
     "control_extra": [
      "إزالة الأجزاء المصابة والتخلص منها بعيداً عن الحقل.",
      "تهوية المكان وتقليل الرطوبة حول النبات.",
@@ -15722,7 +15776,8 @@
      "تعقيم الأدوات بين النباتات، وعدم تكرار نفس المحصول في نفس الأرض."
     ],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/tomato-catface.webp"
    },
    {
     "id": "وجه-القط-في-الطماطم-Catface",
@@ -15816,7 +15871,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/beans-anthracnose.webp"
    },
    {
     "id": "الصدا",
@@ -16246,7 +16302,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/pepper-powdery-mildew-leveillula.webp"
    },
    {
     "id": "التربس",
@@ -16605,6 +16662,19 @@
     ],
     "products": [],
     "products_note": ""
+   },
+   {
+    "id": "الحلم-الدودي-في-الفلفل",
+    "name_ar": "الحلم الدودي (الحلم العريض)",
+    "name_en": "Broad mite",
+    "scientific": "Polyphagotarsonemus latus",
+    "kind": "آفة حيوانية",
+    "symptoms": "تغير لون الأوراق الحديثة وتجعدها وتبرعمها، مع توقف النمو عند القمة. تقدير شدة الإصابة في الحقل هو ما يؤكدها.",
+    "timing": "",
+    "control": {},
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/pepper-broad-mite.webp"
    }
   ]
  },
@@ -23667,7 +23737,8 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/wheat-septoria-blotch.webp"
    },
    {
     "id": "التبقع-السبتوري-القنابع",
@@ -24966,7 +25037,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "غير محدد",
-    "symptoms": "",
+    "symptoms": "تلون بني فاتح إلى برتقالي على أجزاء من السنبلة، وتظهر السنابل المصابة قبل السليمة، وتصبح الحبوب ضامرة.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -24984,7 +25055,8 @@
       "phi": 110
      }
     ],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/wheat-fusarium-head-blight.webp"
    },
    {
     "id": "تاثير-مبيدات-الحشائش",
@@ -25338,6 +25410,19 @@
     ],
     "products": [],
     "products_note": ""
+   },
+   {
+    "id": "نقص-الحديد-في-النجيليات",
+    "name_ar": "نقص الحديد في النجيليات",
+    "name_en": "Iron deficiency",
+    "scientific": "",
+    "kind": "نقص عنصري",
+    "symptoms": "اصفرار بين العروق على الأوراق الحديثة يبدأ من القمة مع بقاء العروق خضراء. البقوليات أيضاً حساسة لنقص الحديد.",
+    "timing": "لا يُرش الحديد في النهار.",
+    "control": {},
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/wheat-iron-deficiency.webp"
    }
   ]
  },
@@ -26902,7 +26987,8 @@
       "reg_no": "4374"
      }
     ],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/disease-crops/sugarbeet-cercospora-leaf-spot.webp"
    },
    {
     "id": "خنفساء-البنجر-السلحفائيه",
