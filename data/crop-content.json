@@ -26570,77 +26570,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير محدد",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "جترو 2",
-      "active": "Ethofumesate + Desmedipham + Phenmedipham",
-      "active_ar": "إيثوفيوميزيت + ديسميديفام + فينميديفام",
-      "form": "EC",
-      "conc": "27.4",
-      "rate": "1 لتر/فدان",
-      "phi": 60,
-      "reg_no": "1541"
-     },
-     {
-      "trade": "جولتكس 3",
-      "active": "Metamitron",
-      "active_ar": "ميتاميترون",
-      "form": "SC",
-      "conc": "70",
-      "rate": "2 لتر/فدان",
-      "phi": 120,
-      "reg_no": "1397"
-     },
-     {
-      "trade": "جولتكس بلس 1",
-      "active": "Ethofumesate + Metamitron",
-      "active_ar": "إيثوفيوميزيت + ميتاميترون",
-      "form": "SC",
-      "conc": "50",
-      "rate": "1.5 لتر/فدان",
-      "phi": 120
-     },
-     {
-      "trade": "رسبكت 3",
-      "active": "Pendimethalin + Desmedipham",
-      "active_ar": "بنديميثالين + ديسميديفام",
-      "form": "CS",
-      "conc": "45",
-      "rate": "700سم /3فدان",
-      "phi": 90,
-      "reg_no": "2371"
-     },
-     {
-      "trade": "قيم تصنيف فرتة",
-      "active": "Phenmedipham + Desmedipham + Haloxyfop-P-methyl",
-      "active_ar": "فينميديفام + ديسميديفام + هالوكسي فوب بي ميثيل",
-      "form": "EC",
-      "conc": "26",
-      "rate": "1 لتر/فدان",
-      "phi": 120
-     },
-     {
-      "trade": "نيوجترو",
-      "active": "Ethofumesate + Phenmedipham",
-      "active_ar": "إيثوفيوميزيت + فينميديفام",
-      "form": "EC",
-      "conc": "27.4",
-      "rate": "1 لتر/فدان",
-      "phi": 120
-     }
-    ],
-    "products_note": ""
-   },
-   {
     "id": "weed-bindweed",
     "name_ar": "المداد",
     "name_en": "Field bindweed",
@@ -28111,26 +28040,6 @@
     "products_note": "",
     "img": "images/photos/beet/beet-175.webp",
     "img2": "images/photos/beet/beet-182.webp"
-   },
-   {
-    "id": "صانعات-الانفاق",
-    "name_ar": "صانعات الأنفاق",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير محدد",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أباميت EC% 1.8",
-      "active": "Abamectin",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
-     }
-    ],
-    "products_note": ""
    },
    {
     "id": "نيماتودا-تعقد-الجذور",
