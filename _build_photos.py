@@ -141,8 +141,13 @@ def entry_of(crop, eid):
     return None
 
 
+ACT_AR = load('active-ar.json') if os.path.exists(os.path.join(DATA, 'active-ar.json')) else {}
+
+
 def act_cell(p):
     ar = (p.get('active_ar') or '').strip()
+    if not ar:
+        ar = ACT_AR.get((p.get('active') or '').strip().lower(), '')
     en = (p.get('active') or '').strip()
     if ar and en and ar != en:
         return '<b>%s</b><br><span style="font-size:10.5px;color:#7a857e">%s</span>' % (html.escape(ar), html.escape(en))
