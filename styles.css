@@ -1659,3 +1659,26 @@ footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !impor
 
 /* v560: CV avatar uses the wider portrait (head, shoulders, chest) */
 .who-photo img{object-position:50% 50% !important}
+
+/* ===== ملف المحصول في نتائج البحث ===== */
+.cd-wrap{margin:0 0 14px;border:1px solid #e0dbcb;border-radius:18px;background:#f7f5ee;overflow:hidden}
+.cd-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;padding:12px 14px;border-bottom:1px solid #e6e1d2}
+.cd-head h3{margin:0;font-size:16px;font-weight:900;color:#0b2e22}
+.cd-head span{font-size:11.5px;font-weight:800;color:#8a6413}
+.cd-sec{padding:10px 12px;border-top:1px solid #e6e1d2}
+.cd-sec:first-of-type{border-top:0}
+.cd-sec h4{margin:0 0 8px;font-size:14px;font-weight:900;color:#0b2e22;display:flex;gap:6px;align-items:center}
+.cd-sec h4 span{background:#efece2;border:1px solid #e0dbcb;border-radius:999px;padding:1px 8px;font-size:11px;color:#5b6b62;font-weight:800}
+.cd-item{display:flex;gap:9px;padding:9px 0;border-bottom:1px dashed #e6e1d2}
+.cd-item:last-child{border-bottom:0}
+.cd-img{width:64px;height:64px;flex:0 0 64px;border-radius:12px;object-fit:cover;background:#e9e4d6}
+.cd-noimg{display:flex;align-items:center;justify-content:center;color:#a9a493;font-weight:900}
+.cd-body{flex:1 1 auto;min-width:0}
+.cd-name{display:block;font-size:13.5px;font-weight:900;color:#0b2e22;line-height:1.6}
+.cd-lat{display:block;font-size:11.5px;color:#5b6b62;margin:0 0 4px;font-style:italic}
+.cd-p{display:flex;flex-direction:column;gap:1px;padding:6px 8px;margin:6px 0 0;background:#fff;border:1px solid #e6e1d2;border-radius:10px}
+.cd-p b{font-size:12.5px;font-weight:900;color:#0b2e22}
+.cd-act{font-size:11.5px;font-weight:900;color:#1f7a4d}
+.cd-p em{font-size:11.5px;font-style:normal;color:#5b6b62;font-weight:700}
+.cd-more{margin:6px 0 0;font-size:11.5px;color:#8a6413;font-weight:800}
+.cd-none{margin:4px 0 0;font-size:11.5px;color:#8a8f7f;font-weight:700}

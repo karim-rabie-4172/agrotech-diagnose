@@ -2130,6 +2130,10 @@
     }
     var rr=document.getElementById('rate-results');
     if(rr && window.AgroSearch){
+      if(!window.__dosLoaded && AgroSearch.needDossier && AgroSearch.needDossier(raw)){
+        window.__dosLoaded=1;
+        AgroSearch.loadDossier().then(function(){ apply(); });
+      }
       var blk=AgroSearch.searchBlock(raw);
       rr.innerHTML=blk.html;
       rr.hidden=!blk.html;

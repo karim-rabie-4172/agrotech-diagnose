@@ -938,6 +938,76 @@
     return out.slice(0, limit||6).map(function(x){ return x.e; });
   }
 
+  /* ===== ملف المحصول: نتيجة واحدة مجمّعة (حشائش/حشرات/أمراض/نيماتودا/أكاروس/نقص عناصر) ===== */
+  var dosCache=null, dosLoad=null;
+  function loadDossier(){
+    if(dosCache) return Promise.resolve(dosCache);
+    if(dosLoad) return dosLoad;
+    dosLoad=fetch('data/crop-dossier.json').then(function(r){return r.json()}).then(function(d){ dosCache=d||{}; return dosCache; })
+      .catch(function(){ dosCache={}; return dosCache; });
+    return dosLoad;
+  }
+  var INTENT_W=/حشايش|حشيشه|حشيش|اعشاب|امراض|مرض|حشرات|حشره|افات|اصابه|مكافحه|اكاروس|نيماتودا|نقص|عناصر/;
+  function cropHit(term){
+    var t=norm(term), ts=squash(term), best=99, hit=null;
+    (cache.crops||[]).forEach(function(c){
+      var sc=matchName(c.name,t,ts);
+      if(sc===99) allVariants(term).forEach(function(v){ var q=matchName(c.name,norm(v),squash(v)); if(q<sc) sc=q; });
+      if(sc<best){ best=sc; hit=c; }
+    });
+    if(best===99){
+      var toks=t.split(' ').filter(function(w){ return w.length>2; });
+      (cache.crops||[]).forEach(function(c){
+        if(best<=50) return;
+        var cn=norm(c.name);
+        toks.forEach(function(tk){
+          if(cn===tk || cn.indexOf(tk)>-1 || tk.indexOf(cn)>-1){ best=50; hit=c; }
+        });
+      });
+    }
+    return best<99?hit:null;
+  }
+  function needDossier(term){
+    var hit=cropHit(term); if(!hit) return false;
+    var t=norm(term), cn=norm(hit.name);
+    var rest=t.split(' ').filter(function(w){ return w.length>1 && cn.indexOf(w)<0; });
+    return rest.length===0 || INTENT_W.test(t);
+  }
+  var DOS_SEC=[['weeds','الحشائش'],['insects','حشرات'],['fungal','أمراض فطرية'],['nematode','نيماتودا'],['mites','أكاروس'],['nutrients','نقص عناصر']];
+  function dosBlock(term){
+    if(!dosCache) return null;
+    var hit=cropHit(term); if(!hit) return null;
+    var d=dosCache[hit.key]; if(!d || !d.sections) return null;
+    var counts=[], total=0;
+    DOS_SEC.forEach(function(s){ var a=d.sections[s[0]]||[]; if(a.length){ counts.push(a.length+' '+s[1]); total+=a.length; } });
+    if(!total) return null;
+    var html='<div class="cd-wrap"><div class="cd-head"><h3>ملف '+esc(d.name)+'</h3><span>'+esc(counts.join(' · '))+'</span></div>';
+    DOS_SEC.forEach(function(s){
+      var arr=(d.sections[s[0]]||[]).slice().sort(function(a,b){ return (b.img?1:0)-(a.img?1:0); });
+      if(!arr.length) return;
+      html+='<section class="cd-sec"><h4>'+s[1]+' <span>'+arr.length+'</span></h4>';
+      arr.forEach(function(it){
+        html+='<div class="cd-item">'
+          + (it.img? '<img class="cd-img" src="'+esc(it.img)+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">' : '')
+          + '<div class="cd-body"><b class="cd-name">'+esc(it.name)+'</b>'
+          + (it.latin? '<i class="cd-lat">'+esc(it.latin)+'</i>':'')
+          + '<div class="cd-prods">';
+        if(it.products && it.products.length){
+          it.products.slice(0,6).forEach(function(p){
+            html+='<div class="cd-p"><b>'+esc(p.trade)+'</b><span class="cd-act">'+esc(p.active)+(p.ar?' — '+esc(p.ar):'')+'</span><em>'+esc(p.rate||'—')+'</em></div>';
+          });
+          if(it.products.length>6) html+='<p class="cd-more">+ '+(it.products.length-6)+' مستحضر كمان في دليل المستحضرات</p>';
+        } else if(!it.latin){
+          html+='<p class="cd-none">مفيش مستحضرات مذكورة له في الجداول</p>';
+        }
+        html+='</div></div></div>';
+      });
+      html+='</section>';
+    });
+    html+='</div>';
+    return {html:html, total:total};
+  }
+
   function groupById(id){ var g=null; GROUPS.forEach(function(x){ if(x.id===id) g=x; }); return g; }
   function typeOf(name){
     var n=norm(name), t=n.split(' ').filter(Boolean);
@@ -961,7 +1031,7 @@
     var note='';
     var prods=rows(term,40), nut=nutrients(term,6), dis=diseases(term,6), grow=growth(term,30);
     extraMatch(term,4).forEach(function(x){ dis.push({name:x.name}); });
-    var grp=groupFor(term), gres=grp?groupCards(grp):null;
+    var grp=groupFor(term), gres=null;
 
     /* المحصول الأول: أول ما تدوّر باسم محصول، تشوف مستحضراته على طول */
     var crops=(cache.crops||[]).map(function(c){
@@ -983,9 +1053,11 @@
       cropHtml+='</div></div>';
     }
 
-    var html=cropHtml;
+    var dos=(opts.products!==false && needDossier(term))?dosBlock(term):null;
+    gres=(dos||!grp)?null:groupCards(grp);
+    var html=(dos?dos.html:'')+cropHtml;
     html+=(gres&&gres.html)?gres.html:'';
-    var total=(gres&&gres.count?gres.count:0)+prods.length+nut.length+dis.length+grow.length+crops.length;
+    var total=(dos?dos.total:0)+(gres&&gres.count?gres.count:0)+prods.length+nut.length+dis.length+grow.length+crops.length;
     if(dis.length){
       html+='<div class="rate-head"><h3>الأمراض والآفات</h3><span>'+dis.length+' نتيجة</span></div>'+renderDiseases(dis);
     }
@@ -1056,6 +1128,7 @@
         return;
       }
       if(!cache.ready){ if(st) st.textContent='بجهّز البيانات…'; return; }
+      if(!dosCache && needDossier(term)){ loadDossier().then(show); }
       var b=searchBlock(term,o.opts||{});
       if(res) res.innerHTML=b.html;
       if(box) box.hidden=!b.html;
@@ -1075,5 +1148,5 @@
     return {show:show};
   }
 
-  window.AgroSearch={ norm:norm, squash:squash, load:load, rows:rows, variants:variants, allVariants:allVariants, fuzzyTerms:fuzzyTerms, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, typeOf:typeOf, nutrientList:nutrientList, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
+  window.AgroSearch={ norm:norm, loadDossier:loadDossier, needDossier:needDossier, cropHit:cropHit, dosBlock:dosBlock, squash:squash, load:load, rows:rows, variants:variants, allVariants:allVariants, fuzzyTerms:fuzzyTerms, renderRows:renderRows, nutrients:nutrients, renderNutrients:renderNutrients, diseases:diseases, renderDiseases:renderDiseases, groupFor:groupFor, groupCards:groupCards, diseaseIndex:diseaseIndex, pests:pestsList, pestIndex:pestIndex, pestFind:pestFind, extraMatch:extraMatch, typeOf:typeOf, nutrientList:nutrientList, pdfHref:pdfHref, esc:esc, syncHeaderOffset:syncHeaderOffset, growth:growth, renderGrowth:renderGrowth, searchBlock:searchBlock, bindSearch:bindSearch };
 })();
