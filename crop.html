@@ -233,7 +233,7 @@
       return '<div class="cc-row" id="d-'+esc(e.id)+'" data-d="'+esc(e.id)+'" data-kind="'+esc(e.kind||'غير محدد')+'" data-t="'+esc((e.name_ar||'')+' '+(e.symptoms||'')+' '+(e.kind||'')+' '+(e.name_en||''))+'" data-name="'+esc(e.name_ar||'')+'" data-sym="'+esc(e.symptoms||'')+'" data-ctl="'+esc(((e.control&&(e.control.cultural||' ')+(e.control.chemical||''))||'').slice(0,600))+'"'+'><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
         +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
         +'<div class="cc-panel" hidden>'
-        +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
+        +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'<p class="cc-none" style="margin:0 0 8px">الصورة: غير متوفر</p>')
         +(e.img2?'<img class="cc-img" src="'+esc(e.img2)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
         +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
         +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+esc(e.symptoms)+'</p>':'')
