@@ -3990,16 +3990,19 @@
    {
     "id": "الساق-السوداء-البلاك-ليج",
     "name_ar": "الساق السوداء (البلاك ليج)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير محدد",
+    "name_en": "Blackleg",
+    "scientific": "Pectobacterium atrosepticum",
+    "kind": "بكتيريا",
     "symptoms": "الصفحة تعرض مرض الساق السوداء في البطاطس والمسبب ‏Pectobacterium atrosepticum‏، مع صور نسيجية توضح المنطقة النخرية والمنطقة عديمة الأعراض مقابل النبات السليم.",
-    "timing": "",
-    "control": {},
+    "timing": "بينفجر في الجو البارد الرطب، وبيبدأ من التقاوى المصابة.",
+    "control": {
+     "cultural": "تقاوى سليمة من مصدر موثوق (أهم إجراء)، تجفيف التقاوى المقطوعة قبل الزراعة، وقف الري قبل الحصاد بفترة، تخزين جيد التهوية وفرز الدرنات المصابة، ودورة زراعية."
+    },
     "control_extra": [],
     "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/potato-blackleg.webp"
+    "products_note": "مفيش علاج كيميائي للساق السوداء — المرض بكتيري والرش مابيوصلش للبكتيريا جوه الساق.",
+    "img": "images/disease-crops/potato-blackleg-plant.webp",
+    "page": "disease-potato-blackleg.html"
    },
    {
     "id": "العفن-الابيض-الاسكلروتيني",
