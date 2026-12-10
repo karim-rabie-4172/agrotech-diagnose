@@ -4034,8 +4034,8 @@
     "id": "العفن-الطري-البكتيري",
     "name_ar": "العفن الطري البكتيري",
     "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
+    "scientific": "Pectobacterium atrosepticum",
+    "kind": "بكتيريا",
     "symptoms": "المسبب الرئيسي ‏Pectobacterium atrosepticum‏ (سابقًا ‏Erwinia carotovora pv. atroseptica)‏ من مجموعة بكتيريا العفن الطري التي تفرز إنزيمات تكسر الجدر الخلوية فتهتك الأنسجة وتطرى بسرعة، بعض الحشرات تنقل البكتيريا من الأنسجة المصابة للسليمة وأهمها ‏Hylemya platura‏ و‏Hylemya florilega‏ وذبابة الفاكهة ‏Drosophila melanogaster‏.",
     "timing": "",
     "control": {},
@@ -7290,6 +7290,25 @@
     },
     "control_extra": "",
     "products": []
+   },
+   {
+    "id": "الريزوكتونيا",
+    "name_ar": "تقرح الريزوكتونيا (القشرة السوداء)",
+    "name_en": "Rhizoctonia stem canker and black scurf",
+    "scientific": "Rhizoctonia solani",
+    "kind": "فطري",
+    "symptoms": "ساق بطاطس عند مستوى سطح التربة عليها تقرح بني غائر، وأجسام سوداء صلبة على سطح الدرنة.",
+    "timing": "",
+    "control": {},
+    "control_extra": [
+     "إزالة الأجزاء المصابة والتخلص منها بعيداً عن الحقل.",
+     "تهوية المكان وتقليل الرطوبة حول النبات.",
+     "الري عند قاعدة النبات بدل رش الأوراق، وتقصير فترات ابتلال الورق.",
+     "استخدام تقاوي أو شتلات سليمة وأصناف مقاومة عند توفرها.",
+     "تعقيم الأدوات بين النباتات، وعدم تكرار نفس المحصول في نفس الأرض."
+    ],
+    "products": [],
+    "products_note": ""
    }
   ]
  },
@@ -16173,6 +16192,19 @@
     },
     "control_extra": "",
     "products": []
+   },
+   {
+    "id": "bacterial-spot",
+    "name_ar": "التبقع البكتيري",
+    "name_en": "Bacterial spot",
+    "scientific": "Xanthomonas spp.",
+    "kind": "بكتيريا",
+    "symptoms": "غير متوفر",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": ""
    }
   ]
  },
