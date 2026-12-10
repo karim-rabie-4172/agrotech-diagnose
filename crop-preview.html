@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=567").catch(function(){})})}</script>
+
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المحاصيل | اجرو تيك جروب | AgroTech Group</title>
+<meta property="og:site_name" content="اجرو تيك جروب | AgroTech Group">
+<meta property="og:title" content="المحاصيل | اجرو تيك جروب | AgroTech Group">
+
+<meta name="description" content="اجرو تيك جروب (AgroTech Group) — كل محصول في صفحة واحدة: دليل الزراعة، أمراضه، جدول مبيداته، وحاسبات الرش وفترة الأمان — م. كريم ربيع، مكافحة آفات.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/crop.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="اجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="اجرو تيك جروب">
+<meta name="twitter:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<link rel="icon" href="/agrotech-diagnose/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32.png">
+<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon.svg">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="styles.css?v=567">
+
+<style id="cc-css">
+.cc-note{margin:0 0 10px;font-size:13px;color:#4a5a52;line-height:1.7}
+.cc-list{display:flex;flex-direction:column;gap:8px}
+.cc-row{border:1px solid rgba(11,46,34,.14);border-radius:12px;background:rgba(255,255,255,.55);overflow:hidden}
+.cc-btn{width:100%;display:flex;align-items:center;gap:8px;justify-content:space-between;padding:11px 12px;background:none;border:0;font:inherit;font-size:14px;font-weight:800;color:#0b2e22;cursor:pointer;text-align:right}
+.cc-btn .cc-k{font-size:11px;font-weight:800;color:#8a6413;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.cc-btn .cc-ico{font-size:11px;color:#5c6f64;transition:transform .18s ease}
+.cc-row.open .cc-btn .cc-ico{transform:rotate(180deg)}
+/* disease photo */
+.cc-img{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 12px;background:#f2efe6}
+.cc-panel{padding:0 12px 12px;font-size:13.5px;line-height:1.85;color:#22322a}
+.cc-panel p{margin:0 0 8px}
+.cc-lat{font-size:12px;color:#5c6f64;direction:ltr;text-align:right;margin:0 0 8px}
+.cc-h{display:block;font-size:12px;font-weight:800;color:#0b6b3a;margin:8px 0 2px}
+.cc-prods{margin-top:10px;overflow-x:auto}
+.cc-prods table{width:100%;border-collapse:collapse;font-size:12.5px}
+.cc-prods th{background:#f4f7f4;color:#0b2e22;font-weight:800;padding:6px 8px;border-bottom:1px solid #d8e4da;text-align:right;white-space:nowrap}
+.cc-prods td{padding:6px 8px;border-bottom:1px solid #edf1ee;vertical-align:top}
+.cc-pcard{border:1px solid rgba(11,46,34,.14);border-radius:12px;padding:10px 11px;margin:0 0 8px;background:rgba(255,255,255,.55)}
+.cc-ptop{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:6px 0 4px;padding-top:6px;border-top:1px solid rgba(11,46,34,.10)}
+.cc-ptop b{font-size:13.5px;font-weight:900;color:#0b2e22}
+.cc-differ{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px}
+.cc-differ a{display:inline-block;font-size:12px;font-weight:800;color:#12513a;background:rgba(18,81,58,.08);border:1px solid rgba(18,81,58,.25);border-radius:999px;padding:5px 10px;text-decoration:none}
+.cc-src{display:inline-block;margin-top:4px;font-size:10.5px;font-weight:800;color:#7a3d1b;background:rgba(196,120,60,.14);border:1px solid rgba(196,120,60,.35);border-radius:8px;padding:2px 6px}
+.cc-phi{font-size:11px;font-style:normal;color:#6b5b2e;background:rgba(200,162,74,.16);border:1px solid rgba(200,162,74,.35);border-radius:8px;padding:2px 6px;white-space:nowrap}
+.cc-pact{font-size:12.5px;font-weight:800;color:#0b6b3a;direction:ltr;text-align:right;line-height:1.35}
+.cc-pact-ar{font-size:12.5px;font-weight:800;color:#0b6b3a;line-height:1.4;margin-top:1px}
+.cc-prate{font-size:12px;color:#4d5c53;margin-top:5px}
+.cc-prate span{color:#8a7a4e;font-weight:700}
+.cc-prods .ac{color:#0b6b3a;font-weight:800;direction:ltr;display:block;text-align:right}
+.cc-prods .ac-ar{color:#0b6b3a;font-weight:700;font-size:12px}
+.cc-none{margin:8px 0 0;font-size:12.5px;color:#7a6a3a;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:10px;padding:8px 10px}
+</style>
+</head>
+<body data-share="1">
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=567">
+      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=567"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="gallery.html?v=567">المعرض</a>
+      <a class="nav-cta" href="index.html?v=567#contact">تواصل معنا</a>
+<span class="nav-quick"><a href="safety.html?v=567">السلامة والإسعاف</a><a href="enemies.html?v=567">الأعداء الطبيعية</a><a href="quiz.html?v=567">امتحن نفسك</a><a href="today.html?v=567">النهاردة</a><a href="rotation.html?v=567">الدورة الزراعية</a><a href="reports.html?v=567">البلاغات</a><a href="myfarm.html?v=567">مزرعتي</a><a href="weeds.html?v=567">الحشائش</a><a href="about.html?v=567">CV</a><a href="banned.html?v=567">الممنوعات</a><a href="audio.html?v=567">الصوتيات</a><a href="videos.html?v=567">الفيديوهات</a><a href="sources.html?v=567">المراجع</a></span>
+            <a class="wx-btn" id="wx-chip" href="today.html?v=567"><span>طقس اليوم</span><b id="wx-chip-t">—</b></a>
+      <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <div class="wrap">
+    
+    <h1 id="c-title">المحاصيل</h1>
+    <p id="c-sub">اختار المحصول اللي بتشتغل عليه، وهتلاقي دليل الزراعة وأمراضه وجدول مبيداته وحساباته في صفحة واحدة.</p>
+    <div class="crop-index" id="c-tabs"></div>
+    <div class="crop-index"><a href="diseases.html?v=567">الأمراض والآفات</a><a href="nutrients.html?v=567">نقص العناصر</a></div>
+  </div>
+</div>
+
+<section class="library-page">
+  <div class="wrap" id="c-body"></div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <img class="foot-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="34" height="33" loading="lazy" decoding="async">
+    <span><b>اجرو تيك جروب</b> <b dir="ltr">AgroTech Group</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+    <span><a href="crops.html?v=567">فهرس المحاصيل</a> · <a href="diseases-index.html?v=567">فهرس الأمراض</a></span>
+  </div>
+  <span class="site-ver" id="site-ver">v=567</span>
+</footer>
+
+<script>
+(function(){
+  var TYPES={veg:'خضر',field:'محاصيل حقلية وبقوليات',fruit:'فاكهة'};
+  var body=document.getElementById('c-body');
+  function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function wa(title,pdf){
+    var msg=title+'\nhttps://karim-rabie-4172.github.io/agrotech-diagnose/'+pdf+'\n— مكتبة اجرو تيك جروب';
+    return 'https://wa.me/?text='+encodeURIComponent(msg);
+  }
+  var CURKEY='';
+  function cardHtml(c){
+    if(!c.pdf){
+      return '<div class="lib-card" data-crop="'+esc(CURKEY)+'"><div class="lib-top"><span class="ico"></span><span class="count">'+esc(c.count)+'</span></div>'
+        +'<span class="tag">'+esc(c.tag)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.desc)+'</p>'
+        +'<span class="soon">ملف PDF قيد التجهيز</span></div>';
+    }
+    return '<div class="lib-card" data-crop="'+esc(CURKEY)+'"><a class="card-open" href="'+esc(c.pdf)+'" target="_blank" rel="noopener">'
+      +'<div class="lib-top"><span class="count">'+esc(c.count)+'</span></div>'
+      +'<span class="tag">'+esc(c.tag)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.desc)+'</p></a>'
+      +'<div class="card-actions">'
+      +'<a class="view" href="'+esc(c.pdf)+'" target="_blank" rel="noopener"><span>عرض</span></a>'
+      +'<a class="dl" href="'+esc(c.pdf)+'" download="'+esc(c.download)+'"><span>تحميل PDF</span></a>'
+      +'<a class="wa" href="'+wa(c.title,c.pdf)+'" target="_blank" rel="noopener" aria-label="مشاركة على واتساب"><span>مشاركة</span></a>'
+      +'</div></div>';
+  }
+  function group(title,items,note){
+    if(!items.length) return '';
+    return '<div class="group-head"><h3>'+esc(title)+'</h3><span class="group-count">'+esc(note||'')+'</span></div>'
+      +'<div class="lib-grid">'+items.map(cardHtml).join('')+'</div>';
+  }
+  function renderList(crops){
+    var out='';
+    ['veg','field','fruit'].forEach(function(t){
+      var list=crops.filter(function(c){return c.section===t});
+      if(!list.length) return;
+      out+='<div class="group-head" id="t-'+t+'"><h3>'+TYPES[t]+'</h3><span class="group-count">'+list.length+' محصول</span></div>'
+        +'<div class="crop-grid">'+list.map(function(c){
+          return '<a class="crop-chip" href="crop.html?c='+encodeURIComponent(c.key)+'">'+esc(c.name)+'</a>';
+        }).join('')+'</div>';
+    });
+    body.innerHTML=out;
+    var _tb=document.getElementById('c-tabs'); if(_tb) _tb.innerHTML=
+      '<a href="#t-veg">خضر</a><a href="#t-field">حقلية</a><a href="#t-fruit">فاكهة</a><a href="library.html?v=567">كل الملفات</a>';
+  }
+  var CARDS={"wheat": "pdf/spray-card-wheat.pdf", "onion": "pdf/spray-card-onion.pdf", "cotton": "pdf/spray-card-cotton.pdf", "maize": "pdf/spray-card-maize.pdf", "tomato": "pdf/spray-card-tomato.pdf", "potato": "pdf/spray-card-potato.pdf", "pepper": "pdf/spray-card-pepper.pdf", "eggplant": "pdf/spray-card-eggplant.pdf", "cucumber": "pdf/spray-card-cucumber.pdf", "beans": "pdf/spray-card-beans.pdf", "citrus": "pdf/spray-card-citrus.pdf", "grape": "pdf/spray-card-grape.pdf"};
+  var AUDIO={"potato": {"f": "potato-diseases.ogg", "d": "2:45", "n": "البطاطس"}, "beans": {"f": "beans-diseases.ogg", "d": "3:16", "n": "الفاصوليا"}, "cabbage": {"f": "cabbage-diseases.ogg", "d": "3:14", "n": "الكرنب"}, "cauliflower": {"f": "cauliflower-diseases.ogg", "d": "2:53", "n": "القرنبيط"}, "cucumber": {"f": "cucumber-diseases.ogg", "d": "2:43", "n": "الخيار"}, "pepper": {"f": "pepper-diseases.ogg", "d": "2:28", "n": "الفلفل"}, "eggplant": {"f": "eggplant-diseases.ogg", "d": "2:26", "n": "الباذنجان"}, "zucchini": {"f": "zucchini-diseases.ogg", "d": "2:19", "n": "الكوسة"}, "onion": {"f": "onion-diseases.ogg", "d": "3:26", "n": "البصل"}, "garlic": {"f": "garlic-diseases.ogg", "d": "3:26", "n": "الثوم"}, "carrot": {"f": "carrot-diseases.ogg", "d": "2:53", "n": "الجزر"}, "lettuce": {"f": "lettuce-diseases.ogg", "d": "3:07", "n": "الخس"}, "faba": {"f": "faba-diseases.ogg", "d": "2:45", "n": "الفول البلدي"}, "wheat": {"f": "wheat-diseases.ogg", "d": "2:42", "n": "القمح"}, "sesame": {"f": "sesame-diseases.ogg", "d": "2:50", "n": "السمسم"}, "sugarbeet": {"f": "sugarbeet-diseases.ogg", "d": "2:44", "n": "بنجر السكر"}, "cotton": {"f": "cotton-diseases.ogg", "d": "3:08", "n": "القطن"}, "rice": {"f": "rice-diseases.ogg", "d": "2:54", "n": "الأرز"}, "maize": {"f": "maize-diseases.ogg", "d": "2:34", "n": "الذرة"}, "citrus": {"f": "citrus-diseases.ogg", "d": "3:55", "n": "الموالح"}, "grape": {"f": "grape-diseases.ogg", "d": "3:49", "n": "العنب"}, "mango": {"f": "mango-diseases.ogg", "d": "3:19", "n": "المانجو"}, "apple": {"f": "apple-diseases.ogg", "d": "3:13", "n": "التفاح"}, "pear": {"f": "pear-diseases.ogg", "d": "3:01", "n": "الكمثرى"}, "banana": {"f": "banana-diseases.ogg", "d": "2:55", "n": "الموز"}, "datepalm": {"f": "datepalm-diseases.ogg", "d": "2:44", "n": "النخيل"}, "olive": {"f": "olive-diseases.ogg", "d": "2:56", "n": "الزيتون"}, "peach": {"f": "peach-diseases.ogg", "d": "3:07", "n": "الخوخ"}, "apricot": {"f": "apricot-diseases.ogg", "d": "3:07", "n": "المشمش"}, "strawberry": {"f": "strawberry-diseases.ogg", "d": "2:13", "n": "الفراولة"}, "melon-watermelon": {"f": "watermelon-diseases.ogg", "d": "3:36", "n": "البطيخ والشمام"}, "pomegranate": {"f": "pomegranate-diseases.ogg", "d": "3:01", "n": "الرمان"}, "guava": {"f": "guava-diseases.ogg", "d": "2:51", "n": "الجوافة"}, "tomato": {"f": "tomato-diseases.ogg", "d": "4:09", "n": "الطماطم"}, "almond": {"f": "almond-diseases.ogg", "d": "2:52", "n": "اللوز"}, "avocado": {"f": "avocado-diseases.ogg", "d": "3:03", "n": "الأفوكادو"}, "cherimoya": {"f": "cherimoya-diseases.ogg", "d": "2:59", "n": "القشطة"}, "fig": {"f": "fig-diseases.ogg", "d": "2:50", "n": "التين"}, "kiwi": {"f": "kiwi-diseases.ogg", "d": "3:00", "n": "الكيوي"}, "papaya": {"f": "papaya-diseases.ogg", "d": "2:48", "n": "الباباظ"}, "persimmon": {"f": "persimmon-diseases.ogg", "d": "2:49", "n": "الكاكا"}, "plum": {"f": "plum-diseases.ogg", "d": "3:06", "n": "البرقوق"}, "pricklypear": {"f": "pricklypear-diseases.ogg", "d": "2:54", "n": "التين الشوكي"}, "quince": {"f": "quince-diseases.ogg", "d": "2:59", "n": "السفرجل"}, "minor-fruits": {"f": "minor-fruits-diseases.ogg", "d": "3:06", "n": "فاكهة محدودة الانتشار"}, "berseem": {"f": "berseem-diseases.ogg", "d": "2:34", "n": "البرسيم"}, "chickpea": {"f": "chickpea-diseases.ogg", "d": "3:00", "n": "الحمص"}, "lentil": {"f": "lentil-diseases.ogg", "d": "3:00", "n": "العدس"}};
+  function nrmAr(x){return String(x||'').replace(/[\s\u0640]/g,'').replace(/^ال/,'');}
+  function growthBlock(c){
+    if(!GROWTH.length) return '';
+    var n=nrmAr(c.name), rows=[], seen={};
+    GROWTH.forEach(function(sec){
+      (sec.rows||[]).forEach(function(r){
+        if(r.no_source_found) return;
+        if(!r.rate||/غير متحققة/.test(String(r.rate))) return;
+        if(!r.trade_name||r.trade_name==='—') return;
+        var rn=nrmAr(r.crop);
+        if(!rn) return;
+        if(!(rn===n||n.indexOf(rn)>-1||rn.indexOf(n)>-1)) return;
+        var dk=nrmAr(r.trade_name)+'|'+String(r.rate||'');
+        if(seen[dk]) return; seen[dk]=1;
+        rows.push({sec:sec.title,r:r});
+      });
+    });
+    var head='<div class="group-head" id="pgr"><h3>منظمات النمو والتحجيم والتزهير</h3><span class="group-count">'+(rows.length?rows.length+' معاملة':'مش مذكورة')+'</span></div>';
+    if(!rows.length){
+      return head+'<div class="calc-card"><p style="margin:0 0 8px">مفيش معاملات منظمات نمو أو تحجيم أو تزهير مسجّلة للمحصول ده في البيانات المتاحة.</p>'
+        +'<div class="card-actions"><a class="view" href="pgr.html"><span>منظمات النمو للمحاصيل التانية</span></a></div></div>';
+    }
+    var note='<p class="cc-note">المادة الفعالة والاسم التجاري والمعدل وطريقة الاستخدام زي ما هي مسجّلة. اضغط على أي معاملة تشوف المعدل وطريقة الاستخدام.</p>';
+    var body=rows.map(function(x){
+      var r=x.r;
+      var det='<p class="cc-lat">'+esc(r.active_en||'')+(r.active_ar?' · '+esc(r.active_ar):'')+'</p>'
+        +'<span class="cc-h">المعدل</span><p>'+esc(r.rate||'—')+'</p>'
+        +(r.use?'<span class="cc-h">طريقة الاستخدام</span><p>'+esc(r.use)+'</p>':'');
+      return '<div class="cc-row"><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(r.trade_name||r.active_ar||'—')+' <i class="cc-k">'+esc(x.sec)+'</i></span><i class="cc-ico">▼</i></button><div class="cc-panel" hidden>'+det+'</div></div>';
+    }).join('');
+    return head+note+'<div class="cc-list">'+body+'</div>';
+  }
+  var ACTAR={};
+  function arAct(active){
+    if(!active) return '';
+    var parts=String(active).split('+'), out=[];
+    for(var i=0;i<parts.length;i++){
+      var raw=parts[i].replace(/[0-9.,%\s]+$/g,'').trim();
+      var k=raw.toLowerCase();
+      var v=ACTAR[k]||null;
+      if(!v){var alt=Object.keys(ACTAR).filter(function(x){return k.indexOf(x)===0})[0]; if(alt)v=ACTAR[alt];}
+      if(v&&v[0]) out.push(v[0]);
+    }
+    return out.join(' + ');
+  }
+  function contentBlock(key){
+    var cc=CC[key];
+    if(!cc||!cc.entries||!cc.entries.length) return '';
+    var ent=cc.entries.slice();
+    var _by={}; ent.forEach(function(e){var n=(e.name_ar||'').trim(); if(!n) return; var sc=((e.products||[]).length*10)+(e.symptoms||'').length+((e.control&&(e.control.cultural||e.control.chemical))?50:0); if(!_by[n]||sc>_by[n].sc){_by[n]={sc:sc,e:e};}});
+    var _seen={}; ent=ent.filter(function(e){var n=(e.name_ar||'').trim(); if(!n) return true; if(_by[n]&&_by[n].e!==e) return false; if(_seen[n]) return false; _seen[n]=1; return true;});
+    var kinds={}; ent.forEach(function(e){var k=e.kind||'غير محدد'; kinds[k]=(kinds[k]||0)+1;});
+    var sum=Object.keys(kinds).map(function(k){return k+' '+kinds[k];}).join(' · ');
+    var head='<div class="group-head" id="cc"><h3>الأعراض والمكافحة</h3><span class="group-count">'+ent.length+' مشكلة</span></div>';
+    var note='<p class="cc-note">'+sum+' — اضغط على أي مشكلة تشوف الأعراض وظروف ظهورها وطرق المكافحة والمستحضرات المسجّلة عليها.</p>';
+    var rows=ent.map(function(e){
+      var prods=(e.products||[]).map(function(p){
+        var aa=p.active_ar||arAct(p.active);
+        return '<div class="cc-pcard">'
+          +'<div class="cc-pact">'+esc(p.active||'—')+'</div>'
+          +(aa?'<div class="cc-pact-ar">'+esc(aa)+'</div>':'')
+          +'<div class="cc-ptop"><b>'+esc(p.trade||'—')+'</b>'
+          +(p.phi||p.phi===0?'<i class="cc-phi">أمان '+p.phi+' يوم</i>':'')+'</div>'
+          +(p.src==='poster'?'<div><span class="cc-src">من البوستر — مش من توصيات اللجنة'+(p.frac?' · FRAC '+esc(p.frac):'')+'</span></div>':'')
+          +'<div class="cc-prate"><span>المعدل</span> '+esc(p.rate||'—')+'</div>'
+          +'</div>';
+      }).join('');
+      var prodsHtml = prods
+        ? '<span class="cc-h">'+((e.products||[]).some(function(p){return p.src==='poster';})?'المستحضرات والمواد الفعالة':'المستحضرات المسجّلة')+'</span><div class="cc-prods">'+prods+'</div>'
+        : '<p class="cc-none">مفيش مستحضر مسجّل بالاسم على المشكلة دي في البيانات.</p>';
+      var ctl=e.control||{};
+      var ctlHtml=(ctl.cultural?'<span class="cc-h">مكافحة زراعية</span><p>'+esc(ctl.cultural)+'</p>':'')
+        +(ctl.biological?'<span class="cc-h">مكافحة حيوية</span><p>'+esc(ctl.biological)+'</p>':'')
+        +(ctl.chemical?'<span class="cc-h">مكافحة كيميائية</span><p>'+esc(ctl.chemical)+'</p>':'');
+      if(!ctlHtml && (e.control_extra||[]).length){
+        ctlHtml='<span class="cc-h">المكافحة</span><ul style="margin:0;padding-inline-start:18px">'+(e.control_extra||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+      }else if((e.control_extra||[]).length){
+        ctlHtml+='<span class="cc-h">إجراءات إضافية</span><ul style="margin:0;padding-inline-start:18px">'+(e.control_extra||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
+      }
+      return '<div class="cc-row" id="d-'+esc(e.id)+'" data-d="'+esc(e.id)+'" data-kind="'+esc(e.kind||'غير محدد')+'" data-t="'+esc((e.name_ar||'')+' '+(e.symptoms||'')+' '+(e.kind||'')+' '+(e.name_en||''))+'" data-name="'+esc(e.name_ar||'')+'" data-sym="'+esc(e.symptoms||'')+'" data-ctl="'+esc(((e.control&&(e.control.cultural||' ')+(e.control.chemical||''))||'').slice(0,600))+'"'+'><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
+        +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
+        +'<div class="cc-panel" hidden>'
+        +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
+        +(e.img2?'<img class="cc-img" src="'+esc(e.img2)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
+        +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
+        +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+esc(e.symptoms)+'</p>':'')
+        +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+esc(e.timing)+'</p>':'')
+        +ctlHtml
+        +(e.differ&&e.differ.length?'<span class="cc-h">متلخبطهوش مع</span><div class="cc-differ">'+e.differ.map(function(x){return '<a href="?c='+encodeURIComponent(x.crop||key)+'&d='+encodeURIComponent(x.id)+'">'+esc(x.label||x.id)+'</a>';}).join('')+'</div>':'')
+        +(e.products_note?'<p class="cc-none">'+esc(e.products_note)+'</p>':'')
+        +prodsHtml
+        +'</div></div>';
+    }).join('');
+    var _ks=[]; ent.forEach(function(e){var k=e.kind||'غير محدد'; if(_ks.indexOf(k)<0)_ks.push(k);});
+    var _chips=_ks.map(function(k){return '<button type="button" class="cc-kf" data-kf="'+esc(k)+'">'+esc(k)+'</button>';}).join('');
+    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:7px;margin:9px 0 0}.cc-kf{padding:7px 12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div></div>';
+    return head+note+tools2+'<div class="cc-list">'+rows+'</div>';
+  }
+  function ccInit(){
+    var qs=new URLSearchParams(location.search), want=qs.get('d'), ck=qs.get('c');
+    [].forEach.call(document.querySelectorAll('.cc-row'),function(r){
+      var b=r.querySelector('.cc-btn'), p=r.querySelector('.cc-panel');
+      if(!b||!p) return;
+      b.addEventListener('click',function(){
+        var open=r.classList.toggle('open');
+        b.setAttribute('aria-expanded',open?'true':'false');
+        p.hidden=!open;
+        try{var u=new URL(location.href); if(open&&r.getAttribute('data-d')){u.searchParams.set('d',r.getAttribute('data-d'));}else{u.searchParams.delete('d');} history.replaceState(null,'',u.toString());}catch(e){}
+      });
+    });
+    if(want){
+      var row=null; [].forEach.call(document.querySelectorAll('.cc-row[data-d]'),function(r){ if(r.getAttribute('data-d')===want) row=r; });
+      if(row){
+        var b=row.querySelector('.cc-btn'), p=row.querySelector('.cc-panel');
+        row.classList.add('open'); b.setAttribute('aria-expanded','true'); p.hidden=false;
+        try{ var nm=row.querySelector('.cc-btn span').firstChild.textContent.trim(); document.title=nm+' — الأعراض والمكافحة | اجرو تيك جروب | AgroTech Group'; var cn=document.querySelector('link[rel="canonical"]'); if(cn){cn.href=location.origin+location.pathname+'?c='+encodeURIComponent(ck||'')+'&d='+encodeURIComponent(want);} }catch(e){}
+        setTimeout(function(){ try{row.scrollIntoView({block:'start',behavior:'smooth'});}catch(e){row.scrollIntoView();} },250);
+      }
+    }
+  }
+  function weedsSection(c){
+    var w=WEEDS[c.key];
+    var head='<div class="group-head" id="weeds"><h3>الحشائش</h3><span class="group-count">'+(w?'من جداول البيانات':'')+'</span></div>';
+    if(!w){
+      return head+'<div class="calc-card"><p style="margin:0 0 8px">مفيش حشائش مسجلة للمحصول ده في البيانات — المحصول مش موجود في جداول الحشائش ببيانات الموقع، ومش بنكتب حاجة من عندنا.</p>'
+        +'<div class="card-actions"><a class="view" href="weeds.html"><span>باقي الحشائش في البيانات</span></a></div></div>';
+    }
+    var ncat=0; w.groups.forEach(function(g){ncat+=g.cats.length});
+    var desc=w.species.length+' نوع حشيشة مسجّل · '+ncat+' فئة · '+w.rows+' مستحضر لمكافحة الحشائش في '+c.name+' — الأسماء والمعدلات كما هي مطبوعة في البيانات.';
+    var card={pdf:'pdf/crop-weeds/'+c.key+'.pdf',title:'حشائش '+c.name+' — الأنواع والمكافحة',desc:desc,tag:'حشائش',count:w.rows+' مستحضر',download:'اجرو-تيك-حشائش-'+c.name+'.pdf'};
+    return head+'<div class="lib-grid">'+cardHtml(card)+'</div>'
+      +'<p class="calc-note" style="margin:6px 0 0;font-size:13px"><a href="weeds.html?crop='+encodeURIComponent(c.name)+'">كل صفوف الحشائش للمحصول ده في صفحة الحشائش</a></p>';
+  }
+  function renderCrop(c,all){
+    document.title=c.name+' | اجرو تيك جروب';
+    (function(){
+      var old=document.getElementById('ld-crop');
+      if(old) old.parentNode.removeChild(old);
+      var data={"@context":"https://schema.org","@type":"Article","inLanguage":"ar",
+        "headline":c.name+' — دليل الزراعة والأمراض وجدول المبيدات',
+        "about":c.name,"isPartOf":{"@type":"WebSite","name":"اجرو تيك جروب","url":"https://karim-rabie-4172.github.io/agrotech-diagnose/"},
+        "publisher":{"@type":"Organization","name":"اجرو تيك جروب"},
+        "author":{"@type":"Person","name":"كريم ربيع"},
+        "mainEntityOfPage":location.href.split('?')[0]+'?c='+encodeURIComponent(c.key)};
+      var bc={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://karim-rabie-4172.github.io/agrotech-diagnose/"},
+        {"@type":"ListItem","position":2,"name":"المحاصيل","item":"https://karim-rabie-4172.github.io/agrotech-diagnose/crop.html"},
+        {"@type":"ListItem","position":3,"name":c.name,"item":"https://karim-rabie-4172.github.io/agrotech-diagnose/crop.html?c="+encodeURIComponent(c.key)}]};
+      [data,bc].forEach(function(o){ var el=document.createElement('script'); el.type='application/ld+json'; el.id='ld-crop'; document.head.appendChild(el); el.textContent=JSON.stringify(o); });
+    })();
+    CURKEY=c.key||'';
+    var _k=document.getElementById('c-kicker'); if(_k) _k.textContent=TYPES[c.section]||'محصول';
+    var _t=document.getElementById('c-title'); if(_t) _t.textContent=c.name;
+    (function(){var ph=document.querySelector('.page-hero');if(!ph)return;ph.classList.add('ph-hero');ph.style.setProperty('--ph','url("images/heroes/'+c.key+'.jpg")');})();
+    var _s=document.getElementById('c-sub'); if(_s) _s.textContent=c.intro||'كل اللي يخص المحصول ده في مكان واحد.';
+    var _tb=document.getElementById('c-tabs'); if(_tb) _tb.innerHTML='<a href="crop.html">كل المحاصيل</a>'
+      +'<a href="spray.html?crop='+encodeURIComponent(c.name)+'">حاسبة الرش</a>'
+      +'<a href="actives.html">المادة الفعالة</a>'
+      +'<a href="calendar.html">تقويم الرش</a>'
+      +(CARDS[c.key]?'<a href="'+CARDS[c.key]+'" target="_blank" rel="noopener">بطاقة رش PDF</a>':'');
+    var cd=c.cardData||[];
+    var guide=cd.filter(function(x){return x.id===c.guide});
+    var disease=cd.filter(function(x){return x.id===c.disease});
+    var pest=cd.filter(function(x){return x.id===c.pest});
+    var rest=cd.filter(function(x){return [c.guide,c.disease,c.pest].indexOf(x.id)<0 && x.tag!=='حشائش'});
+    var html='';
+    html+=group('دليل الزراعة',guide,'ملف PDF');
+    html+=group('الأمراض والآفات',disease,'ملف PDF');
+    html+=contentBlock(c.key);
+    html+=growthBlock(c);
+    var au=AUDIO[c.key];
+    if(au){
+      html+='<div class="audio-block"><h4>شرح صوتي: أمراض '+esc(au.n)+' والمكافحة</h4>'
+        +'<p class="audio-meta">مدة المقطع '+au.d+' دقيقة</p>'
+        +'<audio controls preload="none" src="assets/audio/'+au.f+'"></audio>'
+        +'<p class="audio-link"><a href="audio.html?v=567">كل الشرح الصوتي</a></p></div>';
+    }
+    html+=group('جدول المبيدات المعتمدة',pest,'من توصيات بيانات الموقع 2025');
+    html+=group('ملفات أخرى للمحصول',rest,'');
+    if(c.images&&c.images.length){
+      html+='<div class="group-head" id="photos"><h3>صور الآفات</h3><span class="group-count">'+c.images.length+' صورة</span></div>'
+        +'<div class="dis-imgs">'+c.images.map(function(im){
+            return '<figure class="dis-fig"><img src="'+im.src+'" alt="'+esc(im.caption||'')+'" loading="lazy">'
+              +'<figcaption>'+esc(im.caption||'')+'</figcaption></figure>';
+          }).join('')+'</div>';
+    }
+    html+=weedsSection(c);
+    var tools='<div class="group-head"><h3>أدوات المحصول</h3><span class="group-count">حسابات</span></div>'
+      +'<div class="calc-card"><p style="margin:0 0 12px">احسب كمية المبيد للتنك وآخر يوم حصاد للمحصول ده.</p>'
+      +'<div class="card-actions"><a class="view" href="spray.html?crop='+encodeURIComponent(c.name)+'"><span>حاسبة الرش وفترة الأمان</span></a>'
+      +'<a class="view" href="actives.html"><span>دليل المادة الفعالة</span></a>'
+      +(CARDS[c.key]?'<a class="view" href="'+CARDS[c.key]+'" target="_blank" rel="noopener"><span>بطاقة رش PDF للطباعة</span></a>':'')
+      +'<a class="view" href="pdf/crop-sheets/'+encodeURIComponent(c.key)+'.pdf" download><span>ورقة المحصول PDF</span></a>'
+      +'<a class="view" href="products.html?crop='+encodeURIComponent(c.key)+'"><span>مستحضرات المحصول</span></a></div></div>';
+    body.innerHTML=html+tools;
+    (function(){
+      var q=document.getElementById('cc-q'); if(!q) return;
+      var rows=[].slice.call(document.querySelectorAll('.cc-list .cc-row')); var kf='';
+      function f(){var v=(q.value||'').trim(),n=0; rows.forEach(function(r){var okT=!v||(r.getAttribute('data-t')||'').indexOf(v)>-1; var okK=!kf||r.getAttribute('data-kind')===kf; var ok=okT&&okK; r.style.display=ok?'':'none'; if(ok)n++;});}
+      q.addEventListener('input',f);
+      [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-kf'); kf=(kf===k)?'':k; [].slice.call(document.querySelectorAll('.cc-kf')).forEach(function(x){x.classList.toggle('on',x.getAttribute('data-kf')===kf)}); f();});});
+    })();
+    ccInit();
+  }
+  var WEEDS={}, CC={}, GROWTH=[];
+  function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
+  function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
+  Promise.all([jget2('data/crop-content.json?v=567').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}}),jget2('data/growth.json?v=567').catch(function(){return {sections:[]}}),jget2('data/actives-ar.json?v=567').catch(function(){return {}})]).then(function(res){
+    var crops=res[1]; CC=res[0]||{};
+    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[]; ACTAR=res[4]||{};
+    var key=new URLSearchParams(location.search).get('c');
+    if(!key){ renderList(crops); return; }
+    var c=crops.filter(function(x){return x.key===key})[0];
+    if(!c){ renderList(crops); return; }
+    renderCrop(c,crops);
+  }).catch(function(){ var n=document.createElement('p'); n.className='calc-out'; n.style.margin='0 0 10px'; n.textContent='مش قادر أحمّل بيانات المحاصيل دلوقتي — جرّب تحديث الصفحة.'; body.insertBefore(n, body.firstChild); });
+})();
+</script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
+<script src="js/defs.js?v=567"></script>
+<script src="js/site-widgets.js?v=567" defer></script>
+<script src="js/pwa-install.js?v=567" defer></script>
+<script src="js/agro-chat.js?v=567" defer></script>
+<script src="js/crop-tiles.js?v=567" defer></script>
+<script src="js/share.js?v=567" defer></script>
+
+<script src="js/visits.js?v=567" defer></script>
+<script src="js/quickdrawer.js?v=567" defer></script>
+<script src="js/bidi.js?v=567" defer></script>
+<script src="js/actives-ar.js?v=567" defer></script>
+<script src="js/crop-chips.js?v=567" defer></script>
+<script src="js/wx-chip.js?v=567" defer></script>
+</body>
+</html>
