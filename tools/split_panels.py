@@ -73,12 +73,15 @@ def main(paths):
             panel = im.crop((a, 0, b, im.size[1]))
             cut = band_top(panel)
             photo = panel.crop((0, 0, panel.size[0], max(cut - 1, 10)))
-            band = panel.crop((0, cut, panel.size[0], panel.size[1]))
+            band = panel.crop((0, cut, panel.size[0], panel.size[1])) if cut < panel.size[1] else None
             pf = f"{OUT}/{stem}-p{i}.webp"
-            bf = f"{LAB}/{stem}-p{i}.webp"
+            bf = f"{LAB}/{stem}-p{i}.jpg"
             photo.save(pf, "WEBP", quality=88)
-            band.save(bf, "WEBP", quality=90)
-            print(f"{pf} {photo.size}  band {band.size}")
+            if band is not None and band.size[1] > 2:
+                band.save(bf, "JPEG", quality=85)
+            else:
+                bf = "-"
+            print(f"{pf} {photo.size}  band {'-' if band is None else band.size}")
 
 
 if __name__ == "__main__":
