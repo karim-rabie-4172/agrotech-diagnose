@@ -2052,6 +2052,23 @@
     </div>
 
     
+  <section class="hp-sec" id="lib-pests">
+    <h2 class="hp-h2" style="margin-top:26px">الأشهر والأخطر — من الأوسع انتشارًا <a href="library.html">المكتبة</a></h2>
+    <div class="wrap"><div class="wrap">
+    <div class="sec-head">
+      
+      
+      <p>كل كارت: صورة حقيقية، اسم المرض أو الآفة، المحاصيل اللي بيصيبها، وعدد المبيدات المسجّلة له في المكتبة. اضغط الكارت كله يفتح التفاصيل.</p>
+    </div>
+    <div class="pest-filter" id="pest-filter"></div>
+    <div class="pest-grid" id="pest-grid"><p class="pest-loading">بجهّز الفهرس…</p></div>
+    <div class="lib-more">
+      <a class="btn btn-gold" href="library.html?v=567">المكتبة</a>
+      <span>باقي الأمراض والآفات في صفحة المكتبة.</span>
+    </div>
+  </div></div>
+  </section>
+
     <div class="lib-note">
       الملفات من إعداد اجرو تيك جروب، وبتتحدّث كل موسم على أساس توصيات بيانات الموقع المصرية. المادة الفعالة والاسم التجاري على كل صفحة.
     </div>
@@ -2213,5 +2230,43 @@
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/lib-fold.js?v=567"></script>
 <script src="js/wx-chip.js?v=567" defer></script>
+<script>
+(function(){
+  var TYPES=[['all','الكل'],['disease','أمراض'],['insects','حشرات'],['mites','أكاروس'],['nema','نيماتودا'],['weeds','حشائش'],['animal','قوارض']];
+  var cur='all';
+  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function boot(){
+    var AS=window.AgroSearch, grid=document.getElementById('pest-grid'), fil=document.getElementById('pest-filter');
+    if(!AS||!AS.pestIndex){ grid.innerHTML='<p class="pest-loading">تعذر تحميل الفهرس.</p>'; return; }
+    AS.load().then(function(){
+      var all=AS.pestIndex().slice().sort(function(a,b){ return b.cropCount-a.cropCount||b.n-a.n });
+      fil.innerHTML=TYPES.map(function(t){ return '<button type="button" class="pest-chip'+(t[0]===cur?' on':'')+'" data-t="'+t[0]+'">'+t[1]+'</button>' }).join('');
+      fil.addEventListener('click',function(e){
+        var b=e.target.closest('.pest-chip'); if(!b) return;
+        cur=b.getAttribute('data-t');
+        [].forEach.call(fil.children,function(c){c.classList.toggle('on',c===b)});
+        draw();
+      });
+      function draw(){
+        var list=all.filter(function(e){ return cur==='all'||AS.typeOf(e.name)===cur }).slice(0,12);
+        if(!list.length){ grid.innerHTML='<p class="pest-loading">مفيش مدخلات في التصنيف ده.</p>'; return; }
+        grid.innerHTML=list.map(function(e){
+          var img=e.img?'<img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy">':'<span class="pest-noimg">صورة قريبًا</span>';
+          var crops=(e.cropList||[]).slice(0,3).map(function(c){return c.name}).join(' · ');
+          var more=(e.cropCount||0)>3?' +'+((e.cropCount||0)-3):'';
+          return '<a class="pest-card" href="diseases.html?q='+encodeURIComponent(e.name)+'">'
+            +'<span class="pest-img">'+img+'</span>'
+            +'<span class="pest-body"><b>'+esc(e.name)+'</b>'
+            +'<span class="pest-crops">في '+e.cropCount+' محصول: '+esc(crops)+more+'</span>'
+            +'<span class="pest-n">'+e.n+' مبيد في المكتبة</span>'
+            +'<span class="pest-open">افتح الصفحة ←</span></span></a>';
+        }).join('');
+      }
+      draw();
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
+})();
+</script>
 </body>
                                                                                                                                                                                                                                                                                                                    </html>

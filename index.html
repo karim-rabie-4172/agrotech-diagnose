@@ -412,44 +412,36 @@ html,body{max-width:100%;overflow-x:hidden}
     </div>
   </section>
 
-  <section class="hp-sec" id="hp-pests">
-    <h2 class="hp-h2">الأشهر والأخطر — من الأوسع انتشارًا <a href="library.html">المكتبة</a></h2>
-    <div class="wrap"><div class="wrap">
-    <div class="sec-head">
-      
-      
-      <p>كل كارت: صورة حقيقية، اسم المرض أو الآفة، المحاصيل اللي بيصيبها، وعدد المبيدات المسجّلة له في المكتبة. اضغط الكارت كله يفتح التفاصيل.</p>
-    </div>
-    <div class="pest-filter" id="pest-filter"></div>
-    <div class="pest-grid" id="pest-grid"><p class="pest-loading">بجهّز الفهرس…</p></div>
-    <div class="lib-more">
-      <a class="btn btn-gold" href="library.html?v=567">المكتبة</a>
-      <span>باقي الأمراض والآفات في صفحة المكتبة.</span>
-    </div>
-  </div></div>
-  </section>
 
     <section class="hp-sec" id="hp-lib">
     <style>
     #hp-lib .lib-wrap{max-width:1100px;margin:0 auto;padding:0 14px}
-    #hp-lib .lib-g{margin:18px 0 6px;font-size:15px;font-weight:800;color:#155f45;display:flex;align-items:center;gap:8px}
-    #hp-lib .lib-g span{font-weight:600;font-size:12.5px;color:#5b6b62}
-    #hp-lib .lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;margin:0 0 8px}
+    #hp-lib .lib-big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 4px}
+    #hp-lib a.lib-big-btn,#hp-lib button.lib-big-btn{display:flex;align-items:center;justify-content:center;min-height:92px;padding:14px 10px;
+      border-radius:18px;background:rgba(255,255,255,.66);border:1px solid rgba(21,95,69,.2);color:#0b2e22;font-size:19px;font-weight:800;
+      text-decoration:none;cursor:pointer;box-shadow:0 8px 20px -16px rgba(11,46,34,.7);font-family:inherit}
+    #hp-lib button.lib-big-btn[aria-expanded="true"]{background:#eef6ef;border-color:rgba(21,95,69,.4)}
+    #hp-lib .lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;margin:12px 0 6px}
     #hp-lib a.lib-btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:12px 10px;border-radius:14px;
       background:rgba(255,255,255,.62);border:1px solid rgba(21,95,69,.18);color:#0b2e22;font-size:15.5px;font-weight:700;line-height:1.25;
-      text-decoration:none;box-shadow:0 6px 16px -14px rgba(11,46,34,.6)}
-    #hp-lib a.lib-btn:hover{background:#eef6ef;border-color:rgba(21,95,69,.34);transform:translateY(-1px)}
-    #hp-lib a.lib-btn:active{transform:translateY(0)}
+      text-decoration:none}
+    #hp-lib a.lib-btn:hover{background:#eef6ef;border-color:rgba(21,95,69,.34)}
     @media (max-width:620px){
+      #hp-lib .lib-big{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      #hp-lib a.lib-big-btn,#hp-lib button.lib-big-btn{min-height:78px;font-size:17px}
       #hp-lib .lib-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
       #hp-lib a.lib-btn{min-height:62px;font-size:15px;padding:10px 6px}
     }
     </style>
     <h2 class="hp-h2">مكتبة المحاصيل <a href="library.html">المكتبة</a></h2>
     <div class="lib-wrap">
-      <p style="margin:6px 0 0;color:#4a5b52">اختار المحصول يفتح لك أمراضه وآفاته وصورها ومكافحتها.</p>
-      <div class="lib-g">الخضر <span>24 محصول</span></div>
-      <div class="lib-grid">
+      <div class="lib-big">
+        <button type="button" class="lib-big-btn" data-p="veg" aria-expanded="false">الخضر</button>
+        <button type="button" class="lib-big-btn" data-p="fruit" aria-expanded="false">الفاكهة</button>
+        <button type="button" class="lib-big-btn" data-p="field" aria-expanded="false">المحاصيل</button>
+        <a class="lib-big-btn" href="nutrients.html">نقص العناصر</a>
+      </div>
+      <div class="lib-panel" id="lib-veg" hidden><div class="lib-grid">
         <a class="lib-btn" href="crop.html?c=eggplant&amp;v=470">الباذنجان</a>
         <a class="lib-btn" href="crop.html?c=okra&amp;v=470">البامية</a>
         <a class="lib-btn" href="crop.html?c=broccoli&amp;v=470">البروكلي</a>
@@ -474,13 +466,8 @@ html,body{max-width:100%;overflow-x:hidden}
         <a class="lib-btn" href="crop.html?c=zucchini&amp;v=470">الكوسة</a>
         <a class="lib-btn" href="crop.html?c=turnip&amp;v=470">اللفت</a>
         <a class="lib-btn" href="crop.html?c=kousa-lub&amp;v=470">كوسة اللب</a>
-      </div>
-      <div class="lib-g">الموالح <span>1 محصول</span></div>
-      <div class="lib-grid">
-        <a class="lib-btn" href="crop.html?c=citrus&amp;v=470">الموالح</a>
-      </div>
-      <div class="lib-g">الفاكهة <span>25 محصول</span></div>
-      <div class="lib-grid">
+      </div></div>
+      <div class="lib-panel" id="lib-fruit" hidden><div class="lib-grid">
         <a class="lib-btn" href="crop.html?c=avocado&amp;v=470">الأفوكادو</a>
         <a class="lib-btn" href="crop.html?c=papaya&amp;v=470">الباباظ</a>
         <a class="lib-btn" href="crop.html?c=plum&amp;v=470">البرقوق</a>
@@ -506,9 +493,9 @@ html,body{max-width:100%;overflow-x:hidden}
         <a class="lib-btn" href="crop.html?c=datepalm&amp;v=470">النخيل</a>
         <a class="lib-btn" href="crop.html?c=minor-fruits&amp;v=470">فاكهة محدودة الانتشار</a>
         <a class="lib-btn" href="crop.html?c=cycadpalm&amp;v=470">نخيل السايكس</a>
-      </div>
-      <div class="lib-g">المحاصيل الحقلية <span>19 محصول</span></div>
-      <div class="lib-grid">
+        <a class="lib-btn" href="crop.html?c=citrus&amp;v=470">الموالح</a>
+      </div></div>
+      <div class="lib-panel" id="lib-field" hidden><div class="lib-grid">
         <a class="lib-btn" href="crop.html?c=rice&amp;v=470">الأرز</a>
         <a class="lib-btn" href="crop.html?c=berseem&amp;v=470">البرسيم</a>
         <a class="lib-btn" href="crop.html?c=chickpea&amp;v=470">الحمص</a>
@@ -528,8 +515,25 @@ html,body{max-width:100%;overflow-x:hidden}
         <a class="lib-btn" href="crop.html?c=sunflower&amp;v=470">دوار الشمس</a>
         <a class="lib-btn" href="crop.html?c=soybean&amp;v=470">فول الصويا</a>
         <a class="lib-btn" href="crop.html?c=sugarcane&amp;v=470">قصب السكر</a>
-      </div>
+      </div></div>
     </div>
+    <script>
+    (function(){
+      var sec=document.getElementById('hp-lib'); if(!sec) return;
+      var btns=[].slice.call(sec.querySelectorAll('.lib-big-btn[data-p]'));
+      btns.forEach(function(b){
+        b.addEventListener('click',function(){
+          var key=b.getAttribute('data-p'), pan=document.getElementById('lib-'+key);
+          var open=b.getAttribute('aria-expanded')==='true';
+          btns.forEach(function(o){
+            o.setAttribute('aria-expanded','false');
+            var p=document.getElementById('lib-'+o.getAttribute('data-p')); if(p) p.hidden=true;
+          });
+          if(!open){ b.setAttribute('aria-expanded','true'); if(pan){pan.hidden=false; pan.scrollIntoView({block:'start',behavior:'smooth'})} }
+        });
+      });
+    })();
+    </script>
   </section>
 
 
@@ -945,44 +949,6 @@ html,body{max-width:100%;overflow-x:hidden}
 
 <script src="js/agro-search.js?v=567"></script>
 <script src="js/season.js?v=567" defer></script>
-<script>
-(function(){
-  var TYPES=[['all','الكل'],['disease','أمراض'],['insects','حشرات'],['mites','أكاروس'],['nema','نيماتودا'],['weeds','حشائش'],['animal','قوارض']];
-  var cur='all';
-  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function boot(){
-    var AS=window.AgroSearch, grid=document.getElementById('pest-grid'), fil=document.getElementById('pest-filter');
-    if(!AS||!AS.pestIndex){ grid.innerHTML='<p class="pest-loading">تعذر تحميل الفهرس.</p>'; return; }
-    AS.load().then(function(){
-      var all=AS.pestIndex().slice().sort(function(a,b){ return b.cropCount-a.cropCount||b.n-a.n });
-      fil.innerHTML=TYPES.map(function(t){ return '<button type="button" class="pest-chip'+(t[0]===cur?' on':'')+'" data-t="'+t[0]+'">'+t[1]+'</button>' }).join('');
-      fil.addEventListener('click',function(e){
-        var b=e.target.closest('.pest-chip'); if(!b) return;
-        cur=b.getAttribute('data-t');
-        [].forEach.call(fil.children,function(c){c.classList.toggle('on',c===b)});
-        draw();
-      });
-      function draw(){
-        var list=all.filter(function(e){ return cur==='all'||AS.typeOf(e.name)===cur }).slice(0,2);
-        if(!list.length){ grid.innerHTML='<p class="pest-loading">مفيش مدخلات في التصنيف ده.</p>'; return; }
-        grid.innerHTML=list.map(function(e){
-          var img=e.img?'<img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy">':'<span class="pest-noimg">صورة قريبًا</span>';
-          var crops=(e.cropList||[]).slice(0,3).map(function(c){return c.name}).join(' · ');
-          var more=(e.cropCount||0)>3?' +'+((e.cropCount||0)-3):'';
-          return '<a class="pest-card" href="diseases.html?q='+encodeURIComponent(e.name)+'">'
-            +'<span class="pest-img">'+img+'</span>'
-            +'<span class="pest-body"><b>'+esc(e.name)+'</b>'
-            +'<span class="pest-crops">في '+e.cropCount+' محصول: '+esc(crops)+more+'</span>'
-            +'<span class="pest-n">'+e.n+' مبيد في المكتبة</span>'
-            +'<span class="pest-open">افتح الصفحة ←</span></span></a>';
-        }).join('');
-      }
-      draw();
-    });
-  }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
-})();
-</script>
 <script>
 (function(){
   var q=document.getElementById('h-q');
