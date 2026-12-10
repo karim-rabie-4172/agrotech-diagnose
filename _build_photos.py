@@ -19,6 +19,8 @@ def load(p):
 content = load('crop-content.json')
 photos = load('photos.json') if os.path.exists(os.path.join(DATA, 'photos.json')) else {}
 groups = load('photo-groups.json') if os.path.exists(os.path.join(DATA, 'photo-groups.json')) else {}
+KINDS = load('entry-kinds.json') if os.path.exists(os.path.join(DATA, 'entry-kinds.json')) else {}
+KORDER = ['بكتيريا', 'فيروس', 'مرض فطري', 'نيماتودا', 'أكاروس', 'حشرة', 'حشيشة', 'نقص عنصري', 'غير محدد']
 
 HEAD = '''<!DOCTYPE html>
 <html lang="ar" dir="rtl">
@@ -68,6 +70,7 @@ HEAD = '''<!DOCTYPE html>
 .pg-tbl{width:100%;border-collapse:collapse;margin:9px 0 0;font-size:11.5px}
 .pg-tbl th,.pg-tbl td{border:1px solid rgba(11,46,34,.12);padding:5px 4px;text-align:center}
 .pg-tbl th{background:rgba(11,46,34,.06);font-weight:700}
+.pg-kh{font-size:14.5px;margin:18px 0 10px;padding:7px 12px;border-radius:12px;background:rgba(11,46,34,.07);color:#0b2e22;display:inline-block}
 .pg-empty{font-size:13px;color:#7a857e;text-align:center;padding:10px}
 .pg-lb{position:fixed;inset:0;background:rgba(8,18,14,.95);display:none;z-index:9999;overflow:auto;padding:12px}
 .pg-lb.on{display:block}
@@ -137,6 +140,9 @@ def prep_image(src_name, crop_key, box=None):
 def entry_of(crop, eid):
     for x in content.get(crop, {}).get('entries', []):
         if x['id'] == eid:
+            ov = (KINDS.get(crop) or {}).get(eid)
+            if ov:
+                x = dict(x); x['kind'] = ov
             return x
     return None
 
@@ -294,14 +300,21 @@ def hub_page():
             byentry = {}
             for ph in items:
                 byentry.setdefault(ph['entry'], []).append(ph)
-            cards = ''.join(card(crop, e, ph) for e in byentry for ph in byentry[e])
-            kinds = []
-            for e in byentry:
-                k = entry_of(crop, e)
+            def kindof(eid):
+                k = entry_of(crop, eid)
                 kk = (k.get('kind') if k else '') or 'غير محدد'
-                kk = {'فطر': 'مرض فطري', 'فطري': 'مرض فطري', 'آفة حيوانية': 'حيوان'}.get(kk, kk)
-                if kk not in kinds:
-                    kinds.append(kk)
+                return {'فطر': 'مرض فطري', 'فطري': 'مرض فطري', 'آفة حيوانية': 'حيوان'}.get(kk, kk)
+            groups_map = {}
+            for e in byentry:
+                groups_map.setdefault(kindof(e), []).extend(card(crop, e, ph) for ph in byentry[e])
+            cards = ''
+            for kk in KORDER + [k for k in groups_map if k not in KORDER]:
+                if kk in groups_map and groups_map[kk]:
+                    cards += '<h3 class="pg-kh">%s</h3>' % html.escape(kk) + ''.join(groups_map[kk])
+            kinds = []
+            for k in KORDER + list(groups_map):
+                if k in groups_map and k not in kinds:
+                    kinds.append(k)
             chips = ''.join('<button type="button" class="pg-chip" data-kf="%s">%s</button>'
                             % (html.escape(k, quote=True), html.escape(k)) for k in kinds)
             btns += ('<button type="button" class="pg-btn pg-crop" data-crop="%s">%s<span>%d صورة</span></button>'
@@ -320,15 +333,35 @@ def hub_page():
     for g in gkeys:
         body += '<div class="pg-crops" data-g="%s">%s</div>' % (g, cropbtns[g])
     body += '<div class="pg-secs">%s</div>' % secs
+    body += '<p class="pg-lead" style="margin-top:22px;font-size:12.5px"><a href="image-credits.html">حقوق الصور</a></p>'
     body += LIGHTBOX
     body += HUB_JS
     body += '</div>'
     return head('صور الأمراض', 'صور أمراض المحاصيل مع الأعراض ومقترحات المكافحة.', 'photos.html') + body + TAIL
 
 
+
+def credits_page():
+    cr = load('credits.json') if os.path.exists(os.path.join(DATA, 'credits.json')) else {}
+    rows = ''
+    for k in sorted(cr):
+        c = cr[k]
+        rows += ('<tr><td style="text-align:right">%s</td><td>%s</td><td>%s</td><td><a href="%s" rel="nofollow noopener" target="_blank">الصفحة</a></td></tr>'
+                 % (html.escape(c.get('file') or k), html.escape(c.get('artist') or 'غير معروف'),
+                    html.escape(c.get('lic') or 'غير محدد'), html.escape(c.get('page') or '#')))
+    body = '<div class="pg-wrap">'
+    body += '<p class="pg-lead"><a href="index.html">الرئيسية</a> · حقوق الصور</p>'
+    body += '<h1 style="font-size:21px;margin:0 0 6px">حقوق الصور</h1>'
+    body += ('<p class="pg-lead">الصور الخارجية المستخدمة في قسم صور الأمراض، بأسماء مصوريها ورخصها.</p>')
+    body += ('<table class="pg-tbl"><tr><th>الملف</th><th>المصور / الجهة</th><th>الرخصة</th><th>المصدر</th></tr>%s</table>' % rows)
+    body += '</div>'
+    return head('حقوق الصور', 'أسماء المصورين ورخص الصور المستخدمة.', 'image-credits.html') + body + TAIL
+
 if __name__ == '__main__':
     os.makedirs(OUTIMG, exist_ok=True)
     with open(os.path.join(REPO, 'photos.html'), 'w', encoding='utf-8') as f:
         f.write(hub_page())
-    print('wrote photos.html')
+    with open(os.path.join(REPO, 'image-credits.html'), 'w', encoding='utf-8') as f:
+        f.write(credits_page())
+    print('wrote photos.html + image-credits.html')
     print('photos:', {k: len(v) for k, v in photos.items() if v})
