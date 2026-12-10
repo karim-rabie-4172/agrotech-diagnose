@@ -138,6 +138,38 @@
   }
   var CARDS={"wheat": "pdf/spray-card-wheat.pdf", "onion": "pdf/spray-card-onion.pdf", "cotton": "pdf/spray-card-cotton.pdf", "maize": "pdf/spray-card-maize.pdf", "tomato": "pdf/spray-card-tomato.pdf", "potato": "pdf/spray-card-potato.pdf", "pepper": "pdf/spray-card-pepper.pdf", "eggplant": "pdf/spray-card-eggplant.pdf", "cucumber": "pdf/spray-card-cucumber.pdf", "beans": "pdf/spray-card-beans.pdf", "citrus": "pdf/spray-card-citrus.pdf", "grape": "pdf/spray-card-grape.pdf"};
   var AUDIO={"potato": {"f": "potato-diseases.ogg", "d": "2:45", "n": "البطاطس"}, "beans": {"f": "beans-diseases.ogg", "d": "3:16", "n": "الفاصوليا"}, "cabbage": {"f": "cabbage-diseases.ogg", "d": "3:14", "n": "الكرنب"}, "cauliflower": {"f": "cauliflower-diseases.ogg", "d": "2:53", "n": "القرنبيط"}, "cucumber": {"f": "cucumber-diseases.ogg", "d": "2:43", "n": "الخيار"}, "pepper": {"f": "pepper-diseases.ogg", "d": "2:28", "n": "الفلفل"}, "eggplant": {"f": "eggplant-diseases.ogg", "d": "2:26", "n": "الباذنجان"}, "zucchini": {"f": "zucchini-diseases.ogg", "d": "2:19", "n": "الكوسة"}, "onion": {"f": "onion-diseases.ogg", "d": "3:26", "n": "البصل"}, "garlic": {"f": "garlic-diseases.ogg", "d": "3:26", "n": "الثوم"}, "carrot": {"f": "carrot-diseases.ogg", "d": "2:53", "n": "الجزر"}, "lettuce": {"f": "lettuce-diseases.ogg", "d": "3:07", "n": "الخس"}, "faba": {"f": "faba-diseases.ogg", "d": "2:45", "n": "الفول البلدي"}, "wheat": {"f": "wheat-diseases.ogg", "d": "2:42", "n": "القمح"}, "sesame": {"f": "sesame-diseases.ogg", "d": "2:50", "n": "السمسم"}, "sugarbeet": {"f": "sugarbeet-diseases.ogg", "d": "2:44", "n": "بنجر السكر"}, "cotton": {"f": "cotton-diseases.ogg", "d": "3:08", "n": "القطن"}, "rice": {"f": "rice-diseases.ogg", "d": "2:54", "n": "الأرز"}, "maize": {"f": "maize-diseases.ogg", "d": "2:34", "n": "الذرة"}, "citrus": {"f": "citrus-diseases.ogg", "d": "3:55", "n": "الموالح"}, "grape": {"f": "grape-diseases.ogg", "d": "3:49", "n": "العنب"}, "mango": {"f": "mango-diseases.ogg", "d": "3:19", "n": "المانجو"}, "apple": {"f": "apple-diseases.ogg", "d": "3:13", "n": "التفاح"}, "pear": {"f": "pear-diseases.ogg", "d": "3:01", "n": "الكمثرى"}, "banana": {"f": "banana-diseases.ogg", "d": "2:55", "n": "الموز"}, "datepalm": {"f": "datepalm-diseases.ogg", "d": "2:44", "n": "النخيل"}, "olive": {"f": "olive-diseases.ogg", "d": "2:56", "n": "الزيتون"}, "peach": {"f": "peach-diseases.ogg", "d": "3:07", "n": "الخوخ"}, "apricot": {"f": "apricot-diseases.ogg", "d": "3:07", "n": "المشمش"}, "strawberry": {"f": "strawberry-diseases.ogg", "d": "2:13", "n": "الفراولة"}, "melon-watermelon": {"f": "watermelon-diseases.ogg", "d": "3:36", "n": "البطيخ والشمام"}, "pomegranate": {"f": "pomegranate-diseases.ogg", "d": "3:01", "n": "الرمان"}, "guava": {"f": "guava-diseases.ogg", "d": "2:51", "n": "الجوافة"}, "tomato": {"f": "tomato-diseases.ogg", "d": "4:09", "n": "الطماطم"}, "almond": {"f": "almond-diseases.ogg", "d": "2:52", "n": "اللوز"}, "avocado": {"f": "avocado-diseases.ogg", "d": "3:03", "n": "الأفوكادو"}, "cherimoya": {"f": "cherimoya-diseases.ogg", "d": "2:59", "n": "القشطة"}, "fig": {"f": "fig-diseases.ogg", "d": "2:50", "n": "التين"}, "kiwi": {"f": "kiwi-diseases.ogg", "d": "3:00", "n": "الكيوي"}, "papaya": {"f": "papaya-diseases.ogg", "d": "2:48", "n": "الباباظ"}, "persimmon": {"f": "persimmon-diseases.ogg", "d": "2:49", "n": "الكاكا"}, "plum": {"f": "plum-diseases.ogg", "d": "3:06", "n": "البرقوق"}, "pricklypear": {"f": "pricklypear-diseases.ogg", "d": "2:54", "n": "التين الشوكي"}, "quince": {"f": "quince-diseases.ogg", "d": "2:59", "n": "السفرجل"}, "minor-fruits": {"f": "minor-fruits-diseases.ogg", "d": "3:06", "n": "فاكهة محدودة الانتشار"}, "berseem": {"f": "berseem-diseases.ogg", "d": "2:34", "n": "البرسيم"}, "chickpea": {"f": "chickpea-diseases.ogg", "d": "3:00", "n": "الحمص"}, "lentil": {"f": "lentil-diseases.ogg", "d": "3:00", "n": "العدس"}};
+  function nrmAr(x){return String(x||'').replace(/[\s\u0640]/g,'').replace(/^ال/,'');}
+  function growthBlock(c){
+    if(!GROWTH.length) return '';
+    var n=nrmAr(c.name), rows=[], seen={};
+    GROWTH.forEach(function(sec){
+      (sec.rows||[]).forEach(function(r){
+        if(r.no_source_found) return;
+        if(!r.rate||/غير متحققة/.test(String(r.rate))) return;
+        if(!r.trade_name||r.trade_name==='—') return;
+        var rn=nrmAr(r.crop);
+        if(!rn) return;
+        if(!(rn===n||n.indexOf(rn)>-1||rn.indexOf(n)>-1)) return;
+        var dk=nrmAr(r.trade_name)+'|'+String(r.rate||'');
+        if(seen[dk]) return; seen[dk]=1;
+        rows.push({sec:sec.title,r:r});
+      });
+    });
+    var head='<div class="group-head" id="pgr"><h3>منظمات النمو والتحجيم والتزهير</h3><span class="group-count">'+(rows.length?rows.length+' معاملة':'مش مذكورة')+'</span></div>';
+    if(!rows.length){
+      return head+'<div class="calc-card"><p style="margin:0 0 8px">مفيش معاملات منظمات نمو أو تحجيم أو تزهير مسجّلة للمحصول ده في البيانات المتاحة.</p>'
+        +'<div class="card-actions"><a class="view" href="pgr.html"><span>منظمات النمو للمحاصيل التانية</span></a></div></div>';
+    }
+    var note='<p class="cc-note">المادة الفعالة والاسم التجاري والمعدل وطريقة الاستخدام زي ما هي مسجّلة. اضغط على أي معاملة تشوف المعدل وطريقة الاستخدام.</p>';
+    var body=rows.map(function(x){
+      var r=x.r;
+      var det='<p class="cc-lat">'+esc(r.active_en||'')+(r.active_ar?' · '+esc(r.active_ar):'')+'</p>'
+        +'<span class="cc-h">المعدل</span><p>'+esc(r.rate||'—')+'</p>'
+        +(r.use?'<span class="cc-h">طريقة الاستخدام</span><p>'+esc(r.use)+'</p>':'');
+      return '<div class="cc-row"><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(r.trade_name||r.active_ar||'—')+' <i class="cc-k">'+esc(x.sec)+'</i></span><i class="cc-ico">▼</i></button><div class="cc-panel" hidden>'+det+'</div></div>';
+    }).join('');
+    return head+note+'<div class="cc-list">'+body+'</div>';
+  }
   function contentBlock(key){
     var cc=CC[key];
     if(!cc||!cc.entries||!cc.entries.length) return '';
@@ -238,6 +270,7 @@
     html+=group('دليل الزراعة',guide,'ملف PDF');
     html+=group('الأمراض والآفات',disease,'ملف PDF');
     html+=contentBlock(c.key);
+    html+=growthBlock(c);
     var au=AUDIO[c.key];
     if(au){
       html+='<div class="audio-block"><h4>شرح صوتي: أمراض '+esc(au.n)+' والمكافحة</h4>'
@@ -265,12 +298,12 @@
     body.innerHTML=html+tools;
     ccInit();
   }
-  var WEEDS={}, CC={};
+  var WEEDS={}, CC={}, GROWTH=[];
   function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
   function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
-  Promise.all([jget2('data/crop-content.json?v=567').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}})]).then(function(res){
+  Promise.all([jget2('data/crop-content.json?v=567').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}}),jget2('data/growth.json?v=567').catch(function(){return {sections:[]}})]).then(function(res){
     var crops=res[1]; CC=res[0]||{};
-    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{};
+    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[];
     var key=new URLSearchParams(location.search).get('c');
     if(!key){ renderList(crops); return; }
     var c=crops.filter(function(x){return x.key===key})[0];
