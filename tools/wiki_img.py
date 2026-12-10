@@ -99,7 +99,7 @@ def main(argv):
                 print(f"nosrc {key} ({real})")
                 continue
             m = file_meta(src)
-            req = urllib.request.Request(m.get("thumb") or thumb_url(m["url"], 800), headers=BROWSER)
+            req = urllib.request.Request(m.get("thumb") or thumb_url(m["url"], 1280), headers=BROWSER)
             blob = urllib.request.urlopen(req, timeout=60).read()
             open(f"{out}/{key}.img", "wb").write(blob)
             m["title"] = real
@@ -107,7 +107,7 @@ def main(argv):
             print(f"ok {key} | {m['lic']} | {m['artist'][:40]} | {len(blob)//1024}KB | {m['url']}")
         except Exception as e:  # noqa: BLE001 - report and continue the batch
             print(f"ERR {key} {e}")
-        time.sleep(12)
+        time.sleep(8)
     path = f"{out}/meta.json"
     old = {}
     if os.path.exists(path):
