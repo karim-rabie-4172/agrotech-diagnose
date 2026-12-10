@@ -246,7 +246,7 @@
     }).join('');
     var _ks=[]; ent.forEach(function(e){var k=e.kind||'غير محدد'; if(_ks.indexOf(k)<0)_ks.push(k);});
     var _chips=_ks.map(function(k){return '<button type="button" class="cc-kf" data-kf="'+esc(k)+'">'+esc(k)+' <b>'+(kinds[k]||0)+'</b></button>';}).join('');
-    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}.cc-kf{padding:6px 10px;font-size:12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}.cc-kf b{font-weight:800;opacity:.65;font-size:11px}.cc-hint{margin:9px 2px 0;font-size:12.5px;color:#5d6b60}.cc-topwrap{display:flex;gap:8px;background:#fff;border:1px solid rgba(11,46,34,.14);border-radius:16px;padding:6px;margin:0 0 14px;box-shadow:0 10px 26px -22px rgba(0,0,0,.7)}.cc-topwrap input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14.5px;padding:11px 10px;color:#0b2e22}.cc-topwrap a{flex:0 0 auto;background:#c9a227;color:#1b1405;font-weight:900;font-size:13.5px;padding:12px 18px;border-radius:12px;text-decoration:none;display:inline-flex;align-items:center}</style><div class="cc-tools"><input id="cc-q" type="search" placeholder="ابحث في '+esc((cc&&cc.name_ar)||'المحصول')+'…" aria-label="بحث"><div class="cc-kfs">'+_chips+'</div><p class="cc-hint" id="cc-hint">اختر النوع الأول عشان تشوف أمراض النوع ده بس.</p></div>';
+    var tools2='<style>.cc-tools{margin:10px 0 14px}.cc-q{width:100%;box-sizing:border-box;padding:11px 13px;border-radius:14px;border:1px solid rgba(11,46,34,.16);background:rgba(255,255,255,.9);font-family:inherit;font-size:14px;color:#0b2e22}.cc-kfs{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 0}.cc-kf{padding:6px 10px;font-size:12px;border-radius:999px;background:rgba(244,241,230,.9);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-size:12.5px;font-weight:700;font-family:inherit;cursor:pointer}.cc-kf.on{background:#0b2e22;color:#f4f1e6}.cc-kf b{font-weight:800;opacity:.65;font-size:11px}.cc-hint{margin:9px 2px 0;font-size:12.5px;color:#5d6b60}.cc-topwrap{display:flex;gap:8px;background:#fff;border:1px solid rgba(11,46,34,.14);border-radius:16px;padding:6px;margin:0 0 14px;box-shadow:0 10px 26px -22px rgba(0,0,0,.7)}.cc-topwrap input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14.5px;padding:11px 10px;color:#0b2e22}.cc-topwrap a{flex:0 0 auto;background:#c9a227;color:#1b1405;font-weight:900;font-size:13.5px;padding:12px 18px;border-radius:12px;text-decoration:none;display:inline-flex;align-items:center}.cc-fold{background:#f4f1e6;border:1px solid #e2ded0;border-radius:16px;margin:0 0 12px;overflow:hidden}.cc-fold>summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:900;font-size:14.5px;color:#0b2e22;display:flex;align-items:center;justify-content:space-between;gap:10px}.cc-fold>summary::-webkit-details-marker{display:none}.cc-fold>summary i{font-style:normal;font-weight:700;font-size:11.5px;color:#7a6a3a;background:#fbf3e2;border-radius:999px;padding:3px 9px}.cc-fold>summary:after{content:"▼";font-size:11px;color:#5d6b60}.cc-fold[open]>summary:after{content:"▲"}.cc-fold-in{padding:0 12px 12px}.cc-fold-in .group-head{display:none}.cc-fold-in .calc-card{margin-top:0}</style><div class="cc-tools"><input id="cc-q" type="search" hidden aria-label="بحث"><div class="cc-kfs">'+_chips+'</div><p class="cc-hint" id="cc-hint">اختر النوع الأول عشان تشوف أمراض النوع ده بس.</p></div>';
     return head+note+tools2+'<div class="cc-list">'+rows+'</div>';
   }
   function ccInit(){
@@ -318,34 +318,37 @@
     var rest=cd.filter(function(x){return [c.guide,c.disease,c.pest].indexOf(x.id)<0 && x.tag!=='حشائش'});
     var html='';
     html+='<div class="cc-topwrap"><input id="c-topq" type="search" inputmode="search" autocomplete="off" placeholder="ابحث في '+esc(c.name)+' — مرض أو حشرة أو مستحضر…" aria-label="بحث في '+esc(c.name)+'"><a id="c-topgo" href="#cc">ابحث</a></div>';
-    html+=group('دليل الزراعة',guide,'ملف PDF');
-    html+=group('الأمراض والآفات',disease,'ملف PDF');
     html+=contentBlock(c.key);
-    html+=growthBlock(c);
+    function fold(title,inner,note){ return '<details class="cc-fold"><summary><span>'+esc(title)+'</span>'+(note?'<i>'+esc(note)+'</i>':'')+'</summary><div class="cc-fold-in">'+inner+'</div></details>'; }
+    var folds='';
+    folds+=fold('دليل الزراعة',group('دليل الزراعة',guide,'ملف PDF'),'ملف PDF');
+    folds+=fold('الأمراض والآفات (ملف PDF)',group('الأمراض والآفات',disease,'ملف PDF'),'ملف PDF');
+    folds+=fold('نمو وتزهير المحصول',growthBlock(c),'');
+    html+=folds;
     var au=AUDIO[c.key];
+    var extra='';
     if(au){
-      html+='<div class="audio-block"><h4>شرح صوتي: أمراض '+esc(au.n)+' والمكافحة</h4>'
+      extra+='<div class="audio-block"><h4>شرح صوتي: أمراض '+esc(au.n)+' والمكافحة</h4>'
         +'<p class="audio-meta">مدة المقطع '+au.d+' دقيقة</p>'
         +'<audio controls preload="none" src="assets/audio/'+au.f+'"></audio>'
         +'<p class="audio-link"><a href="audio.html?v=567">كل الشرح الصوتي</a></p></div>';
     }
-    html+=group('جدول المبيدات المعتمدة',pest,'من توصيات بيانات الموقع 2025');
-    html+=group('ملفات أخرى للمحصول',rest,'');
+    extra+=group('جدول المبيدات المعتمدة',pest,'من توصيات بيانات الموقع 2025');
+    extra+=group('ملفات أخرى للمحصول',rest,'');
+    html+=fold('جدول المبيدات والملفات',extra,'المستحضرات والملفات');
     if(c.images&&c.images.length){
-      html+='<div class="group-head" id="photos"><h3>صور الآفات</h3><span class="group-count">'+c.images.length+' صورة</span></div>'
-        +'<div class="dis-imgs">'+c.images.map(function(im){
+      html+=fold('صور الآفات','<div class="dis-imgs">'+c.images.map(function(im){
             return '<figure class="dis-fig"><img src="'+im.src+'" alt="'+esc(im.caption||'')+'" loading="lazy">'
               +'<figcaption>'+esc(im.caption||'')+'</figcaption></figure>';
-          }).join('')+'</div>';
+          }).join('')+'</div>',c.images.length+' صورة');
     }
-    html+=weedsSection(c);
-    var tools='<div class="group-head"><h3>أدوات المحصول</h3><span class="group-count">حسابات</span></div>'
-      +'<div class="calc-card"><p style="margin:0 0 12px">احسب كمية المبيد للتنك وآخر يوم حصاد للمحصول ده.</p>'
+    html+=fold('الحشائش والمكافحة',weedsSection(c),'');
+    var tools=fold('أدوات المحصول','<div class="calc-card"><p style="margin:0 0 12px">احسب كمية المبيد للتنك وآخر يوم حصاد للمحصول ده.</p>'
       +'<div class="card-actions"><a class="view" href="spray.html?crop='+encodeURIComponent(c.name)+'"><span>حاسبة الرش وفترة الأمان</span></a>'
       +'<a class="view" href="actives.html"><span>دليل المادة الفعالة</span></a>'
       +(CARDS[c.key]?'<a class="view" href="'+CARDS[c.key]+'" target="_blank" rel="noopener"><span>بطاقة رش PDF للطباعة</span></a>':'')
       +'<a class="view" href="pdf/crop-sheets/'+encodeURIComponent(c.key)+'.pdf" download><span>ورقة المحصول PDF</span></a>'
-      +'<a class="view" href="products.html?crop='+encodeURIComponent(c.key)+'"><span>مستحضرات المحصول</span></a></div></div>';
+      +'<a class="view" href="products.html?crop='+encodeURIComponent(c.key)+'"><span>مستحضرات المحصول</span></a></div></div>','حسابات وملفات');
     body.innerHTML=html+tools;
     (function(){
       var q=document.getElementById('cc-q'); if(!q) return;
