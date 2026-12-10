@@ -32,7 +32,7 @@
 <style id="cc-css">
 .cc-note{margin:0 0 10px;font-size:13px;color:#4a5a52;line-height:1.7}
 .cc-list{display:flex;flex-direction:column;gap:8px}
-.cc-row{border:1px solid #d8e4da;border-radius:12px;background:#fff;overflow:hidden}
+.cc-row{border:1px solid rgba(11,46,34,.14);border-radius:12px;background:rgba(255,255,255,.55);overflow:hidden}
 .cc-btn{width:100%;display:flex;align-items:center;gap:8px;justify-content:space-between;padding:11px 12px;background:none;border:0;font:inherit;font-size:14px;font-weight:800;color:#0b2e22;cursor:pointer;text-align:right}
 .cc-btn .cc-k{font-size:11px;font-weight:800;color:#8a6413;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:999px;padding:2px 8px;white-space:nowrap}
 .cc-btn .cc-ico{font-size:11px;color:#5c6f64;transition:transform .18s ease}
@@ -224,7 +224,7 @@
       }else if((e.control_extra||[]).length){
         ctlHtml+='<span class="cc-h">إجراءات إضافية</span><ul style="margin:0;padding-inline-start:18px">'+(e.control_extra||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul>';
       }
-      return '<div class="cc-row"><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
+      return '<div class="cc-row" id="d-'+esc(e.id)+'" data-d="'+esc(e.id)+'"><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
         +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
         +'<div class="cc-panel" hidden>'
         +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
@@ -240,6 +240,7 @@
     return head+note+'<div class="cc-list">'+rows+'</div>';
   }
   function ccInit(){
+    var qs=new URLSearchParams(location.search), want=qs.get('d'), ck=qs.get('c');
     [].forEach.call(document.querySelectorAll('.cc-row'),function(r){
       var b=r.querySelector('.cc-btn'), p=r.querySelector('.cc-panel');
       if(!b||!p) return;
@@ -247,8 +248,18 @@
         var open=r.classList.toggle('open');
         b.setAttribute('aria-expanded',open?'true':'false');
         p.hidden=!open;
+        try{var u=new URL(location.href); if(open&&r.getAttribute('data-d')){u.searchParams.set('d',r.getAttribute('data-d'));}else{u.searchParams.delete('d');} history.replaceState(null,'',u.toString());}catch(e){}
       });
     });
+    if(want){
+      var row=null; [].forEach.call(document.querySelectorAll('.cc-row[data-d]'),function(r){ if(r.getAttribute('data-d')===want) row=r; });
+      if(row){
+        var b=row.querySelector('.cc-btn'), p=row.querySelector('.cc-panel');
+        row.classList.add('open'); b.setAttribute('aria-expanded','true'); p.hidden=false;
+        try{ var nm=row.querySelector('.cc-btn span').firstChild.textContent.trim(); document.title=nm+' — الأعراض والمكافحة | اجرو تيك جروب | AgroTech Group'; var cn=document.querySelector('link[rel="canonical"]'); if(cn){cn.href=location.origin+location.pathname+'?c='+encodeURIComponent(ck||'')+'&d='+encodeURIComponent(want);} }catch(e){}
+        setTimeout(function(){ try{row.scrollIntoView({block:'start',behavior:'smooth'});}catch(e){row.scrollIntoView();} },250);
+      }
+    }
   }
   function weedsSection(c){
     var w=WEEDS[c.key];
