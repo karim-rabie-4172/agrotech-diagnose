@@ -107,7 +107,7 @@ def main(argv):
             print(f"ok {key} | {m['lic']} | {m['artist'][:40]} | {len(blob)//1024}KB | {m['url']}")
         except Exception as e:  # noqa: BLE001 - report and continue the batch
             print(f"ERR {key} {e}")
-        time.sleep(4)
+        time.sleep(12)
     path = f"{out}/meta.json"
     old = {}
     if os.path.exists(path):
