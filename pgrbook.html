@@ -123,7 +123,7 @@
         var cols=colsAll.map(function(c){return '<th>'+esc(c)+'</th>'}).join('');
         inner='<div class="gb-wrap"><table class="gb-tbl"><thead><tr>'+cols+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
       }
-      return '<details class="gb-sec"'+(i===0?' open':'')+'><summary><span>'+esc(s.title)+'</span><span class="gb-n">'+((s.rows||[]).length)+' سطر</span></summary>'
+      return '<details class="gb-sec"><summary><span>'+esc(s.title)+'</span><span class="gb-n">'+((s.rows||[]).length)+' سطر</span></summary>'
         +'<div class="gb-body">'+inner
         +(s.note?'<p class="gb-note">'+esc(s.note)+'</p>':'')+'</div></details>';
     }).join('');
