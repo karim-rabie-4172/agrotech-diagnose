@@ -2,6 +2,7 @@
 (function(){
   function keyOf(href){
     if(!href) return null;
+    if(href.indexOf('#')>-1) return null;
     var m=/crop-([a-z0-9-]+)\.html/.exec(href); if(m) return m[1];
     var q=/[?&]c=([a-z0-9-]+)/.exec(href); if(q) return q[1];
     return null;
