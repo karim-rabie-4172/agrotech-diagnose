@@ -16268,9 +16268,72 @@
       "active": "Tebuconazole",
       "rate": "1 سم3/كجم تقاوى",
       "phi": 50
+     },
+     {
+      "trade": "—",
+      "active": "Thifluzamide",
+      "active_ar": "ثيفلوزاميد",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "7"
+     },
+     {
+      "trade": "—",
+      "active": "Penflufen",
+      "active_ar": "بنفلوفين",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "7"
+     },
+     {
+      "trade": "—",
+      "active": "Fludioxonil",
+      "active_ar": "فلوديوكسونيل",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "12"
+     },
+     {
+      "trade": "—",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "7"
+     },
+     {
+      "trade": "—",
+      "active": "Carbendazim",
+      "active_ar": "كربندازيم",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "1"
+     },
+     {
+      "trade": "—",
+      "active": "Tolclofos-methyl",
+      "active_ar": "تولكلوفوس ميثيل",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "14"
+     },
+     {
+      "trade": "—",
+      "active": "Thiram",
+      "active_ar": "ثيرام",
+      "rate": "—",
+      "phi": null,
+      "src": "poster",
+      "frac": "M03"
      }
     ],
-    "products_note": ""
+    "products_note": "المواد اللي جنبها شارة «من البوستر» متجمّعة من بوستر مبيدات (مجموعة FRAC مذكورة)، مش من توصيات لجنة المبيدات، ومفيش لها اسم تجاري أو معدل مسجّل في بيانات الموقع — راجع ملصق العبوة والتسجيل قبل الاستخدام."
    },
    {
     "id": "الانثراكنوز-علي-الفاصوليا",
@@ -26941,11 +27004,11 @@
    },
    {
     "id": "تبقع-الاوراق",
-    "name_ar": "تبقع الأوراق",
+    "name_ar": "تبقع الأوراق (سركسبورا)",
     "name_en": "Cercospora leaf spot",
-    "scientific": "",
+    "scientific": "Cercospora beticola",
     "kind": "مرض فطري",
-    "symptoms": "بقع دائرية صغيرة على الورقة، مركزها فاتح وحافتها أغمق، تتسع وتندمج عند شدة الإصابة. من أسمائها: راس المسمار، عين الضفدع.",
+    "symptoms": "بقع دائرية صغيرة على الورقة، مركزها فاتح وحافتها أغمق، تتسع وتندمج عند شدة الإصابة. من أسمائها: راس المسمار، عين الضفدع. بقع كتير صغيرة، رمادي في النص بحرف بني محمر، والورقة الكبيرة بتبقى كلها مصابة.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -27412,7 +27475,26 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/sugarbeet-cercospora-leaf-spot.webp"
+    "img": "images/photos/beet/beet-184.webp",
+    "img2": "images/photos/beet/beet-185.webp",
+    "differ": [
+     {
+      "id": "ريزوكتونيا-تعفن-التاج",
+      "label": "ريزوكتونيا (تعفن التاج)"
+     },
+     {
+      "id": "القلب-الاسود-نقص-البورون",
+      "label": "القلب الأسود (نقص بورون)"
+     },
+     {
+      "id": "الصدأ-على-بنجر-السكر",
+      "label": "الصدأ"
+     },
+     {
+      "id": "البياض-الدقيقي",
+      "label": "البياض الدقيقي"
+     }
+    ]
    },
    {
     "id": "خنفساء-البنجر-السلحفائيه",
@@ -28007,10 +28089,10 @@
    {
     "id": "ذبابه-اوراق-البنجر",
     "name_ar": "ذبابة أوراق البنجر",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Beet leaf miner",
+    "scientific": "Pegomya hyoscyami",
     "kind": "حشرة",
-    "symptoms": "",
+    "symptoms": "بقعة شفافة كبيرة (نفق) على الورقة، الأنسجة الداخلية بتتاكل من جوه والقشرة السطحية فاضلة.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -28026,7 +28108,9 @@
       "reg_no": "5488"
      }
     ],
-    "products_note": ""
+    "products_note": "",
+    "img": "images/photos/beet/beet-175.webp",
+    "img2": "images/photos/beet/beet-182.webp"
    },
    {
     "id": "صانعات-الانفاق",
@@ -28101,6 +28185,114 @@
      }
     ],
     "products_note": ""
+   },
+   {
+    "id": "البياض-الدقيقي",
+    "name_ar": "البياض الدقيقي",
+    "name_en": "Powdery mildew",
+    "scientific": "Erysiphe betae",
+    "kind": "مرض فطري",
+    "symptoms": "طبقة بيضا مسحوقية على السطح العلوي للأوراق.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "غير متوفر — مفيش مستحضر مسجّل على البياض الدقيقي في البنجر في البيانات.",
+    "img": "images/photos/beet/beet-176.webp",
+    "img2": null,
+    "differ": [
+     {
+      "id": "الصدأ-على-بنجر-السكر",
+      "label": "الصدأ"
+     },
+     {
+      "id": "تبقع-الاوراق",
+      "label": "تبقع الأوراق (سركسبورا)"
+     }
+    ]
+   },
+   {
+    "id": "الصدأ-على-بنجر-السكر",
+    "name_ar": "الصدأ على بنجر السكر",
+    "name_en": "Beet rust",
+    "scientific": "Uromyces betae",
+    "kind": "مرض فطري",
+    "symptoms": "بثرات برتقالي/بني محمر بارزة على الورقة، والورقة بتحمر وتصفر.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "غير متوفر — مفيش مستحضر مسجّل على الصدأ في البنجر في البيانات.",
+    "img": "images/photos/beet/beet-183.webp",
+    "img2": null,
+    "differ": [
+     {
+      "id": "البياض-الدقيقي",
+      "label": "البياض الدقيقي"
+     },
+     {
+      "id": "تبقع-الاوراق",
+      "label": "تبقع الأوراق (سركسبورا)"
+     }
+    ]
+   },
+   {
+    "id": "ريزوكتونيا-تعفن-التاج",
+    "name_ar": "ريزوكتونيا — تعفن التاج",
+    "name_en": "Rhizoctonia crown and root rot",
+    "scientific": "Rhizoctonia solani",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن بني على أعناق الأوراق عند سطح التربة، الأوراق الخارجية بتموت والقلب بيفضل أخضر.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "غير متوفر — مفيش مستحضر مسجّل على الريزوكتونيا في البنجر في البيانات.",
+    "img": "images/photos/beet/beet-186.webp",
+    "img2": null,
+    "differ": [
+     {
+      "id": "تبقع-الاوراق",
+      "label": "تبقع الأوراق (سركسبورا)"
+     },
+     {
+      "id": "القلب-الاسود-نقص-البورون",
+      "label": "القلب الأسود (نقص بورون)"
+     }
+    ]
+   },
+   {
+    "id": "القلب-الاسود-نقص-البورون",
+    "name_ar": "القلب الأسود (نقص البورون)",
+    "name_en": "Black heart (boron deficiency)",
+    "scientific": "",
+    "kind": "نقص عنصري",
+    "symptoms": "بقع سودا متعفنة في قلب الجذر (نقطة النمو)، أوراق جديدة صغيرة ومشوهة، وتعفن داخلي بيظهر بعد الحصاد في المخزن.",
+    "timing": "نقص البورون — البنجر من أكتر المحاصيل حساسية له، خصوصًا في الأراضي الرملية والقلوية والجيرية والري الغزير.",
+    "control": {
+     "cultural": "البنجر اللي فيه قلب أسود بيفضل يتخزن ويتعفن — لازم يتشال قبل التخزين.",
+     "chemical": "رش ورقي بورون (بوراكس/حمض البوريك) — الجرعة حسب الملصق."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "غير متوفر — مفيش مستحضر بورون مسجّل في البيانات.",
+    "img": "images/photos/beet/beet-179.webp",
+    "img2": "images/photos/beet/beet-178.webp",
+    "differ": [
+     {
+      "id": "ريزوكتونيا-تعفن-التاج",
+      "label": "ريزوكتونيا (تعفن التاج)"
+     },
+     {
+      "id": "تبقع-الاوراق",
+      "label": "تبقع الأوراق (سركسبورا)"
+     },
+     {
+      "id": "نقص-البورون",
+      "label": "نقص البورون في القمح",
+      "crop": "wheat"
+     }
+    ]
    }
   ]
  },
