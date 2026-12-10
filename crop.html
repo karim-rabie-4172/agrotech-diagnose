@@ -48,7 +48,7 @@
 .cc-prods th{background:#f4f7f4;color:#0b2e22;font-weight:800;padding:6px 8px;border-bottom:1px solid #d8e4da;text-align:right;white-space:nowrap}
 .cc-prods td{padding:6px 8px;border-bottom:1px solid #edf1ee;vertical-align:top}
 .cc-pcard{border:1px solid rgba(11,46,34,.14);border-radius:12px;padding:10px 11px;margin:0 0 8px;background:rgba(255,255,255,.55)}
-.cc-ptop{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:4px}
+.cc-ptop{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin:6px 0 4px;padding-top:6px;border-top:1px solid rgba(11,46,34,.10)}
 .cc-ptop b{font-size:13.5px;font-weight:900;color:#0b2e22}
 .cc-phi{font-size:11px;font-style:normal;color:#6b5b2e;background:rgba(200,162,74,.16);border:1px solid rgba(200,162,74,.35);border-radius:8px;padding:2px 6px;white-space:nowrap}
 .cc-pact{font-size:12.5px;font-weight:800;color:#0b6b3a;direction:ltr;text-align:right;line-height:1.35}
@@ -205,10 +205,10 @@
       var prods=(e.products||[]).map(function(p){
         var aa=p.active_ar||arAct(p.active);
         return '<div class="cc-pcard">'
-          +'<div class="cc-ptop"><b>'+esc(p.trade||'—')+'</b>'
-          +(p.phi||p.phi===0?'<i class="cc-phi">أمان '+p.phi+' يوم</i>':'')+'</div>'
           +'<div class="cc-pact">'+esc(p.active||'—')+'</div>'
           +(aa?'<div class="cc-pact-ar">'+esc(aa)+'</div>':'')
+          +'<div class="cc-ptop"><b>'+esc(p.trade||'—')+'</b>'
+          +(p.phi||p.phi===0?'<i class="cc-phi">أمان '+p.phi+' يوم</i>':'')+'</div>'
           +'<div class="cc-prate"><span>المعدل</span> '+esc(p.rate||'—')+'</div>'
           +'</div>';
       }).join('');
