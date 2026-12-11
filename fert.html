@@ -297,9 +297,16 @@
 <script>
 (function(){
   var esc=window.__esc, sel=document.getElementById('f-crop'), out=document.getElementById('f-out');
-  fetch('data/fertilization.json?v=567').then(function(r){return r.json()}).then(function(d){
+  fetch('data/fertilization.json?v=569').then(function(r){return r.json()}).then(function(d){
     var crops=d.crops||[], meta=d.meta||{};
     sel.innerHTML=crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.crop_ar)+'</option>'}).join('');
+    // deep link: fert.html?c=eggplant (مفتاح المحصول) أو ?c=الطماطم — من صفحة المحصول
+    var want=(new URLSearchParams(location.search)).get('c')||'';
+    if(want){
+      var hit=-1;
+      crops.forEach(function(c,i){ if(c.key===want||c.crop_ar===want) hit=i; });
+      if(hit>=0) sel.value=String(hit);
+    }
     function unit(v){ return v==null? '<span style="color:#a15c00">غير مذكور في البيانات</span>' : (v+' وحدة/فدان'); }
     function render(){
       var c=crops[+sel.value||0]; if(!c) return;
@@ -343,7 +350,7 @@
 })();
 </script>
 <script src="js/defs.js?v=567"></script>
-<script src="js/site-widgets.js?v=567" defer></script>
+<script src="js/site-widgets.js?v=569" defer></script>
 <script src="js/pwa-install.js?v=567" defer></script>
 <script src="js/agro-chat.js?v=567" defer></script>
 <script src="js/crop-tiles.js?v=567" defer></script>
