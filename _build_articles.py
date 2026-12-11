@@ -236,10 +236,11 @@ def index_page(arts):
         items = groups[s]
         h.append('<div class="ser-block">')
         h.append(f'<h2 class="ser-h">{esc(s)}</h2>')
+        h.append('<div class="art-more" style="margin-top:0">')
         for a in items:
             sub = " · ".join(x for x in [a.get("crop"), a.get("pest")] if x)
             h.append(f'<a href="article-{esc(a["id"])}.html?v={V}">{esc(a["title"])}<small>{esc(sub)}</small></a>')
-        h.append("</div>")
+        h.append("</div></div>")
     h.append("</div></div></section>")
     h.append(FOOT)
     return "".join(h)
