@@ -125,6 +125,18 @@ FOOT = """
 </html>
 """
 
+
+AR_MON = ["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"]
+AR_DIG = "٠١٢٣٤٥٦٧٨٩"
+
+def ar_date(iso):
+    """2026-12-11 -> ١١ ديسمبر ٢٠٢٦"""
+    try:
+        y, m, d = iso.split("-")
+        return f"{''.join(AR_DIG[int(c)] for c in d)} {AR_MON[int(m)-1]} {''.join(AR_DIG[int(c)] for c in y)}"
+    except Exception:
+        return iso
+
 def render_blocks(a):
     out = []
     blocks = a.get("blocks")
@@ -183,8 +195,7 @@ def article_page(a, others):
     h.append('</div></div></div>')
     h.append('<section style="padding:22px 0 40px"><div class="wrap"><div id="art-wrap"><div class="art-card">')
     if date:
-        h.append(f'<div class="art-date">نُشر في {esc(date)}</div>')
-    h.append(f'<h2 class="art-title">{esc(a["title"])}</h2>')
+        h.append(f'<div class="art-date">نُشر في {esc(ar_date(date))}</div>')
     h.append(f'<div class="art-chips">{chips}</div>')
     if a.get("lead"):
         h.append(f'<p class="art-lead">{esc(a["lead"])}</p>')
