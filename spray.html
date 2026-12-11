@@ -250,6 +250,18 @@ function tidy(s){return String(s).replace(/<b>([^:<>]{1,24}):\s*([^<]*)<\/b>/g,f
     var s=(Math.round(n*100)/100).toString();
     return s;
   }
+  /* كمية صغيرة جدًا أو وحدة كبيرة: نعرضها بالوحدة اللي المزارع يقدر يقيسها */
+  function niceAmt(v,u){
+    if(v==null||isNaN(v)) return {v:v,u:u,note:''};
+    if((u==='لتر'||u==='L') && v>0 && v<1) return {v:v*1000,u:'مل',note:''};
+    if((u==='كجم'||u==='kg') && v>0 && v<1) return {v:v*1000,u:'جم',note:''};
+    if((u==='سم3'||u==='سم³'||u==='مل'||u==='ml') && v>0 && v<1) return {v:v,u:u,note:' (أقل من سم³ واحد — استخدم سرنجة ١ مل)'};
+    return {v:v,u:u,note:''};
+  }
+  function amtHtml(v,u){
+    var a=niceAmt(v,u);
+    return '<b>'+fmt(a.v)+' '+a.u+'</b>'+(a.note?'<span class="muted">'+a.note+'</span>':'');
+  }
 
   // ---- mixing calculator ----
   function mixUpdate(){
@@ -266,10 +278,10 @@ function tidy(s){return String(s).replace(/<b>([^:<>]{1,24}):\s*([^<]*)<\/b>/g,f
     var v=r.rate.value, u=unitLabel(r.rate.unit), txt='';
     if(r.rate.basis==='per100L'){
       var amt=v*tank/100;
-      txt='<b>'+fmt(amt)+' '+u+'</b> لكل تنك '+fmt(tank)+' لتر<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+      txt=amtHtml(amt,u)+' لكل تنك '+fmt(tank)+' لتر<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
     } else if(r.rate.basis==='perFeddan'){
       var total=v*fed;
-      txt='<b>'+fmt(total)+' '+u+'</b> لكل '+fmt(fed)+' فدان<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+      txt=amtHtml(total,u)+' لكل '+fmt(fed)+' فدان<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
       if(tank>0) txt+='<br><span class="muted">لو بتقسّم الفدان على تنكات، اقسم الكمية على عدد التنكات.</span>';
     } else if(r.rate.basis==='perKgSeed'||r.rate.basis==='perTonSeed'){
       txt='<b>'+fmt(v)+' '+u+'</b> '+r.rate.raw.replace(/^\s*\d+(?:[.,]\d+)?\s*(كجم|جم|سم3|سم|لتر|مل)?/,'')+'<br><span class="muted">معاملة تقاوى: المعدل في الجدول '+r.rate.raw+'</span>';
