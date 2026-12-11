@@ -2175,6 +2175,13 @@
    rows.forEach(function(r){r.classList.toggle('on', r.getAttribute('data-g')===g);});
    grps.forEach(function(b){b.classList.toggle('on', b.getAttribute('data-g')===g);});
  }
+ function clearAll(){
+   rows.forEach(function(r){r.classList.remove('on');});
+   grps.forEach(function(b){b.classList.remove('on');});
+   secs.forEach(function(s){s.classList.remove('on');});
+   crops.forEach(function(b){b.classList.remove('on');});
+   if(history.replaceState){history.replaceState(null,'',location.pathname);}
+ }
  function showGroup(g,scroll){
    setG(g);
    secs.forEach(function(s){s.classList.remove('on');});
@@ -2193,8 +2200,8 @@
  }
  grps.forEach(function(b){b.addEventListener('click',function(){
    var g=b.getAttribute('data-g');
-   if(b.classList.contains('on') && !document.querySelector('.pg-sec.on')){
-     b.classList.remove('on'); rows.forEach(function(r){r.classList.remove('on');});
+   if(b.classList.contains('on')){
+     clearAll();
    } else { showGroup(g,true); }
  });});
  crops.forEach(function(b){b.addEventListener('click',function(){
@@ -2222,8 +2229,8 @@
  var u=new URLSearchParams(location.search);
  var c=u.get('c'), g=u.get('g');
  if(c && document.getElementById('c-'+c)){showCrop(c,false);}
- else if(g){showGroup(g,false);}
- else {var first=grps[0]; if(first){showGroup(first.getAttribute('data-g'),false);}}
+ else if(g && document.querySelector('.pg-group[data-g="'+g+'"]')){showGroup(g,false);}
+ else {clearAll();}
  var d=u.get('d');
  if(d && window.pgOpen){var card=document.getElementById('d-'+d); if(card){var p=card.closest('.pg-sec'); if(p){p.classList.add('on');} pgOpen(card);}}
 })();
