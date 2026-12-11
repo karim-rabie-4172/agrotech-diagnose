@@ -59,9 +59,10 @@
       <button class="read-btn" id="read-toggle" type="button" aria-pressed="false" title="وضع الشمس — خط أكبر وتباين أعلى" aria-label="وضع الشمس — خط أكبر وتباين أعلى"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.6v2.5M12 18.9v2.5M2.6 12h2.5M18.9 12h2.5M5.1 5.1l1.8 1.8M17.1 17.1l1.8 1.8M18.9 5.1l-1.8 1.8M6.9 17.1l-1.8 1.8"/></svg></button>
     </div>
   </div>
-</header><div class="page-hero"><div class="wrap"><h1>معرض صور الأعراض</h1><p>160 صورة حقيقية لأعراض الأمراض والآفات على المحاصيل، اختار المحصول أو اكتب اسم المرض.</p></div></div>
+</header><div class="page-hero"><div class="wrap"><h1>معرض صور الأعراض</h1><p>160 صورة حقيقية لأعراض الأمراض والآفات على المحاصيل. اختار القسم (خضر / فاكهة / حقلية)، بعدها المحصول، أو اكتب اسم المرض في البحث.</p></div></div>
 <section><div class="wrap">
-  <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px" id="g-crops"></div>
+  <div class="gal-chips" id="g-groups"></div>
+  <div class="gal-chips gal-crops" id="g-crops"></div>
   <p style="margin:0 0 16px"><input id="g-q" type="search" placeholder="اكتب اسم المرض أو المحصول…" style="width:100%;max-width:520px;padding:12px 14px;border-radius:14px;border:1px solid #cfd8d1;font-family:inherit;font-size:15px"></p>
   <p id="g-count" style="color:#4a6156;font-size:13px;margin:0 0 12px"></p>
   <div id="g-grid" class="gal-grid"></div>
@@ -76,6 +77,11 @@
 .gal-card span{display:block;color:#4a6156;font-size:11.5px;margin-top:3px}
 .gal-chip{border:1px solid #cfdccf;background:#fff;color:#0b2e22;padding:7px 13px;border-radius:999px;font-size:13px;font-family:inherit;font-weight:700;cursor:pointer}
 .gal-chip.on{background:#0b2e22;color:#fff;border-color:#0b2e22}
+.gal-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.gal-crops{display:none}
+.gal-crops.on{display:flex}
+.gal-chip i{font-style:normal;font-weight:400;font-size:11px;color:#6b7a72;margin-inline-start:5px}
+.gal-chip.on i{color:#cfe3d6}
 </style>
 <script>
 (function(){
@@ -94,24 +100,65 @@
       return c.href?('<a class="gal-card" href="'+esc(c.href)+'">'+inner+'</a>'):('<div class="gal-card">'+inner+'</div>');
     }).join('');
   }
-  document.addEventListener('DOMContentLoaded',function(){
+  var GROUPS={
+    veg:{label:'خضر',crops:["الطماطم","البطاطس","الباذنجان","البامية","البسلة","البصل","الثوم","الجزر","الفاصوليا","الفلفل","الفراولة","الكرنب","القرنبيط","البروكلى","الكنتالوب","البطيخ","الشهد","القرع العسلى","البطاطا","كوسة اللب"]},
+    fruit:{label:'فاكهة',crops:["الموالح","المانجو","العنب","الموز","النخيل","نخيل السايكس","الجوافة","الرمان","التفاح","الكمثرى","الكمثرى (أشجار الفاكهة)","الخوخ","الزيتون","بطيخ اللب","حدائق الفاكهة"]},
+    field:{label:'حقلية',crops:["الذرة الشامية","القمح","الأرز","البرسيم","الفول البلدى","الفول السودانى","الحمص","فول الصويا","القطن","السمسم","الكتان","الكركديه","اللوبيا","بنجر السكر","قصب السكر","دوار الشمس","المسطحات الخضراء","حشائش (محاصيل متعددة)","محاصيل متنوعة"]}
+  };
+  var CURG=null;
+  function countOf(c){var n=0;for(var i=0;i<CARDS.length;i++){if(CARDS[i].crop===c)n++}return n}
+  function groupOf(crop){for(var k in GROUPS){if(GROUPS[k].crops.indexOf(crop)>-1)return k}return null}
+  function paintGroups(){
+    Array.prototype.forEach.call(document.querySelectorAll('#g-groups .gal-chip'),function(b){b.classList.toggle('on',b.getAttribute('data-g')===CURG)});
+  }
+  function buildCrops(g){
     var box=document.getElementById('g-crops');
-    box.innerHTML=['الكل'].concat(CROPS).map(function(c){return '<button type="button" class="gal-chip'+(c==='الكل'?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join('');
-    box.addEventListener('click',function(e){
+    box.innerHTML=GROUPS[g].crops.map(function(c){
+      var n=countOf(c);
+      return '<button type="button" class="gal-chip'+(c===cur?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+(n?'<i>'+n+' صورة</i>':'')+'</button>';
+    }).join('');
+    box.classList.add('on');
+  }
+  function openGroup(g,scroll,crop){
+    CURG=g; cur=crop||'الكل'; paintGroups(); buildCrops(g); render();
+    if(scroll){var el=document.getElementById('g-crops'); if(el){window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-70,behavior:'smooth'})}}
+  }
+  function shutGroups(){
+    CURG=null; cur='الكل'; paintGroups();
+    var box=document.getElementById('g-crops'); box.classList.remove('on'); box.innerHTML=''; render();
+  }
+  function setG(g){try{var u=new URL(location.href); if(g){u.searchParams.set('g',g)}else{u.searchParams.delete('g')} history.replaceState(null,'',u.toString())}catch(e){}}
+  document.addEventListener('DOMContentLoaded',function(){
+    var gbox=document.getElementById('g-groups');
+    gbox.innerHTML=Object.keys(GROUPS).map(function(k){return '<button type="button" class="gal-chip" data-g="'+k+'">'+esc(GROUPS[k].label)+'</button>'}).join('');
+    gbox.addEventListener('click',function(e){
+      var b=e.target.closest('.gal-chip'); if(!b) return;
+      var g=b.getAttribute('data-g');
+      if(CURG===g){shutGroups(); setG(null)} else {openGroup(g,true); setG(g)}
+    });
+    document.getElementById('g-crops').addEventListener('click',function(e){
       var b=e.target.closest('.gal-chip'); if(!b) return;
       cur=b.getAttribute('data-c');
-      Array.prototype.forEach.call(box.children,function(x){x.classList.toggle('on',x===b)});
-      render();
+      Array.prototype.forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});
+      setG(cur); render();
     });
     document.getElementById('g-q').addEventListener('input',render);
+    var q={};
+    (location.search||'').replace(/^\?/,'').split('&').forEach(function(kv){if(!kv)return;var a=kv.split('=');q[decodeURIComponent(a[0])]=decodeURIComponent((a[1]||'').replace(/\+/g,' '))});
+    var gv=q.g;
+    if(gv){
+      if(GROUPS[gv]){openGroup(gv,false)}
+      else{var k2=groupOf(gv); if(k2){openGroup(k2,false,gv)}}
+    }
     render();
   });
 })();
 </script>
 <section id="pdf-gallery"><div class="wrap">
   <h2>صور من الأدلة</h2>
-  <p style="color:#4a6156;font-size:13px;margin:0 0 12px">62 صورة أعراض وآفات مستخرجة من ملفات الأدلة، اختار المحصول.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px" id="pg-crops"></div>
+  <p style="color:#4a6156;font-size:13px;margin:0 0 12px">62 صورة أعراض وآفات مستخرجة من ملفات الأدلة، اختار القسم بعدها المحصول.</p>
+  <div class="gal-chips" id="pg-groups"></div>
+  <div class="gal-chips gal-crops" id="pg-crops"></div>
   <p id="pg-count" style="color:#4a6156;font-size:13px;margin:0 0 12px"></p>
   <div id="pg-grid" class="gal-grid"></div>
 </div></section>
@@ -126,15 +173,55 @@
       return '<div class="gal-card"><img loading="lazy" src="'+esc(c.img)+'" alt="'+esc(c.crop)+'"><div class="t"><b>'+esc(c.crop)+'</b></div></div>';
     }).join('');
   }
-  document.addEventListener('DOMContentLoaded',function(){
+  var GROUPS={
+    veg:{label:'خضر',crops:["الطماطم","البطاطس","البسلة","البطيخ","الثوم","الفاصوليا","الفراولة","الفلفل","الكرنب","الكنتالوب"]},
+    fruit:{label:'فاكهة',crops:["التفاح","الجوافة","العنب","المانجو","الموالح"]},
+    field:{label:'حقلية',crops:["الذرة الشامية","القمح","البنجر","الفول البلدي","القطن","قصب السكر"]}
+  };
+  var CURG=null;
+  function countOf(c){var n=0;for(var i=0;i<ITEMS.length;i++){if(ITEMS[i].crop===c)n++}return n}
+  function groupOf(crop){for(var k in GROUPS){if(GROUPS[k].crops.indexOf(crop)>-1)return k}return null}
+  function paintGroups(){
+    Array.prototype.forEach.call(document.querySelectorAll('#pg-groups .gal-chip'),function(b){b.classList.toggle('on',b.getAttribute('data-g')===CURG)});
+  }
+  function buildCrops(g){
     var box=document.getElementById('pg-crops');
-    box.innerHTML=['الكل'].concat(CROPS).map(function(c){return '<button type="button" class="gal-chip'+(c==='الكل'?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+'</button>'}).join('');
-    box.addEventListener('click',function(e){
+    box.innerHTML=GROUPS[g].crops.map(function(c){
+      var n=countOf(c);
+      return '<button type="button" class="gal-chip'+(c===cur?' on':'')+'" data-c="'+esc(c)+'">'+esc(c)+(n?'<i>'+n+' صورة</i>':'')+'</button>';
+    }).join('');
+    box.classList.add('on');
+  }
+  function openGroup(g,scroll,crop){
+    CURG=g; cur=crop||'الكل'; paintGroups(); buildCrops(g); render();
+    if(scroll){var el=document.getElementById('pg-crops'); if(el){window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-70,behavior:'smooth'})}}
+  }
+  function shutGroups(){
+    CURG=null; cur='الكل'; paintGroups();
+    var box=document.getElementById('pg-crops'); box.classList.remove('on'); box.innerHTML=''; render();
+  }
+  function setG(g){try{var u=new URL(location.href); if(g){u.searchParams.set('g',g)}else{u.searchParams.delete('g')} history.replaceState(null,'',u.toString())}catch(e){}}
+  document.addEventListener('DOMContentLoaded',function(){
+    var gbox=document.getElementById('pg-groups');
+    gbox.innerHTML=Object.keys(GROUPS).map(function(k){return '<button type="button" class="gal-chip" data-g="'+k+'">'+esc(GROUPS[k].label)+'</button>'}).join('');
+    gbox.addEventListener('click',function(e){
+      var b=e.target.closest('.gal-chip'); if(!b) return;
+      var g=b.getAttribute('data-g');
+      if(CURG===g){shutGroups(); setG(null)} else {openGroup(g,true); setG(g)}
+    });
+    document.getElementById('pg-crops').addEventListener('click',function(e){
       var b=e.target.closest('.gal-chip'); if(!b) return;
       cur=b.getAttribute('data-c');
-      Array.prototype.forEach.call(box.children,function(x){x.classList.toggle('on',x===b)});
-      render();
+      Array.prototype.forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});
+      setG(cur); render();
     });
+    var q={};
+    (location.search||'').replace(/^\?/,'').split('&').forEach(function(kv){if(!kv)return;var a=kv.split('=');q[decodeURIComponent(a[0])]=decodeURIComponent((a[1]||'').replace(/\+/g,' '))});
+    var gv=q.g;
+    if(gv){
+      if(GROUPS[gv]){openGroup(gv,false)}
+      else{var k2=groupOf(gv); if(k2){openGroup(k2,false,gv)}}
+    }
     render();
   });
 })();
