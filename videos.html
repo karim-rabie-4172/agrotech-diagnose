@@ -71,6 +71,37 @@
 
 <div class="page-hero"><div class="wrap"><h1>الفيديوهات</h1><p>حلقات قصيرة عن الآفات والأمراض وأساسيات الرش. الفيديو بيتحمّل لما تدوس تشغيل، والصفحة بتفضل سريعة.</p></div></div>
 
+<style id="v-feat-css">
+.v-feat{display:grid;grid-template-columns:minmax(0,1.05fr) 1fr;gap:0;background:#0b2e22;border-radius:18px;overflow:hidden;margin:0 0 22px;box-shadow:0 10px 26px rgba(11,46,34,.18)}
+.v-feat .shot{position:relative;display:block;background:#000;border:0;padding:0;cursor:pointer;width:100%}
+.v-feat .shot img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:16/9}
+.v-feat .shot .pl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.v-feat .shot .pl span{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.92);color:#0b2e22;display:flex;align-items:center;justify-content:center;font-size:24px;padding-right:4px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.v-feat .txt{padding:20px 22px;color:#f7f3e6;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.v-feat .kick{font-size:12.5px;font-weight:900;letter-spacing:.4px;color:#c8a24a}
+.v-feat b.big{font-size:23px;font-weight:900;line-height:1.5;display:block}
+.v-feat p{margin:0;font-size:14.5px;font-weight:700;line-height:1.85;color:#dfd8c6}
+.v-feat .dur{font-size:12.5px;font-weight:800;color:#c8a24a}
+.v-feat button.go{margin-top:6px;align-self:flex-start;border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;font-family:inherit;font-weight:900;font-size:15px;padding:11px 22px;cursor:pointer}
+.v-feat button.go:hover{background:#e6d3a0}
+@media(max-width:700px){.v-feat{grid-template-columns:1fr}.v-feat b.big{font-size:19px}.v-feat .txt{padding:16px 18px}}
+</style>
+<section style="padding-top:6px"><div class="wrap">
+  <div class="v-feat">
+    <button type="button" class="shot" id="v-feat-play" aria-label="شغّل الفيديو التعريفي">
+      <img src="images/video-covers/site-tour.jpg?v=568" alt="جولة في موقع أجرو تيك — فيديو تعريفي" width="1280" height="720">
+      <span class="pl"><span>▶</span></span>
+    </button>
+    <div class="txt">
+      <span class="kick">فيديو تعريفي</span>
+      <b class="big">جولة في موقع أجرو تيك — إزاي تستخدمه</b>
+      <p>من أول ما تدخل: تدوّر على محصول أو مرض، تفتح المكتبة، تصوّر النبات وتشخّصه بالكاميرا، وتحسب محلول الرش والتسميد.</p>
+      <span class="dur">٤:٢٤ دقيقة</span>
+      <button type="button" class="go" id="v-feat-btn">▶ شغّل الفيديو التعريفي</button>
+    </div>
+  </div>
+</div></section>
+
 <section><div class="wrap"><div id="v-wrap">
   <div id="v-chips"></div>
   <div id="v-grid"></div>
@@ -113,7 +144,7 @@
     g.innerHTML=list.map(function(v){
       return '<button type="button" class="v-card" data-id="'+esc(v.id)+'">'
         +'<span class="v-thumb"><img src="'+esc(v.poster)+'?v=567" alt="'+esc(v.title)+'" loading="lazy"><span class="v-play"><span>▶</span></span><span class="v-dur">'+mmss(v.dur)+'</span></span>'
-        +'<span class="v-body"><span class="v-num">حلقة '+v.n+'</span><b class="v-title" style="display:block">'+esc(v.title)+'</b>'
+        +'<span class="v-body"><span class="v-num">'+(v.n?'حلقة '+v.n:'فيديو تعريفي')+'</span><b class="v-title" style="display:block">'+esc(v.title)+'</b>'
         +'<span class="v-desc" style="display:block">'+esc(v.desc)+'</span><span class="v-cat">'+esc(v.cat)+'</span></span></button>';
     }).join('');
     Array.prototype.forEach.call(g.querySelectorAll('.v-card'),function(b){b.addEventListener('click',function(){open(b.getAttribute('data-id'))})});
@@ -124,7 +155,7 @@
     pl.poster=v.poster;
     pl.src=v.file;            /* البيانات بيتحدد عند التشغيل بس */
     pl.load();
-    document.getElementById('v-mtitle').textContent='حلقة '+v.n+' — '+v.title;
+    document.getElementById('v-mtitle').textContent=(v.n?'حلقة '+v.n+' — ':'')+v.title;
     document.getElementById('v-mdesc').textContent=v.desc;
     document.getElementById('v-modal').classList.add('on');
     var p=pl.play(); if(p&&p.catch) p.catch(function(){});
@@ -136,7 +167,7 @@
     document.getElementById('v-modal').classList.remove('on');
   }
   document.addEventListener('DOMContentLoaded',function(){
-    fetch('data/videos.json?v=567').then(function(r){return r.json()}).then(function(d){
+    fetch('data/videos.json?v=568').then(function(r){return r.json()}).then(function(d){
       D=d;
       var cats=[]; d.videos.forEach(function(v){ if(cats.indexOf(v.cat)<0) cats.push(v.cat) });
       var c=document.getElementById('v-chips');
@@ -147,6 +178,8 @@
       })});
       render();
     }).catch(function(){document.getElementById('v-grid').innerHTML='<p style="font-size:13px;color:#6b7f72">مش قادر أحمّل قائمة الفيديوهات.</p>'});
+    function playFeat(){ if(D){ open('site-tour'); } else { var t=setInterval(function(){ if(D){ clearInterval(t); open('site-tour'); } },150); } }
+    ['v-feat-play','v-feat-btn'].forEach(function(id){ var b=document.getElementById(id); if(b) b.addEventListener('click',playFeat); });
     document.getElementById('v-close').addEventListener('click',close);
     document.getElementById('v-modal').addEventListener('click',function(e){ if(e.target.id==='v-modal') close(); });
   });
