@@ -52,3 +52,15 @@
   }
   ready(inject);
 })();
+
+/* ===== إحصاءات Google (GA4) — مجانية بدون إعلانات: بتعدّ الزوار والزيارات ===== */
+(function(){
+  if(window.__agroGA) return; window.__agroGA=1;
+  var s=document.createElement('script');
+  s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ';
+  document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments);};
+  gtag('js', new Date());
+  gtag('config','G-J0T9DHT8CJ');
+})();
