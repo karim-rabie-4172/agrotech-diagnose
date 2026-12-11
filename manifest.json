@@ -4,7 +4,7 @@
   "description": "مكتبة زراعية وتشخيص مبدئي لأمراض النبات، وبرامج رش من بيانات الموقع التوصيات",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/agrotech-diagnose/index.html?v=565",
+  "start_url": "/agrotech-diagnose/index.html?v=568",
   "scope": "/agrotech-diagnose/",
   "display": "standalone",
   "orientation": "portrait",
@@ -30,5 +30,6 @@
       "purpose": "maskable"
     }
   ],
-  "prefer_related_applications": false
+  "prefer_related_applications": false,
+  "id": "/agrotech-diagnose/"
 }
