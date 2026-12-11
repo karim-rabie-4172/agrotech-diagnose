@@ -56,6 +56,7 @@
       +'<a href="fert.html?c='+key+'" style="'+item+';background:#0b2e22;color:#f7f3e6;border-color:#0b2e22">برنامج التسميد</a>'
       +'<a href="season.html" style="'+item+';background:#fff;color:#0b2e22">التقويم الموسمي — الشهر ده</a>'
       +'<a href="calendar.html" style="'+item+';background:#fff;color:#0b2e22">تقويم الرش</a>'
+      +'<a href="biocontrol.html" style="'+item+';background:#fff;color:#0b2e22">المكافحة الحيوية</a>'
       +'<a href="library.html" style="'+item+';background:#fff;color:#0b2e22">المكتبة والأدلة</a>'
       +'<span style="display:block;font-size:12px;font-weight:700;color:#5c6b62;margin-top:4px">أرقام التسميد من نشرات الإرشاد الزراعي المنشورة في المكتبة — واللي مش موجود في النشرة مكتوب «غير مذكور».</span>'
       +'</div>';
