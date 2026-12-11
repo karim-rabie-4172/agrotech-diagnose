@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""الدفعة الأولى: سلسلة مجاميع FRAC — ٩ مقالات من مواد م/ محمد داود."""
+"""الدفعة الأولى: سلسلة مجاميع FRAC — ٩ مقالات من مواد م. كريم ربيع."""
 import json, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SER = "مجاميع FRAC — آليات التأثير والمقاومة"
-SRC = "م/ محمد داود"
+SRC = "م. كريم ربيع"
 DATE = "2026-12-11"
 LINKS_FRAC = [
     ["دليل المواد الفعالة", "actives.html?v=567"],

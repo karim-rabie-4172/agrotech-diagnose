@@ -8,7 +8,7 @@ import json, html, os
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://karim-rabie-4172.github.io/agrotech-diagnose/"
 V = "568"
-SRC_DEFAULT = "م/ محمد داود"
+SRC_DEFAULT = "م. كريم ربيع"
 DEFAULT_SERIES = "مقالات يومية من بيانات الموقع"
 
 SERIES_ORDER = [
