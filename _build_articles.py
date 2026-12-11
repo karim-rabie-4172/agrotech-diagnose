@@ -50,6 +50,17 @@ CSS = """
 .art-more{margin-top:22px}
 .art-more a{display:block;text-decoration:none;color:#0b2e22;background:#fff;border:1px solid #e2e9e3;border-radius:12px;padding:11px 12px;margin-bottom:8px;font-size:14px;line-height:1.6}
 .art-more a small{display:block;color:#6b7f72;font-size:11.5px;margin-top:3px}
+
+.pg-wrap{max-width:820px;margin:0 auto}
+.pg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
+.pg-crops{display:none;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px}
+.pg-crops.on{display:grid}
+.pg-group{background:rgba(11,46,34,.08)}
+.pg-group.on{background:#0b2e22;color:#f4f1e6}
+.pg-btn{display:block;text-align:center;padding:12px 6px;border-radius:14px;background:rgba(244,241,230,.92);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-weight:700;font-size:13.5px;line-height:1.5;cursor:pointer;font-family:inherit}
+.pg-btn span{display:block;font-weight:400;font-size:10.5px;color:#6b7a72;margin-top:3px}
+.pg-group.on span{color:#c9d3cc}
+@media(max-width:520px){.pg-grid,.pg-crops{grid-template-columns:repeat(2,1fr)}}
 .ser-block{margin:0 0 22px}
 .ser-h{font-size:17px;font-weight:900;color:#0b2e22;margin:0 0 10px;display:flex;align-items:center;gap:9px}
 .ser-h::before{content:"";width:6px;height:19px;border-radius:3px;background:#c8a24a;display:inline-block}
@@ -208,7 +219,7 @@ def article_page(a, others):
         for name, href in a["links"]:
             h.append(f'<a href="{esc(href)}">{esc(name)}</a>')
         h.append("</div>")
-    note = "أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول."
+    note = "إعداد: م. كريم ربيع. أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول."
     h.append(f'<p class="art-note">{note}</p>')
     h.append("</div>")
     if others:
@@ -220,29 +231,50 @@ def article_page(a, others):
     h.append(FOOT)
     return "".join(h)
 
+IDX_JS = """<script>
+(function(){
+  var groups=document.querySelectorAll('.pg-group');
+  function closeAll(){document.querySelectorAll('.pg-crops').forEach(function(c){c.classList.remove('on')});groups.forEach(function(g){g.classList.remove('on')});}
+  groups.forEach(function(g){
+    g.addEventListener('click',function(){
+      var id=g.getAttribute('data-g'), box=document.querySelector('.pg-crops[data-g="'+id+'"]');
+      var open=box.classList.contains('on');
+      closeAll();
+      if(!open){box.classList.add('on');g.classList.add('on');try{box.scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}}
+    });
+  });
+  document.querySelectorAll('.pg-crop').forEach(function(b){
+    b.addEventListener('click',function(){ var u=b.getAttribute('data-href'); if(u) location.href=u; });
+  });
+})();
+</script>"""
+
+
 def index_page(arts):
     canon = f"{BASE}articles.html"
     title = "كل المقالات — مجاميع FRAC وتانك الرش وأمراض النبات | اجرو تيك جروب"
-    desc = "مقالات اجرو تيك جروب الزراعية: مجاميع المبيدات الفطرية وآليات تأثيرها والمقاومة، تانك الرش ومحلول الرش، وشرح أمراض النبات والآفات بالعامية."
+    desc = "مقالات اجرو تيك جروب الزراعية: مجاميع المبيدات الفطرية وآليات تأثيرها والمقاومة، تانك الرش ومحلول الرش، وشرح أمراض النبات والآفات بالعامية. إعداد م. كريم ربيع."
     h = [head(title, desc, canon)]
-    h.append('<div class="page-hero"><div class="wrap"><h1>كل المقالات</h1><p>شرح زراعي بالعامية المصرية. الأرقام والجداول هي اللي بتحمل المعلومة، وكل مقال عن فكرة واحدة.</p></div></div>')
-    h.append('<section style="padding:22px 0 40px"><div class="wrap"><div id="art-wrap">')
+    h.append('<div class="page-hero"><div class="wrap"><h1>كل المقالات</h1><p>شرح زراعي بالعامية المصرية. اضغط على السلسلة تطلع لك مقالاتها، واضغط على المقال يفتح. إعداد م. كريم ربيع.</p></div></div>')
+    h.append('<section style="padding:22px 0 40px"><div class="wrap"><div class="pg-wrap">')
     groups = {}
     for a in arts:
         groups.setdefault(a.get("series") or DEFAULT_SERIES, []).append(a)
-    order = [s for s in SERIES_ORDER if s in groups] + [s for s in groups if s not in SERIES_ORDER]
+    order = [x for x in SERIES_ORDER if x in groups] + [x for x in groups if x not in SERIES_ORDER]
     total = len(arts)
-    h.append(f'<p class="art-p" style="color:#4d5c53;font-size:14px">{total} مقال — <a href="daily.html?v=567" style="color:#2f6b45;font-weight:700">المقال اليومي</a></p>')
-    for s in order:
-        items = groups[s]
-        h.append('<div class="ser-block">')
-        h.append(f'<h2 class="ser-h">{esc(s)}</h2>')
-        h.append('<div class="art-more" style="margin-top:0">')
-        for a in items:
+    h.append(f'<p class="pg-lead">{total} مقال — <a href="daily.html?v=567">المقال اليومي</a></p>')
+    h.append('<div class="pg-grid">')
+    for i, sr in enumerate(order):
+        h.append(f'<button type="button" class="pg-btn pg-group" data-g="s{i}">{esc(sr)}<span>{len(groups[sr])} مقال</span></button>')
+    h.append('</div>')
+    for i, sr in enumerate(order):
+        h.append(f'<div class="pg-crops" data-g="s{i}">')
+        for a in groups[sr]:
             sub = " · ".join(x for x in [a.get("crop"), a.get("pest")] if x)
-            h.append(f'<a href="article-{esc(a["id"])}.html?v={V}">{esc(a["title"])}<small>{esc(sub)}</small></a>')
-        h.append("</div></div>")
-    h.append("</div></div></section>")
+            h.append(f'<button type="button" class="pg-btn pg-crop" data-href="article-{esc(a["id"])}.html?v={V}">{esc(a["title"])}<span>{esc(sub)}</span></button>')
+        h.append('</div>')
+    h.append('</div></div></section>')
+    h.append(IDX_JS)
     h.append(FOOT)
     return "".join(h)
 
