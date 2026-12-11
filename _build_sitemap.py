@@ -19,12 +19,14 @@ for f in glob.glob('*.html'):
     if re.search(r'<meta\s+name="robots"[^>]*noindex',t[:4000]): continue
     pages.append(f)
 pdfs=[f for f in glob.glob('pdf/*.pdf') if os.path.getsize(f)>2000]
+pages += [f for f in glob.glob('en/*.html') if '</html>' in io.open(f,encoding='utf-8',errors='ignore').read().lower()]
 urls=sorted(pages)+sorted(pdfs)
 def prio(f):
     if f=='index.html': return '1.0','daily'
     if f in ('crops.html','library.html','diseases-index.html','ghersa.html','camera.html'): return '0.9','weekly'
     if f.startswith('article-'): return '0.6','monthly'
     if f.endswith('.pdf'): return '0.5','monthly'
+    if f.startswith('en/'): return '0.7','monthly'
     return '0.8','weekly'
 out=['<?xml version="1.0" encoding="UTF-8"?>','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for f in urls:

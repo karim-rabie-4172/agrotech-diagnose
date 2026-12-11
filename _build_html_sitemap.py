@@ -12,12 +12,14 @@ def title_of(f):
     return x or f
 pages=[f for f in glob.glob('*.html') if not f.startswith('_') and f not in NOINDEX]
 pages=[f for f in pages if '</html>' in io.open(f,encoding='utf-8',errors='ignore').read().lower()]
+pages += [f for f in glob.glob('en/*.html') if '</html>' in io.open(f,encoding='utf-8',errors='ignore').read().lower()]
 groups=[('المحاصيل',lambda f:f.startswith('crop-')),
         ('الأمراض',lambda f:f.startswith('disease-')),
         ('الآفات',lambda f:f.startswith('pest-')),
         ('الحشائش',lambda f:f.startswith('weed-')),
         ('المقالات',lambda f:f.startswith('article-')),
         ('المعارض والصور',lambda f:f.startswith('gallery-') or f.startswith('photos-')),
+        ('English pages',lambda f:f.startswith('en/')),
         ('أدلة PDF',lambda f:False)]
 used=set()
 secs=[]
