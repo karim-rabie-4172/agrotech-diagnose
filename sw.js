@@ -1,12 +1,18 @@
 /* اجرو تيك جروب — service worker
    النسخة مرتبطة برقم الموقع (v). لما الرقم يتغير، الكاش القديم بيتمسح بالكامل. */
-const VER = '571';
+const VER = '572';
 const STATIC_CACHE = 'agro-static-' + VER;
 const HTML_CACHE = 'agro-html-' + VER;
 const KEEP = [STATIC_CACHE, HTML_CACHE];
 
 self.addEventListener('install', function (e) {
   self.skipWaiting();
+  /* شاشة «مفيش نت» بتتحفظ مع أول تثبيت عشان تشتغل أوفلاين */
+  e.waitUntil(
+    caches.open(HTML_CACHE).then(function (c) {
+      return c.add('/agrotech-diagnose/offline.html').catch(function () {});
+    })
+  );
 });
 
 self.addEventListener('activate', function (e) {
@@ -47,8 +53,10 @@ function networkFirst(req) {
   }).catch(function () {
     return caches.match(req, { ignoreSearch: true }).then(function (hit) {
       return hit || caches.match('/agrotech-diagnose/index.html', { ignoreSearch: true }).then(function (idx) {
-        return idx || new Response('مفيش اتصال بالإنترنت، والصفحة مش محفوظة على الجهاز.', {
-          status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' }
+        return idx || caches.match('/agrotech-diagnose/offline.html').then(function (off) {
+          return off || new Response('مفيش اتصال بالإنترنت، والصفحة مش محفوظة على الجهاز.', {
+            status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' }
+          });
         });
       });
     });
