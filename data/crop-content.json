@@ -1126,7 +1126,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "",
+    "symptoms": "مناطق رمادية على الأوراق والسيقان والقرون، بتتحول لتقرحات بنية جواها حلقات متحدة المركز.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -1145,7 +1145,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/pea-b172.webp?v=291"
+    "img": "images/gallery/pea-b172.webp?v=291",
+    "symptoms_source": "Plantix — لفحة الأسكوكيتا: https://plantix.net/ar/library/plant-diseases/100119/ascochyta-blight/"
    }
   ]
  },
@@ -7998,7 +7999,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "غير محدد",
-    "symptoms": "",
+    "symptoms": "بقع بيضاء صغيرة على جانبي الورق بتتطور لبثرات صدأ برتقالية فاتحة، وسطح الورقة بيبان كأنه فتحة شق. الإصابة الشديدة بتعمل اصفرار وذبول وجفاف للنبات، والبلابل بتطلع بجودة منخفضة.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -8035,7 +8036,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/garlic-p4.webp?v=291"
+    "img": "images/gallery/garlic-p4.webp?v=291",
+    "symptoms_source": "Plantix — صدأ الثوم/الكرات: https://plantix.net/ar/library/plant-diseases/100050/leek-rust/"
    },
    {
     "id": "مرض-الصدا-في-الثوم",
@@ -8043,7 +8045,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "غير محدد",
-    "symptoms": "",
+    "symptoms": "بقع بيضاء صغيرة على جانبي الورق بتتطور لبثرات صدأ برتقالية فاتحة، وسطح الورقة بيبان كأنه فتحة شق. الإصابة الشديدة بتعمل اصفرار وذبول وجفاف للنبات، والبلابل بتطلع بجودة منخفضة.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -8068,7 +8070,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/garlic-p4.webp?v=291"
+    "img": "images/gallery/garlic-p4.webp?v=291",
+    "symptoms_source": "Plantix — صدأ الثوم/الكرات: https://plantix.net/ar/library/plant-diseases/100050/leek-rust/"
    }
   ]
  },
@@ -17367,7 +17370,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
-    "symptoms": "",
+    "symptoms": "بقع صغيرة فضية على السطح العلوي للأوراق، واصفرار للورق، وتشوه في الأوراق والأزهار والثمار.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -17404,7 +17407,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/pepper-thrips.webp"
+    "img": "images/disease-crops/pepper-thrips.webp",
+    "symptoms_source": "Plantix — التربس: https://plantix.net/ar/library/plant-diseases/600003/thrips/"
    },
    {
     "id": "العفن-الرمادي",
@@ -18272,7 +18276,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "غير محدد",
-    "symptoms": "",
+    "symptoms": "اليرقات بتأكل الأنسجة وتترك ثقوب صغيرة كتير في أوراق النبات، وغالباً على بشرة الورقة. وبتلوث المحصول بالتشرنق جوه أزهار البروكلي ولب القرنبيط.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -18291,7 +18295,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/cabbage-b180.webp?v=291"
+    "img": "images/gallery/cabbage-b180.webp?v=291",
+    "symptoms_source": "Plantix — الفراشة ذات الظهر الماسي: https://plantix.net/ar/library/plant-diseases/600189/diamondback-moth/"
    },
    {
     "id": "القواقع",
@@ -18299,7 +18304,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
-    "symptoms": "",
+    "symptoms": "الحلزونات والبزاقات بتتغذى وتترك وراها ثقوب في الأوراق والسيقان والأزهار والدرنات والجذور، ومسارات مخاطية فضية على الورق وسطح التربة، وممكن تقتل الشتلات الصغيرة.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -18316,7 +18321,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/misc-b266.webp?v=291"
+    "img": "images/gallery/misc-b266.webp?v=291",
+    "symptoms_source": "Plantix — البزاق والحلزونات: https://plantix.net/ar/library/plant-diseases/800002/slugs-and-snails/"
    },
    {
     "id": "المن",
