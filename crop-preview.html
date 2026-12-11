@@ -110,6 +110,7 @@
   var TYPES={veg:'خضر',field:'محاصيل حقلية وبقوليات',fruit:'فاكهة'};
   var body=document.getElementById('c-body');
   function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+  function escbr(s){return esc(s).replace(/\n+/g,'<br>')}
   function wa(title,pdf){
     var msg=title+'\nhttps://karim-rabie-4172.github.io/agrotech-diagnose/'+pdf+'\n— مكتبة اجرو تيك جروب';
     return 'https://wa.me/?text='+encodeURIComponent(msg);
@@ -236,8 +237,8 @@
         +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
         +(e.img2?'<img class="cc-img" src="'+esc(e.img2)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'')
         +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
-        +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+esc(e.symptoms)+'</p>':'')
-        +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+esc(e.timing)+'</p>':'')
+        +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+escbr(e.symptoms)+'</p>':'')
+        +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+escbr(e.timing)+'</p>':'')
         +ctlHtml
         +(e.differ&&e.differ.length?'<span class="cc-h">متلخبطهوش مع</span><div class="cc-differ">'+e.differ.map(function(x){return '<a href="?c='+encodeURIComponent(x.crop||key)+'&d='+encodeURIComponent(x.id)+'">'+esc(x.label||x.id)+'</a>';}).join('')+'</div>':'')
         +(e.products_note?'<p class="cc-none">'+esc(e.products_note)+'</p>':'')

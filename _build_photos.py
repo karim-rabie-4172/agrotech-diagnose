@@ -205,7 +205,7 @@ def card(crop, eid, ph):
                      sym_a=html.escape(sym, quote=True), ctl_a=html.escape(ctl, quote=True),
                      src=rel, alt=html.escape(ph.get('alt') or name), rows=rows,
                      kind=html.escape(kind, quote=True),
-                     sym_p=('<p class="pg-row"><b>الأعراض:</b> %s</p>' % html.escape(sym)) if sym else '',
+                     sym_p=('<p class="pg-row"><b>الأعراض:</b> %s</p>' % html.escape(sym).replace('\n','<br>')) if sym else '',
                      ctl_p=('<p class="pg-row"><b>مقترحات مكافحة:</b> %s</p>' % html.escape(ctl)) if ctl else '',
                      sci_line=('<p class="pg-sci">%s</p>' % html.escape(sci)) if sci else '',
                      txt=html.escape(txt, quote=True))
