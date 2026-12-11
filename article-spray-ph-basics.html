@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=567").catch(function(){})})}</script>
+<script src="js/pageface.js?v=567"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف | اجرو تيك جروب</title>
+<meta name="description" content="ممكن ترش مبيد صح، بالمعدل الصح، وفي الميعاد الصح، والنتيجة تطلع ضعيفة. والسبب مش المبيد، السبب مياه الرش. الرقم اللي بيحكم ده اسمه pH.">
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/article-spray-ph-basics.html">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="اجرو تيك جروب | AgroTech Group">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف | اجرو تيك جروب">
+<meta property="og:description" content="ممكن ترش مبيد صح، بالمعدل الصح، وفي الميعاد الصح، والنتيجة تطلع ضعيفة. والسبب مش المبيد، السبب مياه الرش. الرقم اللي بيحكم ده اسمه pH.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/article-spray-ph-basics.html">
+<meta name="theme-color" content="#0b2e22">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json">
+<link rel="icon" href="/agrotech-diagnose/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32.png">
+<meta name="apple-mobile-web-app-title" content="اجرو تيك">
+<link rel="apple-touch-icon" href="/agrotech-diagnose/icons/agrotech-180.png">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="styles.css?v=567">
+<style>
+#art-wrap{max-width:760px;margin:0 auto}
+.art-card{background:#fff;border:1px solid #dbe4dd;border-radius:18px;padding:18px 16px;box-shadow:0 6px 20px rgba(11,46,34,.06)}
+.art-date{color:#6b7f72;font-size:12.5px;font-weight:700;margin-bottom:6px}
+.art-title{font-size:23px;line-height:1.5;font-weight:900;color:#0b2e22;margin:0 0 10px}
+.art-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}
+.art-chips span{background:#eef4ef;color:#0b2e22;border:1px solid #d5e3d8;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}
+.art-lead{font-size:16px;line-height:1.9;color:#20402f;background:#f6faf6;border-right:4px solid #c9a227;padding:11px 13px;border-radius:10px;margin:0 0 16px}
+.art-h{font-size:18px;font-weight:900;color:#0b2e22;margin:22px 0 8px;display:flex;align-items:center;gap:9px}
+.art-h::before{content:"";width:6px;height:19px;border-radius:3px;background:#c8a24a;display:inline-block}
+.art-p{font-size:15.5px;line-height:2;margin:0 0 12px;color:#1f2f26}
+.art-ul{margin:0 0 14px;padding:0 20px 0 0;font-size:15.5px;line-height:1.95;color:#1f2f26}
+.art-ul li{margin:0 0 6px}
+.art-tblwrap{overflow-x:auto;margin:6px 0 16px;border:1px solid #e2e9e3;border-radius:12px}
+.art-tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+.art-tbl caption{caption-side:top;text-align:right;font-weight:900;color:#0b2e22;font-size:13.5px;padding:10px 12px 6px}
+.art-tbl th{background:#0b2e22;color:#fff;padding:8px 10px;text-align:right;font-size:12.5px;font-weight:700}
+.art-tbl td{border-top:1px solid #e8eee9;padding:8px 10px;line-height:1.7;color:#2a3a2f;vertical-align:top}
+.art-tbl tbody tr:nth-child(even) td{background:#f7faf7}
+.art-note{font-size:12.5px;color:#6b7f72;line-height:1.85;margin:14px 0 0;border-top:1px dashed #dbe4dd;padding-top:10px}
+.art-links{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+.art-links a{border:1px solid #cfdccf;background:#fff;color:#0b2e22;padding:8px 12px;border-radius:999px;font-size:13px;text-decoration:none;font-weight:700}
+.art-links a:hover{border-color:#2f6b45}
+.art-more{margin-top:22px}
+.art-more a{display:block;text-decoration:none;color:#0b2e22;background:#fff;border:1px solid #e2e9e3;border-radius:12px;padding:11px 12px;margin-bottom:8px;font-size:14px;line-height:1.6}
+.art-more a small{display:block;color:#6b7f72;font-size:11.5px;margin-top:3px}
+.ser-block{margin:0 0 22px}
+.ser-h{font-size:17px;font-weight:900;color:#0b2e22;margin:0 0 10px;display:flex;align-items:center;gap:9px}
+.ser-h::before{content:"";width:6px;height:19px;border-radius:3px;background:#c8a24a;display:inline-block}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف", "inLanguage": "ar", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "url": "https://karim-rabie-4172.github.io/agrotech-diagnose/article-spray-ph-basics.html", "author": {"@type": "Organization", "name": "اجرو تيك جروب"}, "publisher": {"@type": "Organization", "name": "اجرو تيك جروب"}}</script>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html?v=567">
+      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
+    </a>
+    <div class="nav-right">
+      <a class="nav-cam" href="camera.html?v=567"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
+      <a class="nav-cta" href="articles.html?v=568">كل المقالات</a>
+      <a class="nav-cta" href="index.html?v=567#contact">تواصل معنا</a>
+      <span class="nav-quick"><a href="daily.html?v=567">المقال اليومي</a><a href="actives.html?v=567">المواد الفعالة</a><a href="tank.html?v=567">تانك الرش</a><a href="program.html?v=567">برنامج الرش</a><a href="safety.html?v=567">السلامة والإسعاف</a><a href="sources.html?v=567">المراجع</a></span>
+      <a class="wx-btn" id="wx-chip" href="today.html?v=567"><span>طقس اليوم</span><b id="wx-chip-t">—</b></a>
+    </div>
+  </div>
+</header>
+<main>
+<div class="page-hero"><div class="wrap"><div style="max-width:760px;margin:0 auto"><h1 style="font-size:clamp(22px,3vw,31px);line-height:1.5">pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف</h1><p>تانك الرش ومحلول الرش · <a href="articles.html?v=568" style="color:inherit;text-decoration:underline">كل المقالات</a></p></div></div></div><section style="padding:22px 0 40px"><div class="wrap"><div id="art-wrap"><div class="art-card"><div class="art-date">نُشر في ١١ ديسمبر ٢٠٢٦</div><div class="art-chips"><span>تانك الرش ومحلول الرش</span><span>مكافحة</span><span>pH محلول الرش</span></div><p class="art-lead">ممكن ترش مبيد صح، بالمعدل الصح، وفي الميعاد الصح، والنتيجة تطلع ضعيفة. والسبب مش المبيد، السبب مياه الرش. الرقم اللي بيحكم ده اسمه pH.</p><h2 class="art-h">يعني إيه pH</h2>
+<p class="art-p">المقياس من ٠ لـ ١٤. أقل من ٧ حامضي، و٧ متعادل (الماء النقي)، وأعلى من ٧ قلوي. والنبات والمبيدات بيتأثروا بالرقم ده حتى لو التغيير بسيط.</p>
+<h2 class="art-h">ليه مهم للدرجة دي</h2>
+<p class="art-p">التحلل القلوي: المبيدات والعناصر الغذائية حساسة للحموضة. لو المية قلوية زيادة، المادة الفعالة في بعض المبيدات بتتكسر قبل ما توصل للنبات، يعني رشيت فعليًا لكن التأثير ضعيف أو شبه معدوم. وده بيحصل مع مبيدات حشرية وفطرية كتير، وبعض الدراسات أثبتت إنه ممكن يقلل الكفاءة حتى ٥٠٪.</p>
+<p class="art-p">ضعف الامتصاص: المية القلوية بتأثر على امتصاص النبات. لما الـ pH يبقى عالي، الأوراق بتبقى أقل قدرة على امتصاص محلول الرش، فالعنصر أو المبيد يفضل على سطح الورقة من غير استفادة حقيقية.</p>
+<p class="art-p">ومصدر المشكلة غالبًا مش المبيد: في مناطق كتير مياه الرش جاية من آبار أو مصارف أو مياه مالحة شوية، وغالبًا بتبقى قلوية. وكمان بعض المبيدات نفسها بترفع قلوية المحلول بعد إضافتها في الرشاشة.</p>
+<h2 class="art-h">إزاي تقيسه</h2>
+<p class="art-p">بشرائط pH أو بجهاز رقمي. جهاز pH Meter هو الأدق والأفضل، والشرائط بديل عملي وسهل. ونقيس المية لوحدها، وبعدين نقيس بعد إضافة المبيد أو السماد، وأفضل توقيت للقياس قبل الرش مباشرة.</p>
+<h2 class="art-h">لو الرقم عالي: إزاي تضبطه</h2>
+<p class="art-p">نضيف مادة حامضية بسيطة، زي حمض الستريك، بالتدريج مع التقليب والقياس لحد ما نوصل للرقم المناسب. وفي أحماض تانية بتتستخدم في ضبط مياه الرش: النيتريك والفوسفوريك والكبريتيك، أو محسنات المياه التجارية، مع الإضافة التدريجية وعدم الإفراط.</p>
+<p class="art-p">وعلى حمض الفوسفوريك فيه تنبيه: بلاش الإفراط فيه لأنه بيكسر المادة الفعالة لو استُخدم بأكثر من اللازم، وحمض النيتريك كويس جدًا في الاستخدام ده. وراجع ملصق المبيد دايمًا.</p>
+<p class="art-p">والمواد المساعدة لضبط المياه مش بتقلل pH بس، هي بتعادل العسر وتمنع ارتباط الكالسيوم والمغنيسيوم بالمبيدات. وحاجة مهمة: تجنب خفض الـ pH بشدة مع المركبات النحاسية، لأن ده بيزود ذوبان أيونات النحاس وسمية النبات.</p>
+<h2 class="art-h">الرقم المثالي</h2>
+<p class="art-p">المدى ٥.٥–٦.٥ هو الأفضل لمعظم المبيدات ومنظمات النمو، لأنه يناسب معظم المبيدات والعناصر، ويقلل تحلل المادة الفعالة، ويحسن امتصاص النبات، ويخلي الرشة مؤثرة فعلًا مش شغل وخلاص.</p>
+<p class="art-p">والأدق علميًا: أغلب المواد الفعالة مستقرة في مدى ٤ إلى ٧، وبعد ٧ يبدأ خطر التحلل في عدد كبير من المبيدات، خاصة الحساسة للقلوي. وكل ما الـ pH زاد، فترة التحلل تطول والكفاءة تقل، وده بيتعبّر عنه بنصف العمر (DT50).</p>
+<h2 class="art-h">خلاصة عملية للمزارع</h2>
+<ul class="art-ul"><li>قيس مياه الرش مرة على الأقل في أول الموسم، وبعدها في كل مرة تغير مصدر المياه.</li><li>اضبط الـ pH قبل إضافة المبيد، وبعد الإضافة قيس تاني.</li><li>الرقم المستهدف لمعظم المبيدات: ٥.٥–٦.٥.</li><li>مع المركبات النحاسية، خفض الـ pH بشدة خطر على النبات.</li><li>المياه القلوية مش سبب وجيه لزيادة الجرعة. اضبط المياه بدل ما تزود المادة.</li></ul><h2 class="art-h">صفحات مرتبطة على الموقع</h2><div class="art-links"><a href="tank.html?v=567">تانك الرش</a><a href="mix.html?v=567">حاسبة الخلط</a><a href="water-hardness.html?v=567">عسر المياه</a><a href="program.html?v=567">برنامج الرش</a><a href="spray-calc.html?v=567">حاسبة الرش</a><a href="article-spray-absorption.html?v=568">امتصاص محلول الرش</a></div><p class="art-note">أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول.</p></div><div class="art-more"><h2 class="art-h">مقالات تانية من نفس السلسلة</h2><a href="article-spray-conscience.html?v=568">الضمير المهني في المكافحة: قبل ما تختار المبيد أصلًا<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-success-factors.html?v=568">إيه اللي بيحدد نجاح الرشة؟ عشر عوامل غير المبيد نفسه<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-ph-tables.html?v=568">جداول pH: العناصر والمبيدات — الرقم اللي كل مادة بتحبه<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-mixing-order.html?v=568">ترتيب الخلط داخل تانك الرش: من المية لآخر السماد<small>تانك الرش ومحلول الرش</small></a><a href="article-water-hardness.html?v=568">عسر المياه: العدو الخفي للرش والتسميد<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-absorption.html?v=568">امتصاص محلول الرش: إيه اللي بيخلي الورقة تاخد المادة فعلًا<small>تانك الرش ومحلول الرش</small></a><a href="article-fungicide-max.html?v=568">أقصى استفادة من المبيدات الفطرية: من التشخيص للبرنامج<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-checklist.html?v=568">تشيك ليست الرش: قبل وأثناء وبعد — ومعاها ١٦ معلومة عملية<small>تانك الرش ومحلول الرش</small></a></div></div></div></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <img class="foot-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="34" height="33" loading="lazy" decoding="async">
+    <span><b>اجرو تيك جروب</b> <b dir="ltr">AgroTech Group</b> — معًا نحو زراعة أفضل.</span>
+    <span>م. كريم ربيع</span>
+    <span><a href="crops.html?v=567">فهرس المحاصيل</a> · <a href="diseases-index.html?v=567">فهرس الأمراض</a> · <a href="articles.html?v=568">كل المقالات</a></span>
+  </div>
+  <span class="site-ver" id="site-ver">v=567</span>
+</footer>
+<script src="js/agro-search.js?v=567"></script>
+<script src="js/defs.js?v=567"></script>
+<script src="js/site-widgets.js?v=567" defer></script>
+<script src="js/pwa-install.js?v=567" defer></script>
+<script src="js/share.js?v=567" defer></script>
+<script src="js/splash.js?v=567" defer></script>
+<script src="js/visits.js?v=567" defer></script>
+<script src="js/quickdrawer.js?v=567" defer></script>
+<script src="js/bidi.js?v=567" defer></script>
+<script src="js/actives-ar.js?v=567" defer></script>
+<script src="js/wx-chip.js?v=567" defer></script>
+<script src="js/agro-topsearch.js?v=568" defer></script>
+</body>
+</html>
