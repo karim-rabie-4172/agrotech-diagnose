@@ -59,7 +59,7 @@
       <a class="nav-cam" href="camera.html?v=567"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
       <a class="nav-cta" href="gallery.html?v=567">المعرض</a>
       <a class="nav-cta" href="index.html?v=567#contact">تواصل معنا</a>
-            <span class="nav-quick"><a href="safety.html?v=567">السلامة والإسعاف</a><a href="enemies.html?v=567">الأعداء الطبيعية</a><a href="audio.html?v=567">الصوتيات</a><a href="videos.html?v=567">الفيديوهات</a></span>
+            <span class="nav-quick"><a href="articles.html?v=568">المقالات</a><a href="safety.html?v=567">السلامة والإسعاف</a><a href="enemies.html?v=567">الأعداء الطبيعية</a><a href="audio.html?v=567">الصوتيات</a><a href="videos.html?v=567">الفيديوهات</a></span>
       <a class="wx-btn" id="wx-chip" href="today.html?v=567"><span>طقس اليوم</span><b id="wx-chip-t">—</b></a>
                 </div>
   </div>
@@ -145,7 +145,8 @@
       var nxt=list[(i+1)%list.length];
       document.getElementById('art-list').innerHTML='<div class="art-sec" style="margin-top:6px">بكرة: '+esc(nxt.title)+'</div>'
         +'<div class="art-sec">كل المقالات</div>'
-        +list.map(function(x,j){return '<a href="daily.html?v=567" class="'+(j===i?'cur':'')+'">'+esc(x.title)+'<small>'+esc(x.crop)+' · '+esc(x.pest)+'</small></a>'}).join('');
+        +list.map(function(x,j){return '<a href="article-'+encodeURIComponent(x.id)+'.html?v=568" class="'+(j===i?'cur':'')+'">'+esc(x.title)+'<small>'+esc(x.crop)+' · '+esc(x.pest)+'</small></a>'}).join('')
+        +'<a href="articles.html?v=568" style="text-align:center;font-weight:900">كل المقالات في صفحة واحدة ←</a>';
     }).catch(function(){
       document.getElementById('art-title').textContent='مش قادر أحمّل المقال دلوقتي. جرّب تحدّث الصفحة.';
     });
