@@ -145,6 +145,8 @@
       cur=b.getAttribute('data-c');
       Array.prototype.forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});
       setG(cur); render();
+      var grid=document.getElementById('g-grid');
+      if(grid){ var y=grid.getBoundingClientRect().top+window.pageYOffset-64; if(y>window.pageYOffset+8) window.scrollTo({top:y,behavior:'smooth'}); }
     });
     document.getElementById('g-q').addEventListener('input',render);
     var q={};
@@ -222,6 +224,8 @@
       cur=b.getAttribute('data-c');
       Array.prototype.forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});
       setG(cur); render();
+      var grid=document.getElementById('pg-grid');
+      if(grid){ var y=grid.getBoundingClientRect().top+window.pageYOffset-64; if(y>window.pageYOffset+8) window.scrollTo({top:y,behavior:'smooth'}); }
     });
     var q={};
     (location.search||'').replace(/^\?/,'').split('&').forEach(function(kv){if(!kv)return;var a=kv.split('=');q[decodeURIComponent(a[0])]=decodeURIComponent((a[1]||'').replace(/\+/g,' '))});
