@@ -12402,6 +12402,44 @@
     "img": "images/disease-crops/cucumber-bacterial-wilt.jpg",
     "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
     "img_page": 33
+   },
+   {
+    "id": "التبقع-الزاوي-الخيار",
+    "name_ar": "التبقع الزاوي البكتيري",
+    "name_en": "Angular leaf spot",
+    "scientific": "Pseudomonas syringae pv. lachrymans",
+    "kind": "مرض بكتيري",
+    "symptoms": "بقع مائية زاوية محدودة بعروق الورقة الثانوية.\nالبقع بتجف وبتتحول لبنية وبتسقط فبتخلي الورقة ممزقة (shot-hole).\nهالة صفراء حوالين اللطع.\nعلى الثمار بقع غائرة ممكن توصل لتعفن داخلي.",
+    "timing": "بيحب الجو الدافئ الرطب؛ بينتقل بالتقاوي وبالرش وبالحشرات.",
+    "control": {
+     "cultural": "تقاوي سليمة، دورة زراعية، تجنب الري العلوي والعمل في الحقل وهو مبلول، وإزالة البقايا."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "img": "images/disease-crops/cucumber-als.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 1,
+    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.1a/b) + UMass دليل القرعيات ص ٣٦"
+   },
+   {
+    "id": "ذبول-الافرع-البكتيري-الخيار",
+    "name_ar": "ذبول الأفرع البكتيري",
+    "name_en": "Bacterial wilt",
+    "scientific": "Erwinia tracheiphila",
+    "kind": "مرض بكتيري",
+    "symptoms": "ذبول مفاجئ لفرع أو للنبات كله في عز النهار.\nالأوراق بتجف وتبقى بنية-خضراء.\nعند قطع الساق: عصارة لزجة بتطلع خيوط لما تفصل النصين.\nبينتشر بخنفساء القرعيات.",
+    "timing": "بيظهر مع نشاط خنفساء القرعيات في الجو الدافئ.",
+    "control": {
+     "cultural": "مكافحة خنفساء القرعيات (الناقل)، إزالة النباتات المصابة فوراً، وأصناف مقاومة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "img": "images/disease-crops/cucumber-bacterial-wilt.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 1,
+    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.2a/b)"
    }
   ],
   "gallery": [
@@ -19728,7 +19766,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على القرع للمرض/الآفة دي في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لخنفساء القرعيات"
+    "symptoms_source": "وصف قياسي لخنفساء القرعيات",
+    "img": "images/disease-crops/cucumber-beetles.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 10
    },
    {
     "id": "ذبول-الافرع-البكتيري-القرع",
@@ -19763,7 +19804,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على القرع للمرض/الآفة دي في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لحفار ساق القرع"
+    "symptoms_source": "وصف قياسي لحفار ساق القرع",
+    "img": "images/disease-crops/squash-vine-borer.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 11
    },
    {
     "id": "فشل-التلقيح-القرع",
@@ -19828,6 +19872,25 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على القرع للمرض/الآفة دي في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي لتعفن الثمار بعد الحصاد"
+   },
+   {
+    "id": "العفن-الابيض-الاسكلروتيني-pumpkin",
+    "name_ar": "العفن الأبيض الإسكلروتيني",
+    "name_en": "White mold",
+    "scientific": "Sclerotinia sclerotiorum",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن طري مائي على الثمار والسيقان.\nنمو أبيض قطني على الأنسجة المصابة.\nأجسام سوداء صلبة (إسكلروشيا) على سطح الثمرة وجوا الساق.\nالنبات بيسقط وبيتعفن من عند سطح التربة.",
+    "timing": "بيحب الجو البارد الرطب والكانوبي الكثيف؛ الإسكلروشيا بتعيش في التربة سنين.",
+    "control": {
+     "cultural": "مسافات زراعة وتهوية، تقليل الرطوبة، إزالة الثمار والنباتات المصابة، دورة زراعية، وردم الإسكلروشيا بالحرث العميق."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "img": "images/disease-crops/pumpkin-white-mold-fruit.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 6,
+    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ٦ (9.14a-c)"
    }
   ]
  },
@@ -21459,7 +21522,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لخنفساء القرعيات"
+    "symptoms_source": "وصف قياسي لخنفساء القرعيات",
+    "img": "images/disease-crops/cucumber-beetles.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 10
    },
    {
     "id": "ذبول-الافرع-الكنتالوب",
@@ -22685,7 +22751,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لخنفساء القرعيات"
+    "symptoms_source": "وصف قياسي لخنفساء القرعيات",
+    "img": "images/disease-crops/cucumber-beetles.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 10
    },
    {
     "id": "ذبول-الافرع-الكوسة",
@@ -22720,7 +22789,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لحفار ساق القرع"
+    "symptoms_source": "وصف قياسي لحفار ساق القرع",
+    "img": "images/disease-crops/squash-vine-borer.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 11
    },
    {
     "id": "فشل-التلقيح-الكوسة",
@@ -22785,6 +22857,25 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي لتعفن الثمار بعد الحصاد"
+   },
+   {
+    "id": "العفن-الابيض-الاسكلروتيني-kousa-lub",
+    "name_ar": "العفن الأبيض الإسكلروتيني",
+    "name_en": "White mold",
+    "scientific": "Sclerotinia sclerotiorum",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن طري مائي على الثمار والسيقان.\nنمو أبيض قطني على الأنسجة المصابة.\nأجسام سوداء صلبة (إسكلروشيا) على سطح الثمرة وجوا الساق.\nالنبات بيسقط وبيتعفن من عند سطح التربة.",
+    "timing": "بيحب الجو البارد الرطب والكانوبي الكثيف؛ الإسكلروشيا بتعيش في التربة سنين.",
+    "control": {
+     "cultural": "مسافات زراعة وتهوية، تقليل الرطوبة، إزالة الثمار والنباتات المصابة، دورة زراعية، وردم الإسكلروشيا بالحرث العميق."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "img": "images/disease-crops/cucurbit-white-mold-fruit.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 6,
+    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ٦ (9.14a-c)"
    }
   ]
  },
@@ -38867,7 +38958,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لخنفساء القرعيات"
+    "symptoms_source": "وصف قياسي لخنفساء القرعيات",
+    "img": "images/disease-crops/cucumber-beetles.jpg",
+    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
+    "img_page": 10
    },
    {
     "id": "ذبول-الافرع-البطيخ",
