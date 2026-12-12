@@ -66,7 +66,9 @@ def credit_of(e):
         bits.append(photo)
     if lic:
         bits.append(lic)
-    return ' · '.join(bits).strip(' ·—')[:120]
+    else:
+        bits.append('جميع الحقوق محفوظة لأصحابها')
+    return ' · '.join(bits).strip(' ·—')[:140]
 
 
 def crops_of(g):
