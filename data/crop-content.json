@@ -131457,7 +131457,7 @@
       "src": "images/disease-crops/bw-peach-aphid_1326233.jpg",
       "source": "Bugwood.org / IPM Images — صورة رقم 1326233 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1326233). اسم المصور والرخصة على صفحة الصورة.",
       "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1326233",
-      "caption": "مستعمرة من الخوخ الأخضر على الورقة (Myzus persicae)"
+      "caption": "صورة الآفة نفسها — مستعمرة من (Myzus persicae)"
      }
     ],
     "registered_actives_on_crop": [
@@ -152821,7 +152821,7 @@
       "src": "images/disease-crops/wp-Conotrachelus_nenuphar.jpg",
       "source": "Wikimedia Commons — ملف «Plum_Curculio_adult.jpg» (صورة في مقال Conotrachelus nenuphar على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Plum_Curculio_adult.jpg",
       "page": "File:Plum_Curculio_adult.jpg",
-      "caption": "سوسة البرقوق (Conotrachelus nenuphar) البالغة"
+      "caption": "صورة الآفة نفسها — سوسة (Conotrachelus nenuphar)"
      }
     ],
     "efficacy": {
@@ -159262,7 +159262,7 @@
       "src": "images/disease-crops/olive-lightbrown-apple-moth.jpg",
       "source": "Horticulture Innovation Australia / NSW DPI — Field Guide to Olive Pests, Diseases and Disorders in Australia (مراجعة 2020)",
       "page": "33",
-      "caption": "عثة التفاح البنية الفاتحة"
+      "caption": "صورة الآفة نفسها — عثة Epiphyas postvittana"
      }
     ],
     "efficacy": {
@@ -159428,7 +159428,7 @@
       "src": "images/disease-crops/olive-apple-weevil-larva.jpg",
       "source": "Horticulture Innovation Australia / NSW DPI — Field Guide to Olive Pests, Diseases and Disorders in Australia (مراجعة 2020)",
       "page": "43",
-      "caption": "سوسة التفاح (الكيركليو)"
+      "caption": "صورة الآفة نفسها — سوسة (Otiorhynchus cribricollis)"
      }
     ],
     "efficacy": {
@@ -159879,29 +159879,20 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "images/disease-crops/quince-fire-blight.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "Bugwood.org / IPM Images — fire blight (Erwinia amylovora)، صورة رقم 1496144 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1496144). اسم المصور مذكور على صفحة الصورة.",
-    "img_page": "imgnum 1496144",
     "symptoms_source": "",
     "differ": "الفرق عن نقص العناصر: عفن الجذور والتاج بيسوّد الجذور أو القلف عند خط التربة وبيسبب ذبول غير متناظر، ونقص العناصر اصفرار منتظم في أوراق قديمة أو حديثة من غير تعفن في الجذور أو القلف.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
-    "imgs": [
-     {
-      "src": "images/disease-crops/quince-fire-blight.jpg",
-      "source": "Bugwood.org / IPM Images — fire blight (Erwinia amylovora)، صورة رقم 1496144 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1496144). اسم المصور مذكور على صفحة الصورة.",
-      "page": "imgnum 1496144",
-      "caption": "ثمار وورقة مصابة باللفحة النارية (Erwinia amylovora) — الصورة على أحد ثمار التفاحيات بنفس المسبب",
-      "img_text_ar": "الكلام المطبوع على الصورة: رقم الصورة في أرشيف Bugwood — «UGA 1496144»."
-     }
-    ],
+    "imgs": [],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "hidden_low_res": true,
+    "hidden_reason": "صورة اللفحة النارية على التفاح مش على السفرجل"
    },
    {
     "id": "العفن-البني",
@@ -174196,7 +174187,7 @@
       "src": "images/disease-crops/cherimoya-yellow-peach-moth.jpg",
       "source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)",
       "page": "101",
-      "caption": "عثة الخوخ الصفراء (حفار الثمار)"
+      "caption": "صورة الآفة نفسها — عثة Conogethes punctiferalis"
      }
     ],
     "efficacy": {
@@ -178898,7 +178889,7 @@
       "src": "images/disease-crops/wp-Aphis_pomi.jpg",
       "source": "Wikimedia Commons — ملف «Snodgrass_Aphis_pomi.jpg» (صورة في مقال Aphis pomi على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Snodgrass_Aphis_pomi.jpg",
       "page": "File:Snodgrass_Aphis_pomi.jpg",
-      "caption": "حشرة المن الأخضر على التفاح (Aphis pomi) — لوحة توضيحية للحشرة"
+      "caption": "صورة الآفة نفسها — لوحة توضيحية للمن الأخضر (Aphis pomi)"
      }
     ],
     "registered_actives_on_crop": [
@@ -188629,17 +188620,9 @@
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [
-     {
-      "src": "images/disease-crops/cm-Xanthomonas_citri__1.jpg",
-      "source": "Wikimedia Commons — ملف «Xanthomonas_citri__1.jpg» (رخصة غير محددة، المصور غير مذكور). صفحة الملف: https://commons.wikimedia.org/wiki/File%3AXanthomonas_citri__1.jpg",
-      "page": "File:Xanthomonas_citri__1.jpg",
-      "caption": "تقرح الموالح البكتيري على الثمرة (Xanthomonas citri)"
-     }
-    ],
-    "img": "images/disease-crops/cm-Xanthomonas_citri__1.jpg",
-    "img_source": "Wikimedia Commons — ملف «Xanthomonas_citri__1.jpg» (رخصة غير محددة، المصور غير مذكور). صفحة الملف: https://commons.wikimedia.org/wiki/File%3AXanthomonas_citri__1.jpg",
-    "img_page": "File:Xanthomonas_citri__1.jpg"
+    "imgs": [],
+    "hidden_low_res": true,
+    "hidden_reason": "صورة تقرح الموالح على الموالح مش على المانجو"
    },
    {
     "id": "الزيز",
