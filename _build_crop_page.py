@@ -651,6 +651,12 @@ def build(key):
             page = page[:idx + len('</section>')] + '\n' + calc_sec + page[idx + len('</section>'):]
     else:
         page = page.replace('</body>', FOLD_CSS + FOLD_JS + '\n</body>', 1)
+    def _renum(mm):
+        _renum.i += 1
+        ar = ''.join('٠١٢٣٤٥٦٧٨٩'[int(d)] for d in str(_renum.i))
+        return '<summary><span class="num">%s</span>' % ar
+    _renum.i = 0
+    page = re.sub(r'<summary><span class="num">[^<]*</span>', _renum, page)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
