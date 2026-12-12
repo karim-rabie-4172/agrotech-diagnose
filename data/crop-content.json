@@ -48972,6 +48972,102 @@
     "img_page": "",
     "symptoms_source": "",
     "differ": ""
+   },
+   {
+    "id": "التلطخ-البنفسجي",
+    "name_ar": "التلطخ البنفسجي (فيتوفثورا)",
+    "name_en": "Purple blotch",
+    "scientific": "Phytophthora capsicii",
+    "kind": "مرض فطري",
+    "symptoms": "بقع بنفسجية إلى داكنة غير منتظمة على الثمار، تبدأ صغيرة ثم تتسع إلى لطخات كبيرة.\nفي الإصابة الشديدة تتعفن الثمرة ويسود سطحها، وتظهر الأعراض أولاً عند مواضع تجمع الماء على الثمرة.",
+    "timing": "يشتد في موسم الأمطار والرطوبة العالية، والفطر يوجد في مياه السدود والجداول فيصل مع مياه الري إلى الثمار.",
+    "control": {
+     "cultural": "تجنب رش المياه على الثمار (ضبط المرشات الدقيقة)، وتحسين التهوية وتقليل كثافة الظل، وإزالة الثمار المصابة، وتنظيف مصادر مياه الري.",
+     "biological": "لا يذكر الدليل مكافحة حيوية محددة لهذا المرض.",
+     "chemical": "من المواد الفعالة المستخدمة: هيدروكسيد النحاس مع ميتالاكسيل-إم (أكثر فاعلية من الريدوميل وحده لأنه يجمع الحماية بالنحاس والعلاج الجهازي بالميتالاكسيل)، حسب بطاقة كل مستحضر."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cherimoya-purple-blotch.jpg",
+    "img_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)",
+    "img_page": "34",
+    "symptoms_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)، ص34",
+    "img2": "",
+    "img3": "",
+    "differ": ""
+   },
+   {
+    "id": "التقرح-الاسود",
+    "name_ar": "التقرح الأسود",
+    "name_en": "Black canker",
+    "scientific": "Phomopsis annonacearum",
+    "kind": "مرض فطري",
+    "symptoms": "بقع بنفسجية إلى سوداء غير منتظمة تتراوح بين نقاط صغيرة ولطخات كبيرة، بحافة غير واضحة \"مفصصة\".\nتبدأ كبقعة أو اثنتين ثم تتحد في لطخات جافة كبيرة متشققة، ولا يزيد عمق التلف تحت البقعة عن ١ سم.",
+    "timing": "كان مشكلة كبيرة في السبعينيات وأصبح أقل انتشاراً، ويظهر أساساً في البساتين الكثيفة سيئة التهوية.",
+    "control": {
+     "cultural": "تقليم لتحسين التهوية وتقليل الكثافة، وإزالة الثمار والأفرع المصابة، وتنظيف المخلفات (نفس إدارة التبقع السيركوسبوري).",
+     "biological": "لا يذكر الدليل مكافحة حيوية محددة لهذا المرض.",
+     "chemical": "من المواد الفعالة المستخدمة: النحاس ومانكوزيب (تصريح PER11943) عند حدوث وباء، ونادراً ما تحتاج البساتين المُدارة جيداً لمكافحة كيميائية."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cherimoya-black-canker.jpg",
+    "img_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)",
+    "img_page": "36",
+    "symptoms_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)، ص36",
+    "img2": "",
+    "img3": "",
+    "differ": ""
+   },
+   {
+    "id": "العفن-الهبابي-القشطة",
+    "name_ar": "العفن الهبابي",
+    "name_en": "Sooty mould",
+    "scientific": "عدة أنواع فطرية تنمو على الإفرازات العسلية",
+    "kind": "مرض فطري",
+    "symptoms": "نمو سطحي داكن (ميسيليوم أسود) يغطي الأوراق والأفرع والثمار فتبدو كأنها مغطاة بطبقة سناج.\nالفطر لا يصيب النبات نفسه بل ينمو على الإفرازات العسلية للحشرات الماصة للعصارة.",
+    "timing": "يظهر مع انتشار الحشرات المفرزة للعسل (قشرية، بق دقيقي، ذبابة بيضاء)، ويشتد في الجو الرطب.",
+    "control": {
+     "cultural": "مكافحة الحشرات المفرزة للعسل، وتقليم لتحسين التهوية، وغسل الثمار قبل التسويق.",
+     "biological": "المفترسات والطفيليات التي تخفض أعداد الحشرات المفرزة تقلل العفن الهبابي تبعاً لذلك.",
+     "chemical": "من المواد الفعالة المستخدمة: الزيوت المعدنية والصابون البوتاسي لمكافحة الحشرات المسببة، ومستحضرات النحاس عند الحاجة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cherimoya-sooty-mould.jpg",
+    "img_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)",
+    "img_page": "38",
+    "symptoms_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)، ص38",
+    "img2": "",
+    "img3": "",
+    "differ": ""
+   },
+   {
+    "id": "عثة-الخوخ-الصفراء",
+    "name_ar": "عثة الخوخ الصفراء (حفار الثمار)",
+    "name_en": "Yellow peach moth",
+    "scientific": "Conogethes punctiferalis",
+    "kind": "حشرة",
+    "symptoms": "العلامة المميزة وجود نشارة وبراز متشابك بخيوط حريرية حول ثقب الدخول في الثمرة.\nاليرقات خضراء رمادية مائلة للوردي (٢-٢٫٥ سم) وتقضي طورها اليرقي كله داخل أنسجة النبات، وتتحول إلى عذراء في مأوى من البراز المتشابك على سطح الثمرة.\nالفراشة صفراء زاهية بنقاط سوداء على الأجنحة.",
+    "timing": "يبدأ وضع البيض في أوائل فبراير، ودورة الحياة ٤-٦ أسابيع، وحوالي ستة أجيال في السنة.",
+    "control": {
+     "cultural": "إزالة الثمار المصابة والمتساقطة وحرقها، وتقليم لتحسين التهوية، ومتابعة الفراشات بالمصائد.",
+     "biological": "الطفيليات (Trichogramma) ومستحضرات Bt ضمن برنامج متكامل.",
+     "chemical": "من المواد الفعالة المستخدمة: المستحضرات المسجلة على القشطة حسب بطاقة المستحضر، مع مراعاة فترة الأمان قبل الجمع."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cherimoya-yellow-peach-moth.jpg",
+    "img_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)",
+    "img_page": "101",
+    "symptoms_source": "Horticulture Innovation Australia — Integrated Pest and Disease Management Manual for Custard Apple (CU13001، الطبعة الثالثة 2015)، ص101",
+    "img2": "",
+    "img3": "",
+    "differ": ""
    }
   ]
  },
