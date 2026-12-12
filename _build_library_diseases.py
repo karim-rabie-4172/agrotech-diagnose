@@ -78,14 +78,18 @@ def _reg_list(v):
 OLD_NOTE_MARK = 'المعدل وفترة الأمان بيتحددوا'
 
 
-def dose_rate(d):
-    """نص المعدل بس (من غير مستحضر ولا فترة أمان ولا محاصيل)."""
-    if not isinstance(d, dict):
+def active_rate(a):
+    """معدل المادة: من dose لو موجود، وإلا من المادة نفسها (rate/unit)."""
+    if not isinstance(a, dict):
         return ''
+    d = a.get('dose') if isinstance(a.get('dose'), dict) else {}
     rate = str(d.get('rate') or '').strip()
+    unit = str(d.get('unit') or '').strip()
+    if not rate:
+        rate = str(a.get('rate') or '').strip()
+        unit = str(a.get('unit') or '').strip()
     if not rate:
         return ''
-    unit = str(d.get('unit') or '').strip()
     if unit and unit not in rate:
         rate = (rate + ' ' + unit).strip()
     return rate
@@ -103,7 +107,8 @@ def efficacy_of(e):
                          'ar': str(x.get('active_ar') or '').strip(),
                          'g': [_grp_txt(g) for g in (x.get('group') or []) if _grp_txt(g)],
                          'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()],
-                         'dose': x.get('dose')})
+                         'dose': x.get('dose'),
+                         'rate': x.get('rate'), 'unit': x.get('unit')})
         return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
                 'text': str(ef.get('text') or '').strip(), 'note': str(ef.get('note') or '').strip(),
                 'legacy': False}
@@ -254,7 +259,7 @@ for key, crop in CONTENT.items():
             'w': img_w(img),
             'h': img_h(img),
             'ss': srcset_for(img),
-            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'd': dose_rate(a.get('dose'))} for a in _x['actives']], 'x': _x['text'][:300], 'n': ('' if OLD_NOTE_MARK in _x['note'] else _x['note']), 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
+            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'd': active_rate(a)} for a in _x['actives']], 'x': _x['text'][:300], 'n': ('' if OLD_NOTE_MARK in _x['note'] else _x['note']), 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
         })
         if src_name:
             d = sources.setdefault(src_name, {'n': 0, 'crops': set()})

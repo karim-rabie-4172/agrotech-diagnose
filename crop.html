@@ -202,9 +202,11 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     }
     return out.join(' + ');
   }
-  function doseRate(d){
-    if (!d || typeof d !== 'object') return '';
+  function doseRate(a){
+    if (!a || typeof a !== 'object') return '';
+    var d = (a.dose && typeof a.dose === 'object') ? a.dose : {};
     var rate = (d.rate==null?'':String(d.rate)).trim(), unit = (d.unit||'').trim();
+    if (!rate) { rate = (a.rate==null?'':String(a.rate)).trim(); unit = (a.unit||'').trim(); }
     if (!rate) return '';
     if (unit && rate.indexOf(unit) === -1) rate = (rate + ' ' + unit).trim();
     return rate;
@@ -215,7 +217,7 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
       title = ef.title || 'مواد فعالة بتكافح المرض ده';
       var grp = function(g){ if (g && typeof g === 'object'){ var t = ((g.committee||'')+' '+(g.code||'')).trim(); return t || (g.name||''); } return String(g||''); };
       acts = (ef.actives||[]).filter(function(x){return x&&typeof x==='object'}).map(function(x){
-        return {ar:x.active_ar||'', a:x.active||'', g:(x.group||[]).map(grp).filter(Boolean), c:(x.crops_registered||[]), d:x.dose||null};});
+        return {ar:x.active_ar||'', a:x.active||'', g:(x.group||[]).map(grp).filter(Boolean), c:(x.crops_registered||[]), d:x.dose||null, rate:x.rate, unit:x.unit};});
       text = ef.text || '';
       note = (ef.note || '').indexOf('المعدل وفترة الأمان بيتحددوا') > -1 ? '' : (ef.note || '');
     } else if (le && le.length){
@@ -233,7 +235,7 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     }
     var body = acts.map(function(a){
       var nm = a.ar ? (a.ar + (a.a ? ' ('+a.a+')' : '')) : (a.a || '');
-      var rt = doseRate(a.d);
+      var rt = doseRate(a);
       var line = nm ? (nm + (rt ? ' — ' + rt : '')) : rt;
       return line ? '<li style="margin:0 0 4px">'+esc(line)+'</li>' : '';
     }).join('');

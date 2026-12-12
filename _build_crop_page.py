@@ -99,14 +99,18 @@ def _reg_list(v):
 OLD_NOTE_MARK = 'المعدل وفترة الأمان بيتحددوا'
 
 
-def dose_rate(d):
-    """نص المعدل بس (من غير مستحضر ولا فترة أمان ولا محاصيل)."""
-    if not isinstance(d, dict):
+def active_rate(a):
+    """معدل المادة: من dose لو موجود، وإلا من المادة نفسها (rate/unit)."""
+    if not isinstance(a, dict):
         return ''
+    d = a.get('dose') if isinstance(a.get('dose'), dict) else {}
     rate = str(d.get('rate') or '').strip()
+    unit = str(d.get('unit') or '').strip()
+    if not rate:
+        rate = str(a.get('rate') or '').strip()
+        unit = str(a.get('unit') or '').strip()
     if not rate:
         return ''
-    unit = str(d.get('unit') or '').strip()
     if unit and unit not in rate:
         rate = (rate + ' ' + unit).strip()
     return rate
@@ -119,7 +123,7 @@ def eff_html(e, acts_fallback=None, compact=False):
         rows = []
         for a in ef['actives']:
             nm = (a['ar'] + ((' (%s)' % a['a']) if a['a'] else '')) if a['ar'] else a['a']
-            rt = dose_rate(a.get('dose'))
+            rt = active_rate(a)
             line = (nm + (' — ' + rt if rt else '')) if nm else rt
             if line:
                 rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(line))
