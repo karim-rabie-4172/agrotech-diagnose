@@ -1546,7 +1546,7 @@
     "scientific": "Sclerotium cepivorum",
     "kind": "مرض فطري",
     "symptoms": "الأوراق بتبدأ تصفر وتذبل من الأطراف، وبعدها ذبول وموت رجعي. نمو فطري أبيض قطني عند قاعدة النبات على خط التربة، وجواه بقع صغيرة سوداء مستديرة. لما تشد النبات من التربة بتلاقي نمو أبيض رفيع على القاعدة وتعفن متقدم، والجذور الرئيسية بتتدمر تدريجياً، والمجموعات النباتية بتموت في بقع بالحقل على مدى أيام لأسابيع. الفطر بيفضل حي في التربة لحد 20 سنة، وبيتفضل بوجود جذور الثوميات وبرودة الجو (10-24°م) ورطوبة التربة.",
-    "timing": "",
+    "timing": "الجو البارد الرطب (١٥-٢٠°م) والتربة الرطبة؛ الفطر بيعيش في التربة كسكليروشيا لسنين طويلة (أكتر من ١٠ سنين)، وبيتنقل بالتقاوي والتربة على المعدات.",
     "control": {},
     "control_extra": [],
     "products": [
@@ -1593,10 +1593,12 @@
       "phi": 10
      }
     ],
-    "products_note": "",
+    "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على البصل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
     "page": "disease-onion-garlic-white-rot.html",
     "img": "images/disease-crops/white-rot-onion-bulbs.webp",
-    "symptoms_source": "Plantix — العفن الأبيض في البصل (Sclerotium cepivorum): https://plantix.net/ar/library/plant-diseases/100049/white-rot/"
+    "symptoms_source": "Plantix — العفن الأبيض في البصل (Sclerotium cepivorum): https://plantix.net/ar/library/plant-diseases/100049/white-rot/",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 36
    },
    {
     "id": "العفن-الاسود-Black-mold",
@@ -2177,24 +2179,6 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/onion-stemphylium.webp"
-   },
-   {
-    "id": "العفن-الأبيض-في-البصل",
-    "name_ar": "العفن الأبيض",
-    "name_en": "White rot",
-    "scientific": "Sclerotium cepivorum",
-    "kind": "مرض فطري",
-    "symptoms": "اصفرار وذبول في الأوراق من القمة، وضعف عام في النبات. على قاعدة البصلة بينمو ميسيليوم أبيض قطني زي القطن، وعليه أجسام سوداء صغيرة زي حبوب الخشخاش (سكليروشيا). الجذور بتتعفن والبصلة بتتحلل.",
-    "timing": "الجو البارد الرطب (١٥-٢٠°م) والتربة الرطبة؛ الفطر بيعيش في التربة كسكليروشيا لسنين طويلة (أكتر من ١٠ سنين)، وبيتنقل بالتقاوي والتربة على المعدات.",
-    "control": {
-     "cultural": "دورة زراعية طويلة (٤-٥ سنين على الأقل) مع محاصيل غير ثومية، تقاوي سليمة، تنضيف المعدات من التربة، التخلص من النباتات المصابة بالتربة حولها، وصرف كويس."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على البصل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/onion-white-rot.jpg",
-    "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 36
    }
   ],
   "gallery": [
