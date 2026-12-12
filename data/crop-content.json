@@ -45808,7 +45808,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/disease-crops/rice-barnyard-grass.webp",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "حشائش-الارز-البدار-العجريه",
@@ -45905,7 +45976,78 @@
     "img_source": "Wikimedia Commons — Cyperus difformis (CC BY-SA 4.0)",
     "img_page": "Wikimedia Commons — Cyperus difformis (CC BY-SA 4.0)",
     "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Cyperus_difformis_P6100106.jpg — الرخصة: CC BY-SA 4.0 — المصورة: MargaretRDonald — نبات Cyperus difformis (العجيرة/العجير) في الحقل",
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "حشائش-الارز-البدار-دنيبه",
@@ -45992,7 +46134,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/disease-crops/rice-barnyardgrass.webp",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "حشائش-الارز-الشتل-العجريه",
@@ -46089,7 +46302,78 @@
     "img_source": "Wikimedia Commons — Cyperus difformis (CC BY-SA 4.0)",
     "img_page": "Wikimedia Commons — Cyperus difformis (CC BY-SA 4.0)",
     "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Cyperus_difformis_P6100115.jpg — الرخصة: CC BY-SA 4.0 — المصورة: MargaretRDonald — نورة Cyperus difformis (العجيرة/العجير)",
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "عريضه-الاوراق",
@@ -47258,7 +47542,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-dock",
@@ -47284,7 +47639,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-dodder",
@@ -47325,7 +47751,78 @@
     "registered_actives_on_crop_kind": [],
     "img_source": "Wikimedia Commons — Cuscuta campestris, Santa Coloma de Farners.jpg — Josep Gesti — CC BY-SA 4.0",
     "img_page": "https://commons.wikimedia.org/wiki/File:Cuscuta_campestris,_Santa_Coloma_de_Farners.jpg",
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-knotweed",
@@ -47351,7 +47848,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-pimpernel",
@@ -47377,7 +47945,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-shepherds-purse",
@@ -47403,7 +48042,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-sweetclover",
@@ -47429,7 +48139,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "دوده-ورق-القطن",
@@ -49883,7 +50664,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/echinochloa-crus-galli.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-crabgrass",
@@ -49970,7 +50822,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/digitaria-sanguinalis.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-goosegrass",
@@ -50215,7 +51138,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/setaria-viridis.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-johnsongrass",
@@ -50302,7 +51296,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/sorghum-halepense.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-jungle-rice",
@@ -50389,7 +51454,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/echinochloa-colona.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-nutsedge",
@@ -50574,7 +51710,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/amaranthus-retroflexus.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-purslane",
@@ -50661,7 +51868,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/portulaca-oleracea.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "اعفان-الجذور-وموت-البادرات",
@@ -54226,7 +55504,78 @@
       "caption": "الكاناري جراس (Phalaris)"
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-darnel",
@@ -54291,7 +55640,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/disease-crops/barley-darnel.webp?v=571",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-milk-thistle",
@@ -54356,7 +55776,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/silybum-marianum.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-shepherds-purse",
@@ -54421,7 +55912,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/capsella-bursa-pastoris.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-wild-oat",
@@ -54486,7 +56048,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/avena-fatua.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
@@ -56010,7 +57643,78 @@
     ],
     "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/ORACR/photos",
     "actives_note": "مفيش في بيانات اللجنة مادة فعالة من نوع مبيدات حشائش مسجلة على المحصول ده، فالمكافحة هنا زراعية وحيوية، وأي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "المن-في-العدس",
@@ -59045,7 +60749,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "نيماتودا-تعقد-الجذور",
@@ -60554,7 +62329,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "التبقع-الشبكي-في-الفول-السوداني",
@@ -61163,7 +63009,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-bermudagrass",
@@ -61422,7 +63339,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-johnsongrass",
@@ -61461,7 +63449,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-jungle-rice",
@@ -61500,7 +63559,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-nutsedge",
@@ -61589,7 +63719,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-purslane",
@@ -61628,7 +63829,78 @@
       "caption": ""
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "اعفان-الجذور-وموت-البادرات",
@@ -64098,7 +66370,78 @@
       "caption": "الكاناري جراس (Phalaris) — سنبلة الحشيشة"
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-darnel",
@@ -64185,7 +66528,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/disease-crops/wheat-darnel.webp",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-dock",
@@ -64272,7 +66686,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/rumex-dentatus.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-knotweed",
@@ -64359,7 +66844,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/polygonum-aviculare.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-lambsquarters",
@@ -64446,7 +67002,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/chenopodium-album.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-mallow",
@@ -64533,7 +67160,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/malva-parviflora.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-milk-thistle",
@@ -64620,7 +67318,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/silybum-marianum.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-pimpernel",
@@ -64707,7 +67476,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/anagallis-arvensis.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-shepherds-purse",
@@ -64794,7 +67634,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/capsella-bursa-pastoris.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-sweetclover",
@@ -64881,7 +67792,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/melilotus-indicus.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-wild-oat",
@@ -64968,7 +67950,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/avena-fatua.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "احتراق-الاطراف-بسبب-الصقيع",
@@ -68842,7 +71895,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-pimpernel",
@@ -68867,7 +71991,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-wild-oat",
@@ -68892,7 +72087,78 @@
     ],
     "actives_note": "دي مواد فعالة مسجلة على المحصول من نوع مبيدات حشائش (من بيانات اللجنة)، مش تأكيد إنها مسجلة على الآفة دي بالتحديد. محتاجة تأكيد من ملصق المستحضر أو أقرب جهة إرشاد قبل الاستخدام، ومفيش معدل أو فترة أمان معتمدة هنا.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الصدأ-في-الكتان",
@@ -74125,7 +77391,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/convolvulus-arvensis.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-dock",
@@ -74212,7 +77549,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/rumex-dentatus.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-lambsquarters",
@@ -74299,7 +77707,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/chenopodium-album.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "weed-sweetclover",
@@ -74386,7 +77865,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/melilotus-indicus.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-النجيليه",
@@ -80306,7 +83856,78 @@
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
     "img": "images/photos/species/sorghum-halepense.jpg",
     "imgs": [],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Fluazifop-P-butyl",
+      "active_ar": "فلويازيفوب بي بيوتيل",
+      "group": "HRAC 1",
+      "crops": [
+       "البطاطس",
+       "الثوم",
+       "الموالح",
+       "بطيخ اللب",
+       "الفول السوداني"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pendimethalin",
+      "active_ar": "بندي ميثالين",
+      "group": "HRAC 3",
+      "crops": [
+       "البطاطا",
+       "الذرة الشامية",
+       "البصل (الفتيل)",
+       "الفول السوداني",
+       "الثوم"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Clethodim",
+      "active_ar": "كلثوديم",
+      "group": "HRAC 1",
+      "crops": [
+       "الفول السوداني",
+       "الثوم",
+       "بنجر السكر",
+       "البطاطا"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Oxyfluorfen",
+      "active_ar": "أوكسي فلورفين",
+      "group": "HRAC 14",
+      "crops": [
+       "الثوم",
+       "البصل (الفتيل)",
+       "الفول السوداني"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "group": "HRAC 6",
+      "crops": [
+       "الأرز",
+       "البسلة"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Carfentrazone-ethyl",
+      "active_ar": "كارفنترازون إيثيل",
+      "group": "HRAC 14",
+      "crops": [
+       "القمح",
+       "البطاطس"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "التفحم-السوطي",
