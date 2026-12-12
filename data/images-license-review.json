@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 403,
+ "total": 404,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5296,6 +5296,16 @@
    "license_status": "clear",
    "note": "File:Sesamia cretica - Вячеслав Юсупов - 576816915.jpeg",
    "verify_url": "https://commons.wikimedia.org/wiki/File:Sesamia_cretica_-_%D0%92%D1%8F%D1%87%D0%B5%D1%81%D0%BB%D0%B0%D0%B2_%D0%AE%D1%81%D1%83%D0%BF%D0%BE%D0%B2_-_576816915.jpeg"
+  },
+  {
+   "crop": "sunflower",
+   "entry": "عفن-منتصف-الساق-بالسكليروتينيا-في-عباد-الشمس",
+   "file": "images/disease-crops/sunflower-bugwood-5490498.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5490498",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5490498",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5490498"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
