@@ -127880,11 +127880,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/avocado-mg-deficiency-guide.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "دليل Avocado information kit (2001) reprint — صفحة 6",
+    "img_page": "6",
     "symptoms_source": "",
     "differ": "الفرق عن نقص الحديد: نقص المغنيسيوم اصفرار بين عروق الأوراق القديمة، والحديد في الأوراق الحديثة.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -127894,7 +127894,15 @@
      "text": "مفيش مبيد لعلاج النقص ده. العلاج تغذية: رش ورقي بالعنصر الناقص مع ضبط pH التربة وتحليل ورقي وأرضي، والاعتماد على برنامج التسميد.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "product_names": []
+    "product_names": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/avocado-mg-deficiency-guide.jpg",
+      "source": "دليل Avocado information kit (2001) reprint — صفحة 6",
+      "page": "6",
+      "caption": "نقص المغنيسيوم في الأفوكادو: اصفرار بين عروق الأوراق مع بقاء العروق خضراء"
+     }
+    ]
    },
    {
     "id": "الصقيع",
@@ -173504,7 +173512,14 @@
     "symptoms_source": "",
     "differ": "الفرق بين أعفان الثمار: العفن البني (مونيليا) بقع طرية بتطلع منها كتل رمادية، والعفن الأزرق/الأخضر (بنسيليوم) بودرة زرقاء مخضرة على قشرة الثمرة، والعفن الأسود (أنثراكنوز) بقع غائرة بمراكز برتقالية، والعفن الطري انهيار مائي سريع برائحة.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/cherimoya-brown-rot-guide.jpg",
+      "source": "دليل Microsoft Word - IPDM manual version 5 — صفحة 37",
+      "page": "37",
+      "caption": "عفن بني على ثمار القشطة (Botryodiplodia / Diplodia)"
+     }
+    ],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -173704,7 +173719,10 @@
       ],
       "registered_on": "العنب"
      }
-    ]
+    ],
+    "img": "images/disease-crops/cherimoya-brown-rot-guide.jpg",
+    "img_source": "دليل Microsoft Word - IPDM manual version 5 — صفحة 37",
+    "img_page": "37"
    },
    {
     "id": "العفن-الرمادي",
@@ -200089,10 +200107,20 @@
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/banana-moko-wilt-guide.jpg",
+      "source": "دليل Banana Diseases and Pests / Field Guide for Diagnostics and Data Collection — صفحة 13",
+      "page": "13",
+      "caption": "ذبول بكتيري (موكو) في الموز: نباتات ذابلة وميتة في الحقل"
+     }
+    ],
     "hidden_low_res": true,
     "hidden_reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها",
-    "product_names": []
+    "product_names": [],
+    "img": "images/disease-crops/banana-moko-wilt-guide.jpg",
+    "img_source": "دليل Banana Diseases and Pests / Field Guide for Diagnostics and Data Collection — صفحة 13",
+    "img_page": "13"
    },
    {
     "id": "نيماتودا-الرحل",
