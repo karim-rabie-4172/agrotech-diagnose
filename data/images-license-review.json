@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 357,
+ "total": 373,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -4836,6 +4836,166 @@
    "upscaled": true,
    "original_width": 310,
    "final_width": 600
+  },
+  {
+   "crop": "wheat",
+   "entry": "الصدا-البني",
+   "file": "images/disease-crops/wheat-leaf-rust-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bruine_roest_op_tarwe_(Puccinia_recondita_f.sp._tritici_on_Triticum_aestivum).jpg",
+   "license_status": "clear",
+   "note": "File:Bruine roest op tarwe (Puccinia recondita f.sp. tritici on Triticum aestivum).jpg — CC BY-SA 3.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Bruine_roest_op_tarwe_(Puccinia_recondita_f.sp._tritici_on_Triticum_aestivum).jpg"
+  },
+  {
+   "crop": "wheat",
+   "entry": "المن-علي-القمح",
+   "file": "images/disease-crops/wheat-aphid-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Russian_wheat_aphid.jpg",
+   "license_status": "clear",
+   "note": "File:Russian wheat aphid.jpg — Public domain",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Russian_wheat_aphid.jpg"
+  },
+  {
+   "crop": "wheat",
+   "entry": "الصدا-البني",
+   "file": "images/disease-crops/wheat-leaf-rust-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Puccinia_recondita_f.sp._tritici_on_Triticum_aestivum,_Bruine_roest_op_gewone_tarwe.jpg",
+   "license_status": "clear",
+   "note": "File:Puccinia recondita f.sp. tritici on Triticum aestivum, Bruine roest op gewone tarwe.jpg — CC BY-SA 3.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Puccinia_recondita_f.sp._tritici_on_Triticum_aestivum,_Bruine_roest_op_gewone_tarwe.jpg"
+  },
+  {
+   "crop": "wheat",
+   "entry": "تبقع-الجلومات-سبتوريا-نودورم",
+   "file": "images/disease-crops/wheat-glume-blotch-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Parastagonospora_nodorum_causing_Septoria_nodorum_blotch_of_wheat_in_Paraguay_2.jpg",
+   "license_status": "clear",
+   "note": "File:Parastagonospora nodorum causing Septoria nodorum blotch of wheat in Paraguay 2.jpg — CC BY 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Parastagonospora_nodorum_causing_Septoria_nodorum_blotch_of_wheat_in_Paraguay_2.jpg"
+  },
+  {
+   "crop": "maize",
+   "entry": "الصدأ-الشائع-في-الذرة",
+   "file": "images/disease-crops/maize-common-rust-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Puccinia_sorghi_(14).jpg",
+   "license_status": "clear",
+   "note": "File:Puccinia sorghi (14).jpg — CC BY 3.0 us",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Puccinia_sorghi_(14).jpg"
+  },
+  {
+   "crop": "cotton",
+   "entry": "pink_bollworm",
+   "file": "images/disease-crops/cotton-pink-bollworm-1-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pectinophora_gossypiella_1321029.jpg",
+   "license_status": "clear",
+   "note": "File:Pectinophora gossypiella 1321029.jpg — Public domain",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Pectinophora_gossypiella_1321029.jpg"
+  },
+  {
+   "crop": "cotton",
+   "entry": "الذبابه-البيضاء",
+   "file": "images/disease-crops/cotton-whitefly-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+   "license_status": "clear",
+   "note": "File:Bemisia tabaci under leaf of eggplant.jpg — CC BY-SA 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg"
+  },
+  {
+   "crop": "sugarbeet",
+   "entry": "تبقع-الاوراق",
+   "file": "images/disease-crops/sugarbeet-cercospora-leaf-spot-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Cercospora_beticola_leaf_spot_on_sugar_beet.jpg",
+   "license_status": "clear",
+   "note": "File:Cercospora beticola leaf spot on sugar beet.jpg — CC BY 3.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Cercospora_beticola_leaf_spot_on_sugar_beet.jpg"
+  },
+  {
+   "crop": "sugarbeet",
+   "entry": "نطاط-البنجر-في-بنجر-السكر",
+   "file": "images/disease-crops/sb-beet-leafhopper-circulifer-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Circulifer_tenellus.jpg",
+   "license_status": "clear",
+   "note": "File:Circulifer tenellus.jpg — Public domain",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Circulifer_tenellus.jpg"
+  },
+  {
+   "crop": "sugarbeet",
+   "entry": "صانعة-الأنفاق-في-بنجر-السكر",
+   "file": "images/disease-crops/sb-leafminer-liriomyza-mine-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Liriomyza_arctii.jpg",
+   "license_status": "clear",
+   "note": "File:Liriomyza arctii.jpg — CC BY 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Liriomyza_arctii.jpg"
+  },
+  {
+   "crop": "berseem",
+   "entry": "weed-dodder",
+   "file": "images/disease-crops/berseem-dodder-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Cuscuta_campestris,_Santa_Coloma_de_Farners.jpg",
+   "license_status": "clear",
+   "note": "File:Cuscuta campestris, Santa Coloma de Farners.jpg — CC BY-SA 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Cuscuta_campestris,_Santa_Coloma_de_Farners.jpg"
+  },
+  {
+   "crop": "berseem",
+   "entry": "البياض-الزغبي-في-البرسيم",
+   "file": "images/disease-crops/berseem-downy-mildew-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Peronospora_trifoliorum_-_Jamie_O%27Neill_-_672335487.jpeg",
+   "license_status": "clear",
+   "note": "File:Peronospora trifoliorum - Jamie O'Neill - 672335487.jpeg — CC BY 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Peronospora_trifoliorum_-_Jamie_O%27Neill_-_672335487.jpeg"
+  },
+  {
+   "crop": "berseem",
+   "entry": "ذبول-الفيوزاريوم-في-البرسيم",
+   "file": "images/disease-crops/berseem-fusarium-wilt-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Fusarium_oxysporum_a1_(2).jpg",
+   "license_status": "clear",
+   "note": "File:Fusarium oxysporum a1 (2).jpg — CC BY-SA 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Fusarium_oxysporum_a1_(2).jpg"
+  },
+  {
+   "crop": "berseem",
+   "entry": "تبقع-الستاجونوسبورا-في-البرسيم",
+   "file": "images/disease-crops/berseem-stagonospora-leaf-spot-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Stagonospora_calystegiae_1676529.jpg",
+   "license_status": "clear",
+   "note": "File:Stagonospora calystegiae 1676529.jpg — CC BY 4.0",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Stagonospora_calystegiae_1676529.jpg"
+  },
+  {
+   "crop": "peanut",
+   "entry": "الذبول-البكتيري-في-الفول-السوداني",
+   "file": "images/disease-crops/peanut-bacterial-wilt-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ralstonia_solanacearum_symptoms.jpg",
+   "license_status": "clear",
+   "note": "File:Ralstonia solanacearum symptoms.jpg — Public domain",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Ralstonia_solanacearum_symptoms.jpg"
+  },
+  {
+   "crop": "peanut",
+   "entry": "نيماتودا-تقرح-الجذور-في-الفول-السوداني",
+   "file": "images/disease-crops/peanut-root-lesion-hd.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Pratylenchus_sp._at_Buxus_sp._(01).jpg",
+   "license_status": "clear",
+   "note": "File:Pratylenchus sp. at Buxus sp. (01).jpg — CC BY 3.0 us",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Pratylenchus_sp._at_Buxus_sp._(01).jpg"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
