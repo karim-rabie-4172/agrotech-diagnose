@@ -203,17 +203,8 @@ def canon_kind(raw):
 
 
 def clean_entries(ents):
-    kept, seen = [], set()
-    ents = [e for e in ents if 'من غير اسم مرض' not in (e.get('symptoms') or '')]
-    names = [(e.get('name_ar') or '').strip() for e in ents]
-    for e, n in zip(ents, names):
-        if is_junk_name(n) or n in seen:
-            continue
-        if any(o != n and o.startswith(n) for o in names if not is_junk_name(o)):
-            continue
-        seen.add(n)
-        kept.append(e)
-    return kept
+    """كل مدخل في الداتا يظهر كارت — من غير فلتر تكرار ولا استبعاد."""
+    return [e for e in ents if isinstance(e, dict) and (e.get('name_ar') or '').strip()]
 
 
 FOLD_CSS = ('<style>'
