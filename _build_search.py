@@ -1,11 +1,37 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Builds search.html: one offline-capable search page over all crop entries."""
-import json, io, html, re
+import json, io, html, re, os
 
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in c}
+
+# حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
+MINW = 800
+try:
+    IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
+except Exception:
+    IMGW = {}
+
+
+def img_w(p):
+    if not p:
+        return 0
+    p = p.split('?')[0]
+    v = IMGW.get(p)
+    if v:
+        return v[0]
+    try:
+        from PIL import Image
+        with Image.open(p) as im:
+            return im.size[0]
+    except Exception:
+        return 0
+
+
+def ok_img(p):
+    return bool(p) and os.path.exists(p) and img_w(p) >= MINW
 
 
 def flat(v):
@@ -27,6 +53,17 @@ for key, crop in CONTENT.items():
     crop_name = crop.get('name_ar') or NAMES.get(key, key)
     for e in (crop.get('entries') or []):
         if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
+            continue
+        _img = (e.get('img') or e.get('img2') or e.get('img3') or '').split('?')[0]
+        if not _img:
+            for _g in (e.get('imgs') or []):
+                _c = (_g.get('src') if isinstance(_g, dict) else _g) or ''
+                if _c.split('?')[0]:
+                    _img = _c.split('?')[0]
+                    break
+        if not ok_img(_img):
+            continue
+        if not (flat(e.get('control')).strip() or flat(e.get('control_extra')).strip()):
             continue
         rows.append({
             'n': e['name_ar'].strip(),

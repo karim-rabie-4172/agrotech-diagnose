@@ -7,6 +7,32 @@ CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in c}
 
+# حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
+MINW = 800
+try:
+    IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
+except Exception:
+    IMGW = {}
+
+
+def img_w(p):
+    if not p:
+        return 0
+    p = p.split('?')[0]
+    v = IMGW.get(p)
+    if v:
+        return v[0]
+    try:
+        from PIL import Image
+        with Image.open(p) as im:
+            return im.size[0]
+    except Exception:
+        return 0
+
+
+def ok_img(p):
+    return bool(p) and os.path.exists(p) and img_w(p) >= MINW
+
 AKM = json.load(io.open('data/active-kind-map.json', encoding='utf-8'))
 def _ak(x):
     return AKM.get(re.sub(r'[^a-z0-9]', '', str(x).lower()), '')
@@ -80,7 +106,7 @@ for key, crop in CONTENT.items():
             ss = (e.get('symptoms_source') or '').strip()
             if ss:
                 src = ss[:110]
-        if not img or not os.path.exists(img):
+        if not ok_img(img):
             continue
         if not (flat(e.get('control')).strip() or flat(e.get('control_extra')).strip()):
             continue

@@ -10,6 +10,32 @@ LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
+# حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
+MINW = 800
+try:
+    IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
+except Exception:
+    IMGW = {}
+
+
+def img_w(p):
+    if not p:
+        return 0
+    p = p.split('?')[0]
+    v = IMGW.get(p)
+    if v:
+        return v[0]
+    try:
+        from PIL import Image
+        with Image.open(p) as im:
+            return im.size[0]
+    except Exception:
+        return 0
+
+
+def ok_img(p):
+    return bool(p) and os.path.exists(p) and img_w(p) >= MINW
+
 AKM = json.load(io.open('data/active-kind-map.json', encoding='utf-8'))
 def _ak(x):
     return AKM.get(re.sub(r'[^a-z0-9]', '', str(x).lower()), '')
@@ -355,7 +381,7 @@ def build(key):
     dark = shade(color, .45)
     hero = 'images/heroes/%s.jpg' % key
     if not os.path.exists(hero):
-        hero = next((clean_img(e['img']) for e in ents if clean_img(e.get('img')) and os.path.exists(clean_img(e['img']))), '')
+        hero = next((clean_img(e['img']) for e in ents if ok_img(clean_img(e.get('img')))), '')
 
     kinds = {}
     for e in ents:
@@ -406,19 +432,19 @@ def build(key):
     used_dis = set()
     for e in sym:
         img = clean_img(e.get('img'))
-        if not (img and os.path.exists(img)):
+        if not ok_img(img):
             for _alt in ('img2', 'img3'):
                 _c = clean_img(e.get(_alt))
-                if _c and os.path.exists(_c):
+                if ok_img(_c):
                     img = _c
                     break
-        if not (img and os.path.exists(img)):
+        if not ok_img(img):
             for _g in (e.get('imgs') or []):
                 _c = clean_img(_g.get('src') if isinstance(_g, dict) else _g)
-                if _c and os.path.exists(_c):
+                if ok_img(_c):
                     img = _c
                     break
-        has_img = bool(img) and os.path.exists(img)
+        has_img = ok_img(img)
         link = 'disease-%s-%s.html' % (key, e['id'].replace('_', '-'))
         if not os.path.exists(link) and e['name_ar'] in by_text:
             link = by_text[e['name_ar']]

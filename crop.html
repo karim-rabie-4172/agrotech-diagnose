@@ -38,7 +38,7 @@
 .cc-btn .cc-ico{font-size:11px;color:#5c6f64;transition:transform .18s ease}
 .cc-row.open .cc-btn .cc-ico{transform:rotate(180deg)}
 /* disease photo */
-.cc-img{display:block;width:100%;height:auto;border-radius:12px;margin:0 0 12px;background:#f2efe6}
+.cc-img{display:block;width:auto;max-width:100%;height:auto;margin:0 auto 12px;border-radius:12px;background:#f2efe6}
 .cc-panel{padding:0 12px 12px;font-size:13.5px;line-height:1.85;color:#22322a}
 .cc-panel p{margin:0 0 8px}
 .cc-lat{font-size:12px;color:#5c6f64;direction:ltr;text-align:right;margin:0 0 8px}
@@ -206,7 +206,7 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     var cc=CC[key];
     if(!cc||!cc.entries||!cc.entries.length) return '';
     var ent=cc.entries.slice();
-    ent = ent.filter(function(e){return !!(e.img||e.img2||e.img3);});
+    ent = ent.filter(function(e){var p=e.img||e.img2||e.img3; if(!p) return false; var w=(IMGW[p.split('?')[0]]||[0])[0]; return w>=800;});
     var _by={}; ent.forEach(function(e){var n=(e.name_ar||'').trim(); if(!n) return; var sc=((e.products||[]).length*10)+(e.symptoms||'').length+((e.control&&(e.control.cultural||e.control.chemical))?50:0); if(!_by[n]||sc>_by[n].sc){_by[n]={sc:sc,e:e};}});
     var _seen={}; ent=ent.filter(function(e){var n=(e.name_ar||'').trim(); if(!n) return true; if(_by[n]&&_by[n].e!==e) return false; if(_seen[n]) return false; _seen[n]=1; return true;});
     var kinds={}; ent.forEach(function(e){var k=e.kind||'غير محدد'; kinds[k]=(kinds[k]||0)+1;});
@@ -395,12 +395,12 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     })();
     ccInit();
   }
-  var WEEDS={}, CC={}, GROWTH=[];
+  var WEEDS={}, CC={}, GROWTH=[], IMGW={};
   function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
   function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
-  Promise.all([jget2('data/crop-content.json?v=626').catch(function(){return {}}), jget2('data/crops.json?v=626').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=626').catch(function(){return {}}),jget2('data/growth.json?v=626').catch(function(){return {sections:[]}}),jget2('data/actives-ar.json?v=626').catch(function(){return {}})]).then(function(res){
+  Promise.all([jget2('data/crop-content.json?v=626').catch(function(){return {}}), jget2('data/crops.json?v=626').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=626').catch(function(){return {}}),jget2('data/growth.json?v=626').catch(function(){return {sections:[]}}),jget2('data/actives-ar.json?v=626').catch(function(){return {}}),jget2('data/img-widths.json?v=626').catch(function(){return {}})]).then(function(res){
     var crops=res[1]; CC=res[0]||{};
-    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[]; ACTAR=res[4]||{};
+    try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[]; ACTAR=res[4]||{}; IMGW=res[5]||{};
     var key=new URLSearchParams(location.search).get('c');
     if(!key){ renderList(crops); return; }
     var c=crops.filter(function(x){return x.key===key})[0];
