@@ -9,6 +9,11 @@ NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in 
 
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
 MINW = 700
+
+try:
+    HIDDEN_XC = json.load(io.open('data/hidden-crosscrop.json', encoding='utf-8'))
+except Exception:
+    HIDDEN_XC = {}
 try:
     IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
 except Exception:
@@ -239,6 +244,8 @@ for key, crop in CONTENT.items():
             if ss:
                 src = ss[:110]
         if not ok_img(img):
+            continue
+        if ('%s|%s' % (key, (e.get('id') or '').strip())) in HIDDEN_XC:
             continue
         if not (flat(e.get('control')).strip() or flat(e.get('control_extra')).strip()):
             continue

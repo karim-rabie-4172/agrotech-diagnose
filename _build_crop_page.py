@@ -12,6 +12,11 @@ GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
 MINW = 700
+
+try:
+    HIDDEN_XC = json.load(io.open('data/hidden-crosscrop.json', encoding='utf-8'))
+except Exception:
+    HIDDEN_XC = {}
 try:
     IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
 except Exception:
@@ -527,6 +532,7 @@ def build(key):
                     break
         return ok_img(_i) and bool(e.get('control') or e.get('control_extra'))
 
+    ents = [e for e in ents if ('%s|%s' % (key, (e.get('id') or '').strip())) not in HIDDEN_XC]
     ents = [e for e in ents if _renderable(e)]
     sym = list(ents)
     sym.sort(key=lambda e: (0 if (clean_img(e.get('img')) and os.path.exists(clean_img(e['img']))) else 1,
