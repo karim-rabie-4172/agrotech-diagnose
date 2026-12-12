@@ -386,6 +386,7 @@ def build(key):
              '.t-card[hidden]{display:none!important}'
              '.t-imgsrc{display:block;font-size:10.5px;color:#6b7a70;line-height:1.5;padding:5px 9px 0;text-align:center;font-weight:700}'
              '.t-act{display:block;margin-top:6px;font-size:11.5px;font-weight:800;color:#0b2e22;background:#eef3ea;border-radius:8px;padding:5px 8px;line-height:1.6}'
+             '.t-treat{display:block;margin-top:6px;font-size:11.5px;color:#33463b;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:5px 8px;line-height:1.6}'
              '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
              '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
              '.t-gal img{width:100%;height:92px;object-fit:cover;display:block}'
@@ -456,6 +457,18 @@ def build(key):
             _a = str(_p.get('active_ar') or _p.get('active') or '').strip()
             if _a and _a not in _acts:
                 _acts.append(_a)
+        _ctl = e.get('control') if isinstance(e.get('control'), dict) else {}
+        _tparts = [str(_ctl.get(k) or '').strip() for k in ('cultural', 'biological')]
+        if not any(_tparts):
+            _ce = e.get('control_extra') or []
+            if isinstance(_ce, list):
+                _tparts = [str(_ce[0]).strip()] if _ce else []
+            elif _ce:
+                _tparts = [str(_ce).strip()]
+        _ttext = re.sub(r'\s+', ' ', ' '.join([x for x in _tparts if x]))
+        if len(_ttext) > 170:
+            _ttext = _ttext[:170].rstrip() + '…'
+        _tline = ('<span class="t-treat">العلاج: %s</span>' % esc(_ttext)) if _ttext else ''
         _aline = ('<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(_acts[:3]))) if _acts else ''
         if not _acts:
             _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
@@ -469,7 +482,7 @@ def build(key):
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             _iline,
-            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), _aline, gal_html))
+            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), _tline, _aline, gal_html))
 
     cycle_cards = []
     for e in main[:3]:
