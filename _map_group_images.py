@@ -100,8 +100,11 @@ for s, f in (('HRAC', 'data/groups-hrac.json'), ('FRAC', 'data/groups-frac.json'
                 if w < 700:
                     stats['small'] += 1
                     continue
+                _cr = credit_of(e)
+                if not _cr:
+                    continue
                 chosen = {'src': e.get('img'), 'subject': str(t), 'crop': KEY2AR.get(crop, crop),
-                          'credit': credit_of(e), 'width': w}
+                          'credit': _cr, 'width': w}
                 break
             if chosen:
                 break

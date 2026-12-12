@@ -3,7 +3,7 @@ cd /downloads/agrotech-repo || exit 1
 TOKEN=$(cat /home/sandbox/.vault/github-karim-rabie-4172-deploy-token-0d38da/password)
 AUTH=$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)
 git add -A
-git -c user.name="agrotech" -c user.email="bot@local" commit -q -m "صور المجاميع: قاعدة مشددة (نفس المرض/الآفة على محصول مسجّل للمجموعة، 700 بكسل أو أكتر) وسطر كريدت نضيف"
+git -c user.name="agrotech" -c user.email="bot@local" commit -q -m "مفيش صورة من غير كريدت: استبعاد الصور اللي ملهاش مصدر، 54 صفحة مجموعة فيها صورة مطابقة على محصول مسجّل و700 بكسل+"
 for i in 1 2 3 4; do
   git -c http.extraHeader="Authorization: Basic $AUTH" fetch -q origin main
   git -c http.extraHeader="Authorization: Basic $AUTH" rebase -q origin/main || { git rebase --abort; sleep 4; continue; }
