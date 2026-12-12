@@ -99,6 +99,7 @@ PAGE = '''<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
 body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
 a{color:inherit}
 .w{max-width:900px;margin:0 auto;padding:0 14px}
@@ -114,14 +115,15 @@ h1{font-size:21px;margin:12px 0 4px}
 .sbox{display:flex;gap:8px}
 .sbox input{flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:12px;padding:11px 14px;font:inherit;font-size:15px;background:#fff;color:#0b2e22}
 .sbox input:focus{outline:3px solid #c8a24a}
-.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;-webkit-overflow-scrolling:touch}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;-webkit-overflow-scrolling:touch;max-width:100%}
+.filters select{max-width:58vw;text-overflow:ellipsis}
 .filters select,.filters button{border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:800;white-space:nowrap;cursor:pointer}
 .filters button.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
 main{padding:12px 0 30px}
 .count{font-size:13px;color:#5d6f64;font-weight:800;margin:6px 0 12px}
-.grid{display:grid;grid-template-columns:1fr;gap:12px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 @media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
-.card{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.card{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-width:0}
 .card img{width:100%;height:190px;object-fit:cover;background:#eef3ea;display:block}
 .noimg{height:74px;background:#eef3ea;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#7d8d83}
 .cbody{padding:11px 13px 13px}
