@@ -150,7 +150,8 @@ try:
     refs = io.open('/tmp/refs_section.html', encoding='utf-8').read()
 except Exception:
     refs = ''
-page = HTML.replace('__CARDS__', '\n'.join(CARDS) + '\n' + refs)
+GROUPS = '<h2 class="gh" id="groups">مجاميع المبيدات الكيميائية <span>68 مجموعة</span></h2><p class="lead" style="margin-top:-4px">كل نظام ليه صفحته: كل مجموعة برقمها ولونها، وجوّاها شرح طريقة العمل والعائلات الكيميائية والمواد الفعالة والمستحضرات المسجّلة والمحاصيل والأهداف وخطر المقاومة.</p><div class="grid">\n<div class="bk"><div class="ic" style="background:#2f6d3a;color:#fff">HRAC</div><div class="bd"><b>مجاميع HRAC — مقاومة الحشائش</b><p>مجاميع مقاومة الحشائش للأعشاب حسب موقع التأثير، بالكود الجديد والقديم.</p><p class="meta">13 مجموعة · صفحة لكل مجموعة</p><a class="dl" href="hrac.html">افتح الصفحة</a></div></div>\n<div class="bk"><div class="ic" style="background:#1f4e79;color:#fff">FRAC</div><div class="bd"><b>مجاميع FRAC — مقاومة الفطريات</b><p>مجاميع مقاومة الفطريات للأمراض الفطرية وبيان طريقة العمل وكل مادة فعالة.</p><p class="meta">25 مجموعة · صفحة لكل مجموعة</p><a class="dl" href="frac.html">افتح الصفحة</a></div></div>\n<div class="bk"><div class="ic" style="background:#8a4b1e;color:#fff">IRAC</div><div class="bd"><b>مجاميع IRAC — مقاومة الحشرات والأكاروس</b><p>مجاميع مقاومة الحشرات والأكاروس والنيماتودا حسب طريقة التأثير.</p><p class="meta">30 مجموعة · صفحة لكل مجموعة</p><a class="dl" href="irac.html">افتح الصفحة</a></div></div>\n</div>\n'
+page = HTML.replace('__CARDS__', GROUPS + '\n'.join(CARDS) + '\n' + refs)
 io.open('books.html', 'w', encoding='utf-8').write(page)
 print('books.html written: %d bytes' % len(page))
 print('groups:', {g: sum(1 for i in items if i['g'] == g) for g, _ in groups})
