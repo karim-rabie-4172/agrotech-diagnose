@@ -26305,6 +26305,82 @@
     "img": "images/disease-crops/sesame-phyllody.jpg",
     "img_source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
     "img_page": 21
+   },
+   {
+    "id": "صانعة-الأنفاق-وخازقة-الكبسولات-في-السمسم",
+    "name_ar": "دودة ورق السمسم (صانعة الأنفاق وخازقة الكبسولات) في السمسم",
+    "name_en": "Leaf webber/roller and capsule borer (sesame)",
+    "scientific": "Antigastra catalaunalis",
+    "kind": "حشرة",
+    "symptoms": "في الطور الخضري: اليرقة بتعمل خيوط وتلزق أوراق القمة النامية وبتخرم البراعم الطرفية.\nفي الطور التكاثري: بتخرم الأزهار والكبسولات الصغيرة وبتتغذى على البذور النامية، فبتظهر كبسولات مثقوبة وفارغة.\nاليرقة خضراء برأس أسود وشعيرات بيضاء قصيرة، والفراشة بنية بأجنحة أمامية برتقالية بنية وخلفية صفراء شفافة.",
+    "timing": "الحد الاقتصادي: ١٠ يرقات/م² في الطور الخضري، و٢ يرقات/م² في الطور التكاثري.\nالزراعة المبكرة (أول أسبوع من يوليو في موسم الخريف) بتقلل الإصابة.",
+    "control": {
+     "cultural": "الزراعة المبكرة في الميعاد، تحميل السمسم مع اللوبيا أو الدخن أو الفول السوداني، وجمع الكبسولات المصابة وحرقها.",
+     "chemical": "رشتان من زيت النيم ٢٪ أو مستخلص NSKE ٥٪ بفاصل ١٥ يوم، أو كوينالوفوس ٢٥٪ EC بمعدل ٨٠٠ مل/فدان (المصدر: TNAU)."
+    },
+    "products": [
+     {
+      "trade": "—",
+      "active": "Quinalphos",
+      "active_ar": "كوينالوفوس",
+      "form": "EC",
+      "conc": "25",
+      "rate": "٨٠٠ مل/فدان",
+      "phi": "غير مذكورة في المصدر",
+      "src": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum"
+     }
+    ],
+    "products_note": "المعدل من بوابة TNAU (مصدر هندي)؛ راجع جدول لجنة المبيدات ٢٠٢٦ للسمسم للتسجيلات المصرية.",
+    "img": "images/disease-crops/sesame-capsule-borer.jpg",
+    "img_source": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Leaf webber / capsule borer",
+    "img_page": null
+   },
+   {
+    "id": "دودة-رأس-الميت-في-السمسم",
+    "name_ar": "دودة رأس الميت (فراشة الصقر) في السمسم",
+    "name_en": "Hawk moth / Dead head moth",
+    "scientific": "Acherontia styx",
+    "kind": "حشرة",
+    "symptoms": "اليرقات بتعرّي النبات من الأوراق (defoliation)، وفي الإصابة الشديدة بيفضل العود من غير ورق وبتقل الكبسولات.\nاليرقة عريضة وقوية ومخضرة بخطوط مائلة وقرن شرجي مميز، والعذراء في حجرة ترابية.\nالفراشة كبيرة بنية، وعلى الصدر علامة شكلها جمجمة، والبطن عليه أحزمة بنفسجية وصفراء.",
+    "timing": "بيظهر في المناطق الدافئة مع النمو الخضري الكثيف، والحرث العميق بيعرّض العذارى للطيور فبيقلل التعداد.",
+    "control": {
+     "cultural": "حرث عميق لتعريض العذارى للطيور والافتراس، وجمع اليرقات وإعدامها يدوياً.",
+     "chemical": "رش NSKE ٥٪ أو كوينالوفوس ٢٥٪ EC بمعدل ٤٨٠ مل/فدان (المصدر: TNAU)."
+    },
+    "products": [
+     {
+      "trade": "—",
+      "active": "Quinalphos",
+      "active_ar": "كوينالوفوس",
+      "form": "EC",
+      "conc": "25",
+      "rate": "٤٨٠ مل/فدان",
+      "phi": "غير مذكورة في المصدر",
+      "src": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum"
+     }
+    ],
+    "products_note": "المعدل من بوابة TNAU (مصدر هندي)؛ راجع جدول لجنة المبيدات ٢٠٢٦ للسمسم.",
+    "img": "images/disease-crops/sesame-hawk-moth.jpg",
+    "img_source": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Hawk moth",
+    "img_page": null
+   },
+   {
+    "id": "ذبابة-الأورام-في-السمسم",
+    "name_ar": "ذبابة الأورام (جال فاي) في السمسم",
+    "name_en": "Gall fly (sesame)",
+    "scientific": "Asphondylia sesami",
+    "kind": "حشرة",
+    "symptoms": "اليرقات بتتغذى على البراعم الزهرية فبتدبل وتسقط.\nبتتكون أورام (galls) في البراعم اللي مابتتطورش لكبسولات، والكبسولات المصابة بتطلع مشوهة من غير بذور.\nاليرقة بيضاء وبدون أرجل، والحشرة الكاملة شكلها يشبه البعوضة.",
+    "timing": "الإصابة بتبدأ مع تكوين البراعم الزهرية، واليرقات جوه الورم بتحمي نفسها من الرش، فالتوقيت مهم جداً.",
+    "control": {
+     "cultural": "تحميل السمسم مع اللوبيا أو الدخن أو الفول السوداني، وتقليم الأورام وحرق البراعم الساقطة.",
+     "chemical": "رش NSKE ٥٪ أو زيت النيم ٢٪ في طور بداية تكوين البراعم (المصدر: TNAU)."
+    },
+    "products": [],
+    "products_note": "المصدر بيوصي بزيت النيم/NSKE في طور بداية البراعم؛ راجع جدول لجنة المبيدات ٢٠٢٦ للسمسم للمستحضرات المصرية.",
+    "img": "images/disease-crops/sesame-gall-fly.jpg",
+    "img_source": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Gall fly",
+    "img_page": null
    }
   ]
  },
