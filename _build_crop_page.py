@@ -95,6 +95,36 @@ def old_mistakes(key):
     return out or None
 
 
+def old_page(key):
+    f = 'crop-%s.html' % key
+    try:
+        import subprocess
+        src = subprocess.run(['git', 'show', 'HEAD:%s' % f], capture_output=True, text=True).stdout or ''
+    except Exception:
+        src = ''
+    if not src and os.path.exists(f):
+        src = io.open(f, encoding='utf-8').read()
+    return src
+
+
+def old_assets(key):
+    src = old_page(key)
+    dis, pdfs, used = [], [], set()
+    for m in re.finditer(r'<a[^>]+href="(disease-[^"?#]+\.html)[^"]*"[^>]*>(.*?)</a>', src, re.S):
+        url, txt = m.group(1), html.unescape(re.sub(r'<[^>]+>', '', m.group(2))).strip()
+        if url not in used:
+            used.add(url)
+            dis.append((url, txt))
+    seen = set()
+    for m in re.finditer(r'<a[^>]+href="(pdf/[^"?#]+\.pdf)[^"]*"[^>]*>(.*?)</a>', src, re.S):
+        url, txt = m.group(1), html.unescape(re.sub(r'<[^>]+>', '', m.group(2))).strip()
+        if url in seen:
+            continue
+        seen.add(url)
+        pdfs.append((url, txt))
+    return dis, pdfs
+
+
 def template():
     src = io.open('_build_crop_tomato_v2.py', encoding='utf-8').read()
     t = src.split("page = '''", 1)[1].split("\n'''", 1)[0]
@@ -145,13 +175,20 @@ def build(key):
     sym.sort(key=lambda e: (0 if os.path.exists(clean_img(e['img'])) else 1, -len(e['symptoms'])))
     main = [e for e in ents if e.get('timing') and e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري')]
 
+    OLD_DIS, OLD_PDFS = old_assets(key)
+    by_text = {t: u for u, t in OLD_DIS if t}
     sym_cards = []
+    used_dis = set()
     for e in sym[:18]:
         img = clean_img(e.get('img'))
         has_img = bool(img) and os.path.exists(img)
         link = 'disease-%s-%s.html' % (key, e['id'].replace('_', '-'))
-        if not os.path.exists(link):
+        if not os.path.exists(link) and e['name_ar'] in by_text:
+            link = by_text[e['name_ar']]
+        if not os.path.exists(link) and not link.startswith('disease-'):
             link = 'crop.html?c=%s&d=%s' % (key, e['id'])
+        if link.startswith('disease-'):
+            used_dis.add(link)
         sym_cards.append('<a class="t-card" href="%s">%s<div class="t-cbody"><span class="t-kind">%s</span><b>%s</b><p>%s</p></div></a>' % (
             link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg">%s</div>' % esc(e['name_ar']),
@@ -182,10 +219,13 @@ def build(key):
                     '<div class="t-tablewrap"><table class="t-table"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th><th>صفحة</th></tr></thead><tbody>%s</tbody></table></div>%s</details>' % (
                         esc(p), len(rows), trs, more))
 
+    extra = [(u, t) for u, t in OLD_DIS if u not in used_dis]
+    extra_dis = ('  <div class="t-pdfs" style="margin-top:12px">%s</div>' % ''.join(
+        '<a href="%s">%s</a>' % (u, esc(t or u)) for u, t in extra[:14])) if extra else ''
     NUM = '١٢٣٤٥٦٧'
     mist = MISTAKES_BY_CROP.get(key) or MIST.get(key) or old_mistakes(key)
     order = []
-    if sym_cards: order.append('sym')
+    if sym_cards or extra_dis: order.append('sym')
     if cycle_cards: order.append('cycle')
     order.append('prog')
     if mist: order.append('mist')
@@ -193,11 +233,17 @@ def build(key):
     N = {k: NUM[i] for i, k in enumerate(order)}
 
     sec_sym = nav_sym = ''
+    if not sym_cards and extra_dis:
+        sec_sym = ('<section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">\n'
+                   '  <h2><span class="num">%s</span> صفحات الأمراض</h2>\n'
+                   '  <p class="lead">صفحات الأمراض المصوّرة على الموقع للمحصول.</p>\n'
+                   '%s\n</div></section>' % (N['sym'], extra_dis))
+        nav_sym = '<a href="#symptoms">%s · الأمراض</a>' % N['sym']
     if sym_cards:
         sec_sym = ('<section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">\n'
                    '  <h2><span class="num">%s</span> اعرف المشكلة من العَرَض</h2>\n'
                    '  <p class="lead">صور وأعراض من صفحات الأمراض نفسها. دوس على الكارت تفتح الصفحة الكاملة بالمستحضرات.</p>\n'
-                   '  <div class="t-scroll">%s</div>\n</div></section>' % (N['sym'], ''.join(sym_cards)))
+                   '  <div class="t-scroll">%s</div>\n%s\n</div></section>' % (N['sym'], ''.join(sym_cards), extra_dis))
         nav_sym = '<a href="#symptoms">%s · الأعراض</a>' % N['sym']
     sec_cycle = nav_cycle = ''
     if cycle_cards:
@@ -238,8 +284,8 @@ def build(key):
     checks = ''.join('<a class="t-check" href="%s"><b>%s</b><span>%s</span></a>' % (esc(u), esc(q), esc(d)) for q, d, u in CHECK)
 
 
-    pdfs = []
-    for f in sorted(os.listdir('pdf')):
+    pdfs = [(u, t) for u, t in OLD_PDFS if os.path.exists(u)]
+    for f in ([] if pdfs else sorted(os.listdir('pdf'))):
         if not f.endswith('.pdf') or key not in f or os.path.getsize('pdf/' + f) < 2000:
             continue
         title = None
