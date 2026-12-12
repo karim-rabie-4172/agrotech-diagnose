@@ -23965,6 +23965,38 @@
     "img": "images/disease-crops/rice-white-tip.jpg",
     "img_source": "IRRI — Diagnosis of Common Diseases of Rice",
     "img_page": 25
+   },
+   {
+    "id": "التخطيط-البكتيري-في-الأرز",
+    "name_ar": "التخطيط البكتيري (Bacterial leaf streak) في الأرز",
+    "name_en": "Bacterial leaf streak",
+    "scientific": "Xanthomonas oryzae pv. oryzicola",
+    "kind": "مرض بكتيري",
+    "symptoms": "خطوط دقيقة مبللة بالماء بين عروق الورقة، بتتحول لخطوط صفراء أو بنية شفافة، وبتنزل منها إفرازات بكتيرية في الصبح الندي.\nالخطوط بتلتحم وبتجفف مساحات من الورقة، وفي الإصابة الشديدة الورق بيتقطع وبيجف.",
+    "timing": "البكتيريا بتحب الرطوبة العالية والأمطار والري بالرش، والحرارة الدافئة، وبتنتقل بالتقاوي والمياه والاحتكاك بين النباتات.",
+    "control": {
+     "cultural": "تقاوي سليمة، تجنب الري بالرش والغمر الزائد، تحسين الصرف، ودورة زراعية.",
+     "chemical": "الرش بالمركبات النحاسية المعتمدة عند بداية الأعراض؛ الوقاية بالتقاوي والممارسات (IRRI — Diagnosis of Common Diseases of Rice ص٢٠)."
+    },
+    "products": [],
+    "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ للأرز للمستحضرات المسجّلة.",
+    "img": ""
+   },
+   {
+    "id": "التقزم-الأخضر-في-الأرز",
+    "name_ar": "التقزم الأخضر (Grassy stunt) في الأرز",
+    "name_en": "Grassy stunt",
+    "scientific": "Rice grassy stunt virus (ينقله نطاط الأوراق البني)",
+    "kind": "فيروس",
+    "symptoms": "نباتات متقزمة بشدة، وبتطلع أفرع رفيعة كثيرة بشكل يشبه الحشائش، والأوراق قصيرة وضيقة وصفراء أو خضراء باهتة.\nالسنابل صغيرة وقليلة الحبوب، والإصابة المبكرة ممكن تمنع التزهير تماماً.",
+    "timing": "بينتقل بنطاط الأوراق البني (Nilaparvata lugens)، والعدوى بتحصل من الحقول والمتطوعات المصابة.",
+    "control": {
+     "cultural": "أصناف مقاومة، زراعة في ميعاد يقل فيه نشاط النطاط، إزالة المتطوعات والمصاب، ومكافحة الناقل.",
+     "chemical": "مكافحة نطاط الأوراق البني بالمبيدات الموصى بها لتقليل الانتشار (IRRI — Diagnosis of Common Diseases of Rice ص٢١)."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الفيروس؛ المكافحة للناقل.",
+    "img": ""
    }
   ]
  },
@@ -28638,6 +28670,78 @@
     "img": "images/disease-crops/peanut-bud-necrosis.jpg",
     "img_source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
     "img_page": 60
+   },
+   {
+    "id": "مكانة-الساحرة-في-الفول-السوداني",
+    "name_ar": "مكانة الساحرة (Witches' broom) في الفول السوداني",
+    "name_en": "Witches' broom",
+    "scientific": "Phytoplasma (mycoplasma-like organism)",
+    "kind": "فيتوبلازما",
+    "symptoms": "تكاثر مفرط للوريقات بيدي النبات شكل «المكانة» (broom)، والورق صغير ومصفر والنبات متقزم.\nلو تكونت خوابر، بتلتوي لفوق عكس الجاذبية.\nالنبات المصاب بيقل إنتاجه بشدة وبيبقى مصدر عدوى للحقل.",
+    "timing": "بينتقل بالحشرات الماصة (نطاطات الأوراق) من نباتات مصابة، والإصابة المبكرة بتأثر على المحصول أكتر.",
+    "control": {
+     "cultural": "قلع النباتات المصابة وإعدامها أول ما تظهر، مكافحة النطاطات الناقلة، ومكافحة الحشائش والعوائل.",
+     "chemical": "مكافحة الحشرات الناقلة بالمبيدات الموصى بها؛ مفيش علاج للفيتوبلازما (ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012) ص٧٠)."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الفيتوبلازما في الفول السوداني في جداول لجنة المبيدات ٢٠٢٦.",
+    "img": "images/disease-crops/peanut-witches-broom.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
+    "img_page": 70
+   },
+   {
+    "id": "نيماتودا-تقرح-الجذور-في-الفول-السوداني",
+    "name_ar": "نيماتودا تقرح الجذور في الفول السوداني",
+    "name_en": "Root-lesion nematode",
+    "scientific": "Pratylenchus spp.",
+    "kind": "نيماتودا",
+    "symptoms": "النيماتودا بتهاجم الجذور والخوابر والقرون وبتتغذى داخل الأنسجة.\nجذور النباتات المصابة بتقصر ويقل حجمها الكلي وبيتغير لونها، والقرون بيظهر عليها لطعات صغيرة تان أو بنية على القشرة بتكبر وتغمق مع التغذية والتكاثر، واللطعات القديمة بتبقى متبقعة.",
+    "timing": "بتزيد في الأراضي الرملية والزراعة المتكررة للفول السوداني في نفس الأرض، وبتنتقل بالتربة والقرون والمعدات.",
+    "control": {
+     "cultural": "دورة زراعية بمحاصيل غير عائلة، حرث وتشميس التربة، تقاوي وقرون سليمة، وتنظيف المعدات.",
+     "chemical": "مفيش علاج فعّال بعد الإصابة؛ الوقاية بالدورة وإدارة التربة (ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012) ص٧٤)."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على النيماتودا في الفول السوداني في جداول ٢٠٢٦.",
+    "img": "images/disease-crops/peanut-root-lesion.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
+    "img_page": 74
+   },
+   {
+    "id": "كلوروز-الفول-السوداني",
+    "name_ar": "كلوروز (اصفرار) الفول السوداني",
+    "name_en": "Peanut chlorosis",
+    "scientific": "مرتبط بالإصابة النيماتودية في الجذور",
+    "kind": "نيماتودا",
+    "symptoms": "نباتات شديدة التقزم ومصفرة في بقع دائرية كبيرة في الحقل، والبقع بتكبر سنة بعد سنة لو الفول السوداني بيتزرع في نفس الأرض.\nالاصفرار بيظهر عادة بعد ٣٥–٤٥ يوم من الزراعة، والوريقات صفراء أو خضراء باهتة مع بقاء العروق الرئيسية والثانوية خضراء، وحجم الورقة شبه طبيعي.\nالجذور مشوهة بشدة وقليلة العقد.",
+    "timing": "مرتبط بتراكم الإصابة في التربة على مدى المواسم، وبيظهر في الأراضي اللي بيتكرر فيها الفول السوداني.",
+    "control": {
+     "cultural": "دورة زراعية طويلة، تجنب تكرار الفول السوداني في نفس الأرض، حرث وتشميس التربة، وتقليل الإجهاد المائي.",
+     "chemical": "مفيش علاج كيميائي مباشر؛ إدارة التربة والدورة (ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012) ص٧٦)."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل في جداول ٢٠٢٦.",
+    "img": "images/disease-crops/peanut-chlorosis.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
+    "img_page": 76
+   },
+   {
+    "id": "الهالوك-الأفريقي-في-الفول-السوداني",
+    "name_ar": "الهالوك الأفريقي (Alectra) في الفول السوداني",
+    "name_en": "Witch weed (Alectra vogelii)",
+    "scientific": "Alectra vogelii",
+    "kind": "حشيشة",
+    "symptoms": "نبات طفيلي على الجذور، بيطلع نباتات طولها ١٨–٤٦ سم بأزهار صفراء ليمونية صغيرة وسيقان بتتفرع من قاعدة النبات.\nالاتصال بين الطفيل وجذور الفول السوداني بيبان لو حفرت في منطقة الجذور بعناية.\nالنباتات المتطفل عليها بتبقى أضعف وأصغر وبمحصول أقل.",
+    "timing": "بيطلع مع نمو المحصول، وبذوره الدقيقة بتفضل في التربة سنين وبتنتقل بالتقاوي والتراب والسماد.",
+    "control": {
+     "cultural": "تقاوي نظيفة، دورة زراعية بمحاصيل غير عائلة، إزالة الطفيل قبل ما يزهر ويطلع بذور، ومنع دخول تراب أو سماد من أراضي موبوءة.",
+     "chemical": "مفيش مستحضر مسجّل للطفيل على الفول السوداني في جداول لجنة المبيدات ٢٠٢٦ (ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012) ص٧٨)."
+    },
+    "products": [],
+    "products_note": "الطفيل بيتكافح زراعياً وميكانيكياً قبل التزهير؛ راجع جداول ٢٠٢٦ للتسجيلات.",
+    "img": "images/disease-crops/peanut-alectra.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
+    "img_page": 78
    }
   ]
  },
