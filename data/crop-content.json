@@ -21788,6 +21788,119 @@
     "img": "images/disease-crops/chickpea-black-root-rot.jpg",
     "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
     "img_page": 30
+   },
+   {
+    "id": "لفحة-الستيمفيليوم-في-الحمص",
+    "name_ar": "لفحة الستيمفيليوم في الحمص",
+    "name_en": "Stemphylium blight",
+    "scientific": "Stemphylium sarciniforme",
+    "kind": "مرض فطري",
+    "symptoms": "بيصيب المحصول من طور التزهير وطالع، وأوضح علامة هي تساقط الورق خصوصاً في الأفرع السفلية.\nاللطعات على الوريقات بتبدأ صغيرة وبتكبر وتلتحم فبتجفف الورقة، وفي الإصابة الشديدة النبات بيتعرى من تحت وبيضعف امتلاء القرون.",
+    "timing": "النمو الخضري الزائد + الرطوبة العالية + الجو البارد ١٥–٢٠ مئوية هي الظروف اللي بتشجع المرض.\nبيظهر مع التزهير وبداية القرون.",
+    "control": {
+     "cultural": "تقليل الكثافة وعدم الإفراط في التسميد النيتروجيني عشان ما يبقاش نمو خضري زائد، دورة زراعية، والتخلص من البقايا المصابة."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على لفحة الستيمفيليوم في جداول لجنة المبيدات ٢٠٢٦ للحمص (الجدول فيه مستحضر حشائش واحد بس).",
+    "img": "images/disease-crops/chickpea-stemphylium.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 17
+   },
+   {
+    "id": "البياض-الدقيقي-في-الحمص",
+    "name_ar": "البياض الدقيقي في الحمص",
+    "name_en": "Powdery mildew (chickpea)",
+    "scientific": "Leveillula taurica",
+    "kind": "مرض فطري",
+    "symptoms": "زي الصدأ، المرض بيظهر متأخر في الموسم: نمو أبيض بودري على سطح الوريقات، والورق المصاب بيصفر وبيجف قبل ميعاده.\nاللطعات بتلتحم وبتغطي مساحات من الورقة، والنبات بيضعف وامتلاء القرون بيقل.",
+    "timing": "الجو البارد الجاف هو اللي بيشجع البياض الدقيقي في الحمص، وبيظهر في آخر الموسم.",
+    "control": {
+     "cultural": "أصناف مقاومة، تقليل الكثافة، ودورة زراعية.",
+     "chemical": "الرش بالكبريت القابل للبلل (wettable sulphur) — الجرعة الافتراضية في جدول ICRISAT: ٣ جم أو ٣ مل لكل لتر ماء."
+    },
+    "products": [
+     {
+      "trade": "—",
+      "active": "Sulphur (wettable)",
+      "active_ar": "كبريت قابل للبلل",
+      "rate": "٣ جم أو ٣ مل لكل لتر ماء",
+      "phi": "غير مذكورة في المصدر",
+      "src": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012) ص٤٧"
+     }
+    ],
+    "products_note": "الكبريت مذكور في جدول مبيدات ICRISAT كرش ورقي للبياض الدقيقي؛ مفيش مستحضر مسجّل على الحمص في جداول لجنة المبيدات ٢٠٢٦.",
+    "img": "images/disease-crops/chickpea-powdery-mildew.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 19
+   },
+   {
+    "id": "العفن-الجاف-للجذور-في-الحمص",
+    "name_ar": "العفن الجاف للجذور في الحمص",
+    "name_en": "Dry root rot",
+    "scientific": "Rhizoctonia bataticola (Macrophomina phaseolina)",
+    "kind": "مرض فطري",
+    "symptoms": "النباتات بتصفر وتدبل، وفي الحقل بتظهر نباتات ميتة متفرقة.\nعند التقليع الجذر الوتدي بيبان غامق ومتعفن ومفقود معظم الجذور الجانبية والرفيعة، وأحياناً بتبان أجسام سكليروتية دقيقة غامقة على الجذور أو جوه الخشب.\nالجذر غالباً بيفضل في التربة عند نزع النبات.",
+    "timing": "الفطر محمول بالتقاوي وبالتربة، ودرجات الحرارة العالية والجفاف بيفجّروا المرض، وبيظهر أكتر في الأراضي الرملية والمناطق شبه الجافة.",
+    "control": {
+     "cultural": "تجنب الجفاف والري المنتظم، والزراعة في الميعاد عشان المحصول يهرب من الحرارة العالية، وتقاوي نظيفة ودورة زراعية.",
+     "chemical": "معاملة التقاوي قبل الزراعة بالكبريتان أو الثيرام — الجرعة الافتراضية في جدول ICRISAT ٣ جم/كجم تقاوي."
+    },
+    "products": [
+     {
+      "trade": "—",
+      "active": "Captan",
+      "active_ar": "كابتان",
+      "rate": "٣ جم/كجم تقاوي (معاملة تقاوي)",
+      "phi": "غير مذكورة في المصدر",
+      "src": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012) ص٤٩"
+     },
+     {
+      "trade": "—",
+      "active": "Thiram",
+      "active_ar": "ثيرام",
+      "rate": "٣ جم/كجم تقاوي (معاملة تقاوي)",
+      "phi": "غير مذكورة في المصدر",
+      "src": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012) ص٤٩"
+     }
+    ],
+    "products_note": "معاملات التقاوي من جدول ICRISAT ص٤٩؛ مفيش مستحضر مسجّل على الحمص في جداول ٢٠٢٦.",
+    "img": "images/disease-crops/chickpea-dry-root-rot.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 29
+   },
+   {
+    "id": "التبقع-البكتيري-في-الحمص",
+    "name_ar": "التبقع البكتيري في الحمص",
+    "name_en": "Bacterial blight (chickpea)",
+    "scientific": "Xanthomonas campestris pv. cassiae",
+    "kind": "مرض بكتيري",
+    "symptoms": "الأوراق بتنشف وبتتساقط، والمرض ممكن يظهر كموت بادري بعد الإنبات يقتل الشتلة في ٣–٤ أيام.\nلطعات مبللة بالماء على الجذير، ولطعات بنية غامقة على الأوراق بتسبب عفن طري للأنسجة المصابة.",
+    "timing": "مرض محدود الانتشار (مسجّل في الهند)، وبينتقل بالتقاوي، والرطوبة العالية والجروح بيساعدوا على انتشاره.",
+    "control": {
+     "cultural": "تقاوي سليمة من مصدر خالي من المرض، دورة زراعية، التخلص من البقايا، وتجنب العمل في الحقل وهو مبلول.",
+     "chemical": "مفيش علاج كيميائي فعّال للأمراض البكتيرية؛ الوقاية بالتقاوي النظيفة والممارسات الزراعية."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الحمص في جداول لجنة المبيدات ٢٠٢٦.",
+    "img": "images/disease-crops/chickpea-bacterial-blight.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 36
+   },
+   {
+    "id": "الذبول-الفيرتيسيليومي-في-الحمص",
+    "name_ar": "الذبول الفيرتيسيليومي في الحمص",
+    "name_en": "Verticillium wilt",
+    "scientific": "Verticillium albo-atrum",
+    "kind": "مرض فطري",
+    "symptoms": "الأوراق السفلية بتصفر، وباقي الأوراق بتدبل وهي لسه خضراء، وبعدها كل الورق بيصفر ويتحول لبني فاتح أو لون القش.\nالوريقات الجافة مابتتساقطش عند النضج، والنباتات المصابة عند تقليعها قبل ما تجف تماماً مابتبانش عليها تعفنات خارجية ولا تغير لون الجذر.\nعند شق الساق: تغير لون داخلي في الحزم الوعائية والقلب عند منطقة الطوق.",
+    "timing": "بينتقل بالتقاوي وببقايا المحصول، وبيظهر في أواخر الموسم؛ الزراعة المتكررة للحمص في نفس الأرض بتزود الإصابة.",
+    "control": {
+     "cultural": "تقاوي سليمة خالية من المرض، ودورة زراعية (الزراعة بعد القمح)، والتخلص من البقايا.",
+     "chemical": "مفيش علاج كيميائي فعّال بعد دخول الفطر؛ الوقاية بالتقاوي والدورة."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الحمص في جداول لجنة المبيدات ٢٠٢٦.",
+    "img": ""
    }
   ]
  },
