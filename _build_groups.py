@@ -141,6 +141,8 @@ def img_one(fn):
         return ''
     c = CREDITS.get(fn) or {}
     w, h = c.get('width'), c.get('height')
+    if w and w < 700:
+        return ''
     dim = (' width="%s" height="%s" style="max-width:%spx"' % (w, h, w)) if w and h else ''
     credit = '%s · %s' % (esc(c.get('artist') or 'غير مذكور'), esc(c.get('license') or ''))
     link = c.get('commons_page') or ''
@@ -259,10 +261,10 @@ for sysname in ('HRAC', 'FRAC', 'IRAC'):
                 except Exception:
                     _w = 0
                 _dim = (' style="max-width:%dpx"' % _w) if _w else ''
+                _subj = '%s على %s' % (m.get('subject') or '', m.get('crop') or '')
                 imgs = ('<img class="thumb" src="%s" alt="%s"%s loading="lazy" decoding="async">'
                         '<p class="credit">صورة: %s — %s</p>') % (
-                    esc(m.get('src')), esc(m.get('subject') or ''), _dim, esc(m.get('subject') or ''),
-                    esc(m.get('credit') or ''))
+                    esc(m.get('src')), esc(_subj), _dim, esc(_subj), esc(m.get('credit') or ''))
         legacy = g.get('legacy_code')
         sub = esc(g.get('name_en') or '') + (' · الكود القديم: %s' % esc(legacy) if legacy else '')
         body = ('<main><div class="w"><p class="sub" style="margin-top:14px"><a href="%s.html">%s</a> › %s</p>'
