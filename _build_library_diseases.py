@@ -66,6 +66,8 @@ def dose_line(d):
         return ''
     bits = []
     rate = str(d.get('rate') or '').strip()
+    if not rate:
+        return ''
     unit = str(d.get('unit') or '').strip()
     prod = str(d.get('product') or '').strip()
     if rate:

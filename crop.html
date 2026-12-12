@@ -205,7 +205,8 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
   function doseText(d){
     if (!d || typeof d !== 'object') return '';
     var bits = [], rate = (d.rate==null?'':String(d.rate)).trim(), unit = (d.unit||'').trim(), prod = (d.product||'').trim();
-    if (rate) bits.push((rate + (unit ? ' '+unit : '')).trim());
+    if (!rate) return '';
+    bits.push((rate + (unit ? ' '+unit : '')).trim());
     if (prod) bits.push('('+prod+')');
     var line = bits.join(' ');
     if (d.phi != null && d.phi !== '' && d.phi !== 0 && d.phi !== '0') line = (line ? line + ' — ' : '') + 'فترة أمان '+d.phi+' أيام';
