@@ -2255,7 +2255,7 @@
     "img": "images/disease-crops/onion-rust.webp?v=601",
     "imgs": [
      {
-      "src": "images/book5/pg-035.jpg",
+      "src": "images/book5/crop/pg-035-symptoms.jpg",
       "source": "AHDB — Allium Crop Walkers’ Guide",
       "page": "2.11",
       "caption": "بثرات صدأ برتقالية على أوراق الثوميات"
@@ -2376,7 +2376,7 @@
     "img": "images/disease-crops/onion-bacterial-soft-rot.webp",
     "imgs": [
      {
-      "src": "images/book5/pg-033.jpg",
+      "src": "images/book5/crop/pg-033-symptoms.jpg",
       "source": "AHDB — Allium Crop Walkers’ Guide",
       "page": "2.2",
       "caption": "بصلات مقطوعة نصفين وفيها تعفن طري بكتيري"
@@ -2504,7 +2504,7 @@
     "img": "images/disease-crops/onion-leaf-miner.webp",
     "imgs": [
      {
-      "src": "images/book5/pg-036.jpg",
+      "src": "images/book5/crop/pg-036-symptoms.jpg",
       "source": "AHDB — Allium Crop Walkers’ Guide",
       "page": "1.1",
       "caption": "أنفاق يرقات صانعة الأنفاق داخل ورقة ثوميات"
@@ -2625,14 +2625,7 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/onion-leaf-blight.webp",
-    "imgs": [
-     {
-      "src": "images/book5/pg-028.jpg",
-      "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
-      "page": 28,
-      "caption": "أوراق بصل مبقعة ومتشققة (لفحة الأوراق البكتيرية)"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "نقص-البوتاسيوم-K",
@@ -12493,7 +12486,7 @@
     "img": "images/disease-crops/cucumber-phytotoxicity.webp",
     "imgs": [
      {
-      "src": "images/book5/pg-032.jpg",
+      "src": "images/book5/crop/pg-032-symptoms.jpg",
       "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
       "page": 32,
       "caption": "حرق وتقصف في ورقة بعد رش مبيد (فيتوتوكسيسيتي)"
@@ -16369,14 +16362,7 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/tomato-blotchy-ripening.webp",
-    "imgs": [
-     {
-      "src": "images/book5/pg-022.jpg",
-      "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
-      "page": 22,
-      "caption": "ثمرة طماطم ناضجة بلون غير متجانس (نضج متبقع)"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "امراض-التربه",
@@ -16414,14 +16400,7 @@
     "products_note": "",
     "img": "images/disease-crops/tomato-anthracnose.webp",
     "symptoms_source": "Plantix — الأنثراكنوز (وصف عام للمرض): https://plantix.net/ar/library/plant-diseases/100323/anthracnose/",
-    "imgs": [
-     {
-      "src": "images/book5/pg-025.jpg",
-      "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
-      "page": 25,
-      "caption": "ثمار وأوراق طماطم بأعراض أنثراكنوز"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "تنخر-لب-ساق-الطماطم-Tomato-pith-necrosis",
@@ -18066,7 +18045,7 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/book5/pg-024.jpg",
+    "img": "",
     "img_source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
     "img_page": 24,
     "img_note": "ثمرة طماطم خضراء مشوهة في طرفها تجاويف (وجه القط)"
@@ -18274,7 +18253,7 @@
       "caption": "شقوق طولية على ثمار خضراء (زيبيرينج)"
      },
      {
-      "src": "images/book5/pg-029.jpg",
+      "src": "images/book5/crop/pg-029-symptoms.jpg",
       "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
       "page": 29,
       "caption": "ثمرة طماطم عليها شق طولي غامق (زيبيرينج)"
@@ -19731,14 +19710,7 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-phytophthora-blight.webp",
-    "imgs": [
-     {
-      "src": "images/book5/pg-026.jpg",
-      "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
-      "page": 26,
-      "caption": "تعفن أسود على ثمرة فلفل وفرع (فيتوفثورا)"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "المن",
