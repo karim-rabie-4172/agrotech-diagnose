@@ -234,7 +234,8 @@ GAL_CSS = ('<style>'
            '@media(min-width:700px){.t-galgrid{grid-template-columns:1fr 1fr}}'
            '.t-galfig{margin:0;background:#fff;border:1.5px solid #dcd7c6;border-radius:14px;overflow:hidden}'
            '.t-galfig img{width:100%;height:auto;max-height:none;object-fit:contain;display:block;background:#f4f1e6}'
-           '.t-galfig figcaption{padding:9px 11px 11px;font-size:12.5px;line-height:1.8;color:#0b2e22}'
+           '.t-galzoom{display:block;line-height:0}'
+           '.t-galfig figcaption{padding:11px 13px 13px;font-size:13.5px;line-height:1.95;color:#0b2e22}'
            '.t-galfig figcaption .t-gline{display:block;margin-bottom:3px}'
            '.t-galfig figcaption .t-gline:first-child{font-weight:800}'
            '.t-galfig figcaption .t-gsrc{display:block;font-size:11px;color:#6b7a70;margin-top:6px}'
@@ -606,9 +607,9 @@ def build(key):
         gal_items.append((_src, _cap, _meta))
     if gal_items:
         gal_html = ''.join(
-            '<figure class="t-galfig"><img src="%s" alt="%s" loading="lazy" decoding="async">'
+            '<figure class="t-galfig"><a class="t-galzoom" href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>'
             '<figcaption>%s%s</figcaption></figure>' % (
-                esc(g[0]), esc(g[1][:80] or 'صورة من الحقل'),
+                esc(g[0]), esc(g[0]), esc(g[1][:80] or 'صورة من الحقل'),
                 ''.join('<span class="t-gline">%s</span>' % esc(_l) for _l in g[1].split('\n') if _l.strip()),
                 ('<span class="t-gsrc">%s</span>' % esc(g[2])) if g[2] else '')
             for g in gal_items)
