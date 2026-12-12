@@ -141186,9 +141186,14 @@
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [],
-    "hidden_low_res": true,
-    "hidden_reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها",
+    "imgs": [
+     {
+      "src": "images/disease-crops/c13_fig_branch_canker_dieback_2252013.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 2252013 (https://www.ipmimages.org/browse/detail.cfm?imgnum=2252013). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=2252013",
+      "caption": "تدهور الأفرع وتقرحها على فرع تين"
+     }
+    ],
     "product_names": [
      {
       "product": "مون كت",
@@ -141259,7 +141264,10 @@
       ],
       "registered_on": "الثوم"
      }
-    ]
+    ],
+    "img": "images/disease-crops/c13_fig_branch_canker_dieback_2252013.jpg",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 2252013 (https://www.ipmimages.org/browse/detail.cfm?imgnum=2252013). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=2252013"
    },
    {
     "id": "التبقع-البكتيري",
@@ -183982,11 +183990,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/c13_almond_anthracnose_fruit_1415115.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 1415115 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1415115). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1415115",
     "symptoms_source": "",
     "differ": "الفرق عن العفن البني (مونيليا): الأنثراكنوز بقع غائرة داكنة بمراكز برتقالية وترتيب دائري على الثمرة، والعفن البني بقع بنية طرية بتطلع منها كتل رمادية وتظهر غالبًا على الثمار الناضجة.",
     "registered_actives_on_crop": [
@@ -184254,6 +184262,14 @@
        "FRAC 9"
       ],
       "registered_on": "العنب"
+     }
+    ],
+    "imgs": [
+     {
+      "src": "images/disease-crops/c13_almond_anthracnose_fruit_1415115.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 1415115 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1415115). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1415115",
+      "caption": "الأنثراكنوز على ثمرة لوز"
      }
     ]
    },
