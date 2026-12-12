@@ -79609,7 +79609,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "نقص-الحديد-في-النجيليات",
@@ -81506,7 +81558,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "من-البرسيم-المرقط",
@@ -82361,10 +82465,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/chickpea-ascochyta-blight.jpg",
-    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-    "img_page": 5,
-    "imgs": [],
+    "img": "images/disease-crops/chickpea-bugwood-5475089.webp",
+    "img_source": "Bugwood.org / IPM Images — imgnum 5475089 — صورة تعليمية بالكريدت",
+    "img_page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5475089",
+    "imgs": [
+     {
+      "src": "images/disease-crops/chickpea-ascochyta-blight.jpg",
+      "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
+      "page": "5",
+      "caption": ""
+     }
+    ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على الحمص في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -82482,7 +82593,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "الصدأ-في-الحمص",
@@ -82630,7 +82793,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "لفحة-الستيمفيليوم-في-الحمص",
@@ -83213,7 +83428,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "عفن-الجذور-بالفيتوفثورا-في-الحمص",
@@ -83295,7 +83562,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "عفن-البذور-بالبيثيوم-في-الحمص",
@@ -86099,7 +86418,59 @@
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "img_source": "أرشيف صور الموقع (استخدام تعليمي)"
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "product_names": [
+     {
+      "product": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "rate": "100سم/3فدان",
+      "phi": 45,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": true
+     },
+     {
+      "product": "رادينت",
+      "active": "Spinetoram",
+      "active_ar": "سبينيتورام",
+      "rate": "65سم/3فدان",
+      "phi": 28,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": true
+     },
+     {
+      "product": "إييزو",
+      "active": "Indoxacarb",
+      "active_ar": "إندوكساكارب",
+      "rate": "60جم/فدان",
+      "phi": 60,
+      "page": 34,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 1,
+      "page": 72,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "ماتش",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "rate": "210سم/3فدان",
+      "phi": null,
+      "page": 52,
+      "registered_on": "قصب السكر",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "ضعف-التلقيح-وتكوين-كوز-مشوه-سن-العجوزه",
@@ -86323,7 +86694,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 14,
+      "page": 26,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "إميننت",
+      "active": "Tetraconazole",
+      "active_ar": "تيتراكونازول",
+      "rate": "100 سم3/100 لتر ماء",
+      "phi": 21,
+      "page": 26,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "إيرون",
+      "active": "Copper hydroxide + Copper oxychloride",
+      "active_ar": "هيدروكسيد النحاس + أوكسي كلوريد النحاس",
+      "rate": "325 جم/100 لتر ماء",
+      "phi": 10,
+      "page": 27,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "تندرو إكس",
+      "active": "Propiconazole + Trifloxystrobin",
+      "active_ar": "بروبيكونازول + تريفوكسيستروبين",
+      "rate": "250 سم3/فدان",
+      "phi": 45,
+      "page": 28,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "توبسني إم",
+      "active": "Thiophanate-methyl",
+      "active_ar": "ثيوفانات ميثيل",
+      "rate": "200جم/فدان",
+      "phi": 7,
+      "page": 26,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "تفحم-الرأس-في-الذرة",
@@ -86605,7 +87028,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "عفن-الحبوب-الفيوزاريومي-والجيبيريلا",
@@ -86697,7 +87172,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "التفحم-الشائع-في-الذرة",
@@ -87898,7 +88425,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "rate": "100سم/3فدان",
+      "phi": 45,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "إييزو",
+      "active": "Indoxacarb",
+      "active_ar": "إندوكساكارب",
+      "rate": "60جم/فدان",
+      "phi": 60,
+      "page": 34,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "رادينت",
+      "active": "Spinetoram",
+      "active_ar": "سبينيتورام",
+      "rate": "65سم/3فدان",
+      "phi": 28,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 1,
+      "page": 72,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "ماتش",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "rate": "210سم/3فدان",
+      "phi": null,
+      "page": 52,
+      "registered_on": "قصب السكر",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "ذبابة-الأورام-في-السمسم",
@@ -88625,7 +89204,59 @@
      "actives": [],
      "text": "المكافحة البكتيرية زراعية أساساً: تقاوي سليمة، منع الري العلوي، تعقيم الأدوات، وإزالة النباتات المصابة. المركبات النحاسية المسجّلة على المحصول بتقلل الانتشار في بداية الإصابة فقط.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 3,
+      "page": 162,
+      "registered_on": "الكانتالوب",
+      "on_this_crop": false
+     },
+     {
+      "product": "جامورا",
+      "active": "Tebuconazole + Trifloxystrobin",
+      "active_ar": "تيبوكونازول + تريفوكسيستروبين",
+      "rate": "30 جم/100 لتر ماء",
+      "phi": 7,
+      "page": 150,
+      "registered_on": "البطيخ",
+      "on_this_crop": false
+     },
+     {
+      "product": "ألوكيتا",
+      "active": "Chlorothalonil + Azoxystrobin",
+      "active_ar": "كلوروثالونيل + أزوكسيستروبين",
+      "rate": "250 سم3/100 لتر ماء",
+      "phi": 7,
+      "page": 162,
+      "registered_on": "الكانتالوب",
+      "on_this_crop": false
+     },
+     {
+      "product": "أوبن",
+      "active": "Chlorothalonil + Cymoxanil",
+      "active_ar": "كلوروثالونيل + سيموكسانيل",
+      "rate": "250 سم3/100 لتر ماء",
+      "phi": 3,
+      "page": 156,
+      "registered_on": "الشمام",
+      "on_this_crop": false
+     },
+     {
+      "product": "إكسيبشن",
+      "active": "Pyraclostrobin + Azoxystrobin + Difenoconazole + Dimethomorph",
+      "active_ar": "بيراكلوستروبين + أزوكسيستروبين + ديفينوكونازول + ديميثومورف",
+      "rate": "100 جم/100 لتر ماء",
+      "phi": 10,
+      "page": 154,
+      "registered_on": "بطيخ اللب",
+      "on_this_crop": false
+     }
+    ]
    }
   ]
  },
@@ -88916,7 +89547,59 @@
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "img_source": "أرشيف صور الموقع (استخدام تعليمي)"
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "product_names": [
+     {
+      "product": "ايكوبارت",
+      "active": "Pyraflufen-ethyl",
+      "active_ar": "بيرافلوفين إيثيل",
+      "rate": "200سم/3فدان",
+      "phi": 30,
+      "page": 288,
+      "registered_on": "البصل (الفتيل)",
+      "on_this_crop": false
+     },
+     {
+      "product": "سلكت سوبر",
+      "active": "Clethodim",
+      "active_ar": "كلوثوديم",
+      "rate": "1 لتر/فدان",
+      "phi": 5,
+      "page": 323,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "تاموكس إكس",
+      "active": "Flumetsulam + MCPA",
+      "active_ar": "فلوميتسولام + إم سي بي إيه",
+      "rate": "1 لتر/فدان",
+      "phi": 110,
+      "page": 311,
+      "registered_on": "الأرز",
+      "on_this_crop": false
+     },
+     {
+      "product": "جالنت سوبر",
+      "active": "Haloxyfop-P-methyl",
+      "active_ar": "هالوكسي فوب بي ميثيل",
+      "rate": "200سم/3فدان",
+      "phi": 35,
+      "page": 289,
+      "registered_on": "الثوم",
+      "on_this_crop": false
+     },
+     {
+      "product": "دريبل 1",
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "rate": "1.5 لتر/فدان",
+      "phi": 100,
+      "page": 310,
+      "registered_on": "الأرز",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "weed-milk-thistle",
@@ -90702,7 +91385,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "العفن-الأبيض-في-العدس",
@@ -91735,7 +92470,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "rate": "100سم/3فدان",
+      "phi": 45,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "إييزو",
+      "active": "Indoxacarb",
+      "active_ar": "إندوكساكارب",
+      "rate": "60جم/فدان",
+      "phi": 60,
+      "page": 34,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "رادينت",
+      "active": "Spinetoram",
+      "active_ar": "سبينيتورام",
+      "rate": "65سم/3فدان",
+      "phi": 28,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 1,
+      "page": 72,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "ماتش",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "rate": "210سم/3فدان",
+      "phi": null,
+      "page": 52,
+      "registered_on": "قصب السكر",
+      "on_this_crop": false
+     }
+    ]
    }
   ]
  },
@@ -94281,7 +95068,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": true
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "اعفان-الجذور-وموت-البادرات",
@@ -94515,7 +95354,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": true
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
@@ -98450,7 +99341,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": true
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": true
+     },
+     {
+      "product": "ماكسيم إكس إل",
+      "active": "Fludioxonil + Metalaxyl-M",
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل-إم",
+      "rate": "2سم /3كجم تقاوى 764",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": true
+     },
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "الاجذار",
@@ -105771,10 +106714,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/wheat-fusarium-head-blight.jpg",
-    "img_source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-    "img_page": 13,
-    "imgs": [],
+    "img": "images/disease-crops/wheat-bugwood-1573115.webp",
+    "img_source": "Bugwood.org / IPM Images — imgnum 1573115 — صورة تعليمية بالكريدت",
+    "img_page": "https://images.bugwood.org/browse/detail.cfm?imgnum=1573115",
+    "imgs": [
+     {
+      "src": "images/disease-crops/wheat-fusarium-head-blight.jpg",
+      "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
+      "page": "13",
+      "caption": ""
+     }
+    ],
     "registered_actives_on_crop": [
      "Azoxystrobin + Cyproconazole",
      "Carboxin",
@@ -107268,7 +108218,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "الاصفرار-الأسترالي-في-الكتان",
@@ -107625,7 +108627,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "rate": "100سم/3فدان",
+      "phi": 45,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "إييزو",
+      "active": "Indoxacarb",
+      "active_ar": "إندوكساكارب",
+      "rate": "60جم/فدان",
+      "phi": 60,
+      "page": 34,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "رادينت",
+      "active": "Spinetoram",
+      "active_ar": "سبينيتورام",
+      "rate": "65سم/3فدان",
+      "phi": 28,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 1,
+      "page": 72,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "ماتش",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "rate": "210سم/3فدان",
+      "phi": null,
+      "page": 52,
+      "registered_on": "قصب السكر",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "الدودة-القارضة-ذات-الظهر-الأحمر-في-الكتان",
@@ -107726,7 +108780,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "rate": "100سم/3فدان",
+      "phi": 45,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "إييزو",
+      "active": "Indoxacarb",
+      "active_ar": "إندوكساكارب",
+      "rate": "60جم/فدان",
+      "phi": 60,
+      "page": 34,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "رادينت",
+      "active": "Spinetoram",
+      "active_ar": "سبينيتورام",
+      "rate": "65سم/3فدان",
+      "phi": 28,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 1,
+      "page": 72,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "ماتش",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "rate": "210سم/3فدان",
+      "phi": null,
+      "page": 52,
+      "registered_on": "قصب السكر",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "أضرار-مبيدات-الحشائش-في-الكتان",
@@ -107753,7 +108859,59 @@
      "actives": [],
      "text": "الحالة اضطراب فسيولوجي مش مرض معدٍ، ومش بتتعالج بمبيد. العلاج ضبط الري والتسميد ومواعيد الزراعة وتجنب الإجهاد الحراري والملوحة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "ايكوبارت",
+      "active": "Pyraflufen-ethyl",
+      "active_ar": "بيرافلوفين إيثيل",
+      "rate": "200سم/3فدان",
+      "phi": 30,
+      "page": 288,
+      "registered_on": "البصل (الفتيل)",
+      "on_this_crop": false
+     },
+     {
+      "product": "سلكت سوبر",
+      "active": "Clethodim",
+      "active_ar": "كلوثوديم",
+      "rate": "1 لتر/فدان",
+      "phi": 5,
+      "page": 323,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "تاموكس إكس",
+      "active": "Flumetsulam + MCPA",
+      "active_ar": "فلوميتسولام + إم سي بي إيه",
+      "rate": "1 لتر/فدان",
+      "phi": 110,
+      "page": 311,
+      "registered_on": "الأرز",
+      "on_this_crop": false
+     },
+     {
+      "product": "جالنت سوبر",
+      "active": "Haloxyfop-P-methyl",
+      "active_ar": "هالوكسي فوب بي ميثيل",
+      "rate": "200سم/3فدان",
+      "phi": 35,
+      "page": 289,
+      "registered_on": "الثوم",
+      "on_this_crop": false
+     },
+     {
+      "product": "دريبل 1",
+      "active": "Bentazone",
+      "active_ar": "بنتازون",
+      "rate": "1.5 لتر/فدان",
+      "phi": 100,
+      "page": 310,
+      "registered_on": "الأرز",
+      "on_this_crop": false
+     }
+    ]
    }
   ]
  },
@@ -118237,7 +119395,59 @@
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "img_source": "أرشيف صور الموقع (استخدام تعليمي)"
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوى",
+      "phi": 160,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "البياض-الدقيقي",
@@ -118812,7 +120022,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 14,
+      "page": 26,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "إميننت",
+      "active": "Tetraconazole",
+      "active_ar": "تيتراكونازول",
+      "rate": "100 سم3/100 لتر ماء",
+      "phi": 21,
+      "page": 26,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "إيرون",
+      "active": "Copper hydroxide + Copper oxychloride",
+      "active_ar": "هيدروكسيد النحاس + أوكسي كلوريد النحاس",
+      "rate": "325 جم/100 لتر ماء",
+      "phi": 10,
+      "page": 27,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "تندرو إكس",
+      "active": "Propiconazole + Trifloxystrobin",
+      "active_ar": "بروبيكونازول + تريفوكسيستروبين",
+      "rate": "250 سم3/فدان",
+      "phi": 45,
+      "page": 28,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     },
+     {
+      "product": "توبسني إم",
+      "active": "Thiophanate-methyl",
+      "active_ar": "ثيوفانات ميثيل",
+      "rate": "200جم/فدان",
+      "phi": 7,
+      "page": 26,
+      "registered_on": "بنجر السكر",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "سرطان-الساق-بالفوموبسيس-في-عباد-الشمس",
@@ -119819,7 +121081,59 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "product_names": [
+     {
+      "product": "سكور",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 22,
+      "page": 58,
+      "registered_on": "الفول السوداني",
+      "on_this_crop": false
+     },
+     {
+      "product": "اليفن",
+      "active": "Fludioxonil + Tebuconazole",
+      "active_ar": "فلوديوكسونيل + تيبوكونازول",
+      "rate": "1سم /3كجم تقاوي",
+      "phi": 120,
+      "page": 4,
+      "registered_on": "القمح",
+      "on_this_crop": false
+     },
+     {
+      "product": "دوفيكس",
+      "active": "Azoxystrobin + Tebuconazole",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول",
+      "rate": "1سم/3لرت ماء",
+      "phi": 45,
+      "page": 81,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     },
+     {
+      "product": "فاجنو إكسرتا",
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 2,
+      "page": 231,
+      "registered_on": "العنب",
+      "on_this_crop": false
+     },
+     {
+      "product": "مون كت",
+      "active": "Flutolanil",
+      "active_ar": "فلوتولانيل",
+      "rate": "2جم /كجم تقاوى",
+      "phi": null,
+      "page": 38,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     }
+    ]
    }
   ]
  },
@@ -120034,7 +121348,59 @@
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "img_source": "أرشيف صور الموقع (استخدام تعليمي)"
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "product_names": [
+     {
+      "product": "أورتس",
+      "active": "Fenpyroximate",
+      "active_ar": "فينبيروكسيميت",
+      "rate": "200سم/3فدان",
+      "phi": 12,
+      "page": 62,
+      "registered_on": "فول الصويا",
+      "on_this_crop": true
+     },
+     {
+      "product": "كونكور",
+      "active": "Spirodiclofen",
+      "active_ar": "سبيروديكلوفين",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7,
+      "page": 245,
+      "registered_on": "نخيل السايكس",
+      "on_this_crop": false
+     },
+     {
+      "product": "ماكوميت",
+      "active": "Hexythiazox",
+      "active_ar": "هيكسيثيازوكس",
+      "rate": "20 جم/100 لتر ماء",
+      "phi": 3,
+      "page": 147,
+      "registered_on": "البطيخ",
+      "on_this_crop": false
+     },
+     {
+      "product": "أورتس سوبر",
+      "active": "Fenpyroximate",
+      "active_ar": "فينبيروكسيميت",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 14,
+      "page": 257,
+      "registered_on": "التفاح",
+      "on_this_crop": false
+     },
+     {
+      "product": "سولو",
+      "active": "Bifenazate",
+      "active_ar": "بيفينازات",
+      "rate": "80 سم3/100 لتر ماء",
+      "phi": 5,
+      "page": 77,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "اللفحة-الهوائية-في-فول-الصويا",
@@ -121894,7 +123260,59 @@
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "img_source": "أرشيف صور الموقع (استخدام تعليمي)"
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "product_names": [
+     {
+      "product": "ماتش",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "rate": "210سم/3فدان",
+      "phi": null,
+      "page": 52,
+      "registered_on": "قصب السكر",
+      "on_this_crop": true
+     },
+     {
+      "product": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "rate": "100سم/3فدان",
+      "phi": 45,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "إييزو",
+      "active": "Indoxacarb",
+      "active_ar": "إندوكساكارب",
+      "rate": "60جم/فدان",
+      "phi": 60,
+      "page": 34,
+      "registered_on": "القطن",
+      "on_this_crop": false
+     },
+     {
+      "product": "رادينت",
+      "active": "Spinetoram",
+      "active_ar": "سبينيتورام",
+      "rate": "65سم/3فدان",
+      "phi": 28,
+      "page": 48,
+      "registered_on": "الذرة الشامية",
+      "on_this_crop": false
+     },
+     {
+      "product": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 1,
+      "page": 72,
+      "registered_on": "الطماطم",
+      "on_this_crop": false
+     }
+    ]
    },
    {
     "id": "عفن-الجذور-في-قصب-السكر",
