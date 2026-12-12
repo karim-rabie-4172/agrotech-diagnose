@@ -127850,19 +127850,19 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/c11_powdery_mildew_papaya_5357067.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "Queensland Department of Primary Industries — Papaw Information Kit: Problem Solver (Agrilink، إعادة طبع 2000)",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 5357067 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5357067). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5357067",
     "symptoms_source": "",
     "differ": "الفرق عن البياض الزغبي: الدقيقي مسحوق أبيض جاف على السطح العلوي للورقة وبينتشر بالهوا، والزغبي بقع صفراء على العلوي وخيوط بيضاء على السفلي وبيحتاج رطوبة عالية وندى.",
     "imgs": [
      {
-      "src": "images/disease-crops/papaya-powdery-mildew-fruit.jpg",
-      "source": "Queensland Department of Primary Industries — Papaw Information Kit: Problem Solver (Agrilink، إعادة طبع 2000)",
-      "page": 14,
-      "caption": "البياض الدقيقي على ثمرة باباظ (Sphaerotheca humuli)"
+      "src": "images/disease-crops/c11_powdery_mildew_papaya_5357067.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 5357067 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5357067). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5357067",
+      "caption": "البياض الدقيقي على ورقة باباي (Oidium caricae)"
      }
     ],
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -141272,10 +141272,18 @@
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [],
-    "hidden_low_res": true,
-    "hidden_reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها",
-    "product_names": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/c11_bacterial_spot_fig_leaf_5614234.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 5614234 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5614234). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5614234",
+      "caption": "التبقع البكتيري على ورقة تين"
+     }
+    ],
+    "product_names": [],
+    "img": "images/disease-crops/c11_bacterial_spot_fig_leaf_5614234.jpg",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 5614234 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5614234). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5614234"
    },
    {
     "id": "التربس",
@@ -190291,11 +190299,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/c11_anthracnose_apricot_fruit_0656095.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 0656095 (https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095",
     "symptoms_source": "",
     "differ": "الفرق عن العفن البني (مونيليا): الأنثراكنوز بقع غائرة داكنة بمراكز برتقالية وترتيب دائري على الثمرة، والعفن البني بقع بنية طرية بتطلع منها كتل رمادية وتظهر غالبًا على الثمار الناضجة.",
     "registered_actives_on_crop": [
@@ -190542,6 +190550,14 @@
        "FRAC 9"
       ],
       "registered_on": "العنب"
+     }
+    ],
+    "imgs": [
+     {
+      "src": "images/disease-crops/c11_anthracnose_apricot_fruit_0656095.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 0656095 (https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095",
+      "caption": "الأنثراكنوز على ثمار المشمش"
      }
     ]
    },
@@ -191355,11 +191371,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/c11_grey_mould_apricot_blossom_0656095.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 0656095 (https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095",
     "symptoms_source": "",
     "differ": "الفرق عن العفن الطري: الرمادي طبقة رمادية مخملية على الأنسجة الميتة وبيفضل جاف، والطري تعفن مائي برائحة حامضة وانهيار سريع للأنسجة.",
     "registered_actives_on_crop": [
@@ -191447,6 +191463,14 @@
       "phi": null,
       "group": [],
       "registered_on": "الفلفل"
+     }
+    ],
+    "imgs": [
+     {
+      "src": "images/disease-crops/c11_grey_mould_apricot_blossom_0656095.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 0656095 (https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0656095",
+      "caption": "العفن الرمادي على ثمار مشمش (Botrytis cinerea)"
      }
     ]
    },
