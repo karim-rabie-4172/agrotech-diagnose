@@ -23,7 +23,9 @@
     "img": "images/disease-crops/alternaria-leaf-spots.webp?v=625",
     "symptoms_source": "وصف قياسي للتبقع الألترناري على الباذنجان",
     "registered_actives_on_crop": [],
-    "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده."
+    "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5362697"
    },
    {
     "id": "bacterial_wilt",
@@ -135,8 +137,8 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/eggplant-vert.jpg",
-    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-    "img_page": "ذبول فيرتيسيليوم على الباذنجان",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5365933",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده."
    },
@@ -468,8 +470,8 @@
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي للتربس",
     "img": "images/disease-crops/tomato-thrips.jpg",
-    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-    "img_page": "حشرات التربس (western flower thrips) على سطح ورقة",
+    "img_source": "IPM Images / Bugwood.org — imgnum 1327077 — صورة: Alton N. Sparks, Jr. (Thrips tabaci)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1327077",
     "registered_actives_on_crop": [
      "Etofenprox"
     ],
@@ -5169,7 +5171,9 @@
      "Indoxacarb",
      "Lambda-cyhalothrin",
      "Lufenuron"
-    ]
+    ],
+    "img_source": "IPM Images / Bugwood.org — imgnum 5365618 — صورة: Howard F. Schwartz (Alternaria alternata)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5365618"
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق",
@@ -9086,7 +9090,9 @@
      "Fludioxonil 8.4% + Thiamethoxam 33.6%"
     ],
     "actives_note": "مستحضرات مسجّلة في كتاب لجنة المبيدات على البطاطس، والاسم جنب كل مستحضر هو المرض المسجّل عليه. راجع الملصق ورقم التسجيل قبل الرش.",
-    "registered_actives_on_crop_kind": []
+    "registered_actives_on_crop_kind": [],
+    "img_source": "IPM Images / Bugwood.org — imgnum 1578395 — صورة: Gerald Holmes (Phytophthora erythroseptica)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1578395"
    },
    {
     "id": "gibberellin-injury",
@@ -17203,7 +17209,9 @@
      "Boscalid 25% + Pyraclostrobin 13%",
      "Hymexazol"
     ],
-    "actives_note": "مستحضرات مسجّلة في كتاب لجنة المبيدات على الطماطم، والاسم جنب كل مستحضر هو المرض المسجّل عليه. راجع الملصق ورقم التسجيل قبل الرش."
+    "actives_note": "مستحضرات مسجّلة في كتاب لجنة المبيدات على الطماطم، والاسم جنب كل مستحضر هو المرض المسجّل عليه. راجع الملصق ورقم التسجيل قبل الرش.",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5427718 — صورة: Cheryl Kaiser (Botrytis cinerea)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5427718"
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -20663,7 +20671,9 @@
     "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
     "img": "images/disease-crops/tomato-canker.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
-    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 132"
+    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 132",
+    "img_source": "IPM Images / Bugwood.org — imgnum 1263093 — صورة: Heinz USA (Clavibacter michiganensis ssp. michiganensis)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1263093"
    },
    {
     "id": "نخر-لب-الساق",
@@ -20702,7 +20712,9 @@
      "Metalaxyl-M"
     ],
     "actives_note": "مواد فعالة مسجّلة على الطماطم عموماً، مش على «نخر لب الساق» بالتحديد — أكّد التسجيل على الآفة دي من الملصق أو من دليل المستحضرات قبل الرش. مفيش معدل ولا فترة أمان هنا لأن مفيش صف مسجّل على الآفة دي في جداول اللجنة.",
-    "registered_actives_on_crop_kind": []
+    "registered_actives_on_crop_kind": [],
+    "img_source": "IPM Images / Bugwood.org — imgnum 1634233 — صورة: Penn State Department of Plant Pathology & Environmental Microbiology Archives (Pseudomonas corrugata)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1634233"
    },
    {
     "id": "التبقع-البكتيري",
@@ -20734,7 +20746,9 @@
       "source": "مكتبة صور الموقع (images/disease-crops)",
       "caption": "تبقع بكتيري: نقط غامقة صغيرة على الأوراق"
      }
-    ]
+    ],
+    "img_source": "IPM Images / Bugwood.org — imgnum 5365236 — صورة: Howard F. Schwartz (Pseudomonas syringae pv. syringae)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5365236"
    },
    {
     "id": "العفن-الطري-البكتيري",
@@ -20914,7 +20928,9 @@
      "Copper oxychloride",
      "Mancozeb",
      "Metalaxyl"
-    ]
+    ],
+    "img_source": "IPM Images / Bugwood.org — imgnum 5368790 — صورة: Paul Bachi (Septoria lycopersici)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5368790"
    },
    {
     "id": "عفن-فوما",
@@ -21183,8 +21199,8 @@
     "img": "images/disease-crops/tomato-thrips.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 34",
-    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-    "img_page": "حشرات التربس على سطح ورقة",
+    "img_source": "IPM Images / Bugwood.org — imgnum 0177100 — صورة: P.M.J. Ramakers (Frankliniella occidentalis)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0177100",
     "registered_actives_on_crop": [
      "Acetamiprid",
      "Afidopyropen",
@@ -21218,8 +21234,8 @@
     "img": "images/disease-crops/aphid.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 36",
-    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-    "img_page": "حشرة من خضراء على ورقة",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5364139 — صورة: Whitney Cranshaw (Macrosiphum euphorbiae)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364139",
     "imgs": [],
     "registered_actives_on_crop": [
      "Acetamiprid",
@@ -21266,7 +21282,9 @@
      "Afidopyropen",
      "Azadirachtin",
      "Buprofezin"
-    ]
+    ],
+    "img_source": "IPM Images / Bugwood.org — imgnum 0725072 — صورة: National Plant Protection Organization, the Netherlands (Liriomyza huidobrensis)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0725072"
    },
    {
     "id": "فيروسات-البوتي",
@@ -22799,8 +22817,8 @@
     "products": [],
     "products_note": "فيروسات مفيش لها مستحضرات مسجّلة في جداول لجنة المبيدات ٢٠٢٦ (مفيش مجموعة فيروسات أصلاً). الوقاية هي المكافحة.",
     "img": "images/disease-crops/pepper-tobamovirus.jpg",
-    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
-    "img_page": 194,
+    "img_source": "IPM Images / Bugwood.org — imgnum 1497032 — صورة: University of Georgia Plant Pathology (Tobamovirus TMV)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1497032",
     "registered_actives_on_crop": [],
     "actives_note": "مفيش مواد فعالة من نفس نوع المشكلة مسجّلة على الفلفل في جداول اللجنة. راجع دليل المستحضرات وملصق العبوة، والاعتماد على المكافحة الزراعية والحيوية."
    },
@@ -22874,8 +22892,8 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/pepper-alternaria-fruit-rot.jpg",
-    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
-    "img_page": 152,
+    "img_source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.)",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5362697",
     "registered_actives_on_crop": [
      "Cyprodinil 37.5% + Fludioxanil 25%"
     ],
