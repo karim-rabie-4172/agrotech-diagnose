@@ -1033,7 +1033,9 @@
     "products_note": "مفيش مستحضر مسجّل على البروكلي للتبقع الحلقي في توصيات لجنة المبيدات.",
     "img": "images/disease-crops/broccoli-ringspot.jpg",
     "img_source": "AHDB — Brassica diseases (best-practice guide)",
-    "img_page": 34
+    "img_page": 34,
+    "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ٣٣",
+    "imgs": []
    },
    {
     "id": "الصدأ-الأبيض-البروكلي",
@@ -1148,25 +1150,6 @@
     "img": "images/disease-crops/brass-sclerotinia.jpg",
     "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٨ (الكرنبيات)",
     "img_page": 16
-   },
-   {
-    "id": "التبقع-الحلقي-البروكلي-2",
-    "name_ar": "التبقع الحلقي (Ring Spot)",
-    "name_en": "Ringspot",
-    "scientific": "Mycosphaerella brassicicola",
-    "kind": "مرض فطري",
-    "symptoms": "بقع رمادية أو بنية فاتحة في أولها، وبتغمق على الأوراق الكبيرة.\nجوا البقعة حلقات من أجسام ثمرية سوداء صغيرة في دوائر متداخلة.\nفي الإصابة الشديدة بتقل كفاءة التمثيل الضوئي وبيقل المحصول.",
-    "timing": "بينشط مع الأمطار والرطوبة العالية.",
-    "control": {
-     "cultural": "دورة زراعية، تقليب البقايا، وإزالة الأوراق المصابة."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ٣٣",
-    "img": "images/disease-crops/brass-ringspot.jpg",
-    "img_source": "Washington State University — PNW Vegetable Extension Group, Brassicaceae Photo Gallery (mtvernon.wsu.edu)",
-    "img_page": "التبقع الحلقي (ring spot) على ورقة كرنبية"
    },
    {
     "id": "الفوما-البروكلي",
@@ -9298,7 +9281,8 @@
       "page": "https://ipm.ucanr.edu/PMG/C/I-HO-CELA-CO.015.html",
       "caption": "عفن أسود (سوخ) على القنابات فوق ندوة العسل"
      }
-    ]
+    ],
+    "symptoms_source": "وصف قياسي للمن"
    },
    {
     "id": "البياض-الدقيقي-الخرشوف",
@@ -9379,22 +9363,6 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي للتبقع الألترناري"
-   },
-   {
-    "id": "المن-الخرشوف-2",
-    "name_ar": "المن",
-    "name_en": "Aphids",
-    "scientific": "Aphis fabae",
-    "kind": "حشرة",
-    "symptoms": "تجمعات كثيفة من حشرات صغيرة على القمم النامية وأسفل الأوراق.\nتجعد والتواء الأوراق الحديثة وتقزم القمم.\nإفراز عسلي لزج ينمو عليه العفن الأسود.\nتساقط البراعم والأزهار في الإصابة الشديدة.",
-    "timing": "بينشط في الربيع والخريف وفي الجو المعتدل؛ الفحص الأسبوعي للقمم النامية.",
-    "control": {
-     "cultural": "مكافحة الحشائش، تجنب الزيادة السمادية النيتروجينية، إزالة الأجزاء شديدة الإصابة، والحفاظ على الأعداء الحيوية."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي للمن"
    },
    {
     "id": "البزاق-الخرشوف",
@@ -11419,7 +11387,8 @@
       "source": "مكتبة صور الموقع (images/disease-crops)",
       "caption": "بقع زاوية على أوراق الخيار"
      }
-    ]
+    ],
+    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.1a/b) + UMass دليل القرعيات ص ٣٦"
    },
    {
     "id": "التربس",
@@ -12701,45 +12670,9 @@
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/cucumber-bacterial-wilt.jpg",
     "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 33
-   },
-   {
-    "id": "التبقع-الزاوي-الخيار",
-    "name_ar": "التبقع الزاوي البكتيري",
-    "name_en": "Angular leaf spot",
-    "scientific": "Pseudomonas syringae pv. lachrymans",
-    "kind": "مرض بكتيري",
-    "symptoms": "بقع مائية زاوية محدودة بعروق الورقة الثانوية.\nالبقع بتجف وبتتحول لبنية وبتسقط فبتخلي الورقة ممزقة (shot-hole).\nهالة صفراء حوالين اللطع.\nعلى الثمار بقع غائرة ممكن توصل لتعفن داخلي.",
-    "timing": "بيحب الجو الدافئ الرطب؛ بينتقل بالتقاوي وبالرش وبالحشرات.",
-    "control": {
-     "cultural": "تقاوي سليمة، دورة زراعية، تجنب الري العلوي والعمل في الحقل وهو مبلول، وإزالة البقايا."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "img": "images/disease-crops/cucumber-als.jpg",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
-    "img_page": 1,
-    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.1a/b) + UMass دليل القرعيات ص ٣٦"
-   },
-   {
-    "id": "ذبول-الافرع-البكتيري-الخيار",
-    "name_ar": "ذبول الأفرع البكتيري",
-    "name_en": "Bacterial wilt",
-    "scientific": "Erwinia tracheiphila",
-    "kind": "مرض بكتيري",
-    "symptoms": "ذبول مفاجئ لفرع أو للنبات كله في عز النهار.\nالأوراق بتجف وتبقى بنية-خضراء.\nعند قطع الساق: عصارة لزجة بتطلع خيوط لما تفصل النصين.\nبينتشر بخنفساء القرعيات.",
-    "timing": "بيظهر مع نشاط خنفساء القرعيات في الجو الدافئ.",
-    "control": {
-     "cultural": "مكافحة خنفساء القرعيات (الناقل)، إزالة النباتات المصابة فوراً، وأصناف مقاومة."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "img": "images/disease-crops/cucumber-bacterial-wilt.jpg",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
-    "img_page": 1,
-    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.2a/b)"
+    "img_page": 33,
+    "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.2a/b)",
+    "imgs": []
    }
   ],
   "gallery": [
@@ -22806,21 +22739,6 @@
     "img_page": 9
    },
    {
-    "id": "التبقع-الالترناري-اللفت",
-    "name_ar": "التبقع الألترناري",
-    "name_en": "Alternaria leaf spot",
-    "scientific": "Alternaria brassicae / A. brassicicola",
-    "kind": "مرض فطري",
-    "symptoms": "بقع بنية دائرية بحلقات متداخلة وحواليها هالة صفراء.\nالبقع بتكبر لـ٢ سم ومركزها بيرتفع.\nالأوراق المصابة بتصفر وبتسقط.",
-    "timing": "الأعراض بعد ٢–٥ أيام من العدوى في الجو الرطب.",
-    "control": {
-     "cultural": "تقاوي سليمة، تقليب البقايا، دورة زراعية، وفحص أسبوعي."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات."
-   },
-   {
     "id": "التبقع-الداكن-اللفت",
     "name_ar": "التبقع الداكن (ألترناريا)",
     "name_en": "Dark leaf spot",
@@ -22837,7 +22755,8 @@
     "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ١٢",
     "img": "images/disease-crops/cabbage-alternaria.jpg",
     "img_source": "AHDB — Brassica diseases (best-practice guide)",
-    "img_page": 12
+    "img_page": 12,
+    "imgs": []
    },
    {
     "id": "الصدأ-الابيض-اللفت",
@@ -29007,8 +28926,8 @@
    {
     "id": "اعفان-الجذور-وموت-البادرات",
     "name_ar": "أعفان الجذور وموت البادرات",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Root rot / damping-off",
+    "scientific": "Pythium / Rhizoctonia spp.",
     "kind": "مرض فطري",
     "symptoms": "موت البادرات قبل أو بعد الإنبات وفراغات في الصفوف،\nتقرحات بنية عند قاعدة الساق عند سطح التربة،\nاصفرار وذبول الأوراق السفلية ثم النبات بالكامل،\nالجذور بنية متعفنة وسهلة النزع من التربة،\nالانتشار في البقع المنخفضة الرطبة وبعد الري الغزير.",
     "timing": "يظهر بعد الزراعة مباشرة وفي الجو البارد الرطب أو مع الري الزائد.",
@@ -29049,8 +28968,10 @@
       "reg_no": "5527"
      }
     ],
-    "products_note": "",
-    "img": "images/disease-crops/faba-fusarium-root.webp?v=616"
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "img": "images/disease-crops/faba-fusarium-root.webp?v=616",
+    "symptoms_source": "وصف قياسي لأعفان الجذور",
+    "imgs": []
    },
    {
     "id": "التبقع-البني",
@@ -29342,22 +29263,6 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي لنيماتودا تعقد الجذور"
-   },
-   {
-    "id": "اعفان-الجذور-الفول",
-    "name_ar": "أعفان الجذور وموت البادرات",
-    "name_en": "Root rot / damping-off",
-    "scientific": "Pythium / Rhizoctonia spp.",
-    "kind": "مرض فطري",
-    "symptoms": "موت البادرات قبل أو بعد الإنبات وفراغات في الصفوف.\nتقرحات بنية عند قاعدة الساق.\nالجذور بنية ومتعفنة وسهلة النزع.",
-    "timing": "بيزيد في التربة الباردة أو الغدقة.",
-    "control": {
-     "cultural": "تربة جيدة الصرف، تجنب الإغراق، معاملة التقاوي، وتشميس التربة."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لأعفان الجذور"
    },
    {
     "id": "الديدان-القارضة-الفول",
@@ -35158,7 +35063,8 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لدودة ورق القطن"
+    "symptoms_source": "وصف قياسي لدودة ورق القطن",
+    "imgs": []
    },
    {
     "id": "التربس-الكركديه",
@@ -35287,22 +35193,6 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي للبزاقات"
-   },
-   {
-    "id": "دودة-ورق-القطن-الكركديه-2",
-    "name_ar": "دودة ورق القطن",
-    "name_en": "Cotton leafworm",
-    "scientific": "Spodoptera littoralis",
-    "kind": "حشرة",
-    "symptoms": "يرقات بتأكل الأوراق من الحواف وبتسيبها مثقبة.\nبؤر إصابة صغيرة بتكبر.\nاليرقات الكبيرة بتقرض الورق بالكامل.",
-    "timing": "يزداد النشاط من مايو حتى أكتوبر.",
-    "control": {
-     "cultural": "حرث وتشميس التربة، إزالة البقايا، فحص دوري، وجمع اليرقات."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لدودة ورق القطن"
    },
    {
     "id": "نقص-المغنيسيوم-الكركديه",
@@ -41841,7 +41731,9 @@
     "products_note": "مفيش مستحضر مسجّل على البطيخ للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
     "img": "images/disease-crops/melon-bacterial-wilt.jpg",
     "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 35
+    "img_page": 35,
+    "symptoms_source": "وصف قياسي لذبول الأفرع البكتيري",
+    "imgs": []
    },
    {
     "id": "الجرب-البطيخ",
@@ -41925,22 +41817,6 @@
     "img": "images/disease-crops/cucumber-beetles.jpg",
     "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
     "img_page": 10
-   },
-   {
-    "id": "ذبول-الافرع-البطيخ",
-    "name_ar": "ذبول الأفرع البكتيري",
-    "name_en": "Bacterial wilt",
-    "scientific": "Erwinia tracheiphila",
-    "kind": "مرض بكتيري",
-    "symptoms": "ذبول مفاجئ لفرع أو للنبات كله في عز النهار.\nالأوراق بتجف وتبقى بنية-خضراء.\nعند قطع الساق: عصارة لزجة بتطلع خيوط لما تفصل النصين.",
-    "timing": "بيظهر مع نشاط خنفساء القرعيات في الجو الدافئ.",
-    "control": {
-     "cultural": "مكافحة خنفساء القرعيات (الناقل)، إزالة النباتات المصابة فوراً، وأصناف مقاومة."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي لذبول الأفرع البكتيري"
    },
    {
     "id": "حفار-ساق-البطيخ",
@@ -49656,7 +49532,8 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي للتربس"
+    "symptoms_source": "وصف قياسي للتربس",
+    "imgs": []
    },
    {
     "id": "لفحة-الشمس-الفراولة",
@@ -49769,22 +49646,6 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي لتعفن الريزوبس"
-   },
-   {
-    "id": "التربس-الفراولة-2",
-    "name_ar": "التربس",
-    "name_en": "Thrips",
-    "scientific": "Frankliniella occidentalis",
-    "kind": "حشرة",
-    "symptoms": "خطوط فضية وبرقشة على الأوراق والبراعم.\nحشرات دقيقة طويلة في الأزهار.\nتشوه وقلة عقد.",
-    "timing": "بينشط في الجو الحار الجاف.",
-    "control": {
-     "cultural": "مكافحة الحشائش، الفحص الدوري، ومصائد لاصقة زرقاء."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي للتربس"
    },
    {
     "id": "اضرار-مبيدات-الفراولة",
