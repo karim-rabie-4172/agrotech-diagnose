@@ -1,419 +1,188 @@
 {
  "updated": "2026-12-12",
  "min_width_px": 700,
- "count": 59,
- "note": "مداخل مخفية لأن الصورة المتاحة أقل من 700 بكسل أو غير واضحة؛ محتاجة صورة بديلة",
+ "count": 26,
+ "note": "مداخل مخفية: الصورة المتاحة أقل من 700 بكسل أو غير مطابقة للمرض/الآفة؛ محتاجة صورة بديلة واضحة",
  "entries": [
-  {
-   "crop": "citrus",
-   "id": "الانثراكنوز",
-   "name": "",
-   "scientific": "Colletotrichum gloeosporioides",
-   "old_img": "images/disease-crops/citrus-anthracnose.jpg"
-  },
   {
    "crop": "mango",
    "id": "gummosis",
-   "name": "",
+   "name": "التقرح والصمغ (اللكوي)",
    "scientific": "Lasiodiplodia theobromae",
    "old_img": "images/disease-crops/mango-gummosis-bark.webp?v=571"
   },
   {
-   "crop": "mango",
-   "id": "انثراكنوز-الثمار",
-   "name": "",
-   "scientific": "Colletotrichum gloeosporioides",
-   "old_img": "images/disease-crops/mango-anthracnose-fruit.jpg"
-  },
-  {
-   "crop": "grape",
-   "id": "اعفان-الثمار",
-   "name": "",
-   "scientific": "Botrytis cinerea / Aspergillus niger",
-   "old_img": "images/disease-crops/grape-sour-rot.jpg"
-  },
-  {
-   "crop": "grape",
-   "id": "الانثراكنوز",
-   "name": "",
-   "scientific": "Elsinoë ampelina",
-   "old_img": "images/disease-crops/grape-anthracnose-cane.jpg"
-  },
-  {
-   "crop": "apple",
-   "id": "الجرب",
-   "name": "",
-   "scientific": "Venturia inaequalis",
-   "old_img": "images/disease-crops/apple-scab.jpg"
-  },
-  {
-   "crop": "apple",
-   "id": "العفن-المر",
-   "name": "",
-   "scientific": "Colletotrichum gloeosporioides / C. acutatum",
-   "old_img": "images/disease-crops/apple-bitter-rot.jpg"
-  },
-  {
-   "crop": "apple",
-   "id": "لسعة-الشمس",
-   "name": "",
-   "scientific": "",
-   "old_img": "images/disease-crops/apple-sunburn-fruit.jpg"
-  },
-  {
    "crop": "peach",
    "id": "البياض-الدقيقي",
-   "name": "",
+   "name": "البياض الدقيقى",
    "scientific": "Podosphaera pannosa",
    "old_img": "images/disease-crops/peach-powdery-mildew-fruit.webp"
   },
   {
-   "crop": "peach",
-   "id": "الانثراكنوز",
-   "name": "",
-   "scientific": "Colletotrichum gloeosporioides",
-   "old_img": "images/disease-crops/peach-anthracnose.jpg"
-  },
-  {
-   "crop": "peach",
-   "id": "عفن-التاج",
-   "name": "",
-   "scientific": "Phytophthora spp.",
-   "old_img": "images/disease-crops/peach-phytophthora-crown-rot.jpg"
-  },
-  {
-   "crop": "guava",
-   "id": "الانثراكنوز",
-   "name": "",
-   "scientific": "Colletotrichum gloeosporioides",
-   "old_img": "images/disease-crops/guava-anthracnose.jpg"
-  },
-  {
    "crop": "guava",
    "id": "كانكر-الافرع",
-   "name": "",
+   "name": "تدهور الأفرع (بستالوتيوبسيس)",
    "scientific": "Pestalotiopsis psidii / Lasiodiplodia theobromae",
    "old_img": "images/disease-crops/guava-pestalotiopsis-canker.jpg"
   },
   {
    "crop": "guava",
    "id": "نقص-البورون",
-   "name": "",
+   "name": "نقص البورون",
    "scientific": "",
    "old_img": "images/disease-crops/guava-boron-deficiency.jpg"
   },
   {
    "crop": "guava",
-   "id": "موت-البادرات",
-   "name": "",
-   "scientific": "Rhizoctonia solani / Pythium spp.",
-   "old_img": "images/disease-crops/guava-damping-off.jpg"
-  },
-  {
-   "crop": "guava",
    "id": "دودة-القلف",
-   "name": "",
+   "name": "دودة القلف (حفار القلف)",
    "scientific": "Indarbela spp.",
    "old_img": "images/disease-crops/guava-bark-eating-caterpillar.jpg"
   },
   {
    "crop": "olive",
-   "id": "عفن-الجذور",
-   "name": "",
-   "scientific": "Phytophthora spp. / Armillaria mellea",
-   "old_img": "images/disease-crops/olive-phytophthora-root-rot.jpg"
-  },
-  {
-   "crop": "olive",
    "id": "عفن-الطرف-القمي",
-   "name": "",
+   "name": "عفن الطرف القمي (الطرف اللين)",
    "scientific": "",
    "old_img": "images/disease-crops/olive-apical-end-rot.jpg"
   },
   {
    "crop": "pear",
-   "id": "التربس",
-   "name": "",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "old_img": "images/disease-crops/pear-thrips.jpg"
-  },
-  {
-   "crop": "pear",
    "id": "التبقع-المر",
-   "name": "",
+   "name": "التبقع المر (نقص الكالسيوم)",
    "scientific": "",
    "old_img": "images/disease-crops/pear-blossom-blast.jpg"
   },
   {
    "crop": "datepalm",
    "id": "dust_mite",
-   "name": "",
+   "name": "حلم الغبار",
    "scientific": "Oligonychus afrasiaticus",
    "old_img": "images/disease-crops/datepalm-dust-mite-hires.jpg"
   },
   {
    "crop": "datepalm",
    "id": "عفن-ثمار-البلح",
-   "name": "",
+   "name": "أعفان ثمار البلح",
    "scientific": "Aspergillus spp. / Alternaria spp. / Penicillium spp.",
    "old_img": "images/disease-crops/datepalm-fruit-rot.jpg"
   },
   {
    "crop": "datepalm",
    "id": "عثة-الثمار",
-   "name": "",
+   "name": "عثة الثمار (دودة البلح)",
    "scientific": "Ectomyelois ceratoniae",
    "old_img": "images/disease-crops/datepalm-lesser-date-moth-larva.jpg"
   },
   {
    "crop": "apricot",
    "id": "تجعد-اوراق",
-   "name": "",
+   "name": "تجعد أوراق المشمش (إصابة المن)",
    "scientific": "Brachycaudus helichrysi",
    "old_img": "images/disease-crops/apricot-leaf-curl.webp"
   },
   {
-   "crop": "fig",
-   "id": "صدأ-التين",
-   "name": "",
-   "scientific": "Cerotelium fici",
-   "old_img": "images/disease-crops/fig-rust-pustules.jpg"
-  },
-  {
-   "crop": "fig",
-   "id": "الحشرات-القشرية",
-   "name": "",
-   "scientific": "Ceroplastes rusci / Lepidosaphes ficus",
-   "old_img": "images/disease-crops/fig-scale-insects.jpg"
-  },
-  {
-   "crop": "pomegranate",
-   "id": "تدهور-الرمان",
-   "name": "",
-   "scientific": "Ceratocystis fimbriata / Lasiodiplodia theobromae",
-   "old_img": "images/disease-crops/pomegranate-canker.jpg"
-  },
-  {
-   "crop": "pomegranate",
-   "id": "الحشرات-القشرية",
-   "name": "",
-   "scientific": "Saisetia oleae / Parlatoria oleae",
-   "old_img": "images/disease-crops/pomegranate-scale-insects.jpg"
-  },
-  {
-   "crop": "almond",
-   "id": "العفن-الرمادي",
-   "name": "",
-   "scientific": "Botrytis cinerea",
-   "old_img": "images/disease-crops/almond-jacket-rot.jpg"
-  },
-  {
-   "crop": "almond",
-   "id": "عفن-التاج",
-   "name": "",
-   "scientific": "Phytophthora spp.",
-   "old_img": "images/disease-crops/almond-phytophthora-crown-rot.jpg"
-  },
-  {
-   "crop": "almond",
-   "id": "التقرح-الاورامي",
-   "name": "",
-   "scientific": "Agrobacterium tumefaciens",
-   "old_img": "images/disease-crops/almond-crown-gall.jpg"
-  },
-  {
-   "crop": "kiwi",
-   "id": "التبقع-البكتيري",
-   "name": "",
-   "scientific": "Pseudomonas syringae pv. actinidiae",
-   "old_img": "images/disease-crops/kiwi-psa-bacterial-blight.jpg"
-  },
-  {
-   "crop": "kiwi",
-   "id": "عفن-الجذور",
-   "name": "",
-   "scientific": "Phytophthora spp.",
-   "old_img": "images/disease-crops/kiwi-armillaria-root-rot.jpg"
-  },
-  {
    "crop": "kiwi",
    "id": "عفن-الثمار-الطري",
-   "name": "",
+   "name": "عفن الثمار الطري",
    "scientific": "Mucor piriformis / Rhizopus spp.",
    "old_img": "images/disease-crops/kiwi-botrytis-soft-rot.jpg"
   },
   {
    "crop": "cherimoya",
-   "id": "ذبابة-الفاكهة",
-   "name": "",
-   "scientific": "Ceratitis capitata",
-   "old_img": "images/disease-crops/cherimoya-fruit-fly.jpg"
-  },
-  {
-   "crop": "cherimoya",
    "id": "عفن-الثمار-البني",
-   "name": "",
+   "name": "عفن الثمار البني",
    "scientific": "Botryodiplodia theobromae / Diplodia spp.",
    "old_img": "images/disease-crops/cherimoya-diplodia-rot.jpg"
   },
   {
-   "crop": "banana",
-   "id": "تبقع-الاوراق-الاصفر",
-   "name": "",
-   "scientific": "Pseudocercospora musae (Mycosphaerella musicola)",
-   "old_img": "images/disease-crops/banana-sigatoka.jpg"
-  },
-  {
-   "crop": "banana",
-   "id": "مرض-بنما",
-   "name": "",
-   "scientific": "Fusarium oxysporum f.sp. cubense",
-   "old_img": "images/disease-crops/banana-fusarium-wilt.jpg"
-  },
-  {
-   "crop": "papaya",
-   "id": "فيروس-تبقع-الحلقات",
-   "name": "",
-   "scientific": "Papaya ringspot virus (PRSV)",
-   "old_img": "images/disease-crops/papaya-rings-pot-fruit.jpg"
-  },
-  {
-   "crop": "minor-fruits",
-   "id": "الارينوز-في-الليتشي",
-   "name": "",
-   "scientific": "Aceria litchii",
-   "old_img": "images/disease-crops/lychee-erinose-mite.jpg"
-  },
-  {
    "crop": "minor-fruits",
    "id": "اكاروس-الشاي-الاحمر",
-   "name": "",
+   "name": "أكاروس الشاي الأحمر",
    "scientific": "Oligonychus coffeae",
    "old_img": "images/disease-crops/lychee-tea-red-spider-mite.jpg"
   },
   {
    "crop": "minor-fruits",
    "id": "التبقع-الفلفلي-الليتشي",
-   "name": "",
+   "name": "التبقع الفلفلي",
    "scientific": "Colletotrichum gloeosporioides species complex",
    "old_img": "images/disease-crops/lychee-pepper-spot.jpg"
   },
   {
    "crop": "minor-fruits",
    "id": "الكتل-الفلينية-الليتشي",
-   "name": "",
+   "name": "الكتل الفلينية على الأفرع",
    "scientific": "غير محدد في الدليل",
    "old_img": "images/disease-crops/lychee-corky-lumps.jpg"
   },
   {
    "crop": "minor-fruits",
    "id": "حفار-الساق-الليتشي",
-   "name": "",
+   "name": "حفار الساق وحفار الأفرع",
    "scientific": "Orthorrhinus klugi و Eutyrhinus meditabundus وخنافس طويلة القرون (Cerambycidae)",
    "old_img": "images/disease-crops/lychee-stem-girdler-borer.jpg"
   },
   {
    "crop": "plum",
-   "id": "المن",
-   "name": "",
-   "scientific": "Brachycaudus helichrysi / Myzus persicae",
-   "old_img": "images/disease-crops/plum-aphid.jpg"
-  },
-  {
-   "crop": "plum",
-   "id": "التقرح-البكتيري",
-   "name": "",
-   "scientific": "Pseudomonas syringae pv. syringae",
-   "old_img": "images/disease-crops/plum-bacterial-canker.jpg"
-  },
-  {
-   "crop": "plum",
    "id": "البياض-الدقيقي",
-   "name": "",
+   "name": "البياض الدقيقي",
    "scientific": "Podosphaera spp.",
    "old_img": "images/disease-crops/plum-powdery-mildew.jpg"
   },
   {
-   "crop": "plum",
-   "id": "التربس",
-   "name": "",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "old_img": "images/disease-crops/plum-thrips.jpg"
-  },
-  {
-   "crop": "persimmon",
-   "id": "تبقع-الاوراق",
-   "name": "",
-   "scientific": "Cercospora kaki",
-   "old_img": "images/disease-crops/persimmon-cercospora-leaf-spot.jpg"
-  },
-  {
-   "crop": "persimmon",
-   "id": "البق-الدقيقي",
-   "name": "",
-   "scientific": "Pseudococcus / Planococcus spp.",
-   "old_img": "images/disease-crops/persimmon-mealybug.jpg"
-  },
-  {
    "crop": "persimmon",
    "id": "لسعة-الشمس",
-   "name": "",
+   "name": "لسعة الشمس",
    "scientific": "",
    "old_img": "images/disease-crops/persimmon-sunburn.jpg"
   },
   {
    "crop": "avocado",
-   "id": "عفن-الجذور",
-   "name": "",
-   "scientific": "Phytophthora cinnamomi",
-   "old_img": "images/disease-crops/avocado-phytophthora-root-rot.jpg"
-  },
-  {
-   "crop": "avocado",
    "id": "انثراكنوز-الثمار",
-   "name": "",
+   "name": "أنثراكنوز الثمار (التبقع البني)",
    "scientific": "Colletotrichum gloeosporioides",
    "old_img": "images/disease-crops/avocado-anthracnose.jpg"
   },
   {
    "crop": "avocado",
    "id": "العنكبوت-الاحمر",
-   "name": "",
+   "name": "العنكبوت الأحمر (الأكاروس البني)",
    "scientific": "Oligonychus punicae",
    "old_img": "images/disease-crops/avocado-spider-mite-thrips.jpg"
   },
   {
    "crop": "avocado",
    "id": "تبقع-الاوراق",
-   "name": "",
+   "name": "تبقع الأوراق",
    "scientific": "Pseudocercospora purpurea",
    "old_img": "images/disease-crops/avocado-cercospora-leaf-spot.jpg"
   },
   {
    "crop": "avocado",
    "id": "نقص-الحديد",
-   "name": "",
+   "name": "نقص الحديد (الاصفرار الورقي)",
    "scientific": "",
    "old_img": "images/disease-crops/avocado-iron-deficiency.jpg"
   },
   {
    "crop": "avocado",
    "id": "عفن-نهاية-العنق",
-   "name": "",
+   "name": "عفن نهاية العنق",
    "scientific": "Colletotrichum / Dothiorella spp.",
    "old_img": "images/disease-crops/avocado-stem-end-rot.jpg"
   },
   {
    "crop": "avocado",
    "id": "نقص-الزنك",
-   "name": "",
+   "name": "نقص الزنك",
    "scientific": "",
    "old_img": "images/disease-crops/avocado-zinc-deficiency.jpg"
   },
   {
    "crop": "avocado",
    "id": "الصقيع",
-   "name": "",
+   "name": "الصقيع",
    "scientific": "",
    "old_img": "images/disease-crops/avocado-frost-damage.jpg"
   }
