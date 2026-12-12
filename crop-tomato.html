@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=572").catch(function(){})})}</script>
 <script src="js/pageface.js?v=567"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الطماطم — اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم | اجرو تيك جروب</title>
@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"الطماطم — الأمراض وبرنامج الرش","inLanguage":"ar","url":"https://karim-rabie-4172.github.io/agrotech-diagnose/crop-tomato.html","author":{"@type":"Person","name":"م. كريم ربيع","jobTitle":"مهندس مكافحة آفات"},"publisher":{"@type":"Organization","name":"اجرو تيك جروب"},"about":{"@type":"Thing","name":"الطماطم"}}</script>
 <style>
-:root{--t-red:#c0392b;--t-dark:#5e1a12;--t-cream:#fbf3ea;--t-paper:#fffaf4;--t-green:#1f4d2e;--t-gold:#d9a441;--t-ink:#2a1d18;--t-muted:#7b6a62;--t-line:rgba(94,26,18,.14)}
+:root{--t-red:#c0392b;--t-dark:#561913;--t-cream:#fbf3ea;--t-paper:#fffaf4;--t-green:#1f4d2e;--t-gold:#d9a441;--t-ink:#2a1d18;--t-muted:#7b6a62;--t-line:rgba(86,25,19,.14)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--t-cream);color:var(--t-ink);font-family:'Cairo',system-ui,Tahoma,sans-serif;font-weight:600;line-height:1.85;font-size:17px}
 img{max-width:100%;display:block}
@@ -35,7 +35,7 @@ a{color:var(--t-green)}
 .t-nav a{color:#ffe6d6;text-shadow:0 1px 6px rgba(0,0,0,.45);text-decoration:none;font-size:13.5px;font-weight:800;margin-inline-start:12px}
 @media(max-width:620px){.t-nav a{font-size:12.5px;margin-inline-start:9px}.t-hero{padding-top:82px}}
 /* هيرو */
-.t-hero{position:relative;background:#5e1a12 url('images/heroes/tomato.jpg') 68% 42%/cover no-repeat;color:#fff6ee;padding:92px 0 0;overflow:hidden}
+.t-hero{position:relative;background:#561913 url('images/heroes/tomato.jpg') 68% 42%/cover no-repeat;color:#fff6ee;padding:92px 0 0;overflow:hidden}
 .t-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(192,57,43,.52) 0%,rgba(192,57,43,.47) 45%,rgba(192,57,43,.42) 100%)}
 .t-hero .scrim{position:absolute;top:0;left:0;right:0;height:170px;background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,0) 100%);z-index:1}
 .bc-bar{display:none!important}
@@ -44,6 +44,16 @@ a{color:var(--t-green)}
 .t-kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 14px;font-size:12.5px;font-weight:900;letter-spacing:.3px}
 .t-hero h1{text-shadow:0 3px 18px rgba(0,0,0,.45);font-size:clamp(38px,9vw,64px);font-weight:900;line-height:1.05;margin:14px 0 8px;letter-spacing:-1px}
 .t-hero p{text-shadow:0 1px 10px rgba(0,0,0,.4);font-size:16px;font-weight:700;color:#ffe3d5;max-width:640px;margin:0 0 18px}
+.t-menu-wrap{background:var(--t-cream);padding:14px 0 2px}
+.t-menu{background:var(--t-paper);border:1.5px solid var(--t-line);border-radius:20px;padding:13px;box-shadow:0 8px 22px rgba(86,25,19,.08)}
+.t-menu-head{display:flex;align-items:baseline;gap:8px;margin:0 3px 10px;flex-wrap:wrap}
+.t-menu-head b{font-size:14.5px;color:var(--t-dark);font-weight:900}
+.t-menu-head span{font-size:12px;color:var(--t-muted);font-weight:700}
+.t-menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(min-width:760px){.t-menu-grid{grid-template-columns:repeat(5,1fr)}}
+.t-menu-grid a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:13px;background:#fff;border:1.5px solid var(--t-line);color:var(--t-dark);font-size:13px;font-weight:800;text-decoration:none;line-height:1.35}
+.t-menu-grid a:first-child{background:var(--t-dark);border-color:var(--t-dark);color:#fff5ee}
+.t-menu-grid a:active{transform:scale(.985)}
 .t-stats{display:flex;gap:10px;flex-wrap:wrap}
 .t-stat{background:rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:9px 14px;min-width:120px;backdrop-filter:blur(2px)}
 .t-stat b{display:block;font-size:24px;font-weight:900;color:#ffd9a8;line-height:1.2}
@@ -61,7 +71,7 @@ a{color:var(--t-green)}
 /* كروت الأعراض */
 .t-scroll{display:grid;grid-auto-flow:column;grid-auto-columns:78%;gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory}
 @media(min-width:760px){.t-scroll{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));grid-auto-columns:auto;overflow:visible}}
-.t-card{scroll-snap-align:start;display:block;text-decoration:none;color:inherit;background:var(--t-paper);border:1.5px solid var(--t-line);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(94,26,18,.06)}
+.t-card{scroll-snap-align:start;display:block;text-decoration:none;color:inherit;background:var(--t-paper);border:1.5px solid var(--t-line);border-radius:18px;overflow:hidden;box-shadow:0 6px 18px rgba(86,25,19,.06)}
 .t-card img{width:100%;height:150px;object-fit:cover;background:#efe2d6}
 .t-noimg{height:150px;display:flex;align-items:center;justify-content:center;background:#f3e3d7;color:var(--t-dark);font-weight:900;font-size:14px;text-align:center;padding:10px}
 .t-cbody{padding:11px 13px 14px}
@@ -85,7 +95,7 @@ a{color:var(--t-green)}
 .t-tablewrap{overflow-x:auto}
 .t-table{width:100%;border-collapse:collapse;font-size:12.5px;font-weight:700;min-width:560px}
 .t-table th{background:#f7e9df;color:var(--t-dark);font-weight:900;font-size:11.5px;padding:8px 9px;text-align:right;white-space:nowrap}
-.t-table td{padding:8px 9px;border-top:1px solid rgba(94,26,18,.08);color:#4d3d36;vertical-align:top}
+.t-table td{padding:8px 9px;border-top:1px solid rgba(86,25,19,.08);color:#4d3d36;vertical-align:top}
 .t-table td b{color:var(--t-dark)}
 .t-more{margin:0;padding:9px 14px;font-size:12px;font-weight:800;color:var(--t-muted);background:#fdf6ef}
 /* أخطاء */
@@ -99,7 +109,7 @@ a{color:var(--t-green)}
 .t-check b{display:block;font-size:15px;font-weight:900;color:#eaf3ec}
 .t-check span{display:block;font-size:12.5px;font-weight:700;color:#bcd3c2;margin-top:4px}
 /* توقيع */
-.t-sign{margin:26px 0 10px;padding:20px;border-radius:18px;background:linear-gradient(135deg,#5e1a12,#c0392b);color:#fff3ea;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.t-sign{margin:26px 0 10px;padding:20px;border-radius:18px;background:linear-gradient(135deg,#561913,#c0392b);color:#fff3ea;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 .t-sign b{display:block;font-size:21px;font-weight:900}
 .t-sign span{font-size:13px;font-weight:700;color:#ffd9c6}
 .t-sign .mark{font-size:26px;font-weight:900;color:#ffd9a8}
@@ -120,7 +130,6 @@ footer a{margin:0 6px}
 </div></header>
 
 <div class="t-hero"><div class="scrim"></div><div class="w">
-  <span class="t-kicker">ملف المحصول · محدَّث من بيانات الموقع</span>
   <h1>الطماطم</h1>
   <p>من العَرَض اللي على الورقة لحد آخر رشة: اعرف المشكلة، شوف إمتى بتحصل، واقرا المستحضر المسجّل بمعدله وفترة أمانه ورقم صفحة التوصية.</p>
   <div class="t-stats">
@@ -131,18 +140,24 @@ footer a{margin:0 6px}
   </div>
 </div></div>
 
-<div class="t-sub"><div class="w">
-  <a href="#symptoms">١ · الأعراض</a>
-  <a href="#cycle">٢ · دورة الإصابة</a>
-  <a href="#program">٣ · برنامج الرش</a>
-  <a href="#mistakes">٤ · أخطاء متكررة</a>
-  <a href="#check">٥ · قبل ما ترش</a>
+<div class="t-menu-wrap"><div class="w">
+  <div class="t-menu">
+    <div class="t-menu-head"><b>ملف المحصول</b><span>محدَّث من بيانات الموقع</span></div>
+    <div class="t-menu-grid">
+      <a href="#symptoms">١ · الأعراض</a>
+      <a href="#cycle">٢ · دورة الإصابة</a>
+      <a href="#program">٣ · برنامج الرش</a>
+      <a href="#mistakes">٤ · أخطاء متكررة</a>
+      <a href="#check">٥ · قبل ما ترش</a>
+    </div>
+  </div>
 </div></div>
 
 <section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">
   <h2><span class="num">١</span> اعرف المشكلة من العَرَض</h2>
   <p class="lead">صور وأعراض من صفحات الأمراض نفسها. دوس على الكارت تفتح الصفحة الكاملة بالمستحضرات.</p>
-  <div class="t-scroll"><a class="t-card" href="crop.html?c=tomato&d=book500-symptoms"><img src="images/disease-crops/tomato-gray-mold-canker.webp" alt="أعراض مصوّرة (من غير اسم مرض)" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">غير محدد</span><b>أعراض مصوّرة (من غير اسم مرض)</b><p>ثمرة طماطم بمنطقة سوداء متعفنة عند طرف الزهرة مع تبقع فاتح على القشرة. ثمرة طماطم ناضجة بجرح أسود غائر عند…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=العفن-الرمادي-علي-الطماطم"><img src="images/disease-crops/tomato-gray-mold.webp" alt="العفن الرمادي على الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>العفن الرمادي على الطماطم</b><p>بقعة بنية فاتحة لرمادية جافة على الساق بتبدأ عند ندبة ورقة أو جرح تقليم، وبتكبر في دواير متحدة المركز لحد ما…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=green_stink_bug"><img src="images/photos/species/nezara-viridula.jpg" alt="البق الأخضر" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>البق الأخضر</b><p>الحشرة ذات أجزاء فم ثاقبة ماصة تمتص عصارة الأوراق والبراعم والأزهار والثمار واللوز. على الثمار تظهر وخزات…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=الندوه-المبكره-البدريه"><img src="images/pests/early-blight-tomato.jpg" alt="الندوة المبكرة (البدرية)" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>الندوة المبكرة (البدرية)</b><p>بقع بنية أو سوداء جلدية غائرة على الأوراق القديمة (السفلية) أول ما تظهر، وممكن تكون متداخلة وقطرها يوصل 1.3…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=blossom-end-rot"><img src="images/disease-crops/tomato-ber-k1.webp" alt="عفن الطرف الزهري" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">نقص عنصري</span><b>عفن الطرف الزهري</b><p>بقعة مائية ثم داكنة غائرة في طرف الثمرة المقابل للعنق تتحول لنسيج جلدي أسود. مرتبط بنقص الكالسيوم في الثمرة…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=tylcv"><img src="images/disease-crops/tylcv-field.jpg" alt="فيروس تجعد ورق الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">فيروس</span><b>فيروس تجعد ورق الطماطم</b><p>تتمثل الأضرار في تجعد الأوراق وإصفرارها وذبولها وضعف عام عند شدة الإصابة، وظهور ندوة عسلية عند زيادة تعداد…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=citrus_rust_mite"><img src="images/disease-crops/tomato-russet-mite-damage.webp" alt="الحلم الدودي" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">أكاروس</span><b>الحلم الدودي</b><p>يصيب السطح السفلي للأوراق وخاصة الغضة ويمتص عصارتها فتتجعد مع بقع برونزية غامقة، وتتوقف الأوراق الحديثة عن…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=وجه-القط-في-الطماطم-Catface"><img src="images/disease-crops/tomato-catface.webp" alt="وجه القط في الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">فسيولوجي</span><b>وجه القط في الطماطم</b><p>من الأمراض الفسيولوجية، الثمار المصابة تظهر بانحناءات وبروزات كبيرة متزاحمة عند الطرف الزهري وتمتد بينها…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=ظاهره-فسيولوجيه-تسمي-السوسنه-السحاب"><img src="images/disease-crops/tomato-puffiness-2.webp" alt="ظاهره فسيولوجيه تسمي السوسنه السحاب" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">غير محدد</span><b>ظاهره فسيولوجيه تسمي السوسنه السحاب</b><p>ندبات نخرية بنية رفيعة بتمتد طولياً من عنق الثمرة (أو عرضياً) وممكن توصل لنهاية الزهرة، ومعاها تقرحات في لحم…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=دوده-ورق"><img src="images/disease-crops/tomato-armyworm.webp" alt="دودة ورق" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>دودة ورق</b><p>يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق، الإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=دوده-ورق-القطن"><img src="images/disease-crops/cucumber-leafworm-larva-damage.webp" alt="دودة ورق القطن" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>دودة ورق القطن</b><p>يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق، الإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=اللحفه-الجنوبيه-العفن-الابيض-علي-الطماطم"><img src="images/disease-crops/sclerotinia-tomato-fruit.webp" alt="اللحفه الجنوبيه العفن الابيض علي الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>اللحفه الجنوبيه العفن الابيض علي الطماطم</b><p>إصابة على الساق عند سطح التربة أو قريبة منه: تقرحات بتتسع بسرعة وبتطوّق الساق فيذبل النبات فجأة وذبول دائم.…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=bacterial_wilt"><img src="images/photos/species/ralstonia-solanacearum.jpg" alt="الذبول البكتيري" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">بكتيريا</span><b>الذبول البكتيري</b><p>ذبول مفاجئ للنبات في الجو الدافئ دون اصفرار تدريجي، واصفرار الأوراق السفلية ثم ذبولها وبقاؤها معلقة على…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=العنكبوت-الاحمر"><img src="images/disease-crops/tomato-spider-mite-damage.webp" alt="العنكبوت الاحمر" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>العنكبوت الاحمر</b><p>بقع صفراء دقيقة (تنقيط) على سطح الورقة العلوي، السطح السفلي مغطى بخيوط عنكبوتية دقيقة وبأطوار الحشرة…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=دوده-اللوز-الامريكيه"><img src="images/gallery/tomato-b73.webp" alt="دودة اللوز الأمريكية" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>دودة اللوز الأمريكية</b><p>اليرقات بتحفر جوه الثمار وتترك ثقوب دخول وفضلات، والثمار المصابة ممكن توقف نمو أو تسقط بدري أو تتاخد أعفان…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=ديدان-ثمار"><img src="images/gallery/tomato-b73.webp" alt="ديدان ثمار الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>ديدان ثمار الطماطم</b><p>اليرقات بتحفر جوه الثمار وتترك ثقوب دخول وفضلات، والثمار المصابة ممكن توقف نمو أو تسقط بدري أو تتاخد أعفان…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=اعفان-الجذور-وموت-البادرات"><img src="images/disease-crops/tomato-damping-off-root-rot.webp" alt="اعفان الجذور وموت البادرات" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>اعفان الجذور وموت البادرات</b><p>موت البادرات قبل أو بعد الإنبات وفراغات في الصفوف، تقرحات بنية عند قاعدة الساق عند سطح التربة، اصفرار وذبول…</p></div></a><a class="t-card" href="crop.html?c=tomato&d=حشره-توتا-ابسليوتا"><img src="images/gallery/tomato-b67.webp" alt="توتا أبسليوتا" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>توتا أبسليوتا</b><p>اليرقة هي الطور الضار: بتتغذى على كل الأجزاء الهوائية وتعمل أنفاق وممرات في السيقان والأوراق والبراعم والقمم…</p></div></a></div>
+  <div class="t-scroll"><a class="t-card" href="disease-tomato-book500-symptoms.html"><img src="images/disease-crops/tomato-gray-mold-canker.webp" alt="أعراض مصوّرة (من غير اسم مرض)" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">غير محدد</span><b>أعراض مصوّرة (من غير اسم مرض)</b><p>ثمرة طماطم بمنطقة سوداء متعفنة عند طرف الزهرة مع تبقع فاتح على القشرة. ثمرة طماطم ناضجة بجرح أسود غائر عند…</p></div></a><a class="t-card" href="disease-tomato-العفن-الرمادي-علي-الطماطم.html"><img src="images/disease-crops/tomato-gray-mold.webp" alt="العفن الرمادي على الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>العفن الرمادي على الطماطم</b><p>بقعة بنية فاتحة لرمادية جافة على الساق بتبدأ عند ندبة ورقة أو جرح تقليم، وبتكبر في دواير متحدة المركز لحد ما…</p></div></a><a class="t-card" href="disease-tomato-green-stink-bug.html"><img src="images/photos/species/nezara-viridula.jpg" alt="البق الأخضر" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>البق الأخضر</b><p>الحشرة ذات أجزاء فم ثاقبة ماصة تمتص عصارة الأوراق والبراعم والأزهار والثمار واللوز. على الثمار تظهر وخزات…</p></div></a><a class="t-card" href="disease-tomato-الندوه-المبكره-البدريه.html"><img src="images/pests/early-blight-tomato.jpg" alt="الندوة المبكرة (البدرية)" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>الندوة المبكرة (البدرية)</b><p>بقع بنية أو سوداء جلدية غائرة على الأوراق القديمة (السفلية) أول ما تظهر، وممكن تكون متداخلة وقطرها يوصل 1.3…</p></div></a><a class="t-card" href="disease-tomato-blossom-end-rot.html"><img src="images/disease-crops/tomato-ber-k1.webp" alt="عفن الطرف الزهري" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">نقص عنصري</span><b>عفن الطرف الزهري</b><p>بقعة مائية ثم داكنة غائرة في طرف الثمرة المقابل للعنق تتحول لنسيج جلدي أسود. مرتبط بنقص الكالسيوم في الثمرة…</p></div></a><a class="t-card" href="disease-tomato-tylcv.html"><img src="images/disease-crops/tylcv-field.jpg" alt="فيروس تجعد ورق الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">فيروس</span><b>فيروس تجعد ورق الطماطم</b><p>تتمثل الأضرار في تجعد الأوراق وإصفرارها وذبولها وضعف عام عند شدة الإصابة، وظهور ندوة عسلية عند زيادة تعداد…</p></div></a><a class="t-card" href="disease-tomato-citrus-rust-mite.html"><img src="images/disease-crops/tomato-russet-mite-damage.webp" alt="الحلم الدودي" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">أكاروس</span><b>الحلم الدودي</b><p>يصيب السطح السفلي للأوراق وخاصة الغضة ويمتص عصارتها فتتجعد مع بقع برونزية غامقة، وتتوقف الأوراق الحديثة عن…</p></div></a><a class="t-card" href="disease-tomato-وجه-القط-في-الطماطم-Catface.html"><img src="images/disease-crops/tomato-catface.webp" alt="وجه القط في الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">فسيولوجي</span><b>وجه القط في الطماطم</b><p>من الأمراض الفسيولوجية، الثمار المصابة تظهر بانحناءات وبروزات كبيرة متزاحمة عند الطرف الزهري وتمتد بينها…</p></div></a><a class="t-card" href="disease-tomato-ظاهره-فسيولوجيه-تسمي-السوسنه-السحاب.html"><img src="images/disease-crops/tomato-puffiness-2.webp" alt="ظاهره فسيولوجيه تسمي السوسنه السحاب" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">غير محدد</span><b>ظاهره فسيولوجيه تسمي السوسنه السحاب</b><p>ندبات نخرية بنية رفيعة بتمتد طولياً من عنق الثمرة (أو عرضياً) وممكن توصل لنهاية الزهرة، ومعاها تقرحات في لحم…</p></div></a><a class="t-card" href="disease-tomato-دوده-ورق.html"><img src="images/disease-crops/tomato-armyworm.webp" alt="دودة ورق" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>دودة ورق</b><p>يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق، الإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة…</p></div></a><a class="t-card" href="disease-tomato-دوده-ورق-القطن.html"><img src="images/disease-crops/cucumber-leafworm-larva-damage.webp" alt="دودة ورق القطن" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>دودة ورق القطن</b><p>يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق، الإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة…</p></div></a><a class="t-card" href="disease-tomato-اللحفه-الجنوبيه-العفن-الابيض-علي-الطماطم.html"><img src="images/disease-crops/sclerotinia-tomato-fruit.webp" alt="اللحفه الجنوبيه العفن الابيض علي الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>اللحفه الجنوبيه العفن الابيض علي الطماطم</b><p>إصابة على الساق عند سطح التربة أو قريبة منه: تقرحات بتتسع بسرعة وبتطوّق الساق فيذبل النبات فجأة وذبول دائم.…</p></div></a><a class="t-card" href="disease-tomato-bacterial-wilt.html"><img src="images/photos/species/ralstonia-solanacearum.jpg" alt="الذبول البكتيري" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">بكتيريا</span><b>الذبول البكتيري</b><p>ذبول مفاجئ للنبات في الجو الدافئ دون اصفرار تدريجي، واصفرار الأوراق السفلية ثم ذبولها وبقاؤها معلقة على…</p></div></a><a class="t-card" href="disease-tomato-العنكبوت-الاحمر.html"><img src="images/disease-crops/tomato-spider-mite-damage.webp" alt="العنكبوت الاحمر" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>العنكبوت الاحمر</b><p>بقع صفراء دقيقة (تنقيط) على سطح الورقة العلوي، السطح السفلي مغطى بخيوط عنكبوتية دقيقة وبأطوار الحشرة…</p></div></a><a class="t-card" href="disease-tomato-دوده-اللوز-الامريكيه.html"><img src="images/gallery/tomato-b73.webp" alt="دودة اللوز الأمريكية" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>دودة اللوز الأمريكية</b><p>اليرقات بتحفر جوه الثمار وتترك ثقوب دخول وفضلات، والثمار المصابة ممكن توقف نمو أو تسقط بدري أو تتاخد أعفان…</p></div></a><a class="t-card" href="disease-tomato-ديدان-ثمار.html"><img src="images/gallery/tomato-b73.webp" alt="ديدان ثمار الطماطم" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>ديدان ثمار الطماطم</b><p>اليرقات بتحفر جوه الثمار وتترك ثقوب دخول وفضلات، والثمار المصابة ممكن توقف نمو أو تسقط بدري أو تتاخد أعفان…</p></div></a><a class="t-card" href="disease-tomato-اعفان-الجذور-وموت-البادرات.html"><img src="images/disease-crops/tomato-damping-off-root-rot.webp" alt="اعفان الجذور وموت البادرات" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">مرض فطري</span><b>اعفان الجذور وموت البادرات</b><p>موت البادرات قبل أو بعد الإنبات وفراغات في الصفوف، تقرحات بنية عند قاعدة الساق عند سطح التربة، اصفرار وذبول…</p></div></a><a class="t-card" href="disease-tomato-حشره-توتا-ابسليوتا.html"><img src="images/gallery/tomato-b67.webp" alt="توتا أبسليوتا" loading="lazy" decoding="async"><div class="t-cbody"><span class="t-kind">حشرة</span><b>توتا أبسليوتا</b><p>اليرقة هي الطور الضار: بتتغذى على كل الأجزاء الهوائية وتعمل أنفاق وممرات في السيقان والأوراق والبراعم والقمم…</p></div></a></div>
+
 </div></section>
 
 <section class="t-sec" id="cycle"><div class="w">
@@ -163,15 +178,14 @@ footer a{margin:0 6px}
   <ul class="t-mistakes"><li><b>شتلة مجهولة المصدر</b><span>لتوفير الفرق في السعر — بتيجي مع فيروس أو بكتيريا تخرب الموسم كله.</span></li><li><b>آزوت زيادة في أول الموسم</b><span>ورق كبير، عقد قليل، وإصابة أعلى.</span></li><li><b>ري غزير بعد جفاف</b><span>تشقق ثمار وعفن طرف زهري.</span></li><li><b>رش نفس المجموعة ٤–٥ مرات</b><span>مقاومة سريعة وخسارة الفلوس.</span></li><li><b>الرش في عز الحر أو وقت التزهير</b><span>حرق وتقليل عقد وضرر للنحل.</span></li></ul>
 </div></section>
 
+
 <section class="t-sec" id="check"><div class="w">
   <h2><span class="num">٥</span> قبل ما ترش — أربع أسئلة</h2>
   <p class="lead">الترتيب ده بيوفر فلوس ورشات.</p>
   <div class="t-checks"><a class="t-check" href="diseases-index.html"><b>هل التشخيص صح؟</b><span>ابدأ من العَرَض والصورة قبل اسم المستحضر.</span></a><a class="t-check" href="products.html"><b>هل المستحضر مسجّل على الطماطم؟</b><span>كل مستحضر في الدليل له محصوله ومعدله.</span></a><a class="t-check" href="phi.html"><b>فترة الأمان كام يوم؟</b><span>احسب آخر يوم رش قبل الحصاد.</span></a><a class="t-check" href="mix.html"><b>الخلط صح؟</b><span>قواعد الخلط قبل ما تحط حاجة في التنك.</span></a></div>
-
   <h3 class="t-pdfs-h">أدلة الطماطم PDF</h3>
   <div class="t-pdfs"><a href="pdf/tomato-guide-6.pdf" target="_blank" rel="noopener">دليل زراعة الطماطم وإنتاجها</a><a href="pdf/tomato-10.pdf" target="_blank" rel="noopener">أمراض الطماطم</a><a href="pdf/pest-tomato-23.pdf" target="_blank" rel="noopener">آفات الطماطم وبرنامج المكافحة</a><a href="pdf/spray-card-tomato.pdf" target="_blank" rel="noopener">كارت الرش</a><a href="pdf/card2026-tomato.pdf" target="_blank" rel="noopener">بطاقة الموسم ٢٠٢٦</a><a href="pdf/wd-tomato-6.pdf" target="_blank" rel="noopener">حشائش الطماطم</a></div>
-
-  <div class="t-sign"><div><b>م. كريم ربيع</b><span>مهندس مكافحة آفات — اجرو تيك جروب</span></div><div class="mark">طماطم</div></div>
+  <div class="t-sign"><div><b>م. كريم ربيع</b><span>مهندس مكافحة آفات — اجرو تيك جروب</span></div><div class="mark">الطماطم</div></div>
   <p class="t-src">
     المصادر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة واستصلاح الأراضي، إصدار ٢٠٢٥ (صفحات 62، 63، 64، 65، 67، 70، 72، 73، 75، 79، 80، 81، 85، 87 في بيانات الموقع)، وبيانات صفحات الأمراض في الموقع.
     الأرقام والمعدلات منقولة كما هي؛ اللي مش موجود في البيانات مكتوب «—» ومش بنحسبه بالنيابة.
@@ -190,6 +204,5 @@ footer a{margin:0 6px}
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/crop-chips.js?v=570"></script>
 <script src="js/wx-chip.js?v=567" defer></script>
-<script src="js/all-sections.js?v=573" defer></script>
 </body>
 </html>

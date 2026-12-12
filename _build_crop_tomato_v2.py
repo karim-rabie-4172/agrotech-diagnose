@@ -149,6 +149,16 @@ a{color:var(--t-green)}
 .t-kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 14px;font-size:12.5px;font-weight:900;letter-spacing:.3px}
 .t-hero h1{text-shadow:0 3px 18px rgba(0,0,0,.45);font-size:clamp(38px,9vw,64px);font-weight:900;line-height:1.05;margin:14px 0 8px;letter-spacing:-1px}
 .t-hero p{text-shadow:0 1px 10px rgba(0,0,0,.4);font-size:16px;font-weight:700;color:#ffe3d5;max-width:640px;margin:0 0 18px}
+.t-menu-wrap{background:var(--t-cream);padding:14px 0 2px}
+.t-menu{background:var(--t-paper);border:1.5px solid var(--t-line);border-radius:20px;padding:13px;box-shadow:0 8px 22px rgba(94,26,18,.08)}
+.t-menu-head{display:flex;align-items:baseline;gap:8px;margin:0 3px 10px;flex-wrap:wrap}
+.t-menu-head b{font-size:14.5px;color:var(--t-dark);font-weight:900}
+.t-menu-head span{font-size:12px;color:var(--t-muted);font-weight:700}
+.t-menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(min-width:760px){.t-menu-grid{grid-template-columns:repeat(5,1fr)}}
+.t-menu-grid a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;padding:8px 6px;border-radius:13px;background:#fff;border:1.5px solid var(--t-line);color:var(--t-dark);font-size:13px;font-weight:800;text-decoration:none;line-height:1.35}
+.t-menu-grid a:first-child{background:var(--t-dark);border-color:var(--t-dark);color:#fff5ee}
+.t-menu-grid a:active{transform:scale(.985)}
 .t-stats{display:flex;gap:10px;flex-wrap:wrap}
 .t-stat{background:rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:9px 14px;min-width:120px;backdrop-filter:blur(2px)}
 .t-stat b{display:block;font-size:24px;font-weight:900;color:#ffd9a8;line-height:1.2}
@@ -225,7 +235,6 @@ footer a{margin:0 6px}
 </div></header>
 
 <div class="t-hero"><div class="scrim"></div><div class="w">
-  <span class="t-kicker">ملف المحصول · محدَّث من بيانات الموقع</span>
   <h1>الطماطم</h1>
   <p>من العَرَض اللي على الورقة لحد آخر رشة: اعرف المشكلة، شوف إمتى بتحصل، واقرا المستحضر المسجّل بمعدله وفترة أمانه ورقم صفحة التوصية.</p>
   <div class="t-stats">
@@ -236,12 +245,17 @@ footer a{margin:0 6px}
   </div>
 </div></div>
 
-<div class="t-sub"><div class="w">
-  <a href="#symptoms">١ · الأعراض</a>
-  <a href="#cycle">٢ · دورة الإصابة</a>
-  <a href="#program">٣ · برنامج الرش</a>
-  <a href="#mistakes">٤ · أخطاء متكررة</a>
-  <a href="#check">٥ · قبل ما ترش</a>
+<div class="t-menu-wrap"><div class="w">
+  <div class="t-menu">
+    <div class="t-menu-head"><b>ملف المحصول</b><span>محدَّث من بيانات الموقع</span></div>
+    <div class="t-menu-grid">
+      <a href="#symptoms">١ · الأعراض</a>
+      <a href="#cycle">٢ · دورة الإصابة</a>
+      <a href="#program">٣ · برنامج الرش</a>
+      <a href="#mistakes">٤ · أخطاء متكررة</a>
+      <a href="#check">٥ · قبل ما ترش</a>
+    </div>
+  </div>
 </div></div>
 
 <section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">
