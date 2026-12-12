@@ -62,13 +62,14 @@ def build():
             tiles.append((cat, f, c['name'], n))
     catorder = {'veg': 0, 'field': 1, 'fruit': 2}
     tiles = sorted(tiles, key=lambda t: (catorder.get(t[0], 9), -t[3], t[2]))
-    grid = ''.join('<a class="tile" data-cat="%s" href="%s"><b>%s</b><span>%s</span></a>'
+    grid = ''.join('<a class="tile" data-cat="%s" href="%s" hidden><b>%s</b><span>%s</span></a>'
                    % (cat, f, name, ('%d مستحضر' % n) if n else 'ملف المحصول') for cat, f, name, n in tiles)
     bar = ''.join('<button type="button" class="tbtn%s" data-cat="%s" aria-pressed="%s">%s</button>'
-                  % (' is-on' if cat == 'all' else '', cat, 'true' if cat == 'all' else 'false', label) for cat, label in SEC)
+                  % ('', cat, 'false', label) for cat, label in SEC)
 
     block = ('<div class="crops-bar" role="tablist" aria-label="تصفية المحاصيل">%s</div>'
-             '<div class="crops-grid" id="crops-grid">%s</div>' % (bar, grid))
+             '<div class="crops-grid" id="crops-grid">%s</div>'
+             '<p class="crops-hint" id="crops-hint">اختار تصنيف من الأزرار فوق عشان تشوف محاصيله.</p>' % (bar, grid))
 
     anchor = '<section class="library-page"><div class="wrap">'
     i = s.find(anchor)
@@ -91,6 +92,7 @@ def build():
 .tile span{font-size:11.5px;color:#c8a24a;font-weight:800}
 .tile:active{transform:scale(.985)}
 .tile[hidden]{display:none!important}
+.crops-hint{margin:0 0 18px;color:#6b7a70;font-size:13px;font-weight:700;text-align:center}
 </style>
 <script>
 (function(){
@@ -103,6 +105,7 @@ def build():
       var on=(x===b); x.classList.toggle('is-on',on); x.setAttribute('aria-pressed',on?'true':'false');
     });
     tiles.forEach(function(t){ t.hidden = (cat!=='all' && t.getAttribute('data-cat')!==cat); });
+    var hint=document.getElementById('crops-hint'); if(hint) hint.hidden=true;
   });
 })();
 </script>
