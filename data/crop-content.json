@@ -82027,11 +82027,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/berseem-damping-off.jpg",
-    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.1 (damping-off)",
-    "img_page": 17,
+    "img": "images/disease-crops/berseem-damping-off-hd.webp",
+    "img_source": "EPPO Global Database — RHIZSO — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/RHIZSO/photos",
     "img_note": "الصورة على البرسيم الحجازي — نفس المسبب",
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/berseem-damping-off.jpg",
+      "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.1 (damping-off)",
+      "page": "17",
+      "caption": ""
+     }
+    ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على البرسيم في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -88067,8 +88074,8 @@
     },
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/sesame-whitefly-bemisia.jpg",
-    "img_source": "ويكيميديا كومنز — Silverleaf whitefly.jpg",
+    "img": "images/disease-crops/sesame-whitefly-bemisia-hd.webp",
+    "img_source": "EPPO Global Database — BEMITA — صورة من قاعدة EPPO",
     "img_note": "المصدر: https://commons.wikimedia.org/wiki/File:Silverleaf_whitefly.jpg — الرخصة: Public domain",
     "imgs": [
      {
@@ -88160,7 +88167,8 @@
      ],
      "text": "",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "img_page": "https://gd.eppo.int/taxon/BEMITA/photos"
    },
    {
     "id": "الدودة-القارضة-في-السمسم",
@@ -99873,17 +99881,17 @@
      }
     ],
     "products_note": "المعدل وفترة الأمان (PHI) ورقم الصفحة ورقم التسجيل زي ما هما مطبوعين في بيانات 2026. الكتاب بيسجّل معاملة تقاوي ضد «أعفان الجذور وموت البادرات» على القطن، وأمراض البادرات هي نفس الحالة في طور الشتلة.",
-    "img": "images/disease-crops/cotton-seedling-disease.jpg",
+    "img": "images/disease-crops/cotton-seedling-disease-hd.webp",
     "imgs": [
      {
       "src": "images/disease-crops/cotton-seedling-disease.jpg",
       "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
       "page": "https://www.cottoninfo.com.au/",
-      "caption": "أعراض مرض بادرات القطن"
+      "caption": ""
      }
     ],
-    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-    "img_page": "https://www.cottoninfo.com.au/",
+    "img_source": "EPPO Global Database — RHIZSO — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/RHIZSO/photos",
     "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -105927,10 +105935,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/wheat-spot-blotch.jpg",
-    "img_source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-    "img_page": 22,
-    "imgs": [],
+    "img": "images/disease-crops/wheat-spot-blotch-hd.webp",
+    "img_source": "EPPO Global Database — COCHSA — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/COCHSA/photos",
+    "imgs": [
+     {
+      "src": "images/disease-crops/wheat-spot-blotch.jpg",
+      "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
+      "page": "22",
+      "caption": ""
+     }
+    ],
     "registered_actives_on_crop": [
      "Azoxystrobin + Cyproconazole",
      "Carboxin",
@@ -119248,10 +119263,16 @@
     },
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/sunflower-sclerotinia-wilt.jpg",
-    "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 11,
+    "img": "images/disease-crops/sunflower-sclerotinia-wilt-hd.webp",
+    "img_source": "EPPO Global Database — SCLESC — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/SCLESC/photos",
     "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-wilt.jpg",
+      "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
+      "page": "11",
+      "caption": ""
+     },
      {
       "src": "images/disease-crops/sunflower-sclerotinia-wilt-plant.jpg",
       "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",

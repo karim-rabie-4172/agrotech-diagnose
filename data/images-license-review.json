@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 377,
+ "total": 382,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5035,6 +5035,56 @@
    "page": "https://gd.eppo.int/taxon/FUSAOX/photos",
    "license_status": "clear",
    "note": "EPPO — FUSAOX",
+   "verify_url": ""
+  },
+  {
+   "crop": "wheat",
+   "entry": "التبقع-البني-البوليبولاريس-في-القمح",
+   "file": "images/disease-crops/wheat-spot-blotch-hd.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/COCHSA/photos",
+   "license_status": "clear",
+   "note": "EPPO — COCHSA",
+   "verify_url": ""
+  },
+  {
+   "crop": "cotton",
+   "entry": "أمراض-بادرات-القطن",
+   "file": "images/disease-crops/cotton-seedling-disease-hd.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/RHIZSO/photos",
+   "license_status": "clear",
+   "note": "EPPO — RHIZSO",
+   "verify_url": ""
+  },
+  {
+   "crop": "berseem",
+   "entry": "موت-البادرات-في-البرسيم",
+   "file": "images/disease-crops/berseem-damping-off-hd.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/RHIZSO/photos",
+   "license_status": "clear",
+   "note": "EPPO — RHIZSO",
+   "verify_url": ""
+  },
+  {
+   "crop": "sesame",
+   "entry": "الذبابة-البيضاء-في-السمسم",
+   "file": "images/disease-crops/sesame-whitefly-bemisia-hd.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/BEMITA/photos",
+   "license_status": "clear",
+   "note": "EPPO — BEMITA",
+   "verify_url": ""
+  },
+  {
+   "crop": "sunflower",
+   "entry": "ذبول-السكليروتينيا-وعفن-قاعدة-الساق-في-عباد-الشمس",
+   "file": "images/disease-crops/sunflower-sclerotinia-wilt-hd.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/SCLESC/photos",
+   "license_status": "clear",
+   "note": "EPPO — SCLESC",
    "verify_url": ""
   }
  ],

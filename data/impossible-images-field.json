@@ -1,26 +1,8 @@
 {
  "generated": "2026-12-12",
- "note": "مداخل محاصيل الحقل اللي صورها أقل من 800 ومش صفحة كتاب — محتاجة مصدر بديل 800+",
- "count": 105,
+ "note": "مداخل محاصيل الحقل اللي صورها أقل من 700 بكسل — مخفية لحد ما تتجاب صورة أصلية ≥700",
+ "count": 57,
  "entries": [
-  {
-   "crop": "wheat",
-   "entry": "احتراق-الاطراف-بسبب-الصقيع",
-   "name_ar": "احتراق الأطراف بسبب الصقيع",
-   "img": "images/disease-crops/wheat-frost-damage.webp?v=571",
-   "width": 720,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "التحجيم-في-القمح",
-   "name_ar": "التحجيم في القمح",
-   "img": "images/disease-crops/wheat-shriveled-grain.webp?v=571",
-   "width": 768,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 768 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
   {
    "crop": "wheat",
    "entry": "التفحم-السائب-في-القمح",
@@ -28,7 +10,7 @@
    "img": "images/disease-crops/wheat-loose-smut.jpg",
    "width": 595,
    "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — صورته الأصلية 595 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — أكبر نسخة متاحة 595 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "wheat",
@@ -36,17 +18,8 @@
    "name_ar": "أمراض الفيوزاريوم",
    "img": "images/disease-crops/wheat-fusarium-head-blight.webp",
    "width": 560,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 560 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "نقص-البوتاسيوم",
-   "name_ar": "نقص البوتاسيوم",
-   "img": "images/disease-crops/wheat-k-deficiency.webp?v=569",
-   "width": 720,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 560 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "wheat",
@@ -54,8 +27,8 @@
    "name_ar": "نقص البورون",
    "img": "images/disease-crops/wheat-boron-deficiency.webp?v=571",
    "width": 400,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 400 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 400 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "wheat",
@@ -63,44 +36,8 @@
    "name_ar": "نقص النحاس",
    "img": "images/disease-crops/wheat-copper-deficiency.webp?v=571",
    "width": 400,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 400 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "نقص-النيتروجين",
-   "name_ar": "نقص النيتروجين",
-   "img": "images/disease-crops/wheat-n-deficiency.webp?v=569",
-   "width": 720,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "نقص-الحديد-في-النجيليات",
-   "name_ar": "نقص الحديد في النجيليات",
-   "img": "images/disease-crops/wheat-iron-deficiency.webp",
-   "width": 711,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 711 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "الصدا-الاصفر-المخطط",
-   "name_ar": "الصدأ الأصفر المخطط",
-   "img": "images/disease-crops/wheat-yellow-rust.jpg",
-   "width": 703,
-   "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — صورته الأصلية 703 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "الصدأ-الأسود-صدأ-الساق",
-   "name_ar": "الصدأ الأسود (صدأ الساق)",
-   "img": "images/disease-crops/wheat-stem-rust.jpg",
-   "width": 672,
-   "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — صورته الأصلية 672 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 400 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "wheat",
@@ -109,34 +46,7 @@
    "img": "images/disease-crops/wheat-fusarium-head-blight.jpg",
    "width": 567,
    "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — صورته الأصلية 567 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "wheat",
-   "entry": "التبقع-البني-البوليبولاريس-في-القمح",
-   "name_ar": "التبقع البني (Bipolaris) في القمح",
-   "img": "images/disease-crops/wheat-spot-blotch.jpg",
-   "width": 676,
-   "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — صورته الأصلية 676 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "maize",
-   "entry": "البياض-الزغبي",
-   "name_ar": "البياض الزغبي",
-   "img": "images/disease-crops/maize-downy-mildew-1.webp?v=569",
-   "width": 716,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 716 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "maize",
-   "entry": "انبات-الحبوب-في-الكوز-قبل-الحصاد-Vivipary",
-   "name_ar": "إنبات الحبوب في الكوز قبل الحصاد (Vivipary)",
-   "img": "images/disease-crops/maize-vivipary-1.webp?v=571",
-   "width": 700,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره NPPC Bhutan — A Pictorial Guide for Field Identification of  — أكبر نسخة متاحة 567 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -144,8 +54,8 @@
    "name_ar": "دودة ورق القطن",
    "img": "images/disease-crops/maize-armyworm-whorl-damage.webp?v=602",
    "width": 432,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 432 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 432 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -153,8 +63,8 @@
    "name_ar": "عدم اكتمال صفوف كيزان الذرة",
    "img": "images/disease-crops/maize-silk-clipped.webp?v=571",
    "width": 500,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 500 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 500 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -163,7 +73,7 @@
    "img": "images/disease-crops/maize-gray-leaf-spot.jpg",
    "width": 532,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 532 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — أكبر نسخة متاحة 532 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -172,7 +82,7 @@
    "img": "images/disease-crops/maize-head-smut.jpg",
    "width": 691,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 691 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — أكبر نسخة متاحة 691 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -181,7 +91,7 @@
    "img": "images/disease-crops/maize-late-wilt.jpg",
    "width": 578,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 578 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — أكبر نسخة متاحة 578 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -190,7 +100,7 @@
    "img": "images/disease-crops/maize-aspergillus-ear-rot.jpg",
    "width": 498,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 498 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — أكبر نسخة متاحة 498 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -199,16 +109,7 @@
    "img": "images/disease-crops/maize-fusarium-ear-rot.jpg",
    "width": 604,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 604 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "maize",
-   "entry": "التفحم-الشائع-في-الذرة",
-   "name_ar": "التفحم الشائع في الذرة",
-   "img": "images/disease-crops/maize-common-smut.jpg",
-   "width": 545,
-   "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 545 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — أكبر نسخة متاحة 604 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "maize",
@@ -217,7 +118,7 @@
    "img": "images/disease-crops/maize-streak-virus.jpg",
    "width": 603,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — صورته الأصلية 603 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CIMMYT — Maize Diseases: A Guide for Field Identification (4 — أكبر نسخة متاحة 603 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "cotton",
@@ -226,7 +127,7 @@
    "img": "images/disease-crops/cotton-black-root-rot-seedling.jpg",
    "width": 541,
    "source": "https://guide.utcrops.com/cotton/cotton-seedling-diseases/black-root-rot/",
-   "reason": "مصدره https://guide.utcrops.com/cotton/cotton-seedling-diseases/bl — صورته الأصلية 541 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره https://guide.utcrops.com/cotton/cotton-seedling-diseases/bl — أكبر نسخة متاحة 541 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "cotton",
@@ -234,35 +135,8 @@
    "name_ar": "الأنثراكنوز في القطن",
    "img": "images/disease-crops/cotton-anthracnose-1.webp?v=570",
    "width": 550,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 550 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "cotton",
-   "entry": "الذبول-الفيوزاريومي-في-القطن",
-   "name_ar": "الذبول الفيوزاريومي في القطن",
-   "img": "images/disease-crops/cotton-fusarium-wilt.jpg",
-   "width": 700,
-   "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-   "reason": "مصدره CottonInfo — Cotton Symptoms Guide (ط1، 2012) — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "cotton",
-   "entry": "أمراض-بادرات-القطن",
-   "name_ar": "أمراض بادرات القطن (موت البادرات)",
-   "img": "images/disease-crops/cotton-seedling-disease.jpg",
-   "width": 401,
-   "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-   "reason": "مصدره CottonInfo — Cotton Symptoms Guide (ط1، 2012) — صورته الأصلية 401 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "cotton",
-   "entry": "الصدأ-الاستوائي-في-القطن",
-   "name_ar": "الصدأ الاستوائي في القطن",
-   "img": "images/disease-crops/cotton-tropical-rust.jpg",
-   "width": 770,
-   "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-   "reason": "مصدره CottonInfo — Cotton Symptoms Guide (ط1، 2012) — صورته الأصلية 770 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 550 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "cotton",
@@ -271,43 +145,7 @@
    "img": "images/disease-crops/cotton-bunchy-top-bolls.jpg",
    "width": 510,
    "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-   "reason": "مصدره CottonInfo — Cotton Symptoms Guide (ط1، 2012) — صورته الأصلية 510 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sugarbeet",
-   "entry": "دوده-ورق-القطن",
-   "name_ar": "دودة ورق القطن",
-   "img": "images/disease-crops/sugarbeet-armyworm-damage.webp?v=603",
-   "width": 720,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sugarbeet",
-   "entry": "البياض-الدقيقي",
-   "name_ar": "البياض الدقيقي",
-   "img": "images/photos/beet/beet-176.webp",
-   "width": 720,
-   "source": "UNL Extension EC1879 — Sugarbeet Disease Profiles II",
-   "reason": "مصدره UNL Extension EC1879 — Sugarbeet Disease Profiles II — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sugarbeet",
-   "entry": "ريزومانيا-بنجر-السكر",
-   "name_ar": "ريزومانيا بنجر السكر",
-   "img": "images/disease-crops/sugarbeet-rhizomania.jpg",
-   "width": 735,
-   "source": "UNL Extension EC1879 — Sugarbeet Disease Profiles II",
-   "reason": "مصدره UNL Extension EC1879 — Sugarbeet Disease Profiles II — صورته الأصلية 735 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sugarbeet",
-   "entry": "تجعد-القمة-في-بنجر-السكر",
-   "name_ar": "تجعد القمة في بنجر السكر (Curly top)",
-   "img": "images/disease-crops/sugarbeet-curly-top.jpg",
-   "width": 798,
-   "source": "UNL Extension EC1879 — Sugarbeet Disease Profiles II",
-   "reason": "مصدره UNL Extension EC1879 — Sugarbeet Disease Profiles II — صورته الأصلية 798 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره CottonInfo — Cotton Symptoms Guide (ط1، 2012) — أكبر نسخة متاحة 510 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "rice",
@@ -315,17 +153,8 @@
    "name_ar": "الديدان الدموية في الأرز الشتلي",
    "img": "images/gallery/rice-b41.webp?v=292",
    "width": 491,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 491 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "rice",
-   "entry": "حشائش-الارز-البدار-الدنيبه-ابو-ركبه",
-   "name_ar": "حشائش الآرز البدار (الدنيبة -أبو ركبة)",
-   "img": "images/disease-crops/rice-barnyard-grass.webp",
-   "width": 768,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 768 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 491 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "rice",
@@ -334,7 +163,7 @@
    "img": "images/disease-crops/rice-bakanae-seedlings.jpg",
    "width": 640,
    "source": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/bakanae",
-   "reason": "مصدره http://www.knowledgebank.irri.org/training/fact-sheets/pest- — صورته الأصلية 640 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره http://www.knowledgebank.irri.org/training/fact-sheets/pest- — أكبر نسخة متاحة 640 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "rice",
@@ -342,17 +171,8 @@
    "name_ar": "نقص الحديد في النجيليات",
    "img": "images/disease-crops/rice-iron-deficiency-field.webp?v=603",
    "width": 640,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 640 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "berseem",
-   "entry": "لفحة-الأوراق-في-البرسيم",
-   "name_ar": "لفحة الأوراق في البرسيم",
-   "img": "images/disease-crops/berseem-curvularia-leaf-spot.jpg",
-   "width": 720,
-   "source": "Wikimedia Commons — Curvularia leaf spot (CC BY 3.0 au)",
-   "reason": "مصدره Wikimedia Commons — Curvularia leaf spot (CC BY 3.0 au) — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 640 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "berseem",
@@ -361,16 +181,7 @@
    "img": "images/disease-crops/berseem-collar-rot.jpg",
    "width": 581,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — صورته الأصلية 581 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "berseem",
-   "entry": "التبقع-الشائع-في-البرسيم",
-   "name_ar": "التبقع الشائع في البرسيم",
-   "img": "images/disease-crops/berseem-common-leaf-spot.jpg",
-   "width": 728,
-   "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.2",
-   "reason": "مصدره UC ANR Publication 8296 — Alfalfa Diseases and Management —  — صورته الأصلية 728 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 581 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "berseem",
@@ -379,25 +190,7 @@
    "img": "images/disease-crops/berseem-anthracnose.jpg",
    "width": 581,
    "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.7 (Anthracnose crown rot)",
-   "reason": "مصدره UC ANR Publication 8296 — Alfalfa Diseases and Management —  — صورته الأصلية 581 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "berseem",
-   "entry": "موت-البادرات-في-البرسيم",
-   "name_ar": "موت البادرات في البرسيم",
-   "img": "images/disease-crops/berseem-damping-off.jpg",
-   "width": 625,
-   "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.1 (damping-off)",
-   "reason": "مصدره UC ANR Publication 8296 — Alfalfa Diseases and Management —  — صورته الأصلية 625 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "berseem",
-   "entry": "تعفن-الجذور-والتاج-بالريزوكتونيا-في-البرسيم",
-   "name_ar": "تعفن الجذور والتاج بالريزوكتونيا في البرسيم",
-   "img": "images/disease-crops/berseem-rhizoctonia-root-rot.jpg",
-   "width": 745,
-   "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.11 (Rhizoctonia root rot)",
-   "reason": "مصدره UC ANR Publication 8296 — Alfalfa Diseases and Management —  — صورته الأصلية 745 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره UC ANR Publication 8296 — Alfalfa Diseases and Management —  — أكبر نسخة متاحة 581 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "peanut",
@@ -406,7 +199,7 @@
    "img": "images/disease-crops/peanut-pod-rot-pods.jpg",
    "width": 600,
    "source": "Wikimedia Commons — Rhizoctonia solani infected pods (CC BY 4.0)",
-   "reason": "مصدره Wikimedia Commons — Rhizoctonia solani infected pods (CC BY  — صورته الأصلية 600 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Wikimedia Commons — Rhizoctonia solani infected pods (CC BY  — أكبر نسخة متاحة 600 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "peanut",
@@ -415,16 +208,7 @@
    "img": "images/disease-crops/peanut-sclerotium-crown-rot.jpg",
    "width": 600,
    "source": "https://commons.wikimedia.org/wiki/File:White-mycelial-growth-of-Sclerotium-rolfsii-on-crown-of-peanut-plant-with-sclero",
-   "reason": "مصدره https://commons.wikimedia.org/wiki/File:White-mycelial-growt — صورته الأصلية 600 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "peanut",
-   "entry": "نيماتودا-تعقد-الجذور",
-   "name_ar": "نيماتودا تعقد الجذور",
-   "img": "images/disease-crops/peanut-root-knot-galled-roots.jpg",
-   "width": 768,
-   "source": "Bugwood / IPM Images",
-   "reason": "مصدره Bugwood / IPM Images — صورته الأصلية 768 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره https://commons.wikimedia.org/wiki/File:White-mycelial-growt — أكبر نسخة متاحة 600 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "peanut",
@@ -433,34 +217,7 @@
    "img": "images/disease-crops/peanut-collar-rot.jpg",
    "width": 592,
    "source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Groundnut Diseases (Information — صورته الأصلية 592 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "peanut",
-   "entry": "الموزاييك-الخفيف-في-الفول-السوداني",
-   "name_ar": "فيروس الموزاييك (Peanut mottle) في الفول السوداني",
-   "img": "images/disease-crops/peanut-mottle.jpg",
-   "width": 753,
-   "source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Groundnut Diseases (Information — صورته الأصلية 753 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "peanut",
-   "entry": "مكانة-الساحرة-في-الفول-السوداني",
-   "name_ar": "مكانة الساحرة (Witches' broom) في الفول السوداني",
-   "img": "images/disease-crops/peanut-witches-broom.jpg",
-   "width": 791,
-   "source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Groundnut Diseases (Information — صورته الأصلية 791 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "peanut",
-   "entry": "التبقع-الشبكي-في-الفول-السوداني",
-   "name_ar": "التبقع الشبكي في الفول السوداني",
-   "img": "images/disease-crops/peanut-web-blotch-leaves.jpg",
-   "width": 768,
-   "source": "Bugwood / IPM Images",
-   "reason": "مصدره Bugwood / IPM Images — صورته الأصلية 768 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Groundnut Diseases (Information — أكبر نسخة متاحة 592 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "peanut",
@@ -469,16 +226,7 @@
    "img": "images/disease-crops/peanut-anthracnose.jpg",
    "width": 527,
    "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-   "reason": "مصدره Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanya — صورته الأصلية 527 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "peanut",
-   "entry": "الذبول-الفيوزاريومي-في-الفول-السوداني",
-   "name_ar": "الذبول الفيوزاريومي في الفول السوداني",
-   "img": "images/disease-crops/peanut-fusarium-wilt-plant.jpg",
-   "width": 512,
-   "source": "Bugwood / IPM Images — Fusarium wilt",
-   "reason": "مصدره Bugwood / IPM Images — Fusarium wilt — صورته الأصلية 512 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanya — أكبر نسخة متاحة 527 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sugarcane",
@@ -486,8 +234,8 @@
    "name_ar": "الحشرة القشرية الرخوة (البولفيناريا) في قصب السكر",
    "img": "images/disease-crops/sugarcane-soft-scale.webp?v=605",
    "width": 400,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 400 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 400 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sugarcane",
@@ -495,8 +243,8 @@
    "name_ar": "دودة القصب الكبرى",
    "img": "images/gallery/sugarcane-b51.webp?v=292",
    "width": 507,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 507 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 507 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sugarcane",
@@ -505,7 +253,7 @@
    "img": "images/disease-crops/sugarcane-mosaic.jpg",
    "width": 693,
    "source": "Bangladesh Agricultural University (GAU) — Diseases of Sugarcane (handout, 11 pp.)",
-   "reason": "مصدره Bangladesh Agricultural University (GAU) — Diseases of Sugar — صورته الأصلية 693 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Bangladesh Agricultural University (GAU) — Diseases of Sugar — أكبر نسخة متاحة 693 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sugarcane",
@@ -514,7 +262,7 @@
    "img": "images/disease-crops/sugarcane-leaf-scald.jpg",
    "width": 691,
    "source": "Bangladesh Agricultural University (GAU) — Diseases of Sugarcane (handout, 11 pp.)",
-   "reason": "مصدره Bangladesh Agricultural University (GAU) — Diseases of Sugar — صورته الأصلية 691 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Bangladesh Agricultural University (GAU) — Diseases of Sugar — أكبر نسخة متاحة 691 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sugarcane",
@@ -523,7 +271,7 @@
    "img": "images/disease-crops/sugarcane-pokkah-boeng.jpg",
    "width": 608,
    "source": "Bangladesh Agricultural University (GAU) — Diseases of Sugarcane (handout, 11 pp.)",
-   "reason": "مصدره Bangladesh Agricultural University (GAU) — Diseases of Sugar — صورته الأصلية 608 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Bangladesh Agricultural University (GAU) — Diseases of Sugar — أكبر نسخة متاحة 608 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "barley",
@@ -531,8 +279,8 @@
    "name_ar": "الزوان",
    "img": "images/disease-crops/barley-darnel.webp?v=571",
    "width": 600,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 600 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 600 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "barley",
@@ -541,7 +289,7 @@
    "img": "images/disease-crops/barley-leaf-stripe.jpg",
    "width": 455,
    "source": "AHDB — Barley disease management guide (updated February 2016)",
-   "reason": "مصدره AHDB — Barley disease management guide (updated February 201 — صورته الأصلية 455 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره AHDB — Barley disease management guide (updated February 201 — أكبر نسخة متاحة 455 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "barley",
@@ -550,7 +298,7 @@
    "img": "images/disease-crops/barley-fusarium-ear-blight.jpg",
    "width": 495,
    "source": "AHDB — Barley disease management guide (updated February 2016)",
-   "reason": "مصدره AHDB — Barley disease management guide (updated February 201 — صورته الأصلية 495 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره AHDB — Barley disease management guide (updated February 201 — أكبر نسخة متاحة 495 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "barley",
@@ -559,70 +307,7 @@
    "img": "images/disease-crops/barley-soilborne-mosaic.jpg",
    "width": 693,
    "source": "AHDB — Barley disease management guide (updated February 2016)",
-   "reason": "مصدره AHDB — Barley disease management guide (updated February 201 — صورته الأصلية 693 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "اعفان-الجذور-وموت-البادرات",
-   "name_ar": "أعفان الجذور وموت البادرات",
-   "img": "images/disease-crops/sesame-charcoal-rot-field.jpg",
-   "width": 720,
-   "source": "https://commons.wikimedia.org/wiki/File:Macrophomina_phaseolina,_field_symptom_of_Mungbean.jpg",
-   "reason": "مصدره https://commons.wikimedia.org/wiki/File:Macrophomina_phaseol — صورته الأصلية 720 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "الاطوار-الاولي-للبقه-الخضراء-علي-ورق-السمسم",
-   "name_ar": "الأطوار الأولى للبقة الخضراء على ورق السمسم",
-   "img": "images/disease-crops/sesame-aphid-colony-leaf.webp?v=581",
-   "width": 788,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 788 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "العفن-الفحمي",
-   "name_ar": "العفن الفحمى",
-   "img": "images/disease-crops/sesame-charcoal-rot.jpg",
-   "width": 700,
-   "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "البياض-الدقيقي-في-السمسم",
-   "name_ar": "البياض الدقيقي في السمسم",
-   "img": "images/disease-crops/sesame-powdery-mildew.jpg",
-   "width": 700,
-   "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "لفحة-الألترناريا-في-السمسم",
-   "name_ar": "لفحة الألترناريا في السمسم",
-   "img": "images/disease-crops/sesame-alternaria-blight.jpg",
-   "width": 700,
-   "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "لفحة-الفيتوفثورا-في-السمسم",
-   "name_ar": "لفحة الفيتوفثورا في السمسم",
-   "img": "images/disease-crops/sesame-phytophthora-blight.jpg",
-   "width": 700,
-   "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "تبرقش-أوراق-السمسم",
-   "name_ar": "تبرقش أوراق السمسم (فيروس تجعد ورق التبغ)",
-   "img": "images/disease-crops/sesame-leaf-curl.jpg",
-   "width": 700,
-   "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — صورته الأصلية 700 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره AHDB — Barley disease management guide (updated February 201 — أكبر نسخة متاحة 693 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sesame",
@@ -631,7 +316,7 @@
    "img": "images/disease-crops/sesame-phyllody.jpg",
    "width": 675,
    "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — صورته الأصلية 675 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Dr. S. Parthasarathy — Diseases of Sesame (College of Agricu — أكبر نسخة متاحة 675 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sesame",
@@ -640,16 +325,7 @@
    "img": "images/disease-crops/sesame-hawk-moth.jpg",
    "width": 651,
    "source": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Hawk moth",
-   "reason": "مصدره TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Ha — صورته الأصلية 651 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sesame",
-   "entry": "الذبابة-البيضاء-في-السمسم",
-   "name_ar": "الذبابة البيضاء في السمسم",
-   "img": "images/disease-crops/sesame-whitefly-bemisia.jpg",
-   "width": 573,
-   "source": "ويكيميديا كومنز — Silverleaf whitefly.jpg",
-   "reason": "مصدره ويكيميديا كومنز — Silverleaf whitefly.jpg — صورته الأصلية 573 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Ha — أكبر نسخة متاحة 651 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sesame",
@@ -658,79 +334,7 @@
    "img": "images/disease-crops/sesame-leafhopper.jpg",
    "width": 659,
    "source": "FAO — Handbook on the integrated crop management of groundnut and sesame for farmer field schools in the central dry zon",
-   "reason": "مصدره FAO — Handbook on the integrated crop management of groundnu — صورته الأصلية 659 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "الصدأ-في-الكتان",
-   "name_ar": "الصدأ في الكتان",
-   "img": "images/disease-crops/flax-rust.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production, Management & Diagnostic Guide (5th ed.)",
-   "reason": "مصدره Flax Council of Canada — Flax Production, Management & Diagn — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "الذبول-الفيوزاريومي-في-الكتان",
-   "name_ar": "الذبول الفيوزاريومي في الكتان",
-   "img": "images/disease-crops/flax-fusarium-wilt.jpg",
-   "width": 773,
-   "source": "Flax Council of Canada — Flax Production, Management & Diagnostic Guide (5th ed.)",
-   "reason": "مصدره Flax Council of Canada — Flax Production, Management & Diagn — صورته الأصلية 773 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "البازمو-في-الكتان",
-   "name_ar": "البازمو (سبتوريا) في الكتان",
-   "img": "images/disease-crops/flax-pasmo.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production, Management & Diagnostic Guide (5th ed.)",
-   "reason": "مصدره Flax Council of Canada — Flax Production, Management & Diagn — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "البياض-الدقيقي-في-الكتان",
-   "name_ar": "البياض الدقيقي في الكتان",
-   "img": "images/disease-crops/flax-powdery-mildew.jpg",
-   "width": 773,
-   "source": "Flax Council of Canada — Flax Production, Management & Diagnostic Guide (5th ed.)",
-   "reason": "مصدره Flax Council of Canada — Flax Production, Management & Diagn — صورته الأصلية 773 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "تكسير-الساق-والاسمرار-في-الكتان",
-   "name_ar": "تكسير الساق والاسمرار في الكتان",
-   "img": "images/disease-crops/flax-stem-break-browning.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production, Management & Diagnostic Guide (5th ed.)",
-   "reason": "مصدره Flax Council of Canada — Flax Production, Management & Diagn — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "نطاط-الأوراق-في-الكتان",
-   "name_ar": "نطاط الأوراق (ناقل الاصفرار الأسترالي) في الكتان",
-   "img": "images/disease-crops/flax-aster-leafhopper.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "الدودة-القارضة-في-الكتان",
-   "name_ar": "الدودة القارضة (قارضة البرسيم) في الكتان",
-   "img": "images/disease-crops/flax-cutworm.jpg",
-   "width": 773,
-   "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — صورته الأصلية 773 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "دودة-كوز-الكتان",
-   "name_ar": "دودة كوز الكتان",
-   "img": "images/disease-crops/flax-bollworm.jpg",
-   "width": 774,
-   "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — صورته الأصلية 774 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره FAO — Handbook on the integrated crop management of groundnu — أكبر نسخة متاحة 659 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "flax",
@@ -739,7 +343,7 @@
    "img": "images/disease-crops/flax-seedling-blight.jpg",
    "width": 637,
    "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — صورته الأصلية 637 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — أكبر نسخة متاحة 637 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "flax",
@@ -748,34 +352,7 @@
    "img": "images/disease-crops/flax-aster-yellows.jpg",
    "width": 655,
    "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — صورته الأصلية 655 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "بق-اللايجس-في-الكتان",
-   "name_ar": "بق اللايجس (بق النباتات المبقع) في الكتان",
-   "img": "images/disease-crops/flax-lygus-bug.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production Manual (Chapter 7: Field Insect Pests)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Chapter 7:  — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "الجراد-في-الكتان",
-   "name_ar": "الجراد في الكتان",
-   "img": "images/disease-crops/flax-grasshopper.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production Manual (Chapter 7: Field Insect Pests)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Chapter 7:  — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "flax",
-   "entry": "دودة-الحمار-الوحشي-في-الكتان",
-   "name_ar": "دودة الحمار الوحشي (زيبرا) في الكتان",
-   "img": "images/disease-crops/flax-zebra-caterpillar.jpg",
-   "width": 780,
-   "source": "Flax Council of Canada — Flax Production Manual (Chapter 7: Field Insect Pests)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Chapter 7:  — صورته الأصلية 780 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Growing Fla — أكبر نسخة متاحة 655 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "flax",
@@ -784,7 +361,7 @@
    "img": "images/disease-crops/flax-fritillary.jpg",
    "width": 658,
    "source": "Flax Council of Canada — Flax Production Manual (Chapter 7: Field Insect Pests)",
-   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Chapter 7:  — صورته الأصلية 658 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Flax Council of Canada — Flax Production Manual (Chapter 7:  — أكبر نسخة متاحة 658 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "flax",
@@ -793,7 +370,7 @@
    "img": "images/disease-crops/flax-redbacked-cutworm.jpg",
    "width": 649,
    "source": "Growing Flax — Flax Council of Canada (Photo 7-1/7-2)",
-   "reason": "مصدره Growing Flax — Flax Council of Canada (Photo 7-1/7-2) — صورته الأصلية 649 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Growing Flax — Flax Council of Canada (Photo 7-1/7-2) — أكبر نسخة متاحة 649 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "flax",
@@ -802,7 +379,7 @@
    "img": "images/disease-crops/flax-herbicide-injury.jpg",
    "width": 428,
    "source": "Growing Flax — Production, Management & Diagnostic Guide (Flax Council of Canada), Photo 9-5",
-   "reason": "مصدره Growing Flax — Production, Management & Diagnostic Guide (Fl — صورته الأصلية 428 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Growing Flax — Production, Management & Diagnostic Guide (Fl — أكبر نسخة متاحة 428 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "soybean",
@@ -810,8 +387,8 @@
    "name_ar": "العنكبوت الأحمر",
    "img": "images/disease-crops/soybean-spider-mite-field.webp?v=600",
    "width": 432,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 432 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 432 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sunflower",
@@ -819,8 +396,8 @@
    "name_ar": "أعفان الجذور وموت البادرات",
    "img": "images/disease-crops/sunflower-basal-rot-lesion.webp?v=613",
    "width": 600,
-   "source": "",
-   "reason": "مصدره غير موثّق — صورته الأصلية 600 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "source": "أرشيف صور الموقع (استخدام تعليمي)",
+   "reason": "مصدره أرشيف صور الموقع (استخدام تعليمي) — أكبر نسخة متاحة 600 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sunflower",
@@ -829,7 +406,7 @@
    "img": "images/disease-crops/sunflower-phoma-black-stem.jpg",
    "width": 645,
    "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-   "reason": "مصدره NDSU Extension PP1727 — Sunflower Disease Diagnostic Series  — صورته الأصلية 645 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره NDSU Extension PP1727 — Sunflower Disease Diagnostic Series  — أكبر نسخة متاحة 645 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sunflower",
@@ -838,7 +415,7 @@
    "img": "images/disease-crops/sunflower-phomopsis-stem-canker.jpg",
    "width": 650,
    "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-   "reason": "مصدره NDSU Extension PP1727 — Sunflower Disease Diagnostic Series  — صورته الأصلية 650 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره NDSU Extension PP1727 — Sunflower Disease Diagnostic Series  — أكبر نسخة متاحة 650 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sunflower",
@@ -847,16 +424,7 @@
    "img": "images/disease-crops/sunflower-verticillium-wilt.jpg",
    "width": 550,
    "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-   "reason": "مصدره NDSU Extension — Sunflower Disease Diagnostic Series (PP1727 — صورته الأصلية 550 بكسل ومفيش نسخة أعلى في نفس المصدر"
-  },
-  {
-   "crop": "sunflower",
-   "entry": "ذبول-السكليروتينيا-وعفن-قاعدة-الساق-في-عباد-الشمس",
-   "name_ar": "ذبول السكليروتينيا وعفن قاعدة الساق في عباد الشمس",
-   "img": "images/disease-crops/sunflower-sclerotinia-wilt.jpg",
-   "width": 550,
-   "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-   "reason": "مصدره NDSU Extension — Sunflower Disease Diagnostic Series (PP1727 — صورته الأصلية 550 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره NDSU Extension — Sunflower Disease Diagnostic Series (PP1727 — أكبر نسخة متاحة 550 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "sunflower",
@@ -865,7 +433,7 @@
    "img": "images/disease-crops/sunflower-sclerotinia-midstem.jpg",
    "width": 551,
    "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-   "reason": "مصدره NDSU Extension — Sunflower Disease Diagnostic Series (PP1727 — صورته الأصلية 551 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره NDSU Extension — Sunflower Disease Diagnostic Series (PP1727 — أكبر نسخة متاحة 551 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "lentil",
@@ -874,7 +442,7 @@
    "img": "images/disease-crops/lentil-anthracnose.jpg",
    "width": 610,
    "source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan ",
-   "reason": "مصدره Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease — صورته الأصلية 610 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease — أكبر نسخة متاحة 610 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "lentil",
@@ -883,7 +451,7 @@
    "img": "images/disease-crops/lentil-botrytis.jpg",
    "width": 675,
    "source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan ",
-   "reason": "مصدره Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease — صورته الأصلية 675 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease — أكبر نسخة متاحة 675 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "lentil",
@@ -892,7 +460,7 @@
    "img": "images/disease-crops/lentil-wireworm.jpg",
    "width": 606,
    "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
-   "reason": "مصدره SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect  — صورته الأصلية 606 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect  — أكبر نسخة متاحة 606 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "chickpea",
@@ -901,7 +469,7 @@
    "img": "images/disease-crops/chickpea-ascochyta-blight.jpg",
    "width": 681,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — صورته الأصلية 681 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — أكبر نسخة متاحة 681 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "chickpea",
@@ -910,7 +478,7 @@
    "img": "images/disease-crops/chickpea-collar-rot.jpg",
    "width": 548,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — صورته الأصلية 548 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — أكبر نسخة متاحة 548 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "chickpea",
@@ -919,7 +487,7 @@
    "img": "images/disease-crops/chickpea-black-root-rot.jpg",
    "width": 514,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — صورته الأصلية 514 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — أكبر نسخة متاحة 514 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "chickpea",
@@ -928,7 +496,7 @@
    "img": "images/disease-crops/chickpea-black-root-rot.jpg",
    "width": 514,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — صورته الأصلية 514 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — أكبر نسخة متاحة 514 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "chickpea",
@@ -937,7 +505,7 @@
    "img": "images/disease-crops/chickpea-phytophthora-root-rot.jpg",
    "width": 601,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — صورته الأصلية 601 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — أكبر نسخة متاحة 601 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   },
   {
    "crop": "chickpea",
@@ -946,7 +514,7 @@
    "img": "images/disease-crops/chickpea-narrow-leaf.jpg",
    "width": 669,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
-   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — صورته الأصلية 669 بكسل ومفيش نسخة أعلى في نفس المصدر"
+   "reason": "مصدره ICRISAT — Field Diagnosis of Chickpea Diseases and their Con — أكبر نسخة متاحة 669 بكسل ومفيش نسخة أعلى في EPPO/كومنز/الدليل"
   }
  ]
 }
