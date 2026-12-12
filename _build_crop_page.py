@@ -365,6 +365,7 @@ def build(key):
              '.t-kf.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}'
              '.t-kf b{font-weight:900;opacity:.7;font-size:11px}'
              '.t-card[hidden]{display:none!important}'
+             '.t-imgsrc{display:block;font-size:10.5px;color:#6b7a70;line-height:1.5;padding:5px 9px 0;text-align:center;font-weight:700}'
              '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
              '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
              '.t-gal img{width:100%;height:92px;object-fit:cover;display:block}'
@@ -410,9 +411,16 @@ def build(key):
                 '<figure><img src="%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>' % (
                     esc(g[0]), esc(g[2] or e['name_ar']), esc(g[1] or 'المصدر غير مذكور'))
                 for g in gal[:4]) + '</div>')
-        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s</div></a>' % (
+        _isrc = str(e.get('img_source') or '').strip()
+        _ipage = e.get('img_page')
+        _iline = ''
+        if _isrc or _ipage:
+            _iline = '<span class="t-imgsrc">%s</span>' % esc(
+                (_isrc + ((' — ص ' + str(_ipage)) if _ipage else '')) if _isrc else ('ص ' + str(_ipage)))
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s</div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
+            _iline,
             ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), gal_html))
 
     cycle_cards = []
