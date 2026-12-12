@@ -14462,13 +14462,14 @@
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "",
+    "symptoms": "بقع مغمورة بالماء على الأوراق أو السيقان أو الثمار، بيضاوية وبحواف ملونة واضحة، ومركزها بيبقى رمادي في المراحل المتقدمة. على الثمار بتعمل بقع غائرة بتتسع، وفي الإصابة الشديدة بتذبل الأوراق وتجف وتسقط.",
     "timing": "",
     "control": {},
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/tomato-anthracnose.webp"
+    "img": "images/disease-crops/tomato-anthracnose.webp",
+    "symptoms_source": "Plantix — الأنثراكنوز (وصف عام للمرض): https://plantix.net/ar/library/plant-diseases/100323/anthracnose/"
    },
    {
     "id": "تنخر-لب-ساق-الطماطم-Tomato-pith-necrosis",
@@ -31024,7 +31025,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "",
+    "symptoms": "أوراق متجعدة متضخمة محمرة، ثم تجعد وتشوه واضح في الأوراق. أهم مرض في الخوخ، والرش الوقائي بالتحاس في أواخر الشتاء قبل انتفاخ البراعم.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -31037,7 +31038,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/peach-b260.webp?v=620"
+    "img": "images/gallery/peach-b260.webp?v=620",
+    "symptoms_source": "دليل الخوخ على الموقع (pdf/peach-guide) — قسم الأمراض"
    },
    {
     "id": "صدا-الخوخ",
