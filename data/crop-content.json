@@ -2282,6 +2282,52 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/onion-manganese-deficiency.webp?v=571"
+   },
+   {
+    "id": "البياض-الزغبي-في-البصل",
+    "name_ar": "البياض الزغبي في البصل",
+    "name_en": "",
+    "scientific": "",
+    "kind": "مرض فطري",
+    "symptoms": "بقع صفراء باهتة على الأوراق تتحول بعدها إلى نموات زغبية رمادية تميل للبنفسجي،\nوتظهر أوضح في الصباح الباكر عند ارتفاع الرطوبة.\nمع تقدم الإصابة تصفر الأوراق وتذبل ثم تموت ويقل حجم الأبصال.\nفي زراعات البذور تصفر الشماريخ وتأخذ شكل «رقبة الإوزة» وقد تنكسر.",
+    "timing": "ينتشر في المناطق الرطبة خلال يناير وفبراير: رطوبة عالية وضباب وندى وأمطار. الخسارة عادة من ١ إلى ١٠٪ وقد تصل الإصابة لـ١٠٠٪ في الحقول الشديدة.",
+    "control": {
+     "cultural": "برنامج رش وقائي يبدأ بعد ٤٥-٦٠ يوم من الزراعة أو عند أول أعراض، ويتكرر كل ١٠-١٥ يوم حسب انتشار المرض. تبديل المبيدات لتفادي المقاومة، وإيقاف الرش قبل الحصاد بـ٣-٤ أسابيع، وعدم الرش أثناء المطر مع إعادة الرش بعده للمبيدات الملامسة.",
+     "biological": "",
+     "chemical": "كوسيد ١٠١ بمعدل ١٥٠ جم لكل ١٠٠ لتر ماء، ريدوميل جولد بلاس ٢٠٠ جم لكل ١٠٠ لتر، أكروبات نحاس ٢٥٠ جم لكل ١٠٠ لتر، إيمستار توب ٣٠٠ سم³ للفدان."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/onion-downy-mildew.webp"
+   },
+   {
+    "id": "الصدا-في-البصل",
+    "name_ar": "الصدأ في البصل",
+    "name_en": "",
+    "scientific": "",
+    "kind": "غير محدد",
+    "symptoms": "أوراق بصل عليها بثرات برتقالية صغيرة.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/onion-rust.webp?v=601"
+   },
+   {
+    "id": "لطعه-الاستيمفيليوم-في-البصل",
+    "name_ar": "لطعة الاستيمفيليوم في البصل",
+    "name_en": "",
+    "scientific": "",
+    "kind": "غير محدد",
+    "symptoms": "ورقة بصل عليها لطعة بيضاوية بنية بمركز فاتح وحافة حمراء، مع تكبير موضع الإصابة.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/onion-stemphylium.webp"
    }
   ]
  },
@@ -10703,6 +10749,32 @@
     "img": "images/disease-crops/cucumber-zinc-deficiency.webp?v=570",
     "img2": "images/disease-crops/cucumber-zinc-deficiency.webp?v=571",
     "symptoms_source": "نقص زنك — بيانات التغذية على الموقع (المصدر: منظمة الأغذية والزراعة (بيانات الموقع) — Plant nutrition for food security, 2006)"
+   },
+   {
+    "id": "التبقع-الزاوي-في-الخيار-مرض-الدموع",
+    "name_ar": "التبقع الزاوي في الخيار (مرض الدموع)",
+    "name_en": "",
+    "scientific": "",
+    "kind": "حشرة",
+    "symptoms": "العامل المسبب بكتيريا تعيش على بقايا النباتات المصابة أو على بذور الحشائش،\nالإصابة تحتاج ماء حراً على أسطح النبات يتوافر من تكاثف الماء على البلاستيك من الداخل وسقوطه على الأوراق عند ارتفاع الحرارة،\nوحرارة من ١٠ إلى ٣٠ درجة مئوية،\nتدخل البكتيريا من الثغور أسفل الورقة أو من الخدوش وجروح الحشرات،\nولا تنتقل إلى الأنسجة الوعائية،\nوالبيانات يوصي بمبيدات تلامسية مع التحصينات بالتبادل مرة كل أسبوعين.",
+    "timing": "توافر الماء الحر على أسطح النبات مهم جداً، ويتوافر من تكاثف الماء على البلاستيك من الداخل وسقوطه على الأوراق عند ارتفاع الحرارة، في مدى ١٠ إلى ٣٠ مئوية.",
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "يفضل استخدام المبيدات التلامسية فقط مع التحصينات بالتبادل، والرش بمركبات مضادات حيوية مثل أكريمياسين أو استربتوماسين."
+    },
+    "control_extra": [
+     "أكريمياسين",
+     "استربتوماسين",
+     "تراى ملتوكس",
+     "كبروزان",
+     "داكوتيل",
+     "أكروبات نحاس",
+     "هيدروكسيد النحاس"
+    ],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cucumber-angular-leaf-spot.webp"
    }
   ]
  },
@@ -16284,6 +16356,23 @@
     "products_note": "",
     "img": "images/disease-crops/tomato-bacterial-spot-1.webp?v=569",
     "img2": "images/disease-crops/tomato-bacterial-spot-2.webp?v=569"
+   },
+   {
+    "id": "tswv",
+    "name_ar": "الذبول المتبقع",
+    "name_en": "Tomato spotted wilt virus (TSWV)",
+    "scientific": "Orthotospovirus",
+    "kind": "فيروس",
+    "symptoms": "بقع نخرية بنية دائرية على الثمار والأوراق مع تبرقش وذبول القمم.\nينتقل بالتربس.",
+    "timing": "غير متوفر",
+    "control": {
+     "cultural": "مفيش مستحضر يقتل الفيروس نفسه — اللي بيتكافح هو الناقل: المنّ والذبابة البيضاء والتربس، من أول الشتلة وبانتظام. ومعاه: أصناف مقاومة أو متحملة؛ إزالة النباتات المصابة فوراً وحرقها؛ شتلات من مشتل موثوق؛ ضبط الحشائش العائلة داخل الحقل وحوله.",
+     "biological": "غير متوفر",
+     "chemical": "مكافحة الناقل بمستحضرات مسجّلة على المحصول: موفينتو — سبيروتيترامات — 75 سم3/100 لتر ماء | أوبريون — سبيروميسيفين — 240 سم3/فدان | موفينتو SC%10 — سبيروتيترامات — 75 سم3/100 لتر ماء"
+    },
+    "control_extra": "",
+    "products": [],
+    "img": "images/disease-crops/tomato-tswv.webp"
    }
   ]
  },
@@ -26274,6 +26363,242 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/wheat-iron-deficiency.webp"
+   },
+   {
+    "id": "الصدا-الاصفر-المخطط",
+    "name_ar": "الصدأ الأصفر المخطط",
+    "name_en": "",
+    "scientific": "",
+    "kind": "مرض فطري",
+    "symptoms": "أربع صور توضيحية للصدأ الأصفر على أوراق وسنابل القمح من بداية البثرات الصفراء إلى تفتحها.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [
+     {
+      "trade": "إند-راست",
+      "active": "Cyproconazole",
+      "active_ar": "سيبروكونازول",
+      "form": "SC",
+      "conc": "28",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "4495"
+     },
+     {
+      "trade": "اكس- سرتوجن",
+      "active": "Pyraclostrobin + Propiconazole",
+      "active_ar": "بيراكلوستروبين + بروبيكونازول",
+      "form": "EC",
+      "conc": "30.4",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "4374"
+     },
+     {
+      "trade": "بروباز",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "4501"
+     },
+     {
+      "trade": "بينوزد",
+      "active": "Propiconazole + Azoxystrobin",
+      "active_ar": "بروبيكونازول + أزوكسيستروبين",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "2521"
+     },
+     {
+      "trade": "تلت",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "20"
+     },
+     {
+      "trade": "تلتزول",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "3624"
+     },
+     {
+      "trade": "تندرو إكس",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "22.8",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "4657"
+     },
+     {
+      "trade": "زولفانيل",
+      "active": "Propiconazole + Azoxystrobin",
+      "active_ar": "بروبيكونازول + أزوكسيستروبين",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "4013"
+     },
+     {
+      "trade": "ستار- إكس",
+      "active": "Picoxystrobin + Trifloxystrobin",
+      "active_ar": "بيكوكسيستروبين + تريفوكسيستروبين",
+      "form": "SC",
+      "conc": "22.5",
+      "rate": "250 سم3/فدان",
+      "phi": 30,
+      "reg_no": "3923"
+     },
+     {
+      "trade": "كانزا براند",
+      "active": "Difenoconazole + Fludioxonil",
+      "active_ar": "ديفينوكونازول + فلوديوكسونيل",
+      "form": "FS",
+      "conc": "4.8",
+      "rate": "2سم/3كجم تقاوى",
+      "phi": 110,
+      "reg_no": "4485"
+     },
+     {
+      "trade": "كانزابر يس",
+      "active": "Picoxystrobin",
+      "active_ar": "بيكوكسيستروبين",
+      "form": "SC",
+      "conc": "30",
+      "rate": "200 سم3/فدان",
+      "phi": 35,
+      "reg_no": "5253"
+     },
+     {
+      "trade": "كانزازول",
+      "active": "Azoxystrobin + Cyproconazole",
+      "active_ar": "أزوكسيستروبين + سيبروكونازول",
+      "form": "SC",
+      "conc": "28",
+      "rate": "300 سم3/فدان",
+      "phi": 35,
+      "reg_no": "4883"
+     },
+     {
+      "trade": "كروان",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "1319"
+     },
+     {
+      "trade": "كومبيالكت",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "4997"
+     },
+     {
+      "trade": "كينول",
+      "active": "Propiconazole + Difenoconazole",
+      "active_ar": "بروبيكونازول + ديفينوكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "1802"
+     },
+     {
+      "trade": "ليدر",
+      "active": "Prochloraz",
+      "active_ar": "بروكلوراز",
+      "form": "EC",
+      "conc": "45",
+      "rate": "400 سم3/فدان",
+      "phi": 35,
+      "reg_no": "1581"
+     },
+     {
+      "trade": "ليكوبار",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "SE",
+      "conc": "40",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "4228"
+     },
+     {
+      "trade": "مومينتوس",
+      "active": "Fluazinam + Tebuconazole",
+      "active_ar": "فلوزينام + تيبوكونازول",
+      "form": "SC",
+      "conc": "34.6",
+      "rate": "400 سم3/فدان",
+      "phi": 35,
+      "reg_no": "4986"
+     },
+     {
+      "trade": "مونتورو",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "30",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "1437"
+     },
+     {
+      "trade": "ميكوزوالن",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "4843"
+     },
+     {
+      "trade": "مينارا",
+      "active": "Cyproconazole + Propiconazole",
+      "active_ar": "سيبروكونازول + بروبيكونازول",
+      "form": "EC",
+      "conc": "41",
+      "rate": "200 سم3/فدان",
+      "phi": 42,
+      "reg_no": "2147"
+     },
+     {
+      "trade": "نصرزول",
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "form": "EC",
+      "conc": "25",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 35,
+      "reg_no": "1619"
+     }
+    ],
+    "products_note": "",
+    "img": "images/gallery/wheat-b5.webp?v=291",
+    "symptoms_source": "كتاب «٥٠٠ مرض نباتي في الخضر» — ص 333، بطاقة «الصدأ الأصفر»"
    }
   ]
  },
@@ -30732,6 +31057,21 @@
     ],
     "products_note": "",
     "img": "images/gallery/peach-b259-13.webp?v=292"
+   },
+   {
+    "id": "ذباب-الفاكهه",
+    "name_ar": "ذباب الفاكهة",
+    "name_en": "",
+    "scientific": "",
+    "kind": "حشرة",
+    "symptoms": "في الموالح (ص 201) وخزات على جسم الثمرة مع تغير لون المنطقة المحيطة بالوخزات، ولين داخل الثمرة نتيجة تحول اليرقات، وبالضغط على الثمرة يخرج السائل منها، ويُشاهد تساقط الثمار حول الشجرة. في العنب (ص 220) ندب داكنة اللون على سطح الثمرة يخرج منها إفرازات صمغية، ويتحول موضع الوخز إلى منطقة رخوة متخمرة تسبب العفن وسقوط الثمار، والإصابة تكون قرب النضج. في الخوخ (ص 256) وخزات في جسم الثمرة وليونة في موضع الوخز مع خروج عصارة عند الضغط عليها. وفي كل الحالات اليرقات تتغذى داخل اللب وتفتح الثمرة للعفن الثانوي.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "البيانات مفيهاش مستحضر مسجّل بالاسم للمرض ده على المحصول",
+    "img": "images/photos/species/ceratitis-capitata.jpg?v=606",
+    "symptoms_source": "ملف الآفات العام — data/extra-pests.json («ذبابة الفاكهة»)"
    }
   ]
  },
@@ -32140,6 +32480,31 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/grape-root-knot-nematode.webp?v=604"
+   },
+   {
+    "id": "ذباب-الفاكهه",
+    "name_ar": "ذباب الفاكهة",
+    "name_en": "",
+    "scientific": "",
+    "kind": "حشرة",
+    "symptoms": "في الموالح (ص 201) وخزات على جسم الثمرة مع تغير لون المنطقة المحيطة بالوخزات، ولين داخل الثمرة نتيجة تحول اليرقات، وبالضغط على الثمرة يخرج السائل منها، ويُشاهد تساقط الثمار حول الشجرة. في العنب (ص 220) ندب داكنة اللون على سطح الثمرة يخرج منها إفرازات صمغية، ويتحول موضع الوخز إلى منطقة رخوة متخمرة تسبب العفن وسقوط الثمار، والإصابة تكون قرب النضج. في الخوخ (ص 256) وخزات في جسم الثمرة وليونة في موضع الوخز مع خروج عصارة عند الضغط عليها. وفي كل الحالات اليرقات تتغذى داخل اللب وتفتح الثمرة للعفن الثانوي.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [
+     {
+      "trade": "بيليو",
+      "active": "Pyridalyl",
+      "active_ar": "بيريداليل",
+      "form": "EC",
+      "conc": "50",
+      "rate": "25 سم3/100 لتر ماء",
+      "reg_no": "1180"
+     }
+    ],
+    "products_note": "",
+    "img": "images/gallery/grape-b220.webp?v=291",
+    "symptoms_source": "ملف الآفات العام — data/extra-pests.json («ذبابة الفاكهة»)"
    }
   ]
  },
@@ -37182,6 +37547,354 @@
     ],
     "products_note": "",
     "img": "images/pests/citrus-slow-decline-nematode.jpg?v=291"
+   },
+   {
+    "id": "اكاروس-صدا-الموالح",
+    "name_ar": "أكاروس صدأ الموالح",
+    "name_en": "",
+    "scientific": "",
+    "kind": "أكاروس",
+    "symptoms": "بقع صدئية على السطح السفلي للأوراق تبدأ عند حافة الورقة ثم تنتشر على جميع أجزائها، ويظهر لون فضي خاصة على الليمون. على الثمار تظهر بقع تشبه الصدأ على الجوانب وتنتشر على الثمرة كلها بتقدم الإصابة. يبدأ انتشاره من منتصف مايو ويرتفع في يوليو وأغسطس.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [
+     {
+      "trade": "أجرو مكتين EC %1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "أريستون SC %43",
+      "active": "Bifenazate",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "أنفجر SC %33",
+      "active": "Abamectin 3% + Bifenazate 30%",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 30
+     },
+     {
+      "trade": "أنفور SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "أورتس سوير EC % 5",
+      "active": "Fenpyroximate",
+      "rate": "100 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "أورجا مكتين EC %1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "إيفيشنت SC %20",
+      "active": "Abamectin 1% + Bifenazate 19%",
+      "rate": "70 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "ابامكول EC %1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "ادوجار SC %11",
+      "active": "Etoxazole",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "اسبيكال هد ME %5",
+      "active": "Abamectin",
+      "rate": "15 سم3/100 لتر ماء",
+      "phi": 3
+     },
+     {
+      "trade": "اكارى هوب SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "اكروزان EC %3.2",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 5
+     },
+     {
+      "trade": "انفوجرين SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "بروك ماكسفين SC%24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 8
+     },
+     {
+      "trade": "بلوتو EC %8.4",
+      "active": "Abamectin",
+      "rate": "10 سم3/100 لتر ماء",
+      "phi": 4
+     },
+     {
+      "trade": "بيراميدال WP%20",
+      "active": "Pyridaben",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "بيكترام سوبر EC %5",
+      "active": "Abamectin",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 5
+     },
+     {
+      "trade": "بيكورت SC %50",
+      "active": "Clofentezine",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 15
+     },
+     {
+      "trade": "جرو مايت WP % 20",
+      "active": "Pyridaben",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "دومكتين EC %5",
+      "active": "Abamectin",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 5
+     },
+     {
+      "trade": "ديكلوفين SC%24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "ديلان SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "رامبوتان SC%24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "رايدفيل SC %20",
+      "active": "Abamectin 1% + Bifenazate 19%",
+      "rate": "70 سم3/100 لتر ماء",
+      "phi": 15
+     },
+     {
+      "trade": "رومكتين EC%1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 8
+     },
+     {
+      "trade": "سامنيت WP%20",
+      "active": "Pyridaben",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "سبايدر جولد ME %5",
+      "active": "Abamectin",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "ستور جارد EC % 15",
+      "active": "Pyridaben",
+      "rate": "200 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "سماش SC%24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "سوبرد فكس WP % 20",
+      "active": "Pyridaben",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "سيبيريدور SC%24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "سينو اس EC %5",
+      "active": "Fenpyroximate",
+      "rate": "100 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "سييسترا SC%24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "شاندجر سوبر SC %24",
+      "active": "Chlorfenapyr",
+      "rate": "60 سم3/100 لتر ماء",
+      "phi": 21
+     },
+     {
+      "trade": "شنفادوكس SC %32",
+      "active": "Abamectin 2% + Bifenazate 30%",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 15
+     },
+     {
+      "trade": "فاست ماكس بلص EC%5.4",
+      "active": "Abamectin",
+      "rate": "15 سم3/100 لتر ماء",
+      "phi": 3
+     },
+     {
+      "trade": "فانت اكسترا SC %24",
+      "active": "Chlorfenapyr",
+      "rate": "60 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "فايتوس جولد SC %50",
+      "active": "Clofentezine",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "فلو اكسبيرت SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "فيدور SC %34",
+      "active": "Spirodiclofen",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "فير مكس EC%1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 9
+     },
+     {
+      "trade": "فيرت مكتين EC %5",
+      "active": "Abamectin",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 2
+     },
+     {
+      "trade": "فيرتيميك EC % 1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "كانزا اتاك SC %20",
+      "active": "Abamectin 1% + Bifenazate 19%",
+      "rate": "70 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "كلاد يوس SC %50",
+      "active": "Clofentezine",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 12
+     },
+     {
+      "trade": "كوباكتير SC %20",
+      "active": "Abamectin 1% + Bifenazate 19%",
+      "rate": "70 سم3/100 لتر ماء",
+      "phi": 14
+     },
+     {
+      "trade": "كوتكور SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "كونكور - بالس SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "ليستوميد SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 5
+     },
+     {
+      "trade": "مستر جربن EC %1.8",
+      "active": "Abamectin",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "هاي كين EC%5.4",
+      "active": "Abamectin",
+      "rate": "15 سم3/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "هوريدور SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "واتنور SC %24",
+      "active": "Spirodiclofen",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 5
+     }
+    ],
+    "products_note": "",
+    "img": "images/gallery/citrus-b205-5.webp?v=291",
+    "symptoms_source": "الأرض — «3 أنواع للأكاروسات على أشجار الموالح»: https://www.elaard.com/article/104407"
+   },
+   {
+    "id": "صانعات-الانفاق-في-الموالح",
+    "name_ar": "صانعات الأنفاق في الموالح",
+    "name_en": "",
+    "scientific": "",
+    "kind": "غير محدد",
+    "symptoms": "صانعات الأنفاق في أشجار الموالح (البرتقال)،\nالصفحة تذكر أن أفضل المواد الفعالة: إيمامكتين بنزوات مع إندوكساكارب، أو أميداكلوبرايد.",
+    "timing": "",
+    "control": {},
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/gallery/citrus-b203.webp?v=291"
    }
   ]
  },
