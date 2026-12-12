@@ -73,6 +73,10 @@
           hit = [].some.call(s.querySelectorAll('.di-kind'), function (k) { return canonKind(txt(k)) === curKind; });
         }
         s.hidden = !(okCrop && hit);
+        [].forEach.call(s.querySelectorAll('.di-card'), function (card) {
+          var k = card.querySelector('.di-kind');
+          card.hidden = !!(curKind && canonKind(txt(k)) !== curKind);
+        });
         if (!s.hidden) {
           var btn = s.querySelector('.di-btn'), panel = s.querySelector('.lib-panel');
           if (btn && panel) { btn.setAttribute('aria-expanded', 'true'); panel.hidden = false; s.classList.add('open'); }
