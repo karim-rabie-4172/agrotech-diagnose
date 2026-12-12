@@ -653,6 +653,17 @@ def build(key):
             page = page[:idx + len('</section>')] + '\n' + calc_sec + page[idx + len('</section>'):]
     else:
         page = page.replace('</body>', FOLD_CSS + FOLD_JS + '\n</body>', 1)
+    nav_new = ('<div class="t-menu-grid">'
+               '<a href="#symptoms">١ · الأعراض</a>'
+               '<a href="#gallery">٢ · صور من الحقل</a>'
+               '<a href="#cycle">٣ · دورة الإصابة</a>'
+               '<a href="#program">٤ · برنامج الرش</a>'
+               '<a href="#calc">٥ · حاسبة الرش</a>'
+               '<a href="#mistakes">٦ · أخطاء متكررة</a>'
+               '<a href="#check">٧ · قبل ما ترش</a>'
+               '</div>')
+    page = re.sub(r'<div class="t-menu-grid">.*?</div>', nav_new, page, count=1, flags=re.S)
+
     def _renum(mm):
         _renum.i += 1
         ar = ''.join('٠١٢٣٤٥٦٧٨٩'[int(d)] for d in str(_renum.i))
