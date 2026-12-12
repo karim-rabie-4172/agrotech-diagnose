@@ -468,7 +468,7 @@ def build(key):
         _ttext = re.sub(r'\s+', ' ', ' '.join([x for x in _tparts if x]))
         if len(_ttext) > 170:
             _ttext = _ttext[:170].rstrip() + '…'
-        _tline = ('<span class="t-treat">العلاج: %s</span>' % esc(_ttext)) if _ttext else ''
+        _tline = ('<span style="display:block;margin-top:6px;font-size:11.5px;color:#33463b;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:5px 8px;line-height:1.6">العلاج: %s</span>' % esc(_ttext)) if _ttext else ''
         _aline = ('<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(_acts[:3]))) if _acts else ''
         if not _acts:
             _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
@@ -478,7 +478,7 @@ def build(key):
             continue
         if not (e.get('control') or e.get('control_extra')):
             continue
-        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s</div></a>' % (
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s%s</div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             _iline,
