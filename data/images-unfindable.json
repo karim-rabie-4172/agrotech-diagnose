@@ -1,85 +1,12 @@
 {
  "updated": "2026-12-13",
  "min_width_px": 700,
- "count": 179,
+ "count": 143,
  "sub700_count": 20,
- "missing_count": 159,
+ "missing_count": 123,
  "entries": [
   {
    "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "weed-bermudagrass",
-   "name": "النجيل",
-   "scientific": "Cynodon dactylon",
-   "have_sub700": false,
-   "reason": "مفيش صورة النجيل على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "weed-bindweed",
-   "name": "المداد",
-   "scientific": "Convolvulus arvensis",
-   "have_sub700": false,
-   "reason": "مفيش صورة المداد على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "weed-johnsongrass",
-   "name": "الزمير",
-   "scientific": "Sorghum halepense",
-   "have_sub700": false,
-   "reason": "مفيش صورة الزمير على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "weed-mallow",
-   "name": "الخبيزة",
-   "scientific": "Malva parviflora",
-   "have_sub700": false,
-   "reason": "مفيش صورة الخبيزة على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "weed-nutsedge",
-   "name": "السعد",
-   "scientific": "Cyperus rotundus",
-   "have_sub700": false,
-   "reason": "مفيش صورة السعد على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "weed-sowthistle",
-   "name": "الجعضيض",
-   "scientific": "Sonchus oleraceus",
-   "have_sub700": false,
-   "reason": "مفيش صورة الجعضيض على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "اعفان-الثمار-بعد-الجمع",
-   "name": "أعفان الثمار بعد الجمع",
-   "scientific": "Penicillium digitatum / Penicillium italicum",
-   "have_sub700": false,
-   "reason": "مفيش صورة أعفان الثمار بعد الجمع على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "اكاروس-الموالح-الاحمر",
-   "name": "أكاروس الموالح الأحمر",
-   "scientific": "Panonychus citri",
-   "have_sub700": false,
-   "reason": "مفيش صورة أكاروس الموالح الأحمر على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
    "id": "اكاروس-الموالح-البني",
    "name": "أكاروس الموالح البني",
    "scientific": "Eutetranychus orientalis",
@@ -88,16 +15,6 @@
   },
   {
    "crop": "citrus",
-   "crop_ar": "الموالح",
-   "id": "الاشنشه",
-   "name": "الأشنات",
-   "scientific": "Parmelia / Physcia spp.",
-   "have_sub700": false,
-   "reason": "مفيش صورة الأشنات على citrus بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "citrus",
-   "crop_ar": "الموالح",
    "id": "الحشائش-الحوليه-عريضه-الاوراق",
    "name": "الحشائش الحولية عريضة الاوراق",
    "scientific": "",
@@ -106,7 +23,6 @@
   },
   {
    "crop": "citrus",
-   "crop_ar": "الموالح",
    "id": "الحشائش-الحوليه-واملعمره",
    "name": "الحشائش الحولية واملعمرة",
    "scientific": "",
@@ -115,7 +31,6 @@
   },
   {
    "crop": "citrus",
-   "crop_ar": "الموالح",
    "id": "نيماتودا-التدهور-البطئ-في-الاشجار-المثمره",
    "name": "نيماتودا التدهور البطئ في الموالح",
    "scientific": "",
@@ -124,7 +39,6 @@
   },
   {
    "crop": "citrus",
-   "crop_ar": "الموالح",
    "id": "انشقاق-الثمار",
    "name": "انشقاق الثمار",
    "scientific": "",
@@ -133,7 +47,6 @@
   },
   {
    "crop": "citrus",
-   "crop_ar": "الموالح",
    "id": "نقص-الزنك",
    "name": "نقص الزنك (صغر الأوراق والتبقع)",
    "scientific": "",
@@ -142,7 +55,6 @@
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "gummosis",
    "name": "التقرح والصمغ (اللكوي)",
    "scientific": "Lasiodiplodia theobromae",
@@ -151,56 +63,26 @@
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
-   "id": "fig_stem_borer",
-   "name": "حفار ساق التين",
-   "scientific": "Batocera rufomaculata",
-   "have_sub700": false,
-   "reason": "مفيش صورة حفار ساق التين على mango بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "mango",
-   "crop_ar": "المانجو",
-   "id": "البياض-الدقيقي",
-   "name": "البياض الدقيقى",
-   "scientific": "Oidium mangiferae",
-   "have_sub700": false,
-   "reason": "مفيش صورة البياض الدقيقى على mango بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "mango",
-   "crop_ar": "المانجو",
-   "id": "العفن-الهبابي",
-   "name": "العفن الهبابي",
-   "scientific": "Capnodium spp.",
-   "have_sub700": false,
-   "reason": "مفيش صورة العفن الهبابي على mango بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "تقليم-خاطئ-علي-عين-واحده-خطا-تربيه-وليس-مرضا",
    "name": "تقليم خاطئ على عين واحدة (خطأ تربية وليس مرضاً)",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/mango-pruning-one-bud.webp",
    "width_px": 555,
-   "reason": "صورة موجودة بس عرضها 555 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 555 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "تقليم-فوق-العقله-علي-برج-واحد-خطا-تربيه-وليس-مرضا",
    "name": "تقليم فوق العقلة على برج واحد (خطأ تربية وليس مرضاً)",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/mango-pruning-above-node.webp",
    "width_px": 555,
-   "reason": "صورة موجودة بس عرضها 555 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 555 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "لفحه-الازهار-الانثراكنوز",
    "name": "لفحة الأزهار (الأنثراكنوز)",
    "scientific": "Colletotrichum gloeosporioides",
@@ -209,7 +91,6 @@
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "التبقع-البكتيري",
    "name": "التبقع البكتيري",
    "scientific": "Xanthomonas citri pv. mangiferaeindicae",
@@ -218,7 +99,6 @@
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "اكاروس-المانجو",
    "name": "العنكبوت الأحمر في المانجو",
    "scientific": "Oligonychus mangiferus",
@@ -227,7 +107,6 @@
   },
   {
    "crop": "mango",
-   "crop_ar": "المانجو",
    "id": "نقص-الزنك",
    "name": "نقص الزنك (صغر الأوراق)",
    "scientific": "",
@@ -236,52 +115,6 @@
   },
   {
    "crop": "grape",
-   "crop_ar": "العنب",
-   "id": "fruit_fly",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على grape بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "grape",
-   "crop_ar": "العنب",
-   "id": "grape_hornworm",
-   "name": "دودة ورق العنب",
-   "scientific": "Hippotion celerio",
-   "have_sub700": false,
-   "reason": "مفيش صورة دودة ورق العنب على grape بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "grape",
-   "crop_ar": "العنب",
-   "id": "weed-bermudagrass",
-   "name": "النجيل",
-   "scientific": "Cynodon dactylon",
-   "have_sub700": false,
-   "reason": "مفيش صورة النجيل على grape بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "grape",
-   "crop_ar": "العنب",
-   "id": "weed-bindweed",
-   "name": "المداد",
-   "scientific": "Convolvulus arvensis",
-   "have_sub700": false,
-   "reason": "مفيش صورة المداد على grape بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "grape",
-   "crop_ar": "العنب",
-   "id": "البق-الدقيقي",
-   "name": "البق الدقيقى",
-   "scientific": "Planococcus ficus",
-   "have_sub700": false,
-   "reason": "مفيش صورة البق الدقيقى على grape بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "grape",
-   "crop_ar": "العنب",
    "id": "التربس",
    "name": "التربس",
    "scientific": "",
@@ -290,27 +123,16 @@
   },
   {
    "crop": "grape",
-   "crop_ar": "العنب",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Panonychus ulmi / Eotetranychus carpini",
-   "have_sub700": false,
-   "reason": "مفيش صورة العنكبوت الأحمر على grape بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "grape",
-   "crop_ar": "العنب",
    "id": "نيماتودا-تعقد-الجذور",
    "name": "نيماتودا تعقد الجذور",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/grape-root-knot-nematode.webp",
    "width_px": 640,
-   "reason": "صورة موجودة بس عرضها 640 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 640 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "grape",
-   "crop_ar": "العنب",
    "id": "نقص-البورون",
    "name": "نقص البورون (العناقيد الخفيفة)",
    "scientific": "",
@@ -319,36 +141,16 @@
   },
   {
    "crop": "apple",
-   "crop_ar": "التفاح",
-   "id": "dust_mite",
-   "name": "حلم الغبار",
-   "scientific": "Oligonychus afrasiaticus",
-   "have_sub700": false,
-   "reason": "مفيش صورة حلم الغبار على التفاح بعرض 700+ في المصادر المجانية (باجوود/ويكيميديا/آي ناتشورالست)؛ المتاح على محصول آخر أو أقل من 700"
-  },
-  {
-   "crop": "apple",
-   "crop_ar": "التفاح",
    "id": "حفار-ساق-التفاح",
    "name": "حفار ساق التفاح",
    "scientific": "Zeuzera pyrina / Cossus cossus",
    "have_sub700": true,
    "file": "images/disease-crops/apple-stem-borer.webp",
    "width_px": 474,
-   "reason": "صورة موجودة بس عرضها 474 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 474 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "apple",
-   "crop_ar": "التفاح",
-   "id": "ذباب-الفاكهه",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على apple بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "apple",
-   "crop_ar": "التفاح",
    "id": "نقص-البورون",
    "name": "نقص البورون (تصلب القلب)",
    "scientific": "",
@@ -357,36 +159,16 @@
   },
   {
    "crop": "peach",
-   "crop_ar": "الخوخ",
    "id": "capnodis",
    "name": "حفار ساق اللوزيات (الكابنودس)",
    "scientific": "Capnodis tenebrionis",
    "have_sub700": true,
    "file": "images/disease-crops/capnodis-tenebrionis.webp",
    "width_px": 650,
-   "reason": "صورة موجودة بس عرضها 650 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 650 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "peach",
-   "crop_ar": "الخوخ",
-   "id": "fruit_fly",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على peach بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "peach",
-   "crop_ar": "الخوخ",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "",
-   "have_sub700": false,
-   "reason": "مفيش صورة العنكبوت الأحمر على peach بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "peach",
-   "crop_ar": "الخوخ",
    "id": "صدا-الخوخ",
    "name": "صدأ الخوخ",
    "scientific": "Tranzschelia pruni-spinosae",
@@ -395,7 +177,6 @@
   },
   {
    "crop": "peach",
-   "crop_ar": "الخوخ",
    "id": "العفن-الرمادي",
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
@@ -404,7 +185,6 @@
   },
   {
    "crop": "peach",
-   "crop_ar": "الخوخ",
    "id": "تشقق-الثمار",
    "name": "تشقق الثمار",
    "scientific": "",
@@ -413,7 +193,6 @@
   },
   {
    "crop": "guava",
-   "crop_ar": "الجوافة",
    "id": "الحلم-المبطط-علي-ثمار-الجوافه",
    "name": "الحلم المبطط على ثمار الجوافة",
    "scientific": "Polyphagotarsonemus latus",
@@ -422,18 +201,16 @@
   },
   {
    "crop": "guava",
-   "crop_ar": "الجوافة",
    "id": "حلم-صدا-اوراق-الجوافه",
    "name": "حلم صدأ أوراق الجوافة",
    "scientific": "Tegolophus psidii",
    "have_sub700": true,
    "file": "images/disease-crops/guava-mite-leaf-injury.webp",
    "width_px": 640,
-   "reason": "صورة موجودة بس عرضها 640 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 640 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "guava",
-   "crop_ar": "الجوافة",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
    "scientific": "",
@@ -442,18 +219,16 @@
   },
   {
    "crop": "guava",
-   "crop_ar": "الجوافة",
    "id": "كانكر-الافرع",
    "name": "تدهور الأفرع (بستالوتيوبسيس)",
    "scientific": "Pestalotiopsis psidii / Lasiodiplodia theobromae",
    "have_sub700": true,
    "file": "images/disease-crops/guava-pestalotiopsis-canker.jpg",
    "width_px": 470,
-   "reason": "صورة موجودة بس عرضها 470 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 470 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "guava",
-   "crop_ar": "الجوافة",
    "id": "نقص-الزنك",
    "name": "نقص الزنك",
    "scientific": "",
@@ -462,27 +237,16 @@
   },
   {
    "crop": "guava",
-   "crop_ar": "الجوافة",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/guava-boron-deficiency.jpg",
    "width_px": 450,
-   "reason": "صورة موجودة بس عرضها 450 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 450 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "olive",
-   "crop_ar": "الزيتون",
-   "id": "دوده-اوراق-الزيتون",
-   "name": "دودة أوراق الزيتون",
-   "scientific": "Palpita unionalis",
-   "have_sub700": false,
-   "reason": "مفيش صورة دودة أوراق الزيتون على olive بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "olive",
-   "crop_ar": "الزيتون",
    "id": "نقص-البورون",
    "name": "نقص البورون (تشوه الثمار)",
    "scientific": "",
@@ -491,7 +255,6 @@
   },
   {
    "crop": "olive",
-   "crop_ar": "الزيتون",
    "id": "نقص-البوتاسيوم",
    "name": "نقص البوتاسيوم",
    "scientific": "",
@@ -500,7 +263,6 @@
   },
   {
    "crop": "olive",
-   "crop_ar": "الزيتون",
    "id": "الصقيع",
    "name": "الصقيع وجفاف الأفرع",
    "scientific": "",
@@ -509,36 +271,16 @@
   },
   {
    "crop": "olive",
-   "crop_ar": "الزيتون",
    "id": "عفن-الطرف-القمي",
    "name": "عفن الطرف القمي (الطرف اللين)",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/olive-apical-end-rot.jpg",
    "width_px": 584,
-   "reason": "صورة موجودة بس عرضها 584 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 584 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "pear",
-   "crop_ar": "الكمثرى",
-   "id": "dust_mite",
-   "name": "حلم الغبار",
-   "scientific": "Oligonychus afrasiaticus",
-   "have_sub700": false,
-   "reason": "مفيش صورة حلم الغبار على الكمثرى بعرض 700+ في المصادر المجانية (باجوود/ويكيميديا/آي ناتشورالست)؛ المتاح على محصول آخر أو أقل من 700"
-  },
-  {
-   "crop": "pear",
-   "crop_ar": "الكمثرى",
-   "id": "الاشنات",
-   "name": "الأشنات",
-   "scientific": "Parmelia / Physcia spp.",
-   "have_sub700": false,
-   "reason": "مفيش صورة الأشنات على pear بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "pear",
-   "crop_ar": "الكمثرى",
    "id": "الحشرات-القشريه",
    "name": "الحشرات القشرية",
    "scientific": "",
@@ -547,7 +289,6 @@
   },
   {
    "crop": "pear",
-   "crop_ar": "الكمثرى",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار (العفن المر)",
    "scientific": "Colletotrichum gloeosporioides",
@@ -556,18 +297,16 @@
   },
   {
    "crop": "pear",
-   "crop_ar": "الكمثرى",
    "id": "التبقع-المر",
    "name": "التبقع المر (نقص الكالسيوم)",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/pear-blossom-blast.jpg",
    "width_px": 473,
-   "reason": "صورة موجودة بس عرضها 473 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 473 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "locust",
    "name": "الجراد",
    "scientific": "Schistocerca gregaria",
@@ -576,7 +315,6 @@
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "عفن-ثمار-البلح",
    "name": "أعفان ثمار البلح",
    "scientific": "Aspergillus spp. / Alternaria spp. / Penicillium spp.",
@@ -585,7 +323,6 @@
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "اللفحة-السوداء",
    "name": "اللفحة السوداء",
    "scientific": "Ceratocystis radicicola / Thielaviopsis punctulata",
@@ -594,7 +331,6 @@
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم",
    "scientific": "",
@@ -603,7 +339,6 @@
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "نقص-الحديد",
    "name": "نقص الحديد (الكلوروز)",
    "scientific": "",
@@ -612,7 +347,6 @@
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "ملوحة-التربة",
    "name": "جفاف أطراف السعف (ملوحة التربة)",
    "scientific": "",
@@ -621,16 +355,6 @@
   },
   {
    "crop": "datepalm",
-   "crop_ar": "النخيل",
-   "id": "الطيور-والقوارض",
-   "name": "الطيور والقوارض",
-   "scientific": "Passer spp. / Rattus spp.",
-   "have_sub700": false,
-   "reason": "مفيش صورة الطيور والقوارض على النخيل بعرض 700+ في المصادر المجانية (باجوود/ويكيميديا/آي ناتشورالست)؛ المتاح على محصول آخر أو أقل من 700"
-  },
-  {
-   "crop": "datepalm",
-   "crop_ar": "النخيل",
    "id": "تعفن-العناقيد",
    "name": "تعفن العناقيد البكتيري",
    "scientific": "Erwinia / Pectobacterium spp.",
@@ -639,27 +363,16 @@
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "capnodis",
    "name": "حفار ساق اللوزيات (الكابنودس)",
    "scientific": "Capnodis tenebrionis",
    "have_sub700": true,
    "file": "images/disease-crops/capnodis-tenebrionis.webp",
    "width_px": 650,
-   "reason": "صورة موجودة بس عرضها 650 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 650 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
-   "id": "fruit_fly",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على apricot بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "اللفحة-البكتيرية",
    "name": "التبقع البكتيري",
    "scientific": "Xanthomonas arboricola pv. pruni",
@@ -668,7 +381,6 @@
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "الصدا",
    "name": "صدأ المشمش",
    "scientific": "Tranzschelia pruni-spinosae",
@@ -677,7 +389,6 @@
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "عفن-التاج",
    "name": "التصمغ وعفن التاج (فيتوفثورا)",
    "scientific": "Phytophthora spp.",
@@ -686,7 +397,6 @@
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -695,7 +405,6 @@
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "تشقق-الثمار",
    "name": "تشقق الثمار",
    "scientific": "",
@@ -704,7 +413,6 @@
   },
   {
    "crop": "apricot",
-   "crop_ar": "المشمش",
    "id": "الصقيع",
    "name": "الصقيع",
    "scientific": "",
@@ -713,25 +421,6 @@
   },
   {
    "crop": "fig",
-   "crop_ar": "التين",
-   "id": "fig_stem_borer",
-   "name": "حفار ساق التين",
-   "scientific": "Batocera rufomaculata",
-   "have_sub700": false,
-   "reason": "مفيش صورة حفار ساق التين على fig بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "fig",
-   "crop_ar": "التين",
-   "id": "fruit_fly",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على fig بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "fig",
-   "crop_ar": "التين",
    "id": "نقص-البوتاسيوم",
    "name": "نقص البوتاسيوم",
    "scientific": "",
@@ -740,7 +429,6 @@
   },
   {
    "crop": "fig",
-   "crop_ar": "التين",
    "id": "تشقق-الثمار",
    "name": "تشقق الثمار",
    "scientific": "",
@@ -749,16 +437,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
-   "id": "البق-الدقيقي",
-   "name": "البق الدقيقي",
-   "scientific": "",
-   "have_sub700": false,
-   "reason": "مفيش صورة البق الدقيقي على pomegranate بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "التبقع-البكتيري",
    "name": "التبقع البكتيري",
    "scientific": "Xanthomonas axonopodis pv. punicae",
@@ -767,7 +445,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "انشقاق-الثمار",
    "name": "انشقاق الثمار",
    "scientific": "",
@@ -776,7 +453,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -785,7 +461,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج",
    "scientific": "Phytophthora spp. / Fusarium solani",
@@ -794,7 +469,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "البياض-الدقيقي",
    "name": "البياض الدقيقي",
    "scientific": "Oidium spp.",
@@ -803,7 +477,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "الذبول-الفيوزاريومي",
    "name": "الذبول الفيوزاريومي",
    "scientific": "Fusarium oxysporum",
@@ -812,7 +485,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -821,7 +493,6 @@
   },
   {
    "crop": "pomegranate",
-   "crop_ar": "الرمان",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
    "scientific": "",
@@ -830,18 +501,16 @@
   },
   {
    "crop": "almond",
-   "crop_ar": "اللوز",
    "id": "capnodis",
    "name": "حفار ساق اللوزيات (الكابنودس)",
    "scientific": "Capnodis tenebrionis",
    "have_sub700": true,
    "file": "images/disease-crops/capnodis-tenebrionis.webp",
    "width_px": 650,
-   "reason": "صورة موجودة بس عرضها 650 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 650 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "almond",
-   "crop_ar": "اللوز",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -850,7 +519,6 @@
   },
   {
    "crop": "almond",
-   "crop_ar": "اللوز",
    "id": "الصقيع",
    "name": "الصقيع",
    "scientific": "",
@@ -859,16 +527,6 @@
   },
   {
    "crop": "quince",
-   "crop_ar": "السفرجل",
-   "id": "اللفحة-النارية",
-   "name": "اللفحة النارية",
-   "scientific": "Erwinia amylovora",
-   "have_sub700": false,
-   "reason": "مفيش صورة اللفحة النارية على السفرجل بعرض 700+ في المصادر المجانية (باجوود/ويكيميديا/آي ناتشورالست)؛ المتاح على محصول آخر أو أقل من 700"
-  },
-  {
-   "crop": "quince",
-   "crop_ar": "السفرجل",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار (العفن المر)",
    "scientific": "Colletotrichum gloeosporioides",
@@ -877,7 +535,6 @@
   },
   {
    "crop": "quince",
-   "crop_ar": "السفرجل",
    "id": "نقص-الكالسيوم",
    "name": "نقص الكالسيوم (التبقع المر)",
    "scientific": "",
@@ -886,7 +543,6 @@
   },
   {
    "crop": "quince",
-   "crop_ar": "السفرجل",
    "id": "عفن-التاج",
    "name": "التصمغ وعفن التاج (فيتوفثورا)",
    "scientific": "Phytophthora spp.",
@@ -895,7 +551,6 @@
   },
   {
    "crop": "quince",
-   "crop_ar": "السفرجل",
    "id": "العفن-الرمادي",
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
@@ -904,7 +559,6 @@
   },
   {
    "crop": "quince",
-   "crop_ar": "السفرجل",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -913,7 +567,6 @@
   },
   {
    "crop": "quince",
-   "crop_ar": "السفرجل",
    "id": "الصقيع",
    "name": "الصقيع",
    "scientific": "",
@@ -922,7 +575,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس على الثمار",
    "scientific": "",
@@ -931,7 +583,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "تبقع-الاوراق",
    "name": "تبقع الأوراق",
    "scientific": "Alternaria alternata / Pseudocercospora spp.",
@@ -940,7 +591,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار",
    "scientific": "Colletotrichum gloeosporioides",
@@ -949,7 +599,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "الصقيع",
    "name": "الصقيع وجفاف الأفرع",
    "scientific": "",
@@ -958,7 +607,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "تدهور-الكرمة",
    "name": "تدهور الكرمة",
    "scientific": "Fusarium / Cylindrocarpon / Phytophthora complex",
@@ -967,7 +615,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "عفن-الثمار-الطري",
    "name": "عفن الثمار الطري",
    "scientific": "Mucor piriformis / Rhizopus spp.",
@@ -976,7 +623,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -985,7 +631,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم",
    "scientific": "",
@@ -994,7 +639,6 @@
   },
   {
    "crop": "kiwi",
-   "crop_ar": "الكيوي",
    "id": "البرد",
    "name": "أضرار البرد (حبات البرد)",
    "scientific": "",
@@ -1003,7 +647,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج (فيتوفثورا)",
    "scientific": "Phytophthora cinnamomi / P. palmivora",
@@ -1012,7 +655,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "عفن-الثمار-البني",
    "name": "عفن الثمار البني",
    "scientific": "Botryodiplodia theobromae / Diplodia spp.",
@@ -1021,7 +663,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "العفن-الرمادي",
    "name": "العفن الرمادي على الأزهار والثمار",
    "scientific": "Botrytis cinerea",
@@ -1030,7 +671,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "تقرح-الافرع-البكتيري",
    "name": "تقرح الأفرع البكتيري",
    "scientific": "Pseudomonas syringae",
@@ -1039,7 +679,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "حفار-الساق",
    "name": "حفار ساق القشطة",
    "scientific": "Curculionidae / Cerambycidae spp.",
@@ -1048,7 +687,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -1057,7 +695,6 @@
   },
   {
    "crop": "cherimoya",
-   "crop_ar": "القشطة",
    "id": "نقص-الزنك",
    "name": "نقص الزنك",
    "scientific": "",
@@ -1066,7 +703,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار (العفن الطري)",
    "scientific": "Colletotrichum gloeosporioides / Alternaria spp.",
@@ -1075,7 +711,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "عفن-التاج",
    "name": "عفن التاج والجذور (فيتوفثورا)",
    "scientific": "Phytophthora spp. / Fusarium solani",
@@ -1084,7 +719,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس (احتراق الألواح)",
    "scientific": "",
@@ -1093,7 +727,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "نقص-الحديد",
    "name": "نقص الحديد (اصفرار الألواح)",
    "scientific": "",
@@ -1102,7 +735,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "العفن-الجاف",
    "name": "العفن الجاف للثمار",
    "scientific": "Alternaria / Cladosporium spp.",
@@ -1111,7 +743,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "تبقع-الالواح",
    "name": "تبقع الألواح الفطري",
    "scientific": "Alternaria spp.",
@@ -1120,7 +751,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم",
    "scientific": "",
@@ -1129,7 +759,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -1138,7 +767,6 @@
   },
   {
    "crop": "pricklypear",
-   "crop_ar": "التين الشوكي",
    "id": "الصقيع",
    "name": "الصقيع",
    "scientific": "",
@@ -1147,7 +775,6 @@
   },
   {
    "crop": "banana",
-   "crop_ar": "الموز",
    "id": "الذبول-البكتيري",
    "name": "الذبول البكتيري (موكو)",
    "scientific": "Ralstonia solanacearum (race 2)",
@@ -1156,7 +783,6 @@
   },
   {
    "crop": "banana",
-   "crop_ar": "الموز",
    "id": "مرض-البقعة-الدمية",
    "name": "مرض البقعة الدموية (الذبول البكتيري)",
    "scientific": "Blood disease bacterium (Ralstonia syzygii subsp. celebesensis)",
@@ -1165,7 +791,6 @@
   },
   {
    "crop": "papaya",
-   "crop_ar": "الباباظ",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار",
    "scientific": "Colletotrichum gloeosporioides",
@@ -1174,7 +799,6 @@
   },
   {
    "crop": "papaya",
-   "crop_ar": "الباباظ",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج (فيتوفثورا)",
    "scientific": "Phytophthora palmivora",
@@ -1183,7 +807,6 @@
   },
   {
    "crop": "papaya",
-   "crop_ar": "الباباظ",
    "id": "التبقع-البكتيري",
    "name": "التبقع البكتيري",
    "scientific": "Erwinia papayae / Pseudomonas spp.",
@@ -1192,7 +815,6 @@
   },
   {
    "crop": "papaya",
-   "crop_ar": "الباباظ",
    "id": "ذبول-الباباظ-البكتيري",
    "name": "تدهور وذبول الباباظ (الإروينيا)",
    "scientific": "Erwinia papayae / Erwinia mallotivora",
@@ -1201,16 +823,6 @@
   },
   {
    "crop": "papaya",
-   "crop_ar": "الباباظ",
-   "id": "فيروس-القمة-المتجمعة",
-   "name": "فيروس تجمع قمم الباباظ",
-   "scientific": "Papaya bunchy top virus",
-   "have_sub700": false,
-   "reason": "مفيش صورة فيروس تجمع قمم الباباظ على الباباظ بعرض 700+ في المصادر المجانية (باجوود/ويكيميديا/آي ناتشورالست)؛ المتاح على محصول آخر أو أقل من 700"
-  },
-  {
-   "crop": "papaya",
-   "crop_ar": "الباباظ",
    "id": "حفار-الساق",
    "name": "حفار ساق الباباظ",
    "scientific": "Pseudococcidae / Cerambycidae spp.",
@@ -1219,7 +831,6 @@
   },
   {
    "crop": "papaya",
-   "crop_ar": "الباباظ",
    "id": "نقص-الزنك",
    "name": "نقص الزنك",
    "scientific": "",
@@ -1228,7 +839,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -1237,7 +847,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "البياض-الدقيقي",
    "name": "البياض الدقيقي",
    "scientific": "Oidium spp. / Podosphaera spp.",
@@ -1246,7 +855,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج (فيتوفثورا)",
    "scientific": "Phytophthora spp.",
@@ -1255,7 +863,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "تبقع-الاوراق",
    "name": "تبقع الأوراق",
    "scientific": "Alternaria / Cercospora spp.",
@@ -1264,7 +871,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
    "scientific": "",
@@ -1273,7 +879,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "نقص-الزنك",
    "name": "نقص الزنك",
    "scientific": "",
@@ -1282,7 +887,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "العفن-البني",
    "name": "العفن البني",
    "scientific": "Monilinia spp.",
@@ -1291,7 +895,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "العفن-الرمادي",
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
@@ -1300,7 +903,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "الجرب",
    "name": "الجرب",
    "scientific": "Venturia / Cladosporium spp.",
@@ -1309,7 +911,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "التبقع-البكتيري",
    "name": "التبقع البكتيري",
    "scientific": "Xanthomonas arboricola",
@@ -1318,7 +919,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "فيروس-تبرقش-الاوراق",
    "name": "فيروس تبرقش الأوراق",
    "scientific": "Various fruit tree viruses",
@@ -1327,7 +927,6 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -1336,49 +935,36 @@
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "اكاروس-الشاي-الاحمر",
    "name": "أكاروس الشاي الأحمر",
    "scientific": "Oligonychus coffeae",
    "have_sub700": true,
    "file": "images/disease-crops/lychee-tea-red-spider-mite.jpg",
    "width_px": 674,
-   "reason": "صورة موجودة بس عرضها 674 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 674 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "التبقع-الفلفلي-الليتشي",
    "name": "التبقع الفلفلي",
    "scientific": "Colletotrichum gloeosporioides species complex",
    "have_sub700": true,
    "file": "images/disease-crops/lychee-pepper-spot.jpg",
    "width_px": 543,
-   "reason": "صورة موجودة بس عرضها 543 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 543 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "minor-fruits",
-   "crop_ar": "فاكهة محدودة الانتشار",
    "id": "الكتل-الفلينية-الليتشي",
    "name": "الكتل الفلينية على الأفرع",
    "scientific": "غير محدد في الدليل",
    "have_sub700": true,
    "file": "images/disease-crops/lychee-corky-lumps.jpg",
    "width_px": 600,
-   "reason": "صورة موجودة بس عرضها 600 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 600 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
-   "id": "اكاروس-غبار",
-   "name": "أكاروس الغبار",
-   "scientific": "Oligonychus afrasiaticus",
-   "have_sub700": false,
-   "reason": "مفيش صورة أكاروس الغبار على السيكاس بعرض 700+ في المصادر المجانية (باجوود/ويكيميديا/آي ناتشورالست)؛ المتاح على محصول آخر أو أقل من 700"
-  },
-  {
-   "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "تبقع-الاوراق",
    "name": "تبقع الأوراق",
    "scientific": "Alternaria / Pestalotiopsis spp.",
@@ -1387,7 +973,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "عفن-التاج",
    "name": "عفن التاج والجذور",
    "scientific": "Phytophthora spp. / Fusarium spp.",
@@ -1396,7 +981,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "البياض-الدقيقي",
    "name": "البياض الدقيقي",
    "scientific": "Oidium spp.",
@@ -1405,7 +989,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
    "scientific": "",
@@ -1414,7 +997,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "جفاف-الاطراف",
    "name": "جفاف أطراف الأوراق (ملوحة وتراكم الأملاح)",
    "scientific": "",
@@ -1423,7 +1005,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "انثراكنوز-الاوراق",
    "name": "أنثراكنوز الأوراق",
    "scientific": "Colletotrichum spp.",
@@ -1432,7 +1013,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "التبقع-البكتيري",
    "name": "التبقع البكتيري",
    "scientific": "Pseudomonas / Erwinia spp.",
@@ -1441,7 +1021,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -1450,7 +1029,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "نقص-البوتاسيوم",
    "name": "نقص البوتاسيوم",
    "scientific": "",
@@ -1459,7 +1037,6 @@
   },
   {
    "crop": "cycadpalm",
-   "crop_ar": "نخيل السايكس",
    "id": "البرد",
    "name": "أضرار البرد والصقيع",
    "scientific": "",
@@ -1468,16 +1045,6 @@
   },
   {
    "crop": "plum",
-   "crop_ar": "البرقوق",
-   "id": "fruit_fly",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على plum بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "plum",
-   "crop_ar": "البرقوق",
    "id": "نقص-البوتاسيوم",
    "name": "نقص البوتاسيوم",
    "scientific": "",
@@ -1486,7 +1053,6 @@
   },
   {
    "crop": "plum",
-   "crop_ar": "البرقوق",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -1495,7 +1061,6 @@
   },
   {
    "crop": "plum",
-   "crop_ar": "البرقوق",
    "id": "تشقق-الثمار",
    "name": "تشقق الثمار",
    "scientific": "",
@@ -1504,16 +1069,6 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
-   "id": "fruit_fly",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "have_sub700": false,
-   "reason": "مفيش صورة ذبابة الفاكهة على persimmon بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار",
    "scientific": "Colletotrichum gloeosporioides",
@@ -1522,7 +1077,6 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "تساقط-الثمار",
    "name": "تساقط الثمار الفسيولوجي",
    "scientific": "",
@@ -1531,7 +1085,6 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج (فيتوفثورا)",
    "scientific": "Phytophthora spp.",
@@ -1540,7 +1093,6 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "التقرح-البكتيري",
    "name": "التقرح البكتيري",
    "scientific": "Pseudomonas syringae",
@@ -1549,7 +1101,6 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "العفن-الرمادي",
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
@@ -1558,7 +1109,6 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -1567,38 +1117,26 @@
   },
   {
    "crop": "persimmon",
-   "crop_ar": "الكاكا",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/persimmon-sunburn.jpg",
    "width_px": 614,
-   "reason": "صورة موجودة بس عرضها 614 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 614 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
-   "id": "fig_stem_borer",
-   "name": "حفار ساق التين",
-   "scientific": "Batocera rufomaculata",
-   "have_sub700": false,
-   "reason": "مفيش صورة حفار ساق التين على avocado بعرض 700+ في المصادر المجانية"
-  },
-  {
-   "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "تبقع-الاوراق",
    "name": "تبقع الأوراق",
    "scientific": "Pseudocercospora purpurea",
    "have_sub700": true,
    "file": "images/disease-crops/avocado-cercospora-leaf-spot.jpg",
    "width_px": 630,
-   "reason": "صورة موجودة بس عرضها 630 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 630 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
    "scientific": "",
@@ -1607,18 +1145,16 @@
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "عفن-نهاية-العنق",
    "name": "عفن نهاية العنق",
    "scientific": "Colletotrichum / Dothiorella spp.",
    "have_sub700": true,
    "file": "images/disease-crops/avocado-stem-end-rot.jpg",
    "width_px": 490,
-   "reason": "صورة موجودة بس عرضها 490 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 490 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "عفن-الثمار-الطري",
    "name": "عفن الثمار الطري بعد الجمع",
    "scientific": "Colletotrichum / Dothiorella / Rhizopus spp.",
@@ -1627,18 +1163,16 @@
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "نقص-الزنك",
    "name": "نقص الزنك",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/avocado-zinc-deficiency.jpg",
    "width_px": 630,
-   "reason": "صورة موجودة بس عرضها 630 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 630 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم",
    "scientific": "",
@@ -1647,14 +1181,13 @@
   },
   {
    "crop": "avocado",
-   "crop_ar": "الأفوكادو",
    "id": "الصقيع",
    "name": "الصقيع",
    "scientific": "",
    "have_sub700": true,
    "file": "images/disease-crops/avocado-frost-damage.jpg",
    "width_px": 630,
-   "reason": "صورة موجودة بس عرضها 630 بكسل (أقل من 700) — محتاجة نسخة 700+ أو استثناء صور الدليل في البيلدر"
+   "reason": "صورة موجودة بس عرضها 630 بكسل (أقل من 700) — تظهر بعد استثناء صور كريم في البيلدر"
   }
  ]
 }
