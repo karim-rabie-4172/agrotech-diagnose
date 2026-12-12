@@ -723,6 +723,8 @@ def build(key):
                  '<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon-2026.svg?v=570">'
                  '<link rel="apple-touch-icon" sizes="180x180" href="/agrotech-diagnose/icons/agrotech-180-2026.png?v=570">')
         page = page.replace(_single, _full, 1)
+    if 'ag-srch' not in page and '</header>' in page:
+        page = page.replace('</header>', '<form class="ag-srch" action="search.html" method="get" role="search" style="margin:10px 0 0;display:flex;gap:6px;width:100%"><input name="q" type="search" placeholder="ابحث: مرض، عرض، حشرة، محصول" aria-label="بحث" style="flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:999px;padding:9px 14px;font:inherit;font-size:13.5px;background:#fff;color:#0b2e22"><button type="submit" style="border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>' + '</header>', 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))

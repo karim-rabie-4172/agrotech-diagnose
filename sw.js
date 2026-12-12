@@ -10,7 +10,10 @@ self.addEventListener('install', function (e) {
   /* شاشة «مفيش نت» بتتحفظ مع أول تثبيت عشان تشتغل أوفلاين */
   e.waitUntil(
     caches.open(HTML_CACHE).then(function (c) {
-      return c.add('/agrotech-diagnose/offline.html').catch(function () {});
+      return Promise.all([
+        c.add('/agrotech-diagnose/offline.html').catch(function () {}),
+        c.add('/agrotech-diagnose/search.html').catch(function () {})
+      ]);
     })
   );
 });
