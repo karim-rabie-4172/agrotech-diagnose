@@ -416,6 +416,24 @@ def build(key):
     by_pest = {p: [r for r in lib if r['pest'] == p] for p in pests}
     phis = [r['phi'] for r in lib if isinstance(r.get('phi'), int)]
     ents = clean_entries(ents)
+
+    def _renderable(e):
+        _i = clean_img(e.get('img'))
+        if not ok_img(_i):
+            for _a in ('img2', 'img3'):
+                _c = clean_img(e.get(_a))
+                if ok_img(_c):
+                    _i = _c
+                    break
+        if not ok_img(_i):
+            for _g in (e.get('imgs') or []):
+                _c = clean_img(_g.get('src') if isinstance(_g, dict) else _g)
+                if ok_img(_c):
+                    _i = _c
+                    break
+        return ok_img(_i) and bool(e.get('control') or e.get('control_extra'))
+
+    ents = [e for e in ents if _renderable(e)]
     sym = list(ents)
     sym.sort(key=lambda e: (0 if (clean_img(e.get('img')) and os.path.exists(clean_img(e['img']))) else 1,
                             0 if e.get('symptoms') else 1,
