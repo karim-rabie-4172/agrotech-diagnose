@@ -30614,8 +30614,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-verticillium-stem.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-verticillium-stem.jpg",
+      "source": "https://gd.eppo.int/taxon/VERTDA/photos",
+      "page": "EPPO — VERTDA",
+      "caption": "ساق قطن باصفرار وتلون وعائي (Verticillium)"
+     }
+    ],
+    "img_source": "https://gd.eppo.int/taxon/VERTDA/photos",
+    "img_page": "EPPO Global Database — VERTDA photos",
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/VERTDA/photos"
    },
    {
     "id": "weed-barnyardgrass",
@@ -31835,8 +31845,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-alternaria-leaf.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-alternaria-leaf.jpg",
+      "source": "https://gd.eppo.int/taxon/ALTEMC/photos",
+      "page": "EPPO — ALTEMC",
+      "caption": "لطخات ألترناريا على ورقة قطن"
+     }
+    ],
+    "img_source": "https://gd.eppo.int/taxon/ALTEMC/photos",
+    "img_page": "EPPO Global Database — ALTEMC photos",
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/ALTEMC/photos"
    },
    {
     "id": "التبقع-البكتيري-في-القطن",
@@ -31853,8 +31873,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-bacterial-blight-leaf.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-bacterial-blight-leaf.jpg",
+      "source": "https://gd.eppo.int/taxon/XANTMA/photos",
+      "page": "EPPO — XANTMA",
+      "caption": "لطخات بكتيرية زاوية على ورقة قطن"
+     }
+    ],
+    "img_source": "https://gd.eppo.int/taxon/XANTMA/photos",
+    "img_page": "EPPO Global Database — XANTMA photos",
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/XANTMA/photos"
    },
    {
     "id": "العفن-الأسود-للجذور-في-القطن",
@@ -31912,8 +31942,18 @@
      }
     ],
     "products_note": "",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-black-root-rot-roots.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-black-root-rot-roots.jpg",
+      "source": "https://gd.eppo.int/taxon/THIEBA/photos",
+      "page": "EPPO — THIEBA",
+      "caption": "جذور بتقرحات سوداء (Thielaviopsis basicola)"
+     }
+    ],
+    "img_source": "https://gd.eppo.int/taxon/THIEBA/photos",
+    "img_page": "EPPO Global Database — THIEBA photos",
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/THIEBA/photos"
    },
    {
     "id": "عفن-اللوز-في-القطن",
@@ -32185,12 +32225,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/cotton-texas-root-rot-patch.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-texas-root-rot-patch.jpg",
+      "source": "https://gd.eppo.int/taxon/PHMPOM/photos",
+      "page": "EPPO — PHMPOM",
+      "caption": "بؤرة نباتات ميتة بميسيليوم أبيض (Texas root rot)"
+     }
+    ],
+    "img_source": "https://gd.eppo.int/taxon/PHMPOM/photos",
+    "img_page": "EPPO Global Database — PHMPOM photos",
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/PHMPOM/photos"
    }
   ]
  },
