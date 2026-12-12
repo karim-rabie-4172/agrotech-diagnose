@@ -1,375 +1,421 @@
 {
- "generated": "2026-12-12",
- "title": "مستحيل نلاقيله صورة واضحة",
- "count": 46,
+ "updated": "2026-12-12",
+ "min_width_px": 700,
+ "count": 59,
+ "note": "مداخل مخفية لأن الصورة المتاحة أقل من 700 بكسل أو غير واضحة؛ محتاجة صورة بديلة",
  "entries": [
   {
    "crop": "citrus",
-   "entry": "الانثراكنوز",
-   "name_en": "Citrus anthracnose",
+   "id": "الانثراكنوز",
+   "name": "",
    "scientific": "Colletotrichum gloeosporioides",
-   "current_image": "images/disease-crops/citrus-anthracnose.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/citrus-anthracnose.jpg"
   },
   {
    "crop": "mango",
-   "entry": "gummosis",
-   "name_en": "Mango gummosis and dieback",
+   "id": "gummosis",
+   "name": "",
    "scientific": "Lasiodiplodia theobromae",
-   "current_image": "images/disease-crops/mango-gummosis-stem.webp",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/mango-gummosis-bark.webp?v=571"
   },
   {
    "crop": "mango",
-   "entry": "اصابه-بالتربس-علي-ابراج-ضعيفه",
-   "name_en": "Mango thrips",
-   "scientific": "Scirtothrips dorsalis / Thrips spp.",
-   "current_image": "images/disease-crops/mango-thrips-micrograph.webp",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "id": "انثراكنوز-الثمار",
+   "name": "",
+   "scientific": "Colletotrichum gloeosporioides",
+   "old_img": "images/disease-crops/mango-anthracnose-fruit.jpg"
   },
   {
    "crop": "grape",
-   "entry": "الانثراكنوز",
-   "name_en": "Grape anthracnose / bird's eye rot",
+   "id": "اعفان-الثمار",
+   "name": "",
+   "scientific": "Botrytis cinerea / Aspergillus niger",
+   "old_img": "images/disease-crops/grape-sour-rot.jpg"
+  },
+  {
+   "crop": "grape",
+   "id": "الانثراكنوز",
+   "name": "",
    "scientific": "Elsinoë ampelina",
-   "current_image": "images/disease-crops/grape-anthracnose-cane.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "grape",
-   "entry": "الزيز-الاخضر",
-   "name_en": "Green leafhopper (grape jassid)",
-   "scientific": "Jacobiasca lybica",
-   "current_image": "images/disease-crops/grape-leafhopper-adult.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/grape-anthracnose-cane.jpg"
   },
   {
    "crop": "apple",
-   "entry": "لسعة-الشمس",
-   "name_en": "Sunburn / sunscald",
+   "id": "الجرب",
+   "name": "",
+   "scientific": "Venturia inaequalis",
+   "old_img": "images/disease-crops/apple-scab.jpg"
+  },
+  {
+   "crop": "apple",
+   "id": "العفن-المر",
+   "name": "",
+   "scientific": "Colletotrichum gloeosporioides / C. acutatum",
+   "old_img": "images/disease-crops/apple-bitter-rot.jpg"
+  },
+  {
+   "crop": "apple",
+   "id": "لسعة-الشمس",
+   "name": "",
    "scientific": "",
-   "current_image": "images/disease-crops/apple-sunburn-fruit.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/apple-sunburn-fruit.jpg"
   },
   {
    "crop": "peach",
-   "entry": "البياض-الدقيقي",
-   "name_en": "Peach powdery mildew",
+   "id": "البياض-الدقيقي",
+   "name": "",
    "scientific": "Podosphaera pannosa",
-   "current_image": "images/disease-crops/peach-powdery-mildew-fruit.webp",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/peach-powdery-mildew-fruit.webp"
   },
   {
    "crop": "peach",
-   "entry": "التبقع-الحلقي",
-   "name_en": "Shot hole disease",
-   "scientific": "Wilsonomyces carpophilus",
-   "current_image": "images/disease-crops/peach-shot-hole-leaf.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "id": "الانثراكنوز",
+   "name": "",
+   "scientific": "Colletotrichum gloeosporioides",
+   "old_img": "images/disease-crops/peach-anthracnose.jpg"
+  },
+  {
+   "crop": "peach",
+   "id": "عفن-التاج",
+   "name": "",
+   "scientific": "Phytophthora spp.",
+   "old_img": "images/disease-crops/peach-phytophthora-crown-rot.jpg"
+  },
+  {
+   "crop": "guava",
+   "id": "الانثراكنوز",
+   "name": "",
+   "scientific": "Colletotrichum gloeosporioides",
+   "old_img": "images/disease-crops/guava-anthracnose.jpg"
+  },
+  {
+   "crop": "guava",
+   "id": "كانكر-الافرع",
+   "name": "",
+   "scientific": "Pestalotiopsis psidii / Lasiodiplodia theobromae",
+   "old_img": "images/disease-crops/guava-pestalotiopsis-canker.jpg"
+  },
+  {
+   "crop": "guava",
+   "id": "نقص-البورون",
+   "name": "",
+   "scientific": "",
+   "old_img": "images/disease-crops/guava-boron-deficiency.jpg"
+  },
+  {
+   "crop": "guava",
+   "id": "موت-البادرات",
+   "name": "",
+   "scientific": "Rhizoctonia solani / Pythium spp.",
+   "old_img": "images/disease-crops/guava-damping-off.jpg"
+  },
+  {
+   "crop": "guava",
+   "id": "دودة-القلف",
+   "name": "",
+   "scientific": "Indarbela spp.",
+   "old_img": "images/disease-crops/guava-bark-eating-caterpillar.jpg"
   },
   {
    "crop": "olive",
-   "entry": "عقدة-الزيتون",
-   "name_en": "Olive knot",
-   "scientific": "Pseudomonas savastanoi pv. savastanoi",
-   "current_image": "images/disease-crops/olive-knot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "id": "عفن-الجذور",
+   "name": "",
+   "scientific": "Phytophthora spp. / Armillaria mellea",
+   "old_img": "images/disease-crops/olive-phytophthora-root-rot.jpg"
   },
   {
-   "crop": "pear",
-   "entry": "المن",
-   "name_en": "Aphids on pear",
-   "scientific": "Aphis pomi / Dysaphis pyri",
-   "current_image": "images/disease-crops/pear-aphids.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "pear",
-   "entry": "تبقع-الاوراق",
-   "name_en": "Pear leaf spot",
-   "scientific": "Alternaria alternata / Septoria piricola",
-   "current_image": "images/disease-crops/pear-scab.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "pear",
-   "entry": "التربس",
-   "name_en": "Thrips on pear",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "current_image": "images/disease-crops/pear-thrips.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "pear",
-   "entry": "العنكبوت-الاحمر",
-   "name_en": "Twospotted spider mite",
-   "scientific": "Tetranychus urticae",
-   "current_image": "images/disease-crops/pear-european-red-mite.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "pear",
-   "entry": "التبقع-المر",
-   "name_en": "Bitter pit of pear",
+   "crop": "olive",
+   "id": "عفن-الطرف-القمي",
+   "name": "",
    "scientific": "",
-   "current_image": "images/disease-crops/pear-blossom-blast.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/olive-apical-end-rot.jpg"
+  },
+  {
+   "crop": "pear",
+   "id": "التربس",
+   "name": "",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "old_img": "images/disease-crops/pear-thrips.jpg"
+  },
+  {
+   "crop": "pear",
+   "id": "التبقع-المر",
+   "name": "",
+   "scientific": "",
+   "old_img": "images/disease-crops/pear-blossom-blast.jpg"
   },
   {
    "crop": "datepalm",
-   "entry": "dust_mite",
-   "name_en": "Date palm dust mite",
+   "id": "dust_mite",
+   "name": "",
    "scientific": "Oligonychus afrasiaticus",
-   "current_image": "images/disease-crops/datepalm-dust-mite.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/datepalm-dust-mite-hires.jpg"
+  },
+  {
+   "crop": "datepalm",
+   "id": "عفن-ثمار-البلح",
+   "name": "",
+   "scientific": "Aspergillus spp. / Alternaria spp. / Penicillium spp.",
+   "old_img": "images/disease-crops/datepalm-fruit-rot.jpg"
+  },
+  {
+   "crop": "datepalm",
+   "id": "عثة-الثمار",
+   "name": "",
+   "scientific": "Ectomyelois ceratoniae",
+   "old_img": "images/disease-crops/datepalm-lesser-date-moth-larva.jpg"
   },
   {
    "crop": "apricot",
-   "entry": "تجعد-اوراق",
-   "name_en": "Aphid leaf curl on apricot",
+   "id": "تجعد-اوراق",
+   "name": "",
    "scientific": "Brachycaudus helichrysi",
-   "current_image": "images/disease-crops/apricot-leaf-curl.webp",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "apricot",
-   "entry": "العنكبوت-الاحمر",
-   "name_en": "Twospotted spider mite",
-   "scientific": "Tetranychus urticae",
-   "current_image": "images/disease-crops/apricot-european-red-mite.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "apricot",
-   "entry": "التبقع-الحلقي",
-   "name_en": "Shot hole disease",
-   "scientific": "Wilsonomyces carpophilus",
-   "current_image": "images/disease-crops/apricot-shot-hole.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/apricot-leaf-curl.webp"
   },
   {
    "crop": "fig",
-   "entry": "الحشرات-القشرية",
-   "name_en": "Scale insects on fig",
+   "id": "صدأ-التين",
+   "name": "",
+   "scientific": "Cerotelium fici",
+   "old_img": "images/disease-crops/fig-rust-pustules.jpg"
+  },
+  {
+   "crop": "fig",
+   "id": "الحشرات-القشرية",
+   "name": "",
    "scientific": "Ceroplastes rusci / Lepidosaphes ficus",
-   "current_image": "images/disease-crops/fig-scale-insects.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "fig",
-   "entry": "العنكبوت-الاحمر",
-   "name_en": "Fig spider mite",
-   "scientific": "Tetranychus urticae",
-   "current_image": "images/disease-crops/fig-spider-mites.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/fig-scale-insects.jpg"
   },
   {
    "crop": "pomegranate",
-   "entry": "الحشرات-القشرية",
-   "name_en": "Scale insects on pomegranate",
+   "id": "تدهور-الرمان",
+   "name": "",
+   "scientific": "Ceratocystis fimbriata / Lasiodiplodia theobromae",
+   "old_img": "images/disease-crops/pomegranate-canker.jpg"
+  },
+  {
+   "crop": "pomegranate",
+   "id": "الحشرات-القشرية",
+   "name": "",
    "scientific": "Saisetia oleae / Parlatoria oleae",
-   "current_image": "images/disease-crops/pomegranate-scale-insects.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/pomegranate-scale-insects.jpg"
   },
   {
    "crop": "almond",
-   "entry": "الجرب",
-   "name_en": "Almond scab",
-   "scientific": "Cladosporium carpophilum",
-   "current_image": "images/disease-crops/almond-scab.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "almond",
-   "entry": "الصدا",
-   "name_en": "Almond rust",
-   "scientific": "Tranzschelia discolor",
-   "current_image": "images/disease-crops/almond-rust.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "almond",
-   "entry": "العفن-الرمادي",
-   "name_en": "Grey mould",
+   "id": "العفن-الرمادي",
+   "name": "",
    "scientific": "Botrytis cinerea",
-   "current_image": "images/disease-crops/almond-jacket-rot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/almond-jacket-rot.jpg"
   },
   {
    "crop": "almond",
-   "entry": "العنكبوت-الاحمر",
-   "name_en": "Twospotted spider mite",
-   "scientific": "Tetranychus urticae",
-   "current_image": "images/disease-crops/almond-european-red-mite.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "almond",
-   "entry": "عفن-التاج",
-   "name_en": "Gummosis and crown rot",
+   "id": "عفن-التاج",
+   "name": "",
    "scientific": "Phytophthora spp.",
-   "current_image": "images/disease-crops/almond-phytophthora-crown-rot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/almond-phytophthora-crown-rot.jpg"
   },
   {
    "crop": "almond",
-   "entry": "التقرح-الاورامي",
-   "name_en": "Crown gall",
+   "id": "التقرح-الاورامي",
+   "name": "",
    "scientific": "Agrobacterium tumefaciens",
-   "current_image": "images/disease-crops/almond-crown-gall.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/almond-crown-gall.jpg"
   },
   {
    "crop": "kiwi",
-   "entry": "التبقع-البكتيري",
-   "name_en": "Bacterial canker of kiwifruit (Psa)",
+   "id": "التبقع-البكتيري",
+   "name": "",
    "scientific": "Pseudomonas syringae pv. actinidiae",
-   "current_image": "images/disease-crops/kiwi-psa-bacterial-blight.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/kiwi-psa-bacterial-blight.jpg"
   },
   {
    "crop": "kiwi",
-   "entry": "عفن-الجذور",
-   "name_en": "Phytophthora root and crown rot",
+   "id": "عفن-الجذور",
+   "name": "",
    "scientific": "Phytophthora spp.",
-   "current_image": "images/disease-crops/kiwi-armillaria-root-rot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/kiwi-armillaria-root-rot.jpg"
   },
   {
    "crop": "kiwi",
-   "entry": "العفن-الرمادي",
-   "name_en": "Grey mould on kiwifruit",
-   "scientific": "Botrytis cinerea",
-   "current_image": "images/disease-crops/kiwi-botrytis-fruit-rot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "kiwi",
-   "entry": "عفن-الثمار-الطري",
-   "name_en": "Soft rot of kiwifruit",
+   "id": "عفن-الثمار-الطري",
+   "name": "",
    "scientific": "Mucor piriformis / Rhizopus spp.",
-   "current_image": "images/disease-crops/kiwi-botrytis-soft-rot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/kiwi-botrytis-soft-rot.jpg"
   },
   {
-   "crop": "kiwi",
-   "entry": "لفافة-الاوراق",
-   "name_en": "Leafroller caterpillar",
-   "scientific": "Epiphyas postvittana / Ctenopseustis spp.",
-   "current_image": "images/disease-crops/kiwi-leafroller.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "crop": "cherimoya",
+   "id": "ذبابة-الفاكهة",
+   "name": "",
+   "scientific": "Ceratitis capitata",
+   "old_img": "images/disease-crops/cherimoya-fruit-fly.jpg"
+  },
+  {
+   "crop": "cherimoya",
+   "id": "عفن-الثمار-البني",
+   "name": "",
+   "scientific": "Botryodiplodia theobromae / Diplodia spp.",
+   "old_img": "images/disease-crops/cherimoya-diplodia-rot.jpg"
+  },
+  {
+   "crop": "banana",
+   "id": "تبقع-الاوراق-الاصفر",
+   "name": "",
+   "scientific": "Pseudocercospora musae (Mycosphaerella musicola)",
+   "old_img": "images/disease-crops/banana-sigatoka.jpg"
+  },
+  {
+   "crop": "banana",
+   "id": "مرض-بنما",
+   "name": "",
+   "scientific": "Fusarium oxysporum f.sp. cubense",
+   "old_img": "images/disease-crops/banana-fusarium-wilt.jpg"
+  },
+  {
+   "crop": "papaya",
+   "id": "فيروس-تبقع-الحلقات",
+   "name": "",
+   "scientific": "Papaya ringspot virus (PRSV)",
+   "old_img": "images/disease-crops/papaya-rings-pot-fruit.jpg"
   },
   {
    "crop": "minor-fruits",
-   "entry": "الارينوز-في-الليتشي",
-   "name_en": "Litchi erinose mite",
+   "id": "الارينوز-في-الليتشي",
+   "name": "",
    "scientific": "Aceria litchii",
-   "current_image": "images/disease-crops/lychee-erinose-mite.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/lychee-erinose-mite.jpg"
   },
   {
    "crop": "minor-fruits",
-   "entry": "اكاروس-الشاي-الاحمر",
-   "name_en": "Tea red spider mite",
+   "id": "اكاروس-الشاي-الاحمر",
+   "name": "",
    "scientific": "Oligonychus coffeae",
-   "current_image": "images/disease-crops/lychee-tea-red-spider-mite.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/lychee-tea-red-spider-mite.jpg"
   },
   {
    "crop": "minor-fruits",
-   "entry": "عثة-الخوخ-الصفراء-الليتشي",
-   "name_en": "Yellow peach moth",
-   "scientific": "Conogethes punctiferalis",
-   "current_image": "images/disease-crops/lychee-yellow-peach-moth.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
-  },
-  {
-   "crop": "minor-fruits",
-   "entry": "التبقع-الفلفلي-الليتشي",
-   "name_en": "Pepper spot",
+   "id": "التبقع-الفلفلي-الليتشي",
+   "name": "",
    "scientific": "Colletotrichum gloeosporioides species complex",
-   "current_image": "images/disease-crops/lychee-pepper-spot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/lychee-pepper-spot.jpg"
   },
   {
    "crop": "minor-fruits",
-   "entry": "الكتل-الفلينية-الليتشي",
-   "name_en": "Corky lumps on branches",
+   "id": "الكتل-الفلينية-الليتشي",
+   "name": "",
    "scientific": "غير محدد في الدليل",
-   "current_image": "images/disease-crops/lychee-corky-lumps.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/lychee-corky-lumps.jpg"
   },
   {
    "crop": "minor-fruits",
-   "entry": "حفار-الساق-الليتشي",
-   "name_en": "Stem girdler and longicorn stem borer",
+   "id": "حفار-الساق-الليتشي",
+   "name": "",
    "scientific": "Orthorrhinus klugi و Eutyrhinus meditabundus وخنافس طويلة القرون (Cerambycidae)",
-   "current_image": "images/disease-crops/lychee-stem-girdler-borer.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/lychee-stem-girdler-borer.jpg"
   },
   {
    "crop": "plum",
-   "entry": "المن",
-   "name_en": "Aphids on plum",
+   "id": "المن",
+   "name": "",
    "scientific": "Brachycaudus helichrysi / Myzus persicae",
-   "current_image": "images/disease-crops/plum-aphid.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/plum-aphid.jpg"
   },
   {
    "crop": "plum",
-   "entry": "التقرح-البكتيري",
-   "name_en": "Bacterial canker",
+   "id": "التقرح-البكتيري",
+   "name": "",
    "scientific": "Pseudomonas syringae pv. syringae",
-   "current_image": "images/disease-crops/plum-bacterial-canker.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/plum-bacterial-canker.jpg"
   },
   {
    "crop": "plum",
-   "entry": "البياض-الدقيقي",
-   "name_en": "Powdery mildew",
+   "id": "البياض-الدقيقي",
+   "name": "",
    "scientific": "Podosphaera spp.",
-   "current_image": "images/disease-crops/plum-powdery-mildew.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/plum-powdery-mildew.jpg"
   },
   {
    "crop": "plum",
-   "entry": "التربس",
-   "name_en": "Thrips on plum",
+   "id": "التربس",
+   "name": "",
    "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "current_image": "images/disease-crops/plum-thrips.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/plum-thrips.jpg"
   },
   {
    "crop": "persimmon",
-   "entry": "تشقق-الثمار",
-   "name_en": "Fruit cracking",
+   "id": "تبقع-الاوراق",
+   "name": "",
+   "scientific": "Cercospora kaki",
+   "old_img": "images/disease-crops/persimmon-cercospora-leaf-spot.jpg"
+  },
+  {
+   "crop": "persimmon",
+   "id": "البق-الدقيقي",
+   "name": "",
+   "scientific": "Pseudococcus / Planococcus spp.",
+   "old_img": "images/disease-crops/persimmon-mealybug.jpg"
+  },
+  {
+   "crop": "persimmon",
+   "id": "لسعة-الشمس",
+   "name": "",
    "scientific": "",
-   "current_image": "images/disease-crops/persimmon-basal-cracking.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/persimmon-sunburn.jpg"
   },
   {
    "crop": "avocado",
-   "entry": "انثراكنوز-الثمار",
-   "name_en": "Avocado anthracnose / brown spot",
+   "id": "عفن-الجذور",
+   "name": "",
+   "scientific": "Phytophthora cinnamomi",
+   "old_img": "images/disease-crops/avocado-phytophthora-root-rot.jpg"
+  },
+  {
+   "crop": "avocado",
+   "id": "انثراكنوز-الثمار",
+   "name": "",
    "scientific": "Colletotrichum gloeosporioides",
-   "current_image": "images/disease-crops/avocado-anthracnose.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/avocado-anthracnose.jpg"
   },
   {
    "crop": "avocado",
-   "entry": "التربس",
-   "name_en": "Avocado thrips",
-   "scientific": "Scirtothrips perseae",
-   "current_image": "images/disease-crops/avocado-thrips-damage.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "id": "العنكبوت-الاحمر",
+   "name": "",
+   "scientific": "Oligonychus punicae",
+   "old_img": "images/disease-crops/avocado-spider-mite-thrips.jpg"
   },
   {
    "crop": "avocado",
-   "entry": "عفن-نهاية-العنق",
-   "name_en": "Stem-end rot of avocado",
+   "id": "تبقع-الاوراق",
+   "name": "",
+   "scientific": "Pseudocercospora purpurea",
+   "old_img": "images/disease-crops/avocado-cercospora-leaf-spot.jpg"
+  },
+  {
+   "crop": "avocado",
+   "id": "نقص-الحديد",
+   "name": "",
+   "scientific": "",
+   "old_img": "images/disease-crops/avocado-iron-deficiency.jpg"
+  },
+  {
+   "crop": "avocado",
+   "id": "عفن-نهاية-العنق",
+   "name": "",
    "scientific": "Colletotrichum / Dothiorella spp.",
-   "current_image": "images/disease-crops/avocado-stem-end-rot.jpg",
-   "reason": "أقصى عرض متاح أقل من 800 بكسل ومفيش بديل مطابق بعد فحص Bugwood وويكيميديا وأدلة الجامعات"
+   "old_img": "images/disease-crops/avocado-stem-end-rot.jpg"
+  },
+  {
+   "crop": "avocado",
+   "id": "نقص-الزنك",
+   "name": "",
+   "scientific": "",
+   "old_img": "images/disease-crops/avocado-zinc-deficiency.jpg"
+  },
+  {
+   "crop": "avocado",
+   "id": "الصقيع",
+   "name": "",
+   "scientific": "",
+   "old_img": "images/disease-crops/avocado-frost-damage.jpg"
   }
  ]
 }
