@@ -244,8 +244,9 @@ GAL_CSS = ('<style>'
            '.t-galfig{margin:0;background:#fff;border:1.5px solid #dcd7c6;border-radius:14px;overflow:hidden}'
            '.t-galfig img{width:100%;height:200px;object-fit:cover;display:block;background:#f4f1e6}'
            '.t-galfig figcaption{padding:9px 11px 11px;font-size:12.5px;line-height:1.8;color:#0b2e22}'
-           '.t-galfig figcaption b{display:block;font-weight:800;margin-bottom:4px}'
-           '.t-galfig figcaption span{display:block;font-size:11px;color:#6b7a70;margin-top:4px}'
+           '.t-galfig figcaption .t-gline{display:block;margin-bottom:3px}'
+           '.t-galfig figcaption .t-gline:first-child{font-weight:800}'
+           '.t-galfig figcaption .t-gsrc{display:block;font-size:11px;color:#6b7a70;margin-top:6px}'
            '</style>')
 
 
@@ -614,9 +615,10 @@ def build(key):
     if gal_items:
         gal_html = ''.join(
             '<figure class="t-galfig"><img src="%s" alt="%s" loading="lazy" decoding="async">'
-            '<figcaption><b>%s</b>%s</figcaption></figure>' % (
-                esc(g[0]), esc(g[1][:80] or 'صورة من الحقل'), esc(g[1]),
-                ('<span>%s</span>' % esc(g[2])) if g[2] else '')
+            '<figcaption>%s%s</figcaption></figure>' % (
+                esc(g[0]), esc(g[1][:80] or 'صورة من الحقل'),
+                ''.join('<span class="t-gline">%s</span>' % esc(_l) for _l in g[1].split('\n') if _l.strip()),
+                ('<span class="t-gsrc">%s</span>' % esc(g[2])) if g[2] else '')
             for g in gal_items)
         gal_sec = ('<section class="t-sec" id="gallery"><div class="w">\n'
                    '  <h2><span class="num">%s</span> صور من الحقل</h2>\n'
