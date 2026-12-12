@@ -90,14 +90,17 @@ for key, crop in CONTENT.items():
     for e in (crop.get('entries') or []):
         if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
             continue
-        img = (e.get('img') or e.get('img2') or e.get('img3') or '').split('?')[0]
+        img = ''
+        for _cand in (e.get('img'), e.get('img2'), e.get('img3')):
+            _c = (_cand or '').split('?')[0]
+            if ok_img(_c):
+                img = _c
+                break
         if not img:
             for g in (e.get('imgs') or []):
-                if isinstance(g, dict) and g.get('src'):
-                    img = g['src'].split('?')[0]
-                    break
-                if isinstance(g, str):
-                    img = g.split('?')[0]
+                _c = ((g.get('src') if isinstance(g, dict) else g) or '').split('?')[0]
+                if ok_img(_c):
+                    img = _c
                     break
         src_name = (e.get('img_source') or '').strip()
         src_page = e.get('img_page')

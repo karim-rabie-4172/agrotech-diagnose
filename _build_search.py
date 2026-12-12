@@ -54,12 +54,17 @@ for key, crop in CONTENT.items():
     for e in (crop.get('entries') or []):
         if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
             continue
-        _img = (e.get('img') or e.get('img2') or e.get('img3') or '').split('?')[0]
+        _img = ''
+        for _cand in (e.get('img'), e.get('img2'), e.get('img3')):
+            _c = (_cand or '').split('?')[0]
+            if ok_img(_c):
+                _img = _c
+                break
         if not _img:
             for _g in (e.get('imgs') or []):
-                _c = (_g.get('src') if isinstance(_g, dict) else _g) or ''
-                if _c.split('?')[0]:
-                    _img = _c.split('?')[0]
+                _c = ((_g.get('src') if isinstance(_g, dict) else _g) or '').split('?')[0]
+                if ok_img(_c):
+                    _img = _c
                     break
         if not ok_img(_img):
             continue
