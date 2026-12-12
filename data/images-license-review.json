@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 390,
+ "total": 395,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5166,6 +5166,56 @@
    "license_status": "unclear",
    "note": "Bugwood imgnum 5475089",
    "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5475089"
+  },
+  {
+   "crop": "cotton",
+   "entry": "الانثراكنوز-في-القطن",
+   "file": "images/disease-crops/cotton-bugwood-1235157.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=1235157",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 1235157",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=1235157"
+  },
+  {
+   "crop": "cotton",
+   "entry": "أمراض-بادرات-القطن",
+   "file": "images/disease-crops/cotton-bugwood-5487428.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5487428",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5487428",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5487428"
+  },
+  {
+   "crop": "maize",
+   "entry": "عفن-الحبوب-الأسبرجيللس-وأفلاتوكسين",
+   "file": "images/disease-crops/maize-bugwood-5405278.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5405278",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5405278",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5405278"
+  },
+  {
+   "crop": "maize",
+   "entry": "عفن-الحبوب-الفيوزاريومي-والجيبيريلا",
+   "file": "images/disease-crops/maize-bugwood-5405279.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5405279",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5405279",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5405279"
+  },
+  {
+   "crop": "maize",
+   "entry": "الذبول-المتأخر-والحزمة-السوداء-في-الذرة",
+   "file": "images/disease-crops/maize-bugwood-1524021.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=1524021",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 1524021",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=1524021"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
