@@ -166,11 +166,58 @@
     return true;
   }
 
+  /* ===== صفحة المكتبة: مجموعات المحاصيل مخفية لحد ما تختار نوع الملف ===== */
+  function library() {
+    var items = [].slice.call(document.querySelectorAll('.lib-card'));
+    if (!items.length) return false;
+    var groups = [].slice.call(document.querySelectorAll('.lib-btn')).map(function (b) {
+      var panel = b.nextElementSibling;
+      return { btn: b, panel: panel, head: panel ? panel.nextElementSibling : null };
+    });
+    var tags = {};
+    items.forEach(function (c) {
+      var t = canonTag(txt(c.querySelector('.tag')));
+      tags[t] = (tags[t] || 0) + 1;
+    });
+    var labels = Object.keys(tags).map(function (t) { return { k: t, label: t, count: tags[t] }; });
+    if (!labels.length) return false;
+    var host = items[0].closest('.wrap') || items[0].parentNode;
+
+    function hideGroups() {
+      groups.forEach(function (g) {
+        if (g.panel) g.panel.hidden = true;
+        g.btn.hidden = true;
+        if (g.head) g.head.hidden = true;
+      });
+    }
+
+    function apply(tag) {
+      items.forEach(function (c) {
+        c.hidden = canonTag(txt(c.querySelector('.tag'))) !== tag;
+      });
+      groups.forEach(function (g) {
+        var vis = g.panel ? [].filter.call(g.panel.querySelectorAll('.lib-card'), function (c) { return !c.hidden; }).length : 0;
+        if (g.panel) g.panel.hidden = vis === 0;
+        g.btn.hidden = vis === 0;
+        if (g.head) g.head.hidden = vis === 0;
+        if (vis) { g.btn.setAttribute('aria-expanded', 'true'); g.panel.classList.add('open'); }
+      });
+    }
+
+    var bar = buildBar(labels, function (tag) { apply(tag); });
+    items.forEach(function (c) { c.hidden = true; });
+    hideGroups();
+    host.insertBefore(bar, host.firstChild);
+    var hint = document.createElement('p');
+    hint.className = 'catf-hint';
+    hint.textContent = 'اختار نوع الملف من الأزرار فوق عشان تشوف ملفات المكتبة.';
+    host.insertBefore(hint, bar.nextSibling);
+    return true;
+  }
+
   function run() {
     if (document.body.hasAttribute('data-catf-diseases')) { diseases(); return; }
-    if (document.body.hasAttribute('data-catf-library')) {
-      cards('.lib-card', '.tag', 'اختار نوع الملف من الأزرار فوق عشان تشوف الكروت.');
-    }
+    if (document.body.hasAttribute('data-catf-library')) { library(); return; }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(run, 400); });
