@@ -23,6 +23,8 @@ COLORS = {'tomato':'#c0392b','cucumber':'#2f7d32','wheat':'#c9a227','maize':'#d9
  'plum':'#6a2c70','apricot':'#e08b1e','quince':'#d4b106','kiwi':'#6f8f3a','almond':'#a9762f',
  'avocado':'#4e7d3a','papaya':'#e08b1e','pricklypear':'#6d8f4e','cycadpalm':'#4e7d3a','minor-fruits':'#7a5ea7'}
 
+MIST = json.load(io.open('data/crop-mistakes.json', encoding='utf-8'))
+
 MISTAKES_BY_CROP = {'tomato': [
     ("شتلة مجهولة المصدر", "لتوفير الفرق في السعر — بتيجي مع فيروس أو بكتيريا تخرب الموسم كله."),
     ("آزوت زيادة في أول الموسم", "ورق كبير، عقد قليل، وإصابة أعلى."),
@@ -62,9 +64,16 @@ def short(t, n):
 
 def old_mistakes(key):
     f = 'crop-%s.html' % key
-    if not os.path.exists(f):
+    src = ''
+    try:
+        import subprocess
+        src = subprocess.run(['git', 'show', 'HEAD:%s' % f], capture_output=True, text=True).stdout or ''
+    except Exception:
+        src = ''
+    if not src and os.path.exists(f):
+        src = io.open(f, encoding='utf-8').read()
+    if not src:
         return None
-    src = io.open(f, encoding='utf-8').read()
     i = src.find('id="mistakes"')
     if i < 0:
         return None
@@ -174,7 +183,7 @@ def build(key):
                         esc(p), len(rows), trs, more))
 
     NUM = '١٢٣٤٥٦٧'
-    mist = MISTAKES_BY_CROP.get(key) or old_mistakes(key)
+    mist = MISTAKES_BY_CROP.get(key) or MIST.get(key) or old_mistakes(key)
     order = []
     if sym_cards: order.append('sym')
     if cycle_cards: order.append('cycle')
