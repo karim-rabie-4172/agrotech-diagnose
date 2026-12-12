@@ -1,0 +1,321 @@
+{
+ "note": "ربط الحلقات بالمحاصيل: id الحلقة → أكواد المحاصيل (نفس كود صفحة المحصول crop-<code>.html). الحلقة اللي مش هنا مش هتظهر في أي صفحة محصول. الإضافة هنا اختيارية: أي حلقة جديدة بتظهر في videos.html بمجرد إضافتها في data/videos.json.",
+ "map": {
+  "ep01": [
+   "tomato"
+  ],
+  "ep04": [
+   "potato"
+  ],
+  "ep11": [
+   "potato"
+  ],
+  "ep12": [
+   "wheat"
+  ],
+  "ep13": [
+   "onion"
+  ],
+  "ep14": [
+   "onion"
+  ],
+  "ep15": [
+   "wheat"
+  ],
+  "ep16": [
+   "tomato",
+   "cucumber",
+   "cotton"
+  ],
+  "ep17": [
+   "grape"
+  ],
+  "ep18": [
+   "mango"
+  ],
+  "ep19": [
+   "mango"
+  ],
+  "ep20": [
+   "grape"
+  ],
+  "ep21": [
+   "potato"
+  ],
+  "ep22": [
+   "grape"
+  ],
+  "ep23": [
+   "citrus"
+  ],
+  "ep24": [
+   "citrus"
+  ],
+  "ep25": [
+   "citrus"
+  ],
+  "ep26": [
+   "citrus"
+  ],
+  "ep27": [
+   "onion"
+  ],
+  "ep28": [
+   "sugarbeet"
+  ],
+  "ep29": [
+   "beans"
+  ],
+  "ep30": [
+   "pea"
+  ],
+  "ep31": [
+   "tomato"
+  ],
+  "ep32": [
+   "rice"
+  ],
+  "ep33": [
+   "rice"
+  ],
+  "ep34": [
+   "sugarcane"
+  ],
+  "ep35": [
+   "cabbage",
+   "pumpkin"
+  ],
+  "ep36": [
+   "strawberry"
+  ],
+  "ep37": [
+   "peach"
+  ],
+  "ep38": [
+   "peach"
+  ],
+  "ep39": [
+   "pear"
+  ],
+  "ep40": [
+   "sesame"
+  ],
+  "ep41": [
+   "olive"
+  ],
+  "ep42": [
+   "tomato",
+   "cucumber"
+  ],
+  "ep43": [
+   "tomato"
+  ],
+  "ep44": [
+   "cucumber"
+  ],
+  "ep45": [
+   "pepper"
+  ],
+  "ep46": [
+   "cucumber"
+  ],
+  "ep47": [
+   "rice"
+  ],
+  "ep48": [
+   "wheat"
+  ],
+  "ep49": [
+   "faba"
+  ],
+  "ep50": [
+   "onion"
+  ],
+  "ep51": [
+   "garlic"
+  ],
+  "ep52": [
+   "tomato"
+  ],
+  "ep53": [
+   "melon-watermelon"
+  ],
+  "ep54": [
+   "melon-watermelon"
+  ],
+  "ep55": [
+   "tomato"
+  ],
+  "ep56": [
+   "potato"
+  ],
+  "ep57": [
+   "pepper"
+  ],
+  "ep58": [
+   "mango"
+  ],
+  "ep59": [
+   "mango"
+  ],
+  "ep60": [
+   "peanut"
+  ],
+  "ep61": [
+   "cotton"
+  ],
+  "ep62": [
+   "cabbage"
+  ],
+  "ep63": [
+   "cauliflower"
+  ],
+  "ep64": [
+   "beans"
+  ],
+  "ep65": [
+   "peanut"
+  ],
+  "ep66": [
+   "peach"
+  ],
+  "ep67": [
+   "pea"
+  ],
+  "ep68": [
+   "onion"
+  ],
+  "ep69": [
+   "sweetpotato"
+  ],
+  "ep70": [
+   "potato"
+  ],
+  "ep71": [
+   "apple"
+  ],
+  "ep72": [
+   "garlic"
+  ],
+  "ep73": [
+   "guava"
+  ],
+  "ep74": [
+   "sesame"
+  ],
+  "ep75": [
+   "strawberry"
+  ],
+  "ep76": [
+   "wheat"
+  ],
+  "ep77": [
+   "cabbage"
+  ],
+  "ep78": [
+   "pear"
+  ],
+  "ep79": [
+   "cantaloupe"
+  ],
+  "ep80": [
+   "cotton"
+  ],
+  "ep81": [
+   "citrus"
+  ],
+  "ep83": [
+   "banana"
+  ],
+  "ep84": [
+   "potato"
+  ],
+  "ep85": [
+   "cotton"
+  ],
+  "ep86": [
+   "tomato"
+  ],
+  "ep87": [
+   "potato"
+  ],
+  "ep88": [
+   "sugarbeet"
+  ],
+  "ep89": [
+   "citrus"
+  ],
+  "ep90": [
+   "citrus"
+  ],
+  "ep91": [
+   "grape"
+  ],
+  "ep92": [
+   "grape"
+  ],
+  "ep93": [
+   "strawberry"
+  ],
+  "ep94": [
+   "cowpea"
+  ],
+  "ep95": [
+   "seedmelon"
+  ],
+  "ep96": [
+   "cauliflower"
+  ],
+  "ep97": [
+   "okra"
+  ],
+  "ep98": [
+   "garlic"
+  ],
+  "ep99": [
+   "garlic"
+  ],
+  "ep100": [
+   "cabbage"
+  ],
+  "ep101": [
+   "pomegranate"
+  ],
+  "ep106": [
+   "cabbage"
+  ],
+  "ep115": [
+   "cycadpalm"
+  ],
+  "ep118": [
+   "rice"
+  ],
+  "ep114": [
+   "maize"
+  ],
+  "ep109": [
+   "beans"
+  ],
+  "ep103": [
+   "datepalm"
+  ],
+  "ep117": [
+   "rice"
+  ],
+  "ep112": [
+   "apple"
+  ],
+  "ep110": [
+   "kousa-lub"
+  ],
+  "ep119": [
+   "sugarcane"
+  ],
+  "ep108": [
+   "sugarbeet"
+  ],
+  "ep111": [
+   "apple"
+  ]
+ }
+}

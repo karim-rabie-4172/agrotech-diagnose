@@ -49,6 +49,9 @@
 #v-modal video{width:100%;border-radius:10px;display:block;background:#000}
 #v-modal h3{color:#fff;font-size:15px;margin:8px 4px 4px;font-weight:900}
 #v-modal p{color:#cfe0d4;font-size:12.5px;margin:0 4px 6px;line-height:1.7}
+.v-soon{background:#fffdf6;border:1.5px dashed #cfdccf;border-radius:18px;padding:26px 20px;text-align:center;margin:4px 0 0}
+.v-soon b{display:block;font-size:26px;font-weight:900;color:#0b2e22;margin:0 0 6px;letter-spacing:.5px}
+.v-soon span{display:block;font-size:13.5px;color:#5c7266;line-height:1.9;max-width:520px;margin:0 auto}
 #v-close{background:#c9a227;color:#0b2e22;border:none;border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:900;font-size:13px;cursor:pointer;margin:6px 4px 2px}
 </style>
 </head>
@@ -86,21 +89,7 @@
 .v-feat button.go:hover{background:#e6d3a0}
 @media(max-width:700px){.v-feat{grid-template-columns:1fr}.v-feat b.big{font-size:19px}.v-feat .txt{padding:16px 18px}}
 </style>
-<section style="padding-top:6px"><div class="wrap">
-  <div class="v-feat">
-    <button type="button" class="shot" id="v-feat-play" aria-label="شغّل الفيديو التعريفي">
-      <img src="images/video-covers/site-tour.jpg?v=568" alt="جولة في موقع أجرو تيك — فيديو تعريفي" width="1280" height="720">
-      <span class="pl"><span>▶</span></span>
-    </button>
-    <div class="txt">
-      <span class="kick">فيديو تعريفي</span>
-      <b class="big">جولة في موقع أجرو تيك — إزاي تستخدمه</b>
-      <p>من أول ما تدخل: تدوّر على محصول أو مرض، تفتح المكتبة، تصوّر النبات وتشخّصه بالكاميرا، وتحسب محلول الرش والتسميد.</p>
-      <span class="dur">٤:٢٤ دقيقة</span>
-      <button type="button" class="go" id="v-feat-btn">▶ شغّل الفيديو التعريفي</button>
-    </div>
-  </div>
-</div></section>
+<section style="padding-top:6px"><div class="wrap" id="v-feat-host"></div></section>
 
 <section><div class="wrap"><div id="v-wrap">
   <div id="v-chips"></div>
@@ -136,25 +125,49 @@
 <script>
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function mmss(s){var m=Math.floor(s/60),x=Math.round(s%60);return m+':'+(x<10?'0':'')+x}
-  var D=null,cat=null;
+  function mmss(s){var t=Math.round(Number(s)||0),m=Math.floor(t/60),x=t%60;return m+':'+(x<10?'0':'')+x}
+  var D=null,cat='';
+  function list(){ return (D&&D.videos)||[] }
+  function renderFeat(){
+    var host=document.getElementById('v-feat-host'); if(!host) return;
+    var v=list().filter(function(x){return x.id==='site-tour'})[0]||list()[0];
+    if(!v){ host.innerHTML=''; if(host.parentNode) host.parentNode.style.display='none'; return; }
+    host.innerHTML='<div class="v-feat">'
+      +'<button type="button" class="shot" id="v-feat-play" aria-label="شغّل: '+esc(v.title)+'">'
+      +'<img src="'+esc(v.poster)+'" alt="'+esc(v.title)+'" width="1280" height="720" loading="lazy" decoding="async">'
+      +'<span class="pl"><span>▶</span></span></button>'
+      +'<div class="txt"><span class="kick">'+esc(v.cat||'فيديو')+'</span>'
+      +'<b class="big">'+esc(v.title)+'</b><p>'+esc(v.desc)+'</p>'
+      +'<span class="dur">'+mmss(v.dur)+' دقيقة</span>'
+      +'<button type="button" class="go" id="v-feat-btn">▶ شغّل الفيديو</button></div></div>';
+    ['v-feat-play','v-feat-btn'].forEach(function(id){
+      var b=document.getElementById(id); if(b) b.addEventListener('click',function(){ open(v.id) });
+    });
+  }
+  function soon(){
+    var g=document.getElementById('v-grid');
+    g.innerHTML='<div class="v-soon"><b>قريب</b>'
+      +'<span>لسه مفيش حلقات منشورة على الموقع. أول ما تنزل أول حلقة هتلاقيها هنا — حلقات قصيرة عن الأمراض والآفات وطريقة الرش بالصوت المصري.</span></div>';
+    var c=document.getElementById('v-chips'); if(c) c.innerHTML='';
+  }
   function render(){
     var g=document.getElementById('v-grid');
-    if(cat===null){ g.innerHTML='<p style="margin:6px 0 0;color:#6b7a70;font-size:13.5px;font-weight:700;text-align:center">اختار قسم من الأزرار فوق عشان تشوف الحلقات.</p>'; return; }
-    var list=(D.videos||[]).filter(function(v){return !cat||v.cat===cat});
-    g.innerHTML=list.map(function(v){
+    if(!list().length){ soon(); return; }
+    var l=list().filter(function(v){return !cat||v.cat===cat});
+    if(!l.length){ g.innerHTML='<p style="margin:6px 0 0;color:#6b7a70;font-size:13.5px;font-weight:700;text-align:center">مفيش حلقات في القسم ده لسه.</p>'; return; }
+    g.innerHTML=l.map(function(v){
       return '<button type="button" class="v-card" data-id="'+esc(v.id)+'">'
-        +'<span class="v-thumb"><img src="'+esc(v.poster)+'?v=567" alt="'+esc(v.title)+'" loading="lazy"><span class="v-play"><span>▶</span></span><span class="v-dur">'+mmss(v.dur)+'</span></span>'
-        +'<span class="v-body"><span class="v-num">'+(v.n?'حلقة '+v.n:'فيديو تعريفي')+'</span><b class="v-title" style="display:block">'+esc(v.title)+'</b>'
-        +'<span class="v-desc" style="display:block">'+esc(v.desc)+'</span><span class="v-cat">'+esc(v.cat)+'</span></span></button>';
+        +'<span class="v-thumb"><img src="'+esc(v.poster)+'" alt="'+esc(v.title)+'" loading="lazy"><span class="v-play"><span>▶</span></span><span class="v-dur">'+mmss(v.dur)+'</span></span>'
+        +'<span class="v-body"><span class="v-num">'+(v.n?'حلقة '+v.n:'فيديو')+'</span><b class="v-title" style="display:block">'+esc(v.title)+'</b>'
+        +'<span class="v-desc" style="display:block">'+esc(v.desc)+'</span><span class="v-cat">'+esc(v.cat||'حلقة')+'</span></span></button>';
     }).join('');
     Array.prototype.forEach.call(g.querySelectorAll('.v-card'),function(b){b.addEventListener('click',function(){open(b.getAttribute('data-id'))})});
   }
   function open(id){
-    var v=(D.videos||[]).filter(function(x){return x.id===id})[0]; if(!v) return;
+    var v=list().filter(function(x){return x.id===id})[0]; if(!v) return;
     var pl=document.getElementById('v-player');
     pl.poster=v.poster;
-    pl.src=v.file;            /* البيانات بيتحدد عند التشغيل بس */
+    pl.src=v.file;
     pl.load();
     document.getElementById('v-mtitle').textContent=(v.n?'حلقة '+v.n+' — ':'')+v.title;
     document.getElementById('v-mdesc').textContent=v.desc;
@@ -167,22 +180,36 @@
     pl.removeAttribute('src'); pl.load();
     document.getElementById('v-modal').classList.remove('on');
   }
+  function chips(){
+    var c=document.getElementById('v-chips');
+    var cats=[]; list().forEach(function(v){ if(cats.indexOf(v.cat)<0) cats.push(v.cat) });
+    c.innerHTML='<button type="button" data-cat="" class="on">الكل ('+list().length+')</button>'
+      +cats.map(function(x){
+        var n=list().filter(function(v){return v.cat===x}).length;
+        return '<button type="button" data-cat="'+esc(x)+'">'+esc(x)+' ('+n+')</button>';
+      }).join('');
+    Array.prototype.forEach.call(c.querySelectorAll('button'),function(b){
+      b.addEventListener('click',function(){
+        Array.prototype.forEach.call(c.querySelectorAll('button'),function(x){x.classList.remove('on')});
+        b.classList.add('on');
+        cat=b.getAttribute('data-cat')||'';
+        render();
+      });
+    });
+  }
   document.addEventListener('DOMContentLoaded',function(){
-    fetch('data/videos.json?v=568').then(function(r){return r.json()}).then(function(d){
-      D=d;
-      var cats=[]; d.videos.forEach(function(v){ if(cats.indexOf(v.cat)<0) cats.push(v.cat) });
-      var c=document.getElementById('v-chips');
-      c.innerHTML='<button type="button" data-cat="">الكل ('+d.videos.length+')</button>'+cats.map(function(x){return '<button type="button" data-cat="'+esc(x)+'">'+esc(x)+'</button>'}).join('');
-      c.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
-        c.querySelectorAll('button').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
-        cat=b.getAttribute('data-cat')||''; render();
-      })});
-      render();
-    }).catch(function(){document.getElementById('v-grid').innerHTML='<p style="font-size:13px;color:#6b7f72">مش قادر أحمّل قائمة الفيديوهات.</p>'});
-    function playFeat(){ if(D){ open('site-tour'); } else { var t=setInterval(function(){ if(D){ clearInterval(t); open('site-tour'); } },150); } }
-    ['v-feat-play','v-feat-btn'].forEach(function(id){ var b=document.getElementById(id); if(b) b.addEventListener('click',playFeat); });
     document.getElementById('v-close').addEventListener('click',close);
     document.getElementById('v-modal').addEventListener('click',function(e){ if(e.target.id==='v-modal') close(); });
+    document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+    fetch('data/videos.json?v=569',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json() }).then(function(d){
+      D=d||{videos:[]};
+      renderFeat(); chips(); render();
+      var want=(new URLSearchParams(location.search)).get('v')||(location.hash||'').replace('#','');
+      if(want) open(want);
+    }).catch(function(){
+      D={videos:[]};
+      renderFeat(); soon();
+    });
   });
 })();
 </script>
