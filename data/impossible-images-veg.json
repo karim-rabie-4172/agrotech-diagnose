@@ -1,7 +1,8 @@
 {
  "generated": "2026-12-13",
- "note": "مداخل محاصيل الخض اللي مش لها صورة 700+ على نفس المحصول — ظاهرة في قسم «أمراض من غير صورة»",
- "count": 131,
+ "rule": "قاعدة البيلدر: صورة مادة كريم (كتبه/مكتبة الموقع) بأي عرض، والصور الخارجية بحد ٧٠٠ بكسل",
+ "note": "مداخل محاصيلي اللي مالهاش صورة معروضة — ظاهرة بمحتواها الكامل في قسم «أمراض من غير صورة»",
+ "count": 123,
  "entries": [
   {
    "crop": "tomato",
@@ -10,7 +11,7 @@
    "img": "images/disease-crops/tomato-bacterial_wilt.jpg",
    "width": 1536,
    "source": "IPM Images / Bugwood.org — imgnum 5473709 — صورة: Don Ferrin (Ralstonia solanacearum (except Race 3 Biovar 2)) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -19,7 +20,7 @@
    "img": "images/disease-crops/tomato-cmv.jpg",
    "width": 1001,
    "source": "IPM Images / Bugwood.org — imgnum 5356704 — صورة: William M. Brown Jr. (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -28,7 +29,7 @@
    "img": "images/disease-crops/tomato-البياض-الدقيقي-علي-الطماطم.jpg",
    "width": 1557,
    "source": "IPM Images / Bugwood.org — imgnum 1573898 — صورة: Gerald Holmes (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -37,7 +38,7 @@
    "img": "images/disease-crops/tomato-gray-mold.webp",
    "width": 1045,
    "source": "IPM Images / Bugwood.org — imgnum 5427718 — صورة: Cheryl Kaiser (Botrytis cinerea)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -46,7 +47,7 @@
    "img": "images/disease-crops/tomato-امراض-التربه.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5076076 — صورة: David B. Langston (Pythium spp.)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -55,7 +56,7 @@
    "img": "images/disease-crops/tomato-tobrfv.webp?v=571",
    "width": 448,
    "source": "NC State University — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 448 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 448 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "tomato",
@@ -64,7 +65,7 @@
    "img": "images/disease-crops/tomato-alfalfa-mosaic-virus.jpg",
    "width": 1402,
    "source": "IPM Images / Bugwood.org — imgnum 5357314 — صورة: Howard F. Schwartz (Alfamovirus Alfalfa mosaic virus) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -73,7 +74,7 @@
    "img": "images/disease-crops/tomato-soft-rot.jpg",
    "width": 504,
    "source": "",
-   "reason": "أكبر صورة حقيقية متاحة 504 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 504 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "tomato",
@@ -82,7 +83,7 @@
    "img": "images/disease-crops/tomato-phoma.jpg",
    "width": 510,
    "source": "",
-   "reason": "أكبر صورة حقيقية متاحة 510 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 510 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "tomato",
@@ -91,7 +92,7 @@
    "img": "images/disease-crops/tomato-big-bud.jpg",
    "width": 510,
    "source": "",
-   "reason": "أكبر صورة حقيقية متاحة 510 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 510 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "tomato",
@@ -100,7 +101,7 @@
    "img": "images/disease-crops/tomato-iron-deficiency.jpg",
    "width": 504,
    "source": "",
-   "reason": "أكبر صورة حقيقية متاحة 504 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 504 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "potato",
@@ -109,7 +110,7 @@
    "img": "images/disease-crops/potato-bacterial_wilt.jpg",
    "width": 1024,
    "source": "IPM Images / Bugwood.org — imgnum 0725083 — صورة: National Plant Protection Organization, the Netherlands (Ralstonia solanacearum (except Race 3 Biovar 2)) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "potato",
@@ -118,7 +119,7 @@
    "img": "images/disease-crops/potato-glyphosate-damage.webp?v=571",
    "width": 576,
    "source": "North Dakota State University — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 576 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 576 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "potato",
@@ -127,16 +128,7 @@
    "img": "",
    "width": 640,
    "source": "",
-   "reason": "أكبر صورة حقيقية متاحة 640 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "onion",
-   "entry": "الجذر-القرنفلي-Pink-root",
-   "name_ar": "الجذر القرنفلي",
-   "img": "images/gallery/onion-b15.webp?v=292",
-   "width": 473,
-   "source": "كتاب لجنة المبيدات — pest-onion-9.pdf، صفحة 15",
-   "reason": "أكبر صورة حقيقية متاحة 473 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 640 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "onion",
@@ -145,7 +137,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "onion",
@@ -154,7 +146,7 @@
    "img": "images/disease-crops/onion-potassium-deficiency.webp?v=570",
    "width": 400,
    "source": "Plantix library — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 400 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "onion",
@@ -163,7 +155,7 @@
    "img": "images/disease-crops/onion-zinc-deficiency.webp?v=570",
    "width": 400,
    "source": "Plantix library — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 400 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "onion",
@@ -172,7 +164,7 @@
    "img": "images/disease-crops/onion-sulfur-deficiency.webp?v=616",
    "width": 555,
    "source": "— استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 555 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 555 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "onion",
@@ -181,7 +173,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "onion",
@@ -190,7 +182,7 @@
    "img": "images/disease-crops/onion-التفحم-في-البصل.jpg",
    "width": 1535,
    "source": "IPM Images / Bugwood.org — imgnum 5364050 — صورة: Howard F. Schwartz (Urocystis cepulae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "onion",
@@ -199,7 +191,7 @@
    "img": "images/disease-crops/onion-bulb-splitting.jpg",
    "width": 783,
    "source": "AHDB — Allium Crop Walkers Guide",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "onion",
@@ -208,7 +200,7 @@
    "img": "images/disease-crops/onion-iysv.jpg",
    "width": 413,
    "source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-   "reason": "أكبر صورة حقيقية متاحة 413 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 413 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "garlic",
@@ -217,7 +209,7 @@
    "img": "images/disease-crops/onion-smut.jpg",
    "width": 750,
    "source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "garlic",
@@ -226,7 +218,7 @@
    "img": "images/disease-crops/garlic-splitting.jpg",
    "width": 783,
    "source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "garlic",
@@ -235,16 +227,7 @@
    "img": "images/disease-crops/onion-fusarium.jpg",
    "width": 900,
    "source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
-  },
-  {
-   "crop": "cucumber",
-   "entry": "البياض-الدقيقي",
-   "name_ar": "البياض الدقيقى",
-   "img": "images/cucumber/البياض-الدقيقي.jpg",
-   "width": 1561,
-   "source": "Bugwood.org — Gerald Holmes, #1571371",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "cucumber",
@@ -253,7 +236,7 @@
    "img": "images/disease-crops/cucumber-scab-leaf.webp",
    "width": 560,
    "source": "",
-   "reason": "أكبر صورة حقيقية متاحة 560 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 560 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "cucumber",
@@ -262,7 +245,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cucumber",
@@ -271,7 +254,16 @@
    "img": "images/disease-crops/cucumber-zinc-deficiency.webp?v=570",
    "width": 450,
    "source": "TNAU — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 450 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 450 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+  },
+  {
+   "crop": "cucumber",
+   "entry": "الذبول-الفيوزاريومي-الخيار",
+   "name_ar": "الذبول الفيوزاريومي",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "pepper",
@@ -280,7 +272,7 @@
    "img": "images/photos/species/ralstonia-solanacearum.jpg",
    "width": 960,
    "source": "",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "pepper",
@@ -289,7 +281,7 @@
    "img": "images/disease-crops/pepper-cmv.jpg",
    "width": 1536,
    "source": "IPM Images / Bugwood.org — imgnum 1634297 — صورة: Penn State Department of Plant Pathology & Environmental Microbiology Archives (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "pepper",
@@ -298,7 +290,7 @@
    "img": "images/disease-crops/pepper-verticillium_wilt.jpg",
    "width": 1535,
    "source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "pepper",
@@ -307,7 +299,7 @@
    "img": "images/disease-crops/pepper-gray-mold.webp?v=571",
    "width": 1045,
    "source": "IPM Images / Bugwood.org — imgnum 5427718 — صورة: Cheryl Kaiser (Botrytis cinerea)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "pepper",
@@ -316,7 +308,7 @@
    "img": "images/disease-crops/pepper-bacterial-soft-rot.webp?v=571",
    "width": 600,
    "source": "Plantix library — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "pepper",
@@ -325,25 +317,7 @@
    "img": "images/disease-crops/pepper-لفحة-الالترناريا-على-ثمار-الفلفل.jpg",
    "width": 1536,
    "source": "IPM Images / Bugwood.org — imgnum 5537754 — صورة: Cesar Calderon (Alternaria spp.) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
-  },
-  {
-   "crop": "beans",
-   "entry": "الانثراكنوز-علي-الفاصوليا",
-   "name_ar": "الأنثراكنوز على الفاصوليا",
-   "img": "images/disease-crops/beans-anthracnose.jpg",
-   "width": 428,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (الفاصوليا)",
-   "reason": "أكبر صورة حقيقية متاحة 428 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "beans",
-   "entry": "تبقع-الاوراق",
-   "name_ar": "تبقع السركوسبورا",
-   "img": "images/beans/تبقع-الاوراق.jpg",
-   "width": 1536,
-   "source": "Bugwood.org — Penn State Department of Plant Pathology & Environmental Microbiology Archives, #1634088",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "beans",
@@ -352,7 +326,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "beans",
@@ -361,7 +335,7 @@
    "img": "images/disease-crops/bean-herbicide.jpg",
    "width": 675,
    "source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-   "reason": "أكبر صورة حقيقية متاحة 675 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 675 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "beans",
@@ -370,7 +344,7 @@
    "img": "images/disease-crops/beans-لفحة-الشمس-الفاصوليا.jpg",
    "width": 1535,
    "source": "IPM Images / Bugwood.org — imgnum 5364027 — صورة: Howard F. Schwartz — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "beans",
@@ -379,16 +353,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "pea",
-   "entry": "البياض-الدقيقي",
-   "name_ar": "البياض الدقيقي",
-   "img": "images/pea/البياض-الدقيقي.jpg",
-   "width": 1550,
-   "source": "Bugwood.org — Gerald Holmes, #1573178",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "pea",
@@ -397,43 +362,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "pea",
-   "entry": "الصدا",
-   "name_ar": "الصدأ",
-   "img": "images/disease-crops/pea-rust.jpg",
-   "width": 428,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (البازلاء)",
-   "reason": "أكبر صورة حقيقية متاحة 428 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "pea",
-   "entry": "لفحه-الاسكوكيتا",
-   "name_ar": "لفحة الأسكوكيتا",
-   "img": "images/disease-crops/pea-ascochyta.jpg",
-   "width": 432,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (البازلاء)",
-   "reason": "أكبر صورة حقيقية متاحة 432 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "pea",
-   "entry": "الاسكلروتينيا-البازلاء",
-   "name_ar": "العفن الأبيض الإسكلروتيني",
-   "img": "images/disease-crops/pea-sclerotinia.jpg",
-   "width": 428,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (البازلاء)",
-   "reason": "أكبر صورة حقيقية متاحة 428 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "pea",
-   "entry": "فيروس-موزاييك-تبرقش-البازلاء",
-   "name_ar": "فيروس موزاييك تبرقش البازلاء",
-   "img": "images/disease-crops/pea-pemv.jpg",
-   "width": 434,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (البازلاء)",
-   "reason": "أكبر صورة حقيقية متاحة 434 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "pea",
@@ -442,7 +371,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "faba",
@@ -451,7 +380,7 @@
    "img": "images/disease-crops/faba-fusarium-root.webp?v=616",
    "width": 555,
    "source": "— استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 555 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 555 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "faba",
@@ -460,7 +389,7 @@
    "img": "images/gallery/faba-b9.webp?v=292",
    "width": 646,
    "source": "كتاب لجنة المبيدات — pest-faba-3.pdf، صفحة 9",
-   "reason": "أكبر صورة حقيقية متاحة 646 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 646 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "faba",
@@ -469,7 +398,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "faba",
@@ -478,7 +407,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -487,7 +416,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -496,7 +425,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -505,7 +434,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -514,7 +443,7 @@
    "img": "images/disease-crops/cowpea-ذبول-الفيوزاريوم-cowpea.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5365872 — صورة: Howard F. Schwartz (Fusarium oxysporum) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "cowpea",
@@ -523,7 +452,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -532,7 +461,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -541,7 +470,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "cowpea",
@@ -550,7 +479,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "okra",
@@ -559,7 +488,7 @@
    "img": "images/disease-crops/okra-spider-mite-webbing.webp?v=583",
    "width": 600,
    "source": "— استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "okra",
@@ -568,7 +497,7 @@
    "img": "images/disease-crops/okra-armyworm-larva-stem.webp?v=608",
    "width": 600,
    "source": "— استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "okra",
@@ -577,7 +506,7 @@
    "img": "images/disease-crops/okra-البياض-الدقيقي-البامية.jpg",
    "width": 640,
    "source": "PlantVillage (Penn State University) — صورة: Scot Nelson — ترخيص: Creative Commons Attribution 2.0 Generic",
-   "reason": "أكبر صورة حقيقية متاحة 640 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 640 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "okra",
@@ -586,7 +515,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "okra",
@@ -595,7 +524,7 @@
    "img": "images/disease-crops/okra-ذبول-الفيوزاريوم-okra.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5365872 — صورة: Howard F. Schwartz (Fusarium oxysporum) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "okra",
@@ -604,7 +533,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "okra",
@@ -613,7 +542,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "okra",
@@ -622,7 +551,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "okra",
@@ -631,7 +560,7 @@
    "img": "images/disease-crops/okra-الذبول-الفيوزاريومي-البامية.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5365872 — صورة: Howard F. Schwartz (Fusarium oxysporum) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "spinach",
@@ -640,7 +569,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "spinach",
@@ -649,7 +578,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "spinach",
@@ -658,7 +587,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "spinach",
@@ -667,7 +596,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "spinach",
@@ -676,7 +605,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "spinach",
@@ -685,34 +614,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "lettuce",
-   "entry": "العفن-القاعدي-الخس",
-   "name_ar": "العفن القاعدي (ريزوكتونيا)",
-   "img": "images/disease-crops/lettuce-bottom-rot.jpg",
-   "width": 429,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١١ (الخس)",
-   "reason": "أكبر صورة حقيقية متاحة 429 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "lettuce",
-   "entry": "البزاق-الخس",
-   "name_ar": "البزاقات والقواقع",
-   "img": "images/disease-crops/lettuce-slug.jpg",
-   "width": 659,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١١ (الخس)",
-   "reason": "أكبر صورة حقيقية متاحة 659 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "lettuce",
-   "entry": "الاسكلروتينيا-الخس",
-   "name_ar": "العفن الأبيض الإسكلروتيني",
-   "img": "images/disease-crops/lettuce-sclerotinia.jpg",
-   "width": 658,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١١ (الخس)",
-   "reason": "أكبر صورة حقيقية متاحة 658 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "lettuce",
@@ -721,7 +623,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "lettuce",
@@ -730,7 +632,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "lettuce",
@@ -739,25 +641,61 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
-   "crop": "carrot",
-   "entry": "اللفحه-البكتيريه-الجزر",
-   "name_ar": "لفحة الأوراق البكتيرية",
-   "img": "images/disease-crops/carrot-bacterial-blight.jpg",
-   "width": 425,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٦ (الجزر)",
-   "reason": "أكبر صورة حقيقية متاحة 425 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "crop": "lettuce",
+   "entry": "موت-البادرات-الخس",
+   "name_ar": "موت البادرات",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
-   "crop": "carrot",
-   "entry": "العفن-الابيض-الجزر",
-   "name_ar": "العفن الأبيض (إسكلروتينيا)",
-   "img": "images/disease-crops/carrot-sclerotinia.jpg",
-   "width": 647,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٦ (الجزر)",
-   "reason": "أكبر صورة حقيقية متاحة 647 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "crop": "lettuce",
+   "entry": "التصلب-الابيض-الخس",
+   "name_ar": "التصلب الأبيض (العفن الأبيض)",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "lettuce",
+   "entry": "اعفان-الجذور-الخس",
+   "name_ar": "أعفان الجذور",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "lettuce",
+   "entry": "اللفحة-السفلية-الخس",
+   "name_ar": "اللفحة السفلية (عفن الورق السفلي)",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "lettuce",
+   "entry": "التبقع-الورقي-الخس",
+   "name_ar": "التبقع الورقي",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "lettuce",
+   "entry": "العفن-البكتيري-الطري-الخس",
+   "name_ar": "العفن البكتيري الطري",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "carrot",
@@ -766,7 +704,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "carrot",
@@ -775,25 +713,7 @@
    "img": "images/disease-crops/carrot-softrot.jpg",
    "width": 600,
    "source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "carrot",
-   "entry": "التقرح-الجذري-الجزر",
-   "name_ar": "التقرح (كراتر روت)",
-   "img": "images/disease-crops/carrot-crater-rot.jpg",
-   "width": 658,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٦ (الجزر)",
-   "reason": "أكبر صورة حقيقية متاحة 658 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "carrot",
-   "entry": "العفن-البني-المطاطي-الجزر",
-   "name_ar": "العفن البني المطاطي",
-   "img": "images/disease-crops/carrot-rubbery-brown-rot.jpg",
-   "width": 659,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٦ (الجزر)",
-   "reason": "أكبر صورة حقيقية متاحة 659 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "carrot",
@@ -802,7 +722,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "carrot",
@@ -811,7 +731,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "carrot",
@@ -820,7 +740,7 @@
    "img": "images/disease-crops/carrot-نيماتودا-تقرح-الجذور-الجزر.jpg",
    "width": 480,
    "source": "PlantVillage (Penn State University) — صورة: Scot Nelson — ترخيص: Creative Commons Attribution-ShareAlike 2.0 Generic",
-   "reason": "أكبر صورة حقيقية متاحة 480 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 480 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "eggplant",
@@ -829,7 +749,7 @@
    "img": "images/disease-crops/eggplant-alternaria-leaf-spot.jpg",
    "width": 1536,
    "source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "eggplant",
@@ -838,7 +758,7 @@
    "img": "images/disease-crops/eggplant-cmv.jpg",
    "width": 1001,
    "source": "IPM Images / Bugwood.org — imgnum 5356704 — صورة: William M. Brown Jr. (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "eggplant",
@@ -847,7 +767,7 @@
    "img": "images/disease-crops/eggplant-vert.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "eggplant",
@@ -856,7 +776,52 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "eggplant",
+   "entry": "موت-البادرات-الباذنجان",
+   "name_ar": "موت البادرات",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "eggplant",
+   "entry": "الذبول-الفيوزاريومي-الباذنجان",
+   "name_ar": "الذبول الفيوزاريومي",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "eggplant",
+   "entry": "العفن-الرمادي-الباذنجان",
+   "name_ar": "العفن الرمادي",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "eggplant",
+   "entry": "اعفان-الجذور-الباذنجان",
+   "name_ar": "أعفان الجذور",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "eggplant",
+   "entry": "فيروسات-الباذنجان",
+   "name_ar": "فيروسات الباذنجان",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "sweetpotato",
@@ -865,7 +830,7 @@
    "img": "images/disease-crops/sweetpotato-root-knot.webp?v=571",
    "width": 472,
    "source": "NC State University — استخدام تعليمي",
-   "reason": "أكبر صورة حقيقية متاحة 472 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 472 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "sweetpotato",
@@ -874,7 +839,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "sweetpotato",
@@ -883,7 +848,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "sweetpotato",
@@ -892,16 +857,16 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "sweetpotato",
    "entry": "الديدان-القارضة-البطاطا",
    "name_ar": "الديدان القارضة",
    "img": "",
-   "width": 0,
+   "width": 448,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "الصورة خارجية بعرض 448 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "sweetpotato",
@@ -910,7 +875,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "sweetpotato",
@@ -919,7 +884,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "sweetpotato",
@@ -928,34 +893,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "strawberry",
-   "entry": "اعفان-الجذور",
-   "name_ar": "أعفان الجذور",
-   "img": "images/gallery/strawberry-b194.webp?v=292",
-   "width": 519,
-   "source": "كتاب لجنة المبيدات — pest-strawberry-12.pdf، صفحة 194",
-   "reason": "أكبر صورة حقيقية متاحة 519 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "strawberry",
-   "entry": "البياض-الدقيقي",
-   "name_ar": "البياض الدقيقى",
-   "img": "images/strawberry/البياض-الدقيقي.jpg",
-   "width": 1535,
-   "source": "Bugwood.org — Elizabeth Bush, #5383149",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
-  },
-  {
-   "crop": "strawberry",
-   "entry": "تبقع-الاوراق",
-   "name_ar": "تبقع الأوراق الأرجواني",
-   "img": "images/strawberry/تبقع-الاوراق.jpg",
-   "width": 1535,
-   "source": "Bugwood.org — Paul Bachi, #5369107",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "strawberry",
@@ -964,7 +902,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "strawberry",
@@ -973,7 +911,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "strawberry",
@@ -982,16 +920,16 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
    "entry": "المن-الخرشوف",
    "name_ar": "المن",
    "img": "images/disease-crops/artichoke-aphids-ucipm.jpg",
-   "width": 655,
+   "width": 656,
    "source": "UC IPM (University of California Statewide IPM Program)",
-   "reason": "أكبر صورة حقيقية متاحة 655 بكسل ومفيش نسخة 700+ على نفس المحصول"
+   "reason": "الصورة خارجية بعرض 656 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "artichoke",
@@ -1000,7 +938,7 @@
    "img": "images/disease-crops/artichoke-البياض-الدقيقي-الخرشوف.jpg",
    "width": 1004,
    "source": "IPM Images / Bugwood.org — imgnum 5367339 — صورة: S. K. Mohan (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "artichoke",
@@ -1009,7 +947,7 @@
    "img": "images/disease-crops/artichoke-ذبول-الفيرتيسيليوم-الخرشوف.jpg",
    "width": 1535,
    "source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "artichoke",
@@ -1018,7 +956,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1027,7 +965,7 @@
    "img": "images/disease-crops/artichoke-التبقع-الالترناري-الخرشوف.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "artichoke",
@@ -1036,7 +974,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1045,7 +983,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1054,7 +992,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1063,7 +1001,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1072,7 +1010,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1081,7 +1019,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "artichoke",
@@ -1090,16 +1028,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "hibiscus",
-   "entry": "البياض-الدقيقي",
-   "name_ar": "البياض الدقيقى",
-   "img": "images/hibiscus/البياض-الدقيقي.jpg",
-   "width": 1536,
-   "source": "Bugwood.org — Cesar Calderon, #2175023",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1108,7 +1037,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1117,7 +1046,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1126,7 +1055,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1135,7 +1064,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1144,7 +1073,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1153,7 +1082,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1162,7 +1091,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1171,7 +1100,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
   },
   {
    "crop": "hibiscus",
@@ -1180,7 +1109,88 @@
    "img": "images/disease-crops/hibiscus-الذبول-الفيوزاريومي-الكركديه.jpg",
    "width": 1300,
    "source": "IPM Images / Bugwood.org — imgnum 5365872 — صورة: Howard F. Schwartz (Fusarium oxysporum) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
+  }
+ ],
+ "no_credit_count": 13,
+ "no_credit": [
+  {
+   "crop": "tomato",
+   "entry": "اللحفه-الجنوبيه-العفن-الابيض-علي-الطماطم",
+   "name_ar": "اللحفه الجنوبيه العفن الابيض علي الطماطم",
+   "img": "images/disease-crops/sclerotinia-tomato-fruit.webp"
+  },
+  {
+   "crop": "tomato",
+   "entry": "صدا-الحلم-في-الطماطم-Tomato-russet-mite",
+   "name_ar": "صدأ الحلم في الطماطم (Tomato russet mite)",
+   "img": "images/disease-crops/tomato-russet-mite.jpg"
+  },
+  {
+   "crop": "potato",
+   "entry": "تشقق-الدرنات",
+   "name_ar": "تشقق الدرنات",
+   "img": "images/disease-crops/potato-tuber-cracks-3.webp"
+  },
+  {
+   "crop": "potato",
+   "entry": "نقص-ماغنسيوم",
+   "name_ar": "نقص الماغنسيوم",
+   "img": "images/disease-crops/potato-leaf-spots-mg.webp"
+  },
+  {
+   "crop": "onion",
+   "entry": "البياض-الزغبي-في-البصل",
+   "name_ar": "البياض الزغبي في البصل",
+   "img": "images/disease-crops/onion-downy-mildew-field.webp"
+  },
+  {
+   "crop": "cucumber",
+   "entry": "التفريق-بين-اعراض-الامراض-والضرر-الكيميائي-في-اوراق-الخيار",
+   "name_ar": "التفريق بين أعراض الأمراض والضرر الكيميائي في أوراق الخيار",
+   "img": "images/disease-crops/cucumber-phytotoxicity.webp"
+  },
+  {
+   "crop": "cucumber",
+   "entry": "تاثير-التريازولات-بتركيز-عال",
+   "name_ar": "تأثير التريازولات بتركيز عالٍ",
+   "img": "images/disease-crops/cucumber-phytotoxicity.webp"
+  },
+  {
+   "crop": "cucumber",
+   "entry": "زياده-نترات-الامونيوم-حرق-اوراق-الخيار",
+   "name_ar": "زيادة نترات الأمونيوم (حرق أوراق الخيار)",
+   "img": "images/disease-crops/cucumber-phytotoxicity.webp"
+  },
+  {
+   "crop": "cucumber",
+   "entry": "سميه-المبيدات-Phytotoxicity",
+   "name_ar": "سمية المبيدات (Phytotoxicity)",
+   "img": "images/book5/crop/pg-032-symptoms.jpg"
+  },
+  {
+   "crop": "cucumber",
+   "entry": "فيروس-التبرقش-الاخضر-في-الخيار-CGMMV",
+   "name_ar": "فيروس التبرقش الأخضر في الخيار (CGMMV)",
+   "img": "images/disease-crops/cucumber-cgmmv.webp"
+  },
+  {
+   "crop": "pepper",
+   "entry": "التربس",
+   "name_ar": "التربس",
+   "img": "images/disease-crops/pepper-thrips.webp"
+  },
+  {
+   "crop": "pepper",
+   "entry": "لسعه-الشمس",
+   "name_ar": "لسعة الشمس",
+   "img": "images/disease-crops/pepper-sunscald.webp"
+  },
+  {
+   "crop": "pea",
+   "entry": "weed-dodder",
+   "name_ar": "الحامول",
+   "img": "images/photos/species/cuscuta-campestris.jpg"
   }
  ]
 }
