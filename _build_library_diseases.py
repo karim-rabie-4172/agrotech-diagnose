@@ -294,6 +294,14 @@ fbar.addEventListener('click', function(e){
   apply();
 });
 sel.addEventListener('change', apply);
+// فلتر المحصول من الرابط: library-diseases.html?crop=eggplant
+window.addEventListener('load', function(){
+  var q = '';
+  try { q = new URLSearchParams(location.search).get('crop') || ''; } catch(e) {}
+  if (!q) return;
+  var ok = [].slice.call(sel.options).some(function(o){ return o.value === q; });
+  if (ok) { sel.value = q; apply(); }
+});
 document.getElementById('q').addEventListener('input', apply);
 function apply(){
   var nq = norm(document.getElementById('q').value);
