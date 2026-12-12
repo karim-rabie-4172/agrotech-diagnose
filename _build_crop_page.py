@@ -76,7 +76,7 @@ def img_w(p):
 # والصور الخارجية (ويكيميديا/iNaturalist/Bugwood/أي أرشيف أو رخصة) لازم 700 بكسل.
 OWN_BOOK_MARKS = ('لوحات', 'كتاب لجنة المبيدات', 'Diseases and Pests of Vegetable Crops', 'الكتاب الكندي', '.pdf')
 EXT_MARKS = ('http', 'CC0', 'CC BY', 'CC-BY', 'Public domain', 'Wikimedia', 'iNaturalist', 'Bugwood',
-             'IPM Images', 'Pestoscope', 'LucidCentral', 'استخدام تعليمي', 'رخصة')
+             'IPM Images', 'Pestoscope', 'LucidCentral', 'رخصة')
 
 
 def _src_text_map():
@@ -111,11 +111,15 @@ def is_own_img(p):
     if b in GAL_EXT:
         return False
     s = SRC_TEXT.get(b) or ''
-    if not s:
-        return False
+    # سطر «استخدام تعليمي» معناه صورة من أرشيف الموقع نفسه → مادة كريم، بتظهر بأي عرض
+    if 'استخدام تعليمي' in s:
+        return True
     if any(t in s for t in EXT_MARKS):
         return False
-    return any(t in s for t in OWN_BOOK_MARKS)
+    if any(t in s for t in OWN_BOOK_MARKS):
+        return True
+    # ملف موجود في ريبو الموقع ومفيش سطر مصدر خارجي عليه → مادة كريم
+    return os.path.exists(b)
 
 
 def ok_img(p):
