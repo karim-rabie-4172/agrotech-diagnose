@@ -1,6 +1,6 @@
 /* اجرو تيك جروب — service worker
    النسخة مرتبطة برقم الموقع (v). لما الرقم يتغير، الكاش القديم بيتمسح بالكامل. */
-const VER = '572';
+const VER = '573';
 const STATIC_CACHE = 'agro-static-' + VER;
 const HTML_CACHE = 'agro-html-' + VER;
 const KEEP = [STATIC_CACHE, HTML_CACHE];
@@ -44,7 +44,9 @@ function neverCache(url) {
 
 /* HTML: الشبكة أولاً، ولو مفيش نت نرجّع آخر نسخة من الكاش */
 function networkFirst(req) {
-  return fetch(req).then(function (res) {
+  /* cache:'reload' بيتخطى كاش المتصفح نفسه (GitHub Pages بيدّي HTML عمر ١٠ دقايق)،
+     فأي تحديث في الصفحة بيبان من أول ما الـservice worker الجديد يشتغل */
+  return fetch(req, { cache: 'reload' }).then(function (res) {
     if (res && res.ok && res.type === 'basic') {
       const copy = res.clone();
       caches.open(HTML_CACHE).then(function (c) { c.put(req, copy); });
