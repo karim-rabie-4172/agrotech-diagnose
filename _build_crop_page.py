@@ -524,7 +524,16 @@ def build(key):
     cc = CONTENT.get(key) or {}
     ents = cc.get('entries') or []
     name = cc.get('name_ar') or next((c['name'] for c in CROPS if c['key'] == key), key)
-    lib = [r for r in LIBALL if isinstance(r, dict) and r.get('crop') == name]
+    def _ncrop(x):
+        x = str(x or '')
+        for a, b in (('ى','ي'),('أ','ا'),('إ','ا'),('آ','ا'),('ة','ه'),('ـ','')):
+            x = x.replace(a, b)
+        return re.sub(r'\s+', ' ', x).strip()
+    _names = {_ncrop(name)}
+    if ' و' in name:
+        _h, _t = name.split(' و', 1)
+        _names.add(_ncrop(_h)); _names.add(_ncrop(_t if _t.startswith('ال') else 'ال' + _t))
+    lib = [r for r in LIBALL if isinstance(r, dict) and _ncrop(r.get('crop')) in _names]
     color = COLORS.get(key, '#2f6d3a')
     dark = shade(color, .45)
     hero = 'images/heroes/%s.jpg' % key
