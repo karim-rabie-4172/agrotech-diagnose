@@ -715,6 +715,14 @@ def build(key):
         return '<summary><span class="num">%s</span>' % ar
     _renum.i = 0
     page = re.sub(r'<summary><span class="num">[^<]*</span>', _renum, page)
+    _single = '<link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">'
+    if _single in page:
+        _full = ('<link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">'
+                 '<link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">'
+                 '<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">'
+                 '<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon-2026.svg?v=570">'
+                 '<link rel="apple-touch-icon" sizes="180x180" href="/agrotech-diagnose/icons/agrotech-180-2026.png?v=570">')
+        page = page.replace(_single, _full, 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
