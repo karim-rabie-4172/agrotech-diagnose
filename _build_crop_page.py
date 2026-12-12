@@ -151,6 +151,35 @@ def template():
     return t
 
 
+
+JUNK_NAME = ('أعراض مصوّرة', 'مستحضرات مسجّلة', 'غير محددة في البيانات', 'البيانات مش بتسمّي', 'من غير اسم', 'غير محدد')
+JUNK_EXACT = {'', 'مرض', 'عَرَض', 'عرض', 'الآفة', 'آفة'}
+
+
+def is_junk_name(n):
+    n = (n or '').strip()
+    if n in JUNK_EXACT or len(n) < 4:
+        return True
+    if any(j in n for j in JUNK_NAME):
+        return True
+    if n.startswith('معاملة بذرة'):
+        return True
+    return False
+
+
+def clean_entries(ents):
+    kept, seen = [], set()
+    names = [(e.get('name_ar') or '').strip() for e in ents]
+    for e, n in zip(ents, names):
+        if is_junk_name(n) or n in seen:
+            continue
+        if any(o != n and o.startswith(n) for o in names if not is_junk_name(o)):
+            continue
+        seen.add(n)
+        kept.append(e)
+    return kept
+
+
 def build(key):
     cc = CONTENT.get(key) or {}
     ents = cc.get('entries') or []
@@ -171,6 +200,7 @@ def build(key):
             pests.append(r['pest'])
     by_pest = {p: [r for r in lib if r['pest'] == p] for p in pests}
     phis = [r['phi'] for r in lib if isinstance(r.get('phi'), int)]
+    ents = clean_entries(ents)
     sym = [e for e in ents if e.get('symptoms') and clean_img(e.get('img'))]
     sym.sort(key=lambda e: (0 if os.path.exists(clean_img(e['img'])) else 1, -len(e['symptoms'])))
     main = [e for e in ents if e.get('timing') and e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري')]
@@ -189,10 +219,11 @@ def build(key):
             link = 'crop.html?c=%s&d=%s' % (key, e['id'])
         if link.startswith('disease-'):
             used_dis.add(link)
-        sym_cards.append('<a class="t-card" href="%s">%s<div class="t-cbody"><span class="t-kind">%s</span><b>%s</b><p>%s</p></div></a>' % (
+        kd = (e.get('kind') or '').strip()
+        sym_cards.append('<a class="t-card" href="%s">%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
             link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg">%s</div>' % esc(e['name_ar']),
-            esc(e.get('kind') or 'عَرَض'), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
+            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
 
     cycle_cards = []
     for e in main[:3]:
