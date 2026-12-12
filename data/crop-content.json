@@ -23864,7 +23864,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/rice-ojaira-nursery.webp"
+    "img": ""
    },
    {
     "id": "حشائش-الارز-البدار-دنيبه",
@@ -24243,7 +24243,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/rice-ojaira-transplant.webp"
+    "img": ""
    },
    {
     "id": "عريضه-الاوراق",
@@ -24504,7 +24504,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/rice-b43.webp?v=292",
+    "img": "",
     "symptoms_source": "Plantix — البادرة الحمقاء (الباكانا) وتعفن الساق في الأرز: https://plantix.net/ar/library/plant-diseases/100180/bakanae-and-foot-rot/"
    },
    {
@@ -24774,7 +24774,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/weeds/bermudagrass.jpg?v=291"
+    "img": "images/weeds/bermudagrass.jpg?v=291",
+    "imgs": [
+     {
+      "src": "images/weeds/bermudagrass.jpg",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "النجيل (Bermudagrass)"
+     }
+    ]
    },
    {
     "id": "weed-canarygrass",
@@ -24788,7 +24796,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/phalaris-minor.jpg"
+    "img": "images/weeds/canarygrass.jpg",
+    "img_source": "صورة من أرشيف الموقع",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/weeds/canarygrass.jpg",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "الكاناري جراس (Phalaris)"
+     }
+    ]
    },
    {
     "id": "weed-dock",
@@ -27306,15 +27324,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/sesame-b58.webp?v=292",
-    "imgs": [
-     {
-      "src": "images/gallery/sesame-b58.webp?v=292",
-      "source": "",
-      "page": "",
-      "caption": ""
-     }
-    ]
+    "img": "",
+    "imgs": []
    },
    {
     "id": "الاطوار-الاولي-للبقه-الخضراء-علي-ورق-السمسم",
@@ -27871,17 +27882,9 @@
     },
     "products": [],
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ للسمسم للمستحضرات الموصى بها.",
-    "img": "images/disease-crops/sesame-beet-armyworm-spodoptera.jpg",
-    "img_source": "ويكيميديا كومنز — Spodoptera exigua j1.png",
+    "img": "",
     "img_note": "المصدر: https://commons.wikimedia.org/wiki/File:Spodoptera_exigua_j1.png — الرخصة: CC BY-SA 4.0 — المصور: D. Rachmawati, et al",
-    "imgs": [
-     {
-      "src": "images/disease-crops/sesame-beet-armyworm-spodoptera.jpg",
-      "source": "ويكيميديا كومنز — Spodoptera exigua j1.png",
-      "page": "",
-      "caption": ""
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "لفحة-الكورينسبورا-في-السمسم",
@@ -27899,21 +27902,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/sesame-corynespora-blight.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-    "img_page": 14,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/sesame-corynespora-blight.jpg",
-      "source": "S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-      "page": 14,
-      "caption": "لفحة الكورينسبورا: بقع بنية داكنة على النصل (صورة الكتاب صغيرة الحجم)"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "التبقع-البكتيري-في-السمسم",
@@ -27982,7 +27976,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/phalaris-minor.jpg"
+    "img": "images/weeds/canarygrass.jpg",
+    "img_source": "صورة من أرشيف الموقع",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/weeds/canarygrass.jpg",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "الكاناري جراس (Phalaris)"
+     }
+    ]
    },
    {
     "id": "weed-darnel",
@@ -28217,9 +28221,7 @@
     },
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ للشعير فيها ٤ مستحضرات حشائش بس ومفيش أي مبيد فطري مسجّل على الشعير، فالمكافحة هنا إرشادية من المصدر الإنجليزي ومش تسجيل مصري، وفترة الأمان غير منشورة.",
-    "img": "images/disease-crops/barley-loose-smut.jpg",
-    "img_source": "AHDB — Barley disease management guide (updated February 2016)",
-    "img_page": 6
+    "img": ""
    },
    {
     "id": "تخطيط-الأوراق-في-الشعير",
@@ -28253,9 +28255,7 @@
     },
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ للشعير فيها ٤ مستحضرات حشائش بس ومفيش أي مبيد فطري مسجّل على الشعير، فالمكافحة هنا إرشادية من المصدر الإنجليزي ومش تسجيل مصري، وفترة الأمان غير منشورة.",
-    "img": "images/disease-crops/barley-covered-smut.jpg",
-    "img_source": "AHDB — Barley disease management guide (updated February 2016)",
-    "img_page": 6
+    "img": ""
    },
    {
     "id": "موت-البادرات-في-الشعير",
@@ -28454,14 +28454,7 @@
     "img": "images/disease-crops/lentil-ascochyta.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
     "img_page": 1,
-    "imgs": [
-     {
-      "src": "images/disease-crops/lentil-ascochyta-leaf-lesion.jpg",
-      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
-      "page": 1,
-      "caption": "بقع الأسكوكيتا على الورقة"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "الأنثراكنوز-في-العدس",
@@ -28481,14 +28474,7 @@
     "img": "images/disease-crops/lentil-anthracnose.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
     "img_page": 1,
-    "imgs": [
-     {
-      "src": "images/disease-crops/lentil-anthracnose-stem-lesion.jpg",
-      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
-      "page": 1,
-      "caption": "قرحة الأنثراكنوز على الساق قرب سطح التربة"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "العفن-الرمادي-في-العدس",
@@ -28563,12 +28549,6 @@
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
     "img_page": 1,
     "imgs": [
-     {
-      "src": "images/disease-crops/lentil-stemphylium-early-field.jpg",
-      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
-      "page": 1,
-      "caption": "أعراض مبكرة في الحقل"
-     },
      {
       "src": "images/disease-crops/lentil-stemphylium-late-field.jpg",
       "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
@@ -29342,15 +29322,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/peanut-b56.webp?v=292",
-    "imgs": [
-     {
-      "src": "images/gallery/peanut-b56.webp?v=292",
-      "source": "",
-      "page": "",
-      "caption": ""
-     }
-    ]
+    "img": "",
+    "imgs": []
    },
    {
     "id": "اعفان-الجذور-وموت-البادرات",
@@ -29499,15 +29472,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/peanut-crown-rot-roots.webp?v=611",
-    "imgs": [
-     {
-      "src": "images/disease-crops/peanut-crown-rot-roots.webp?v=611",
-      "source": "",
-      "page": "",
-      "caption": ""
-     }
-    ]
+    "img": "",
+    "imgs": []
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
@@ -29943,15 +29909,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/peanut-b56-14.webp?v=292",
-    "imgs": [
-     {
-      "src": "images/gallery/peanut-b56-14.webp?v=292",
-      "source": "",
-      "page": "",
-      "caption": ""
-     }
-    ]
+    "img": "",
+    "imgs": []
    },
    {
     "id": "التبقع-المتأخر-في-الفول-السوداني",
@@ -29973,16 +29932,10 @@
     "img_page": 7,
     "imgs": [
      {
-      "src": "images/disease-crops/peanut-late-leaf-spot-leaflets.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 13,
-      "caption": "أوراق مصابة ببقع التبقع المتأخر"
-     },
-     {
-      "src": "images/disease-crops/peanut-late-leaf-spot-closeup.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 13,
-      "caption": "تقريب على بقع التبقع المتأخر"
+      "src": "images/gallery/peanut-b55.webp",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "بقع التبقع المتأخر والصدأ على وريقات الفول السوداني"
      }
     ]
    },
@@ -30004,20 +29957,7 @@
     "img": "images/disease-crops/peanut-rust.jpg",
     "img_source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
     "img_page": 9,
-    "imgs": [
-     {
-      "src": "images/disease-crops/peanut-rust-pustules.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 15,
-      "caption": "بثرات الصدأ على سطح الورقة"
-     },
-     {
-      "src": "images/disease-crops/peanut-rust-stem.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 15,
-      "caption": "بثرات الصدأ على الساق"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "عفن-الطوق-في-الفول-السوداني",
@@ -30376,21 +30316,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/peanut-web-blotch.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-    "img_page": 17,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/peanut-web-blotch.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 17,
-      "caption": "Fig. 11 a–d: تدرج أعراض التبقع الشبكي من النقاط إلى البقع شبه السوداء"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "لفحة-سيركوسبورا-في-الفول-السوداني",
@@ -30408,21 +30339,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/peanut-cercospora-leaf-blight.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-    "img_page": 23,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/peanut-cercospora-leaf-blight.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 23,
-      "caption": "Fig. 17: لفحة سيركوسبورا على الوريقات"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "الأنثراكنوز-في-الفول-السوداني",
@@ -30472,21 +30394,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/peanut-fusarium-wilt-pods.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-    "img_page": 53,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/peanut-fusarium-wilt-pods.jpg",
-      "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-      "page": 53,
-      "caption": "Fig. 44: اصطباغ السطح الداخلي للقرون بالوردي"
-     }
-    ]
+    "imgs": []
    }
   ]
  },
@@ -30566,20 +30479,7 @@
     "img": "images/disease-crops/cotton-verticillium-wilt.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 24,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-verticillium-stem.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 30,
-      "caption": "اسمرار الأوعية في الساق"
-     },
-     {
-      "src": "images/disease-crops/cotton-verticillium-leaf.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 30,
-      "caption": "تبقعات بين العروق على الورقة"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "weed-barnyardgrass",
@@ -30834,15 +30734,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/cotton-sore-shin-seedlings.webp?v=610",
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-sore-shin-seedlings.webp?v=610",
-      "source": "",
-      "page": "",
-      "caption": ""
-     }
-    ]
+    "img": "",
+    "imgs": []
    },
    {
     "id": "الاجذار",
@@ -31826,20 +31719,7 @@
     "img": "images/disease-crops/cotton-bacterial-blight.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 11,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-bacterial-blight-leaf.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 25,
-      "caption": "تبقع بكتيري على النصل"
-     },
-     {
-      "src": "images/disease-crops/cotton-bacterial-blight-boll.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 25,
-      "caption": "بقع بكتيرية على الكبسولة"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "العفن-الأسود-للجذور-في-القطن",
@@ -31900,14 +31780,7 @@
     "img": "images/disease-crops/cotton-black-root-rot.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 13,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-black-root-rot-roots.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 13,
-      "caption": "جذور سوداء مصابة"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "عفن-اللوز-في-القطن",
@@ -31927,14 +31800,7 @@
     "img": "images/disease-crops/cotton-boll-rot.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 14,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-boll-rot-bolls.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 15,
-      "caption": "كبسولات متعفنة"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "الذبول-الفيوزاريومي-في-القطن",
@@ -31954,20 +31820,7 @@
     "img": "images/disease-crops/cotton-fusarium-wilt.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 17,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-fusarium-wilt-stem.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 17,
-      "caption": "اسمرار حزم الساق في المقطع"
-     },
-     {
-      "src": "images/disease-crops/cotton-fusarium-wilt-leaf.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 17,
-      "caption": "ذبول واصفرار الأوراق"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "عفن-بذور-القطن",
@@ -31987,14 +31840,7 @@
     "img": "images/disease-crops/cotton-seed-rot.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 19,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-seed-rot-seeds.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 19,
-      "caption": "بذور وكبسولات مصابة بالتعفن"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "أمراض-بادرات-القطن",
@@ -32136,20 +31982,7 @@
     "img": "images/disease-crops/cotton-tropical-rust.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 23,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-tropical-rust-leaf.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 23,
-      "caption": "بثرات الصدأ على الورقة"
-     },
-     {
-      "src": "images/disease-crops/cotton-tropical-rust-dense.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 23,
-      "caption": "إصابة صدأ كثيفة على النصل"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "تجعد-ورق-القطن-CLCuD",
@@ -32169,14 +32002,7 @@
     "img": "images/disease-crops/cotton-leaf-curl.jpg",
     "img_source": "CottonInfo — Cotton Symptoms Guide (Australian cotton industry, 1st ed. 2012)",
     "img_page": 27,
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-leaf-curl-closeup.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 27,
-      "caption": "تجعد الأوراق وتضخم العروق"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "تجعد-قمة-القطن",
@@ -32194,33 +32020,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/cotton-bunchy-top-plant.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-    "img_page": 16,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-bunchy-top-plant.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 16,
-      "caption": "نمو مزدحم بأوراق صغيرة وسلاميات قصيرة"
-     },
-     {
-      "src": "images/disease-crops/cotton-bunchy-top-leaf.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 16,
-      "caption": "تبرقش زاوي أخضر على الورقة"
-     },
-     {
-      "src": "images/disease-crops/cotton-bunchy-top-mottle.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 16,
-      "caption": "تبرقش الأوراق مع احمرار"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "المرض-الأزرق-في-القطن",
@@ -32238,33 +32043,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/cotton-blue-disease-leaf-roll.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-    "img_page": 26,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-blue-disease-leaf-roll.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 26,
-      "caption": "التفاف حواف الورقة لأسفل وللداخل"
-     },
-     {
-      "src": "images/disease-crops/cotton-blue-disease-plant.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 26,
-      "caption": "نبات متقزم بساق متعرج"
-     },
-     {
-      "src": "images/disease-crops/cotton-blue-disease-leaves.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 26,
-      "caption": "أوراق داكنة جلدية مع عروق صفراء"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "عفن-ما-بعد-الحصاد-في-القطن",
@@ -32282,21 +32066,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/cotton-postharvest-rot-module.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-    "img_page": 18,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-postharvest-rot-module.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 18,
-      "caption": "تعفن القطن داخل الوحدة مع فطر القلنسوة الحبرية"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "عفن-الجذور-التكساسي-في-القطن",
@@ -32314,33 +32089,12 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/cotton-texas-root-rot-roots.jpg",
+    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-    "img_page": 29,
     "symptoms_source": "",
     "differ": "",
-    "imgs": [
-     {
-      "src": "images/disease-crops/cotton-texas-root-rot-roots.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 29,
-      "caption": "شبكة خيوط فطرية بنية فاتحة على سطح الجذر"
-     },
-     {
-      "src": "images/disease-crops/cotton-texas-root-rot-dead.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 29,
-      "caption": "موت مفاجئ والأوراق الميتة باقية على النبات"
-     },
-     {
-      "src": "images/disease-crops/cotton-texas-root-rot-field.jpg",
-      "source": "Cotton Symptoms, Pests & Diseases — Australian Cotton CRC (Cotton Catchment Communities CRC)",
-      "page": 29,
-      "caption": "بقع موت في الحقل"
-     }
-    ]
+    "imgs": []
    }
   ]
  },
@@ -32361,7 +32115,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/gallery/wheatweeds-b271-18.webp?v=292"
+    "img": "images/weeds/bermudagrass.jpg",
+    "img_source": "صورة من أرشيف الموقع",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/weeds/bermudagrass.jpg",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "النجيل (Bermudagrass) — حشيشة عائلة في القمح"
+     }
+    ]
    },
    {
     "id": "weed-canarygrass",
@@ -32375,7 +32139,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/phalaris-minor.jpg"
+    "img": "images/weeds/canarygrass.jpg",
+    "img_source": "صورة من أرشيف الموقع",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/weeds/canarygrass.jpg",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "الكاناري جراس (Phalaris) — سنبلة الحشيشة"
+     }
+    ]
    },
    {
     "id": "weed-darnel",
@@ -33729,7 +33503,17 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/wheatweeds-b269-17.webp?v=292"
+    "img": "images/photos/species/amaranthus-retroflexus.jpg",
+    "img_source": "صورة من أرشيف الموقع",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/photos/species/amaranthus-retroflexus.jpg",
+      "source": "صورة من أرشيف الموقع",
+      "page": "",
+      "caption": "حشيشة عريضة الأوراق (أمارانث) في القمح"
+     }
+    ]
    },
    {
     "id": "الشرشره-في-القمح-نقص-عنصر-البورون",
@@ -37794,8 +37578,7 @@
     },
     "products": [],
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات بنجر السكر المسجّلة على اليرقات.",
-    "img": "images/disease-crops/sb-greenworm-spodoptera-exigua.jpg",
-    "img_source": "ويكيميديا كومنز — Spodoptera exigua j1.png",
+    "img": "",
     "img_note": "المصدر: https://commons.wikimedia.org/wiki/File:Spodoptera_exigua_j1.png — الرخصة: CC BY-SA 4.0 — المصور: D. Rachmawati, et al"
    },
    {
@@ -38122,12 +37905,6 @@
       "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
       "page": 11,
       "caption": "ساق مقطوعة بلون فضي وأسود"
-     },
-     {
-      "src": "images/disease-crops/sunflower-charcoal-rot-sclerotia.jpg",
-      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
-      "page": 11,
-      "caption": "بقع سوداء دقيقة (سكليروتيا) على سطح الساق"
      }
     ]
    },
@@ -38842,12 +38619,6 @@
     "img_page": 61,
     "imgs": [
      {
-      "src": "images/disease-crops/soybean-aerial-blight-lesion.jpg",
-      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
-      "page": 61,
-      "caption": "بقعة مائية دهنية على نصل الورقة"
-     },
-     {
       "src": "images/disease-crops/soybean-aerial-blight-mycelium.jpg",
       "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
       "page": 61,
@@ -38900,20 +38671,7 @@
     "img": "images/disease-crops/soybean-purple-seed-stain.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
     "img_page": 63,
-    "imgs": [
-     {
-      "src": "images/disease-crops/soybean-cercospora-petiole.jpg",
-      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
-      "page": 63,
-      "caption": "قرحة على عنق الورقة"
-     },
-     {
-      "src": "images/disease-crops/soybean-purple-seed-stain-seeds.jpg",
-      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
-      "page": 63,
-      "caption": "بذور مصابة بتبقع الحبوب الأرجواني"
-     }
-    ]
+    "imgs": []
    },
    {
     "id": "البياض-الزغبي-في-فول-الصويا",
@@ -39082,12 +38840,6 @@
     "img_page": 69,
     "imgs": [
      {
-      "src": "images/disease-crops/soybean-phytophthora-lesion.jpg",
-      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
-      "page": 69,
-      "caption": "قرحة بنية عند قاعدة الساق"
-     },
-     {
       "src": "images/disease-crops/soybean-phytophthora-wilt.jpg",
       "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
       "page": 69,
@@ -39141,18 +38893,6 @@
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
     "img_page": 71,
     "imgs": [
-     {
-      "src": "images/disease-crops/soybean-red-crown-rot-foliar.jpg",
-      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
-      "page": 71,
-      "caption": "تبقعات بين العروق على الأوراق"
-     },
-     {
-      "src": "images/disease-crops/soybean-red-crown-rot-stem-base.jpg",
-      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
-      "page": 71,
-      "caption": "تراكيب حمراء طوبية عند قاعدة الساق"
-     },
      {
       "src": "images/disease-crops/soybean-red-crown-rot-roots.jpg",
       "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
