@@ -334,7 +334,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/eggplant-phomopsis-fruit-rot.jpg"
+    "img": "images/disease-crops/eggplant-phomopsis-fruit-rot.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 162
    },
    {
     "id": "العفن-القاعدي-في-الباذنجان",
@@ -350,7 +352,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/eggplant-southern-blight.jpg"
+    "img": "images/disease-crops/eggplant-southern-blight.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 170
    },
    {
     "id": "لفحة-الكونيفورا-في-الباذنجان",
@@ -366,7 +370,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/eggplant-choanephora-blight.jpg"
+    "img": "images/disease-crops/eggplant-choanephora-blight.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 172
    }
   ],
   "gallery": [
@@ -2186,97 +2192,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على البصل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/onion-white-rot.jpg"
-   },
-   {
-    "id": "العفن-الأسود-في-البصل",
-    "name_ar": "العفن الأسود",
-    "name_en": "Black mould",
-    "scientific": "Aspergillus niger",
-    "kind": "مرض فطري",
-    "symptoms": "نمو أسود مسحوقي (بودرة جراثيم سوداء) بين حراشف البصلة، خصوصاً عند الرقبة أو مكان جرح، والأنسجة تحته بتلين. أكتر في الأبصال المخزنة في جو دافيء رطب.",
-    "timing": "بيحب الحرارة العالية والرطوبة في التخزين؛ بيدخل من الجروح والخدوش أثناء الحصاد والتداول.",
-    "control": {
-     "cultural": "تجفيف الأبصال كويس قبل التخزين، تخزين بارد جاف مهوي، تجنب الجروح أثناء الحصاد، وتنضيف المخزن والصناديق."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
-    "img": "images/disease-crops/onion-black-mould.jpg",
+    "img": "images/disease-crops/onion-white-rot.jpg",
     "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 38
-   },
-   {
-    "id": "فيروس-البصل-الأصفر-القزم",
-    "name_ar": "فيروس البصل الأصفر القزم (OYDV)",
-    "name_en": "Onion yellow dwarf virus",
-    "scientific": "Onion yellow dwarf virus (OYDV)",
-    "kind": "فيروس",
-    "symptoms": "خطوط صفراء طولية على الأوراق، والورق بيتلوى ويتجعد ويقع، والنبات بيتقزم والبصلة بتصغر. في الإصابة الشديدة النبات بيفضل صغير ومحصوله قليل.",
-    "timing": "بينتقل بالمن (خصوصاً من البصل والثوم المصاب)، وبيتنقل كمان بالتقاوي والأبصال.",
-    "control": {
-     "cultural": "تقاوي وأبصال سليمة، مكافحة المن من بداية الموسم، إزالة النباتات المصابة، وفصل مشاتل التقاوي عن حقول الإنتاج."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "فيروسات مفيش لها مستحضرات مسجّلة في جداول لجنة المبيدات ٢٠٢٦ (مفيش مجموعة فيروسات). الوقاية هي المكافحة.",
-    "img": "images/disease-crops/onion-oydv.jpg",
-    "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 40
-   },
-   {
-    "id": "التفحم-في-البصل",
-    "name_ar": "التفحم",
-    "name_en": "Onion smut",
-    "scientific": "Urocystis cepulae",
-    "kind": "مرض فطري",
-    "symptoms": "لطع داكنة رمادية-سوداء على الأوراق والحراشف الخارجية للشتلات، ومع نضجها بتتحول لبودرة سوداء من الجراثيم. الشتلات المصابة بتبقى ضعيفة وأوراقها بتلتوي، وممكن تموت.",
-    "timing": "الفطر بيعيش في التربة سنين طويلة؛ الإصابة بتحصل في المشتل والشتلات الصغيرة، والتربة الرطبة الباردة بتزودها.",
-    "control": {
-     "cultural": "تقاوي وأرض مشتل نضيفة، دورة زراعية طويلة، تجنب زراعة البصل في أرض مصابة، وصرف كويس."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
-    "img": "images/disease-crops/onion-smut.jpg",
-    "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 42
-   },
-   {
-    "id": "تصدع-الأبصال",
-    "name_ar": "تصدع الأبصال",
-    "name_en": "Bulb splitting",
-    "scientific": "Physiological disorder",
-    "kind": "اضطراب فيسيولوجي",
-    "symptoms": "شقوق في قاعدة البصلة أو انفصال الحراشف، وممكن البصلة تطلع منها نموات جديدة من القاعدة. الأبصال المتصدعة بتفقد قيمتها التسويقية وبتفسد أسرع.",
-    "timing": "بيحصل غالباً بعد فترة جفاف ورطوبة عالية مفاجئة أو تسميد آزوتي زيادة في نهاية الموسم.",
-    "control": {
-     "cultural": "ري منتظم، تسميد متوازن من غير زيادة آزوت في آخر الموسم، والحصاد في الوقت المناسب."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "دي مش مرض ممرض — مفيش مستحضرات.",
-    "img": "images/disease-crops/onion-bulb-splitting.jpg",
-    "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 64
-   },
-   {
-    "id": "الرقاب-السميكة",
-    "name_ar": "الرقاب السميكة",
-    "name_en": "Thicknecks",
-    "scientific": "Physiological disorder",
-    "kind": "اضطراب فيسيولوجي",
-    "symptoms": "رقبة البصلة بتفضل سميكة وخضراء ومش بتجف، والبصلة نفسها مش مكتملة النضج. الأبصال دي بتخزن وحش وبتتعفن بسرعة.",
-    "timing": "حصاد قبل اكتمال تكوين البصلة، أو نقص فسفور أثناء النمو.",
-    "control": {
-     "cultural": "الحصاد بعد اكتمال النضج وسقوط السعف، تسميد فسفوري كافي، وتجنب الآزوت الزيادة في آخر الموسم."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "دي مش مرض ممرض — مفيش مستحضرات.",
-    "img": "images/disease-crops/onion-thickneck.jpg",
-    "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 67
+    "img_page": 36
    }
   ],
   "gallery": [
@@ -7488,7 +7406,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الثوم في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/garlic-white-rot.jpg"
+    "img": "images/disease-crops/garlic-white-rot.jpg",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 36
    }
   ],
   "gallery": [
@@ -9129,7 +9049,9 @@
     ],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-angular-leaf-spot.webp"
+    "img": "images/disease-crops/cucumber-angular-leaf-spot.webp",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 36
    },
    {
     "id": "التربس",
@@ -10311,7 +10233,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (الملف data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية زي البياض الزغبي والبياض الدقيقي وأعفان الجذور، ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-phytophthora.jpg"
+    "img": "images/disease-crops/cucumber-phytophthora.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 11
    },
    {
     "id": "العفن-الأسود-في-الخيار",
@@ -10327,7 +10251,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (الملف data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية زي البياض الزغبي والبياض الدقيقي وأعفان الجذور، ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-black-rot.jpg"
+    "img": "images/disease-crops/cucumber-black-rot.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 26
    },
    {
     "id": "الأنثراكنوز-في-الخيار",
@@ -10343,7 +10269,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (الملف data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية زي البياض الزغبي والبياض الدقيقي وأعفان الجذور، ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-anthracnose.jpg"
+    "img": "images/disease-crops/cucumber-anthracnose.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 31
    },
    {
     "id": "بليتسبوريوم-في-الخيار",
@@ -10359,7 +10287,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-plectosporium.jpg"
+    "img": "images/disease-crops/cucumber-plectosporium.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 22
    },
    {
     "id": "الذبول-البكتيري-في-الخيار",
@@ -10375,7 +10305,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-bacterial-wilt.jpg"
+    "img": "images/disease-crops/cucumber-bacterial-wilt.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 33
    }
   ],
   "gallery": [
@@ -16907,7 +16839,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الفلفل لمجموعة البكتيريا في جداول لجنة المبيدات ٢٠٢٦. المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية (بياض دقيقي، من، تربس...) ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/pepper-bacterial-spot.jpg"
+    "img": "images/disease-crops/pepper-bacterial-spot.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 144
    },
    {
     "id": "فيروسات-التوبامو-في-الفلفل",
@@ -16923,7 +16857,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "فيروسات مفيش لها مستحضرات مسجّلة في جداول لجنة المبيدات ٢٠٢٦ (مفيش مجموعة فيروسات أصلاً). الوقاية هي المكافحة.",
-    "img": "images/disease-crops/pepper-tobamovirus.jpg"
+    "img": "images/disease-crops/pepper-tobamovirus.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 194
    },
    {
     "id": "فيروسات-التوسبو-في-الفلفل",
@@ -16939,7 +16875,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "فيروسات مفيش لها مستحضرات مسجّلة في جداول لجنة المبيدات ٢٠٢٦ (مفيش مجموعة فيروسات أصلاً). الوقاية هي المكافحة.",
-    "img": "images/disease-crops/pepper-tospovirus.jpg"
+    "img": "images/disease-crops/pepper-tospovirus.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 198
    },
    {
     "id": "موت-البادرات-في-الفلفل",
@@ -16955,7 +16893,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/pepper-damping-off.jpg"
+    "img": "images/disease-crops/pepper-damping-off.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 150
    },
    {
     "id": "لفحة-الالترناريا-على-ثمار-الفلفل",
@@ -16971,7 +16911,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/pepper-alternaria-fruit-rot.jpg"
+    "img": "images/disease-crops/pepper-alternaria-fruit-rot.jpg",
+    "img_source": "ACIAR — Tomato, capsicum, chilli and eggplant field guide",
+    "img_page": 152
    }
   ],
   "gallery": [
