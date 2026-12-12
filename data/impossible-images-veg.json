@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-13",
  "note": "مداخل محاصيل الخض اللي مش لها صورة 700+ على نفس المحصول — ظاهرة في قسم «أمراض من غير صورة»",
- "count": 126,
+ "count": 131,
  "entries": [
   {
    "crop": "tomato",
@@ -54,7 +54,7 @@
    "name_ar": "تجعد واصفرار ثمار الطماطم البني",
    "img": "images/disease-crops/tomato-tobrfv.webp?v=571",
    "width": 448,
-   "source": "",
+   "source": "NC State University — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 448 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -117,7 +117,7 @@
    "name_ar": "أضرار مبيد الجليفوسيت (Glyphosate) على البطاطس",
    "img": "images/disease-crops/potato-glyphosate-damage.webp?v=571",
    "width": 576,
-   "source": "",
+   "source": "North Dakota State University — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 576 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -135,7 +135,7 @@
    "name_ar": "الجذر القرنفلي",
    "img": "images/gallery/onion-b15.webp?v=292",
    "width": 473,
-   "source": "",
+   "source": "كتاب لجنة المبيدات — pest-onion-9.pdf، صفحة 15",
    "reason": "أكبر صورة حقيقية متاحة 473 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -153,7 +153,7 @@
    "name_ar": "نقص البوتاسيوم (K)",
    "img": "images/disease-crops/onion-potassium-deficiency.webp?v=570",
    "width": 400,
-   "source": "",
+   "source": "Plantix library — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -162,7 +162,7 @@
    "name_ar": "نقص الزنك (Zn)",
    "img": "images/disease-crops/onion-zinc-deficiency.webp?v=570",
    "width": 400,
-   "source": "",
+   "source": "Plantix library — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -171,7 +171,7 @@
    "name_ar": "نقص الكبريت (S)",
    "img": "images/disease-crops/onion-sulfur-deficiency.webp?v=616",
    "width": 555,
-   "source": "",
+   "source": "— استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 555 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -239,6 +239,15 @@
   },
   {
    "crop": "cucumber",
+   "entry": "البياض-الدقيقي",
+   "name_ar": "البياض الدقيقى",
+   "img": "images/cucumber/البياض-الدقيقي.jpg",
+   "width": 1561,
+   "source": "Bugwood.org — Gerald Holmes, #1571371",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+  },
+  {
+   "crop": "cucumber",
    "entry": "الجرب-في-الخيار",
    "name_ar": "الجرب في الخيار",
    "img": "images/disease-crops/cucumber-scab-leaf.webp",
@@ -261,7 +270,7 @@
    "name_ar": "نقص عنصر الزنك",
    "img": "images/disease-crops/cucumber-zinc-deficiency.webp?v=570",
    "width": 450,
-   "source": "",
+   "source": "TNAU — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 450 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -306,7 +315,7 @@
    "name_ar": "العفن الطري البكتيري على الفلفل",
    "img": "images/disease-crops/pepper-bacterial-soft-rot.webp?v=571",
    "width": 600,
-   "source": "",
+   "source": "Plantix library — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -326,6 +335,15 @@
    "width": 428,
    "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (الفاصوليا)",
    "reason": "أكبر صورة حقيقية متاحة 428 بكسل ومفيش نسخة 700+ على نفس المحصول"
+  },
+  {
+   "crop": "beans",
+   "entry": "تبقع-الاوراق",
+   "name_ar": "تبقع السركوسبورا",
+   "img": "images/beans/تبقع-الاوراق.jpg",
+   "width": 1536,
+   "source": "Bugwood.org — Penn State Department of Plant Pathology & Environmental Microbiology Archives, #1634088",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
   },
   {
    "crop": "beans",
@@ -362,6 +380,15 @@
    "width": 0,
    "source": "",
    "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "pea",
+   "entry": "البياض-الدقيقي",
+   "name_ar": "البياض الدقيقي",
+   "img": "images/pea/البياض-الدقيقي.jpg",
+   "width": 1550,
+   "source": "Bugwood.org — Gerald Holmes, #1573178",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
   },
   {
    "crop": "pea",
@@ -423,7 +450,7 @@
    "name_ar": "أعفان الجذور وموت البادرات",
    "img": "images/disease-crops/faba-fusarium-root.webp?v=616",
    "width": 555,
-   "source": "",
+   "source": "— استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 555 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -432,7 +459,7 @@
    "name_ar": "التبقع البني (الشوكولاتي)",
    "img": "images/gallery/faba-b9.webp?v=292",
    "width": 646,
-   "source": "",
+   "source": "كتاب لجنة المبيدات — pest-faba-3.pdf، صفحة 9",
    "reason": "أكبر صورة حقيقية متاحة 646 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -531,7 +558,7 @@
    "name_ar": "العنكبوت الأحمر",
    "img": "images/disease-crops/okra-spider-mite-webbing.webp?v=583",
    "width": 600,
-   "source": "",
+   "source": "— استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -540,7 +567,7 @@
    "name_ar": "دودة ورق القطن",
    "img": "images/disease-crops/okra-armyworm-larva-stem.webp?v=608",
    "width": 600,
-   "source": "",
+   "source": "— استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -686,15 +713,6 @@
    "width": 658,
    "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١١ (الخس)",
    "reason": "أكبر صورة حقيقية متاحة 658 بكسل ومفيش نسخة 700+ على نفس المحصول"
-  },
-  {
-   "crop": "lettuce",
-   "entry": "الديدان-القارضة-الخس",
-   "name_ar": "الديدان القارضة",
-   "img": "images/disease-crops/lettuce-cutworm.jpg",
-   "width": 655,
-   "source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١١ (الخس)",
-   "reason": "أكبر صورة حقيقية متاحة 655 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "lettuce",
@@ -846,7 +864,7 @@
    "name_ar": "نيماتودا التقرح",
    "img": "images/disease-crops/sweetpotato-root-knot.webp?v=571",
    "width": 472,
-   "source": "",
+   "source": "NC State University — استخدام تعليمي",
    "reason": "أكبر صورة حقيقية متاحة 472 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
@@ -918,8 +936,26 @@
    "name_ar": "أعفان الجذور",
    "img": "images/gallery/strawberry-b194.webp?v=292",
    "width": 519,
-   "source": "",
+   "source": "كتاب لجنة المبيدات — pest-strawberry-12.pdf، صفحة 194",
    "reason": "أكبر صورة حقيقية متاحة 519 بكسل ومفيش نسخة 700+ على نفس المحصول"
+  },
+  {
+   "crop": "strawberry",
+   "entry": "البياض-الدقيقي",
+   "name_ar": "البياض الدقيقى",
+   "img": "images/strawberry/البياض-الدقيقي.jpg",
+   "width": 1535,
+   "source": "Bugwood.org — Elizabeth Bush, #5383149",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
+  },
+  {
+   "crop": "strawberry",
+   "entry": "تبقع-الاوراق",
+   "name_ar": "تبقع الأوراق الأرجواني",
+   "img": "images/strawberry/تبقع-الاوراق.jpg",
+   "width": 1535,
+   "source": "Bugwood.org — Paul Bachi, #5369107",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
   },
   {
    "crop": "strawberry",
@@ -1055,6 +1091,15 @@
    "width": 0,
    "source": "",
    "reason": "مفيش صورة على نفس المحصول في Bugwood/PlantVillage/Commons — المحتوى ظاهر في قسم «أمراض من غير صورة»"
+  },
+  {
+   "crop": "hibiscus",
+   "entry": "البياض-الدقيقي",
+   "name_ar": "البياض الدقيقى",
+   "img": "images/hibiscus/البياض-الدقيقي.jpg",
+   "width": 1536,
+   "source": "Bugwood.org — Cesar Calderon, #2175023",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت تلقائي، ومفيش صورة بديلة على نفس المحصول"
   },
   {
    "crop": "hibiscus",
