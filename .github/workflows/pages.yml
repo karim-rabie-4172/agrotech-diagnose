@@ -29,6 +29,7 @@ jobs:
           python3 _build_img_widths.py
           python3 _build_img_variants.py
           python3 _build_library_diseases.py
+          python3 _map_group_images.py
           python3 _build_groups.py
           python3 _sitemap_groups.py
           python3 _build_search.py

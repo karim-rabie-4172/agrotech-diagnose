@@ -14,6 +14,11 @@ try:
     CREDITS = json.load(io.open('data/group-image-credits.json', encoding='utf-8'))
 except Exception:
     pass
+IMGMAP = {}
+try:
+    IMGMAP = json.load(io.open('data/group-image-map.json', encoding='utf-8'))
+except Exception:
+    pass
 
 
 def ar(n):
@@ -244,6 +249,13 @@ for sysname in ('HRAC', 'FRAC', 'IRAC'):
             blocks.append('<div class="blk"><h2>ملاحظة مصر</h2><p class="note">%s</p></div>' % esc(g.get('egypt_note')))
 
         imgs = ''.join(img_one(f) for f in (g.get('images') or [])[:2])
+        if not imgs:
+            m = IMGMAP.get('%s|%s' % (sysname, g.get('code')))
+            if m and os.path.exists(str(m.get('src') or '').split('?')[0]):
+                imgs = ('<img class="thumb" src="%s" alt="%s" loading="lazy" decoding="async">'
+                        '<p class="credit">صورة: %s — %s</p>') % (
+                    esc(m.get('src')), esc(m.get('subject') or ''), esc(m.get('subject') or ''),
+                    esc(m.get('credit') or ''))
         legacy = g.get('legacy_code')
         sub = esc(g.get('name_en') or '') + (' · الكود القديم: %s' % esc(legacy) if legacy else '')
         body = ('<main><div class="w"><p class="sub" style="margin-top:14px"><a href="%s.html">%s</a> › %s</p>'
