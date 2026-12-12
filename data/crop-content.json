@@ -24198,7 +24198,7 @@
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده.",
     "img": "images/disease-crops/berseem-sclerotinia-stem-rot.jpg",
-    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management (color plates, printed p. 12–13)",
+    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plates 10.12 (Sclerotinia stem and crown rot)",
     "img_page": 19,
     "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
    },
@@ -24235,11 +24235,7 @@
     },
     "control_extra": [],
     "products": [],
-    "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده.",
-    "img": "images/disease-crops/berseem-collar-rot.jpg",
-    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management (color plates, printed p. 12–13)",
-    "img_page": 18,
-    "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
+    "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده."
    },
    {
     "id": "من-البرسيم-المرقط",
@@ -24359,7 +24355,7 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البرسيم للتبقعات في جداول لجنة المبيدات ٢٠٢٦ (الجدول فيه مستحضرين حشائش بس).",
     "img": "images/disease-crops/berseem-common-leaf-spot.jpg",
-    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management (Color Plate 10.2)",
+    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.2",
     "img_page": 17,
     "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
    },
@@ -24378,7 +24374,7 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البرسيم للمرض في جداول ٢٠٢٦.",
     "img": "images/disease-crops/berseem-stemphylium-leaf-spot.jpg",
-    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management (color plates, printed p. 12–13)",
+    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.6b",
     "img_page": 18,
     "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
    },
@@ -24396,7 +24392,10 @@
     },
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البرسيم للبياض الزغبي في جداول ٢٠٢٦.",
-    "img": ""
+    "img": "images/disease-crops/berseem-downy-mildew.jpg",
+    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.3a",
+    "img_page": 17,
+    "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
    },
    {
     "id": "الساق-السوداء-الربيعية-في-البرسيم",
@@ -24413,8 +24412,28 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البرسيم للمرض في جداول ٢٠٢٦.",
     "img": "images/disease-crops/berseem-spring-blackstem.jpg",
-    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management (color plates, printed p. 12–13)",
+    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.4",
     "img_page": 17,
+    "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
+   },
+   {
+    "id": "الأنثراكنوز-في-البرسيم",
+    "name_ar": "الأنثراكنوز في البرسيم",
+    "name_en": "Anthracnose",
+    "scientific": "Colletotrichum trifolii",
+    "kind": "مرض فطري",
+    "symptoms": "لطعات على الساق بشكل ماسي أو بيضاوي، حوافها غامقة ومركزها أفتح، وبتكبر وبتلتحم فبتلف الساق.\nعند التاج بيظهر تعفن غامق على شكل حرف V جوّه التاج، والساق بتتقطع عن الجذر فبتظهر نباتات \"معلمة\" (ساق واحدة أو اتنين دبلانة والأوراق محمرة) والباقي سليم.\nفي الجو الندي بتظهر كتل جراثيم برتقالية أو قرنفلية فاتحة (salmon) على اللطعات.\nالإصابة الشديدة بتقلل الحشة وبتخلي النباتات تموت في بقع في الحقل.",
+    "timing": "بيحب الجو الدافيء الندي (حوالي ٢٠–٢٨ مئوية) مع رطوبة حرة على السطح، وده بيوافق أواخر الشتا والربيع في مصر.\nالجراثيم بتتنقل بالمياه والري والآلات والبذرة المصابة، والتكثيف والحش في الأرض المبلولة بيزودوا الانتشار.",
+    "control": {
+     "cultural": "بذرة معتمدة سليمة من مصدر موثوق، دورة زراعية ٢–٣ سنين مع محاصيل غير عائلة، تجنب الحش والمرور في الحقل وهو مبلول، تقليل الكثافة، وإزالة النباتات المصابة والبقايا بعد آخر حشة.",
+     "chemical": "الرش الوقائي بيبدأ قبل توقع الجو الندي في الحقول اللي فيها تاريخ إصابة؛ مفيش مستحضر مسجّل على البرسيم للأنثراكنوز في جداول لجنة المبيدات ٢٠٢٦."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مفيهاش مستحضر مسجّل على البرسيم للأنثراكنوز؛ المسجّل على البرسيم مجموعة واحدة لدودة ورق القطن.",
+    "img": "images/disease-crops/berseem-anthracnose.jpg",
+    "img_source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.7 (Anthracnose crown rot)",
+    "img_page": 18,
     "img_note": "الصورة على البرسيم الحجازي — نفس المسبب"
    }
   ]
