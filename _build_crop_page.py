@@ -202,27 +202,47 @@ def build(key):
     by_pest = {p: [r for r in lib if r['pest'] == p] for p in pests}
     phis = [r['phi'] for r in lib if isinstance(r.get('phi'), int)]
     ents = clean_entries(ents)
-    sym = [e for e in ents if e.get('symptoms') and clean_img(e.get('img'))]
-    sym.sort(key=lambda e: (0 if os.path.exists(clean_img(e['img'])) else 1, -len(e['symptoms'])))
+    sym = list(ents)
+    sym.sort(key=lambda e: (0 if (clean_img(e.get('img')) and os.path.exists(clean_img(e['img']))) else 1,
+                            0 if e.get('symptoms') else 1,
+                            -(len(e.get('symptoms') or ''))))
+    kcount = {}
+    for _e in sym:
+        _k = (_e.get('kind') or '').strip() or 'غير محدد'
+        kcount[_k] = kcount.get(_k, 0) + 1
+    kbar_items = [('', 'الكل', len(sym))] + [(k, k, n) for k, n in sorted(kcount.items(), key=lambda x: -x[1])]
+    kbar = ''.join('<button type="button" class="t-kf%s" data-k="%s">%s <b>%d</b></button>' % (
+        ' on' if i == 0 else '', esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
+    kbar += ('<style>.t-kbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}'
+             '.t-kf{border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font-family:inherit;font-size:12.5px;'
+             'font-weight:800;border-radius:999px;padding:7px 12px;cursor:pointer}'
+             '.t-kf.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}'
+             '.t-kf b{font-weight:900;opacity:.7;font-size:11px}</style>'
+             '<script>(function(){var bar=document.getElementById("t-kbar");if(!bar)return;'
+             'bar.addEventListener("click",function(e){var b=e.target.closest(".t-kf");if(!b)return;'
+             '[].forEach.call(bar.querySelectorAll(".t-kf"),function(x){x.classList.toggle("on",x===b)});'
+             'var k=b.getAttribute("data-k");'
+             '[].forEach.call(document.querySelectorAll("#t-cards .t-card"),function(c){'
+             'c.hidden=!!k && (c.getAttribute("data-k")||"")!==k;});});})();</script>')
     main = [e for e in ents if e.get('timing') and e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري')]
 
     OLD_DIS, OLD_PDFS = old_assets(key)
     by_text = {t: u for u, t in OLD_DIS if t}
     sym_cards = []
     used_dis = set()
-    for e in sym[:18]:
+    for e in sym:
         img = clean_img(e.get('img'))
         has_img = bool(img) and os.path.exists(img)
         link = 'disease-%s-%s.html' % (key, e['id'].replace('_', '-'))
         if not os.path.exists(link) and e['name_ar'] in by_text:
             link = by_text[e['name_ar']]
-        if not os.path.exists(link) and not link.startswith('disease-'):
+        if not os.path.exists(link):
             link = 'crop.html?c=%s&d=%s' % (key, e['id'])
         if link.startswith('disease-'):
             used_dis.add(link)
         kd = (e.get('kind') or '').strip()
-        sym_cards.append('<a class="t-card" href="%s">%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
-            link,
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s">%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
+            esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
 
@@ -288,8 +308,9 @@ def build(key):
     if sym_cards:
         sec_sym = ('<section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">\n'
                    '  <h2><span class="num">%s</span> اعرف المشكلة من العَرَض</h2>\n'
-                   '  <p class="lead">صور وأعراض من صفحات الأمراض نفسها. دوس على الكارت تفتح الصفحة الكاملة بالمستحضرات.</p>\n'
-                   '  <div class="t-scroll">%s</div>\n%s\n</div></section>' % (N['sym'], ''.join(sym_cards), extra_dis))
+                   '  <p class="lead">%s مدخل على المحصول ده، كلهم بكروت. اختار النوع من الأزرار، أو دوس على أي كارت تفتح التفاصيل والمستحضرات.</p>\n'
+                   '  %s\n'
+                   '  <div class="t-scroll" id="t-cards">%s</div>\n%s\n</div></section>' % (N['sym'], str(len(sym_cards)), kbar, ''.join(sym_cards), extra_dis))
         nav_sym = '<a href="#symptoms">%s · الأعراض</a>' % N['sym']
     sec_cycle = nav_cycle = ''
     if cycle_cards:
