@@ -28356,8 +28356,18 @@
     },
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ للشعير فيها ٤ مستحضرات حشائش بس ومفيش أي مبيد فطري مسجّل على الشعير، فالمكافحة هنا إرشادية من المصدر الإنجليزي ومش تسجيل مصري، وفترة الأمان غير منشورة.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/barley-loose-smut-spikes.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/barley-loose-smut-spikes.jpg",
+      "source": "https://extensionaus.com.au/FieldCropDiseasesVic/docs/identification-management-of-field-crop-diseases-in-victoria/bunts-and-smuts-of-cereals/loose-smut-of-barley/",
+      "page": "Agriculture Victoria — Loose smut of barley",
+      "caption": "سنابل شعير تحولت لكتلة spores سوداء (التفحم السائب)"
+     }
+    ],
+    "img_source": "https://extensionaus.com.au/FieldCropDiseasesVic/docs/identification-management-of-field-crop-diseases-in-victoria/bunts-and-smuts-of-cereals/loose-smut-of-barley/",
+    "img_page": "Agriculture Victoria — Field Crop Diseases guide: Loose smut of barley",
+    "img_note": "صورة سنابل شعير مصابة بالتفحم السائب (Ustilago nuda) من دليل أمراض المحاصيل الحقليّة — Agriculture Victoria"
    },
    {
     "id": "تخطيط-الأوراق-في-الشعير",
@@ -28727,10 +28737,18 @@
      }
     ],
     "products_note": "إيمازابيك مذكور في تجربة عربية محكّمة على العدس (مجلة وقاية النبات العربية ٢٧(٢): ١٥٢–١٥٨، ٢٠٠٩) بمعدل ٢٫٥–١٠ جم مادة فعالة/هكتار عند بداية إنبات الهالوك، ونسبة مكافحة ٨٤–٨٦٪ وزيادة محصول ١٠٠–١٠٩٪. مفيش مستحضر إيمازابيك مسجّل على العدس في جداول لجنة المبيدات ٢٠٢٦، وفترة الأمان مش منشورة.",
-    "img": "",
-    "img_source": "",
-    "img_page": null,
-    "imgs": []
+    "img": "images/disease-crops/lentil-broomrape-field.jpg",
+    "img_source": "https://gd.eppo.int/taxon/ORACR/photos",
+    "img_page": "EPPO Global Database — Orobanche crenata photos",
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-broomrape-field.jpg",
+      "source": "https://gd.eppo.int/taxon/ORACR/photos",
+      "page": "EPPO Global Database — Orobanche crenata",
+      "caption": "نورة هالوك ظاهرة فوق نباتات العدس"
+     }
+    ],
+    "img_note": "صورة هالوك (Orobanche crenata) في حقل عدس من قاعدة EPPO، وقصّيت شريط الحقوق المطبوع أسفل الصورة"
    },
    {
     "id": "المن-في-العدس",
