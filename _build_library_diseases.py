@@ -273,10 +273,66 @@ for key, crop in CONTENT.items():
             d['n'] += 1
             d['crops'].add(crop_name)
 
+
+# ------- المداخل اللي ملهاش صورة (أو صورتها أقل من 700) لقسم منفصل -------
+norows = []
+for key, crop in CONTENT.items():
+    if not isinstance(crop, dict):
+        continue
+    crop_name = crop.get('name_ar') or NAMES.get(key, key)
+    for e in (crop.get('entries') or []):
+        if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
+            continue
+        _img = ''
+        for _c in (e.get('img'), e.get('img2'), e.get('img3')):
+            _q = (_c or '').split('?')[0]
+            if ok_img(_q):
+                _img = _q
+                break
+        if not _img:
+            for _g in (e.get('imgs') or []):
+                _q = ((_g.get('src') if isinstance(_g, dict) else _g) or '').split('?')[0]
+                if ok_img(_q):
+                    _img = _q
+                    break
+        _key = '%s|%s' % (key, (e.get('id') or '').strip())
+        if _img and _key not in HIDDEN_XC:
+            continue  # معروض في المكتبة الأساسية
+        _has_any = any((c or '').split('?')[0] and os.path.exists((c or '').split('?')[0])
+                       for c in (e.get('img'), e.get('img2'), e.get('img3')))
+        _why = 'crosscrop' if _key in HIDDEN_XC else ('lowres' if _has_any else 'noimg')
+        _ctl = e.get('control') if isinstance(e.get('control'), dict) else {}
+        _tb = [str(_ctl.get(k) or '').strip() for k in ('cultural', 'biological')]
+        _tx = e.get('control_extra')
+        _txs = ' '.join(str(x) for x in _tx) if isinstance(_tx, list) else str(_tx or '')
+        _ef = efficacy_of(e)
+        norows.append({
+            'n': e['name_ar'].strip(),
+            'c': crop_name,
+            'ck': key,
+            'id': (e.get('id') or '').strip(),
+            'k': (e.get('kind') or '').strip(),
+            'sc': (e.get('scientific') or '').strip(),
+            'sy': re.sub(r'\s+', ' ', str(e.get('symptoms') or '')).strip()[:700],
+            'df': [str(x.get('label') or x.get('id') or '').strip() for x in (e.get('differ') or []) if isinstance(x, dict)],
+            't': re.sub(r'\s+', ' ', ' '.join([x for x in _tb if x])).strip()[:420],
+            'tx': re.sub(r'\s+', ' ', _txs).strip()[:320],
+            'ac': ([{'ar': a['ar'], 'a': a['a'], 'd': active_rate(a)} for a in _ef['actives'][:12]] if _ef else []),
+            'pr': [str(x.get('trade') or x.get('name') or x.get('title') or '').strip()
+                   for x in (e.get('products') or []) if isinstance(x, dict)][:8],
+            'why': _why,
+            'pd': [{'t': str(x.get('product') or '').strip(),
+                    'a': str(x.get('active_ar') or x.get('active') or '').strip(),
+                    'r': (str(x.get('rate') or '').strip() + ((' ' + str(x.get('unit')).strip()) if x.get('unit') and str(x.get('unit')).strip() not in str(x.get('rate') or '') else '')).strip(),
+                    'p': x.get('phi')}
+                   for x in (e.get('product_names') or []) if isinstance(x, dict)][:12],
+        })
+
 src_rows = sorted(({'name': k, 'n': v['n'], 'crops': sorted(v['crops'])} for k, v in sources.items()),
                   key=lambda r: -r['n'])
 
 data_json = json.dumps(rows, ensure_ascii=False, separators=(',', ':'))
+no_json = json.dumps(norows, ensure_ascii=False, separators=(',', ':'))
 src_json = json.dumps(src_rows, ensure_ascii=False, separators=(',', ':'))
 
 PAGE = '''<!DOCTYPE html>
@@ -320,6 +376,9 @@ main{padding:12px 0 30px}
 @media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
 .card{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-width:0}
 .card img{width:auto;height:auto;max-width:100%;max-height:260px;object-fit:contain;background:#f4f1e6;display:block;margin:0 auto}
+.noimgbtn.on{background:#8a4b1e;color:#fff;border-color:#8a4b1e}
+.card.noimgc{border-style:dashed}
+.badge{display:inline-block;font-size:11px;font-weight:900;background:#fbe9d6;color:#8a4b1e;border-radius:999px;padding:3px 9px;margin-bottom:6px}
 .noimg{height:74px;background:#eef3ea;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#7d8d83}
 .cbody{padding:11px 13px 13px}
 .kind{display:inline-block;font-size:11px;font-weight:900;background:#eef3ea;color:#0b2e22;border-radius:999px;padding:2px 9px;margin-bottom:5px}
@@ -358,6 +417,7 @@ footer b{color:#fff}
   <div class="filters">
     <select id="fcrop" aria-label="المحصول"><option value="">كل المحاصيل</option></select>
     <button type="button" data-k="">كل الأنواع</button>
+    <button type="button" id="fnoimg" class="noimgbtn">أمراض من غير صورة (0)</button>
   </div>
 </div></div>
 <main><div class="w">
@@ -373,6 +433,7 @@ footer b{color:#fff}
 <footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
 <script>
 var DATA = __DATA__;
+var NODATA = __NODATA__;
 var SRC = __SRC__;
 var PAGE = 60, shown = 0, list = [];
 function norm(s){s=(s||'').toString();s=s.replace(/[\\u064B-\\u0652\\u0670\\u0640]/g,'');s=s.replace(/[\\u0623\\u0625\\u0622\\u0671]/g,'\\u0627');s=s.replace(/\\u0629/g,'\\u0647');s=s.replace(/\\u0649/g,'\\u064A');s=s.replace(/\\u0624/g,'\\u0648');s=s.replace(/\\u0626/g,'\\u064A');s=s.replace(/\\s+/g,' ').toLowerCase();return s.trim();}
@@ -404,6 +465,13 @@ fbar.addEventListener('click', function(e){
   apply();
 });
 sel.addEventListener('change', apply);
+var fnoimg = document.getElementById('fnoimg');
+fnoimg.textContent = 'أمراض من غير صورة (' + NODATA.length + ')';
+fnoimg.addEventListener('click', function(){
+  mode = (mode === 'noimg') ? 'img' : 'noimg';
+  fnoimg.classList.toggle('on', mode === 'noimg');
+  apply();
+});
 // فلتر المحصول من الرابط: library-diseases.html?crop=eggplant
 window.addEventListener('load', function(){
   var q = '';
@@ -415,9 +483,24 @@ window.addEventListener('load', function(){
   if (ok) { sel.value = want; apply(); }
 });
 document.getElementById('q').addEventListener('input', apply);
+var mode = 'img';
 function apply(){
   var nq = norm(document.getElementById('q').value);
   var crop = sel.value;
+  var SRCARR = (mode === 'noimg') ? NODATA : DATA;
+  if (mode === 'noimg') {
+    list = SRCARR.filter(function(d){
+      if (crop && d.c !== crop) return false;
+      if (kind && d.k !== kind) return false;
+      if (nq && norm(d.n + ' ' + d.c + ' ' + d.k + ' ' + (d.sy || '')).indexOf(nq) === -1) return false;
+      return true;
+    });
+    document.getElementById('count').textContent = 'أمراض من غير صورة: ' + Math.min(PAGE, list.length) + ' من ' + list.length;
+    document.getElementById('grid').innerHTML = '';
+    shown = 0;
+    more();
+    return;
+  }
   list = DATA.filter(function(d){
     if (crop && d.c !== crop) return false;
     if (kind && d.k !== kind) return false;
@@ -460,10 +543,42 @@ function card(d){
        + '<h2>' + esc(d.n) + '</h2><p class="crop">' + esc(d.c) + (d.sc ? ' · ' + esc(d.sc) : '') + '</p>'
        + b + t + (ef || (ra + an)) + pn + s + '</div></a>';
 }
+function cardNoImg(d){
+  var url = 'crop.html?c=' + encodeURIComponent(d.ck) + '&d=' + encodeURIComponent(d.id);
+  var why = d.why === 'noimg' ? 'مفيش صورة في الداتا' : (d.why === 'lowres' ? 'الصورة أقل من ٧٠٠ بكسل' : 'الصورة على محصول تاني — تحت المراجعة');
+  var ac = (d.ac || []).map(function(a){
+    var nm = a.ar ? (a.ar + (a.a ? ' (' + a.a + ')' : '')) : (a.a || '');
+    var line = nm ? (nm + (a.d ? ' — ' + a.d : '')) : (a.d || '');
+    return line ? '<span style="display:block;padding:1px 0">• ' + esc(line) + '</span>' : '';
+  }).join('');
+  var pd = (d.pd || []).map(function(x){
+    var bits = [];
+    if (x.t) bits.push(x.t);
+    if (x.a) bits.push(x.a);
+    if (x.r) bits.push(x.r);
+    if (x.p !== null && x.p !== undefined && x.p !== '' && x.p !== 0 && x.p !== '0') bits.push('فترة أمان ' + x.p + ' أيام');
+    return bits.length ? '<span style="display:block;padding:1px 0">• ' + esc(bits.join(' — ')) + '</span>' : '';
+  }).join('');
+  var pnh = pd ? '<div class="ra"><b style="display:block;margin-bottom:3px">مستحضرات مسجّلة</b>' + pd + '</div>' : '';
+  var pr = (d.pr || []).filter(Boolean);
+  var prh = pr.length ? '<p class="note"><b>مستحضرات:</b> ' + esc(pr.join('، ')) + '</p>' : '';
+  return '<div class="card noimgc"><div class="cbody">'
+    + '<span class="badge">من غير صورة — ' + esc(why) + '</span>'
+    + (d.k ? '<span class="kind">' + esc(d.k) + '</span>' : '')
+    + '<h2>' + esc(d.n) + '</h2><p class="crop">' + esc(d.c) + (d.sc ? ' · ' + esc(d.sc) : '') + '</p>'
+    + (d.sy ? '<p class="treat"><b>الأعراض:</b> ' + esc(d.sy) + '</p>' : '')
+    + ((d.df || []).length ? '<p class="note"><b>متلخبطهوش مع:</b> ' + esc(d.df.join('، ')) + '</p>' : '')
+    + (d.t ? '<p class="treat"><b>العلاج الزراعي والحيوي:</b> ' + esc(d.t) + '</p>' : '')
+    + (d.tx ? '<p class="note">' + esc(d.tx) + '</p>' : '')
+    + (ac ? '<div class="ra"><b style="display:block;margin-bottom:3px">مواد فعالة بمعدلاتها</b>' + ac + '</div>' : '')
+    + pnh + prh
+    + '<p class="src"><a href="' + url + '">افتح صفحة المدخل</a></p>'
+    + '</div></div>';
+}
 function more(){
   var grid = document.getElementById('grid');
   var next = list.slice(shown, shown + PAGE);
-  grid.insertAdjacentHTML('beforeend', next.map(card).join(''));
+  grid.insertAdjacentHTML('beforeend', next.map(mode === 'noimg' ? cardNoImg : card).join(''));
   shown += next.length;
   var btn = document.getElementById('more');
   btn.hidden = shown >= list.length;
@@ -490,7 +605,7 @@ SEARCH_FORM = ('<form class="ag-srch" action="search.html" method="get" role="se
                '<button type="submit" style="border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;'
                'font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>')
 
-page = PAGE.replace('__DATA__', data_json).replace('__SRC__', src_json)
+page = PAGE.replace('__DATA__', data_json).replace('__SRC__', src_json).replace('__NODATA__', no_json)
 if 'ag-srch' not in page and page.count('</header>') == 1:
     page = page.replace('</header>', '</header>' + SEARCH_FORM, 1)
 io.open('library-diseases.html', 'w', encoding='utf-8').write(page)

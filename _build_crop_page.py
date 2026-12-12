@@ -716,6 +716,75 @@ def build(key):
                    '  <p class="catf-hint" id="t-khint" style="margin:0 0 12px;color:#6b7a70;font-size:13px;font-weight:700;text-align:center">اختار نوع من الأزرار فوق، وبعدها دوس على أي كارت تفتح التفاصيل والمستحضرات.</p>\n'
                    '  <div class="t-scroll" id="t-cards">%s</div>\n%s\n</div></section>' % (N['sym'], str(len(sym_cards)), kbar, kbar_extra, ''.join(sym_cards), extra_dis))
         nav_sym = '<a href="#symptoms">%s · الأعراض</a>' % N['sym']
+    # ---- قسم منفصل: مداخل المحصول اللي ملهاش صورة (أو صورتها أقل من 700) ----
+    _noimg = []
+    for e in (cc.get('entries') or []):
+        if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
+            continue
+        _k = '%s|%s' % (key, (e.get('id') or '').strip())
+        _ok = any(ok_img(clean_img(c)) for c in (e.get('img'), e.get('img2'), e.get('img3')))
+        if not _ok:
+            _ok = any(ok_img(clean_img(g.get('src') if isinstance(g, dict) else g)) for g in (e.get('imgs') or []))
+        if _ok and _k not in HIDDEN_XC:
+            continue
+        _noimg.append(e)
+    if _noimg:
+        _rows = []
+        for e in _noimg:
+            _ctl = e.get('control') if isinstance(e.get('control'), dict) else {}
+            _tb = [str(_ctl(k) or '').strip() if callable(_ctl) else str(_ctl.get(k) or '').strip() for k in ('cultural', 'biological')]
+            _t = re.sub(r'\s+', ' ', ' '.join([x for x in _tb if x]))[:420]
+            _ef = efficacy_of(e)
+            _ac = ''
+            if _ef:
+                _bits = []
+                for a in _ef['actives'][:12]:
+                    nm = (a['ar'] + ((' (%s)' % a['a']) if a['a'] else '')) if a['ar'] else a['a']
+                    rt = active_rate(a)
+                    line = (nm + (' — ' + rt if rt else '')) if nm else rt
+                    if line:
+                        _bits.append('<span style="display:block;padding:1px 0">• %s</span>' % esc(line))
+                if _bits:
+                    _ac = ('<div style="margin-top:6px;font-size:11.5px;background:#eef3ea;border-radius:8px;padding:6px 9px">'
+                           '<b style="display:block;margin-bottom:3px">%s</b>%s</div>' % (esc(_ef['title']), ''.join(_bits)))
+            _pd = ''
+            _pb = []
+            for x in (e.get('product_names') or []):
+                if not isinstance(x, dict):
+                    continue
+                _bits = []
+                if str(x.get('product') or '').strip():
+                    _bits.append(str(x.get('product')).strip())
+                if str(x.get('active_ar') or x.get('active') or '').strip():
+                    _bits.append(str(x.get('active_ar') or x.get('active')).strip())
+                _r = str(x.get('rate') or '').strip()
+                _u = str(x.get('unit') or '').strip()
+                if _r:
+                    _bits.append((_r + ((' ' + _u) if _u and _u not in _r else '')).strip())
+                _ph = x.get('phi')
+                if _ph not in (None, '', 0, '0'):
+                    _bits.append('فترة أمان %s أيام' % _ph)
+                if _bits:
+                    _pb.append('<span style="display:block;padding:1px 0">• %s</span>' % esc(' — '.join(_bits)))
+            if _pb:
+                _pd = ('<div style="margin-top:6px;font-size:11.5px;background:#f7f4ec;border:1px solid #e6e0cf;'
+                       'border-radius:8px;padding:6px 9px"><b style="display:block;margin-bottom:3px">مستحضرات مسجّلة</b>%s</div>'
+                       % ''.join(_pb[:12]))
+            _sy = re.sub(r'\s+', ' ', str(e.get('symptoms') or '')).strip()
+            _rows.append('<details class="t-fold"><summary><span style="flex:1">%s</span>'
+                         '<span class="num" style="background:#fbe9d6;color:#8a4b1e">من غير صورة</span></summary>'
+                         '<div class="t-fold-in">%s%s%s</div></details>' % (
+                             esc(e.get('name_ar') or ''),
+                             ('<p style="margin:0 0 6px"><b>الأعراض:</b> %s</p>' % esc(_sy[:600])) if _sy else '',
+                             ('<p style="margin:0 0 6px;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:6px 9px"><b>العلاج الزراعي والحيوي:</b> %s</p>' % esc(_t)) if _t else '',
+                             _ac + _pd))
+        sec_sym += ('<div class="w" style="margin-top:14px">'
+                    '<details class="t-fold" id="noimg"><summary><span style="flex:1">أمراض من غير صورة</span>'
+                    '<span class="num" style="background:#8a4b1e;color:#fff">%d</span></summary>'
+                    '<div class="t-fold-in"><p style="margin:0 0 10px;font-size:12.5px;color:#6b7a70">'
+                    'المداخل دي بياناتها كاملة على الموقع لكن ملهاش صورة على نفس المحصول لحد الآن، فمش ظاهرة في الكروت المصوّرة.</p>%s</div>'
+                    '</details></div>' % (len(_noimg), ''.join(_rows)))
+
     sec_cycle = nav_cycle = ''
     if cycle_cards:
         sec_cycle = ('<section class="t-sec" id="cycle"><div class="w">\n'
