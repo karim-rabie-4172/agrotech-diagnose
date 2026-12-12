@@ -140,7 +140,7 @@ a{color:var(--t-green)}
 .t-nav a{color:#e9c9b4;text-decoration:none;font-size:13.5px;font-weight:800;margin-inline-start:12px}
 /* هيرو */
 .t-hero{position:relative;background:linear-gradient(140deg,#7a1f12 0%,#c0392b 55%,#8e2b1e 100%);color:#fff6ee;padding:34px 0 0;overflow:hidden}
-.t-hero:after{content:"";position:absolute;inset-inline-start:-10%;bottom:-60px;width:60%;height:120px;background:var(--t-cream);transform:rotate(-4deg)}
+
 .t-hero .w{position:relative;z-index:2;padding-bottom:46px}
 .t-kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 14px;font-size:12.5px;font-weight:900;letter-spacing:.3px}
 .t-hero h1{font-size:clamp(38px,9vw,64px);font-weight:900;line-height:1.05;margin:14px 0 8px;letter-spacing:-1px}
@@ -287,7 +287,6 @@ footer a{margin:0 6px}
 <script src="js/share.js?v=567" defer></script>
 <script src="js/splash.js?v=567" defer></script>
 <script src="js/visits.js?v=567" defer></script>
-<script src="js/quickdrawer.js?v=567" defer></script>
 <script src="js/bidi.js?v=567" defer></script>
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/crop-chips.js?v=570"></script>
