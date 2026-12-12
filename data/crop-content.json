@@ -91,41 +91,6 @@
     "img": "images/photos/species/nezara-viridula.jpg"
    },
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "الباذجنان",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "EC",
-      "conc": "15",
-      "rate": "500سم/3فدان",
-      "phi": 45,
-      "reg_no": "2973"
-     },
-     {
-      "trade": "هالى كالس بنتا",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "EC",
-      "conc": "15",
-      "rate": "500سم/3فدان",
-      "phi": 40,
-      "reg_no": "4844"
-     }
-    ],
-    "products_note": "",
-    "img": ""
-   },
-   {
     "id": "verticillium_wilt",
     "name_ar": "ذبول الفرتيسيليوم",
     "name_en": "Verticillium wilt",
@@ -402,54 +367,6 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/eggplant-choanephora-blight.jpg"
-   },
-   {
-    "id": "تعفن-الريزوكتونيا-في-الباذنجان",
-    "name_ar": "تعفن الريزوكتونيا (الساق والجذر)",
-    "name_en": "Rhizoctonia stem and root rot",
-    "scientific": "Rhizoctonia solani",
-    "kind": "مرض فطري",
-    "symptoms": "لطع بنية غامقة غائرة على الساق عند سطح التربة، القشرة بتتقشر بسهولة والجذور بتبقى بنية متعفنة، والنبات بيفضل صغير وضعيف. في الشتلات بيبان كموت بادرات وفراغات في الصينية.",
-    "timing": "تربة رطبة وحرارة معتدلة وزراعة كثيفة؛ الفطر بيعيش في التربة وبقايا المحصول سنين كأجسام متحملة.",
-    "control": {
-     "cultural": "تربة وصواني شتل نضيفة، دورة زراعية، تجنب الزراعة العميقة، تحسين الصرف والتهوية، وإزالة النباتات المصابة."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/eggplant-rhizoctonia.jpg"
-   },
-   {
-    "id": "العفن-السكليروتيني-في-الباذنجان",
-    "name_ar": "العفن السكليروتيني",
-    "name_en": "Sclerotinia rot",
-    "scientific": "Sclerotinia sclerotiorum / S. minor",
-    "kind": "مرض فطري",
-    "symptoms": "تعفن بني فاتح بينتشر بسرعة على الساق والثمرة، وعليه نمو أبيض قطني، وجواه أجسام سوداء صلبة (سكليروشيا) زي حبوب الفلفل الأسود. الأنسجة بتلين والنبات بيدبل ويموت.",
-    "timing": "الجو البارد الرطب، وجفاف سطح التربة وترطيبه تاني بينشط السكليروشيا؛ بيعيش في التربة وبقايا المحصول سنين.",
-    "control": {
-     "cultural": "دورة زراعية مع حبوب، التخلص من بقايا المحصول، مصاطب عالية وصرف كويس، وتجنب الري الغزير."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/eggplant-sclerotinia.jpg"
-   },
-   {
-    "id": "التعفن-الطري-البكتيري-في-الباذنجان",
-    "name_ar": "التعفن الطري البكتيري",
-    "name_en": "Bacterial soft rot",
-    "scientific": "Pectobacterium carotovorum subsp. carotovorum",
-    "kind": "مرض بكتيري",
-    "symptoms": "تعفن مائي طري يبدأ من جرح أو خدش في الثمرة أو الساق، النسيج بيلين وبيغمق وريحته كريهة، والقشرة بتتفقع وسائل لزج بيطلع منها. النبات المصاب بيدبل بسرعة.",
-    "timing": "الجو الحار الرطب (٢٥-٣٠°م ورطوبة أكتر من ٩٥٪) والأمطار والري بالرش والجروح؛ البكتيريا بتنتقل بالمياه والأدوات والحشرات.",
-    "control": {
-     "cultural": "تجنب الجروح أثناء الجمع والتداول، حصاد في الجو الناشف، تهوية وتقليل الرطوبة، إزالة الثمار المصابة، وتطهير الأدوات والصناديق."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الباذنجان للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الباذنجان في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/eggplant-bacterial-soft-rot.jpg"
    }
   ],
   "gallery": [
@@ -783,71 +700,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/nezara-viridula.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أميكس 1",
-      "active": "Butralin",
-      "active_ar": "بيوترالين",
-      "form": "EC",
-      "conc": "48",
-      "rate": "2.5 لتر/فدان",
-      "phi": 45,
-      "reg_no": "245"
-     },
-     {
-      "trade": "كاندى 2",
-      "active": "Flumetsulam",
-      "active_ar": "فلوميتسولام",
-      "form": "WG",
-      "conc": "80",
-      "rate": "30جم/فدان",
-      "phi": 50,
-      "reg_no": "3040"
-     },
-     {
-      "trade": "كاندى بلس 2",
-      "active": "Flumetsulam",
-      "active_ar": "فلوميتسولام",
-      "form": "WG",
-      "conc": "80",
-      "rate": "30جم/فدان",
-      "phi": 50,
-      "reg_no": "25"
-     },
-     {
-      "trade": "موست مايكرو",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "36",
-      "rate": "2 لتر/فدان",
-      "phi": 45,
-      "reg_no": "3010"
-     },
-     {
-      "trade": "هربى توك",
-      "active": "Butralin",
-      "active_ar": "بيوترالين",
-      "form": "EC",
-      "conc": "48",
-      "rate": "2.5 لتر/فدان",
-      "phi": 60,
-      "reg_no": "3188"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/pea-b171.webp?v=292"
    },
    {
     "id": "weed-broomrape",
@@ -1263,41 +1115,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "بوفلكس الرتا",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "300سم/3فدان",
-      "phi": 60,
-      "reg_no": "2958"
-     },
-     {
-      "trade": "سلكت سوبر",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "12.5",
-      "rate": "250سم/3فدان",
-      "phi": 65,
-      "reg_no": "697"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/onion-crop.webp?v=616"
-   },
-   {
     "id": "weed-purslane",
     "name_ar": "الرجلة",
     "name_en": "Common purslane",
@@ -1310,260 +1127,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/portulaca-oleracea.jpg"
-   },
-   {
-    "id": "البياض-الزغبي",
-    "name_ar": "البياض الزغبي",
-    "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
-    "symptoms": "البياض الزغبي ‏(Downy mildew)‏،\n‏Peronospora destructor‏، موجود في كل العالم،\nمرض خطير بيسبب خسائر اقتصادية في بصل الأبصال والبصل الأخضر، وأحياناً في الكرات،\nالأعراض نمو زغبي رمادي ناعم،\nعادة على الأوراق القديمة،\nالأوراق المصابة تبقى أخضر فاتح، بعدين أصفر،\nبعدين ميتة (نخرية) وتنهار،\nدرجة الحرارة المثلى ١٠–١٢°م مع وجود ماء حر على الورقة لمدة ٢–٤ ساعات،\nبتشجع عليه كثافة المجموع الخضري والري،\nمصادر العدوى: جراثيم تحملها الريح، وبقايا المحصول، وتداخل المحاصيل،\nوالأبصال أو الشتلات المصابة من الداخل",
-    "timing": "ينتشر في المناطق الرطبة خلال يناير وفبراير: رطوبة عالية وضباب وندى وأمطار. الخسارة عادة من ١ إلى ١٠٪ وقد تصل الإصابة لـ١٠٠٪ في الحقول الشديدة.",
-    "control": {
-     "cultural": "برنامج رش وقائي يبدأ بعد ٤٥-٦٠ يوم من الزراعة أو عند أول أعراض، ويتكرر كل ١٠-١٥ يوم حسب انتشار المرض. تبديل المبيدات لتفادي المقاومة، وإيقاف الرش قبل الحصاد بـ٣-٤ أسابيع، وعدم الرش أثناء المطر مع إعادة الرش بعده للمبيدات الملامسة.",
-     "biological": "",
-     "chemical": "كوسيد ١٠١ بمعدل ١٥٠ جم لكل ١٠٠ لتر ماء، ريدوميل جولد بلاس ٢٠٠ جم لكل ١٠٠ لتر، أكروبات نحاس ٢٥٠ جم لكل ١٠٠ لتر، إيمستار توب ٣٠٠ سم³ للفدان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أميستارتوب",
-      "active": "Difenoconazole",
-      "active_ar": "ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300سم/3فدان",
-      "phi": 10
-     },
-     {
-      "trade": "أنيكس كومبى",
-      "active": "Azoxystrobin + Difenoconazole",
-      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300 سم3/فدان",
-      "phi": 3,
-      "reg_no": "3113"
-     },
-     {
-      "trade": "أودين إكس إل",
-      "active": "Dimethomorph + Pyraclostrobin",
-      "active_ar": "ديميثومورف + بيراكلوستروبين",
-      "form": "WG",
-      "conc": "48",
-      "rate": "50 جم/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "3450"
-     },
-     {
-      "trade": "أورفيجو",
-      "active": "Ametoctradin + Dimethomorph",
-      "active_ar": "أميتوكتيرادين + ديميثومورف",
-      "form": "SC",
-      "conc": "52.5",
-      "rate": "80 سم3/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "1997"
-     },
-     {
-      "trade": "تازولني",
-      "active": "Mancozeb + Metalaxyl",
-      "active_ar": "مانكوزيب + ميتالاكسيل",
-      "conc": "72",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 8,
-      "reg_no": "743"
-     },
-     {
-      "trade": "توف سيلفر",
-      "active": "Copper oxychloride + Azoxystrobin",
-      "active_ar": "أوكسي كلوريد النحاس + أزوكسيستروبين",
-      "form": "WP",
-      "conc": "85",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 14,
-      "reg_no": "4081"
-     },
-     {
-      "trade": "تيبافورس",
-      "active": "Tebuconazole + Trifloxystrobin",
-      "active_ar": "تيبوكونازول + تريفوكسيستروبين",
-      "form": "WG",
-      "conc": "75",
-      "rate": "25 جم/100 لتر ماء",
-      "phi": 15,
-      "reg_no": "4070"
-     },
-     {
-      "trade": "تيبوزين",
-      "active": "Tebuconazole",
-      "active_ar": "تيبوكونازول",
-      "form": "EW",
-      "conc": "25",
-      "rate": "100 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "2216"
-     },
-     {
-      "trade": "تيكرز",
-      "active": "Cymoxanil + Cyazofamid",
-      "active_ar": "سيموكسانيل + سيازوفاميد",
-      "form": "WP",
-      "conc": "40",
-      "rate": "200 جم/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "3374"
-     },
-     {
-      "trade": "دايفو بالس",
-      "active": "Azoxystrobin + Difenoconazole",
-      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300 سم3/فدان",
-      "phi": 7,
-      "reg_no": "4078"
-     },
-     {
-      "trade": "سرتوزول",
-      "active": "Azoxystrobin + Difenoconazole",
-      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300 سم3/فدان",
-      "phi": 10,
-      "reg_no": "5374"
-     },
-     {
-      "trade": "سوبر هريو",
-      "active": "Dimethomorph + Fluazinam",
-      "active_ar": "ديميثومورف + فلوزينام",
-      "form": "SC",
-      "conc": "34.6",
-      "rate": "500 سم3/فدان",
-      "phi": 14,
-      "reg_no": "12"
-     },
-     {
-      "trade": "سيلساريجو",
-      "active": "Dimethomorph + Fosetyl-aluminium",
-      "active_ar": "ديميثومورف + فوسيتيل ألومنيوم",
-      "form": "WP",
-      "conc": "60",
-      "rate": "200 جم/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "4728"
-     },
-     {
-      "trade": "سيم -ميلديو",
-      "active": "Mancozeb",
-      "active_ar": "مانكوزيب",
-      "form": "WP",
-      "conc": "72",
-      "rate": "150 جم/100 لتر ماء",
-      "phi": 10
-     },
-     {
-      "trade": "شامب دى بى",
-      "active": "Copper hydroxide",
-      "active_ar": "هيدروكسيد النحاس",
-      "form": "WG",
-      "conc": "57.6",
-      "rate": "180 جم/100 لتر ماء",
-      "phi": 3
-     },
-     {
-      "trade": "فوليوجولد",
-      "active": "Chlorothalonil + Metalaxyl-M",
-      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
-      "form": "SC",
-      "conc": "53.75",
-      "rate": "1 لتر/فدان",
-      "phi": 14
-     },
-     {
-      "trade": "كفروكسيد",
-      "active": "Copper hydroxide",
-      "active_ar": "هيدروكسيد النحاس",
-      "form": "WP",
-      "conc": "77",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "4739"
-     },
-     {
-      "trade": "كوبوكس",
-      "active": "Copper oxychloride + Chlorothalonil",
-      "active_ar": "أوكسي كلوريد النحاس + كلوروثالونيل",
-      "form": "WP",
-      "conc": "84",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 14,
-      "reg_no": "304"
-     },
-     {
-      "trade": "لوناللينا",
-      "active": "Difenoconazole",
-      "active_ar": "ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300 سم3/فدان",
-      "phi": 7,
-      "reg_no": "4088"
-     },
-     {
-      "trade": "ليديوجن",
-      "active": "Mancozeb + Metalaxyl",
-      "active_ar": "مانكوزيب + ميتالاكسيل",
-      "form": "WP",
-      "conc": "72",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 15,
-      "reg_no": "4417"
-     },
-     {
-      "trade": "مدريجال",
-      "active": "Azoxystrobin + Difenoconazole",
-      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300 سم3/فدان",
-      "phi": 10,
-      "reg_no": "5423"
-     },
-     {
-      "trade": "ميكادو",
-      "active": "Dimethomorph + Mancozeb",
-      "active_ar": "ديميثومورف + مانكوزيب",
-      "form": "WG",
-      "conc": "69",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "3650"
-     },
-     {
-      "trade": "هوفيدس",
-      "active": "Azoxystrobin + Difenoconazole",
-      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
-      "form": "SC",
-      "conc": "32.5",
-      "rate": "300 سم3/فدان",
-      "phi": 10,
-      "reg_no": "4631"
-     },
-     {
-      "trade": "—",
-      "active": "Metalaxyl",
-      "active_ar": "ميتالاكسيل",
-      "form": "WP",
-      "conc": "72",
-      "rate": "250 جم/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "3235"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/onion-downy-mildew-field.webp?v=582"
    },
    {
     "id": "التربس",
@@ -1646,55 +1209,6 @@
     ],
     "products_note": "",
     "img": "images/gallery/onion-b15.webp?v=292"
-   },
-   {
-    "id": "الحشائش-الحوليه-عريضه-الاوراق",
-    "name_ar": "الحشائش الحولية عريضة الأوراق",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشيشة",
-    "symptoms": "الحشائش تنافس المحصول على الماء والغذاء والضوء،\nانتشار سريع خلال أول 4-6 أسابيع من الزراعة وهي الفترة الحرجة،\nتجمع الحشائش حول الجور والخطوط وفي مسافات الري،\nتكون عائلاً بديلاً للآفات والفيروسات بين المواسم.",
-    "timing": "الفترة الحرجة للمكافحة من الإنبات حتى إغلاق المجموع الخضري.",
-    "control": {
-     "cultural": "حرث وعزيق، دورة زراعية، نظافة التقاوي ومصادر الري، وإزالة الحشائش قبل التزهير وتكوين البذور.",
-     "biological": "التغطية (mulch) والتزاحم مع محصول كثيف الحدود تقلل الإنبات.",
-     "chemical": "مبيدات ما قبل وبعد الإنبات المسجلة على المحصول حسب نوع الحشيشة، مع مراعاة انتقائية المستحضر وعمر المحصول."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "الحشائش الحولية النجيلية",
-      "active": "Pyraflufen-ethyl",
-      "active_ar": "بيرافلوفين إيثيل",
-      "form": "SC",
-      "conc": "2",
-      "rate": "250سم/3فدان",
-      "phi": 45,
-      "reg_no": "288"
-     },
-     {
-      "trade": "ايكوبارت",
-      "active": "Pyraflufen-ethyl",
-      "active_ar": "بيرافلوفين إيثيل",
-      "form": "SC",
-      "conc": "2",
-      "rate": "200سم/3فدان",
-      "phi": 30,
-      "reg_no": "1178"
-     },
-     {
-      "trade": "برولوفني",
-      "active": "Pyraflufen-ethyl",
-      "active_ar": "بيرافلوفين إيثيل",
-      "form": "SC",
-      "conc": "2",
-      "rate": "250سم/3فدان",
-      "phi": 30,
-      "reg_no": "3578"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/wheatweeds-b269-17.webp?v=292"
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
@@ -1950,6 +1464,36 @@
       "rate": "2 لتر/فدان",
       "phi": 45,
       "reg_no": "3010"
+     },
+     {
+      "trade": "الحشائش الحولية النجيلية",
+      "active": "Pyraflufen-ethyl",
+      "active_ar": "بيرافلوفين إيثيل",
+      "form": "SC",
+      "conc": "2",
+      "rate": "250سم/3فدان",
+      "phi": 45,
+      "reg_no": "288"
+     },
+     {
+      "trade": "ايكوبارت",
+      "active": "Pyraflufen-ethyl",
+      "active_ar": "بيرافلوفين إيثيل",
+      "form": "SC",
+      "conc": "2",
+      "rate": "200سم/3فدان",
+      "phi": 30,
+      "reg_no": "1178"
+     },
+     {
+      "trade": "برولوفني",
+      "active": "Pyraflufen-ethyl",
+      "active_ar": "بيرافلوفين إيثيل",
+      "form": "SC",
+      "conc": "2",
+      "rate": "250سم/3فدان",
+      "phi": 30,
+      "reg_no": "3578"
      }
     ],
     "products_note": "",
@@ -2128,14 +1672,18 @@
     "img": "images/disease-crops/onion-chimera.webp?v=571"
    },
    {
-    "id": "اللطعه-الارجوانيه",
-    "name_ar": "اللطعة الأرجوانية",
+    "id": "اللطعه-الارجوانيه-في-البصل",
+    "name_ar": "اللطعة الأرجوانية (لفحة الاستيمفيليوم)",
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "بقع أرجوانية باهتة مستطيلة على الأوراق مع اصفرار حولها.",
-    "timing": "",
-    "control": {},
+    "symptoms": "…النباتات، واللي ممكن تنهار وتموت.،\nاللطعة الأرجوانية / لفحة الاستيمفيليوم ‏(Purple blotch‏/‏Stemphylium leaf blight)‏،\n‏Alternaria porri‏ و ‏Stemphylium vesicarium‏،\nأكثر شيوعاً في الكرات والبصل، في كل العالم،\nلكن أشد ضرراً في المناطق الدافئة الرطبة،\nالأعراض الأولى بقع صغيرة مشبعة بالماء على الأوراق أو السيقان،\nالبقع دي تكبر وتتحول للأصفر ويظهر في وسطها مركز أرجواني بيطلع جراثيم،\nوالأوراق ممكن تنهار وتموت،\nاللطعة الأرجوانية سببها المسببان الاتنين،\nوممكن يظهرا منفصلين أو مع بعض،\nدرجة الحرارة المثلى … مع رطوبة عالية",
+    "timing": "ينشط في مدى ١٥ إلى ٢٥ مئوية — وسط بين البياض الزغبي (أقل من ١٥) واللطعة الأرجوانية (٢٥).",
+    "control": {
+     "cultural": "",
+     "biological": "",
+     "chemical": "المواد الفعالة الأقوى في تثبيط الفطر: تيبوكونازول، فلوبيرام، بروبيكونازول. دايفينوكونازول وفلوتريافول تأثيرهما متوسط، والأزوكسي ستروبين هو الأضعف."
+    },
     "control_extra": [],
     "products": [
      {
@@ -2159,24 +1707,6 @@
       "reg_no": "2380"
      }
     ],
-    "products_note": "",
-    "img": "images/gallery/onion-b14.webp?v=292"
-   },
-   {
-    "id": "اللطعه-الارجوانيه-في-البصل",
-    "name_ar": "اللطعة الأرجوانية (لفحة الاستيمفيليوم)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
-    "symptoms": "…النباتات، واللي ممكن تنهار وتموت.،\nاللطعة الأرجوانية / لفحة الاستيمفيليوم ‏(Purple blotch‏/‏Stemphylium leaf blight)‏،\n‏Alternaria porri‏ و ‏Stemphylium vesicarium‏،\nأكثر شيوعاً في الكرات والبصل، في كل العالم،\nلكن أشد ضرراً في المناطق الدافئة الرطبة،\nالأعراض الأولى بقع صغيرة مشبعة بالماء على الأوراق أو السيقان،\nالبقع دي تكبر وتتحول للأصفر ويظهر في وسطها مركز أرجواني بيطلع جراثيم،\nوالأوراق ممكن تنهار وتموت،\nاللطعة الأرجوانية سببها المسببان الاتنين،\nوممكن يظهرا منفصلين أو مع بعض،\nدرجة الحرارة المثلى … مع رطوبة عالية",
-    "timing": "ينشط في مدى ١٥ إلى ٢٥ مئوية — وسط بين البياض الزغبي (أقل من ١٥) واللطعة الأرجوانية (٢٥).",
-    "control": {
-     "cultural": "",
-     "biological": "",
-     "chemical": "المواد الفعالة الأقوى في تثبيط الفطر: تيبوكونازول، فلوبيرام، بروبيكونازول. دايفينوكونازول وفلوتريافول تأثيرهما متوسط، والأزوكسي ستروبين هو الأضعف."
-    },
-    "control_extra": [],
-    "products": [],
     "products_note": "",
     "img": "images/gallery/onion-b14.webp?v=620",
     "img2": "images/disease-crops/onion-stemphylium.webp?v=620"
@@ -2380,7 +1910,7 @@
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "بقع صفراء باهتة على الأوراق تتحول بعدها إلى نموات زغبية رمادية تميل للبنفسجي،\nوتظهر أوضح في الصباح الباكر عند ارتفاع الرطوبة.\nمع تقدم الإصابة تصفر الأوراق وتذبل ثم تموت ويقل حجم الأبصال.\nفي زراعات البذور تصفر الشماريخ وتأخذ شكل «رقبة الإوزة» وقد تنكسر.",
+    "symptoms": "البياض الزغبي ‏(Downy mildew)‏،\n‏Peronospora destructor‏، موجود في كل العالم،\nمرض خطير بيسبب خسائر اقتصادية في بصل الأبصال والبصل الأخضر، وأحياناً في الكرات،\nالأعراض نمو زغبي رمادي ناعم،\nعادة على الأوراق القديمة،\nالأوراق المصابة تبقى أخضر فاتح، بعدين أصفر،\nبعدين ميتة (نخرية) وتنهار،\nدرجة الحرارة المثلى ١٠–١٢°م مع وجود ماء حر على الورقة لمدة ٢–٤ ساعات،\nبتشجع عليه كثافة المجموع الخضري والري،\nمصادر العدوى: جراثيم تحملها الريح، وبقايا المحصول، وتداخل المحاصيل،\nوالأبصال أو الشتلات المصابة من الداخل",
     "timing": "ينتشر في المناطق الرطبة خلال يناير وفبراير: رطوبة عالية وضباب وندى وأمطار. الخسارة عادة من ١ إلى ١٠٪ وقد تصل الإصابة لـ١٠٠٪ في الحقول الشديدة.",
     "control": {
      "cultural": "برنامج رش وقائي يبدأ بعد ٤٥-٦٠ يوم من الزراعة أو عند أول أعراض، ويتكرر كل ١٠-١٥ يوم حسب انتشار المرض. تبديل المبيدات لتفادي المقاومة، وإيقاف الرش قبل الحصاد بـ٣-٤ أسابيع، وعدم الرش أثناء المطر مع إعادة الرش بعده للمبيدات الملامسة.",
@@ -2388,7 +1918,243 @@
      "chemical": "كوسيد ١٠١ بمعدل ١٥٠ جم لكل ١٠٠ لتر ماء، ريدوميل جولد بلاس ٢٠٠ جم لكل ١٠٠ لتر، أكروبات نحاس ٢٥٠ جم لكل ١٠٠ لتر، إيمستار توب ٣٠٠ سم³ للفدان."
     },
     "control_extra": [],
-    "products": [],
+    "products": [
+     {
+      "trade": "أميستارتوب",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300سم/3فدان",
+      "phi": 10
+     },
+     {
+      "trade": "أنيكس كومبى",
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300 سم3/فدان",
+      "phi": 3,
+      "reg_no": "3113"
+     },
+     {
+      "trade": "أودين إكس إل",
+      "active": "Dimethomorph + Pyraclostrobin",
+      "active_ar": "ديميثومورف + بيراكلوستروبين",
+      "form": "WG",
+      "conc": "48",
+      "rate": "50 جم/100 لتر ماء",
+      "phi": 7,
+      "reg_no": "3450"
+     },
+     {
+      "trade": "أورفيجو",
+      "active": "Ametoctradin + Dimethomorph",
+      "active_ar": "أميتوكتيرادين + ديميثومورف",
+      "form": "SC",
+      "conc": "52.5",
+      "rate": "80 سم3/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "1997"
+     },
+     {
+      "trade": "تازولني",
+      "active": "Mancozeb + Metalaxyl",
+      "active_ar": "مانكوزيب + ميتالاكسيل",
+      "conc": "72",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 8,
+      "reg_no": "743"
+     },
+     {
+      "trade": "توف سيلفر",
+      "active": "Copper oxychloride + Azoxystrobin",
+      "active_ar": "أوكسي كلوريد النحاس + أزوكسيستروبين",
+      "form": "WP",
+      "conc": "85",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 14,
+      "reg_no": "4081"
+     },
+     {
+      "trade": "تيبافورس",
+      "active": "Tebuconazole + Trifloxystrobin",
+      "active_ar": "تيبوكونازول + تريفوكسيستروبين",
+      "form": "WG",
+      "conc": "75",
+      "rate": "25 جم/100 لتر ماء",
+      "phi": 15,
+      "reg_no": "4070"
+     },
+     {
+      "trade": "تيبوزين",
+      "active": "Tebuconazole",
+      "active_ar": "تيبوكونازول",
+      "form": "EW",
+      "conc": "25",
+      "rate": "100 سم3/100 لتر ماء",
+      "phi": 30,
+      "reg_no": "2216"
+     },
+     {
+      "trade": "تيكرز",
+      "active": "Cymoxanil + Cyazofamid",
+      "active_ar": "سيموكسانيل + سيازوفاميد",
+      "form": "WP",
+      "conc": "40",
+      "rate": "200 جم/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "3374"
+     },
+     {
+      "trade": "دايفو بالس",
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300 سم3/فدان",
+      "phi": 7,
+      "reg_no": "4078"
+     },
+     {
+      "trade": "سرتوزول",
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300 سم3/فدان",
+      "phi": 10,
+      "reg_no": "5374"
+     },
+     {
+      "trade": "سوبر هريو",
+      "active": "Dimethomorph + Fluazinam",
+      "active_ar": "ديميثومورف + فلوزينام",
+      "form": "SC",
+      "conc": "34.6",
+      "rate": "500 سم3/فدان",
+      "phi": 14,
+      "reg_no": "12"
+     },
+     {
+      "trade": "سيلساريجو",
+      "active": "Dimethomorph + Fosetyl-aluminium",
+      "active_ar": "ديميثومورف + فوسيتيل ألومنيوم",
+      "form": "WP",
+      "conc": "60",
+      "rate": "200 جم/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "4728"
+     },
+     {
+      "trade": "سيم -ميلديو",
+      "active": "Mancozeb",
+      "active_ar": "مانكوزيب",
+      "form": "WP",
+      "conc": "72",
+      "rate": "150 جم/100 لتر ماء",
+      "phi": 10
+     },
+     {
+      "trade": "شامب دى بى",
+      "active": "Copper hydroxide",
+      "active_ar": "هيدروكسيد النحاس",
+      "form": "WG",
+      "conc": "57.6",
+      "rate": "180 جم/100 لتر ماء",
+      "phi": 3
+     },
+     {
+      "trade": "فوليوجولد",
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "form": "SC",
+      "conc": "53.75",
+      "rate": "1 لتر/فدان",
+      "phi": 14
+     },
+     {
+      "trade": "كفروكسيد",
+      "active": "Copper hydroxide",
+      "active_ar": "هيدروكسيد النحاس",
+      "form": "WP",
+      "conc": "77",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 7,
+      "reg_no": "4739"
+     },
+     {
+      "trade": "كوبوكس",
+      "active": "Copper oxychloride + Chlorothalonil",
+      "active_ar": "أوكسي كلوريد النحاس + كلوروثالونيل",
+      "form": "WP",
+      "conc": "84",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 14,
+      "reg_no": "304"
+     },
+     {
+      "trade": "لوناللينا",
+      "active": "Difenoconazole",
+      "active_ar": "ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300 سم3/فدان",
+      "phi": 7,
+      "reg_no": "4088"
+     },
+     {
+      "trade": "ليديوجن",
+      "active": "Mancozeb + Metalaxyl",
+      "active_ar": "مانكوزيب + ميتالاكسيل",
+      "form": "WP",
+      "conc": "72",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 15,
+      "reg_no": "4417"
+     },
+     {
+      "trade": "مدريجال",
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300 سم3/فدان",
+      "phi": 10,
+      "reg_no": "5423"
+     },
+     {
+      "trade": "ميكادو",
+      "active": "Dimethomorph + Mancozeb",
+      "active_ar": "ديميثومورف + مانكوزيب",
+      "form": "WG",
+      "conc": "69",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 7,
+      "reg_no": "3650"
+     },
+     {
+      "trade": "هوفيدس",
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "form": "SC",
+      "conc": "32.5",
+      "rate": "300 سم3/فدان",
+      "phi": 10,
+      "reg_no": "4631"
+     },
+     {
+      "trade": "—",
+      "active": "Metalaxyl",
+      "active_ar": "ميتالاكسيل",
+      "form": "WP",
+      "conc": "72",
+      "rate": "250 جم/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "3235"
+     }
+    ],
     "products_note": "",
     "img": "images/disease-crops/onion-downy-mildew.webp"
    },
@@ -2439,31 +2205,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/leptinotarsa-decemlineata.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "رميونت",
-      "active": "Rimsulfuron",
-      "active_ar": "ريم سلفورون",
-      "form": "WG",
-      "conc": "25",
-      "rate": "25جم/فدان",
-      "phi": 60,
-      "reg_no": "3457"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/sweetpotato-crop.webp?v=616"
    },
    {
     "id": "اعفان-الجذور",
@@ -2834,8 +2575,8 @@
     "img": "images/disease-crops/beans-spider-mite.webp?v=609"
    },
    {
-    "id": "دوده-ورق",
-    "name_ar": "دودة ورق",
+    "id": "دوده-ورق-القطن",
+    "name_ar": "دودة ورق القطن",
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
@@ -2848,6 +2589,72 @@
     },
     "control_extra": [],
     "products": [
+     {
+      "trade": "أرت كليم WG %5.7",
+      "active": "Emamectin benzoate",
+      "rate": "80 جم/فدان",
+      "phi": 10
+     },
+     {
+      "trade": "امازين WG %9.1",
+      "active": "Emamectin benzoate",
+      "rate": "50 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "ايموزت WG %9.1",
+      "active": "Emamectin benzoate",
+      "rate": "50 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "بندريكا WG %5.7",
+      "active": "Emamectin benzoate",
+      "rate": "60 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "بينومكت WG %9.1",
+      "active": "Emamectin benzoate",
+      "rate": "50 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "دوكارب WG %30",
+      "active": "Indoxacarb",
+      "rate": "60 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "دوكساب WG %30",
+      "active": "Indoxacarb",
+      "rate": "60 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "سياتس WG %5.7",
+      "active": "Emamectin benzoate",
+      "rate": "60 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "فيردكت WG %9.1",
+      "active": "Emamectin benzoate",
+      "rate": "50 جم/فدان",
+      "phi": 14
+     },
+     {
+      "trade": "كريستور SG %5",
+      "active": "Emamectin benzoate",
+      "rate": "80 جم/فدان",
+      "phi": 10
+     },
+     {
+      "trade": "لينكارب SC %30",
+      "active": "Indoxacarb",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 7
+     },
      {
       "trade": "اميازين",
       "active": "Emamectin benzoate",
@@ -2973,91 +2780,6 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/sweetpotato-armyworm.webp?v=571"
-   },
-   {
-    "id": "دوده-ورق-القطن",
-    "name_ar": "دودة ورق القطن",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق،\nالإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة من بعضها ثم تنتشر،\nاليرقات الصغيرة تتجمع على السطح السفلي للورقة وتقرض البشرة فقط، والكبيرة تقطع الورقة بالكامل،\nفي المحاصيل الثمرية تقرض الأوراق والبراعم وقد تحفر في الثمار الطرية القريبة من سطح التربة.",
-    "timing": "يزداد النشاط من مايو حتى أكتوبر، والأجيال تتتابع في الجو الدافئ؛ الفحص يبدأ بعد الإنبات وأثناء تكوين الأوراق الجديدة.",
-    "control": {
-     "cultural": "حرث وتشميس التربة قبل الزراعة لقتل العذارى، إزالة بقايا المحصول والحشائش العائلة، تجميع اليرقات باليد في البؤر الأولى، ومكافحة الحشائش التي تكون عائلاً بديلاً.",
-     "biological": "مستحضرات Bacillus thuringiensis والمصائد الفرمونية والضوئية، مع تشجيع الطفيليات والمفترسات، وتُستخدم عند انخفاض التعداد وفي الأجيال الأولى.",
-     "chemical": "الرش عند تجاوز العتبة الاقتصادية بالمبيدات الموصى بها على المحصول في بيانات لجنة مبيدات الآفات الزراعية، مع التبديل بين مجموعات IRAC لتأخير المقاومة ومراعاة فترة الأمان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أرت كليم WG %5.7",
-      "active": "Emamectin benzoate",
-      "rate": "80 جم/فدان",
-      "phi": 10
-     },
-     {
-      "trade": "امازين WG %9.1",
-      "active": "Emamectin benzoate",
-      "rate": "50 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "ايموزت WG %9.1",
-      "active": "Emamectin benzoate",
-      "rate": "50 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "بندريكا WG %5.7",
-      "active": "Emamectin benzoate",
-      "rate": "60 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "بينومكت WG %9.1",
-      "active": "Emamectin benzoate",
-      "rate": "50 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "دوكارب WG %30",
-      "active": "Indoxacarb",
-      "rate": "60 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "دوكساب WG %30",
-      "active": "Indoxacarb",
-      "rate": "60 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "سياتس WG %5.7",
-      "active": "Emamectin benzoate",
-      "rate": "60 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "فيردكت WG %9.1",
-      "active": "Emamectin benzoate",
-      "rate": "50 جم/فدان",
-      "phi": 14
-     },
-     {
-      "trade": "كريستور SG %5",
-      "active": "Emamectin benzoate",
-      "rate": "80 جم/فدان",
-      "phi": 10
-     },
-     {
-      "trade": "لينكارب SC %30",
-      "active": "Indoxacarb",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
-     }
-    ],
-    "products_note": "",
     "img": "images/disease-crops/cucumber-leafworm-larva-damage.webp?v=609"
    },
    {
@@ -3155,207 +2877,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/leptinotarsa-decemlineata.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أرمادا 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WG",
-      "conc": "75",
-      "rate": "240جم /فدان",
-      "phi": 75,
-      "reg_no": "1681"
-     },
-     {
-      "trade": "أكارى استيب 3",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45",
-      "rate": "1.5 لتر/فدان",
-      "phi": 60
-     },
-     {
-      "trade": "أكاموس 1",
-      "active": "Metobromuron + Clomazone + Pendimethalin",
-      "active_ar": "ميتوبروميورون + كلومازون + بنديميثالين",
-      "form": "SC",
-      "conc": "60",
-      "rate": "850سم/3فدان",
-      "phi": 45,
-      "reg_no": "5208"
-     },
-     {
-      "trade": "ايكوبارت",
-      "active": "Pyraflufen-ethyl",
-      "active_ar": "بيرافلوفين إيثيل",
-      "form": "SC",
-      "conc": "2",
-      "rate": "250سم/3فدان",
-      "phi": 60,
-      "reg_no": "1178"
-     },
-     {
-      "trade": "بيوريرتيب 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WG",
-      "conc": "70",
-      "rate": "300جم /فدان",
-      "phi": 60
-     },
-     {
-      "trade": "تاموكس إكس",
-      "active": "Flumetsulam + MCPA",
-      "active_ar": "فلوميتسولام + إم سي بي إيه",
-      "form": "SL",
-      "conc": "33",
-      "rate": "800سم /3فدان 4649",
-      "phi": 55,
-      "reg_no": "500"
-     },
-     {
-      "trade": "ترينتى 3",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "33",
-      "rate": "2 لتر/فدان",
-      "phi": 60,
-      "reg_no": "3521"
-     },
-     {
-      "trade": "ديانور 2",
-      "active": "Rimsulfuron",
-      "active_ar": "ريم سلفورون",
-      "form": "WG",
-      "conc": "25",
-      "rate": "50جم /فدان",
-      "phi": 60,
-      "reg_no": "4785"
-     },
-     {
-      "trade": "رليكيد 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WP",
-      "conc": "70",
-      "rate": "300جم /فدان",
-      "phi": 60,
-      "reg_no": "5409"
-     },
-     {
-      "trade": "زون إى جى",
-      "active": "Bentazone",
-      "active_ar": "بنتازون",
-      "form": "SL",
-      "conc": "48",
-      "rate": "1.25 لتر/فدان",
-      "phi": 60,
-      "reg_no": "3402"
-     },
-     {
-      "trade": "ستاركور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WG",
-      "conc": "70",
-      "rate": "300جم /فدان",
-      "phi": 60,
-      "reg_no": "3800"
-     },
-     {
-      "trade": "سنكور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "SC",
-      "conc": "60",
-      "rate": "350سم /3فدان",
-      "phi": 60,
-      "reg_no": "1687"
-     },
-     {
-      "trade": "سينوزد 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WP",
-      "conc": "70",
-      "rate": "300جم /فدان",
-      "phi": 60,
-      "reg_no": "2397"
-     },
-     {
-      "trade": "مارين النصر 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WG",
-      "conc": "70",
-      "rate": "300جم /فدان",
-      "phi": 60
-     },
-     {
-      "trade": "مون بيج 1",
-      "active": "Clomazone",
-      "active_ar": "كلومازون",
-      "form": "EC",
-      "conc": "48",
-      "rate": "1 لتر/فدان",
-      "phi": 60,
-      "reg_no": "4498"
-     },
-     {
-      "trade": "ميبودلتا 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WP",
-      "conc": "70",
-      "rate": "300جم/فدان",
-      "phi": 60,
-      "reg_no": "2816"
-     },
-     {
-      "trade": "ميندور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "SC",
-      "conc": "48",
-      "rate": "450سم/3فدان",
-      "phi": 60,
-      "reg_no": "2471"
-     },
-     {
-      "trade": "نوفاجاب 1",
-      "active": "Aclonifen",
-      "active_ar": "أكلونيفين",
-      "form": "SC",
-      "conc": "60",
-      "rate": "500سم/3فدان",
-      "phi": 60,
-      "reg_no": "5448"
-     },
-     {
-      "trade": "هت كور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WP",
-      "conc": "70",
-      "rate": "300جم /فدان",
-      "phi": 60
-     }
-    ],
-    "products_note": "",
-    "img": "images/photos/species/ralstonia-solanacearum.jpg"
    },
    {
     "id": "verticillium_wilt",
@@ -9853,8 +9374,8 @@
     "img2": "images/disease-crops/cucumber-gray-mold-2.webp?v=571"
    },
    {
-    "id": "العنكبوت-الاحمر",
-    "name_ar": "العنكبوت الاحمر",
+    "id": "العنكبوت-الاحمر-الافه-الاااروسات",
+    "name_ar": "العنكبوت الأحمر الآفة الأآاروسات",
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
@@ -9867,6 +9388,112 @@
     },
     "control_extra": [],
     "products": [
+     {
+      "trade": "أبالس",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "8",
+      "rate": "50سم /3فدان",
+      "phi": 3,
+      "reg_no": "3246"
+     },
+     {
+      "trade": "إراديكون",
+      "active": "Hexythiazox",
+      "active_ar": "هيكسيثيازوكس",
+      "form": "EC",
+      "conc": "5",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 3,
+      "reg_no": "3249"
+     },
+     {
+      "trade": "ابازين",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "1.8",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 3,
+      "reg_no": "1899"
+     },
+     {
+      "trade": "ابازين سوبر",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "1.8",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "افدال هيكزرن",
+      "active": "Hexythiazox",
+      "active_ar": "هيكسيثيازوكس",
+      "form": "EC",
+      "conc": "5",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "اناتولى",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "1.8",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 7,
+      "reg_no": "4941"
+     },
+     {
+      "trade": "اورجامكتني",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "1.8",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "برنس",
+      "active": "Hexythiazox",
+      "active_ar": "هيكسيثيازوكس",
+      "form": "EC",
+      "conc": "10",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 7,
+      "reg_no": "1648"
+     },
+     {
+      "trade": "داش",
+      "active": "Hexythiazox",
+      "active_ar": "هيكسيثيازوكس",
+      "form": "EC",
+      "conc": "5",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 7,
+      "reg_no": "5421"
+     },
+     {
+      "trade": "سوبر فريمكس",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "5",
+      "rate": "15 سم3/100 لتر ماء",
+      "phi": 3
+     },
+     {
+      "trade": "—",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "1.8",
+      "rate": "100لرت ماء معدل 40سم/3",
+      "phi": 7,
+      "reg_no": "1093"
+     },
      {
       "trade": "أرت مكتني",
       "active": "Abamectin",
@@ -10080,131 +9707,6 @@
       "rate": "40 سم3/100 لتر ماء",
       "phi": 6,
       "reg_no": "5161"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/beans-spider-mite.webp?v=609"
-   },
-   {
-    "id": "العنكبوت-الاحمر-الافه-الاااروسات",
-    "name_ar": "العنكبوت الأحمر الآفة الأآاروسات",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "بقع صفراء دقيقة (تنقيط) على سطح الورقة العلوي،\nالسطح السفلي مغطى بخيوط عنكبوتية دقيقة وبأطوار الحشرة المختلفة،\nالأوراق المصابة تجف وتتحول إلى اللون البني ثم تتساقط،\nالإصابة تبدأ في بؤر جافة متربة وعلى حواف الحقل ثم تنتشر،\nفي المحاصيل الثمرية يظهر تشوه وتصلب في الثمار الصغيرة.",
-    "timing": "ينتشر في الجو الحار الجاف؛ الفحص الدوري من أسفل الأوراق بداية من منتصف الموسم.",
-    "control": {
-     "cultural": "إزالة الحشائش، الرش بالماء لغسل الأتربة عن الأوراق، تجنب الإفراط في التسميد النيتروجيني، وإزالة البؤر المصابة أول ما تظهر.",
-     "biological": "المفترسات الأكاروسية مثل Phytoseiulus persimilis ومستحضرات الفطريات الممرضة للحشرات، وتُستخدم مبكراً قبل ارتفاع التعداد.",
-     "chemical": "أكاروسات متخصصة من مجموعات IRAC مختلفة مع تبديلها بين الرشات، والرش على السطح السفلي للأوراق، ومراعاة فترة الأمان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أبالس",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "8",
-      "rate": "50سم /3فدان",
-      "phi": 3,
-      "reg_no": "3246"
-     },
-     {
-      "trade": "إراديكون",
-      "active": "Hexythiazox",
-      "active_ar": "هيكسيثيازوكس",
-      "form": "EC",
-      "conc": "5",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 3,
-      "reg_no": "3249"
-     },
-     {
-      "trade": "ابازين",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "1.8",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 3,
-      "reg_no": "1899"
-     },
-     {
-      "trade": "ابازين سوبر",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "1.8",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
-     },
-     {
-      "trade": "افدال هيكزرن",
-      "active": "Hexythiazox",
-      "active_ar": "هيكسيثيازوكس",
-      "form": "EC",
-      "conc": "5",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
-     },
-     {
-      "trade": "اناتولى",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "1.8",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "4941"
-     },
-     {
-      "trade": "اورجامكتني",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "1.8",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
-     },
-     {
-      "trade": "برنس",
-      "active": "Hexythiazox",
-      "active_ar": "هيكسيثيازوكس",
-      "form": "EC",
-      "conc": "10",
-      "rate": "20 سم3/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "1648"
-     },
-     {
-      "trade": "داش",
-      "active": "Hexythiazox",
-      "active_ar": "هيكسيثيازوكس",
-      "form": "EC",
-      "conc": "5",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "5421"
-     },
-     {
-      "trade": "سوبر فريمكس",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "5",
-      "rate": "15 سم3/100 لتر ماء",
-      "phi": 3
-     },
-     {
-      "trade": "—",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "1.8",
-      "rate": "100لرت ماء معدل 40سم/3",
-      "phi": 7,
-      "reg_no": "1093"
      }
     ],
     "products_note": "",
@@ -10892,34 +10394,6 @@
   "status": "محدود",
   "entries": [
    {
-    "id": "دوده-ورق",
-    "name_ar": "دودة ورق",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق،\nالإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة من بعضها ثم تنتشر،\nاليرقات الصغيرة تتجمع على السطح السفلي للورقة وتقرض البشرة فقط، والكبيرة تقطع الورقة بالكامل،\nفي المحاصيل الثمرية تقرض الأوراق والبراعم وقد تحفر في الثمار الطرية القريبة من سطح التربة.",
-    "timing": "يزداد النشاط من مايو حتى أكتوبر، والأجيال تتتابع في الجو الدافئ؛ الفحص يبدأ بعد الإنبات وأثناء تكوين الأوراق الجديدة.",
-    "control": {
-     "cultural": "حرث وتشميس التربة قبل الزراعة لقتل العذارى، إزالة بقايا المحصول والحشائش العائلة، تجميع اليرقات باليد في البؤر الأولى، ومكافحة الحشائش التي تكون عائلاً بديلاً.",
-     "biological": "مستحضرات Bacillus thuringiensis والمصائد الفرمونية والضوئية، مع تشجيع الطفيليات والمفترسات، وتُستخدم عند انخفاض التعداد وفي الأجيال الأولى.",
-     "chemical": "الرش عند تجاوز العتبة الاقتصادية بالمبيدات الموصى بها على المحصول في بيانات لجنة مبيدات الآفات الزراعية، مع التبديل بين مجموعات IRAC لتأخير المقاومة ومراعاة فترة الأمان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "روبيك",
-      "active": "Acetamiprid + Bifenthrin + Pyriproxyfen",
-      "active_ar": "أسيتامبريد + بيفنثرين + بيريبروكسيفين",
-      "form": "WP",
-      "conc": "50",
-      "rate": "25 جم/100 لتر ماء",
-      "reg_no": "3303"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/spinach-armyworm-larvae.webp?v=604"
-   },
-   {
     "id": "دوده-ورق-القطن",
     "name_ar": "دودة ورق القطن",
     "name_en": "",
@@ -10944,6 +10418,15 @@
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
       "phi": 5
+     },
+     {
+      "trade": "روبيك",
+      "active": "Acetamiprid + Bifenthrin + Pyriproxyfen",
+      "active_ar": "أسيتامبريد + بيفنثرين + بيريبروكسيفين",
+      "form": "WP",
+      "conc": "50",
+      "rate": "25 جم/100 لتر ماء",
+      "reg_no": "3303"
      }
     ],
     "products_note": "",
@@ -11006,24 +10489,6 @@
     "img": "images/disease-crops/tomato-magnesium-deficiency.webp?v=571"
    },
    {
-    "id": "citrus_rust_mite",
-    "name_ar": "الحلم الدودي",
-    "name_en": "Citrus rust mite",
-    "scientific": "Phyllocoptruta oleivora",
-    "kind": "أكاروس",
-    "symptoms": "يصيب السطح السفلي للأوراق وخاصة الغضة ويمتص عصارتها فتتجعد مع بقع برونزية غامقة،\nوتتوقف الأوراق الحديثة عن النمو.\nعند انتقاله إلى الثمار الصغيرة تظهر بقع صدفية تعم الثمرة في الإصابة الشديدة وتصغر الثمار.\nفي الليمون تظهر على الثمار بقع فضية بيضاء ولهذا يسمى أكاروس الموالح الفضي.\nوعلى الثوم تظهر خطوط صفراء طولية والورقة ملتفة على نفسها.",
-    "timing": "المكافحة عند وجود 5 أفراد أو أكثر على الورقة الواحدة، ويتم العلاج بمجرد ظهور الأعراض على الأوراق وقبل انتقال الأفراد للثمار.",
-    "control": {
-     "cultural": "الاهتمام بالمناطق المظللة من الشجرة (بداية الإصابة)، ومقاومة الأعشاب النجيلية لأنها عوائل أساسية، واستخدام شتلات سليمة.",
-     "biological": "الكبريت الميكروني هو أساس البرنامج الوقائي؛ ولا يوجد عدو حيوي موثق بكفاءة كافية.",
-     "chemical": "حسب النشرة الزراعية المصرية لزراعة وإنتاج الموالح: الفيرتميك بمعدل 180 سم3/600 لتر ماء، أو الأورتس بمعدل 300 جم/600 لتر ماء، أو الكبريت الميكروني بمعدل 1.5 كجم/600 لتر ماء. هذه معدلات نشرة إرشادية وليست من جدول المبيدات المعتمدة في بيانات الموقع التوصيات."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/tomato-russet-mite-damage.webp?v=590"
-   },
-   {
     "id": "cmv",
     "name_ar": "فيروس موزايك الخيار",
     "name_en": "Cucumber mosaic virus",
@@ -11076,323 +10541,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/nezara-viridula.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "إكسجار",
-      "active": "Quizalofop-P-ethyl",
-      "active_ar": "كيزالوفوب بي إيثيل",
-      "form": "EC",
-      "conc": "5",
-      "rate": "500سم/3فدان",
-      "phi": 45,
-      "reg_no": "5497"
-     },
-     {
-      "trade": "إيفدينس",
-      "active": "Clethodim + Rimsulfuron",
-      "active_ar": "كلوثوديم + ريم سلفورون",
-      "form": "EC",
-      "conc": "24",
-      "rate": "260سم/3فدان",
-      "phi": 45,
-      "reg_no": "4368"
-     },
-     {
-      "trade": "احلشائش احلولية النجيلية",
-      "active": "Quizalofop-P-ethyl",
-      "active_ar": "كيزالوفوب بي إيثيل",
-      "form": "EC",
-      "conc": "5",
-      "rate": "الأوراق 500سم/3فدان",
-      "phi": 30
-     },
-     {
-      "trade": "اسندا 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45",
-      "rate": "1.7 لتر/فدان",
-      "phi": 60,
-      "reg_no": "4662"
-     },
-     {
-      "trade": "باندا روك",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "conc": "45.5",
-      "rate": "1.5 لتر/فدان",
-      "phi": 55,
-      "reg_no": "3602"
-     },
-     {
-      "trade": "باندور",
-      "active": "Aclonifen",
-      "active_ar": "أكلونيفين",
-      "form": "SC",
-      "conc": "60",
-      "rate": "1.25 لتر/فدان",
-      "phi": 60,
-      "reg_no": "4475"
-     },
-     {
-      "trade": "بروند",
-      "active": "Rimsulfuron",
-      "active_ar": "ريم سلفورون",
-      "form": "EC",
-      "conc": "25",
-      "rate": "35جم/فدان",
-      "phi": 50,
-      "reg_no": "1711"
-     },
-     {
-      "trade": "بيندا كلري 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45",
-      "rate": "1.7 لتر/فدان",
-      "phi": 55,
-      "reg_no": "3090"
-     },
-     {
-      "trade": "بيوبج دمي",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "250سم /فدان",
-      "phi": 55,
-      "reg_no": "5110"
-     },
-     {
-      "trade": "تاندرا",
-      "active": "Propaquizafop",
-      "active_ar": "بروباكيزافوب",
-      "form": "EC",
-      "conc": "10",
-      "rate": "350سم/3فدان",
-      "phi": 45,
-      "reg_no": "1708"
-     },
-     {
-      "trade": "توينكل",
-      "active": "Fenoxaprop-P-ethyl + Clethodim",
-      "active_ar": "فينوكسابروب بي إيثيل + كلوثوديم",
-      "form": "EC",
-      "conc": "7.5",
-      "rate": "500سم/3فدان",
-      "phi": 45,
-      "reg_no": "3187"
-     },
-     {
-      "trade": "جروستوب 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "50",
-      "rate": "1.7 لتر/فدان",
-      "phi": 60,
-      "reg_no": "1487"
-     },
-     {
-      "trade": "دياموندمي",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "36",
-      "rate": "400سم/3فدان",
-      "phi": 50,
-      "reg_no": "4916"
-     },
-     {
-      "trade": "رسبكت 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45",
-      "rate": "2 لتر/فدان",
-      "phi": 45,
-      "reg_no": "2371"
-     },
-     {
-      "trade": "سلكت سوبر",
-      "active": "Clethodim + Haloxyfop-P-methyl",
-      "active_ar": "كلوثوديم + هالوكسي فوب بي ميثيل",
-      "form": "EC",
-      "conc": "12.5",
-      "rate": "500سم/3فدان",
-      "phi": 25
-     },
-     {
-      "trade": "سنكور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "SC",
-      "conc": "60",
-      "rate": "350سم/3فدان",
-      "phi": 45,
-      "reg_no": "1687"
-     },
-     {
-      "trade": "سنيور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WP",
-      "conc": "70",
-      "rate": "300جم/فدان",
-      "phi": 15,
-      "reg_no": "1133"
-     },
-     {
-      "trade": "سونبوك",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "250سم/3فدان",
-      "phi": 45,
-      "reg_no": "5288"
-     },
-     {
-      "trade": "سيكريت",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "12",
-      "rate": "500سم/3فدان",
-      "phi": 45,
-      "reg_no": "1650"
-     },
-     {
-      "trade": "سينساتيو 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45",
-      "rate": "1.7 لتر/فدان",
-      "phi": 55,
-      "reg_no": "3004"
-     },
-     {
-      "trade": "شورت كت",
-      "active": "Rimsulfuron",
-      "active_ar": "ريم سلفورون",
-      "form": "OD",
-      "conc": "15",
-      "rate": "500سم/3فدان",
-      "phi": 50,
-      "reg_no": "3439"
-     },
-     {
-      "trade": "صنوديوم سوبر",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "12.5",
-      "rate": "500سم /فدان",
-      "phi": 60
-     },
-     {
-      "trade": "عريضة وضيقة",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "WP",
-      "conc": "70",
-      "rate": "1.5 لتر/فدان",
-      "reg_no": "1156"
-     },
-     {
-      "trade": "فريد يكور 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WG",
-      "conc": "70",
-      "rate": "300جم/فدان",
-      "phi": 45
-     },
-     {
-      "trade": "كماكس",
-      "active": "Clethodim + Rimsulfuron",
-      "active_ar": "كلوثوديم + ريم سلفورون",
-      "form": "OD",
-      "conc": "15",
-      "rate": "250سم/3فدان",
-      "phi": 45,
-      "reg_no": "3615"
-     },
-     {
-      "trade": "متوزين 1",
-      "active": "Metribuzin",
-      "active_ar": "ميتربيوزين",
-      "form": "WP",
-      "conc": "70",
-      "rate": "300جم/فدان",
-      "phi": 45,
-      "reg_no": "1512"
-     },
-     {
-      "trade": "موست 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45.5",
-      "rate": "1.7 لتر/فدان",
-      "phi": 60,
-      "reg_no": "4606"
-     },
-     {
-      "trade": "ميثا -تومب 2",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "33",
-      "rate": "2 لتر/فدان",
-      "phi": 70
-     },
-     {
-      "trade": "يونيمارك 1",
-      "active": "Metribuzin + Clethodim",
-      "active_ar": "ميتربيوزين + كلوثوديم",
-      "form": "WG",
-      "conc": "70",
-      "rate": "300جم/فدان",
-      "phi": 45,
-      "reg_no": "383"
-     },
-     {
-      "trade": "—",
-      "active": "Haloxyfop-P-methyl",
-      "active_ar": "هالوكسي فوب بي ميثيل",
-      "form": "EC",
-      "conc": "24",
-      "rate": "250سم /فدان",
-      "phi": 45
-     },
-     {
-      "trade": "—",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "50",
-      "rate": "1.7 لتر/فدان",
-      "phi": 50,
-      "reg_no": "5376"
-     }
-    ],
-    "products_note": "",
-    "img": "images/photos/species/ralstonia-solanacearum.jpg"
    },
    {
     "id": "tylcv",
@@ -11789,8 +10937,8 @@
     "img": "images/disease-crops/tomato-damping-off-root-rot.webp?v=620"
    },
    {
-    "id": "البياض-الدقيقي",
-    "name_ar": "البياض الدقيقى",
+    "id": "البياض-الدقيقي-علي-الطماطم",
+    "name_ar": "البياض الدقيقي على الطماطم",
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
@@ -12091,31 +11239,21 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/tomato-powdery-mildew-plant.webp?v=585"
-   },
-   {
-    "id": "البياض-الدقيقي-علي-الطماطم",
-    "name_ar": "البياض الدقيقي على الطماطم",
-    "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
-    "symptoms": "ورقة طماطم عليها بقع بيضاء مسحوقية على السطح العلوي.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
     "img": "images/disease-crops/tomato-powdery-mildew.webp"
    },
    {
     "id": "الحلم-الدودي-في-الطماطم",
     "name_ar": "الحلم الدودي في الطماطم",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Citrus rust mite",
+    "scientific": "Phyllocoptruta oleivora",
     "kind": "أكاروس",
-    "symptoms": "الاختزال من الدلائل التي تدل على الإصابة بالحلم الدودي،\nوعلى المهندس تحديد قدر الإصابة في الحقل.",
-    "timing": "",
-    "control": {},
+    "symptoms": "يصيب السطح السفلي للأوراق وخاصة الغضة ويمتص عصارتها فتتجعد مع بقع برونزية غامقة،\nوتتوقف الأوراق الحديثة عن النمو.\nعند انتقاله إلى الثمار الصغيرة تظهر بقع صدفية تعم الثمرة في الإصابة الشديدة وتصغر الثمار.\nفي الليمون تظهر على الثمار بقع فضية بيضاء ولهذا يسمى أكاروس الموالح الفضي.\nوعلى الثوم تظهر خطوط صفراء طولية والورقة ملتفة على نفسها.",
+    "timing": "المكافحة عند وجود 5 أفراد أو أكثر على الورقة الواحدة، ويتم العلاج بمجرد ظهور الأعراض على الأوراق وقبل انتقال الأفراد للثمار.",
+    "control": {
+     "cultural": "الاهتمام بالمناطق المظللة من الشجرة (بداية الإصابة)، ومقاومة الأعشاب النجيلية لأنها عوائل أساسية، واستخدام شتلات سليمة.",
+     "biological": "الكبريت الميكروني هو أساس البرنامج الوقائي؛ ولا يوجد عدو حيوي موثق بكفاءة كافية.",
+     "chemical": "حسب النشرة الزراعية المصرية لزراعة وإنتاج الموالح: الفيرتميك بمعدل 180 سم3/600 لتر ماء، أو الأورتس بمعدل 300 جم/600 لتر ماء، أو الكبريت الميكروني بمعدل 1.5 كجم/600 لتر ماء. هذه معدلات نشرة إرشادية وليست من جدول المبيدات المعتمدة في بيانات الموقع التوصيات."
+    },
     "control_extra": [
      "إزالة الأجزاء المصابة والتخلص منها بعيداً عن الحقل.",
      "تهوية المكان وتقليل الرطوبة حول النبات.",
@@ -15118,8 +14256,8 @@
     "symptoms_source": "مزرعة عيون الياسمين — دودة اللوز الأمريكية: https://eyesofjasmine.com/ar/knowledge-base/pests/cotton-bollworm-old-world-bollworm-53fd9488-cf16-4448-b601-0c28c060c911"
    },
    {
-    "id": "دوده-ورق",
-    "name_ar": "دودة ورق",
+    "id": "دوده-ورق-القطن",
+    "name_ar": "دودة ورق القطن",
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
@@ -15132,6 +14270,54 @@
     },
     "control_extra": [],
     "products": [
+     {
+      "trade": "اكيوت WG%5.7",
+      "active": "Emamectin benzoate",
+      "rate": "60 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "بيليو EC%50",
+      "active": "Pyridalyl",
+      "rate": "100 سم3/فدان",
+      "phi": 2
+     },
+     {
+      "trade": "تاكومى WG%20",
+      "active": "Flubendiamide",
+      "rate": "100 جم/فدان",
+      "phi": 7
+     },
+     {
+      "trade": "تريسر SC%24",
+      "active": "Spinosad",
+      "rate": "50 سم3/فدان (فقس حديث)",
+      "phi": 3
+     },
+     {
+      "trade": "جردانو EC%5",
+      "active": "Lufenuron",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 6
+     },
+     {
+      "trade": "ديفلوريت WP%25",
+      "active": "Diflubenzuron",
+      "rate": "70 جم/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "رتش SC%24",
+      "active": "Methoxyfenozide",
+      "rate": "37.5 سم3/100 لتر ماء",
+      "phi": 2
+     },
+     {
+      "trade": "روكسى EC%10",
+      "active": "Novaluron",
+      "rate": "200 سم3/فدان",
+      "phi": 3
+     },
      {
       "trade": "أتون كري",
       "active": "Emamectin benzoate",
@@ -15409,16 +14595,6 @@
       "rate": "60 جم/فدان",
       "phi": 5,
       "reg_no": "3676"
-     },
-     {
-      "trade": "راديسون",
-      "active": "Emamectin benzoate",
-      "active_ar": "إيمامكتين بنزوات",
-      "form": "SG",
-      "conc": "5.7",
-      "rate": "60 جم/فدان",
-      "phi": 7,
-      "reg_no": "3161"
      },
      {
       "trade": "راديسون",
@@ -15784,73 +14960,6 @@
       "active_ar": "إيمامكتين بنزوات",
       "rate": "لرت ماء100/ سم80",
       "phi": 5
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/tomato-armyworm.webp?v=571"
-   },
-   {
-    "id": "دوده-ورق-القطن",
-    "name_ar": "دودة ورق القطن",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق،\nالإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة من بعضها ثم تنتشر،\nاليرقات الصغيرة تتجمع على السطح السفلي للورقة وتقرض البشرة فقط، والكبيرة تقطع الورقة بالكامل،\nفي المحاصيل الثمرية تقرض الأوراق والبراعم وقد تحفر في الثمار الطرية القريبة من سطح التربة.",
-    "timing": "يزداد النشاط من مايو حتى أكتوبر، والأجيال تتتابع في الجو الدافئ؛ الفحص يبدأ بعد الإنبات وأثناء تكوين الأوراق الجديدة.",
-    "control": {
-     "cultural": "حرث وتشميس التربة قبل الزراعة لقتل العذارى، إزالة بقايا المحصول والحشائش العائلة، تجميع اليرقات باليد في البؤر الأولى، ومكافحة الحشائش التي تكون عائلاً بديلاً.",
-     "biological": "مستحضرات Bacillus thuringiensis والمصائد الفرمونية والضوئية، مع تشجيع الطفيليات والمفترسات، وتُستخدم عند انخفاض التعداد وفي الأجيال الأولى.",
-     "chemical": "الرش عند تجاوز العتبة الاقتصادية بالمبيدات الموصى بها على المحصول في بيانات لجنة مبيدات الآفات الزراعية، مع التبديل بين مجموعات IRAC لتأخير المقاومة ومراعاة فترة الأمان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "اكيوت WG%5.7",
-      "active": "Emamectin benzoate",
-      "rate": "60 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "بيليو EC%50",
-      "active": "Pyridalyl",
-      "rate": "100 سم3/فدان",
-      "phi": 2
-     },
-     {
-      "trade": "تاكومى WG%20",
-      "active": "Flubendiamide",
-      "rate": "100 جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "تريسر SC%24",
-      "active": "Spinosad",
-      "rate": "50 سم3/فدان (فقس حديث)",
-      "phi": 3
-     },
-     {
-      "trade": "جردانو EC%5",
-      "active": "Lufenuron",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 6
-     },
-     {
-      "trade": "ديفلوريت WP%25",
-      "active": "Diflubenzuron",
-      "rate": "70 جم/100 لتر ماء",
-      "phi": 7
-     },
-     {
-      "trade": "رتش SC%24",
-      "active": "Methoxyfenozide",
-      "rate": "37.5 سم3/100 لتر ماء",
-      "phi": 2
-     },
-     {
-      "trade": "روكسى EC%10",
-      "active": "Novaluron",
-      "rate": "200 سم3/فدان",
-      "phi": 3
      }
     ],
     "products_note": "",
@@ -17294,24 +16403,6 @@
     "img": "images/photos/species/ralstonia-solanacearum.jpg"
    },
    {
-    "id": "citrus_rust_mite",
-    "name_ar": "الحلم الدودي",
-    "name_en": "Citrus rust mite",
-    "scientific": "Phyllocoptruta oleivora",
-    "kind": "أكاروس",
-    "symptoms": "يصيب السطح السفلي للأوراق وخاصة الغضة ويمتص عصارتها فتتجعد مع بقع برونزية غامقة،\nوتتوقف الأوراق الحديثة عن النمو.\nعند انتقاله إلى الثمار الصغيرة تظهر بقع صدفية تعم الثمرة في الإصابة الشديدة وتصغر الثمار.\nفي الليمون تظهر على الثمار بقع فضية بيضاء ولهذا يسمى أكاروس الموالح الفضي.\nوعلى الثوم تظهر خطوط صفراء طولية والورقة ملتفة على نفسها.",
-    "timing": "المكافحة عند وجود 5 أفراد أو أكثر على الورقة الواحدة، ويتم العلاج بمجرد ظهور الأعراض على الأوراق وقبل انتقال الأفراد للثمار.",
-    "control": {
-     "cultural": "الاهتمام بالمناطق المظللة من الشجرة (بداية الإصابة)، ومقاومة الأعشاب النجيلية لأنها عوائل أساسية، واستخدام شتلات سليمة.",
-     "biological": "الكبريت الميكروني هو أساس البرنامج الوقائي؛ ولا يوجد عدو حيوي موثق بكفاءة كافية.",
-     "chemical": "حسب النشرة الزراعية المصرية لزراعة وإنتاج الموالح: الفيرتميك بمعدل 180 سم3/600 لتر ماء، أو الأورتس بمعدل 300 جم/600 لتر ماء، أو الكبريت الميكروني بمعدل 1.5 كجم/600 لتر ماء. هذه معدلات نشرة إرشادية وليست من جدول المبيدات المعتمدة في بيانات الموقع التوصيات."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/pepper-broad-mite.webp"
-   },
-   {
     "id": "cmv",
     "name_ar": "فيروس موزايك الخيار",
     "name_en": "Cucumber mosaic virus",
@@ -17840,9 +16931,13 @@
     "name_en": "Broad mite",
     "scientific": "Polyphagotarsonemus latus",
     "kind": "أكاروس",
-    "symptoms": "تغير لون الأوراق الحديثة وتجعدها وتبرعمها، مع توقف النمو عند القمة.\nتقدير شدة الإصابة في الحقل هو ما يؤكدها.",
-    "timing": "",
-    "control": {},
+    "symptoms": "يصيب السطح السفلي للأوراق وخاصة الغضة ويمتص عصارتها فتتجعد مع بقع برونزية غامقة،\nوتتوقف الأوراق الحديثة عن النمو.\nعند انتقاله إلى الثمار الصغيرة تظهر بقع صدفية تعم الثمرة في الإصابة الشديدة وتصغر الثمار.\nفي الليمون تظهر على الثمار بقع فضية بيضاء ولهذا يسمى أكاروس الموالح الفضي.\nوعلى الثوم تظهر خطوط صفراء طولية والورقة ملتفة على نفسها.",
+    "timing": "المكافحة عند وجود 5 أفراد أو أكثر على الورقة الواحدة، ويتم العلاج بمجرد ظهور الأعراض على الأوراق وقبل انتقال الأفراد للثمار.",
+    "control": {
+     "cultural": "الاهتمام بالمناطق المظللة من الشجرة (بداية الإصابة)، ومقاومة الأعشاب النجيلية لأنها عوائل أساسية، واستخدام شتلات سليمة.",
+     "biological": "الكبريت الميكروني هو أساس البرنامج الوقائي؛ ولا يوجد عدو حيوي موثق بكفاءة كافية.",
+     "chemical": "حسب النشرة الزراعية المصرية لزراعة وإنتاج الموالح: الفيرتميك بمعدل 180 سم3/600 لتر ماء، أو الأورتس بمعدل 300 جم/600 لتر ماء، أو الكبريت الميكروني بمعدل 1.5 كجم/600 لتر ماء. هذه معدلات نشرة إرشادية وليست من جدول المبيدات المعتمدة في بيانات الموقع التوصيات."
+    },
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-broad-mite.webp"
@@ -17926,38 +17021,6 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/pepper-alternaria-fruit-rot.jpg"
-   },
-   {
-    "id": "تعفن-الريزوكتونيا-في-الفلفل",
-    "name_ar": "تعفن الريزوكتونيا (الساق والجذر والثمرة)",
-    "name_en": "Rhizoctonia stem, root and fruit rot",
-    "scientific": "Rhizoctonia solani",
-    "kind": "مرض فطري",
-    "symptoms": "لطع بنية غامقة غائرة على الساق عند سطح التربة، والقشرة بتتقشر بسهولة والجذور بتبقى بنية متعفنة. في الشتلات بيبان كموت بادرات. النباتات المصابة بتبقى أصغر وضعيفة ومش بتكمل، والثمار الملامسة للتربة بتتعفن.",
-    "timing": "تربة رطبة وحرارة معتدلة، وزراعة كثيفة أو تلامس الساق مع تربة مبلولة؛ الفطر بيعيش في التربة وبقايا المحصول كأجسام متحملة لسنين.",
-    "control": {
-     "cultural": "تربة وصواني شتل نضيفة، دورة زراعية، تجنب الزراعة العميقة وتلامس الساق بالتربة الرطبة، تحسين الصرف، وإزالة النباتات المصابة."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/pepper-rhizoctonia.jpg"
-   },
-   {
-    "id": "العفن-السكليروتيني-في-الفلفل",
-    "name_ar": "العفن السكليروتيني",
-    "name_en": "Sclerotinia rot",
-    "scientific": "Sclerotinia sclerotiorum / S. minor",
-    "kind": "مرض فطري",
-    "symptoms": "تعفن بني فاتح بينتشر بسرعة على الساق والثمرة، وعليه نمو أبيض قطني كثيف، وجواه أجسام سوداء صلبة زي حبوب الفلفل الأسود (سكليروشيا). الأجزاء المصابة بتلين والنبات بيدبل ويموت.",
-    "timing": "الجو البارد الرطب؛ جفاف سطح التربة وترطيبه تاني بينشط السكليروشيا القريبة من السطح عشان تطلع الميسيليوم. بيعيش في التربة وبقايا المحصول سنين.",
-    "control": {
-     "cultural": "دورة زراعية مع حبوب، التخلص من بقايا المحصول، تحسين الصرف والتهوية، تجنب الري الغزير، وزراعة على مصاطب عالية."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/pepper-sclerotinia.jpg"
    }
   ],
   "gallery": [
@@ -18258,106 +17321,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "إليكشن",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 60,
-      "reg_no": "3933"
-     },
-     {
-      "trade": "الحشائش الحولية عريضة األوراق والنجيلية",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "33",
-      "rate": "2 لتر/فدان",
-      "phi": 50,
-      "reg_no": "4481"
-     },
-     {
-      "trade": "جولكت جولد",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "12",
-      "rate": "500سم/3فدان",
-      "phi": 50,
-      "reg_no": "4229"
-     },
-     {
-      "trade": "ماتكار",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 60,
-      "reg_no": "4771"
-     },
-     {
-      "trade": "ماكس",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 60,
-      "reg_no": "3767"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/cabbage-b182.webp?v=292"
-   },
-   {
-    "id": "ابو-دقيق",
-    "name_ar": "أبو دقيق",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أبهولد",
-      "active": "Spinetoram + Methoxyfenozide",
-      "active_ar": "سبينيتورام + ميثوكسي فينوزيد",
-      "form": "SC",
-      "conc": "36",
-      "rate": "100سم/3فدان",
-      "phi": 10,
-      "reg_no": "2406"
-     },
-     {
-      "trade": "فينوزيد",
-      "active": "Methoxyfenozide",
-      "active_ar": "ميثوكسي فينوزيد",
-      "form": "SC",
-      "conc": "24",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "4264"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/cabbage-b179.webp?v=620"
-   },
-   {
     "id": "ابو-دقيق-الكرنب",
     "name_ar": "ابو دقيق الكرنب",
     "name_en": "",
@@ -18383,6 +17346,26 @@
       "active": "Methoxyfenozide",
       "rate": "25 سم3/100 لتر ماء",
       "phi": 10
+     },
+     {
+      "trade": "أبهولد",
+      "active": "Spinetoram + Methoxyfenozide",
+      "active_ar": "سبينيتورام + ميثوكسي فينوزيد",
+      "form": "SC",
+      "conc": "36",
+      "rate": "100سم/3فدان",
+      "phi": 10,
+      "reg_no": "2406"
+     },
+     {
+      "trade": "فينوزيد",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "form": "SC",
+      "conc": "24",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "4264"
      }
     ],
     "products_note": "",
@@ -19528,59 +18511,6 @@
   "status": "محدود",
   "entries": [
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "أزورين",
-      "active": "Azoxystrobin",
-      "active_ar": "أزوكسيستروبين",
-      "form": "SC",
-      "conc": "25",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "4192"
-     },
-     {
-      "trade": "أسيتاشو",
-      "active": "Acetamiprid",
-      "active_ar": "أسيتامبريد",
-      "form": "WG",
-      "conc": "70",
-      "rate": "50جم/فدان",
-      "phi": 15
-     },
-     {
-      "trade": "إستيصن",
-      "active": "Acetamiprid",
-      "active_ar": "أسيتامبريد",
-      "form": "WG",
-      "conc": "70",
-      "rate": "50جم/فدان",
-      "phi": 7
-     },
-     {
-      "trade": "االباما",
-      "active": "Tebuconazole + Sulfur",
-      "active_ar": "تيبوكونازول + كبريت",
-      "form": "WG",
-      "conc": "75",
-      "rate": "175 جم/100 لتر ماء",
-      "phi": 7,
-      "reg_no": "4879"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/lubia-b168.webp?v=292"
-   },
-   {
     "id": "المن",
     "name_ar": "المن",
     "name_en": "",
@@ -19676,158 +18606,6 @@
   "section": "field",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "2 % 40",
-      "active": "Clodinafop-butyl",
-      "form": "WP",
-      "conc": "40",
-      "rate": "250جم /فدان 3176",
-      "phi": 100
-     },
-     {
-      "trade": "2 % 50.5",
-      "active": "Thiobencarb",
-      "active_ar": "ثيوبينكارب",
-      "form": "EC",
-      "conc": "50.5",
-      "rate": "2 لتر/فدان",
-      "phi": 100,
-      "reg_no": "4643"
-     },
-     {
-      "trade": "ساناتوب 2",
-      "active": "Thiobencarb",
-      "active_ar": "ثيوبينكارب",
-      "form": "EC",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 100,
-      "reg_no": "3659"
-     },
-     {
-      "trade": "سبادا",
-      "active": "Fenoxasulfone + Carfentrazone-ethyl",
-      "active_ar": "فينوكساسلفون + كارفنترازون إيثيل",
-      "form": "WG",
-      "conc": "75",
-      "rate": "100جم/فدان",
-      "phi": 100,
-      "reg_no": "4560"
-     },
-     {
-      "trade": "سيهالوزد 3",
-      "active": "Cyhalofop butyl",
-      "active_ar": "سيهالوفوب بيوتيل",
-      "form": "EC",
-      "conc": "10",
-      "rate": "1.5 لتر/فدان",
-      "phi": 100,
-      "reg_no": "4179"
-     },
-     {
-      "trade": "شنيل -بلس",
-      "active": "Carfentrazone-ethyl + Thiobencarb",
-      "active_ar": "كارفنترازون إيثيل + ثيوبينكارب",
-      "form": "EC",
-      "conc": "50.5",
-      "rate": "2 لتر/فدان",
-      "phi": 110,
-      "reg_no": "302"
-     },
-     {
-      "trade": "شنيل اكسرتا",
-      "active": "Thiobencarb",
-      "active_ar": "ثيوبينكارب",
-      "form": "EC",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 120
-     },
-     {
-      "trade": "شنيل اكسرتا 2",
-      "active": "Thiobencarb",
-      "active_ar": "ثيوبينكارب",
-      "form": "EC",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 100,
-      "reg_no": "3760"
-     },
-     {
-      "trade": "كانتا لوكر 3",
-      "active": "Cyhalofop butyl",
-      "active_ar": "سيهالوفوب بيوتيل",
-      "form": "EW",
-      "conc": "10",
-      "rate": "1.2 لتر/فدان",
-      "phi": 100,
-      "reg_no": "3441"
-     },
-     {
-      "trade": "كفروساترين",
-      "active": "Thiobencarb",
-      "active_ar": "ثيوبينكارب",
-      "form": "EC",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 20,
-      "reg_no": "267"
-     },
-     {
-      "trade": "كفروساترين 2",
-      "active": "Thiobencarb + Penoxsulam + Bispyribac sodium",
-      "active_ar": "ثيوبينكارب + بينوكسولام",
-      "form": "EC",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 20,
-      "reg_no": "267"
-     },
-     {
-      "trade": "كنجارد 1",
-      "active": "Quinclorac",
-      "active_ar": "كينكلوراك",
-      "form": "WG",
-      "conc": "75",
-      "rate": "200جم /فدان",
-      "phi": 100,
-      "reg_no": "1922"
-     },
-     {
-      "trade": "كيلكات 1",
-      "active": "Quinclorac",
-      "active_ar": "كينكلوراك",
-      "form": "WG",
-      "conc": "75",
-      "rate": "300جم /فدان",
-      "phi": 110,
-      "reg_no": "5104"
-     },
-     {
-      "trade": "—",
-      "active": "Bispyribac sodium + Cyhalofop butyl",
-      "active_ar": "سيهالوفوب بيوتيل",
-      "form": "EC",
-      "conc": "50",
-      "rate": "روزيتا 600 2% )2( OD %14سم /3فدان 3174",
-      "phi": 100,
-      "reg_no": "3174"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/rice-b42.webp?v=292"
-   },
    {
     "id": "التفحم-الكاذب",
     "name_ar": "التفحم الكاذب",
@@ -20904,41 +19682,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "بورسوت",
-      "active": "Imazethapyr",
-      "active_ar": "إيمازيثابير",
-      "form": "AS",
-      "conc": "10",
-      "rate": "400سم/3فدان",
-      "phi": 25,
-      "reg_no": "5118"
-     },
-     {
-      "trade": "كريب فلو",
-      "active": "Propyzamide",
-      "active_ar": "بروبيزاميد",
-      "form": "SC",
-      "conc": "40",
-      "rate": "1.25 لتر/فدان",
-      "phi": 30,
-      "reg_no": "2178"
-     }
-    ],
-    "products_note": "",
-    "img": "images/weeds/bermudagrass.jpg?v=291"
-   },
-   {
     "id": "weed-bermudagrass",
     "name_ar": "النجيل",
     "name_en": "Bermudagrass",
@@ -21155,245 +19898,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/sesamia-cretica.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "2 % 20",
-      "active": "Fluroxypyr meptyl",
-      "active_ar": "فلوروكسيبير مبتيل",
-      "form": "EC",
-      "conc": "20",
-      "rate": "200سم/3فدان",
-      "phi": 90,
-      "reg_no": "5481"
-     },
-     {
-      "trade": "4 % 50",
-      "active": "Terbuthylazine",
-      "active_ar": "تيربوثيلازين",
-      "form": "SC",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 90
-     },
-     {
-      "trade": "أتازان 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "WG",
-      "conc": "75",
-      "rate": "50جم/فدان",
-      "phi": 90,
-      "reg_no": "2129"
-     },
-     {
-      "trade": "اكتيف الرتا 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "OD",
-      "conc": "4",
-      "rate": "400سم/3فدان",
-      "phi": 90
-     },
-     {
-      "trade": "اميرجنت 2",
-      "active": "Fluroxypyr meptyl + Carfentrazone-ethyl + Florasulam",
-      "active_ar": "فلوروكسيبير مبتيل + كارفنترازون إيثيل + فلوراسولام",
-      "form": "EC",
-      "conc": "36",
-      "rate": "200سم/3فدان",
-      "phi": 90,
-      "reg_no": "75"
-     },
-     {
-      "trade": "انكانتو 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "OD",
-      "conc": "6",
-      "rate": "300سم/3فدان",
-      "phi": 90,
-      "reg_no": "5495"
-     },
-     {
-      "trade": "ايكويب 2 % 2.25 1361",
-      "active": "Isoxaflutole + Thiencarbazone-methyl",
-      "active_ar": "أيزوكسافلوتول + ثينكاربازون ميثيل",
-      "form": "OD",
-      "conc": "2.25",
-      "rate": "150سم /فدان",
-      "phi": 90,
-      "reg_no": "1361"
-     },
-     {
-      "trade": "ترينتا 4",
-      "active": "Terbuthylazine",
-      "active_ar": "تيربوثيلازين",
-      "form": "SE",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 90,
-      "reg_no": "5108"
-     },
-     {
-      "trade": "دراكيوال 2",
-      "active": "Fluroxypyr",
-      "active_ar": "فلوروكسيبير",
-      "form": "EC",
-      "conc": "20",
-      "rate": "200سم/3فدان",
-      "phi": 100,
-      "reg_no": "3057"
-     },
-     {
-      "trade": "دريبل 1",
-      "active": "Bentazone",
-      "active_ar": "بنتازون",
-      "form": "SL",
-      "conc": "48",
-      "rate": "750سم/3فدان",
-      "phi": 90,
-      "reg_no": "2024"
-     },
-     {
-      "trade": "دريبل إكس إل 1",
-      "active": "Bentazone",
-      "active_ar": "بنتازون",
-      "form": "SL",
-      "conc": "48",
-      "rate": "750سم/3فدان",
-      "phi": 90
-     },
-     {
-      "trade": "ساكورا 4",
-      "active": "Pyroxasulfone",
-      "active_ar": "بيروكساسلفون",
-      "form": "WG",
-      "conc": "85",
-      "rate": "120جم /فدان",
-      "phi": 90,
-      "reg_no": "4528"
-     },
-     {
-      "trade": "ستارين 2",
-      "active": "Fluroxypyr",
-      "active_ar": "فلوروكسيبير",
-      "form": "EC",
-      "conc": "20",
-      "rate": "200سم/3فدان",
-      "phi": 30,
-      "reg_no": "311"
-     },
-     {
-      "trade": "ستومب إكسرتا 4",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "CS",
-      "conc": "45.5",
-      "rate": "1.5 لتر/فدان"
-     },
-     {
-      "trade": "شيلد 2",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "OD",
-      "conc": "4",
-      "rate": "400سم/3فدان",
-      "phi": 90,
-      "reg_no": "2273"
-     },
-     {
-      "trade": "فاميا 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "SC",
-      "conc": "6",
-      "rate": "400سم/3فدان",
-      "phi": 90,
-      "reg_no": "5200"
-     },
-     {
-      "trade": "كانزا جارد 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "WG",
-      "conc": "75",
-      "rate": "50جم /فدان",
-      "phi": 90
-     },
-     {
-      "trade": "كليرن 2",
-      "active": "Fluroxypyr meptyl",
-      "active_ar": "فلوروكسيبير مبتيل",
-      "form": "EC",
-      "conc": "20",
-      "rate": "200سم/3فدان",
-      "phi": 90,
-      "reg_no": "2078"
-     },
-     {
-      "trade": "نيبوال 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "SC",
-      "conc": "6",
-      "rate": "400سم/3فدان",
-      "phi": 90,
-      "reg_no": "5060"
-     },
-     {
-      "trade": "هورى نوفا 2",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "OD",
-      "conc": "4",
-      "rate": "400سم/3فدان",
-      "phi": 90,
-      "reg_no": "5230"
-     },
-     {
-      "trade": "هورىتربو 4",
-      "active": "Terbuthylazine",
-      "active_ar": "تيربوثيلازين",
-      "form": "SE",
-      "conc": "50",
-      "rate": "2 لتر/فدان",
-      "phi": 90,
-      "reg_no": "5186"
-     },
-     {
-      "trade": "واد كورن 1",
-      "active": "Nicosulfuron",
-      "active_ar": "نيكوسلفورون",
-      "form": "WG",
-      "conc": "75",
-      "rate": "30جم /فدان",
-      "phi": 90,
-      "reg_no": "2792"
-     },
-     {
-      "trade": "—",
-      "active": "Fluroxypyr meptyl + Bentazone + Dicamba",
-      "active_ar": "فلوروكسيبير مبتيل + بنتازون + ديكامبا",
-      "form": "EC",
-      "conc": "84",
-      "rate": "1.5 لتر/فدان",
-      "phi": 90,
-      "reg_no": "750"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/maize-crop.webp?v=616"
    },
    {
     "id": "weed-barnyardgrass",
@@ -21651,62 +20155,6 @@
     "img2": "images/disease-crops/maize-downy-mildew-2.webp?v=569"
    },
    {
-    "id": "الحشائش-الحوليه-عريضه-الاوراق",
-    "name_ar": "الحشائش الحولية عريضة الاوراق",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشيشة",
-    "symptoms": "الحشائش تنافس المحصول على الماء والغذاء والضوء،\nانتشار سريع خلال أول 4-6 أسابيع من الزراعة وهي الفترة الحرجة،\nتجمع الحشائش حول الجور والخطوط وفي مسافات الري،\nتكون عائلاً بديلاً للآفات والفيروسات بين المواسم.",
-    "timing": "الفترة الحرجة للمكافحة من الإنبات حتى إغلاق المجموع الخضري.",
-    "control": {
-     "cultural": "حرث وعزيق، دورة زراعية، نظافة التقاوي ومصادر الري، وإزالة الحشائش قبل التزهير وتكوين البذور.",
-     "biological": "التغطية (mulch) والتزاحم مع محصول كثيف الحدود تقلل الإنبات.",
-     "chemical": "مبيدات ما قبل وبعد الإنبات المسجلة على المحصول حسب نوع الحشيشة، مع مراعاة انتقائية المستحضر وعمر المحصول."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "بروستار",
-      "active": "Bromoxynil octanoate + Thifensulfuron-methyl",
-      "active_ar": "بروموكسينيل أوكتانوات",
-      "form": "EC",
-      "conc": "25",
-      "rate": "1 لتر/فدان",
-      "phi": 100
-     },
-     {
-      "trade": "بريفيكت",
-      "active": "Nicosulfuron + Mesotrione + Terbuthylazine + Isoxaflutole",
-      "active_ar": "نيكوسلفورون + ميزوتريون + تيربوثيلازين + أيزوكسافلوتول",
-      "form": "WG",
-      "conc": "51",
-      "rate": "150جم/فدان",
-      "phi": 90,
-      "reg_no": "316"
-     },
-     {
-      "trade": "وايز واى",
-      "active": "Dicamba",
-      "active_ar": "ديكامبا",
-      "form": "SL",
-      "conc": "48",
-      "rate": "500سم/3فدان",
-      "phi": 90
-     },
-     {
-      "trade": "—",
-      "active": "Rimsulfuron",
-      "active_ar": "ريم سلفورون",
-      "form": "WG",
-      "conc": "34",
-      "rate": "120جم/فدان 4598",
-      "phi": 120
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/wheatweeds-b269-17.webp?v=292"
-   },
-   {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
     "name_ar": "الحشائش الحولية عريضة الأوراق والنجيلية",
     "name_en": "",
@@ -21896,6 +20344,43 @@
       "rate": "1.5 لتر/فدان",
       "phi": 90,
       "reg_no": "3297"
+     },
+     {
+      "trade": "بروستار",
+      "active": "Bromoxynil octanoate + Thifensulfuron-methyl",
+      "active_ar": "بروموكسينيل أوكتانوات",
+      "form": "EC",
+      "conc": "25",
+      "rate": "1 لتر/فدان",
+      "phi": 100
+     },
+     {
+      "trade": "بريفيكت",
+      "active": "Nicosulfuron + Mesotrione + Terbuthylazine + Isoxaflutole",
+      "active_ar": "نيكوسلفورون + ميزوتريون + تيربوثيلازين + أيزوكسافلوتول",
+      "form": "WG",
+      "conc": "51",
+      "rate": "150جم/فدان",
+      "phi": 90,
+      "reg_no": "316"
+     },
+     {
+      "trade": "وايز واى",
+      "active": "Dicamba",
+      "active_ar": "ديكامبا",
+      "form": "SL",
+      "conc": "48",
+      "rate": "500سم/3فدان",
+      "phi": 90
+     },
+     {
+      "trade": "—",
+      "active": "Rimsulfuron",
+      "active_ar": "ريم سلفورون",
+      "form": "WG",
+      "conc": "34",
+      "rate": "120جم/فدان 4598",
+      "phi": 120
      }
     ],
     "products_note": "",
@@ -22276,8 +20761,8 @@
     "symptoms_source": "Plantix — دودة الحشد الخريفية: https://plantix.net/ar/library/plant-diseases/600039/fall-armyworm/"
    },
    {
-    "id": "دوده-ورق",
-    "name_ar": "دوده ورق",
+    "id": "دوده-ورق-القطن",
+    "name_ar": "دودة ورق القطن",
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
@@ -22290,6 +20775,11 @@
     },
     "control_extra": [],
     "products": [
+     {
+      "trade": "ماتش EC%5",
+      "active": "Lufenuron",
+      "rate": "210 سم3/فدان"
+     },
      {
       "trade": "أمازون",
       "active": "Emamectin benzoate",
@@ -22460,15 +20950,6 @@
      },
      {
       "trade": "—",
-      "active": "Bacillus thuringiensis",
-      "active_ar": "باسيلس ثورنجينسيس",
-      "form": "WP",
-      "conc": "9.4",
-      "rate": "400جم/فدان",
-      "reg_no": "1387"
-     },
-     {
-      "trade": "—",
       "active": "Lambda-cyhalothrin",
       "active_ar": "لامبدا سيهالوثرين",
       "form": "EC",
@@ -22484,30 +20965,6 @@
       "conc": "20",
       "rate": "60سم/3فدان",
       "reg_no": "1404"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/maize-armyworm.webp?v=571"
-   },
-   {
-    "id": "دوده-ورق-القطن",
-    "name_ar": "دودة ورق القطن",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق،\nالإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة من بعضها ثم تنتشر،\nاليرقات الصغيرة تتجمع على السطح السفلي للورقة وتقرض البشرة فقط، والكبيرة تقطع الورقة بالكامل،\nفي المحاصيل الثمرية تقرض الأوراق والبراعم وقد تحفر في الثمار الطرية القريبة من سطح التربة.",
-    "timing": "يزداد النشاط من مايو حتى أكتوبر، والأجيال تتتابع في الجو الدافئ؛ الفحص يبدأ بعد الإنبات وأثناء تكوين الأوراق الجديدة.",
-    "control": {
-     "cultural": "حرث وتشميس التربة قبل الزراعة لقتل العذارى، إزالة بقايا المحصول والحشائش العائلة، تجميع اليرقات باليد في البؤر الأولى، ومكافحة الحشائش التي تكون عائلاً بديلاً.",
-     "biological": "مستحضرات Bacillus thuringiensis والمصائد الفرمونية والضوئية، مع تشجيع الطفيليات والمفترسات، وتُستخدم عند انخفاض التعداد وفي الأجيال الأولى.",
-     "chemical": "الرش عند تجاوز العتبة الاقتصادية بالمبيدات الموصى بها على المحصول في بيانات لجنة مبيدات الآفات الزراعية، مع التبديل بين مجموعات IRAC لتأخير المقاومة ومراعاة فترة الأمان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "ماتش EC%5",
-      "active": "Lufenuron",
-      "rate": "210 سم3/فدان"
      }
     ],
     "products_note": "",
@@ -23143,154 +21600,6 @@
     "img": "images/photos/species/nezara-viridula.jpg"
    },
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "إسم هارد",
-      "active": "Quizalofop-P-ethyl + Clethodim",
-      "active_ar": "كيزالوفوب بي إيثيل + كلوثوديم",
-      "form": "EC",
-      "conc": "20",
-      "rate": "125سم/3فدان",
-      "phi": 120,
-      "reg_no": "24"
-     },
-     {
-      "trade": "ايفرفوب",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "EC",
-      "conc": "15",
-      "rate": "1.5 لتر/فدان",
-      "phi": 60
-     },
-     {
-      "trade": "بابلو 2",
-      "active": "Quizalofop-P-ethyl + Fomesafen + Bentazone",
-      "active_ar": "كيزالوفوب بي إيثيل + بنتازون",
-      "form": "EC",
-      "conc": "24",
-      "rate": "1 لتر/فدان",
-      "phi": 90,
-      "reg_no": "3916"
-     },
-     {
-      "trade": "ترى توب",
-      "active": "Clethodim + Haloxyfop-P-methyl",
-      "active_ar": "كلوثوديم + هالوكسي فوب بي ميثيل",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 90
-     },
-     {
-      "trade": "تريباش",
-      "active": "Quizalofop-P-ethyl + Bentazone",
-      "active_ar": "كيزالوفوب بي إيثيل + بنتازون",
-      "form": "EC",
-      "conc": "5",
-      "rate": "500سم/3فدان",
-      "phi": 120,
-      "reg_no": "3922"
-     },
-     {
-      "trade": "تكنوسلت",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 90,
-      "reg_no": "4738"
-     },
-     {
-      "trade": "جراس كيل",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "EC",
-      "conc": "12.5",
-      "rate": "1 لتر/فدان",
-      "phi": 50
-     },
-     {
-      "trade": "فارينا",
-      "active": "Clethodim",
-      "active_ar": "كلوثوديم",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 70,
-      "reg_no": "3076"
-     },
-     {
-      "trade": "فرونت 2",
-      "active": "Diflufenican + Pendimethalin",
-      "active_ar": "ديفلوفينيكان + بنديميثالين",
-      "form": "SC",
-      "conc": "36",
-      "rate": "2.5 لتر/فدان",
-      "phi": 120,
-      "reg_no": "3380"
-     },
-     {
-      "trade": "فلوزيتوب سوير",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "EC",
-      "conc": "15",
-      "rate": "2 لتر/فدان",
-      "phi": 100
-     },
-     {
-      "trade": "فيوزيليد ماكس",
-      "active": "Fluazifop-P-butyl",
-      "active_ar": "فلوازيفوب بي بيوتيل",
-      "form": "EC",
-      "conc": "12.5",
-      "rate": "1.5 لتر/فدان"
-     },
-     {
-      "trade": "كليبنج",
-      "active": "Clethodim + Haloxyfop-P-methyl + Fomesafen",
-      "active_ar": "كلوثوديم + هالوكسي فوب بي ميثيل",
-      "form": "EC",
-      "conc": "24",
-      "rate": "500سم/3فدان",
-      "phi": 90,
-      "reg_no": "2899"
-     },
-     {
-      "trade": "موشن",
-      "active": "Quizalofop-P-ethyl + Clethodim",
-      "active_ar": "كيزالوفوب بي إيثيل + كلوثوديم",
-      "form": "EC",
-      "conc": "5",
-      "rate": "1 لتر/فدان",
-      "phi": 90,
-      "reg_no": "2136"
-     },
-     {
-      "trade": "—",
-      "active": "MCPA + Imazapic",
-      "active_ar": "إم سي بي إيه + إيمازابيك",
-      "form": "SL",
-      "conc": "31",
-      "rate": "400سم/3فدان 4583",
-      "phi": 90
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/peanut-b56.webp?v=292"
-   },
-   {
     "id": "اعفان-الثمار",
     "name_ar": "أعفان الثمار",
     "name_en": "",
@@ -23649,12 +21958,12 @@
     "img": "images/disease-crops/peanut-spider-mite.webp?v=598"
    },
    {
-    "id": "تبقع-الاوراق",
-    "name_ar": "تبقع الأوراق",
+    "id": "تبقع-الاوراق-السيركوسبوري-في-الفول-السوداني",
+    "name_ar": "تبقع الأوراق السيركوسبوري في الفول السوداني",
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
-    "symptoms": "تبقع الأوراق ‏(Leaf blotch)‏، ‏Cladosporium spp‏،\nمرض شائع في الكرات والبصل،\nأشد ضرراً في الظروف الباردة الرطبة من أكتوبر لأبريل،\nرغم إن الأعراض متشابهة في الشكل، البصل بيصيبه ‏C.\nallii-cepae‏ والكرات بيصيبها ‏C.\nallii‏،\nيقضي الشتاء على بقايا الأوراق المصابة،\nبقع بيضاوية مميزة بمراكز غامقة،\nوفي الآخر بتندمج وتعمل خطوط نخرية على الأوراق،\nالبقع الحديثة بيضاء خالص وممكن تشبه لسعة المواد الكيميائية",
+    "symptoms": "المسبب فطر من جنس ‏Cercospora‏ ‏(Mycosphaerella)‏، وله نوعان؛\nالأول يسبب التبقع المبكر للأوراق ‏C.\narachidicola‏ ويظهر بعد شهر من الزراعة،\nالأعراض: بقع سوداء على السطح السفلي للأوراق وهذا النوع هو الأخطر،\nومع تطور الإصابة تتساقط أوراق النبات فتبقى الأفرع شبه عارية،\nمن عوامل المقاومة: الاعتدال في التسميد الأزوتي وعدم الإقلال من العناصر الصغرى،\nوالأسمدة البوتاسية تقلل المرض،\nوتجنب الزراعة في الأراضي الثقيلة أو تحسين صرفها.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -23726,20 +22035,6 @@
       "phi": 7
      }
     ],
-    "products_note": "",
-    "img": "images/gallery/peanut-b55.webp?v=292"
-   },
-   {
-    "id": "تبقع-الاوراق-السيركوسبوري-في-الفول-السوداني",
-    "name_ar": "تبقع الأوراق السيركوسبوري في الفول السوداني",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "المسبب فطر من جنس ‏Cercospora‏ ‏(Mycosphaerella)‏، وله نوعان؛\nالأول يسبب التبقع المبكر للأوراق ‏C.\narachidicola‏ ويظهر بعد شهر من الزراعة،\nالأعراض: بقع سوداء على السطح السفلي للأوراق وهذا النوع هو الأخطر،\nومع تطور الإصابة تتساقط أوراق النبات فتبقى الأفرع شبه عارية،\nمن عوامل المقاومة: الاعتدال في التسميد الأزوتي وعدم الإقلال من العناصر الصغرى،\nوالأسمدة البوتاسية تقلل المرض،\nوتجنب الزراعة في الأراضي الثقيلة أو تحسين صرفها.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
     "products_note": "",
     "img": "images/gallery/peanut-b55.webp?v=292"
    },
@@ -24338,8 +22633,8 @@
     "img": "images/gallery/lubia-b168.webp?v=292"
    },
    {
-    "id": "دوده-ورق-القطن",
-    "name_ar": "دودة ورق القطن",
+    "id": "دوده-ورق-القطن-فقس-حديث",
+    "name_ar": "دودة ورق القطن (فقس حديث)",
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
@@ -24352,6 +22647,16 @@
     },
     "control_extra": [],
     "products": [
+     {
+      "trade": "بروتكتو WP%9.4",
+      "active": "Bacillus thuringiensis",
+      "rate": "300 جم/فدان"
+     },
+     {
+      "trade": "بيوتكت WP%9.4",
+      "active": "Bacillus thuringiensis",
+      "rate": "300 جم/فدان"
+     },
      {
       "trade": "السيسيتن 48 SC%",
       "active": "Triflumuron",
@@ -24664,36 +22969,6 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/cotton-armyworm-plant.webp?v=571",
-    "img2": "images/disease-crops/cotton-leafworm-larva.webp?v=580"
-   },
-   {
-    "id": "دوده-ورق-القطن-فقس-حديث",
-    "name_ar": "دودة ورق القطن (فقس حديث)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "يرقات تأكل الأوراق من الحواف وتتركها مثقبة أو عارية العروق،\nالإصابة تبدأ ببؤر صغيرة في الحوائط والجور القريبة من بعضها ثم تنتشر،\nاليرقات الصغيرة تتجمع على السطح السفلي للورقة وتقرض البشرة فقط، والكبيرة تقطع الورقة بالكامل،\nفي المحاصيل الثمرية تقرض الأوراق والبراعم وقد تحفر في الثمار الطرية القريبة من سطح التربة.",
-    "timing": "يزداد النشاط من مايو حتى أكتوبر، والأجيال تتتابع في الجو الدافئ؛ الفحص يبدأ بعد الإنبات وأثناء تكوين الأوراق الجديدة.",
-    "control": {
-     "cultural": "حرث وتشميس التربة قبل الزراعة لقتل العذارى، إزالة بقايا المحصول والحشائش العائلة، تجميع اليرقات باليد في البؤر الأولى، ومكافحة الحشائش التي تكون عائلاً بديلاً.",
-     "biological": "مستحضرات Bacillus thuringiensis والمصائد الفرمونية والضوئية، مع تشجيع الطفيليات والمفترسات، وتُستخدم عند انخفاض التعداد وفي الأجيال الأولى.",
-     "chemical": "الرش عند تجاوز العتبة الاقتصادية بالمبيدات الموصى بها على المحصول في بيانات لجنة مبيدات الآفات الزراعية، مع التبديل بين مجموعات IRAC لتأخير المقاومة ومراعاة فترة الأمان."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "بروتكتو WP%9.4",
-      "active": "Bacillus thuringiensis",
-      "rate": "300 جم/فدان"
-     },
-     {
-      "trade": "بيوتكت WP%9.4",
-      "active": "Bacillus thuringiensis",
-      "rate": "300 جم/فدان"
-     }
-    ],
-    "products_note": "",
     "img": "images/disease-crops/cotton-leafworm-egg-mass.webp?v=579"
    },
    {
@@ -24974,77 +23249,6 @@
   "section": "field",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "باتيو 1",
-      "active": "Florasulam + Flumetsulam",
-      "active_ar": "فلوراسولام + فلوميتسولام",
-      "form": "SC",
-      "conc": "17.5",
-      "rate": "30سم/3فدان",
-      "phi": 90,
-      "reg_no": "3786"
-     },
-     {
-      "trade": "بلس إنبات",
-      "active": "Bromoxynil octanoate",
-      "active_ar": "بروموكسينيل أوكتانوات",
-      "form": "EC",
-      "conc": "24",
-      "rate": "1 لتر/فدان",
-      "phi": 90,
-      "reg_no": "2473"
-     },
-     {
-      "trade": "جروس بلس 1",
-      "active": "Tribenuron-methyl",
-      "active_ar": "تريبينورون ميثيل",
-      "form": "WG",
-      "conc": "75",
-      "rate": "8جم /فدان",
-      "phi": 100
-     },
-     {
-      "trade": "جم",
-      "active": "Tribenuron-methyl",
-      "active_ar": "تريبينورون ميثيل",
-      "form": "SC",
-      "conc": "17.5",
-      "rate": "سم / 3فدان120 30فدان فدان"
-     },
-     {
-      "trade": "كاندى بلس 1 %80",
-      "active": "Flumetsulam + MCPA-sodium",
-      "active_ar": "فلوميتسولام + إم سي بي إيه صوديوم",
-      "form": "SP",
-      "conc": "40",
-      "rate": "130Page 1 جم /فدان",
-      "phi": 90,
-      "reg_no": "2528"
-     },
-     {
-      "trade": "نيوتشالنج 3",
-      "active": "Fluroxypyr meptyl + Pinoxaden",
-      "active_ar": "فلوروكسيبير مبتيل + بينوكسادين",
-      "form": "EC",
-      "conc": "11.6",
-      "rate": "500سم/3فدان",
-      "phi": 90
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/wheat-crop.webp?v=616"
-   },
    {
     "id": "weed-bermudagrass",
     "name_ar": "النجيل",
@@ -25344,12 +23548,12 @@
     "img": "images/disease-crops/wheat-shriveled-grain.webp?v=571"
    },
    {
-    "id": "التفحم-السائب",
-    "name_ar": "التفحم السائب",
+    "id": "التفحم-السائب-في-القمح",
+    "name_ar": "التفحم السائب في القمح",
     "name_en": "",
     "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "سنابل قمح سوداء متحولة إلى مسحوق التفحم.",
+    "symptoms": "الفطر يكون داخل التقاوي المصابة وينشط مع نمو النبات ويبقى في القمة النامية حتى تتكون السنبلة،\nفبدل ما تتكون حبوب تتكون جراثيم سوداء تنفصل مع الهواء وتظهر السنبلة فاضية مليانة مسحوق أسود،\nالجراثيم تقع على أزهار القمح وقت التزهير وتدخل المبيض وتظل ساكنة داخل الحبة حتى موسم الزراعة التالي،\nولا يمكن التفريق بين الحبة المصابة والسليمة،\nعلامة الإصابة: سنبلة فاضية من الحبوب لا يظهر فيها غير محور السنبلة وعليها بودرة سوداء،\nوالرش بعد ظهورها لا يفيد.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -25432,20 +23636,6 @@
       "phi": 130
      }
     ],
-    "products_note": "",
-    "img": "images/pests/loose-smut-wheat.jpg?v=291"
-   },
-   {
-    "id": "التفحم-السائب-في-القمح",
-    "name_ar": "التفحم السائب في القمح",
-    "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
-    "symptoms": "الفطر يكون داخل التقاوي المصابة وينشط مع نمو النبات ويبقى في القمة النامية حتى تتكون السنبلة،\nفبدل ما تتكون حبوب تتكون جراثيم سوداء تنفصل مع الهواء وتظهر السنبلة فاضية مليانة مسحوق أسود،\nالجراثيم تقع على أزهار القمح وقت التزهير وتدخل المبيض وتظل ساكنة داخل الحبة حتى موسم الزراعة التالي،\nولا يمكن التفريق بين الحبة المصابة والسليمة،\nعلامة الإصابة: سنبلة فاضية من الحبوب لا يظهر فيها غير محور السنبلة وعليها بودرة سوداء،\nوالرش بعد ظهورها لا يفيد.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
     "products_note": "",
     "img": "images/pests/loose-smut-wheat.jpg?v=291"
    },
@@ -26173,356 +24363,6 @@
     "symptoms_source": "نقص البورون — بيانات التغذية على الموقع (المصدر: FAO)"
    },
    {
-    "id": "الصدا-الاصفر",
-    "name_ar": "الصدأ الأصفر",
-    "name_en": "",
-    "scientific": "",
-    "kind": "مرض فطري",
-    "symptoms": "أربع صور توضيحية للصدأ الأصفر على أوراق وسنابل القمح من بداية البثرات الصفراء إلى تفتحها.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "%30.4 EC صرتوجن - اكض",
-      "active": "Pyraclostrobin 18.7% + Propiconazole 11.7%",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 30
-     },
-     {
-      "trade": "اإكض- صتار %22.5 SC",
-      "active": "Picoxystrobin",
-      "rate": "250 سم3/فدان",
-      "phi": 30
-     },
-     {
-      "trade": "بروباز %25 EC",
-      "active": "Propiconazole",
-      "rate": "25 سم3/ 100لترماء",
-      "phi": 30
-     },
-     {
-      "trade": "بينوزد %25 EC",
-      "active": "Propiconazole",
-      "rate": "25 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "تلتزول EC%25",
-      "active": "Propiconazole",
-      "rate": "25 سم3/ 100لترماء",
-      "phi": 30
-     },
-     {
-      "trade": "تندرو اإكض %22.8 EC",
-      "active": "Trifloxystrobin 11.4% + Propiconazole 11.4%",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 35
-     },
-     {
-      "trade": "راصت- اإند %28 SC",
-      "active": "Azoxystrobin 20% + Cyproconazole 8%",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 35
-     },
-     {
-      "trade": "زولفانيل %25 EC",
-      "active": "Propiconazole",
-      "rate": "25 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "كانزازول %28 SC",
-      "active": "Azoxystrobin 20% + Cyproconazole 8%",
-      "rate": "300 سم3/فدان",
-      "phi": 35
-     },
-     {
-      "trade": "كروان EC%25",
-      "active": "Propiconazole",
-      "rate": "30 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "كومبيالكت %25 EC",
-      "active": "Propiconazole",
-      "rate": "25 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "كينول EC%25",
-      "active": "Propiconazole",
-      "rate": "25 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "ليدر %45 EC",
-      "active": "Prochloraz",
-      "rate": "400 سم3/فدان",
-      "phi": 35
-     },
-     {
-      "trade": "ليكوبار %40 SE",
-      "active": "Azoxystrobin 16% + Propiconazole 24%",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 30
-     },
-     {
-      "trade": "مومينتوض %34.6 SC",
-      "active": "Fluazinam 17% + Tebuconazole 17.6%",
-      "rate": "400 سم3/فدان",
-      "phi": 35
-     },
-     {
-      "trade": "مونتورو 30 EC%",
-      "active": "Difenoconazole 15% + Propiconazole 15%",
-      "rate": "40 سم3/ 100لترماء",
-      "phi": 30
-     },
-     {
-      "trade": "ميكوزولن EC%25",
-      "active": "Propiconazole",
-      "rate": "30 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "مينارا %41 EC",
-      "active": "Cyproconazole 16% + Propiconazole 25%",
-      "rate": "200 سم3/فدان",
-      "phi": 42
-     },
-     {
-      "trade": "نصرزول EC%25",
-      "active": "Propiconazole",
-      "rate": "30 سم3/ 100لترماء",
-      "phi": 35
-     },
-     {
-      "trade": "إند-راست",
-      "active": "Cyproconazole",
-      "active_ar": "سيبروكونازول",
-      "form": "SC",
-      "conc": "28",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "4495"
-     },
-     {
-      "trade": "اكس- سرتوجن",
-      "active": "Pyraclostrobin + Propiconazole",
-      "active_ar": "بيراكلوستروبين + بروبيكونازول",
-      "form": "EC",
-      "conc": "30.4",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "4374"
-     },
-     {
-      "trade": "بروباز",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "4501"
-     },
-     {
-      "trade": "بينوزد",
-      "active": "Propiconazole + Azoxystrobin",
-      "active_ar": "بروبيكونازول + أزوكسيستروبين",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "2521"
-     },
-     {
-      "trade": "تلت",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "20"
-     },
-     {
-      "trade": "تلتزول",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "3624"
-     },
-     {
-      "trade": "تندرو إكس",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "22.8",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "4657"
-     },
-     {
-      "trade": "زولفانيل",
-      "active": "Propiconazole + Azoxystrobin",
-      "active_ar": "بروبيكونازول + أزوكسيستروبين",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "4013"
-     },
-     {
-      "trade": "ستار- إكس",
-      "active": "Picoxystrobin + Trifloxystrobin",
-      "active_ar": "بيكوكسيستروبين + تريفوكسيستروبين",
-      "form": "SC",
-      "conc": "22.5",
-      "rate": "250 سم3/فدان",
-      "phi": 30,
-      "reg_no": "3923"
-     },
-     {
-      "trade": "كانزا براند",
-      "active": "Difenoconazole + Fludioxonil",
-      "active_ar": "ديفينوكونازول + فلوديوكسونيل",
-      "form": "FS",
-      "conc": "4.8",
-      "rate": "2سم/3كجم تقاوى",
-      "phi": 110,
-      "reg_no": "4485"
-     },
-     {
-      "trade": "كانزابر يس",
-      "active": "Picoxystrobin",
-      "active_ar": "بيكوكسيستروبين",
-      "form": "SC",
-      "conc": "30",
-      "rate": "200 سم3/فدان",
-      "phi": 35,
-      "reg_no": "5253"
-     },
-     {
-      "trade": "كانزازول",
-      "active": "Azoxystrobin + Cyproconazole",
-      "active_ar": "أزوكسيستروبين + سيبروكونازول",
-      "form": "SC",
-      "conc": "28",
-      "rate": "300 سم3/فدان",
-      "phi": 35,
-      "reg_no": "4883"
-     },
-     {
-      "trade": "كروان",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "30 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "1319"
-     },
-     {
-      "trade": "كومبيالكت",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "4997"
-     },
-     {
-      "trade": "كينول",
-      "active": "Propiconazole + Difenoconazole",
-      "active_ar": "بروبيكونازول + ديفينوكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "1802"
-     },
-     {
-      "trade": "ليدر",
-      "active": "Prochloraz",
-      "active_ar": "بروكلوراز",
-      "form": "EC",
-      "conc": "45",
-      "rate": "400 سم3/فدان",
-      "phi": 35,
-      "reg_no": "1581"
-     },
-     {
-      "trade": "ليكوبار",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "SE",
-      "conc": "40",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "4228"
-     },
-     {
-      "trade": "مومينتوس",
-      "active": "Fluazinam + Tebuconazole",
-      "active_ar": "فلوزينام + تيبوكونازول",
-      "form": "SC",
-      "conc": "34.6",
-      "rate": "400 سم3/فدان",
-      "phi": 35,
-      "reg_no": "4986"
-     },
-     {
-      "trade": "مونتورو",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "30",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 30,
-      "reg_no": "1437"
-     },
-     {
-      "trade": "ميكوزوالن",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "30 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "4843"
-     },
-     {
-      "trade": "مينارا",
-      "active": "Cyproconazole + Propiconazole",
-      "active_ar": "سيبروكونازول + بروبيكونازول",
-      "form": "EC",
-      "conc": "41",
-      "rate": "200 سم3/فدان",
-      "phi": 42,
-      "reg_no": "2147"
-     },
-     {
-      "trade": "نصرزول",
-      "active": "Propiconazole",
-      "active_ar": "بروبيكونازول",
-      "form": "EC",
-      "conc": "25",
-      "rate": "30 سم3/100 لتر ماء",
-      "phi": 35,
-      "reg_no": "1619"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/wheat-b5.webp?v=292",
-    "symptoms_source": "كتاب «٥٠٠ مرض نباتي في الخضر» — ص 333، بطاقة «الصدأ الأصفر»"
-   },
-   {
     "id": "الصدا-البني",
     "name_ar": "الصدأ البني",
     "name_en": "",
@@ -27231,6 +25071,120 @@
       "rate": "30 سم3/100 لتر ماء",
       "phi": 35,
       "reg_no": "1619"
+     },
+     {
+      "trade": "%30.4 EC صرتوجن - اكض",
+      "active": "Pyraclostrobin 18.7% + Propiconazole 11.7%",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 30
+     },
+     {
+      "trade": "اإكض- صتار %22.5 SC",
+      "active": "Picoxystrobin",
+      "rate": "250 سم3/فدان",
+      "phi": 30
+     },
+     {
+      "trade": "بروباز %25 EC",
+      "active": "Propiconazole",
+      "rate": "25 سم3/ 100لترماء",
+      "phi": 30
+     },
+     {
+      "trade": "بينوزد %25 EC",
+      "active": "Propiconazole",
+      "rate": "25 سم3/ 100لترماء",
+      "phi": 35
+     },
+     {
+      "trade": "تلتزول EC%25",
+      "active": "Propiconazole",
+      "rate": "25 سم3/ 100لترماء",
+      "phi": 30
+     },
+     {
+      "trade": "تندرو اإكض %22.8 EC",
+      "active": "Trifloxystrobin 11.4% + Propiconazole 11.4%",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 35
+     },
+     {
+      "trade": "راصت- اإند %28 SC",
+      "active": "Azoxystrobin 20% + Cyproconazole 8%",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 35
+     },
+     {
+      "trade": "زولفانيل %25 EC",
+      "active": "Propiconazole",
+      "rate": "25 سم3/ 100لترماء",
+      "phi": 35
+     },
+     {
+      "trade": "كانزازول %28 SC",
+      "active": "Azoxystrobin 20% + Cyproconazole 8%",
+      "rate": "300 سم3/فدان",
+      "phi": 35
+     },
+     {
+      "trade": "كروان EC%25",
+      "active": "Propiconazole",
+      "rate": "30 سم3/ 100لترماء",
+      "phi": 35
+     },
+     {
+      "trade": "كومبيالكت %25 EC",
+      "active": "Propiconazole",
+      "rate": "25 سم3/ 100لترماء",
+      "phi": 35
+     },
+     {
+      "trade": "كينول EC%25",
+      "active": "Propiconazole",
+      "rate": "25 سم3/ 100لترماء",
+      "phi": 35
+     },
+     {
+      "trade": "ليدر %45 EC",
+      "active": "Prochloraz",
+      "rate": "400 سم3/فدان",
+      "phi": 35
+     },
+     {
+      "trade": "ليكوبار %40 SE",
+      "active": "Azoxystrobin 16% + Propiconazole 24%",
+      "rate": "50 سم3/100 لتر ماء",
+      "phi": 30
+     },
+     {
+      "trade": "مومينتوض %34.6 SC",
+      "active": "Fluazinam 17% + Tebuconazole 17.6%",
+      "rate": "400 سم3/فدان",
+      "phi": 35
+     },
+     {
+      "trade": "مونتورو 30 EC%",
+      "active": "Difenoconazole 15% + Propiconazole 15%",
+      "rate": "40 سم3/ 100لترماء",
+      "phi": 30
+     },
+     {
+      "trade": "ميكوزولن EC%25",
+      "active": "Propiconazole",
+      "rate": "30 سم3/ 100لترماء",
+      "phi": 35
+     },
+     {
+      "trade": "مينارا %41 EC",
+      "active": "Cyproconazole 16% + Propiconazole 25%",
+      "rate": "200 سم3/فدان",
+      "phi": 42
+     },
+     {
+      "trade": "نصرزول EC%25",
+      "active": "Propiconazole",
+      "rate": "30 سم3/ 100لترماء",
+      "phi": 35
      }
     ],
     "products_note": "",
@@ -27253,51 +25207,6 @@
   "section": "field",
   "status": "محدود",
   "entries": [
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "ارت باز",
-      "active": "Bentazone",
-      "active_ar": "بنتازون",
-      "form": "SL",
-      "conc": "48",
-      "rate": "500سم/3فدان",
-      "phi": 100,
-      "reg_no": "4790"
-     },
-     {
-      "trade": "دربيل",
-      "active": "Bentazone",
-      "active_ar": "بنتازون",
-      "form": "SL",
-      "conc": "48",
-      "rate": "500سم/3فدان",
-      "phi": 90,
-      "reg_no": "2024"
-     },
-     {
-      "trade": "فوكوزا",
-      "active": "Bentazone",
-      "active_ar": "بنتازون",
-      "form": "SL",
-      "conc": "48",
-      "rate": "500سم/3فدان",
-      "phi": 100,
-      "reg_no": "4536"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/flax-crop.webp?v=616"
-   },
    {
     "id": "weed-milk-thistle",
     "name_ar": "الخرفيش",
@@ -27612,41 +25521,6 @@
   "section": "field",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "ايفرستوب",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "SC",
-      "conc": "45",
-      "rate": "1.7 لتر/فدان",
-      "phi": 7,
-      "reg_no": "4067"
-     },
-     {
-      "trade": "توب ستوب",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "50",
-      "rate": "1.5 لتر/فدان",
-      "phi": 75,
-      "reg_no": "5436"
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/seedmelon-crop.webp?v=616"
-   },
    {
     "id": "البياض-الدقيقي",
     "name_ar": "البياض الدقيقي",
@@ -28140,8 +26014,8 @@
     "img": "images/photos/species/setaria-viridis.jpg"
    },
    {
-    "id": "الحشائش-الحوليه-عريضه-الاوراق",
-    "name_ar": "الحشائش الحولية عريضة الاوراق",
+    "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
+    "name_ar": "الحشائش الحولية عريضة الاوراق والنجيلية",
     "name_en": "",
     "scientific": "",
     "kind": "حشيشة",
@@ -28154,6 +26028,35 @@
     },
     "control_extra": [],
     "products": [
+     {
+      "trade": "سلكت سوبر 2",
+      "active": "Clethodim + Haloxyfop-P-methyl",
+      "active_ar": "كلوثوديم + هالوكسي فوب بي ميثيل",
+      "form": "EC",
+      "conc": "12.5",
+      "rate": "500سم/3فدان",
+      "phi": 70,
+      "reg_no": "697"
+     },
+     {
+      "trade": "كفرو فرست 4",
+      "active": "Metamitron",
+      "active_ar": "ميتاميترون",
+      "form": "WG",
+      "conc": "75",
+      "rate": "2كجم/فدان",
+      "phi": 90
+     },
+     {
+      "trade": "ميتو 4",
+      "active": "Metamitron",
+      "active_ar": "ميتاميترون",
+      "form": "SC",
+      "conc": "70",
+      "rate": "600سم/3فدان",
+      "phi": 120,
+      "reg_no": "4743"
+     },
      {
       "trade": "1 بالتنيوم",
       "active": "Ethofumesate + Desmedipham + Phenmedipham",
@@ -28253,54 +26156,6 @@
       "rate": "1 لتر/فدان",
       "phi": 90,
       "reg_no": "4654"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/wheatweeds-b269-17.webp?v=292"
-   },
-   {
-    "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
-    "name_ar": "الحشائش الحولية عريضة الاوراق والنجيلية",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشيشة",
-    "symptoms": "الحشائش تنافس المحصول على الماء والغذاء والضوء،\nانتشار سريع خلال أول 4-6 أسابيع من الزراعة وهي الفترة الحرجة،\nتجمع الحشائش حول الجور والخطوط وفي مسافات الري،\nتكون عائلاً بديلاً للآفات والفيروسات بين المواسم.",
-    "timing": "الفترة الحرجة للمكافحة من الإنبات حتى إغلاق المجموع الخضري.",
-    "control": {
-     "cultural": "حرث وعزيق، دورة زراعية، نظافة التقاوي ومصادر الري، وإزالة الحشائش قبل التزهير وتكوين البذور.",
-     "biological": "التغطية (mulch) والتزاحم مع محصول كثيف الحدود تقلل الإنبات.",
-     "chemical": "مبيدات ما قبل وبعد الإنبات المسجلة على المحصول حسب نوع الحشيشة، مع مراعاة انتقائية المستحضر وعمر المحصول."
-    },
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "سلكت سوبر 2",
-      "active": "Clethodim + Haloxyfop-P-methyl",
-      "active_ar": "كلوثوديم + هالوكسي فوب بي ميثيل",
-      "form": "EC",
-      "conc": "12.5",
-      "rate": "500سم/3فدان",
-      "phi": 70,
-      "reg_no": "697"
-     },
-     {
-      "trade": "كفرو فرست 4",
-      "active": "Metamitron",
-      "active_ar": "ميتاميترون",
-      "form": "WG",
-      "conc": "75",
-      "rate": "2كجم/فدان",
-      "phi": 90
-     },
-     {
-      "trade": "ميتو 4",
-      "active": "Metamitron",
-      "active_ar": "ميتاميترون",
-      "form": "SC",
-      "conc": "70",
-      "rate": "600سم/3فدان",
-      "phi": 120,
-      "reg_no": "4743"
      }
     ],
     "products_note": "",
@@ -29199,30 +27054,6 @@
   "status": "محدود",
   "entries": [
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "استوما سوبر",
-      "active": "Pendimethalin",
-      "active_ar": "بنديميثالين",
-      "form": "EC",
-      "conc": "33",
-      "rate": "2.5 لتر/فدان",
-      "phi": 70
-     }
-    ],
-    "products_note": "",
-    "img": "images/disease-crops/sunflower-crop.webp?v=616"
-   },
-   {
     "id": "اعفان-الجذور-وموت-البادرات",
     "name_ar": "أعفان الجذور وموت البادرات",
     "name_en": "",
@@ -29302,31 +27133,6 @@
     },
     "control_extra": [],
     "products": [],
-    "products_note": "",
-    "img": "images/photos/species/nezara-viridula.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "كادر",
-      "active": "Imazethapyr + Chlorimuron-methyl",
-      "active_ar": "إيمازيثابير + كلوريمورون ميثيل",
-      "form": "WG",
-      "conc": "60",
-      "rate": "40جم/فدان",
-      "phi": 90,
-      "reg_no": "4401"
-     }
-    ],
     "products_note": "",
     "img": "images/photos/species/nezara-viridula.jpg"
    },
@@ -29492,50 +27298,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/sesamia-cretica.jpg"
-   },
-   {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "ستارين",
-      "active": "Fluroxypyr",
-      "active_ar": "فلوروكسيبير",
-      "form": "EC",
-      "conc": "20",
-      "rate": "400سم/3فدان",
-      "reg_no": "311"
-     },
-     {
-      "trade": "موسبيالن",
-      "active": "Acetamiprid",
-      "active_ar": "أسيتامبريد",
-      "form": "SP",
-      "conc": "20",
-      "rate": "30 جم/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "959"
-     },
-     {
-      "trade": "ميسيل",
-      "active": "Pyriproxyfen",
-      "active_ar": "بيريبروكسيفين",
-      "form": "EC",
-      "conc": "10",
-      "rate": "50 سم3/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "4608"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/sugarcane-b52.webp?v=292"
    },
    {
     "id": "weed-johnsongrass",
@@ -32121,31 +29883,6 @@
     "img": "images/gallery/grape-p3.webp?v=292"
    },
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "جليفوس",
-      "active": "Glufosinate ammonium + Dicamba",
-      "active_ar": "جلوفوسينات أمونيوم + ديكامبا",
-      "form": "SL",
-      "conc": "15",
-      "rate": "1.5 لتر/فدان",
-      "phi": 30,
-      "reg_no": "4819"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/grape-b224.webp?v=292"
-   },
-   {
     "id": "weed-bermudagrass",
     "name_ar": "النجيل",
     "name_en": "Bermudagrass",
@@ -32865,70 +30602,6 @@
     "img": "images/photos/grape/mite-cc.jpg"
    },
    {
-    "id": "دوده-ثمار",
-    "name_ar": "دودة ثمار",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "ثقوب في الحبات وتلف العنقود.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "تريسر",
-      "active": "Spinosad",
-      "active_ar": "سبينوساد",
-      "form": "SC",
-      "conc": "24",
-      "rate": "20 سم3/100 لتر ماء",
-      "reg_no": "1057"
-     },
-     {
-      "trade": "رنر",
-      "active": "Methoxyfenozide",
-      "active_ar": "ميثوكسي فينوزيد",
-      "form": "SC",
-      "conc": "24",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 1,
-      "reg_no": "1052"
-     },
-     {
-      "trade": "زينتارى",
-      "active": "Bacillus thuringiensis",
-      "active_ar": "باسيلس ثورنجينسيس",
-      "form": "WG",
-      "conc": "54",
-      "rate": "300جم/فدان",
-      "reg_no": "3553"
-     },
-     {
-      "trade": "سيجاتوب",
-      "active": "Lufenuron",
-      "active_ar": "لوفينورون",
-      "form": "EC",
-      "conc": "5",
-      "rate": "40 سم3/100 لتر ماء",
-      "phi": 14,
-      "reg_no": "2109"
-     },
-     {
-      "trade": "—",
-      "active": "Indoxacarb + Methoxyfenozide + Spinetoram",
-      "active_ar": "إندوكساكارب + ميثوكسي فينوزيد + سبينيتورام",
-      "form": "EC",
-      "conc": "5",
-      "rate": "10 جم/100 لتر ماء",
-      "phi": 2,
-      "reg_no": "3917"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/grape-p3.webp?v=292",
-    "symptoms_source": "دليل العنب على الموقع (pdf/grape-guide) — جدول الآفات"
-   },
-   {
     "id": "دوده-ثمار-العنب",
     "name_ar": "دودة ثمار العنب",
     "name_en": "",
@@ -33135,6 +30808,54 @@
       "trade": "يماسون EC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء"
+     },
+     {
+      "trade": "تريسر",
+      "active": "Spinosad",
+      "active_ar": "سبينوساد",
+      "form": "SC",
+      "conc": "24",
+      "rate": "20 سم3/100 لتر ماء",
+      "reg_no": "1057"
+     },
+     {
+      "trade": "رنر",
+      "active": "Methoxyfenozide",
+      "active_ar": "ميثوكسي فينوزيد",
+      "form": "SC",
+      "conc": "24",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 1,
+      "reg_no": "1052"
+     },
+     {
+      "trade": "زينتارى",
+      "active": "Bacillus thuringiensis",
+      "active_ar": "باسيلس ثورنجينسيس",
+      "form": "WG",
+      "conc": "54",
+      "rate": "300جم/فدان",
+      "reg_no": "3553"
+     },
+     {
+      "trade": "سيجاتوب",
+      "active": "Lufenuron",
+      "active_ar": "لوفينورون",
+      "form": "EC",
+      "conc": "5",
+      "rate": "40 سم3/100 لتر ماء",
+      "phi": 14,
+      "reg_no": "2109"
+     },
+     {
+      "trade": "—",
+      "active": "Indoxacarb + Methoxyfenozide + Spinetoram",
+      "active_ar": "إندوكساكارب + ميثوكسي فينوزيد + سبينيتورام",
+      "form": "EC",
+      "conc": "5",
+      "rate": "10 جم/100 لتر ماء",
+      "phi": 2,
+      "reg_no": "3917"
      }
     ],
     "products_note": "",
@@ -35212,50 +32933,6 @@
     "img": "images/photos/species/ceratitis-capitata.jpg"
    },
    {
-    "id": "products-no-pest",
-    "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "صورة من غير اسم مرض — الصف لقائمة المستحضرات المسجّلة على المحصول.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "اتاسينات",
-      "active": "Glufosinate ammonium",
-      "active_ar": "جلوفوسينات أمونيوم",
-      "form": "SL",
-      "conc": "20",
-      "rate": "1.5 لتر/فدان",
-      "phi": 21,
-      "reg_no": "3088"
-     },
-     {
-      "trade": "بارون",
-      "active": "Glyphosate isopropylammonium",
-      "active_ar": "جليفوسيت أيزو بروبيل أمونيوم",
-      "conc": "48",
-      "rate": "2.5 لتر/فدان",
-      "phi": 10,
-      "reg_no": "741"
-     },
-     {
-      "trade": "—",
-      "active": "Glyphosate isopropylammonium",
-      "active_ar": "جليفوسيت أيزو بروبيل أمونيوم",
-      "form": "TK",
-      "conc": "1",
-      "rate": "2.5 SL %48SLلرت/فدان",
-      "phi": 30,
-      "reg_no": "3154"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/citrus-b209.webp?v=292"
-   },
-   {
     "id": "weed-bermudagrass",
     "name_ar": "النجيل",
     "name_en": "Bermudagrass",
@@ -35623,26 +33300,12 @@
     "symptoms_source": "الأرض — «3 أنواع للأكاروسات على أشجار الموالح»: https://www.elaard.com/article/104407"
    },
    {
-    "id": "اكاروس-الموالح",
-    "name_ar": "أكاروس الموالح",
-    "name_en": "",
-    "scientific": "",
-    "kind": "أكاروس",
-    "symptoms": "صفحة التفاصيل تعرض صورة لأكاروس على الموالح بعنوان «أكاروس» فقط،\nالنص المستخرج لا يحدد نوع الأكاروس (صدأ أم بني أم أحمر) ولا يصف الأعراض،\nولا يصح نسب علاج معين لهذا الكارت.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/gallery/citrus-b205.webp?v=292"
-   },
-   {
     "id": "اكاروس-الموالح-الاحمر",
     "name_ar": "أكاروس الموالح الأحمر",
     "name_en": "",
     "scientific": "",
     "kind": "أكاروس",
-    "symptoms": "يصيب السطح السفلي للأوراق ويمتص عصارتها فتقل المساحة الخضراء ويتحول لون الورق إلى الأصفر. على الثمار تظهر بقع فضية أو تشقق وجفاف في الثمرة. ينتشر من مارس حتى أغسطس.",
+    "symptoms": "صفحة التفاصيل تعرض صورة لأكاروس على الموالح بعنوان «أكاروس» فقط،\nالنص المستخرج لا يحدد نوع الأكاروس (صدأ أم بني أم أحمر) ولا يصف الأعراض،\nولا يصح نسب علاج معين لهذا الكارت.",
     "timing": "",
     "control": {},
     "control_extra": [],
@@ -38021,90 +35684,6 @@
     "symptoms_source": "ملف الآفات العام — data/extra-pests.json («ذبابة الفاكهة»)"
    },
    {
-    "id": "صانعات-الانفاق",
-    "name_ar": "صانعات الأنفاق",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "تشوه الأوراق والتفافها وتجعدها مع بقائها خضراء، وأنفاق ملتوية بيضاء ورمادية بين طبقتي الورقة، وخطوط منقطة داكنة داخل الأنفاق تُرى غالباً من السطح السفلي للورقة.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [
-     {
-      "trade": "اجرمييك جولد",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "SC",
-      "conc": "8.4",
-      "rate": "15 سم3/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "1691"
-     },
-     {
-      "trade": "دميكتني",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "conc": "1.8",
-      "rate": "25 سم3/100 لتر ماء",
-      "phi": 11,
-      "reg_no": "1251"
-     },
-     {
-      "trade": "سبوتى",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "EC",
-      "conc": "1.8",
-      "rate": "30 سم3/100 لتر ماء",
-      "phi": 10,
-      "reg_no": "4518"
-     },
-     {
-      "trade": "سوبر فريتك بلس",
-      "active": "Abamectin",
-      "active_ar": "أبامكتين",
-      "form": "SC",
-      "conc": "8.4",
-      "rate": "15 سم3/100 لتر ماء",
-      "phi": 7
-     },
-     {
-      "trade": "قره تيك",
-      "active": "Spinosad",
-      "active_ar": "سبينوساد",
-      "form": "SC",
-      "conc": "48",
-      "rate": "20 سم3/100 لتر ماء",
-      "phi": 3,
-      "reg_no": "5316"
-     },
-     {
-      "trade": "كزد -أويل",
-      "active": "Mineral oil",
-      "active_ar": "زيت معدني",
-      "form": "EC",
-      "conc": "95",
-      "rate": "1.5 لتر/100 لتر ماء",
-      "phi": 12,
-      "reg_no": "174"
-     },
-     {
-      "trade": "مايا بريد",
-      "active": "Acetamiprid",
-      "active_ar": "أسيتامبريد",
-      "form": "SP",
-      "conc": "20",
-      "rate": "25 جم/100 لتر ماء",
-      "phi": 6,
-      "reg_no": "3935"
-     }
-    ],
-    "products_note": "",
-    "img": "images/gallery/citrus-b203.webp?v=292",
-    "symptoms_source": "Plantix — صانعة أنفاق أوراق الموالح: https://plantix.net/ar/library/plant-diseases/600122/citrus-leaf-miner/"
-   },
-   {
     "id": "عفن-السره",
     "name_ar": "عفن السرة",
     "name_en": "",
@@ -38639,11 +36218,80 @@
     "name_en": "",
     "scientific": "",
     "kind": "حشرة",
-    "symptoms": "صانعات الأنفاق في أشجار الموالح (البرتقال)،\nالصفحة تذكر أن أفضل المواد الفعالة: إيمامكتين بنزوات مع إندوكساكارب، أو أميداكلوبرايد.",
+    "symptoms": "تشوه الأوراق والتفافها وتجعدها مع بقائها خضراء، وأنفاق ملتوية بيضاء ورمادية بين طبقتي الورقة، وخطوط منقطة داكنة داخل الأنفاق تُرى غالباً من السطح السفلي للورقة.",
     "timing": "",
     "control": {},
     "control_extra": [],
-    "products": [],
+    "products": [
+     {
+      "trade": "اجرمييك جولد",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "SC",
+      "conc": "8.4",
+      "rate": "15 سم3/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "1691"
+     },
+     {
+      "trade": "دميكتني",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "conc": "1.8",
+      "rate": "25 سم3/100 لتر ماء",
+      "phi": 11,
+      "reg_no": "1251"
+     },
+     {
+      "trade": "سبوتى",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "EC",
+      "conc": "1.8",
+      "rate": "30 سم3/100 لتر ماء",
+      "phi": 10,
+      "reg_no": "4518"
+     },
+     {
+      "trade": "سوبر فريتك بلس",
+      "active": "Abamectin",
+      "active_ar": "أبامكتين",
+      "form": "SC",
+      "conc": "8.4",
+      "rate": "15 سم3/100 لتر ماء",
+      "phi": 7
+     },
+     {
+      "trade": "قره تيك",
+      "active": "Spinosad",
+      "active_ar": "سبينوساد",
+      "form": "SC",
+      "conc": "48",
+      "rate": "20 سم3/100 لتر ماء",
+      "phi": 3,
+      "reg_no": "5316"
+     },
+     {
+      "trade": "كزد -أويل",
+      "active": "Mineral oil",
+      "active_ar": "زيت معدني",
+      "form": "EC",
+      "conc": "95",
+      "rate": "1.5 لتر/100 لتر ماء",
+      "phi": 12,
+      "reg_no": "174"
+     },
+     {
+      "trade": "مايا بريد",
+      "active": "Acetamiprid",
+      "active_ar": "أسيتامبريد",
+      "form": "SP",
+      "conc": "20",
+      "rate": "25 جم/100 لتر ماء",
+      "phi": 6,
+      "reg_no": "3935"
+     }
+    ],
     "products_note": "",
     "img": "images/gallery/citrus-b203.webp?v=291"
    }
