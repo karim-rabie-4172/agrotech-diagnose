@@ -1,18 +1,9 @@
 {
  "generated": "2026-12-13",
- "rule": "قاعدة البيلدر: صورة مادة كريم (كتبه/مكتبة الموقع) بأي عرض، والصور الخارجية بحد ٧٠٠ بكسل",
+ "rule": "صور مادة كريم (الكتب/أرشيف الموقع) بأي عرض، والصور الخارجية بترخيص CC وبحد ٧٠٠ بكسل؛ صور «استخدام تعليمي» الخارجية ممنوعة",
  "note": "مداخل محاصيلي اللي مالهاش صورة معروضة — ظاهرة بمحتواها الكامل في قسم «أمراض من غير صورة»",
- "count": 123,
+ "count": 124,
  "entries": [
-  {
-   "crop": "tomato",
-   "entry": "bacterial_wilt",
-   "name_ar": "الذبول البكتيري",
-   "img": "images/disease-crops/tomato-bacterial_wilt.jpg",
-   "width": 1536,
-   "source": "IPM Images / Bugwood.org — imgnum 5473709 — صورة: Don Ferrin (Ralstonia solanacearum (except Race 3 Biovar 2)) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
-  },
   {
    "crop": "tomato",
    "entry": "cmv",
@@ -20,15 +11,6 @@
    "img": "images/disease-crops/tomato-cmv.jpg",
    "width": 1001,
    "source": "IPM Images / Bugwood.org — imgnum 5356704 — صورة: William M. Brown Jr. (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
-  },
-  {
-   "crop": "tomato",
-   "entry": "البياض-الدقيقي-علي-الطماطم",
-   "name_ar": "البياض الدقيقي على الطماطم",
-   "img": "images/disease-crops/tomato-البياض-الدقيقي-علي-الطماطم.jpg",
-   "width": 1557,
-   "source": "IPM Images / Bugwood.org — imgnum 1573898 — صورة: Gerald Holmes (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
    "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
@@ -42,30 +24,57 @@
   },
   {
    "crop": "tomato",
-   "entry": "امراض-التربه",
-   "name_ar": "أمراض التربة (أعفان الجذور وموت البادرات)",
-   "img": "images/disease-crops/tomato-امراض-التربه.jpg",
-   "width": 1300,
-   "source": "IPM Images / Bugwood.org — imgnum 5076076 — صورة: David B. Langston (Pythium spp.)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
+   "entry": "تنخر-لب-ساق-الطماطم-Tomato-pith-necrosis",
+   "name_ar": "تنخر لب ساق الطماطم (Tomato pith necrosis)",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "tomato",
+   "entry": "نيماتودا-تعقد-الجذور",
+   "name_ar": "نيماتودا تعقد الجذور",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "tomato",
    "entry": "tobrfv",
    "name_ar": "تجعد واصفرار ثمار الطماطم البني",
-   "img": "images/disease-crops/tomato-tobrfv.webp?v=571",
-   "width": 448,
-   "source": "NC State University — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 448 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "tomato",
-   "entry": "alfalfa-mosaic-virus",
-   "name_ar": "فيروس الألفا موزايك",
-   "img": "images/disease-crops/tomato-alfalfa-mosaic-virus.jpg",
-   "width": 1402,
-   "source": "IPM Images / Bugwood.org — imgnum 5357314 — صورة: Howard F. Schwartz (Alfamovirus Alfalfa mosaic virus) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
+   "entry": "torradovirus",
+   "name_ar": "فيروسات التوردادو",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "tomato",
+   "entry": "fruit-pox",
+   "name_ar": "الفروت بوكس",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "tomato",
+   "entry": "gold-fleck",
+   "name_ar": "الذهب المتناثر",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "tomato",
@@ -105,21 +114,21 @@
   },
   {
    "crop": "potato",
-   "entry": "bacterial_wilt",
-   "name_ar": "الذبول البكتيري",
-   "img": "images/disease-crops/potato-bacterial_wilt.jpg",
-   "width": 1024,
-   "source": "IPM Images / Bugwood.org — imgnum 0725083 — صورة: National Plant Protection Organization, the Netherlands (Ralstonia solanacearum (except Race 3 Biovar 2)) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
+   "entry": "اضرار-مبيد-الجليفوسيت-Glyphosate-علي-البطاطس",
+   "name_ar": "أضرار مبيد الجليفوسيت (Glyphosate) على البطاطس",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "potato",
-   "entry": "اضرار-مبيد-الجليفوسيت-Glyphosate-علي-البطاطس",
-   "name_ar": "أضرار مبيد الجليفوسيت (Glyphosate) على البطاطس",
-   "img": "images/disease-crops/potato-glyphosate-damage.webp?v=571",
-   "width": 576,
-   "source": "North Dakota State University — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 576 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "entry": "اضرار-مبيد-الجليفوسيت-Glyphosate-علي-الدرنات",
+   "name_ar": "أضرار مبيد الجليفوسيت (Glyphosate) على الدرنات",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "potato",
@@ -129,6 +138,51 @@
    "width": 640,
    "source": "",
    "reason": "الصورة خارجية بعرض 640 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+  },
+  {
+   "crop": "potato",
+   "entry": "الحشائش-النجيليه-الحوليه-واملعمره",
+   "name_ar": "الحشائش النجيلية الحولية واملعمرة",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "potato",
+   "entry": "الدرنات-الهوائيه",
+   "name_ar": "الدرنات الهوائية",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "potato",
+   "entry": "نيماتودا-تعقد-الجذور",
+   "name_ar": "نيماتودا تعقد الجذور",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "potato",
+   "entry": "gibberellin-injury",
+   "name_ar": "تأثير الجبريلك على الدرنات",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "onion",
+   "entry": "الصدا",
+   "name_ar": "الصدأ",
+   "img": "",
+   "width": 533,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "onion",
@@ -141,30 +195,48 @@
   },
   {
    "crop": "onion",
+   "entry": "الكيميرا-Chimera",
+   "name_ar": "الكيميرا (Chimera)",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "onion",
+   "entry": "لفحه-الاوراق-البكتيريه-في-الثوميات",
+   "name_ar": "لفحة الأوراق البكتيرية في الثوميات",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "onion",
    "entry": "نقص-البوتاسيوم-K",
    "name_ar": "نقص البوتاسيوم (K)",
-   "img": "images/disease-crops/onion-potassium-deficiency.webp?v=570",
-   "width": 400,
-   "source": "Plantix library — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 400 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "onion",
    "entry": "نقص-الزنك-Zn",
    "name_ar": "نقص الزنك (Zn)",
-   "img": "images/disease-crops/onion-zinc-deficiency.webp?v=570",
-   "width": 400,
-   "source": "Plantix library — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 400 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "onion",
    "entry": "نقص-الكبريت-S",
    "name_ar": "نقص الكبريت (S)",
-   "img": "images/disease-crops/onion-sulfur-deficiency.webp?v=616",
-   "width": 555,
-   "source": "— استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 555 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "onion",
@@ -174,15 +246,6 @@
    "width": 0,
    "source": "",
    "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "onion",
-   "entry": "التفحم-في-البصل",
-   "name_ar": "التفحم",
-   "img": "images/disease-crops/onion-التفحم-في-البصل.jpg",
-   "width": 1535,
-   "source": "IPM Images / Bugwood.org — imgnum 5364050 — صورة: Howard F. Schwartz (Urocystis cepulae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "onion",
@@ -249,12 +312,21 @@
   },
   {
    "crop": "cucumber",
+   "entry": "لفحه-الساق-الصمغيه",
+   "name_ar": "لفحة الساق الصمغية",
+   "img": "images/disease-crops/zucchini-gummy-stem-blight.jpg",
+   "width": 1536,
+   "source": "Wikimedia Commons — صورة: Clemson University - USDA Cooperative Extension Slide Series — رخصة CC BY 3.0 US — لفحة صمغية (Didymella bryoniae) على ساق قرعية",
+   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
+  },
+  {
+   "crop": "cucumber",
    "entry": "نقص-عنصر-الزنك",
    "name_ar": "نقص عنصر الزنك",
-   "img": "images/disease-crops/cucumber-zinc-deficiency.webp?v=570",
-   "width": 450,
-   "source": "TNAU — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 450 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "cucumber",
@@ -264,24 +336,6 @@
    "width": 0,
    "source": "",
    "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "pepper",
-   "entry": "bacterial_wilt",
-   "name_ar": "الذبول البكتيري",
-   "img": "images/photos/species/ralstonia-solanacearum.jpg",
-   "width": 960,
-   "source": "",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
-  },
-  {
-   "crop": "pepper",
-   "entry": "cmv",
-   "name_ar": "فيروس موزايك الخيار",
-   "img": "images/disease-crops/pepper-cmv.jpg",
-   "width": 1536,
-   "source": "IPM Images / Bugwood.org — imgnum 1634297 — صورة: Penn State Department of Plant Pathology & Environmental Microbiology Archives (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "pepper",
@@ -305,19 +359,19 @@
    "crop": "pepper",
    "entry": "العفن-الطري-البكتيري-علي-الفلفل",
    "name_ar": "العفن الطري البكتيري على الفلفل",
-   "img": "images/disease-crops/pepper-bacterial-soft-rot.webp?v=571",
-   "width": 600,
-   "source": "Plantix library — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
-   "crop": "pepper",
-   "entry": "لفحة-الالترناريا-على-ثمار-الفلفل",
-   "name_ar": "لفحة الألترناريا على الثمار",
-   "img": "images/disease-crops/pepper-لفحة-الالترناريا-على-ثمار-الفلفل.jpg",
-   "width": 1536,
-   "source": "IPM Images / Bugwood.org — imgnum 5537754 — صورة: Cesar Calderon (Alternaria spp.) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
+   "crop": "beans",
+   "entry": "اعفان-الجذور-وموت-البادرات",
+   "name_ar": "أعفان الجذور وموت البادرات",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "beans",
@@ -336,15 +390,6 @@
    "width": 675,
    "source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
    "reason": "الصورة خارجية بعرض 675 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
-  },
-  {
-   "crop": "beans",
-   "entry": "لفحة-الشمس-الفاصوليا",
-   "name_ar": "لفحة الشمس",
-   "img": "images/disease-crops/beans-لفحة-الشمس-الفاصوليا.jpg",
-   "width": 1535,
-   "source": "IPM Images / Bugwood.org — imgnum 5364027 — صورة: Howard F. Schwartz — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "beans",
@@ -377,10 +422,10 @@
    "crop": "faba",
    "entry": "اعفان-الجذور-وموت-البادرات",
    "name_ar": "أعفان الجذور وموت البادرات",
-   "img": "images/disease-crops/faba-fusarium-root.webp?v=616",
-   "width": 555,
-   "source": "— استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 555 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "faba",
@@ -390,6 +435,24 @@
    "width": 646,
    "source": "كتاب لجنة المبيدات — pest-faba-3.pdf، صفحة 9",
    "reason": "الصورة خارجية بعرض 646 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+  },
+  {
+   "crop": "faba",
+   "entry": "الفيوزاريوم-في-الفول",
+   "name_ar": "ذبول الفيوزاريوم",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "faba",
+   "entry": "تاثير-الجبريلك-علي-نبات-الفول-تحذير-من-المعاملات",
+   "name_ar": "تأثير الجبريلك على نبات الفول (تحذير من المعاملات)",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "faba",
@@ -447,15 +510,6 @@
   },
   {
    "crop": "cowpea",
-   "entry": "لفحة-الشمس-اللوبيا",
-   "name_ar": "لفحة الشمس",
-   "img": "",
-   "width": 0,
-   "source": "",
-   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "cowpea",
    "entry": "نقص-البورون-اللوبيا",
    "name_ar": "نقص البورون",
    "img": "",
@@ -471,33 +525,6 @@
    "width": 0,
    "source": "",
    "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "cowpea",
-   "entry": "نقص-الحديد-اللوبيا",
-   "name_ar": "نقص الحديد",
-   "img": "",
-   "width": 0,
-   "source": "",
-   "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "okra",
-   "entry": "العنكبوت-الاحمر",
-   "name_ar": "العنكبوت الأحمر",
-   "img": "images/disease-crops/okra-spider-mite-webbing.webp?v=583",
-   "width": 600,
-   "source": "— استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
-  },
-  {
-   "crop": "okra",
-   "entry": "دوده-ورق-القطن",
-   "name_ar": "دودة ورق القطن",
-   "img": "images/disease-crops/okra-armyworm-larva-stem.webp?v=608",
-   "width": 600,
-   "source": "— استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 600 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
   },
   {
    "crop": "okra",
@@ -744,29 +771,11 @@
   },
   {
    "crop": "eggplant",
-   "entry": "alternaria-leaf-spot",
-   "name_ar": "التبقع الألترناري",
-   "img": "images/disease-crops/eggplant-alternaria-leaf-spot.jpg",
-   "width": 1536,
-   "source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
-  },
-  {
-   "crop": "eggplant",
    "entry": "cmv",
    "name_ar": "فيروس موزايك الخيار",
    "img": "images/disease-crops/eggplant-cmv.jpg",
    "width": 1001,
    "source": "IPM Images / Bugwood.org — imgnum 5356704 — صورة: William M. Brown Jr. (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
-  },
-  {
-   "crop": "eggplant",
-   "entry": "verticillium_wilt",
-   "name_ar": "ذبول الفرتيسيليوم",
-   "img": "images/disease-crops/eggplant-vert.jpg",
-   "width": 1300,
-   "source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae)",
    "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
@@ -825,12 +834,21 @@
   },
   {
    "crop": "sweetpotato",
+   "entry": "اعفان-الجذور",
+   "name_ar": "أعفان الجذور",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "sweetpotato",
    "entry": "نيماتودا-التقرح",
    "name_ar": "نيماتودا التقرح",
-   "img": "images/disease-crops/sweetpotato-root-knot.webp?v=571",
-   "width": 472,
-   "source": "NC State University — استخدام تعليمي",
-   "reason": "الصورة خارجية بعرض 472 بكسل والحد ٧٠٠ للمصادر الخارجية، ومفيش نسخة أكبر"
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
   },
   {
    "crop": "sweetpotato",
@@ -897,6 +915,15 @@
   },
   {
    "crop": "strawberry",
+   "entry": "اعراض-الفيتوفثورا-علي-الفراوله",
+   "name_ar": "عفن الجذور والتاج (فيتوفثورا)",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "الصورة القديمة كانت «استخدام تعليمي» من غير رخصة واتشالت، ومفيش بديل CC على نفس المحصول"
+  },
+  {
+   "crop": "strawberry",
    "entry": "لفحة-الشمس-الفراولة",
    "name_ar": "لفحة الشمس",
    "img": "",
@@ -933,15 +960,6 @@
   },
   {
    "crop": "artichoke",
-   "entry": "البياض-الدقيقي-الخرشوف",
-   "name_ar": "البياض الدقيقي",
-   "img": "images/disease-crops/artichoke-البياض-الدقيقي-الخرشوف.jpg",
-   "width": 1004,
-   "source": "IPM Images / Bugwood.org — imgnum 5367339 — صورة: S. K. Mohan (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
-  },
-  {
-   "crop": "artichoke",
    "entry": "ذبول-الفيرتيسيليوم-الخرشوف",
    "name_ar": "ذبول الفيرتيسيليوم",
    "img": "images/disease-crops/artichoke-ذبول-الفيرتيسيليوم-الخرشوف.jpg",
@@ -957,15 +975,6 @@
    "width": 0,
    "source": "",
    "reason": "مفيش صورة على نفس المحصول — المحتوى ظاهر في قسم «أمراض من غير صورة»"
-  },
-  {
-   "crop": "artichoke",
-   "entry": "التبقع-الالترناري-الخرشوف",
-   "name_ar": "التبقع الألترناري",
-   "img": "images/disease-crops/artichoke-التبقع-الالترناري-الخرشوف.jpg",
-   "width": 1300,
-   "source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.)",
-   "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   },
   {
    "crop": "artichoke",
@@ -1112,7 +1121,7 @@
    "reason": "الصورة مشتركة مع محصول تاني فاتخبت، ومفيش بديل على نفس المحصول"
   }
  ],
- "no_credit_count": 13,
+ "no_credit_count": 17,
  "no_credit": [
   {
    "crop": "tomato",
@@ -1127,10 +1136,28 @@
    "img": "images/disease-crops/tomato-russet-mite.jpg"
   },
   {
+   "crop": "tomato",
+   "entry": "ظاهره-فسيولوجيه-تسمي-السوسنه-السحاب",
+   "name_ar": "السوسته (السحاب) في الطماطم",
+   "img": "images/disease-crops/tomato-puffiness-1.webp"
+  },
+  {
+   "crop": "tomato",
+   "entry": "zippering",
+   "name_ar": "تشقق الزيبيرينج",
+   "img": "images/disease-crops/tomato-zippering-2.webp"
+  },
+  {
    "crop": "potato",
    "entry": "تشقق-الدرنات",
    "name_ar": "تشقق الدرنات",
-   "img": "images/disease-crops/potato-tuber-cracks-3.webp"
+   "img": "images/disease-crops/potato-tuber-cracks-1.webp"
+  },
+  {
+   "crop": "potato",
+   "entry": "دوده-درنات-في-الحقل",
+   "name_ar": "دودة درنات البطاطس",
+   "img": "images/disease-crops/potato-tuber-moth-field.webp"
   },
   {
    "crop": "potato",
@@ -1142,7 +1169,7 @@
    "crop": "onion",
    "entry": "البياض-الزغبي-في-البصل",
    "name_ar": "البياض الزغبي في البصل",
-   "img": "images/disease-crops/onion-downy-mildew-field.webp"
+   "img": "images/disease-crops/onion-downy-mildew.webp"
   },
   {
    "crop": "cucumber",
@@ -1166,13 +1193,19 @@
    "crop": "cucumber",
    "entry": "سميه-المبيدات-Phytotoxicity",
    "name_ar": "سمية المبيدات (Phytotoxicity)",
-   "img": "images/book5/crop/pg-032-symptoms.jpg"
+   "img": "images/disease-crops/cucumber-phytotoxicity.webp"
   },
   {
    "crop": "cucumber",
    "entry": "فيروس-التبرقش-الاخضر-في-الخيار-CGMMV",
    "name_ar": "فيروس التبرقش الأخضر في الخيار (CGMMV)",
    "img": "images/disease-crops/cucumber-cgmmv.webp"
+  },
+  {
+   "crop": "pepper",
+   "entry": "bacterial_wilt",
+   "name_ar": "الذبول البكتيري",
+   "img": "images/photos/species/ralstonia-solanacearum.jpg"
   },
   {
    "crop": "pepper",
