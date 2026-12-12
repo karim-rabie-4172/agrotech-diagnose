@@ -16398,9 +16398,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/tomato-anthracnose.webp",
+    "img": "images/disease-crops/tomato-anthracnose-cornell.jpg",
     "symptoms_source": "Plantix — الأنثراكنوز (وصف عام للمرض): https://plantix.net/ar/library/plant-diseases/100323/anthracnose/",
-    "imgs": []
+    "imgs": [],
+    "img_source": "Cornell LiveGPath (Plant Disease Galleries)",
+    "img_page": "https://blogs.cornell.edu/livegpath/gallery/tomato/anthracnose-on-tomatoes/"
    },
    {
     "id": "تنخر-لب-ساق-الطماطم-Tomato-pith-necrosis",
@@ -18045,10 +18047,18 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "",
-    "img_source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
-    "img_page": 24,
-    "img_note": "ثمرة طماطم خضراء مشوهة في طرفها تجاويف (وجه القط)"
+    "img": "images/disease-crops/tomato-catface-umd.jpg",
+    "img_source": "University of Maryland Extension (HGIC)",
+    "img_page": "https://extension.umd.edu/resource/catfacing-tomatoes",
+    "img_note": "ثمرة طماطم خضراء مشوهة في طرفها تجاويف (وجه القط)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-catface-wsu.jpg",
+      "source": "WSU Hortsense",
+      "page": "https://hortsense.cahnrs.wsu.edu/fact-sheet/tomato-catface/",
+      "caption": "ثمار خضراء بتشققات وتجاويف من التفاف الأنسجة"
+     }
+    ]
    },
    {
     "id": "tobrfv",
@@ -19709,8 +19719,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/pepper-phytophthora-blight.webp",
-    "imgs": []
+    "img": "images/disease-crops/pepper-phytophthora-leaf-cornell.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/pepper-phytophthora-wilt-cornell.jpg",
+      "source": "Cornell LiveGPath (Plant Disease Galleries)",
+      "page": "https://blogs.cornell.edu/livegpath/gallery/peppers/phytophthora-blight-on-peppers/",
+      "caption": "نبات فلفل ذابل وميت من لفحة الفيتوفثيرا"
+     }
+    ],
+    "img_source": "Cornell LiveGPath (Plant Disease Galleries)",
+    "img_page": "https://blogs.cornell.edu/livegpath/gallery/peppers/phytophthora-blight-on-peppers/"
    },
    {
     "id": "المن",
