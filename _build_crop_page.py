@@ -170,7 +170,11 @@ def is_junk_name(n):
 def canon_kind(raw):
     t = (raw or '').replace('\u0640', '').strip()
     if not t:
-        return 'غير محدد'
+        return 'غير مصنّف'
+    KINDS = ('مرض فطري', 'مرض بكتيري', 'فيروس', 'فيتوبلازما', 'حشرة', 'أكاروس',
+             'نيماتودا', 'حشيشة', 'نقص عنصري', 'اضطراب فيسيولوجي', 'اضطراب وراثي', 'غير مصنّف')
+    if t in KINDS:
+        return t
     n = t.replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا')
     if 'فطر' in n:
         return 'مرض فطري'
@@ -178,6 +182,8 @@ def canon_kind(raw):
         return 'مرض بكتيري'
     if 'فيروس' in n:
         return 'فيروس'
+    if 'فيتوبلازما' in n:
+        return 'فيتوبلازما'
     if 'نيماتو' in n:
         return 'نيماتودا'
     if 'اكاروس' in n or 'أكاروس' in n or 'حلم' in n:
@@ -185,14 +191,14 @@ def canon_kind(raw):
     if 'حشر' in n or 'دودة' in n or 'ديدان' in n:
         return 'حشرة'
     if 'حشيش' in n or 'حشائش' in n:
-        return 'حشائش'
+        return 'حشيشة'
     if 'نقص' in n or 'عنصر' in n:
         return 'نقص عنصري'
-    if 'اضطراب' in n or 'فسيولوج' in n or 'وراث' in n:
-        return 'اضطراب فسيولوجي'
-    if 'غير محدد' in n:
-        return 'أخرى'
-    return 'أخرى'
+    if 'وراث' in n:
+        return 'اضطراب وراثي'
+    if 'اضطراب' in n or 'فسيولوج' in n or 'فيسيولوج' in n:
+        return 'اضطراب فيسيولوجي'
+    return 'غير مصنّف'
 
 
 def clean_entries(ents):
