@@ -366,6 +366,7 @@ def build(key):
              '.t-kf b{font-weight:900;opacity:.7;font-size:11px}'
              '.t-card[hidden]{display:none!important}'
              '.t-imgsrc{display:block;font-size:10.5px;color:#6b7a70;line-height:1.5;padding:5px 9px 0;text-align:center;font-weight:700}'
+             '.t-act{display:block;margin-top:6px;font-size:11.5px;font-weight:800;color:#0b2e22;background:#eef3ea;border-radius:8px;padding:5px 8px;line-height:1.6}'
              '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
              '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
              '.t-gal img{width:100%;height:92px;object-fit:cover;display:block}'
@@ -417,11 +418,19 @@ def build(key):
         if _isrc or _ipage:
             _iline = '<span class="t-imgsrc">%s</span>' % esc(
                 (_isrc + ((' — ص ' + str(_ipage)) if _ipage else '')) if _isrc else ('ص ' + str(_ipage)))
-        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s</div></a>' % (
+        _acts = []
+        for _p in (e.get('products') or []):
+            if not isinstance(_p, dict):
+                continue
+            _a = str(_p.get('active_ar') or _p.get('active') or '').strip()
+            if _a and _a not in _acts:
+                _acts.append(_a)
+        _aline = ('<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(_acts[:3]))) if _acts else ''
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s</div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             _iline,
-            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), gal_html))
+            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), _aline, gal_html))
 
     cycle_cards = []
     for e in main[:3]:
