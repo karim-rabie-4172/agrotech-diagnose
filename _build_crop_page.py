@@ -167,6 +167,32 @@ def is_junk_name(n):
     return False
 
 
+def canon_kind(raw):
+    t = (raw or '').replace('\u0640', '').strip()
+    if not t:
+        return 'غير محدد'
+    n = t.replace('أ', 'ا').replace('إ', 'ا').replace('آ', 'ا')
+    if 'فطر' in n:
+        return 'مرض فطري'
+    if 'بكتير' in n:
+        return 'مرض بكتيري'
+    if 'فيروس' in n:
+        return 'فيروس'
+    if 'نيماتو' in n:
+        return 'نيماتودا'
+    if 'اكاروس' in n or 'أكاروس' in n or 'حلم' in n:
+        return 'أكاروس'
+    if 'حشر' in n or 'دودة' in n or 'ديدان' in n:
+        return 'حشرة'
+    if 'حشيش' in n or 'حشائش' in n:
+        return 'حشائش'
+    if 'نقص' in n or 'عنصر' in n:
+        return 'نقص عنصري'
+    if 'فيروس' in n:
+        return 'فيروس'
+    return 'أخرى'
+
+
 def clean_entries(ents):
     kept, seen = [], set()
     ents = [e for e in ents if 'من غير اسم مرض' not in (e.get('symptoms') or '')]
@@ -208,9 +234,9 @@ def build(key):
                             -(len(e.get('symptoms') or ''))))
     kcount = {}
     for _e in sym:
-        _k = (_e.get('kind') or '').strip() or 'غير محدد'
+        _k = canon_kind(_e.get('kind'))
         kcount[_k] = kcount.get(_k, 0) + 1
-    kbar_items = [('', 'الكل', len(sym))] + [(k, k, n) for k, n in sorted(kcount.items(), key=lambda x: -x[1])]
+    kbar_items = [('', 'الكل', len(sym))] + [(k, k, n) for k, n in sorted(kcount.items(), key=lambda x: (-x[1], x[0]))]
     kbar = ''.join('<button type="button" class="t-kf%s" data-k="%s">%s <b>%d</b></button>' % (
         ' on' if i == 0 else '', esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
     kbar += ('<style>.t-kbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}'
@@ -240,7 +266,7 @@ def build(key):
             link = 'crop.html?c=%s&d=%s' % (key, e['id'])
         if link.startswith('disease-'):
             used_dis.add(link)
-        kd = (e.get('kind') or '').strip()
+        kd = canon_kind(e.get('kind'))
         sym_cards.append('<a class="t-card" data-k="%s" href="%s">%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
