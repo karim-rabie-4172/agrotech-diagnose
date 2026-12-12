@@ -153,7 +153,7 @@ def template():
 
 
 JUNK_NAME = ('أعراض مصوّرة', 'مستحضرات مسجّلة', 'غير محددة في البيانات', 'البيانات مش بتسمّي', 'من غير اسم', 'غير محدد')
-JUNK_EXACT = {'', 'مرض', 'عَرَض', 'عرض', 'الآفة', 'آفة'}
+JUNK_EXACT = {'', 'مرض', 'عَرَض', 'عرض', 'الآفة', 'آفة', 'مظهر الإصابة', 'صورة'}
 
 
 def is_junk_name(n):
@@ -169,6 +169,7 @@ def is_junk_name(n):
 
 def clean_entries(ents):
     kept, seen = [], set()
+    ents = [e for e in ents if 'من غير اسم مرض' not in (e.get('symptoms') or '')]
     names = [(e.get('name_ar') or '').strip() for e in ents]
     for e, n in zip(ents, names):
         if is_junk_name(n) or n in seen:
@@ -250,9 +251,21 @@ def build(key):
                     '<div class="t-tablewrap"><table class="t-table"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th><th>صفحة</th></tr></thead><tbody>%s</tbody></table></div>%s</details>' % (
                         esc(p), len(rows), trs, more))
 
-    extra = [(u, t) for u, t in OLD_DIS if u not in used_dis]
+    def chip_label(u, t):
+        if os.path.exists(u):
+            s2 = io.open(u, encoding='utf-8', errors='ignore').read(6000)
+            m = re.search(r'<title>(.*?)</title>', s2, re.S)
+            if m:
+                lab = m.group(1).split('|')[0].strip()
+                if lab and not is_junk_name(lab):
+                    return lab
+        t = re.sub(r'\s+', ' ', (t or '')).strip()
+        return t if (t and not is_junk_name(t)) else ''
+
+    extra = [(u, chip_label(u, t)) for u, t in OLD_DIS if u not in used_dis]
+    extra = [(u, t) for u, t in extra if t]
     extra_dis = ('  <div class="t-pdfs" style="margin-top:12px">%s</div>' % ''.join(
-        '<a href="%s">%s</a>' % (u, esc(t or u)) for u, t in extra[:14])) if extra else ''
+        '<a href="%s">%s</a>' % (u, esc(t)) for u, t in extra[:14])) if extra else ''
     NUM = '١٢٣٤٥٦٧'
     mist = MISTAKES_BY_CROP.get(key) or MIST.get(key) or old_mistakes(key)
     order = []
