@@ -327,8 +327,7 @@
      "بيريموكارب هيدروكلوريد + فوستيل ألومنيوم"
     ],
     "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/eggplant-phytophthora-blight.webp"
+    "products_note": ""
    },
    {
     "id": "عفن-الثمار-الفوموبسيسي-في-الباذنجان",
@@ -497,7 +496,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/gallery/okra-b173.webp?v=292"
+    "img": "images/disease-crops/okra-bollworm.jpg",
+    "img_source": "Wikimedia Commons (صورة بترخيص حر)",
+    "img_page": "يرقة دودة اللوز الأمريكية — Helicoverpa armigera (Commons)"
    },
    {
     "id": "الذبابه-البيضاء",
@@ -613,8 +614,10 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/okra-b173.webp?v=292",
-    "symptoms_source": "وصف قياسي لدودة اللوز الشوكية"
+    "img": "images/disease-crops/okra-bollworm.jpg",
+    "symptoms_source": "وصف قياسي لدودة اللوز الشوكية",
+    "img_source": "Wikimedia Commons (صورة بترخيص حر)",
+    "img_page": "يرقة دودة اللوز الأمريكية — Helicoverpa armigera (Commons)"
    },
    {
     "id": "دوده-ورق-القطن",
@@ -675,8 +678,7 @@
       "reg_no": "3803"
      }
     ],
-    "products_note": "",
-    "img": "images/gallery/okra-b177.webp?v=292"
+    "products_note": ""
    },
    {
     "id": "البياض-الدقيقي-البامية",
@@ -936,8 +938,7 @@
       "reg_no": "3507"
      }
     ],
-    "products_note": "توصيات لجنة المبيدات مفيهاش جدول للبروكلي؛ المستحضر ده مسجّل على الكرنب (نفس العائلة) مش على البروكلي.",
-    "img": "images/gallery/broccoli-b183.webp?v=292"
+    "products_note": "توصيات لجنة المبيدات مفيهاش جدول للبروكلي؛ المستحضر ده مسجّل على الكرنب (نفس العائلة) مش على البروكلي."
    },
    {
     "id": "دوده-ورق-القطن",
@@ -1545,8 +1546,7 @@
       "reg_no": "336"
      }
     ],
-    "products_note": "",
-    "img": "images/gallery/wheatweeds-b269-17.webp?v=292"
+    "products_note": ""
    },
    {
     "id": "الصدا",
@@ -4178,7 +4178,6 @@
     "control_extra": [],
     "products": [],
     "products_note": "حسب الملصق",
-    "img": "images/disease-crops/potato-weeds-mallow.webp",
     "img2": "images/disease-crops/potato-weeds-euphorbia.webp"
    },
    {
@@ -5073,7 +5072,6 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/potato-hollow-heart-1.webp?v=570",
     "img2": "images/disease-crops/potato-hollow-heart-2.webp?v=571"
    },
    {
@@ -11241,9 +11239,9 @@
     ],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-angular-leaf-spot.webp",
-    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 36
+    "img": "images/disease-crops/cuke-als.jpg",
+    "img_source": "Wikimedia Commons (صورة بترخيص حر)",
+    "img_page": "تبقع زاوي على أوراق الخيار — Angular leaf spot of cucumber (Commons)"
    },
    {
     "id": "التربس",
@@ -12230,8 +12228,7 @@
      "تعقيم الأدوات بين النباتات، وعدم تكرار نفس المحصول في نفس الأرض."
     ],
     "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/cucumber-yellow-fruit.webp?v=571"
+    "products_note": ""
    },
    {
     "id": "تورد-القمه-في-الخيار-القمه-الثمريه",
@@ -16170,7 +16167,6 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/tomato-b87.webp?v=292",
     "symptoms_source": "وصف عام لمجموعة أمراض التربة (مدخل تجميعي)"
    },
    {
@@ -17799,8 +17795,7 @@
      "تعقيم الأدوات بين النباتات، وعدم تكرار نفس المحصول في نفس الأرض."
     ],
     "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/tomato-catface.webp"
+    "products_note": ""
    },
    {
     "id": "tobrfv",
@@ -19169,8 +19164,7 @@
       "reg_no": "4548"
      }
     ],
-    "products_note": "",
-    "img": "images/disease-crops/pepper-powdery-mildew-leveillula.webp"
+    "products_note": ""
    },
    {
     "id": "التربس",
@@ -19683,7 +19677,9 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/pumpkin-b142-15.webp?v=292"
+    "img": "images/disease-crops/cuke-downy.jpg",
+    "img_source": "Wikimedia Commons (صورة بترخيص حر)",
+    "img_page": "بياض زغبي على أوراق القرعيات — Pseudoperonospora cubensis (Commons)"
    },
    {
     "id": "لفحة-الفيتوفثورا-في-القرع",
@@ -22724,8 +22720,7 @@
       "phi": 1
      }
     ],
-    "products_note": "",
-    "img": "images/gallery/kousa-b143.webp?v=292"
+    "products_note": ""
    },
    {
     "id": "البياض-الدقيقي-الكوسة",
