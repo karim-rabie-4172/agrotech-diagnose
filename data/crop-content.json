@@ -28151,13 +28151,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/sesame-xanthomonas-leaf-spot.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": [],
-    "img_note": "الصور في دليل أمراض السمسم لهذين المرضين بدون تعليق صريح يسمّي المرض، فسُيبت المداخل بالنص من غير صورة."
+    "imgs": [
+     {
+      "src": "images/disease-crops/sesame-xanthomonas-leaf-spot.jpg",
+      "source": "Wikimedia Commons — Xanthomonas leaf spot (CC BY-SA 3.0)",
+      "page": "Wikimedia Commons — Xanthomonas leaf spot (CC BY-SA 3.0)",
+      "caption": "لطخات Xanthomonas على ورقة"
+     }
+    ],
+    "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Xanthomonas_leaf_spot.png — الرخصة: CC BY-SA 3.0 — المصور: Ninjatacoshell — صورة عامة لتبقع Xanthomonas على ورقة؛ مسبب التبقع في السمسم Xanthomonas campestris pv. sesami",
+    "img_source": "Wikimedia Commons — Xanthomonas leaf spot (CC BY-SA 3.0)",
+    "img_page": "Wikimedia Commons — Xanthomonas leaf spot (CC BY-SA 3.0)"
    },
    {
     "id": "اللفحة-البكتيرية-في-السمسم",
@@ -30751,12 +30760,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/peanut-fusarium-wilt-plant.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/peanut-fusarium-wilt-plant.jpg",
+      "source": "Bugwood / IPM Images — Fusarium wilt",
+      "page": "Bugwood / IPM Images — Fusarium wilt",
+      "caption": "ذبول نبات بالفيوزاريوم مع تحلل الجذور (الصورة على الطماطم — باثوفار مختلف)"
+     }
+    ],
+    "img_source": "Bugwood / IPM Images — Fusarium wilt",
+    "img_page": "Bugwood / IPM Images — Fusarium wilt",
+    "img_note": "المصدر: Bugwood Image Database (IPM Images) — https://www.ipmimages.org/browse/detail.cfm?imgnum=1568004 — المصور: Edward Sikora، Auburn University، bugwood.org — الصورة على الطماطم، نفس نوع الفطر (Fusarium oxysporum) لكن باثوفار مختلف (f.sp. lycopersici)"
    }
   ]
  },
@@ -32535,12 +32554,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/cotton-boll-rot.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-boll-rot.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide",
+      "page": "CottonInfo",
+      "caption": "عفن كوز القطن (نفس مجموعة المسببات) — CottonInfo"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "CottonInfo — Cotton Symptoms Guide",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/ — الصورة على عفن اللوز في القطن، ونفس مجموعة مسببات التعفن بعد الحصاد"
    },
    {
     "id": "عفن-الجذور-التكساسي-في-القطن",
