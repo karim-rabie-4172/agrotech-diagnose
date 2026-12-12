@@ -252,6 +252,62 @@ FOLD_JS = ('<script>(function(){'
            '})();</script>')
 
 
+CALC_CSS = ('<style>'
+            '.t-calc{background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;padding:14px;display:grid;gap:10px}'
+            '.t-calc label{display:grid;gap:5px;font-size:12.5px;font-weight:800;color:#0b2e22}'
+            '.t-calc select,.t-calc input{width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #dcd7c6;'
+            'border-radius:12px;padding:9px 11px;font-family:inherit;font-size:14px;color:#0b2e22;background:#fdfcf7}'
+            '.t-calc-out{background:#f4f1e6;border:1px solid #e2ded0;border-radius:12px;padding:11px 12px;'
+            'font-size:13.5px;line-height:1.9;color:#0b2e22}'
+            '.t-calc-out b{color:#0b2e22}'
+            '.t-calc-out .warn{color:#8a5a00;font-weight:800}'
+            '.t-comp{display:block;font-size:11px;color:#6b7a70;font-weight:700;margin-top:2px}'
+            '</style>')
+
+CALC_JS = ('<script>(function(){'
+           'var sel=document.getElementById("tc-prod"),tank=document.getElementById("tc-tank"),'
+           'fw=document.getElementById("tc-fw"),fww=document.getElementById("tc-fw-wrap"),out=document.getElementById("tc-out");'
+           'if(!sel||!tank||!out) return;'
+           'function ar2en(x){return String(x||"").replace(/[\\u0660-\\u0669]/g,function(d){return "\\u0660\\u0661\\u0662\\u0663\\u0664\\u0665\\u0666\\u0667\\u0668\\u0669".indexOf(d);});}'
+           'function parseRate(t){'
+           'var s=ar2en(t).replace(/\\u0663/g,"3");'
+           'var m=s.match(/([0-9]+(?:[.,][0-9]+)?)\\s*(سم3|سم\\u00b3|جم|جرام|كجم|كيلو|لتر|مل)/);'
+           'if(!m) return null;'
+           'var v=parseFloat(m[1].replace(",","."));var u=m[2];'
+           'if(u==="سم3"||u==="سم\\u00b3") u="سم3";'
+           'var per="";'
+           'if(/فدان/.test(s)) per="feddan";'
+           'else if(/100\\s*لتر/.test(s)) per="100L";'
+           'else if(/لتر\\s*ماء/.test(s)) per="L";'
+           'return {v:v,u:u,per:per,raw:t};'
+           '}'
+           'function fmt(n){return (Math.round(n*100)/100).toString();}'
+           'function calc(){'
+           'var o=sel.options[sel.selectedIndex];if(!o) return;'
+           'var rate=o.getAttribute("data-rate")||"";var name=o.textContent.trim();'
+           'var r=parseRate(rate);var T=parseFloat(ar2en(tank.value));'
+           'if(!r){out.innerHTML="<span class=\\"warn\\">المعدل المسجّل («"+rate+"») مش قابل للتحويل لكمية. راجع ملصق العبوة.</span>";return;}'
+           'if(!(T>0)){out.innerHTML="اكتب كمية الماء في التانك باللتر.";return;}'
+           'if(r.per==="100L"||r.per==="L"){'
+           'var base=(r.per==="100L")?100:1;'
+           'var amount=r.v*T/base;'
+           'out.innerHTML="<b>"+name+"</b><br>المعدل المسجّل: "+rate+"<br>كمية المبيد للتانك: <b>"+fmt(amount)+" "+r.u+"</b> في "+fmt(T)+" لتر ماء.";'
+           '}else if(r.per==="feddan"){'
+           'var W=parseFloat(ar2en(fw&&fw.value));'
+           'if(W>0){var fd=T/W;var amt=r.v*fd;'
+           'out.innerHTML="<b>"+name+"</b><br>المعدل المسجّل: "+rate+"<br>تانك "+fmt(T)+" لتر على أساس "+fmt(W)+" لتر ماء للفدان يغطي <b>"+fmt(fd)+" فدان</b>، وتحتاج <b>"+fmt(amt)+" "+r.u+"</b>.";'
+           '}else{'
+           'out.innerHTML="<b>"+name+"</b><br>المعدل مسجّل بالفدان: <b>"+r.v+" "+r.u+"/فدان</b>. البيانات مفيهاش لتر ماء الفدان، فاكتبه فوق (لو تعرفه) عشان الحاسبة تقولك التانك يكفي كام فدان والكمية المطلوبة.";'
+           '}'
+           '}else{out.innerHTML="<span class=\\"warn\\">المعدل المسجّل («"+rate+"») مكتوب من غير وحدة مساحة أو ماء، مش بنخمّن. راجع ملصق العبوة.</span>";}'
+           '}'
+           'sel.addEventListener("change",function(){var o=sel.options[sel.selectedIndex];var rr=o?o.getAttribute("data-rate")||"":"";'
+           'if(fww) fww.hidden=!/فدان/.test(rr);calc();});'
+           'tank.addEventListener("input",calc);if(fw) fw.addEventListener("input",calc);'
+           'sel.dispatchEvent(new Event("change"));'
+           '})();</script>')
+
+
 def build(key):
     cc = CONTENT.get(key) or {}
     ents = cc.get('entries') or []
@@ -354,9 +410,9 @@ def build(key):
     prog = []
     for p in pests:
         rows = by_pest[p]
-        trs = ''.join('<tr><td data-l="المستحضر"><b>%s</b></td><td data-l="المادة الفعالة">%s</td>'
+        trs = ''.join('<tr><td data-l="المستحضر"><b>%s</b>%s</td><td data-l="المادة الفعالة">%s</td>'
                       '<td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="صفحة">%s</td></tr>' % (
-                          esc(r.get('trade')), esc(r.get('active')), esc(r.get('rate')),
+                          esc(r.get('trade')), ('<span class="t-comp">%s</span>' % esc(r.get('company'))) if r.get('company') else '', esc(r.get('active')), esc(r.get('rate')),
                           esc(r.get('phi') if r.get('phi') is not None else '—'), esc(r.get('book_page'))) for r in rows[:14])
         more = ''
         if len(rows) > 14:
@@ -502,7 +558,35 @@ def build(key):
                 pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})))
     for k, v in VALS.items():
         page = page.replace('@@%s@@' % k, str(v))
-    page = page.replace('</body>', FOLD_CSS + FOLD_JS + '\n</body>', 1)
+    rows = []
+    _seen = set()
+    for r in lib:
+        if not r.get('rate'):
+            continue
+        _k = (r.get('trade'), r.get('rate'))
+        if _k in _seen:
+            continue
+        _seen.add(_k)
+        rows.append(r)
+    if rows:
+        opts = ''.join('<option value="%d" data-rate="%s">%s — %s</option>' % (
+            i, esc(r.get('rate')), esc(r.get('trade')), esc(r.get('active'))) for i, r in enumerate(rows))
+        calc_sec = ('<section class="t-sec" id="calc"><div class="w">\n'
+                    '  <h2><span class="num">%s</span> حاسبة محلول الرش</h2>\n'
+                    '  <p class="lead">اختار المستحضر، اكتب كمية الماء في التانك، والحاسبة تحسب الكمية من المعدل المسجّل في البيانات زي ما هو — مفيش أرقام من عندنا.</p>\n'
+                    '  <div class="t-calc">\n'
+                    '    <label>المستحضر<select id="tc-prod">%s</select></label>\n'
+                    '    <label>كمية الماء في التانك (لتر)<input id="tc-tank" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 100"></label>\n'
+                    '    <label id="tc-fw-wrap" hidden>لتر ماء للفدان (لو تعرفه)<input id="tc-fw" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 200"></label>\n'
+                    '    <div class="t-calc-out" id="tc-out">اختار مستحضر واكتب كمية الماء.</div>\n'
+                    '  </div>\n'
+                    '</div></section>') % ('٦', opts)
+        page = page.replace('</body>', CALC_CSS + CALC_JS + FOLD_CSS + FOLD_JS + '\n</body>', 1)
+        idx = page.find('</section>', page.find('id="program"'))
+        if idx > -1:
+            page = page[:idx + len('</section>')] + '\n' + calc_sec + page[idx + len('</section>'):]
+    else:
+        page = page.replace('</body>', FOLD_CSS + FOLD_JS + '\n</body>', 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))

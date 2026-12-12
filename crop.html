@@ -59,7 +59,7 @@
 .cc-pact-ar{font-size:12.5px;font-weight:800;color:#0b6b3a;line-height:1.4;margin-top:1px}
 .cc-prate{font-size:12px;color:#4d5c53;margin-top:5px}
 .cc-prate span{color:#8a7a4e;font-weight:700}
-.cc-prods .ac{color:#0b6b3a;font-weight:800;direction:ltr;display:block;text-align:right}
+.cc-comp{display:block;font-size:11px;color:#6b7a70;font-weight:700;margin-top:2px}.cc-prods .ac{color:#0b6b3a;font-weight:800;direction:ltr;display:block;text-align:right}
 .cc-prods .ac-ar{color:#0b6b3a;font-weight:700;font-size:12px}
 .cc-none{margin:8px 0 0;font-size:12.5px;color:#7a6a3a;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:10px;padding:8px 10px}
 </style>
@@ -214,7 +214,7 @@
         return '<div class="cc-pcard">'
           +'<div class="cc-pact">'+esc(p.active||'—')+'</div>'
           +(aa?'<div class="cc-pact-ar">'+esc(aa)+'</div>':'')
-          +'<div class="cc-ptop"><b>'+esc(p.trade||'—')+'</b>'
+          +'<div class="cc-ptop"><b>'+esc(p.trade||'—')+'</b>'+(p.company?'<span class="cc-comp">'+esc(p.company)+'</span>':'')
           +(p.phi||p.phi===0?'<i class="cc-phi">أمان '+p.phi+' يوم</i>':'')+'</div>'
           +(p.src==='poster'?'<div><span class="cc-src">من البوستر — مش من توصيات اللجنة'+(p.frac?' · FRAC '+esc(p.frac):'')+'</span></div>':'')
           +'<div class="cc-prate"><span>المعدل</span> '+esc(p.rate||'—')+'</div>'
