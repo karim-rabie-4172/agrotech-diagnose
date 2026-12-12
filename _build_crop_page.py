@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""مولّد صفحات المحاصيل: نظام واحد، لون المحصول، صورة هيرو، ومحتوى من بيانات الموقع.
+الاستخدام: python3 _build_crop_page.py cucumber   (مفتاح واحد أو أكتر)
+مفيش رقم أو توصية من عندنا: كل حاجة من data/crop-content.json + data/library.json."""
+import json, io, os, re, html, sys
+
+CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
+LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
+CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
+
+COLORS = {'tomato':'#c0392b','cucumber':'#2f7d32','wheat':'#c9a227','maize':'#d9a441','potato':'#8d6e63',
+ 'onion':'#7b5ea7','garlic':'#6d8f4e','pepper':'#d35400','eggplant':'#5b3a8e','okra':'#4e7d3a',
+ 'grape':'#6a2c70','citrus':'#e08b1e','mango':'#e6a817','strawberry':'#c2185b','banana':'#d4b106',
+ 'datepalm':'#8b5e34','apple':'#b03a2e','fig':'#7d4a8d','peach':'#e07a5f','pomegranate':'#9b1b30',
+ 'olive':'#6b7d3a','pear':'#a8b545','guava':'#7cb342','watermelon':'#2e7d32','melon-watermelon':'#2e7d32',
+ 'cantaloupe':'#d9a441','pumpkin':'#d2691e','zucchini':'#3f7d20','cabbage':'#4b7f3a','cauliflower':'#8a9a5b',
+ 'carrot':'#e07b39','turnip':'#8a6d9e','lettuce':'#5f9e3f','spinach':'#2f6b3a','beans':'#4c7a34',
+ 'faba':'#5b7d3a','pea':'#4f8a3d','lentil':'#a9762f','chickpea':'#c19a4a','rice':'#8a9a3b',
+ 'cotton':'#b8a06a','sugarcane':'#6f8f3a','sugarbeet':'#8e3b6b','sesame':'#b08d57','peanut':'#b78628',
+ 'sunflower':'#d4a017','soybean':'#5d7a3a','flax':'#5a7d9a','hibiscus':'#8b1e3f','cowpea':'#6d7a3a',
+ 'barley':'#c2a24a','berseem':'#3f7a3f','artichoke':'#6b8e4e','sweetpotato':'#b5651d','broccoli':'#3f6b3a',
+ 'kousa-lub':'#5f8f3a','seedmelon':'#2e7d32','shahd':'#4a7d3a','cherimoya':'#7a9a4a','persimmon':'#e07b39',
+ 'plum':'#6a2c70','apricot':'#e08b1e','quince':'#d4b106','kiwi':'#6f8f3a','almond':'#a9762f',
+ 'avocado':'#4e7d3a','papaya':'#e08b1e','pricklypear':'#6d8f4e','cycadpalm':'#4e7d3a','minor-fruits':'#7a5ea7'}
+
+MISTAKES_BY_CROP = {'tomato': [
+    ("شتلة مجهولة المصدر", "لتوفير الفرق في السعر — بتيجي مع فيروس أو بكتيريا تخرب الموسم كله."),
+    ("آزوت زيادة في أول الموسم", "ورق كبير، عقد قليل، وإصابة أعلى."),
+    ("ري غزير بعد جفاف", "تشقق ثمار وعفن طرف زهري."),
+    ("رش نفس المجموعة ٤–٥ مرات", "مقاومة سريعة وخسارة الفلوس."),
+    ("الرش في عز الحر أو وقت التزهير", "حرق وتقليل عقد وضرر للنحل."),
+]}
+
+PDF_TITLES = [('guide', 'دليل زراعة %s وإنتاجها'), ('pest', 'آفات %s وبرنامج المكافحة'),
+              ('spray-card', 'كارت الرش'), ('card2026', 'بطاقة الموسم ٢٠٢٦'),
+              ('wd', 'حشائش %s'), ('-10', 'أمراض %s'), ('diseases', 'أمراض %s')]
+
+
+def hex2rgb(h):
+    h = h.lstrip('#')
+    return '%d,%d,%d' % tuple(int(h[i:i+2], 16) for i in (0, 2, 4))
+
+
+def shade(h, k):
+    r, g, b = (int(h.lstrip('#')[i:i+2], 16) for i in (0, 2, 4))
+    f = lambda v: max(0, min(255, int(v * k)))
+    return '#%02x%02x%02x' % (f(r), f(g), f(b))
+
+
+def clean_img(p):
+    return (p or '').split('?')[0]
+
+
+def esc(t):
+    return html.escape(str(t or ''))
+
+
+def short(t, n):
+    t = re.sub(r'\s+', ' ', str(t or '')).strip()
+    return t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + '…'
+
+
+def old_mistakes(key):
+    f = 'crop-%s.html' % key
+    if not os.path.exists(f):
+        return None
+    src = io.open(f, encoding='utf-8').read()
+    i = src.find('id="mistakes"')
+    if i < 0:
+        return None
+    j = src.find('<ul', i)
+    k = src.find('</ul>', j)
+    if j < 0 or k < 0:
+        return None
+    items = re.findall(r'<li[^>]*>(.*?)</li>', src[j:k], re.S)
+    out = []
+    for it in items:
+        txt = html.unescape(re.sub(r'<[^>]+>', '', it)).strip()
+        if not txt:
+            continue
+        if ':' in txt:
+            a, b = txt.split(':', 1)
+            out.append((a.strip(), b.strip()))
+        else:
+            out.append((txt, ''))
+    return out or None
+
+
+def template():
+    src = io.open('_build_crop_tomato_v2.py', encoding='utf-8').read()
+    t = src.split("page = '''", 1)[1].split("\n'''", 1)[0]
+    t = t.replace('الطماطم', '@@crop@@').replace('>طماطم<', '>@@cropshort@@<')
+    t = t.replace('images/heroes/tomato.jpg', '@@hero@@')
+    t = t.replace('#c0392b', '@@color@@').replace('#5e1a12', '@@dark@@')
+    t = t.replace('rgba(192,57,43', 'rgba(@@rgb@@').replace('rgba(94,26,18', 'rgba(@@rgbd@@')
+    # سكشن الأخطاء: يظهر بس للمحاصيل اللي ليها قائمة أخطاء في المولّد
+    i = t.index('<section class="t-sec" id="mistakes">')
+    j = t.index('<section class="t-sec" id="check">')
+    t = t[:i] + '@@mistakes_block@@\n\n' + t[j:]
+    t = t.replace('<a href="#mistakes">٤ · أخطاء متكررة</a>', '@@nav_mistakes@@')
+    t = t.replace('<a href="#check">٥ · قبل ما ترش</a>', '<a href="#check">@@num_check@@ · قبل ما ترش</a>')
+    t = t.replace('<span class="num">٥</span> قبل ما ترش', '<span class="num">@@num_check@@</span> قبل ما ترش')
+    t = t.replace('— اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم', '@@title_tail@@')
+    t = t.replace('id="check">', 'id="check">')
+    return t
+
+
+def build(key):
+    cc = CONTENT.get(key) or {}
+    ents = cc.get('entries') or []
+    name = cc.get('name_ar') or next((c['name'] for c in CROPS if c['key'] == key), key)
+    lib = [r for r in LIBALL if isinstance(r, dict) and r.get('crop') == name]
+    color = COLORS.get(key, '#2f6d3a')
+    dark = shade(color, .45)
+    hero = 'images/heroes/%s.jpg' % key
+    if not os.path.exists(hero):
+        hero = next((clean_img(e['img']) for e in ents if clean_img(e.get('img')) and os.path.exists(clean_img(e['img']))), '')
+
+    kinds = {}
+    for e in ents:
+        kinds[e.get('kind') or 'غير محدد'] = kinds.get(e.get('kind') or 'غير محدد', 0) + 1
+    pests = []
+    for r in lib:
+        if r['pest'] not in pests:
+            pests.append(r['pest'])
+    by_pest = {p: [r for r in lib if r['pest'] == p] for p in pests}
+    phis = [r['phi'] for r in lib if isinstance(r.get('phi'), int)]
+    sym = [e for e in ents if e.get('symptoms') and clean_img(e.get('img'))]
+    sym.sort(key=lambda e: (0 if os.path.exists(clean_img(e['img'])) else 1, -len(e['symptoms'])))
+    main = [e for e in ents if e.get('timing') and e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري')]
+
+    sym_cards = []
+    for e in sym[:18]:
+        img = clean_img(e.get('img'))
+        has_img = bool(img) and os.path.exists(img)
+        link = 'disease-%s-%s.html' % (key, e['id'].replace('_', '-'))
+        if not os.path.exists(link):
+            link = 'crop.html?c=%s&d=%s' % (key, e['id'])
+        sym_cards.append('<a class="t-card" href="%s">%s<div class="t-cbody"><span class="t-kind">%s</span><b>%s</b><p>%s</p></div></a>' % (
+            link,
+            ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg">%s</div>' % esc(e['name_ar']),
+            esc(e.get('kind') or 'عَرَض'), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
+
+    cycle_cards = []
+    for e in main[:3]:
+        c = e.get('control') or {}
+        cult = c.get('cultural') if isinstance(c, dict) else ''
+        cycle_cards.append('<article class="t-cycle"><b>%s</b><ol>'
+                           '<li><span>إمتى بيظهر</span><p>%s</p></li>'
+                           '<li><span>الأعراض اللي تشوفها</span><p>%s</p></li>'
+                           '<li><span>الوقائي في البيانات</span><p>%s</p></li></ol></article>' % (
+                               esc(e['name_ar']), esc(short(e.get('timing'), 190)),
+                               esc(short(e.get('symptoms'), 190)), esc(short(cult, 190))))
+
+    prog = []
+    for p in pests:
+        rows = by_pest[p]
+        trs = ''.join('<tr><td data-l="المستحضر"><b>%s</b></td><td data-l="المادة الفعالة">%s</td>'
+                      '<td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="صفحة">%s</td></tr>' % (
+                          esc(r.get('trade')), esc(r.get('active')), esc(r.get('rate')),
+                          esc(r.get('phi') if r.get('phi') is not None else '—'), esc(r.get('book_page'))) for r in rows[:14])
+        more = ''
+        if len(rows) > 14:
+            more = '<p class="t-more">و%s مستحضر تاني على نفس الآفة في <a href="products.html">دليل المستحضرات</a>.</p>' % (len(rows) - 14)
+        prog.append('<details class="t-pest"><summary><span>%s</span><i>%d مستحضر</i></summary>'
+                    '<div class="t-tablewrap"><table class="t-table"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th><th>صفحة</th></tr></thead><tbody>%s</tbody></table></div>%s</details>' % (
+                        esc(p), len(rows), trs, more))
+
+    mist = MISTAKES_BY_CROP.get(key) or old_mistakes(key)
+    if mist:
+        mistakes_block = ('<section class="t-sec" id="mistakes"><div class="w">\n'
+                          '  <h2><span class="num">٤</span> أخطاء بتتكرر وبتكلف الموسم</h2>\n'
+                          '  <p class="lead">من دليل المحصول على الموقع.</p>\n'
+                          '  <ul class="t-mistakes">%s</ul>\n</div></section>\n'
+                          % ''.join('<li><b>%s</b><span>%s</span></li>' % (esc(a), esc(b)) for a, b in mist))
+        nav_mistakes = '<a href="#mistakes">٤ · أخطاء متكررة</a>'
+        num_check = '٥'
+        title_tail = '— اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم'
+    else:
+        mistakes_block, nav_mistakes, num_check = '', '', '٤'
+        title_tail = '— اعرف المرض وبرنامج الرش'
+
+    CHECK = [("هل التشخيص صح؟", "ابدأ من العَرَض والصورة قبل اسم المستحضر.", "diseases-index.html"),
+             ("هل المستحضر مسجّل على %s؟" % name, "كل مستحضر في الدليل له محصوله ومعدله.", "products.html"),
+             ("فترة الأمان كام يوم؟", "احسب آخر يوم رش قبل الحصاد.", "phi.html"),
+             ("الخلط صح؟", "قواعد الخلط قبل ما تحط حاجة في التنك.", "mix.html")]
+    checks = ''.join('<a class="t-check" href="%s"><b>%s</b><span>%s</span></a>' % (esc(u), esc(q), esc(d)) for q, d, u in CHECK)
+
+    pdfs = []
+    for f in sorted(os.listdir('pdf')):
+        if not f.endswith('.pdf') or key not in f or os.path.getsize('pdf/' + f) < 2000:
+            continue
+        title = None
+        for pat, tmpl in PDF_TITLES:
+            if pat in f:
+                title = tmpl % name if '%s' in tmpl else tmpl
+                break
+        if title:
+            pdfs.append(('pdf/' + f, title))
+    seen_t, uniq = set(), []
+    for u, t in pdfs:
+        if t in seen_t:
+            continue
+        seen_t.add(t); uniq.append((u, t))
+    pdfs = uniq
+    pdfs_html = ''.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (u, t) for u, t in pdfs[:8])
+
+    stat_d = sum(v for k, v in kinds.items() if k in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري', 'نيماتودا'))
+    stat_p = sum(v for k, v in kinds.items() if k in ('حشرة', 'أكاروس'))
+
+    page = template()
+    VALS = dict(crop=name, cropshort=name.split()[0] if name.split() else name, hero=hero,
+                color=color, dark=dark, rgb=hex2rgb(color), rgbd=hex2rgb(dark), key=key,
+                n_ent=len(ents), n_lib=len(lib), stat_d=stat_d, stat_p=stat_p,
+                phi_min=min(phis) if phis else '—', phi_max=max(phis) if phis else '—',
+                sym_cards=''.join(sym_cards), cycle_cards=''.join(cycle_cards), prog=''.join(prog),
+                mistakes_block=mistakes_block, nav_mistakes=nav_mistakes, num_check=num_check,
+                title_tail=title_tail,
+                checks=checks, pdfs=pdfs_html,
+                pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})))
+    for k, v in VALS.items():
+        page = page.replace('@@%s@@' % k, str(v))
+    out = 'crop-%s.html' % key
+    io.open(out, 'w', encoding='utf-8').write(page)
+    left = re.findall(r'@@[a-z_]+@@', page)
+    print('%s: %d bytes | entries %d | lib %d | pests %d | pdfs %d | left %s' % (
+        out, len(page), len(ents), len(lib), len(pests), len(pdfs), left[:5]))
+
+
+if __name__ == '__main__':
+    for k in (sys.argv[1:] or ['tomato']):
+        build(k)
