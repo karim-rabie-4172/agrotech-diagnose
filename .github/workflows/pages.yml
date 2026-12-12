@@ -19,6 +19,21 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Build pages from data
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet --disable-pip-version-check pillow
+          python3 _build_img_widths.py
+          python3 _build_img_variants.py
+          python3 _build_library_diseases.py
+          python3 _build_search.py
+          KEYS=$(python3 -c "import json,io;d=json.load(io.open('data/crop-content.json',encoding='utf-8'));print(' '.join(k for k in d if isinstance(d[k],dict)))")
+          python3 _build_crop_page.py $KEYS
+          python3 -c "import io,sys;ok=all(len(io.open(f,encoding='utf-8').read())>2000 for f in ('library-diseases.html','search.html','crop-eggplant.html'));sys.exit(0 if ok else 'build looks broken')"
+          echo "build ok"
       - name: Stage site (skip .git)
         run: |
           mkdir -p _site

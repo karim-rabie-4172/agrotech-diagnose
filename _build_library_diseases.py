@@ -470,6 +470,16 @@ apply();
 </html>
 '''
 
+SEARCH_FORM = ('<form class="ag-srch" action="search.html" method="get" role="search" '
+               'style="margin:10px 0 0;display:flex;gap:6px;width:100%">'
+               '<input name="q" type="search" placeholder="ابحث: مرض، عرض، حشرة، محصول" aria-label="بحث" '
+               'style="flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:999px;padding:9px 14px;'
+               'font:inherit;font-size:13.5px;background:#fff;color:#0b2e22">'
+               '<button type="submit" style="border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;'
+               'font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>')
+
 page = PAGE.replace('__DATA__', data_json).replace('__SRC__', src_json)
+if 'ag-srch' not in page and page.count('</header>') == 1:
+    page = page.replace('</header>', '</header>' + SEARCH_FORM, 1)
 io.open('library-diseases.html', 'w', encoding='utf-8').write(page)
 print('library-diseases.html: %d entries, %d sources, %d bytes' % (len(rows), len(src_rows), len(page)))
