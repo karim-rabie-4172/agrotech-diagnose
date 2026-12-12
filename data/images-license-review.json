@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 395,
+ "total": 397,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5216,6 +5216,26 @@
    "license_status": "unclear",
    "note": "Bugwood imgnum 1524021",
    "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=1524021"
+  },
+  {
+   "crop": "soybean",
+   "entry": "العنكبوت-الاحمر",
+   "file": "images/disease-crops/soybean-bugwood-5369738.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5369738",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5369738",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5369738"
+  },
+  {
+   "crop": "maize",
+   "entry": "دوده-ورق-القطن",
+   "file": "images/disease-crops/maize-bugwood-1858053.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=1858053",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 1858053",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=1858053"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
