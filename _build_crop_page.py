@@ -223,7 +223,7 @@ def build(key):
         kd = (e.get('kind') or '').strip()
         sym_cards.append('<a class="t-card" href="%s">%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
             link,
-            ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg">%s</div>' % esc(e['name_ar']),
+            ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
 
     cycle_cards = []
