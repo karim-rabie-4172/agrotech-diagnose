@@ -60105,18 +60105,17 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "images/disease-crops/grape-powdery-mildew-berry.jpg",
-    "img_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Grape in Kentucky (ID-254)",
-    "img_page": 10,
+    "img": "images/disease-crops/grape-powdery-mildew.jpg",
+    "img_source": "Wikimedia Commons — ملف «UncinulaNecatorOnGrapes.jpg» (صورة على ويكيبيديا للمقال Erysiphe necator). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:UncinulaNecatorOnGrapes.jpg",
+    "img_page": "File:UncinulaNecatorOnGrapes.jpg",
     "imgs": [
      {
-      "src": "images/disease-crops/grape-powdery-mildew-berry.jpg",
-      "source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Grape in Kentucky (ID-254)",
-      "page": 10,
-      "caption": "البياض الدقيقى"
+      "src": "images/disease-crops/grape-powdery-mildew.jpg",
+      "source": "Wikimedia Commons — ملف «UncinulaNecatorOnGrapes.jpg» (صورة على ويكيبيديا للمقال Erysiphe necator). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:UncinulaNecatorOnGrapes.jpg",
+      "page": "File:UncinulaNecatorOnGrapes.jpg",
+      "caption": "البياض الدقيقي على عناقيد العنب (Erysiphe necator)"
      }
-    ],
-    "hidden_low_res": true
+    ]
    },
    {
     "id": "البياض-الزغبي",
@@ -66721,19 +66720,18 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/mango-fruit-fly.jpg",
+    "img": "images/disease-crops/mango-medfly.jpg",
     "symptoms_source": "ملف الآفات العام — data/extra-pests.json («ذبابة الفاكهة»)",
-    "img_source": "PAN Germany (OISAT) — Field Guide to Non-chemical Pest Management in Mango Production",
-    "img_page": "10",
+    "img_source": "Wikimedia Commons — ملف «Fly_October_2008-4.jpg» (صورة على ويكيبيديا للمقال Ceratitis capitata). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:Fly_October_2008-4.jpg",
+    "img_page": "File:Fly_October_2008-4.jpg",
     "imgs": [
      {
-      "src": "images/disease-crops/mango-fruit-fly.jpg",
-      "source": "PAN Germany (OISAT) — Field Guide to Non-chemical Pest Management in Mango Production",
-      "page": "10",
-      "caption": "ذبابة الفاكهة"
+      "src": "images/disease-crops/mango-medfly.jpg",
+      "source": "Wikimedia Commons — ملف «Fly_October_2008-4.jpg» (صورة على ويكيبيديا للمقال Ceratitis capitata). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:Fly_October_2008-4.jpg",
+      "page": "File:Fly_October_2008-4.jpg",
+      "caption": "ذبابة الفاكهة المتوسطية (Ceratitis capitata) البالغة"
      }
-    ],
-    "hidden_low_res": true
+    ]
    },
    {
     "id": "اصابه-بالتربس-علي-ابراج-ضعيفه",
@@ -66757,13 +66755,13 @@
     ],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/mango-scirtothrips.jpg",
     "imgs": [
      {
-      "src": "images/disease-crops/mango-thrips-micrograph.webp",
-      "source": "تصوير خاص — م. كريم ربيع",
-      "page": "",
-      "caption": "التربس (تكبير) — صورة خاصة"
+      "src": "images/disease-crops/mango-scirtothrips.jpg",
+      "source": "Wikimedia Commons — ملف «Sd_adult_spread.jpg» (صورة على ويكيبيديا للمقال Scirtothrips dorsalis). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:Sd_adult_spread.jpg",
+      "page": "File:Sd_adult_spread.jpg",
+      "caption": "التربس Scirtothrips dorsalis (حشرة كاملة)"
      }
     ],
     "registered_actives_on_crop": [
@@ -66782,8 +66780,8 @@
     ],
     "actives_note": "المواد الفعالة دي مسجلة على المحصول في جدول المواد الفعالة بالموقع، لكن التسجيل على المحصول عموما مش على الآفة دي تحديدا. أي استخدام محتاج تأكيد التسجيل على الآفة دي والالتزام بالمعدل وفترة الأمان من الملصق المسجل. مفيش معدلات مخترعة هنا.",
     "registered_actives_on_crop_kind": [],
-    "hidden_low_res": true,
-    "hidden_reason": "أقصى عرض متاح للصورة 640 بكسل، والحد الأدنى المطلوب 800"
+    "img_source": "Wikimedia Commons — ملف «Sd_adult_spread.jpg» (صورة على ويكيبيديا للمقال Scirtothrips dorsalis). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:Sd_adult_spread.jpg",
+    "img_page": "File:Sd_adult_spread.jpg"
    },
    {
     "id": "البق-الدقيقي",
@@ -70221,18 +70219,17 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/disease-crops/citrus-leafminer-mine.jpg",
-    "img_page": "2",
-    "img_source": "University of California Cooperative Extension (Placer & Nevada Counties) — Citrus Pest ID",
+    "img": "images/disease-crops/citrus-leafminer-adult.jpg",
+    "img_page": "File:Phyllocnistis_citrella_adult.jpg",
+    "img_source": "Wikimedia Commons — ملف «Phyllocnistis_citrella_adult.jpg» (صورة على ويكيبيديا للمقال Phyllocnistis citrella). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:Phyllocnistis_citrella_adult.jpg",
     "imgs": [
      {
-      "src": "images/disease-crops/citrus-leafminer-mine.jpg",
-      "source": "University of California Cooperative Extension (Placer & Nevada Counties) — Citrus Pest ID",
-      "page": "2",
-      "caption": "صانعات الأنفاق في الموالح"
+      "src": "images/disease-crops/citrus-leafminer-adult.jpg",
+      "source": "Wikimedia Commons — ملف «Phyllocnistis_citrella_adult.jpg» (صورة على ويكيبيديا للمقال Phyllocnistis citrella). اسم المصور والرخصة مذكورين على صفحة الملف: https://commons.wikimedia.org/wiki/File:Phyllocnistis_citrella_adult.jpg",
+      "page": "File:Phyllocnistis_citrella_adult.jpg",
+      "caption": "حشرة صانعة الأنفاق في الموالح (Phyllocnistis citrella) البالغة"
      }
-    ],
-    "hidden_low_res": true
+    ]
    },
    {
     "id": "المن",
