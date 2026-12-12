@@ -57326,30 +57326,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "ذبابة-الفاكهة",
-    "name_ar": "ذبابة الفاكهة",
-    "name_en": "Mediterranean fruit fly (medfly)",
-    "scientific": "Ceratitis capitata",
-    "kind": "حشرة",
-    "symptoms": "وخزات صغيرة في قشرة الثمرة موضع وضع البيض، وتحتها نفق اليرقات في اللب فتظهر مناطق لينة متلونة حول الوخزة.\nالثمار المصابة تتعفن بسرعة وتسقط، وتخرج منها يرقات بيضاء عند فتحها.",
-    "timing": "تنشط من يونيو حتى نوفمبر مع نضج الثمار، وأشد الخطر في البساتين القريبة من عوائل بديلة وفي المناطق الدافئة.",
-    "control": {
-     "cultural": "جمع الثمار المتساقطة والمصابة يومياً ودفنها أو حرقها، وعدم ترك ثمار على الأشجار بعد الجمع، واستخدام مصائد جذب (بروتين محبب أو فرمونية)، وتقليم لفتح الشجرة.",
-     "biological": "المكافحة الحشرية الذاتية (تعقيم الذكور) والطفيليات تدعم البرنامج مع المصائد.",
-     "chemical": "الرش الجزئي بالطعم الجاذب أو الرش الكامل بالمادة الفعالة المسجلة للمحصول من جدول المواد الفعالة بالموقع، مع مراعاة فترة ما قبل الحصاد."
-    },
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "",
-    "img2": "",
-    "img3": "",
-    "img_source": "",
-    "img_page": "",
-    "symptoms_source": "",
-    "differ": ""
-   },
-   {
     "id": "نقص-الحديد",
     "name_ar": "نقص الحديد",
     "name_en": "Iron deficiency chlorosis",
@@ -57902,6 +57878,95 @@
       "caption": "نمو فليني متقشر على فرع ليتشي"
      }
     ]
+   },
+   {
+    "id": "حفار-الساق-الليتشي",
+    "name_ar": "حفار الساق وحفار الأفرع",
+    "name_en": "Stem girdler and longicorn stem borer",
+    "scientific": "Orthorrhinus klugi و Eutyrhinus meditabundus وخنافس طويلة القرون (Cerambycidae)",
+    "kind": "حشرة",
+    "symptoms": "موت مفاجئ لجزء من الشجرة؛ يرقات تتغذى تحت القلف فتنكسر الأفرع المصابة وتسقط.\nتحت القلف تجويف فيه يرقة سمكية صفراء واضحة.",
+    "timing": "الإصابة تظهر مع نمو اليرقات داخل الفرع؛ تفتح الأفرع المكسورة الطريق للإصابة الثانوية.",
+    "control": {
+     "cultural": "فحص الأفرع الجافة والمكسورة وتقليمها وإحراقها، وإزالة الأجزاء الميتة باستمرار.",
+     "biological": "لا يوجد عدو حيوي كافٍ في الدليل؛ الإزالة الميكانيكية للأفرع المصابة هي الأساس.",
+     "chemical": "الدليل لا يعطي عتبة اقتصادية ولا معدلات لهذه الآفة؛ لا توجد معالجة كيميائية موصى بها، والاعتماد على التقليم والإزالة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)",
+    "img_page": 35,
+    "symptoms_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)",
+    "img": "images/disease-crops/lychee-stem-girdler-borer.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/lychee-stem-girdler-borer.jpg",
+      "source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)",
+      "page": 35,
+      "caption": "يرقة حفار الساق طويلة القرون تحت قلف فرع ليتشي"
+     }
+    ]
+   },
+   {
+    "id": "حفار-ثمار-الليتشي",
+    "name_ar": "حفار ثمار الليتشي",
+    "name_en": "Lychee fruit borer",
+    "scientific": "Conopomorpha sinensis",
+    "kind": "حشرة",
+    "symptoms": "يرقات تخترق الثمرة عادة من ناحية العنق وتتغذى داخلها، والثمار المصابة غالبا تسقط.\nالإصابة المتأخرة لا تظهر بوضوح عند القطف.",
+    "timing": "يهاجم الثمار من العقد حتى ما قبل الحصاد؛ الرصد مطلوب قرب الحصاد لأن الضرر غير ظاهر.",
+    "control": {
+     "cultural": "جمع الثمار الساقطة والتخلص منها، ومراقبة الثمار قرب العنق.",
+     "biological": "راجع دليل الليتشي للأعداء الحيوية؛ الآفة حجرية في بعض الدول فلازم الإبلاغ عنها.",
+     "chemical": "لا يعطي الدليل معدلات؛ استخدم فقط المبيدات المسجلة على المحصول حسب جدول المستحضرات بالموقع."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)",
+    "img_page": 64,
+    "symptoms_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   },
+   {
+    "id": "ذبابة-الفاكهة-الشرقية-الليتشي",
+    "name_ar": "ذبابة الفاكهة الشرقية",
+    "name_en": "Oriental fruit fly",
+    "scientific": "Bactrocera dorsalis",
+    "kind": "حشرة",
+    "symptoms": "الأنثى تضع البيض خلال قشرة الثمرة، غالبا من شقوق أو جروح سببها آفات أخرى.\nقد تفقس البيوض لكن اليرقات نادرا ما تعيش في الثمرة العصيرية الناضجة؛ وجودها يعني قيودا حجرية وتجارية كبيرة.",
+    "timing": "الخطر أكبر في الثمار الناضجة والمتشققة؛ الآفة حجرية ويجب الإبلاغ الفوري عنها.",
+    "control": {
+     "cultural": "جمع الثمار الساقطة والمصابة وإتلافها، ومكافحة الآفات التي تحدث جروحا في القشرة.",
+     "biological": "استخدام المصائد وطعوم الجذب ضمن برامج المكافحة المتكاملة.",
+     "chemical": "لا يعطي الدليل معدلات؛ أي رش لازم يكون بمبيد مسجل على المحصول وبإشراف جهة الحجر الزراعي."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)",
+    "img_page": 68,
+    "symptoms_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   },
+   {
+    "id": "اللفحة-البنية-الليتشي",
+    "name_ar": "اللفحة البنية (اللفحة الزغبية)",
+    "name_en": "Brown blight or downy blight",
+    "scientific": "Phytophthora litchii",
+    "kind": "مرض فطري",
+    "symptoms": "الأزهار المصابة تتحول إلى بني وتتغطى بكتل جراثيم بيضاء في الجو الرطب.\nالثمار الصغيرة والناضجة وحوامل الأزهار والأوراق تصاب كذلك وتتحول إلى بني وتموت، خاصة في المطر الغزير؛ النورات المصابة تزيد تساقط الثمار.",
+    "timing": "يزيد في فترات المطر الغزير والرطوبة العالية أثناء الإزهار وعقد الثمار.",
+    "control": {
+     "cultural": "تقليم لتحسين التهوية وتقليل فترات البلل، وإزالة النورات والثمار المصابة.",
+     "biological": "راجع دليل الليتشي للأعداء الحيوية المتاحة ضد أمراض النورات.",
+     "chemical": "برامج وقائية بمبيدات فطرية مسجلة على المحصول خلال الإزهار حسب جدول المستحضرات بالموقع؛ الدليل لا يعطي معدلات."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)",
+    "img_page": 70,
+    "symptoms_source": "Queensland Department of Agriculture and Fisheries / Hort Innovation — Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
    }
   ]
  },
