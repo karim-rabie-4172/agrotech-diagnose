@@ -130071,11 +130071,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/papaya-bunchy-top-field.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 1483023 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1483023). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1483023",
     "symptoms_source": "",
     "differ": "الفرق عن نقص العناصر: الفيروس بيعمل تبرقش وتشوه غير منتظم في نسيج الورقة وبيتنقل بالعقل والتطعيم والحشرات، ونقص العناصر بيتصلح بالتسميد وبيبقى منتظم على الأوراق.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -130085,7 +130085,15 @@
      "text": "مفيش مادة كيميائية بتكافح الفيروس نفسه. المكافحة على الناقل الحشري، وشتلات سليمة معتمدة، وإزالة النباتات المصابة، والحجر الزراعي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "product_names": []
+    "product_names": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/papaya-bunchy-top-field.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 1483023 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1483023). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1483023",
+      "caption": "نباتات باباظ مصابة بتجمع القمم (Papaya bunchy top) في الحقل"
+     }
+    ]
    },
    {
     "id": "الذبابة-البيضاء",
@@ -160316,7 +160324,14 @@
     "symptoms_source": "",
     "differ": "الفرق عن نقص العناصر: عفن الجذور والتاج بيسوّد الجذور أو القلف عند خط التربة وبيسبب ذبول غير متناظر، ونقص العناصر اصفرار منتظم في أوراق قديمة أو حديثة من غير تعفن في الجذور أو القلف.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/quince-fire-blight-erwinia.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 1496144 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1496144). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1496144",
+      "caption": "لفحة نارية (Erwinia amylovora) على ثمار السفرجل والأفرع"
+     }
+    ],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [],
@@ -160324,7 +160339,10 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "hidden_low_res": true,
-    "hidden_reason": "صورة اللفحة النارية على التفاح مش على السفرجل"
+    "hidden_reason": "صورة اللفحة النارية على التفاح مش على السفرجل",
+    "img": "images/disease-crops/quince-fire-blight-erwinia.jpg",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 1496144 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1496144). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1496144"
    },
    {
     "id": "العفن-البني",
@@ -187546,13 +187564,13 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "images/gallery/mango-b215.webp?v=292",
+    "img": "images/disease-crops/mango-powdery-mildew-oidium.jpg",
     "imgs": [
      {
-      "src": "images/gallery/mango-b215.webp?v=292",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "البياض الدقيقى"
+      "src": "images/disease-crops/mango-powdery-mildew-oidium.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 5572847 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5572847). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5572847",
+      "caption": "بياض دقيقي (Oidium mangiferae) على أوراق المانجو"
      }
     ],
     "efficacy": {
@@ -187720,7 +187738,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن البياض الزغبي: الدقيقي مسحوق أبيض جاف على السطح العلوي للورقة وبينتشر بالهوا، والزغبي بقع صفراء على العلوي وخيوط بيضاء على السفلي وبيحتاج رطوبة عالية وندى.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 5572847 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5572847). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5572847"
    },
    {
     "id": "الحشرات-القشريه",
@@ -188064,14 +188083,14 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "images/gallery/mango-b218.webp?v=292",
+    "img": "images/disease-crops/mango-sooty-mould-capnodium.jpg",
     "symptoms_source": "Plantix — العفن السخامي (الهبابي): https://plantix.net/ar/library/plant-diseases/100192/sooty-mold/",
     "imgs": [
      {
-      "src": "images/gallery/mango-b218.webp?v=292",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "العفن الهبابي"
+      "src": "images/disease-crops/mango-sooty-mould-capnodium.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 5541167 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5541167). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5541167",
+      "caption": "عفن هبابي (Capnodium mangiferae) على أوراق المانجو"
      }
     ],
     "efficacy": {
@@ -188207,7 +188226,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن التبقع الفطري: العفن الهبابي طبقة سوداء بتتشال بالمسح على السطح، والتبقع بقع داخل الأنسجة مش بتتشال.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 5541167 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5541167). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5541167"
    },
    {
     "id": "تقصيف-تزهير-خاطئ-علي-برج-ضعيف-خطا-تربيه-وليس-مرضا",
