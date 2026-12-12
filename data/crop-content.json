@@ -18225,6 +18225,60 @@
     ],
     "products_note": "",
     "img": "images/gallery/cantaloupe-b160.webp?v=292"
+   },
+   {
+    "id": "لفحة-الفيتوفثورا-في-الشمام",
+    "name_ar": "لفحة الفيتوفثورا (تعفن الثمار والتاج)",
+    "name_en": "Phytophthora blight",
+    "scientific": "Phytophthora capsici",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن مائي بني في الثمرة بيبدأ من الناحية الملامسة للتربة، وبيتحول لطفاية وعليه نمو أبيض رمادي في الجو الرطب. تعفن التاج بيخلي النبات ينهار ويموت بسرعة.",
+    "timing": "أرض غرقانة ورطوبة عالية وحرارة ٢٤-٣٢°م؛ بيظهر بعد مطر غزير أو ري زيادة أو أرض سيئة الصرف.",
+    "control": {
+     "cultural": "صرف كويس وزراعة على مصاطب، ري بالتنقيط، دورة مع الذرة أو الحبوب، وإزالة النباتات المصابة بالتربة حولها."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الشمام للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/cantaloupe-phytophthora.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 11
+   },
+   {
+    "id": "بليتسبوريوم-في-الشمام",
+    "name_ar": "لفحة البليكتوسبوريوم",
+    "name_en": "Plectosporium blight",
+    "scientific": "Plectosporium tabacinum",
+    "kind": "مرض فطري",
+    "symptoms": "لطع مستطيلة زي العدسة على الساق والعنق، بني فاتح لفضي، بتتصل ببعضها. على الثمرة اللطعة دايرية والثمار الصغيرة بتتشوه.",
+    "timing": "جو رطب دافيء ورطوبة عالية وندى غزير، وتكرار زراعة القرعيات في نفس الأرض.",
+    "control": {
+     "cultural": "دورة زراعية مع محصول غير قرعي، التخلص من بقايا المحصول، تحسين الصرف والتهوية."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الشمام للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/cantaloupe-plectosporium.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 22
+   },
+   {
+    "id": "التبقع-الزاوي-في-الشمام",
+    "name_ar": "التبقع الزاوي البكتيري",
+    "name_en": "Angular leaf spot",
+    "scientific": "Pseudomonas syringae pv. lachrymans",
+    "kind": "مرض بكتيري",
+    "symptoms": "لطع صغيرة مائية محصورة بين العروق الفرعية بشكل زاوي، بتتحول بني فاتح وقد تنشف وتتقطع. حواليها هالة صفراء، وعلى الثمرة لطع غائرة.",
+    "timing": "جو دافيء رطب؛ البكتيريا بتتنقل بالتقاوي وبقايا المحصول وبتنتشر بالمياه والأدوات.",
+    "control": {
+     "cultural": "تقاوي سليمة، دورة زراعية، تجنب الري بالرش، تطهير الأدوات، وإزالة بقايا المحصول."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الشمام للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/cantaloupe-angular-leaf-spot.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 38
    }
   ]
  },
@@ -28022,6 +28076,60 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/seedmelon-gummy-stem-blight.webp?v=585"
+   },
+   {
+    "id": "لفحة-الفيتوفثورا-في-البطيخ",
+    "name_ar": "لفحة الفيتوفثورا (تعفن الثمار والتاج)",
+    "name_en": "Phytophthora blight",
+    "scientific": "Phytophthora capsici",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن مائي بني في الثمرة بيبدأ من الناحية الملامسة للتربة، وبيتحول لطفاية وعليه نمو أبيض رمادي في الجو الرطب. تعفن التاج بيخلي النبات ينهار ويموت بسرعة.",
+    "timing": "أرض غرقانة ورطوبة عالية وحرارة ٢٤-٣٢°م؛ بيظهر بعد مطر غزير أو ري زيادة أو أرض سيئة الصرف.",
+    "control": {
+     "cultural": "صرف كويس وزراعة على مصاطب، ري بالتنقيط، دورة مع الذرة أو الحبوب، وإزالة النباتات المصابة بالتربة حولها."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على البطيخ للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/melon-phytophthora.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 11
+   },
+   {
+    "id": "بليتسبوريوم-في-البطيخ",
+    "name_ar": "لفحة البليكتوسبوريوم",
+    "name_en": "Plectosporium blight",
+    "scientific": "Plectosporium tabacinum",
+    "kind": "مرض فطري",
+    "symptoms": "لطع مستطيلة زي العدسة على الساق والعنق، بني فاتح لفضي، بتتصل ببعضها. على الثمرة اللطعة دايرية والثمار الصغيرة بتتشوه.",
+    "timing": "جو رطب دافيء ورطوبة عالية وندى غزير، وتكرار زراعة القرعيات في نفس الأرض.",
+    "control": {
+     "cultural": "دورة زراعية مع محصول غير قرعي، التخلص من بقايا المحصول، تحسين الصرف والتهوية."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على البطيخ للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/melon-plectosporium.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 22
+   },
+   {
+    "id": "الذبول-البكتيري-في-البطيخ",
+    "name_ar": "الذبول البكتيري",
+    "name_en": "Bacterial wilt",
+    "scientific": "Erwinia tracheiphila",
+    "kind": "مرض بكتيري",
+    "symptoms": "ذبول في كام ورقة أو فرع، والورق بيبقى أخضر غامق ثم يصفر ويموت، وفي المراحل المتقدمة النبات كله يقع. في المقطع العرضي للساق بيطلع سائل أبيض لزج.",
+    "timing": "بتنتقل بخنفساء القرعيات وقت التغذية؛ أشد ما تكون من الشتلة لحد ٤-٥ ورقات.",
+    "control": {
+     "cultural": "مكافحة خنفساء القرعيات مبكراً، شبك حماية للشتلات، محصول حاجز حول الحقل، وإزالة النباتات المصابة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على البطيخ للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/melon-bacterial-wilt.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 35
    }
   ],
   "gallery": [
