@@ -57884,7 +57884,21 @@
     "img_source": "",
     "img_page": "",
     "symptoms_source": "",
-    "differ": ""
+    "differ": "",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cycad-aulacaspis-fronds.jpg",
+      "source": "UF/IFAS Extension — Key Plant, Key Pests: Sago Palm (Cycas revoluta) (ENH1344/EP608، 2021)",
+      "page": 2,
+      "caption": "سعف سيكاس مغطى بالحشرة القشرية البيضاء (Aulacaspis yasumatsui) — Figure 3"
+     },
+     {
+      "src": "images/disease-crops/cycad-aulacaspis-female.jpg",
+      "source": "UF/IFAS EDIS — Update on Management Methods for Cycad Aulacaspis Scale",
+      "page": 1,
+      "caption": "أنثى الحشرة القشرية السايكسية (تكبير) — Figure 1"
+     }
+    ]
    },
    {
     "id": "تبقع-الاوراق",
@@ -58293,6 +58307,48 @@
     "img_page": "",
     "symptoms_source": "",
     "differ": ""
+   },
+   {
+    "id": "البق-الدقيقي",
+    "name_ar": "البق الدقيقي",
+    "name_en": "Longtailed mealybug",
+    "scientific": "Pseudococcus longispinus",
+    "kind": "حشرة",
+    "symptoms": "حشرات مغطاة بإفرازات شمعية بيضاء، متحركة وتتجمع معًا فتعطي الأوراق مظهرًا قطنيًا.\nتصيب كل أجزاء النبات وتسبب نمو العفن الهبابي على الإفرازات العسلية، وتفضل النموات الحديثة فتسبب تغير لونها وتشوهها.",
+    "timing": "مناخ دافئ ورطب (البيوت المحمية والظل) يزيد الإصابة؛ راقب النموات الحديثة وآثار العسل على السعف.",
+    "control": {
+     "cultural": "تقليم وإزالة الأجزاء شديدة الإصابة، وتحسين التهوية وتقليل الرطوبة المحيطة بالسعف.",
+     "biological": "المفترسات والطفيلات المتاحة للبق الدقيقي تساعد في الحد من التعداد عند الاكتشاف المبكر.",
+     "chemical": "الزيوت المعدنية والصابون البوتاسي للرش الوقائي، ومبيدات البق الدقيقي المسجلة على الزينة/النخيل السيكاسي — راجع جدول المستحضرات المسجلة على الموقع."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cycad-mealybug.jpg",
+    "img_source": "UF/IFAS Extension — Key Plant, Key Pests: Sago Palm (Cycas revoluta) (ENH1344/EP608، 2021)",
+    "img_page": 3,
+    "symptoms_source": "UF/IFAS Extension — Key Plant, Key Pests: Sago Palm (Cycas revoluta) (ENH1344/EP608، 2021)"
+   },
+   {
+    "id": "نقص-المنجنيز",
+    "name_ar": "نقص المنجنيز",
+    "name_en": "Manganese deficiency",
+    "scientific": "",
+    "kind": "نقص عنصري",
+    "symptoms": "يبدأ كبقع أو خطوط صفراء و/أو بنية تشبه أعراض الأمراض.\nالسعف الحديث يظهر صغيرًا مشوهًا ويتحول بسرعة من الأصفر إلى البني، وفي الحالات الشديدة يتشوه نصف النبات العلوي أو يموت.",
+    "timing": "يظهر على السعف الحديث أولًا، وغالبًا في التربة القلوية (pH مرتفع) أو الفقيرة في المنجنيز المتاح، أو عند أي عامل يحد من نمو الجذور.",
+    "control": {
+     "cultural": "تحليل تربة وأوراق، وخفض pH التربة إن كان مرتفعًا، وتحسين ظروف الجذور (صرف وتهوية).",
+     "biological": "لا يوجد علاج حيوي مباشر لنقص عنصر.",
+     "chemical": "إضافة المنجنيز (رش ورقي أو إضافة أرضية) حسب توصية تحليل الأوراق — راجع جدول المستحضرات المسجلة على الموقع."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/cycad-manganese-deficiency.jpg",
+    "img_source": "UF/IFAS Extension — Key Plant, Key Pests: Sago Palm (Cycas revoluta) (ENH1344/EP608، 2021)",
+    "img_page": 4,
+    "symptoms_source": "UF/IFAS Extension — Key Plant, Key Pests: Sago Palm (Cycas revoluta) (ENH1344/EP608، 2021)"
    }
   ]
  },
