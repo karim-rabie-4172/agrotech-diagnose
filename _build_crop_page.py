@@ -48,6 +48,70 @@ except Exception:
     VAR = {}
 
 
+EFF_TITLE = 'مواد فعالة بتكافح المرض ده'
+
+
+def efficacy_of(e):
+    """يقرأ efficacy الجديد، ولو مش موجود يرجع للمفاتيح القديمة actives_effective."""
+    ef = e.get('efficacy')
+    if isinstance(ef, dict):
+        acts = []
+        for x in (ef.get('actives') or []):
+            if not isinstance(x, dict):
+                continue
+            acts.append({'a': str(x.get('active') or '').strip(),
+                         'ar': str(x.get('active_ar') or '').strip(),
+                         'g': [str(g).strip() for g in (x.get('group') or []) if str(g).strip()],
+                         'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()]})
+        return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
+                'text': str(ef.get('text') or '').strip(), 'note': str(ef.get('note') or '').strip(),
+                'legacy': False}
+    le = e.get('actives_effective')
+    if isinstance(le, list):
+        acts = []
+        for x in le:
+            if not isinstance(x, dict):
+                continue
+            acts.append({'a': str(x.get('active') or '').strip(), 'ar': '',
+                         'g': [], 'c': [str(c).strip() for c in (x.get('registered_on') or []) if str(c).strip()]})
+        return {'title': EFF_TITLE, 'actives': acts, 'text': '',
+                'note': str(e.get('actives_effective_note') or '').strip(), 'legacy': True}
+    return None
+
+
+def eff_html(e, acts_fallback=None, compact=False):
+    ef = efficacy_of(e)
+    if ef:
+        head = '<b style="display:block;font-size:11.5px;margin-bottom:3px">%s</b>' % esc(ef['title'])
+        rows = []
+        for a in ef['actives'][:3 if compact else 12]:
+            bits = []
+            if a['ar']:
+                bits.append(a['ar'] + ((' (%s)' % a['a']) if a['a'] else ''))
+            elif a['a']:
+                bits.append(a['a'])
+            if a['g']:
+                bits.append(' · '.join(a['g']))
+            if a['c']:
+                bits.append('مسجّلة على: ' + '، '.join(a['c'][:6]))
+            if bits:
+                rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(' — '.join(bits)))
+        more = ''
+        if compact and len(ef['actives']) > 3:
+            more = '<span style="display:block;opacity:.75">+%d مادة كمان</span>' % (len(ef['actives']) - 3)
+        body = ''.join(rows)
+        if not ef['actives'] and ef['text']:
+            body = '<span style="display:block">%s</span>' % esc(ef['text'][:400])
+        note = ('<i style="display:block;font-size:10.5px;opacity:.8;margin-top:3px">%s</i>' % esc(ef['note'])) if ef['note'] else ''
+        return '<span class="t-act">%s%s%s%s</span>' % (head, body, more, note)
+    if acts_fallback:
+        return '<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(acts_fallback[:3]))
+    ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
+    if ra:
+        return '<span class="t-act">مواد فعالة مسجلة على المحصول: %s</span>' % esc('، '.join(ra[:4]))
+    return ''
+
+
 def img_tag(src, alt, sizes='(max-width:699px) 78vw, 320px'):
     v = VAR.get(src) or {}
     w = img_w(src)
@@ -538,11 +602,7 @@ def build(key):
         if len(_ttext) > 170:
             _ttext = _ttext[:170].rstrip() + '…'
         _tline = ('<span style="display:block;margin-top:6px;font-size:11.5px;color:#33463b;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:5px 8px;line-height:1.6">العلاج: %s</span>' % esc(_ttext)) if _ttext else ''
-        _aline = ('<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(_acts[:3]))) if _acts else ''
-        if not _acts:
-            _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
-            if _ra:
-                _aline = '<span class="t-act">مواد فعالة مسجلة على المحصول: %s</span>' % esc('، '.join(_ra[:4]))
+        _aline = eff_html(e, _acts)
         if not has_img:
             continue
         if not (e.get('control') or e.get('control_extra')):

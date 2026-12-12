@@ -56,6 +56,70 @@ def srcset_for(p):
     return ', '.join(parts) if len(parts) > 1 else ''
 
 
+EFF_TITLE = 'مواد فعالة بتكافح المرض ده'
+
+
+def efficacy_of(e):
+    """يقرأ efficacy الجديد، ولو مش موجود يرجع للمفاتيح القديمة actives_effective."""
+    ef = e.get('efficacy')
+    if isinstance(ef, dict):
+        acts = []
+        for x in (ef.get('actives') or []):
+            if not isinstance(x, dict):
+                continue
+            acts.append({'a': str(x.get('active') or '').strip(),
+                         'ar': str(x.get('active_ar') or '').strip(),
+                         'g': [str(g).strip() for g in (x.get('group') or []) if str(g).strip()],
+                         'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()]})
+        return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
+                'text': str(ef.get('text') or '').strip(), 'note': str(ef.get('note') or '').strip(),
+                'legacy': False}
+    le = e.get('actives_effective')
+    if isinstance(le, list):
+        acts = []
+        for x in le:
+            if not isinstance(x, dict):
+                continue
+            acts.append({'a': str(x.get('active') or '').strip(), 'ar': '',
+                         'g': [], 'c': [str(c).strip() for c in (x.get('registered_on') or []) if str(c).strip()]})
+        return {'title': EFF_TITLE, 'actives': acts, 'text': '',
+                'note': str(e.get('actives_effective_note') or '').strip(), 'legacy': True}
+    return None
+
+
+def eff_html(e, acts_fallback=None, compact=False):
+    ef = efficacy_of(e)
+    if ef:
+        head = '<b style="display:block;font-size:11.5px;margin-bottom:3px">%s</b>' % esc(ef['title'])
+        rows = []
+        for a in ef['actives'][:3 if compact else 12]:
+            bits = []
+            if a['ar']:
+                bits.append(a['ar'] + ((' (%s)' % a['a']) if a['a'] else ''))
+            elif a['a']:
+                bits.append(a['a'])
+            if a['g']:
+                bits.append(' · '.join(a['g']))
+            if a['c']:
+                bits.append('مسجّلة على: ' + '، '.join(a['c'][:6]))
+            if bits:
+                rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(' — '.join(bits)))
+        more = ''
+        if compact and len(ef['actives']) > 3:
+            more = '<span style="display:block;opacity:.75">+%d مادة كمان</span>' % (len(ef['actives']) - 3)
+        body = ''.join(rows)
+        if not ef['actives'] and ef['text']:
+            body = '<span style="display:block">%s</span>' % esc(ef['text'][:400])
+        note = ('<i style="display:block;font-size:10.5px;opacity:.8;margin-top:3px">%s</i>' % esc(ef['note'])) if ef['note'] else ''
+        return '<span class="t-act">%s%s%s%s</span>' % (head, body, more, note)
+    if acts_fallback:
+        return '<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(acts_fallback[:3]))
+    ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
+    if ra:
+        return '<span class="t-act">مواد فعالة مسجلة على المحصول: %s</span>' % esc('، '.join(ra[:4]))
+    return ''
+
+
 def img_h(p):
     v = IMGW.get((p or '').split('?')[0])
     return v[1] if v else 0
@@ -157,6 +221,7 @@ for key, crop in CONTENT.items():
             'w': img_w(img),
             'h': img_h(img),
             'ss': srcset_for(img),
+            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'g': a['g'], 'c': a['c'][:4]} for a in _x['actives'][:4]], 'x': _x['text'][:300], 'n': _x['note'], 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
         })
         if src_name:
             d = sources.setdefault(src_name, {'n': 0, 'crops': set()})
@@ -331,12 +396,27 @@ function card(d){
   var ra = (d.ra && d.ra.length) ? '<p class="ra"><b>مواد فعالة مسجلة على المحصول:</b> ' + esc(d.ra.slice(0,6).join('، ')) + '</p>' : '';
   var an = (d.ra && d.ra.length) ? (d.an ? '<p class="note">' + esc(d.an) + '</p>' : '')
          : '<p class="note">مفيش مواد فعالة مسجلة على المحصول من نفس نوع الآفة ده في بيانات الموقع.</p>';
+  var ef = '';
+  if (d.ef) {
+    var rows = (d.ef.a || []).map(function(a){
+      var bits = [];
+      if (a.ar) bits.push(a.ar + (a.a ? ' (' + a.a + ')' : ''));
+      else if (a.a) bits.push(a.a);
+      if (a.g && a.g.length) bits.push(a.g.join(' · '));
+      if (a.c && a.c.length) bits.push('مسجّلة على: ' + a.c.join('، '));
+      return '<span style="display:block;padding:1px 0">• ' + esc(bits.join(' — ')) + '</span>';
+    }).join('');
+    var more = (d.ef.n_act > (d.ef.a || []).length) ? '<span style="display:block;opacity:.75">+' + (d.ef.n_act - d.ef.a.length) + ' مادة كمان</span>' : '';
+    var body = rows || (d.ef.x ? '<span style="display:block">' + esc(d.ef.x) + '</span>' : '');
+    ef = '<div class="ra"><b style="display:block;margin-bottom:3px">' + esc(d.ef.t) + '</b>' + body + more
+       + (d.ef.n ? '<i style="display:block;font-size:10.5px;opacity:.8;margin-top:3px">' + esc(d.ef.n) + '</i>' : '') + '</div>';
+  }
   var pn = d.pn ? '<p class="note">' + esc(d.pn) + '</p>' : '';
   var s = d.s ? '<p class="src">' + esc(d.s) + '</p>' : '';
   return '<a class="card" href="' + url + '">' + img + '<div class="cbody">'
        + (d.k ? '<span class="kind">' + esc(d.k) + '</span>' : '')
        + '<h2>' + esc(d.n) + '</h2><p class="crop">' + esc(d.c) + (d.sc ? ' · ' + esc(d.sc) : '') + '</p>'
-       + b + t + ra + an + pn + s + '</div></a>';
+       + b + t + (ef || (ra + an)) + pn + s + '</div></a>';
 }
 function more(){
   var grid = document.getElementById('grid');
