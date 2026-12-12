@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IRAC 1B — تثبيط إنزيم أسيتيل كولين إستيراز (AChE) — اجرو تيك جروب</title>
-<meta name="description" content="IRAC 1B: تثبيط إنزيم أسيتيل كولين إستيراز (AChE)">
+<title>IRAC 1B — المجموعة 1B — تثبيط إنزيم أسيتيل كولين إستيراز (AChE) — اجرو تيك جروب</title>
+<meta name="description" content="IRAC 1B: المجموعة 1B — تثبيط إنزيم أسيتيل كولين إستيراز (AChE)">
 <link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
 <link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">
@@ -16,24 +16,26 @@ body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-appl
 a{color:inherit}
 .w{max-width:900px;margin:0 auto;padding:0 14px}
 header{background:#0b2e22;color:#f4e4b6;padding:11px 0}
-header .w{display:block}
 header b{display:block;font-size:15px;color:#fff;margin-bottom:7px;white-space:nowrap}
 header nav{display:flex;flex-wrap:wrap;gap:6px}
 header nav a{color:#f4e4b6;font-weight:800;font-size:11.5px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:5px 10px}
-h1{font-size:22px;margin:18px 0 4px;line-height:1.4}
+h1{font-size:21px;margin:18px 0 4px;line-height:1.45}
 .sub{color:#5d6f64;font-size:13.5px;margin:0 0 14px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
 .card{display:flex;gap:11px;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:11px;text-decoration:none}
-.code{flex:0 0 54px;height:54px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px}
+.card[hidden]{display:none}
+.code{flex:0 0 56px;height:56px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;text-align:center;padding:2px}
 .cb{min-width:0;flex:1}
 .cb b{display:block;font-size:14.5px;margin-bottom:2px}
 .cb p{margin:0 0 3px;font-size:12px;color:#4d6156}
-.thumb{width:100%;height:auto;max-height:220px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
+.thumb{width:100%;height:auto;max-height:260px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
 .credit{font-size:11px;color:#6b7a70;margin:0 0 10px}
 .credit a{color:#2f6d3a}
 .blk{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:12px 14px;margin:0 0 10px}
 .blk h2{margin:0 0 6px;font-size:14px;color:#2c5a48}
+.hot{background:#fdf7e6;border-color:#e8d9a8}
+.hot h2{color:#7a5b12}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .chips span{background:#eef3ea;border:1px solid #dbe6db;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
@@ -41,17 +43,16 @@ th,td{text-align:right;padding:7px 8px;border-bottom:1px solid #eee8d8}
 th{background:#f4f1e6;font-weight:900}
 .badge{display:inline-block;margin-inline-end:5px;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:900}
 .hi{background:#fbe4e0;color:#8a2b1e}.mid{background:#fbf3e2;color:#8a5b1e}.lo{background:#e7efe7;color:#2c5a48}
+.ok{background:#e7efe7;color:#1f4d33}.no{background:#f1efe7;color:#7a6b4d}
 footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
 footer b{color:#fff}
 .note{font-size:12.5px;color:#4d6156}
-.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;margin:0 0 10px 0;cursor:pointer}
+.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;cursor:pointer;margin:0 0 8px}
 .fbtn.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
-.card[hidden]{display:none}
-.ok{background:#eef3ea;color:#2c5a48}.no{background:#f1efe7;color:#7a6b4d}
 </style>
 </head>
 <body>
 <header><div class="w"><b>اجرو تيك جروب</b><nav><a href="index.html">الرئيسية</a><a href="hrac.html">HRAC</a><a href="frac.html">FRAC</a><a href="irac.html">IRAC</a><a href="books.html">الكتب</a></nav></div></header>
-<main><div class="w"><p class="sub" style="margin-top:14px"><a href="irac.html">IRAC</a> › 1B</p><h1>1B — تثبيط إنزيم أسيتيل كولين إستيراز (AChE)</h1><p class="sub">Acetylcholinesterase inhibitors</p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">نفس الآلية (تثبيط الأسيتيل كولين إستيراز) لكن بمجموعة الأورجانوفوسفات، وسميتها للحشرات أعلى من الكاربامات في الغالب.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">أورجانوفوسفات</p><p class="credit"></p></div><div class="blk"><h2>المواد الفعالة (٥)</h2><div class="chips"><span>chlorpyrifos</span><span>dimethoate</span><span>malathion</span><span>profenofos</span><span>phosmet</span></div></div><div class="blk"><h2>المحاصيل المسجّلة (١١)</h2><div class="chips"><span>الموز</span><span>الموالح</span><span>القطن</span><span>السمسم</span><span>بنجر السكر</span><span>الكوسة</span><span>البطاطس</span><span>البامية</span><span>العنب</span><span>البطاطا</span><span>الطماطم</span></div></div><div class="blk"><h2>الأهداف: آفات (٦)</h2><div class="chips"><span>نيماتودا تعقد الجذور</span><span>النيماتودانيماتودا التدهور البطئ فى الأشجار المثمرة الآفة</span><span>ديدان اللوز</span><span>دودة ورق</span><span>نيماتودا التقرح</span><span>نيماتودا التدهور البطيء في الأشجار المثمرة</span></div></div><div class="blk"><h2>المستحضرات المسجّلة (١٢ من ٣٦)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>راجبى</td><td>Cadusafos</td><td>20 CS</td></tr><tr><td>أبيوان سريف</td><td>Fosthiazate</td><td>15 EC</td></tr><tr><td>أروجتا هوب</td><td>Fosthiazate</td><td>15 GR</td></tr><tr><td>أورنيال</td><td>Fosthiazate</td><td>50 EC</td></tr><tr><td>أوسالوتودا</td><td>Fosthiazate</td><td>30 CS</td></tr><tr><td>إس- تيليتون</td><td>Profenofos</td><td>72 EC</td></tr><tr><td>إيثوميد</td><td>Ethoprophos</td><td>20 EC</td></tr><tr><td>الرتبة واخللط اجليد والري بعد</td><td>Cadusafos</td><td> </td></tr><tr><td>امفاكس</td><td>Fosthiazate</td><td>30 EC</td></tr><tr><td>ايفركاب بلس</td><td>Fosthiazate</td><td>10 GR</td></tr><tr><td>بست ميكاب</td><td>Ethoprophos</td><td>20 EC</td></tr><tr><td>تيليتون</td><td>Profenofos</td><td>72 EC</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p><span class="badge mid">خطر المقاومة: غير مصنّف في الملف</span></p><p class="note">ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
+<main><div class="w"><p class="sub" style="margin-top:14px"><a href="irac.html">IRAC</a> › 1B</p><h1>المجموعة 1B — تثبيط إنزيم أسيتيل كولين إستيراز (AChE)</h1><p class="sub">Acetylcholinesterase inhibitors</p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span></div><div class="blk hot"><h2>أشهر المواد الفعالة</h2><div class="chips"><span>Fosthiazate</span><span>Profenofos</span><span>Ethoprophos</span></div><h2 style="margin-top:8px">أشهر الأسماء التجارية</h2><div class="chips"><span>راجبى — Cadusafos 20</span><span>أبيوان سريف — Fosthiazate 15</span><span>أروجتا هوب — Fosthiazate 15</span></div><h2 style="margin-top:8px">متخصصة على</h2><p class="note">مثمرات وأشجار فاكهة · محاصيل حقلية وحبوب</p><div class="chips"><span>الموز</span><span>الموالح</span><span>القطن</span><span>السمسم</span></div></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">نفس الآلية (تثبيط الأسيتيل كولين إستيراز) لكن بمجموعة الأورجانوفوسفات، وسميتها للحشرات أعلى من الكاربامات في الغالب.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">أورجانوفوسفات</p></div><div class="blk"><h2>المواد الفعالة (٥)</h2><div class="chips"><span>chlorpyrifos</span><span>dimethoate</span><span>malathion</span><span>profenofos</span><span>phosmet</span></div></div><div class="blk"><h2>المحاصيل المسجّلة (٨)</h2><div class="chips"><span>الموز</span><span>الموالح</span><span>القطن</span><span>السمسم</span><span>بنجر السكر</span><span>الكوسة</span><span>البطاطس</span><span>البامية وغيرها (3)</span></div></div><div class="blk"><h2>الأهداف: آفات (٦)</h2><div class="chips"><span>نيماتودا تعقد الجذور</span><span>النيماتودانيماتودا التدهور البطئ فى الأشجار المثمرة الآفة</span><span>ديدان اللوز</span><span>دودة ورق</span><span>نيماتودا التقرح</span><span>نيماتودا التدهور البطيء في الأشجار المثمرة</span></div></div><div class="blk"><h2>الأسماء التجارية (١٥ من ٣٦)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>راجبى</td><td>Cadusafos</td><td>20 CS</td></tr><tr><td>أبيوان سريف</td><td>Fosthiazate</td><td>15 EC</td></tr><tr><td>أروجتا هوب</td><td>Fosthiazate</td><td>15 GR</td></tr><tr><td>أورنيال</td><td>Fosthiazate</td><td>50 EC</td></tr><tr><td>أوسالوتودا</td><td>Fosthiazate</td><td>30 CS</td></tr><tr><td>إس- تيليتون</td><td>Profenofos</td><td>72 EC</td></tr><tr><td>إيثوميد</td><td>Ethoprophos</td><td>20 EC</td></tr><tr><td>الرتبة واخللط اجليد والري بعد</td><td>Cadusafos</td><td> </td></tr><tr><td>امفاكس</td><td>Fosthiazate</td><td>30 EC</td></tr><tr><td>ايفركاب بلس</td><td>Fosthiazate</td><td>10 GR</td></tr><tr><td>بست ميكاب</td><td>Ethoprophos</td><td>20 EC</td></tr><tr><td>تيليتون</td><td>Profenofos</td><td>72 EC</td></tr><tr><td>جروزات</td><td>Fosthiazate</td><td>20 EW</td></tr><tr><td>جوبرت اكس</td><td>Fosthiazate</td><td>10 GR</td></tr><tr><td>درايفس</td><td>Fosthiazate</td><td>10 GR</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p class="note">ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
 </body>
 </html>

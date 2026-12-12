@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HRAC 4 — محاكيات الأوكسين — اجرو تيك جروب</title>
-<meta name="description" content="HRAC 4: محاكيات الأوكسين">
+<title>HRAC 4 — المجموعة 4 — محاكيات الأوكسين — اجرو تيك جروب</title>
+<meta name="description" content="HRAC 4: المجموعة 4 — محاكيات الأوكسين">
 <link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
 <link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">
@@ -16,24 +16,26 @@ body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-appl
 a{color:inherit}
 .w{max-width:900px;margin:0 auto;padding:0 14px}
 header{background:#0b2e22;color:#f4e4b6;padding:11px 0}
-header .w{display:block}
 header b{display:block;font-size:15px;color:#fff;margin-bottom:7px;white-space:nowrap}
 header nav{display:flex;flex-wrap:wrap;gap:6px}
 header nav a{color:#f4e4b6;font-weight:800;font-size:11.5px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:5px 10px}
-h1{font-size:22px;margin:18px 0 4px;line-height:1.4}
+h1{font-size:21px;margin:18px 0 4px;line-height:1.45}
 .sub{color:#5d6f64;font-size:13.5px;margin:0 0 14px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
 .card{display:flex;gap:11px;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:11px;text-decoration:none}
-.code{flex:0 0 54px;height:54px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px}
+.card[hidden]{display:none}
+.code{flex:0 0 56px;height:56px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;text-align:center;padding:2px}
 .cb{min-width:0;flex:1}
 .cb b{display:block;font-size:14.5px;margin-bottom:2px}
 .cb p{margin:0 0 3px;font-size:12px;color:#4d6156}
-.thumb{width:100%;height:auto;max-height:220px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
+.thumb{width:100%;height:auto;max-height:260px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
 .credit{font-size:11px;color:#6b7a70;margin:0 0 10px}
 .credit a{color:#2f6d3a}
 .blk{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:12px 14px;margin:0 0 10px}
 .blk h2{margin:0 0 6px;font-size:14px;color:#2c5a48}
+.hot{background:#fdf7e6;border-color:#e8d9a8}
+.hot h2{color:#7a5b12}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .chips span{background:#eef3ea;border:1px solid #dbe6db;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
@@ -41,17 +43,16 @@ th,td{text-align:right;padding:7px 8px;border-bottom:1px solid #eee8d8}
 th{background:#f4f1e6;font-weight:900}
 .badge{display:inline-block;margin-inline-end:5px;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:900}
 .hi{background:#fbe4e0;color:#8a2b1e}.mid{background:#fbf3e2;color:#8a5b1e}.lo{background:#e7efe7;color:#2c5a48}
+.ok{background:#e7efe7;color:#1f4d33}.no{background:#f1efe7;color:#7a6b4d}
 footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
 footer b{color:#fff}
 .note{font-size:12.5px;color:#4d6156}
-.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;margin:0 0 10px 0;cursor:pointer}
+.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;cursor:pointer;margin:0 0 8px}
 .fbtn.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
-.card[hidden]{display:none}
-.ok{background:#eef3ea;color:#2c5a48}.no{background:#f1efe7;color:#7a6b4d}
 </style>
 </head>
 <body>
 <header><div class="w"><b>اجرو تيك جروب</b><nav><a href="index.html">الرئيسية</a><a href="hrac.html">HRAC</a><a href="frac.html">FRAC</a><a href="irac.html">IRAC</a><a href="books.html">الكتب</a></nav></div></header>
-<main><div class="w"><p class="sub" style="margin-top:14px"><a href="hrac.html">HRAC</a> › 4</p><h1>4 — محاكيات الأوكسين</h1><p class="sub">Auxin Mimics · الكود القديم: O</p><img class="thumb" src="images/weeds/dock.jpg" alt="الحماض" width="4000" height="3000" style="max-width:4000px" loading="lazy" decoding="async"><p class="credit">صورة: الحماض — <a href="https://commons.wikimedia.org/wiki/File:Rumex_dentatus_(4936904433).jpg" target="_blank" rel="noopener">Dinesh Valke from Thane, India · CC BY-SA 2.0</a></p><img class="thumb" src="images/weeds/knotweed.jpg" alt="عصا الراعي" width="4000" height="3000" style="max-width:4000px" loading="lazy" decoding="async"><p class="credit">صورة: عصا الراعي — <a href="https://commons.wikimedia.org/wiki/File:2017-10-31_(813)_Polygonum_aviculare_(common_knotgrass)_at_Bahnhof_Markersdorf_an_der_Pielach.jpg" target="_blank" rel="noopener">GT1976 · CC BY-SA 4.0</a></p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">بتقلّد هرمون الأوكسين بتركيز عالي، فخلايا الساق بتتمدد بشكل غير منتظم.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">فينوكسي كاربوكسيلات، بنزوات، بيريدين كاربوكسيلات، كينولين كاربوكسيلات</p><p class="credit">6-Arylpicolinates، 6-Chloropicolinates، Benzoates، Phenoxycarboxylates، Phenylcarboxylates، Pyridyloxycarboxylates، Pyrimidinecarboxylates، Quinoline-carboxylates، no chemical class</p></div><div class="blk"><h2>المواد الفعالة (٩)</h2><div class="chips"><span>Dicamba</span><span>Florpyrauxifen-benzyl</span><span>Fluroxypyr-meptyl</span><span>Halauxifen-methyl</span><span>MCPA</span><span>Quinclorac</span><span>Triclopyr-butotyl</span><span>2,4,5-T</span><span>2,4-D</span></div><p class="credit">في التوصيات ٢٠٢٦: Dicamba، Florpyrauxifen-benzyl، Fluroxypyr-meptyl، Halauxifen-methyl، MCPA، Quinclorac، Triclopyr-butotyl</p></div><div class="blk"><h2>المحاصيل المسجّلة (٥)</h2><div class="chips"><span>الأرز</span><span>الذرة الشامية</span><span>القمح</span><span>قصب السكر</span><span>الذرة الصفراء</span></div></div><div class="blk"><h2>الأهداف: حشائش (٨)</h2><div class="chips"><span>الرمرام</span><span>الحماض</span><span>عصا الراعي</span><span>الخبيزة</span><span>الخرفيش</span><span>الحندقوق</span><span>عيون القط</span><span>كيس الراعي</span></div></div><div class="blk"><h2>المستحضرات المسجّلة (١٢ من ١٢)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>إكسرتا</td><td>Dicamba</td><td>48 SL</td></tr><tr><td>دراكيوال 2</td><td>Fluroxypyr</td><td>20 EC</td></tr><tr><td>ستارين</td><td>Fluroxypyr</td><td>20 EC</td></tr><tr><td>ستارين 2</td><td>Fluroxypyr</td><td>20 EC</td></tr><tr><td>قيم</td><td>Florpyrauxifen-benzyl</td><td>2.5 EC</td></tr><tr><td>كنجارد 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>كوين 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>كيلكات 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>كينوراك 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>مادساورون 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>نوفلكت 3</td><td>Florpyrauxifen-benzyl</td><td>12 EC</td></tr><tr><td>وايز واى</td><td>Dicamba</td><td>48 SL</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p><span class="badge hi">خطر المقاومة: مرتفع</span></p><p class="note">بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.</p></div><div class="blk"><h2>ملاحظة مصر</h2><p class="note">2,4-D وMCPA لسه مستخدمين في القمح والذرة، وأعراضها (الالتواء) أوضح علامة في الحقل.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
+<main><div class="w"><p class="sub" style="margin-top:14px"><a href="hrac.html">HRAC</a> › 4</p><h1>المجموعة 4 — محاكيات الأوكسين</h1><p class="sub">Auxin Mimics · الكود القديم: O</p><img class="thumb" src="images/weeds/dock.jpg" alt="الحماض" width="4000" height="3000" style="max-width:4000px" loading="lazy" decoding="async"><p class="credit">صورة: الحماض — <a href="https://commons.wikimedia.org/wiki/File:Rumex_dentatus_(4936904433).jpg" target="_blank" rel="noopener">Dinesh Valke from Thane, India · CC BY-SA 2.0</a></p><img class="thumb" src="images/weeds/knotweed.jpg" alt="عصا الراعي" width="4000" height="3000" style="max-width:4000px" loading="lazy" decoding="async"><p class="credit">صورة: عصا الراعي — <a href="https://commons.wikimedia.org/wiki/File:2017-10-31_(813)_Polygonum_aviculare_(common_knotgrass)_at_Bahnhof_Markersdorf_an_der_Pielach.jpg" target="_blank" rel="noopener">GT1976 · CC BY-SA 4.0</a></p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span><span class="badge hi">خطر المقاومة: مرتفع</span></div><div class="blk hot"><h2>أشهر المواد الفعالة</h2><div class="chips"><span>Quinclorac</span><span>Fluroxypyr</span><span>Dicamba</span></div><h2 style="margin-top:8px">أشهر الأسماء التجارية</h2><div class="chips"><span>إكسرتا — Dicamba 48</span><span>دراكيوال 2 — Fluroxypyr 20</span><span>ستارين — Fluroxypyr 20</span></div><h2 style="margin-top:8px">متخصصة على</h2><p class="note">محاصيل حقلية وحبوب</p><div class="chips"><span>الأرز</span><span>الذرة الشامية</span><span>القمح</span><span>قصب السكر</span></div></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">بتقلّد هرمون الأوكسين بتركيز عالي، فخلايا الساق بتتمدد بشكل غير منتظم.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">فينوكسي كاربوكسيلات، بنزوات، بيريدين كاربوكسيلات، كينولين كاربوكسيلات</p></div><div class="blk"><h2>المواد الفعالة (٢٥)</h2><div class="chips"><span>2,4,5-T</span><span>2,4-D</span><span>2,4-DB</span><span>Aminocyclopyrachlor</span><span>Aminopyralid</span><span>Benazolin-ethyl</span><span>Chloramben</span><span>Chlorfenac=fenac</span><span>Chlorfenprop</span><span>Clomeprop</span><span>Clopyralid</span><span>Dicamba</span><span>Dichlorprop</span><span>Fenoprop</span><span>Florpyrauxifen</span><span>Fluroxypyr</span><span>Halauxifen</span><span>MCPA</span><span>MCPB</span><span>Mecoprop</span><span>Picloram</span><span>Quinclorac</span><span>Quinmerac</span><span>TBA</span><span>Triclopyr</span></div></div><div class="blk"><h2>المحاصيل المسجّلة (٥)</h2><div class="chips"><span>الأرز</span><span>الذرة الشامية</span><span>القمح</span><span>قصب السكر</span><span>الذرة الصفراء</span></div></div><div class="blk"><h2>الأهداف: حشائش (٥)</h2><div class="chips"><span>الحشائش الحولية عريضة الأوراق</span><span>حشائش الآرز البدار الدنيبة -أبو ركبة</span><span>حشائش الآرز البداردنيبة</span><span>حشائش الآرز الشتلالعجرية</span><span>الحشائش الحولية عريضة الاوراق</span></div></div><div class="blk"><h2>الأسماء التجارية (١٢ من ١٢)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>إكسرتا</td><td>Dicamba</td><td>48 SL</td></tr><tr><td>دراكيوال 2</td><td>Fluroxypyr</td><td>20 EC</td></tr><tr><td>ستارين</td><td>Fluroxypyr</td><td>20 EC</td></tr><tr><td>ستارين 2</td><td>Fluroxypyr</td><td>20 EC</td></tr><tr><td>قيم</td><td>Florpyrauxifen-benzyl</td><td>2.5 EC</td></tr><tr><td>كنجارد 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>كوين 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>كيلكات 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>كينوراك 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>مادساورون 1</td><td>Quinclorac</td><td>75 WG</td></tr><tr><td>نوفلكت 3</td><td>Florpyrauxifen-benzyl</td><td>12 EC</td></tr><tr><td>وايز واى</td><td>Dicamba</td><td>48 SL</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p class="note">بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.</p></div><div class="blk"><h2>ملاحظة مصر</h2><p class="note">2,4-D وMCPA لسه مستخدمين في القمح والذرة، وأعراضها (الالتواء) أوضح علامة في الحقل.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
 </body>
 </html>

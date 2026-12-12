@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>HRAC 15 — تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا — اجرو تيك جروب</title>
-<meta name="description" content="HRAC 15: تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا">
+<title>HRAC 15 — المجموعة 15 — تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا — اجرو تيك جروب</title>
+<meta name="description" content="HRAC 15: المجموعة 15 — تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا">
 <link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
 <link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">
@@ -16,24 +16,26 @@ body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-appl
 a{color:inherit}
 .w{max-width:900px;margin:0 auto;padding:0 14px}
 header{background:#0b2e22;color:#f4e4b6;padding:11px 0}
-header .w{display:block}
 header b{display:block;font-size:15px;color:#fff;margin-bottom:7px;white-space:nowrap}
 header nav{display:flex;flex-wrap:wrap;gap:6px}
 header nav a{color:#f4e4b6;font-weight:800;font-size:11.5px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:5px 10px}
-h1{font-size:22px;margin:18px 0 4px;line-height:1.4}
+h1{font-size:21px;margin:18px 0 4px;line-height:1.45}
 .sub{color:#5d6f64;font-size:13.5px;margin:0 0 14px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
 .card{display:flex;gap:11px;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:11px;text-decoration:none}
-.code{flex:0 0 54px;height:54px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px}
+.card[hidden]{display:none}
+.code{flex:0 0 56px;height:56px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;text-align:center;padding:2px}
 .cb{min-width:0;flex:1}
 .cb b{display:block;font-size:14.5px;margin-bottom:2px}
 .cb p{margin:0 0 3px;font-size:12px;color:#4d6156}
-.thumb{width:100%;height:auto;max-height:220px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
+.thumb{width:100%;height:auto;max-height:260px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
 .credit{font-size:11px;color:#6b7a70;margin:0 0 10px}
 .credit a{color:#2f6d3a}
 .blk{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:12px 14px;margin:0 0 10px}
 .blk h2{margin:0 0 6px;font-size:14px;color:#2c5a48}
+.hot{background:#fdf7e6;border-color:#e8d9a8}
+.hot h2{color:#7a5b12}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .chips span{background:#eef3ea;border:1px solid #dbe6db;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
@@ -41,17 +43,16 @@ th,td{text-align:right;padding:7px 8px;border-bottom:1px solid #eee8d8}
 th{background:#f4f1e6;font-weight:900}
 .badge{display:inline-block;margin-inline-end:5px;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:900}
 .hi{background:#fbe4e0;color:#8a2b1e}.mid{background:#fbf3e2;color:#8a5b1e}.lo{background:#e7efe7;color:#2c5a48}
+.ok{background:#e7efe7;color:#1f4d33}.no{background:#f1efe7;color:#7a6b4d}
 footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
 footer b{color:#fff}
 .note{font-size:12.5px;color:#4d6156}
-.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;margin:0 0 10px 0;cursor:pointer}
+.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;cursor:pointer;margin:0 0 8px}
 .fbtn.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
-.card[hidden]{display:none}
-.ok{background:#eef3ea;color:#2c5a48}.no{background:#f1efe7;color:#7a6b4d}
 </style>
 </head>
 <body>
 <header><div class="w"><b>اجرو تيك جروب</b><nav><a href="index.html">الرئيسية</a><a href="hrac.html">HRAC</a><a href="frac.html">FRAC</a><a href="irac.html">IRAC</a><a href="books.html">الكتب</a></nav></div></header>
-<main><div class="w"><p class="sub" style="margin-top:14px"><a href="hrac.html">HRAC</a> › 15</p><h1>15 — تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا</h1><p class="sub">Inhibition of Very Long-Chain Fatty Acid Synthesis (VLCFA) · الكود القديم: K3</p><img class="thumb" src="images/weeds/wild-oat.jpg" alt="الخرطال" width="1466" height="1228" style="max-width:1466px" loading="lazy" decoding="async"><p class="credit">صورة: الخرطال — <a href="https://commons.wikimedia.org/wiki/File:Avena_fatua.jpg" target="_blank" rel="noopener">Kostka Martin · CC0</a></p><img class="thumb" src="images/weeds/darnel.jpg" alt="الزوان" width="5184" height="3456" style="max-width:5184px" loading="lazy" decoding="async"><p class="credit">صورة: الزوان — <a href="https://commons.wikimedia.org/wiki/File:Lolium_temulentum_MHNT.BOT.2015.34.16.jpg" target="_blank" rel="noopener">Roger Culos · CC BY-SA 4.0</a></p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">بتوقف تصنيع الأحماض الدهنية طويلة السلسلة جدًا، واللي منها بتتبني أغشية الخلايا.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">كلورو أسيتاميدات، ثيوكاربامات، أوكسى أسيتاميدات، إيزوكسازولينات، بنزوفيورانات</p><p class="credit">Azolylcarboxamides، Benzofuranes، Isoxazolines، Oxiranes، Thiocarbamates، Trifluoromethanesulfonanilide، α-Chloroacetamides، α-Oxyacetamides، α-Thioacetamides</p></div><div class="blk"><h2>المواد الفعالة (٦)</h2><div class="chips"><span>Ethofumesate</span><span>Flufenacet</span><span>Prosulfocarb</span><span>Thiobencarb</span><span>Acetochlor</span><span>Alachlor</span></div><p class="credit">في التوصيات ٢٠٢٦: Ethofumesate، Flufenacet، Prosulfocarb، Thiobencarb</p></div><div class="blk"><h2>المحاصيل المسجّلة (٣)</h2><div class="chips"><span>الأرز</span><span>الذرة الشامية</span><span>القمح</span></div></div><div class="blk"><h2>الأهداف: حشائش (٤)</h2><div class="chips"><span>النجيل</span><span>القنيطرة</span><span>الخرطال</span><span>الزوان</span></div></div><div class="blk"><h2>المستحضرات المسجّلة (١١ من ١١)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>% 50.5</td><td>Thiobencarb</td><td>50.5 EC</td></tr><tr><td>ساترين 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>ساكورا 4</td><td>Pyroxasulfone</td><td>85 WG</td></tr><tr><td>ساناتوب 2</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>سيرتون 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>سيكورية 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>شنيل اكسرتا</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>شنيل اكسرتا 2</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>كفروساترين</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>كفروساترين 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>هريولد 1</td><td>Flufenacet</td><td>60 SC</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p><span class="badge lo">خطر المقاومة: منخفض إلى متوسط</span></p><p class="note">راقب وبدّل لو ظهرت حشائش بتفلت.</p></div><div class="blk"><h2>ملاحظة مصر</h2><p class="note">فلوفيناسيت وبروسولفوكارب، وأغلب استخداماتها قبل الإنبات في القمح والبنجر.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
+<main><div class="w"><p class="sub" style="margin-top:14px"><a href="hrac.html">HRAC</a> › 15</p><h1>المجموعة 15 — تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا</h1><p class="sub">Inhibition of Very Long-Chain Fatty Acid Synthesis (VLCFA) · الكود القديم: K3</p><img class="thumb" src="images/weeds/wild-oat.jpg" alt="الخرطال" width="1466" height="1228" style="max-width:1466px" loading="lazy" decoding="async"><p class="credit">صورة: الخرطال — <a href="https://commons.wikimedia.org/wiki/File:Avena_fatua.jpg" target="_blank" rel="noopener">Kostka Martin · CC0</a></p><img class="thumb" src="images/weeds/darnel.jpg" alt="الزوان" width="5184" height="3456" style="max-width:5184px" loading="lazy" decoding="async"><p class="credit">صورة: الزوان — <a href="https://commons.wikimedia.org/wiki/File:Lolium_temulentum_MHNT.BOT.2015.34.16.jpg" target="_blank" rel="noopener">Roger Culos · CC BY-SA 4.0</a></p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span><span class="badge lo">خطر المقاومة: منخفض إلى متوسط</span></div><div class="blk hot"><h2>أشهر المواد الفعالة</h2><div class="chips"><span>Thiobencarb</span><span>Pyroxasulfone</span><span>Flufenacet</span></div><h2 style="margin-top:8px">أشهر الأسماء التجارية</h2><div class="chips"><span>% 50.5 — Thiobencarb 50.5</span><span>ساترين 4 — Thiobencarb 50</span><span>ساكورا 4 — Pyroxasulfone 85</span></div><h2 style="margin-top:8px">متخصصة على</h2><p class="note">محاصيل حقلية وحبوب</p><div class="chips"><span>الأرز</span><span>الذرة الشامية</span><span>القمح</span></div></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">بتوقف تصنيع الأحماض الدهنية طويلة السلسلة جدًا، واللي منها بتتبني أغشية الخلايا.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">كلورو أسيتاميدات، ثيوكاربامات، أوكسى أسيتاميدات، إيزوكسازولينات، بنزوفيورانات</p></div><div class="blk"><h2>المواد الفعالة (٤٤)</h2><div class="chips"><span>Acetochlor</span><span>Alachlor</span><span>Allidochlor=CDAA</span><span>Anilofos</span><span>Benfuresate</span><span>Butachlor</span><span>Butenachlor</span><span>Butylate</span><span>Cafenstrole</span><span>Cycloate</span><span>Delachlor</span><span>Diethatyl-ethyl</span><span>Dimepiperate</span><span>Dimesulfazet</span><span>Dimethachlor</span><span>Dimethenamid</span><span>EPTC</span><span>Esprocarb</span><span>Ethofumesate</span><span>Fenoxasulfone</span><span>Fentrazamide</span><span>Flufenacet</span><span>Indanofan</span><span>Ipfencarbazone</span><span>Mefenacet</span><span>Metazachlor</span><span>Metolachlor</span><span>Molinate</span><span>Orbencarb</span><span>Pebulate</span><span>Pethoxamid</span><span>Piperophos</span><span>Pretilachlor</span><span>Propachlor</span><span>Propisochlor</span><span>Prosulfocarb</span><span>Prynachlor</span><span>Pyroxasulfone</span><span>Thenylchlor</span><span>Thiobencarb (=Benthiocarb)</span><span>Tiocarbazil</span><span>Tri-allate</span><span>Tridiphane</span><span>Vernolate</span></div></div><div class="blk"><h2>المحاصيل المسجّلة (٣)</h2><div class="chips"><span>الأرز</span><span>الذرة الشامية</span><span>القمح</span></div></div><div class="blk"><h2>الأهداف: حشائش (٣)</h2><div class="chips"><span>حشائش الآرز البدار الدنيبة -أبو ركبة</span><span>حشائش الآرز الشتلالعجرية</span><span>الحشائش الحولية النجيلية</span></div></div><div class="blk"><h2>الأسماء التجارية (١١ من ١١)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>% 50.5</td><td>Thiobencarb</td><td>50.5 EC</td></tr><tr><td>ساترين 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>ساكورا 4</td><td>Pyroxasulfone</td><td>85 WG</td></tr><tr><td>ساناتوب 2</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>سيرتون 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>سيكورية 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>شنيل اكسرتا</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>شنيل اكسرتا 2</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>كفروساترين</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>كفروساترين 4</td><td>Thiobencarb</td><td>50 EC</td></tr><tr><td>هريولد 1</td><td>Flufenacet</td><td>60 SC</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p class="note">بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.</p></div><div class="blk"><h2>ملاحظة مصر</h2><p class="note">فلوفيناسيت وبروسولفوكارب، وأغلب استخداماتها قبل الإنبات في القمح والبنجر.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
 </body>
 </html>

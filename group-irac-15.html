@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>IRAC 15 — تثبيط تصنيع الكيتين (CHS1) — اجرو تيك جروب</title>
-<meta name="description" content="IRAC 15: تثبيط تصنيع الكيتين (CHS1)">
+<title>IRAC 15 — المجموعة 15 — تثبيط تصنيع الكيتين (CHS1) — اجرو تيك جروب</title>
+<meta name="description" content="IRAC 15: المجموعة 15 — تثبيط تصنيع الكيتين (CHS1)">
 <link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
 <link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">
@@ -16,24 +16,26 @@ body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-appl
 a{color:inherit}
 .w{max-width:900px;margin:0 auto;padding:0 14px}
 header{background:#0b2e22;color:#f4e4b6;padding:11px 0}
-header .w{display:block}
 header b{display:block;font-size:15px;color:#fff;margin-bottom:7px;white-space:nowrap}
 header nav{display:flex;flex-wrap:wrap;gap:6px}
 header nav a{color:#f4e4b6;font-weight:800;font-size:11.5px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:5px 10px}
-h1{font-size:22px;margin:18px 0 4px;line-height:1.4}
+h1{font-size:21px;margin:18px 0 4px;line-height:1.45}
 .sub{color:#5d6f64;font-size:13.5px;margin:0 0 14px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
 .card{display:flex;gap:11px;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:11px;text-decoration:none}
-.code{flex:0 0 54px;height:54px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px}
+.card[hidden]{display:none}
+.code{flex:0 0 56px;height:56px;border-radius:12px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;text-align:center;padding:2px}
 .cb{min-width:0;flex:1}
 .cb b{display:block;font-size:14.5px;margin-bottom:2px}
 .cb p{margin:0 0 3px;font-size:12px;color:#4d6156}
-.thumb{width:100%;height:auto;max-height:220px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
+.thumb{width:100%;height:auto;max-height:260px;object-fit:contain;background:#f4f1e6;border-radius:12px;display:block;margin:10px 0 6px}
 .credit{font-size:11px;color:#6b7a70;margin:0 0 10px}
 .credit a{color:#2f6d3a}
 .blk{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:12px 14px;margin:0 0 10px}
 .blk h2{margin:0 0 6px;font-size:14px;color:#2c5a48}
+.hot{background:#fdf7e6;border-color:#e8d9a8}
+.hot h2{color:#7a5b12}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .chips span{background:#eef3ea;border:1px solid #dbe6db;border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700}
 table{width:100%;border-collapse:collapse;font-size:12.5px}
@@ -41,17 +43,16 @@ th,td{text-align:right;padding:7px 8px;border-bottom:1px solid #eee8d8}
 th{background:#f4f1e6;font-weight:900}
 .badge{display:inline-block;margin-inline-end:5px;border-radius:999px;padding:3px 11px;font-size:12px;font-weight:900}
 .hi{background:#fbe4e0;color:#8a2b1e}.mid{background:#fbf3e2;color:#8a5b1e}.lo{background:#e7efe7;color:#2c5a48}
+.ok{background:#e7efe7;color:#1f4d33}.no{background:#f1efe7;color:#7a6b4d}
 footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
 footer b{color:#fff}
 .note{font-size:12.5px;color:#4d6156}
-.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;margin:0 0 10px 0;cursor:pointer}
+.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;cursor:pointer;margin:0 0 8px}
 .fbtn.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
-.card[hidden]{display:none}
-.ok{background:#eef3ea;color:#2c5a48}.no{background:#f1efe7;color:#7a6b4d}
 </style>
 </head>
 <body>
 <header><div class="w"><b>اجرو تيك جروب</b><nav><a href="index.html">الرئيسية</a><a href="hrac.html">HRAC</a><a href="frac.html">FRAC</a><a href="irac.html">IRAC</a><a href="books.html">الكتب</a></nav></div></header>
-<main><div class="w"><p class="sub" style="margin-top:14px"><a href="irac.html">IRAC</a> › 15</p><h1>15 — تثبيط تصنيع الكيتين (CHS1)</h1><p class="sub">Inhibitors of chitin biosynthesis affecting CHS1</p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">بتمنع تصنيع الكيتين في جدار الحشرة، فالانسلاخ بيفشل والحشرة بتموت في الطور اليرقي.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">بنزويل يوريا</p><p class="credit"></p></div><div class="blk"><h2>المواد الفعالة (٦)</h2><div class="chips"><span>lufenuron</span><span>novaluron</span><span>diflubenzuron</span><span>hexaflumuron</span><span>teflubenzuron</span><span>triflumuron</span></div><p class="credit">في التوصيات ٢٠٢٦: lufenuron، novaluron</p></div><div class="blk"><h2>المحاصيل المسجّلة (١١)</h2><div class="chips"><span>بنجر السكر</span><span>الطماطم</span><span>البطاطس</span><span>القطن</span><span>الذرة الشامية</span><span>الكرنب</span><span>قصب السكر</span><span>القرنبيط</span><span>العنب</span><span>البطاطا</span><span>البسلة</span></div></div><div class="blk"><h2>الأهداف: آفات (١٠)</h2><div class="chips"><span>دوره ورق القطن</span><span>دودة القصب الكربى</span><span>دودة ورق</span><span>دودة درنات فى الحقل</span><span>دودة ورق القطن</span><span>حشرة توتا أبسليوتا</span><span>دوده ورق</span><span>ديدان ثمار</span><span>دودة ثمار</span><span>الذبابة البيضاء</span></div></div><div class="blk"><h2>المستحضرات المسجّلة (١٢ من ٤٠)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>ماتش</td><td>Lufenuron</td><td>5 EC</td></tr><tr><td>روكسى</td><td>Novaluron</td><td>10 EC</td></tr><tr><td>دايلوبني</td><td>Diflubenzuron</td><td>48 SC</td></tr><tr><td>دفلوكس</td><td>Diflubenzuron</td><td>48 SC</td></tr><tr><td>دميريون</td><td>Hexaflumuron</td><td>10 EC</td></tr><tr><td>دميريون اس</td><td>Hexaflumuron</td><td>10 EC</td></tr><tr><td>دمييفرون</td><td>Diflubenzuron</td><td>25 </td></tr><tr><td>دمييلني</td><td>Diflubenzuron</td><td>48 SC</td></tr><tr><td>سكورش</td><td>Hexaflumuron</td><td>10 EC</td></tr><tr><td>كابريس</td><td>Chlorfluazuron</td><td>5 EC</td></tr><tr><td>كاستلو</td><td>Lufenuron</td><td>10 EC</td></tr><tr><td>كفروسيل</td><td>Lufenuron</td><td>5 EC</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p><span class="badge mid">خطر المقاومة: غير مصنّف في الملف</span></p><p class="note">ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.</p></div><div class="blk"><h2>ملاحظة مصر</h2><p class="note">لوفينيورون ونوفالورون من أهم موادها ضد ديدان الثمار.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
+<main><div class="w"><p class="sub" style="margin-top:14px"><a href="irac.html">IRAC</a> › 15</p><h1>المجموعة 15 — تثبيط تصنيع الكيتين (CHS1)</h1><p class="sub">Inhibitors of chitin biosynthesis affecting CHS1</p><div class="blk"><span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span></div><div class="blk hot"><h2>أشهر المواد الفعالة</h2><div class="chips"><span>Lufenuron</span><span>Diflubenzuron</span><span>Hexaflumuron</span></div><h2 style="margin-top:8px">أشهر الأسماء التجارية</h2><div class="chips"><span>ماتش — Lufenuron 5</span><span>روكسى — Novaluron 10</span><span>دايلوبني — Diflubenzuron 48</span></div><h2 style="margin-top:8px">متخصصة على</h2><p class="note">محاصيل حقلية وحبوب · خض</p><div class="chips"><span>بنجر السكر</span><span>الطماطم</span><span>البطاطس</span><span>القطن</span></div></div><div class="blk"><h2>إزاي بتشتغل</h2><p class="note">بتمنع تصنيع الكيتين في جدار الحشرة، فالانسلاخ بيفشل والحشرة بتموت في الطور اليرقي.</p></div><div class="blk"><h2>العائلات الكيميائية</h2><p class="note">بنزويل يوريا</p></div><div class="blk"><h2>المواد الفعالة (٦)</h2><div class="chips"><span>lufenuron</span><span>novaluron</span><span>diflubenzuron</span><span>hexaflumuron</span><span>teflubenzuron</span><span>triflumuron</span></div></div><div class="blk"><h2>المحاصيل المسجّلة (٨)</h2><div class="chips"><span>بنجر السكر</span><span>الطماطم</span><span>البطاطس</span><span>القطن</span><span>الذرة الشامية</span><span>الكرنب</span><span>قصب السكر</span><span>القرنبيط وغيرها (3)</span></div></div><div class="blk"><h2>الأهداف: آفات (١٢)</h2><div class="chips"><span>دوره ورق القطن</span><span>دودة القصب الكربى</span><span>دودة ورق</span><span>دودة درنات فى الحقل</span><span>دودة ورق القطن</span><span>حشرة توتا أبسليوتا</span><span>دوده ورق</span><span>ديدان ثمار</span><span>دودة ثمار</span><span>الذبابة البيضاء</span><span>العنكبوت الأحمر</span><span>ثاقبات</span></div></div><div class="blk"><h2>الأسماء التجارية (١٥ من ٤٠)</h2><table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead><tbody><tr><td>ماتش</td><td>Lufenuron</td><td>5 EC</td></tr><tr><td>روكسى</td><td>Novaluron</td><td>10 EC</td></tr><tr><td>دايلوبني</td><td>Diflubenzuron</td><td>48 SC</td></tr><tr><td>دفلوكس</td><td>Diflubenzuron</td><td>48 SC</td></tr><tr><td>دميريون</td><td>Hexaflumuron</td><td>10 EC</td></tr><tr><td>دميريون اس</td><td>Hexaflumuron</td><td>10 EC</td></tr><tr><td>دمييفرون</td><td>Diflubenzuron</td><td>25 </td></tr><tr><td>دمييلني</td><td>Diflubenzuron</td><td>48 SC</td></tr><tr><td>سكورش</td><td>Hexaflumuron</td><td>10 EC</td></tr><tr><td>كابريس</td><td>Chlorfluazuron</td><td>5 EC</td></tr><tr><td>كاستلو</td><td>Lufenuron</td><td>10 EC</td></tr><tr><td>كفروسيل</td><td>Lufenuron</td><td>5 EC</td></tr><tr><td>كليفرون</td><td>Lufenuron</td><td>5 EC</td></tr><tr><td>نومولت</td><td>Teflubenzuron</td><td>15 SC</td></tr><tr><td>أجريورون</td><td>Lufenuron</td><td>5 EC</td></tr></tbody></table><p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p></div><div class="blk"><h2>المقاومة والتبديل</h2><p class="note">ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.</p></div><div class="blk"><h2>ملاحظة مصر</h2><p class="note">لوفينيورون ونوفالورون من أهم موادها ضد ديدان الثمار.</p></div></div></main><footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
 </body>
 </html>

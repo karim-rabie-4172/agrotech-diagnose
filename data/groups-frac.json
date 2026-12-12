@@ -11,19 +11,23 @@
  "meta": {
   "edition": "ديسمبر ٢٠٢٦",
   "prepared_for": "أجروتك — م. كريم ربيع",
+  "count_total": 88,
+  "count_registered": 25,
+  "count_unregistered": 63,
   "rules": [
-   "الأسماء التجارية من كتاب التوصيات المعتمدة لمكافحة الآفات الزراعية — طبعة ٢٠٢٦ فقط.",
-   "المجاميع اللي مالهاش مستحضر مسجّل مش في الملف ده (موجودة في ملحق الكتب).",
-   "الصور من ويكيميديا كومنز برخص حرة، والكريدت مرفق مع كل صورة.",
-   "مفيش معدلات رش في الملف: المعدل مرجعه العبوة أو جدول المستحضرات."
+   "الأسماء التجارية من كتاب التوصيات ٢٠٢٦ فقط.",
+   "المجاميع غير المسجّلة فيها المواد الفعالة العالمية والشرح العلمي بس، من غير أسماء تجارية مصرية.",
+   "مفيش معدلات رش في الملف.",
+   "الصور من ويكيميديا كومنز برخص حرة، والكريدت مع كل صورة."
   ]
  },
- "count": 25,
  "groups": [
   {
    "system": "FRAC",
    "code": "1",
-   "name_ar": "تثبيط تجميع الأنابيب الدقيقة (β-tubulin)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 1 — تثبيط تجميع الأنابيب الدقيقة (β-tubulin)",
    "name_en": "MBC: β-tubulin polymerization",
    "how_it_works": "بتمنع تجميع الأنابيب الدقيقة في الفطر، فالانقسام الخلوي بيتوقف والفطر بيموت وهو بيحاول ينمو داخل الأنسجة.",
    "chemical_families_ar": "بنزيميدازولات، ثيوفانيلات",
@@ -33,9 +37,31 @@
     "benomyl",
     "thiabendazole"
    ],
-   "products_count": 26,
-   "active_ingredients_in_2026_book": [
-    "thiophanate-methyl"
+   "top_actives": [
+    "Thiophanate-methyl"
+   ],
+   "top_trade_names": [
+    {
+     "name": "توبسني إم",
+     "active": "Thiophanate-methyl",
+     "concentration": "70",
+     "form": "WP",
+     "crops_count": 2
+    },
+    {
+     "name": "هستا",
+     "active": "Thiophanate-methyl",
+     "concentration": "70",
+     "form": "WP",
+     "crops_count": 2
+    },
+    {
+     "name": "أرزن",
+     "active": "Thiophanate-methyl",
+     "concentration": "70",
+     "form": "WP",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -109,19 +135,41 @@
      "active": "Thiophanate-methyl",
      "concentration": "70",
      "form": "WP"
+    },
+    {
+     "name": "تى- فاينال",
+     "active": "Thiophanate-methyl",
+     "concentration": "85",
+     "form": "WP"
+    },
+    {
+     "name": "ثيفوميل",
+     "active": "Thiophanate-methyl",
+     "concentration": "70",
+     "form": "WP"
+    },
+    {
+     "name": "ثيوثيل",
+     "active": "Thiophanate-methyl",
+     "concentration": "70",
+     "form": "WP"
     }
    ],
-   "trade_names_total": 26,
-   "registered_crops": [
-    "التفاح",
-    "المانجو",
-    "الكمثرى",
-    "بنجر السكر",
-    "الخيار",
-    "السمسم",
-    "الموالح",
-    "الفراولة"
-   ],
+   "products_count": 26,
+   "registered_crops": "التفاح، المانجو، الكمثرى، بنجر السكر، الخيار، السمسم، الموالح، الفراولة",
+   "crop_focus": {
+    "crops": [
+     "التفاح",
+     "المانجو",
+     "الكمثرى",
+     "بنجر السكر"
+    ],
+    "types": [
+     "مثمرات وأشجار فاكهة",
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "مثمرات وأشجار فاكهة · محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -133,316 +181,47 @@
     ]
    },
    "resistance_risk": "مرتفع",
-   "rotation_rule": "شريك من مجموعة مختلفة وعدد رشات محدود.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "ثيوفانيت ميثيل هو نجم المجموعة في السوق المصري.",
-   "image": {
-    "file": "f-1-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   },
-   "image_secondary": null
+   "images": [
+    "f-1-0.jpg"
+   ]
   },
   {
    "system": "FRAC",
-   "code": "M01",
-   "name_ar": "متعدد مواقع — نحاس",
-   "name_en": "Multi-site: copper",
-   "how_it_works": "متعدد المواقع: النحاس بيرسب بروتينات الفطر وبيأثر على إنزيماته بأكتر من طريقة.",
-   "chemical_families_ar": "مركبات النحاس غير العضوية",
+   "code": "2",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 2 — مسار الإشارة الأسموزي (MAP/هيستيدين كيناز)",
+   "name_en": "Dicarboximides (os-1, Daf1)",
+   "how_it_works": "بتعطّل مسار الإشارة الأسموزي اللي الفطر بيستخدمه في تنظيم ضغط خلاياه، فالخلايا بتتضخم وتنفجر.",
+   "chemical_families_ar": "ديكاربوكسيميدات",
    "active_ingredients": [
-    "copper oxychloride",
-    "copper hydroxide",
-    "Bordeaux mixture"
+    "iprodione",
+    "procymidone",
+    "vinclozolin"
    ],
-   "products_count": 16,
-   "active_ingredients_in_2026_book": [
-    "copper oxychloride",
-    "copper hydroxide",
-    "Bordeaux mixture"
-   ],
-   "trade_names": [
-    {
-     "name": "شامب دى بى",
-     "active": "Copper hydroxide",
-     "concentration": "57.6",
-     "form": "WG"
-    },
-    {
-     "name": "كوسيد",
-     "active": "Copper hydroxide",
-     "concentration": "53.8",
-     "form": "DF"
-    },
-    {
-     "name": "أندكس",
-     "active": "Copper hydroxide",
-     "concentration": "77",
-     "form": "WP"
-    },
-    {
-     "name": "اى كيوفى كوبو",
-     "active": "Copper hydroxide",
-     "concentration": "61.6",
-     "form": "WG"
-    },
-    {
-     "name": "بوليكريت",
-     "active": "Copper oxychloride",
-     "concentration": "57.5",
-     "form": "WG"
-    },
-    {
-     "name": "بيور يريد",
-     "active": "Copper oxychloride",
-     "concentration": "85",
-     "form": "WP"
-    },
-    {
-     "name": "تيبواليت",
-     "active": "Copper hydroxide",
-     "concentration": "77",
-     "form": "WP"
-    },
-    {
-     "name": "زد-كوبر",
-     "active": "Copper oxychloride",
-     "concentration": "85",
-     "form": "WP"
-    },
-    {
-     "name": "كباكيت",
-     "active": "Copper oxychloride",
-     "concentration": "85",
-     "form": "WP"
-    },
-    {
-     "name": "كفروكسيد",
-     "active": "Copper hydroxide",
-     "concentration": "77",
-     "form": "WP"
-    },
-    {
-     "name": "كوبرازين",
-     "active": "Copper oxychloride",
-     "concentration": "58.8",
-     "form": "WP"
-    },
-    {
-     "name": "كوبرال",
-     "active": "Copper oxychloride",
-     "concentration": "84.3",
-     "form": "WP"
-    }
-   ],
-   "trade_names_total": 16,
-   "registered_crops": [
-    "البطاطس",
-    "الطماطم",
-    "الخيار",
-    "البصل",
-    "المشمش",
-    "الأرز",
-    "الكمثرى"
-   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
    "targets": {
     "type": "diseases",
-    "names_ar": [
-     "البياض الزغبى",
-     "الندوة المتأخرة",
-     "الندوة المبكرة البدرية",
-     "التفحم الكاذب"
-    ]
+    "names_ar": []
    },
-   "resistance_risk": "منخفض",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "resistance_risk": "متوسط إلى مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-M01-0.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
-   },
-   "image_secondary": {
-    "file": "f-M01-1.jpg",
-    "subject_ar": "الندوة المبكرة البدرية",
-    "artist": "Clemson University - USDA Cooperative Extension Slide Series",
-    "license": "CC BY 3.0 us",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Alternaria_solani_-_leaf_lesions.jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المبكره-البدريه.webp",
-    "width": 960,
-    "height": 878
-   }
-  },
-  {
-   "system": "FRAC",
-   "code": "BM02",
-   "name_ar": "كائنات حية دقيقة متعددة التأثير",
-   "name_en": "Biologicals: microbials",
-   "how_it_works": "كائنات حية دقيقة متعددة التأثير: منافسة، تطفل، مضادات حيوية، وتنشيط دفاع.",
-   "chemical_families_ar": "Trichoderma، Bacillus، Saccharomyces وغيرها",
-   "active_ingredients": [
-    "Trichoderma spp.",
-    "Bacillus amyloliquefaciens"
-   ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [],
-   "trade_names": [
-    {
-     "name": "سرييناد أسو",
-     "active": "Bacillus subtilis",
-     "concentration": "1.34",
-     "form": "SC"
-    }
-   ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الخيار",
-    "البطاطس"
-   ],
-   "targets": {
-    "type": "diseases",
-    "names_ar": [
-     "اعفان الجذور وموت البادرات"
-    ]
-   },
-   "resistance_risk": "غير معروف",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
-   "egypt_note": "",
-   "image": null,
-   "image_secondary": null
-  },
-  {
-   "system": "FRAC",
-   "code": "M02",
-   "name_ar": "متعدد مواقع — كبريت",
-   "name_en": "Multi-site: sulphur",
-   "how_it_works": "متعدد المواقع: الكبريت بيأثر على عمليات حيوية كتير في الفطر في نفس الوقت.",
-   "chemical_families_ar": "كبريت غير عضوي",
-   "active_ingredients": [
-    "sulfur"
-   ],
-   "products_count": 17,
-   "active_ingredients_in_2026_book": [
-    "sulfur"
-   ],
-   "trade_names": [
-    {
-     "name": "أجريسلفكس",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "أزومو ام جى",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "ترليك",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "ثيوفيت جيت",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": ""
-    },
-    {
-     "name": "ثيوفينال سوبر",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "جرابوكس",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "د-كربيدست",
-     "active": "Sulfur",
-     "concentration": "98",
-     "form": "DP"
-    },
-    {
-     "name": "سانتورينى",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "ساوبولو",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "سكارتو",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "سلفاجرو",
-     "active": "Sulfur",
-     "concentration": "80",
-     "form": ""
-    },
-    {
-     "name": "سوريل زراعي كزد",
-     "active": "Sulfur",
-     "concentration": "98",
-     "form": "DP"
-    }
-   ],
-   "trade_names_total": 17,
-   "registered_crops": [
-    "الطماطم",
-    "البسلة",
-    "الشهد",
-    "المانجو",
-    "الكانتالوب",
-    "الخيار"
-   ],
-   "targets": {
-    "type": "diseases",
-    "names_ar": [
-     "البياض الدقيقى",
-     "الصدأ"
-    ]
-   },
-   "resistance_risk": "منخفض",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
-   "egypt_note": "الكبريت منتشر جدًا في الموالح والخضر، وسعره في المتناول.",
-   "image": {
-    "file": "f-M02-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   },
-   "image_secondary": null
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "3",
-   "name_ar": "تثبيط إزالة الميثيل عند C14 في تصنيع الستيرول (erg11/cyp51)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 3 — تثبيط إزالة الميثيل عند C14 في تصنيع الستيرول (erg11/cyp51)",
    "name_en": "DMI — SBI Class I",
    "how_it_works": "بتوقف إنزيم إزالة الميثيل في تصنيع الإرغوستيرول (ستيرول الغشاء)، فالغشاء بيتكوّن ناقص والفطر بيتوقف عن النمو.",
    "chemical_families_ar": "تريازولات، إيميدازولات، بيريميدينات، بيريدينات، بيبرازينات",
@@ -456,16 +235,33 @@
     "triflumizole",
     "prothioconazole"
    ],
-   "products_count": 35,
-   "active_ingredients_in_2026_book": [
-    "difenoconazole",
-    "tebuconazole",
-    "propiconazole",
-    "cyproconazole",
-    "prochloraz",
-    "tetraconazole",
-    "triflumizole",
-    "prothioconazole"
+   "top_actives": [
+    "Propiconazole",
+    "Difenoconazole",
+    "Tebuconazole"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سكور",
+     "active": "Difenoconazole",
+     "concentration": "25",
+     "form": "EC",
+     "crops_count": 6
+    },
+    {
+     "name": "توباس",
+     "active": "Penconazole",
+     "concentration": "10",
+     "form": "EC",
+     "crops_count": 3
+    },
+    {
+     "name": "إميننت",
+     "active": "Tetraconazole",
+     "concentration": "12.5",
+     "form": "EW",
+     "crops_count": 2
+    }
    ],
    "trade_names": [
     {
@@ -539,23 +335,42 @@
      "active": "Difenoconazole",
      "concentration": "40",
      "form": "SC"
+    },
+    {
+     "name": "إند-راست",
+     "active": "Cyproconazole",
+     "concentration": "28",
+     "form": "SC"
+    },
+    {
+     "name": "اجروزول",
+     "active": "Penconazole",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "اسماشينج",
+     "active": "Tebuconazole",
+     "concentration": "43",
+     "form": "SC"
     }
    ],
-   "trade_names_total": 35,
-   "registered_crops": [
-    "القمح",
-    "البطاطس",
-    "بنجر السكر",
-    "المانجو",
-    "الطماطم",
-    "البصل",
-    "الخيار",
-    "التفاح",
-    "الكانتالوب",
-    "الذرة الشامية",
-    "الكوسة",
-    "الفول السوداني"
-   ],
+   "products_count": 35,
+   "registered_crops": "القمح، البطاطس، بنجر السكر، المانجو، الطماطم، البصل، الخيار، التفاح وغيرها (4)",
+   "crop_focus": {
+    "crops": [
+     "القمح",
+     "بنجر السكر",
+     "البطاطس",
+     "المانجو"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب",
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "محاصيل حقلية وحبوب · خض · مثمرات وأشجار فاكهة"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -568,172 +383,24 @@
      "مسحوقيه سوداء من جراثيم الفطر الداكنة .وعادة تطرد السنابل المصابة قبل السليمة",
      "الصدأ الأصفر المخطط",
      "مظهر الإصابة",
-     "الآفة"
+     "الآفة",
+     "الندوة المتأخرة"
     ]
    },
    "resistance_risk": "متوسط",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "أكبر مجموعة في التوصيات ٢٠٢٦ من حيث عدد المستحضرات، وأغلبها ديفينوكونازول وتيبوكونازول وبروبيكونازول.",
-   "image": {
-    "file": "f-3-0.jpg",
-    "subject_ar": "الندوة المبكرة البدرية",
-    "artist": "Clemson University - USDA Cooperative Extension Slide Series",
-    "license": "CC BY 3.0 us",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Alternaria_solani_-_leaf_lesions.jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المبكره-البدريه.webp",
-    "width": 960,
-    "height": 878
-   },
-   "image_secondary": {
-    "file": "f-3-1.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   }
-  },
-  {
-   "system": "FRAC",
-   "code": "M03",
-   "name_ar": "متعدد مواقع — داي ثيوكاربامات",
-   "name_en": "Multi-site: dithiocarbamates",
-   "how_it_works": "متعدد المواقع: الداي ثيوكاربامات بتعطّل مجموعات SH في إنزيمات الفطر.",
-   "chemical_families_ar": "داي ثيوكاربامات",
-   "active_ingredients": [
-    "mancozeb",
-    "metiram",
-    "maneb",
-    "propineb",
-    "thiram",
-    "zineb",
-    "ziram"
-   ],
-   "products_count": 21,
-   "active_ingredients_in_2026_book": [
-    "mancozeb",
-    "metiram"
-   ],
-   "trade_names": [
-    {
-     "name": "انادول",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    },
-    {
-     "name": "ترايدكس",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    },
-    {
-     "name": "ترايدكس سوبر",
-     "active": "Mancozeb",
-     "concentration": "75",
-     "form": "WG"
-    },
-    {
-     "name": "أى بى كور",
-     "active": "Mancozeb",
-     "concentration": "72",
-     "form": "WP"
-    },
-    {
-     "name": "اسكيا",
-     "active": "Mancozeb",
-     "concentration": "523",
-     "form": "WP"
-    },
-    {
-     "name": "الندوثني",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    },
-    {
-     "name": "برمييتوكس فورت",
-     "active": "Mancozeb",
-     "concentration": "41",
-     "form": "WP"
-    },
-    {
-     "name": "بولريام دى أف",
-     "active": "Metiram",
-     "concentration": "80",
-     "form": "DF"
-    },
-    {
-     "name": "دايثني إم",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    },
-    {
-     "name": "دايكوزيب",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    },
-    {
-     "name": "ريدوسان",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    },
-    {
-     "name": "زورتكس بلس",
-     "active": "Mancozeb",
-     "concentration": "80",
-     "form": "WP"
-    }
-   ],
-   "trade_names_total": 21,
-   "registered_crops": [
-    "البطاطس",
-    "الطماطم",
-    "العنب",
-    "الفول البلدي",
-    "البصل"
-   ],
-   "targets": {
-    "type": "diseases",
-    "names_ar": [
-     "الندوة المبكرة البدرية",
-     "البياض الزغبى",
-     "الندوة المتأخرة"
-    ]
-   },
-   "resistance_risk": "منخفض",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
-   "egypt_note": "المانكوزيب والميتيرام أساس برامج الرش الوقائي في مصر.",
-   "image": {
-    "file": "f-M03-0.jpg",
-    "subject_ar": "الندوة المبكرة البدرية",
-    "artist": "Clemson University - USDA Cooperative Extension Slide Series",
-    "license": "CC BY 3.0 us",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Alternaria_solani_-_leaf_lesions.jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المبكره-البدريه.webp",
-    "width": 960,
-    "height": 878
-   },
-   "image_secondary": {
-    "file": "f-M03-1.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
-   }
+   "images": [
+    "f-3-0.jpg",
+    "f-3-1.jpg"
+   ]
   },
   {
    "system": "FRAC",
    "code": "4",
-   "name_ar": "تثبيط إنزيم RNA بوليميراز I",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 4 — تثبيط إنزيم RNA بوليميراز I",
    "name_en": "PA: RNA polymerase I",
    "how_it_works": "بتوقف إنزيم RNA بوليميراز I، فتصنيع الحمض النووي الريبوزي بيتوقف — ونشاطها قوي على الأوميسيتات (البياض الزغبي).",
    "chemical_families_ar": "أسيل ألانينات، أوكسازوليدينونات، بيوتيرولاكتونات",
@@ -743,10 +410,32 @@
     "oxadixyl",
     "ofurace"
    ],
-   "products_count": 14,
-   "active_ingredients_in_2026_book": [
-    "metalaxyl",
-    "benalaxyl"
+   "top_actives": [
+    "Metalaxyl-M",
+    "Metalaxyl"
+   ],
+   "top_trade_names": [
+    {
+     "name": "اجناى بلس",
+     "active": "Metalaxyl-M",
+     "concentration": "39",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "اكسرتا فورت",
+     "active": "Metalaxyl-M",
+     "concentration": "39",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "بولدن أم",
+     "active": "Metalaxyl-M",
+     "concentration": "45",
+     "form": "WP",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -820,19 +509,35 @@
      "active": "Metalaxyl",
      "concentration": "72",
      "form": "WP"
+    },
+    {
+     "name": "يونيفرك",
+     "active": "Metalaxyl-M",
+     "concentration": "39",
+     "form": "SC"
+    },
+    {
+     "name": "يونيفورم",
+     "active": "Metalaxyl-M",
+     "concentration": "39",
+     "form": "SE"
     }
    ],
-   "trade_names_total": 14,
-   "registered_crops": [
-    "الطماطم",
-    "الخيار",
-    "القمح",
-    "البطاطس",
-    "الذرة الشامية",
-    "العنب",
-    "البصل",
-    "الفول السوداني"
-   ],
+   "products_count": 14,
+   "registered_crops": "الطماطم، الخيار، القمح، البطاطس، الذرة الشامية، العنب، البصل، الفول السوداني",
+   "crop_focus": {
+    "crops": [
+     "الطماطم",
+     "الخيار",
+     "القمح",
+     "البطاطس"
+    ],
+    "types": [
+     "خض",
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "خض · محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -845,191 +550,79 @@
     ]
    },
    "resistance_risk": "مرتفع",
-   "rotation_rule": "شريك من مجموعة مختلفة وعدد رشات محدود.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "الميتالاكسيل هو أساس مكافحة البياض الزغبي في مصر.",
-   "image": {
-    "file": "f-4-0.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
-   },
-   "image_secondary": {
-    "file": "f-4-1.jpg",
-    "subject_ar": "الندوة المبكرة البدرية",
-    "artist": "Clemson University - USDA Cooperative Extension Slide Series",
-    "license": "CC BY 3.0 us",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Alternaria_solani_-_leaf_lesions.jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المبكره-البدريه.webp",
-    "width": 960,
-    "height": 878
-   }
+   "images": [
+    "f-4-0.jpg",
+    "f-4-1.jpg"
+   ]
   },
   {
    "system": "FRAC",
-   "code": "M04",
-   "name_ar": "متعدد مواقع — فثاليميدات",
-   "name_en": "Multi-site: phthalimides",
-   "how_it_works": "متعدد المواقع: الفثاليميدات بتأثر على عمليات حيوية متعددة.",
-   "chemical_families_ar": "فثاليميدات",
+   "code": "5",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 5 — تثبيط Δ14-ريدكتاز و Δ8→Δ7-أيزوميراز في الستيرول (erg24, erg2)",
+   "name_en": "Amines — SBI Class II",
+   "how_it_works": "بتعطّل خطوة تانية في تصنيع الستيرول، فغشاء الفطر بيتأثر والنمو بيقف.",
+   "chemical_families_ar": "مورفولينات، بيبريدينات، سبيروكيتال-أمينات",
    "active_ingredients": [
-    "folpet",
-    "captan",
-    "captafol"
+    "fenpropimorph",
+    "tridemorph",
+    "fenpropidin",
+    "spiroxamine"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [
-    "folpet"
-   ],
-   "trade_names": [
-    {
-     "name": "كابتان الرتا",
-     "active": "Captan",
-     "concentration": "80",
-     "form": "WG"
-    }
-   ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الكمثرى"
-   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
    "targets": {
     "type": "diseases",
-    "names_ar": [
-     "الج رب"
-    ]
+    "names_ar": []
    },
-   "resistance_risk": "منخفض",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": null,
-   "image_secondary": null
+   "images": []
   },
   {
    "system": "FRAC",
-   "code": "M05",
-   "name_ar": "متعدد مواقع — كلورونيتريلات",
-   "name_en": "Multi-site: chloronitriles",
-   "how_it_works": "متعدد المواقع: الكلورونيتريلات بتعطّل مجموعات SH.",
-   "chemical_families_ar": "كلورونيتريلات",
+   "code": "6",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 6 — تثبيط تصنيع الدهون الفوسفورية (ميثيل ترانسفيراز)",
+   "name_en": "Phosphoro-thiolates",
+   "how_it_works": "بتعطّل تصنيع الدهون الفوسفورية في الغشاء، وده بيوقف نمو الهيفات.",
+   "chemical_families_ar": "فوسفورو-ثيولات، ديثيولانات",
    "active_ingredients": [
-    "chlorothalonil"
+    "edifenphos",
+    "iprobenfos",
+    "pyrazophos",
+    "isoprothiolane"
    ],
-   "products_count": 4,
-   "active_ingredients_in_2026_book": [
-    "chlorothalonil"
-   ],
-   "trade_names": [
-    {
-     "name": "أوبن اكسرتا",
-     "active": "Chlorothalonil",
-     "concentration": "72",
-     "form": "SC"
-    },
-    {
-     "name": "داكونيل",
-     "active": "Chlorothalonil",
-     "concentration": "72",
-     "form": "SC"
-    },
-    {
-     "name": "فابولوس",
-     "active": "Chlorothalonil",
-     "concentration": "80",
-     "form": "WG"
-    },
-    {
-     "name": "نيتور",
-     "active": "Chlorothalonil",
-     "concentration": "22.6",
-     "form": "SC"
-    }
-   ],
-   "trade_names_total": 4,
-   "registered_crops": [
-    "الكانتالوب",
-    "البصل",
-    "الخيار",
-    "الفلفل",
-    "الشمام"
-   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
    "targets": {
     "type": "diseases",
-    "names_ar": [
-     "اللطعة الأرجوانية",
-     "البياض الزغبى",
-     "البياض الدقيقى"
-    ]
+    "names_ar": []
    },
-   "resistance_risk": "منخفض",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-M05-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   },
-   "image_secondary": null
-  },
-  {
-   "system": "FRAC",
-   "code": "U06",
-   "name_ar": "آلية تأثير غير معروفة",
-   "name_en": "Unknown: phenyl-acetamide",
-   "how_it_works": "آلية تأثير غير معروفة، والنشاط قوي على البياض الدقيقي.",
-   "chemical_families_ar": "فينيل أسيتاميد",
-   "active_ingredients": [
-    "cyflufenamid"
-   ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [
-    "cyflufenamid"
-   ],
-   "trade_names": [
-    {
-     "name": "سيدلى توب",
-     "active": "Cyflufenamid",
-     "concentration": "14",
-     "form": "DC"
-    }
-   ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الطماطم"
-   ],
-   "targets": {
-    "type": "diseases",
-    "names_ar": [
-     "البياض الدقيقى"
-    ]
-   },
-   "resistance_risk": "غير معروف",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
-   "egypt_note": "",
-   "image": {
-    "file": "f-U06-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   },
-   "image_secondary": null
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "7",
-   "name_ar": "تثبيط إنزيم سكسينات ديهيدروجيناز (مركب II)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 7 — تثبيط إنزيم سكسينات ديهيدروجيناز (مركب II)",
    "name_en": "SDHI — complex II",
    "how_it_works": "بتوقف إنزيم سكسينات ديهيدروجيناز في تنفس الفطر (مركب II)، فإنتاج الطاقة بيتوقف.",
    "chemical_families_ar": "بيرازول-٤-كاربوكساميدات، بيريدين-كاربوكساميدات، فينيل بنزاميدات",
@@ -1041,12 +634,33 @@
     "isopyrazam",
     "penthiopyrad"
    ],
-   "products_count": 7,
-   "active_ingredients_in_2026_book": [
-    "boscalid",
-    "fluxapyroxad",
-    "fluopyram",
-    "pydiflumetofen"
+   "top_actives": [
+    "Thifluzamide",
+    "Flutolanil",
+    "Penthiopyrad"
+   ],
+   "top_trade_names": [
+    {
+     "name": "مون كت",
+     "active": "Flutolanil",
+     "concentration": "25",
+     "form": "WP",
+     "crops_count": 3
+    },
+    {
+     "name": "سرتايكو",
+     "active": "Penthiopyrad",
+     "concentration": "20",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "سركادس",
+     "active": "Fluxapyroxad",
+     "concentration": "30",
+     "form": "SC",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1092,18 +706,21 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 7,
-   "registered_crops": [
-    "الخيار",
-    "البطاطس",
-    "البطاطا",
-    "الكوسة",
-    "الموز",
-    "القطن",
-    "الفول السوداني",
-    "الطماطم",
-    "القمح"
-   ],
+   "products_count": 7,
+   "registered_crops": "الخيار، البطاطس، البطاطا، الكوسة، الموز، القطن، الفول السوداني، الطماطم وغيرها (1)",
+   "crop_focus": {
+    "crops": [
+     "الخيار",
+     "البطاطس",
+     "القطن",
+     "الفول السوداني"
+    ],
+    "types": [
+     "خض",
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "خض · محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1116,22 +733,16 @@
    "resistance_risk": "متوسط إلى مرتفع",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "بوسكالِيد وفلوكسابيروكساد وفلوبيرام وبيديفلوميتوفين — مقاومة SDHI لازم تتدارك بالتبديل.",
-   "image": {
-    "file": "f-7-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   },
-   "image_secondary": null
+   "images": [
+    "f-7-0.jpg"
+   ]
   },
   {
    "system": "FRAC",
    "code": "9",
-   "name_ar": "تثبيط تصنيع الميثيونين (جين cgs)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 9 — تثبيط تصنيع الميثيونين (جين cgs)",
    "name_en": "AP: anilino-pyrimidines",
    "how_it_works": "بتوقف تصنيع الميثيونين في الفطر، فالنمو بيتوقف عند مرحلة اختراق الأنسجة.",
    "chemical_families_ar": "أنيلينو بيريميدينات",
@@ -1140,10 +751,31 @@
     "pyrimethanil",
     "mepanipyrim"
    ],
-   "products_count": 5,
-   "active_ingredients_in_2026_book": [
-    "cyprodinil",
-    "pyrimethanil"
+   "top_actives": [
+    "Pyrimethanil"
+   ],
+   "top_trade_names": [
+    {
+     "name": "اعفان الثمار اخليار",
+     "active": "Pyrimethanil",
+     "concentration": "70",
+     "form": "WP",
+     "crops_count": 1
+    },
+    {
+     "name": "باتليون",
+     "active": "Pyrimethanil",
+     "concentration": "45",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "رومنيل",
+     "active": "Pyrimethanil",
+     "concentration": "80",
+     "form": "WG",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1177,12 +809,20 @@
      "form": "WP"
     }
    ],
-   "trade_names_total": 5,
-   "registered_crops": [
-    "الخيار",
-    "العنب",
-    "الفراولة"
-   ],
+   "products_count": 5,
+   "registered_crops": "الخيار، العنب، الفراولة",
+   "crop_focus": {
+    "crops": [
+     "الخيار",
+     "العنب",
+     "الفراولة"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1193,13 +833,41 @@
    "resistance_risk": "متوسط",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": null,
-   "image_secondary": null
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "10",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 10 — تثبيط تجميع الأنابيب الدقيقة (فينيل كاربامات)",
+   "name_en": "N-phenyl carbamates",
+   "how_it_works": "بتوقف تجميع الأنابيب الدقيقة بآلية مختلفة عن البنزيميدازولات، ومادتها واحدة في السوق.",
+   "chemical_families_ar": "فينيل كاربامات",
+   "active_ingredients": [
+    "diethofencarb"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "11",
-   "name_ar": "تثبيط مركب III عند موقع Qo (سيتوكروم bc1)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 11 — تثبيط مركب III عند موقع Qo (سيتوكروم bc1)",
    "name_en": "QoI — complex III at Qo site",
    "how_it_works": "بتوقف مركب III في تنفس الفطر عند موقع Qo، فإنتاج الطاقة بيتوقف — وأسرع مجموعة بتظهر فيها مقاومة.",
    "chemical_families_ar": "ميثوكسي-أكريلاتات، أوكسيمينو-أسيتات، أوكسازوليدين-ديونات، إيميدازولينونات",
@@ -1212,13 +880,33 @@
     "fluoxastrobin",
     "fenamidone"
    ],
-   "products_count": 34,
-   "active_ingredients_in_2026_book": [
-    "azoxystrobin",
-    "pyraclostrobin",
-    "trifloxystrobin",
-    "kresoxim-methyl",
-    "famoxadone"
+   "top_actives": [
+    "Azoxystrobin",
+    "Pyraclostrobin",
+    "Trifloxystrobin"
+   ],
+   "top_trade_names": [
+    {
+     "name": "اكس ستار",
+     "active": "Picoxystrobin",
+     "concentration": "22.5",
+     "form": "SC",
+     "crops_count": 3
+    },
+    {
+     "name": "فاجنو إكسرتا",
+     "active": "Pyraclostrobin",
+     "concentration": "50",
+     "form": "WG",
+     "crops_count": 3
+    },
+    {
+     "name": "فلنت",
+     "active": "Trifloxystrobin",
+     "concentration": "50",
+     "form": "WG",
+     "crops_count": 2
+    }
    ],
    "trade_names": [
     {
@@ -1292,23 +980,41 @@
      "active": "Famoxadone",
      "concentration": "52.5",
      "form": "WG"
+    },
+    {
+     "name": "الزراعة.البنى",
+     "active": "Azoxystrobin",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "المارتوب",
+     "active": "Azoxystrobin",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "انزو",
+     "active": "Azoxystrobin",
+     "concentration": "25",
+     "form": "SC"
     }
    ],
-   "trade_names_total": 34,
-   "registered_crops": [
-    "البطاطس",
-    "الخيار",
-    "الطماطم",
-    "العنب",
-    "الخوخ",
-    "التفاح",
-    "الثوم",
-    "الكانتالوب",
-    "الفراولة",
-    "الشهد",
-    "الكرنب",
-    "الفلفل"
-   ],
+   "products_count": 34,
+   "registered_crops": "البطاطس، الخيار، الطماطم، العنب، الخوخ، التفاح، الثوم، الكانتالوب وغيرها (4)",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "الخيار",
+     "الطماطم",
+     "العنب"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1321,37 +1027,51 @@
      "الج رب",
      "اعفان الجذور وموت البادرات",
      "الآفة",
-     "الصدأ الأصفر المخطط"
+     "الصدأ الأصفر المخطط",
+     "اعفان الثم ار الآفة الفطريات"
     ]
    },
    "resistance_risk": "مرتفع",
-   "rotation_rule": "شريك من مجموعة مختلفة وعدد رشات محدود.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "ثاني أكبر مجموعة، وأغلب مستحضراتها أزوكسي ستروبين وبراكلوستروبين.",
-   "image": {
-    "file": "f-11-0.jpg",
-    "subject_ar": "الندوة المبكرة البدرية",
-    "artist": "Clemson University - USDA Cooperative Extension Slide Series",
-    "license": "CC BY 3.0 us",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Alternaria_solani_-_leaf_lesions.jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المبكره-البدريه.webp",
-    "width": 960,
-    "height": 878
+   "images": [
+    "f-11-0.jpg",
+    "f-11-1.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "11A",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 11A — مجموعة QoI الفرعية A",
+   "name_en": "QoI subgroup A",
+   "how_it_works": "نفس موقع Qo لكن بمجموعة كيميائية مصممة عشان ماتتأثرش بالطفرة الشهيرة اللي بتكسر المجموعة 11.",
+   "chemical_families_ar": "تترازولينونات",
+   "active_ingredients": [
+    "metyltetraprole"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "f-11-1.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   }
+   "resistance_risk": "مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "12",
-   "name_ar": "مسار الإشارة الأسموزي (os-2, HOG1)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 12 — مسار الإشارة الأسموزي (os-2, HOG1)",
    "name_en": "PP: phenylpyrroles",
    "how_it_works": "بتعطّل مسار الإشارة الأسموزي، فالفطر بيفقد قدرته على تنظيم الضغط الداخلي.",
    "chemical_families_ar": "فينيل بيرولات",
@@ -1359,9 +1079,17 @@
     "fludioxonil",
     "fenpiclonil"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [
-    "fludioxonil"
+   "top_actives": [
+    "Fludioxonil"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سيليست",
+     "active": "Fludioxonil",
+     "concentration": "12",
+     "form": "WP",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1371,10 +1099,17 @@
      "form": "WP"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "البطاطس"
-   ],
+   "products_count": 1,
+   "registered_crops": "البطاطس",
+   "crop_focus": {
+    "crops": [
+     "البطاطس"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1382,15 +1117,16 @@
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": null,
-   "image_secondary": null
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "13",
-   "name_ar": "مسار الإشارة (آلية غير معروفة)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 13 — مسار الإشارة (آلية غير معروفة)",
    "name_en": "Signal transduction (mechanism unknown)",
    "how_it_works": "بتعطّل مسار إشارة غير معروف بالكامل، وبتُستخدم غالبًا على البياض الدقيقي.",
    "chemical_families_ar": "كينوكسي فين، كينازولينون",
@@ -1398,8 +1134,18 @@
     "quinoxyfen",
     "proquinazid"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [],
+   "top_actives": [
+    "Proquinazid"
+   ],
+   "top_trade_names": [
+    {
+     "name": "تاليندو",
+     "active": "Proquinazid",
+     "concentration": "20",
+     "form": "EC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "تاليندو",
@@ -1408,10 +1154,17 @@
      "form": "EC"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الخيار"
-   ],
+   "products_count": 1,
+   "registered_crops": "الخيار",
+   "crop_focus": {
+    "crops": [
+     "الخيار"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1421,22 +1174,131 @@
    "resistance_risk": "متوسط",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-13-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
+   "images": [
+    "f-13-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "14",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 14 — أكسدة بيروكسيدية للدهون (مقترح)",
+   "name_en": "AH: aromatic hydrocarbons",
+   "how_it_works": "بتعطّل أغشية الفطر وتؤكسد الدهون، ونشاطها وقائي على سطح النبات.",
+   "chemical_families_ar": "هيدروكربونات عطرية، نيتروأنيلينات",
+   "active_ingredients": [
+    "quintozene (PCNB)",
+    "tolclofos-methyl",
+    "dicloran",
+    "tecnazene"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": null
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "16.1",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 16.1 — تثبيط إنزيم الريدكتاز في تصنيع الميلانين",
+   "name_en": "MBI-R",
+   "how_it_works": "بتمنع تصنيع الميلانين اللي الفطر بيستخدمه في اختراق أنسجة النبات — بتُستخدم أساسًا في الأرز ضد الblast.",
+   "chemical_families_ar": "إيزوبنزو-فيورانون، بيرولو-كينولينون، تريازولوبنزو-ثيازول",
+   "active_ingredients": [
+    "tricyclazole",
+    "pyroquilon",
+    "fthalide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "16.2",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 16.2 — تثبيط إنزيم الديهيدراتاز في تصنيع الميلانين",
+   "name_en": "MBI-D",
+   "how_it_works": "بتمنع خطوة تانية في تصنيع الميلانين، وبتُستخدم في الأرز كذلك.",
+   "chemical_families_ar": "سيكلوبروبان-كاربوكساميد، كاربوكساميد، بروبيوناميد",
+   "active_ingredients": [
+    "carpropamid",
+    "diclocymet",
+    "fenoxanil"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "16.3",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 16.3 — تثبيط إنزيم البوليكيتيد سينثاز في تصنيع الميلانين",
+   "name_en": "MBI-P",
+   "how_it_works": "بتمنع خطوة تالتة في مسار الميلانين.",
+   "chemical_families_ar": "تريفلوروإيثيل-كاربامات",
+   "active_ingredients": [
+    "tolprocarb"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "17",
-   "name_ar": "تثبيط 3-كيتو ريدكتاز عند C4-demethylation (erg27)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 17 — تثبيط 3-كيتو ريدكتاز عند C4-demethylation (erg27)",
    "name_en": "KRI — SBI Class III",
    "how_it_works": "بتعطّل خطوة تانية في تصنيع الستيرول (3-كيتو ريدكتاز)، فالغشاء بيتأثر.",
    "chemical_families_ar": "هيدروكسي أنيلايدات، أمينو-بيرازولينون",
@@ -1444,8 +1306,18 @@
     "fenhexamid",
     "fenpyrazamine"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [],
+   "top_actives": [
+    "Fenhexamid"
+   ],
+   "top_trade_names": [
+    {
+     "name": "كوراميد",
+     "active": "Fenhexamid",
+     "concentration": "50",
+     "form": "SC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "كوراميد",
@@ -1454,10 +1326,17 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الخيار"
-   ],
+   "products_count": 1,
+   "registered_crops": "الخيار",
+   "crop_focus": {
+    "crops": [
+     "الخيار"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1465,15 +1344,98 @@
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": null,
-   "image_secondary": null
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "18",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 18 — تثبيط سكوالين-إيبوكسيداز (erg1)",
+   "name_en": "SBI class IV",
+   "how_it_works": "بتعطّل تصنيع السكوالين في مسار الستيرول.",
+   "chemical_families_ar": "ثيوكاربامات، أليل أمينات",
+   "active_ingredients": [
+    "pyributicarb",
+    "terbinafine"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "19",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 19 — تثبيط إنزيم الكيتين سينثاز",
+   "name_en": "Polyoxins",
+   "how_it_works": "بتوقف إنزيم الكيتين سينثاز، فجدار خلايا الفطر بيتكوّن ناقص.",
+   "chemical_families_ar": "بيبتيديل بيريميدين نيوكليوزيد",
+   "active_ingredients": [
+    "polyoxin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "20",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 20 — تثبيط انقسام الخلية (موقع غير معروف)",
+   "name_en": "Phenylureas",
+   "how_it_works": "بتوقف انقسام الخلية بموقع غير معروف.",
+   "chemical_families_ar": "فينيل يوريا",
+   "active_ingredients": [
+    "pencycuron"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "21",
-   "name_ar": "تثبيط مركب III عند موقع Qi",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 21 — تثبيط مركب III عند موقع Qi",
    "name_en": "QiI — complex III at Qi site",
    "how_it_works": "بتوقف مركب III في التنفس عند موقع Qi — مجموعة مهمة ضد البياض الزغبي.",
    "chemical_families_ar": "سيانو-إيميدازول، سلفامويل-تريازول، بيكوليناميدات",
@@ -1482,9 +1444,32 @@
     "amisulbrom",
     "fenpicoxamid"
    ],
-   "products_count": 3,
-   "active_ingredients_in_2026_book": [
-    "cyazofamid"
+   "top_actives": [
+    "Cyazofamid",
+    "Amisulbrom"
+   ],
+   "top_trade_names": [
+    {
+     "name": "رامنان",
+     "active": "Cyazofamid",
+     "concentration": "40",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "كاشان",
+     "active": "Cyazofamid",
+     "concentration": "25",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "ليماى",
+     "active": "Amisulbrom",
+     "concentration": "20",
+     "form": "SC",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1506,11 +1491,18 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 3,
-   "registered_crops": [
-    "البطاطس",
-    "الخيار"
-   ],
+   "products_count": 3,
+   "registered_crops": "البطاطس، الخيار",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "الخيار"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1521,31 +1513,102 @@
    "resistance_risk": "متوسط إلى مرتفع",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "سيازوفاميد من أهم موادها ضد البياض الزغبي.",
-   "image": {
-    "file": "f-21-0.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
+   "images": [
+    "f-21-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "22",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 22 — تثبيط تجميع الأنابيب الدقيقة (تولوأميدات)",
+   "name_en": "Benzamides / toluamides",
+   "how_it_works": "بتوقف تجميع الأنابيب الدقيقة (تولوأميدات)، وبتُستخدم على الأوميسيتات.",
+   "chemical_families_ar": "تولوأميدات، ثيازول كاربوكساميد",
+   "active_ingredients": [
+    "zoxamide",
+    "ethaboxam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": null
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "23",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 23 — تثبيط تصنيع البروتين (خطوة الإنهاء)",
+   "name_en": "Enopyranuronic acid antibiotic",
+   "how_it_works": "بتوقف تصنيع البروتين في الريبوسوم عند خطوة الإنهاء.",
+   "chemical_families_ar": "مضاد حيوي إنوبيرانيورونيك",
+   "active_ingredients": [
+    "blasticidin-S"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "24",
-   "name_ar": "تثبيط تصنيع البروتين (خطوة البدء)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 24 — تثبيط تصنيع البروتين (خطوة البدء)",
    "name_en": "Hexopyranosyl antibiotic",
    "how_it_works": "بتوقف تصنيع البروتين عند خطوة البدء، وكاسوجاميسين مضاد حيوي بكتيري الأصل.",
    "chemical_families_ar": "مضاد حيوي هيكسوبيرانيوزيل",
    "active_ingredients": [
     "kasugamycin"
    ],
-   "products_count": 3,
-   "active_ingredients_in_2026_book": [
-    "kasugamycin"
+   "top_actives": [
+    "Kasugamycin"
+   ],
+   "top_trade_names": [
+    {
+     "name": "باكتريومني",
+     "active": "Kasugamycin",
+     "concentration": "6",
+     "form": "SL",
+     "crops_count": 1
+    },
+    {
+     "name": "كازومني",
+     "active": "Kasugamycin",
+     "concentration": "2",
+     "form": "SL",
+     "crops_count": 1
+    },
+    {
+     "name": "كانزاسني",
+     "active": "Kasugamycin",
+     "concentration": "47",
+     "form": "WP",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1567,12 +1630,19 @@
      "form": "WP"
     }
    ],
-   "trade_names_total": 3,
-   "registered_crops": [
-    "الكمثرى",
-    "بنجر السكر",
-    "الثوم"
-   ],
+   "products_count": 3,
+   "registered_crops": "الكمثرى، بنجر السكر، الثوم",
+   "crop_focus": {
+    "crops": [
+     "بنجر السكر",
+     "الثوم"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب",
+     "خض"
+    ],
+    "line": "محاصيل حقلية وحبوب · خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1583,22 +1653,72 @@
    "resistance_risk": "متوسط",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": null,
-   "image_secondary": null
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "25",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 25 — تثبيط تصنيع البروتين (خطوة البدء)",
+   "name_en": "Glucopyranosyl antibiotic",
+   "how_it_works": "نفس آلية البدء لكن بمضاد حيوي مختلف، ومقاومته عالية.",
+   "chemical_families_ar": "مضاد حيوي جلوكوبيرانيوزيل",
+   "active_ingredients": [
+    "streptomycin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "27",
-   "name_ar": "آلية تأثير غير معروفة",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 27 — آلية تأثير غير معروفة",
    "name_en": "Unknown (cyanoacetamide-oxime)",
    "how_it_works": "آلية غير معروفة، ونشاط سيموكسانيل قوي على البياض الزغبي.",
    "chemical_families_ar": "سيانوأسيتاميد-أوكسيم",
    "active_ingredients": [
     "cymoxanil"
    ],
-   "products_count": 9,
-   "active_ingredients_in_2026_book": [
-    "cymoxanil"
+   "top_actives": [
+    "Cymoxanil"
+   ],
+   "top_trade_names": [
+    {
+     "name": "اميبوز دل",
+     "active": "Cymoxanil",
+     "concentration": "2",
+     "form": "",
+     "crops_count": 1
+    },
+    {
+     "name": "تاور",
+     "active": "Cymoxanil",
+     "concentration": "69.93",
+     "form": "WG",
+     "crops_count": 1
+    },
+    {
+     "name": "توكروس",
+     "active": "Cymoxanil",
+     "concentration": "40",
+     "form": "WP",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1656,12 +1776,19 @@
      "form": "WP"
     }
    ],
-   "trade_names_total": 9,
-   "registered_crops": [
-    "الخيار",
-    "البطاطس",
-    "الطماطم"
-   ],
+   "products_count": 9,
+   "registered_crops": "الخيار، البطاطس، الطماطم",
+   "crop_focus": {
+    "crops": [
+     "الخيار",
+     "البطاطس",
+     "الطماطم"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1671,33 +1798,48 @@
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "سيموكسانيل مستخدم على نطاق واسع، وغالبًا في خلطات جاهزة.",
-   "image": {
-    "file": "f-27-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
+   "images": [
+    "f-27-0.jpg",
+    "f-27-1.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "28",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 28 — نفاذية الغشاء الخلوي / أحماض دهنية (مقترح)",
+   "name_en": "Carbamates (cell membrane permeability)",
+   "how_it_works": "بتأثر على نفاذية الغشاء الخلوي للفطر، وبروباموكارب أشهر موادها.",
+   "chemical_families_ar": "كاربامات",
+   "active_ingredients": [
+    "propamocarb",
+    "iodocarb",
+    "prothiocarb"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "f-27-1.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
-   }
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "29",
-   "name_ar": "فك ارتباط الفسفرة التأكسدية",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 29 — فك ارتباط الفسفرة التأكسدية",
    "name_en": "Uncouplers of oxidative phosphorylation",
    "how_it_works": "بتفك ارتباط الفسفرة التأكسدية في الميتوكوندريا، فالفطر بيفقد الطاقة.",
    "chemical_families_ar": "داي نيتروفينيل-كروتونات، ٢،٦-داي نيترو-أنيلينات",
@@ -1706,9 +1848,31 @@
     "dinocap",
     "meptyldinocap"
    ],
-   "products_count": 7,
-   "active_ingredients_in_2026_book": [
-    "fluazinam"
+   "top_actives": [
+    "Fluazinam"
+   ],
+   "top_trade_names": [
+    {
+     "name": "شريالن",
+     "active": "Fluazinam",
+     "concentration": "50",
+     "form": "SC",
+     "crops_count": 2
+    },
+    {
+     "name": "بوجاتى",
+     "active": "Fluazinam",
+     "concentration": "50",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "بوكاجى بلس",
+     "active": "Fluazinam",
+     "concentration": "50",
+     "form": "SC",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1754,11 +1918,18 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 7,
-   "registered_crops": [
-    "البطاطس",
-    "القرنبيط"
-   ],
+   "products_count": 7,
+   "registered_crops": "البطاطس، القرنبيط",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "القرنبيط"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1768,24 +1939,74 @@
     ]
    },
    "resistance_risk": "منخفض",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-29-0.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
+   "images": [
+    "f-29-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "30",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 30 — تثبيط الفسفرة التأكسدية (ATP synthase)",
+   "name_en": "Organo tin compounds",
+   "how_it_works": "بتوقف إنزيم ATP synthase في الميتوكوندريا.",
+   "chemical_families_ar": "مركبات القصدير العضوي",
+   "active_ingredients": [
+    "fentin acetate",
+    "fentin chloride",
+    "fentin hydroxide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": null
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "31",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 31 — تثبيط إنزيم DNA توبوإيزوميراز II (جيراز)",
+   "name_en": "Carboxylic acids (gyrase)",
+   "how_it_works": "بتوقف إنزيم الجيراز، وده بيخليها بكتيرية التأثير أكتر منها فطرية.",
+   "chemical_families_ar": "أحماض كاربوكسيلية",
+   "active_ingredients": [
+    "oxolinic acid"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف في الفطريات",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "32",
-   "name_ar": "تثبيط تصنيع DNA/RNA (مقترح)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 32 — تثبيط تصنيع DNA/RNA (مقترح)",
    "name_en": "Heteroaromatics",
    "how_it_works": "بتعطّل تصنيع DNA/RNA بآلية مقترحة، ومنها هيميكسازول اللي بيشتغل على أعفان الجذور.",
    "chemical_families_ar": "إيزوكسازولات، إيزوثيازولونات، إيمينو-توسيل بيريميدينون",
@@ -1793,9 +2014,31 @@
     "hymexazol",
     "octhilinone"
    ],
-   "products_count": 27,
-   "active_ingredients_in_2026_book": [
-    "hymexazol"
+   "top_actives": [
+    "Hymexazol"
+   ],
+   "top_trade_names": [
+    {
+     "name": "أرسى جروس",
+     "active": "Hymexazol",
+     "concentration": "70",
+     "form": "SP",
+     "crops_count": 1
+    },
+    {
+     "name": "اعفان اجلذور وموت البادرات اخليار",
+     "active": "Hymexazol",
+     "concentration": "36",
+     "form": "SL",
+     "crops_count": 1
+    },
+    {
+     "name": "افدال هيمكسازول",
+     "active": "Hymexazol",
+     "concentration": "36",
+     "form": "SL",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1869,14 +2112,40 @@
      "active": "Hymexazol",
      "concentration": "30",
      "form": "SL"
+    },
+    {
+     "name": "روتيفا",
+     "active": "Hymexazol",
+     "concentration": "30",
+     "form": "SL"
+    },
+    {
+     "name": "سبايك",
+     "active": "Hymexazol",
+     "concentration": "70",
+     "form": "SP"
+    },
+    {
+     "name": "سيكاثيب",
+     "active": "Hymexazol",
+     "concentration": "30",
+     "form": "AS"
     }
    ],
-   "trade_names_total": 27,
-   "registered_crops": [
-    "الخيار",
-    "الفراولة",
-    "الطماطم"
-   ],
+   "products_count": 27,
+   "registered_crops": "الخيار، الفراولة، الطماطم",
+   "crop_focus": {
+    "crops": [
+     "الخيار",
+     "الفراولة",
+     "الطماطم"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -1885,24 +2154,182 @@
     ]
    },
    "resistance_risk": "غير معروف",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-32-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
+   "images": [
+    "f-32-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "34",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 34 — آلية تأثير غير معروفة",
+   "name_en": "Unknown (phthalamic acids)",
+   "how_it_works": "آلية تأثير غير معروفة.",
+   "chemical_families_ar": "أحماض فثالاميك",
+   "active_ingredients": [
+    "tecloftalam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": null
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "35",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 35 — آلية تأثير غير معروفة",
+   "name_en": "Unknown (benzotriazines)",
+   "how_it_works": "آلية تأثير غير معروفة.",
+   "chemical_families_ar": "بنزوتريازينات",
+   "active_ingredients": [
+    "triazoxide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "36",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 36 — آلية تأثير غير معروفة",
+   "name_en": "Unknown (benzene-sulfonamides)",
+   "how_it_works": "آلية تأثير غير معروفة.",
+   "chemical_families_ar": "سلفوناميدات",
+   "active_ingredients": [
+    "flusulfamide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "37",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 37 — آلية تأثير غير معروفة",
+   "name_en": "Unknown (pyridazinones)",
+   "how_it_works": "آلية تأثير غير معروفة.",
+   "chemical_families_ar": "بيريدازينونات",
+   "active_ingredients": [
+    "diclomezine"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "38",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 38 — نقل ATP (مقترح)",
+   "name_en": "ATP transport (proposed)",
+   "how_it_works": "بتعطّل نقل الطاقة في الميتوكوندريا (مقترح).",
+   "chemical_families_ar": "ثيوفين-كاربوكساميدات",
+   "active_ingredients": [
+    "silthiofam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "39",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 39 — تثبيط مركب I (NADH أوكسيدو-ريدكتاز)",
+   "name_en": "Complex I NADH oxido-reductase",
+   "how_it_works": "بتوقف مركب I في تنفس الفطر.",
+   "chemical_families_ar": "بيريميدينامينات، بيرازول-٥-كاربوكساميدات، كينازولين",
+   "active_ingredients": [
+    "tolfenpyrad",
+    "fenpyroximate",
+    "fenazaquin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "40",
-   "name_ar": "تثبيط إنزيم السليلوز سينثاز",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 40 — تثبيط إنزيم السليلوز سينثاز",
    "name_en": "CAA — carboxylic acid amides",
    "how_it_works": "بتوقف إنزيم السليلوز سينثاز، فجدار الأوميسيت بيتكوّن ناقص — من أهم المجاميع ضد البياض الزغبي.",
    "chemical_families_ar": "أميدات الحمض السينامي، كاربامات فاليناميد، أميدات الماندليك",
@@ -1912,11 +2339,32 @@
     "mandipropamid",
     "benthiavalicarb"
    ],
-   "products_count": 13,
-   "active_ingredients_in_2026_book": [
-    "dimethomorph",
-    "iprovalicarb",
-    "mandipropamid"
+   "top_actives": [
+    "Dimethomorph",
+    "Mandipropamid"
+   ],
+   "top_trade_names": [
+    {
+     "name": "أودين إكس إل",
+     "active": "Dimethomorph",
+     "concentration": "48",
+     "form": "WG",
+     "crops_count": 1
+    },
+    {
+     "name": "أورونديس الرتا",
+     "active": "Mandipropamid",
+     "concentration": "28",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "باريودمي",
+     "active": "Dimethomorph",
+     "concentration": "3",
+     "form": "",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -1990,17 +2438,29 @@
      "active": "Dimethomorph",
      "concentration": "50",
      "form": "WG"
+    },
+    {
+     "name": "نيلبات",
+     "active": "Dimethomorph",
+     "concentration": "50",
+     "form": "WP"
     }
    ],
-   "trade_names_total": 13,
-   "registered_crops": [
-    "البطاطس",
-    "الخيار",
-    "الفراولة",
-    "الثوم",
-    "العنب",
-    "الكرنب"
-   ],
+   "products_count": 13,
+   "registered_crops": "البطاطس، الخيار، الفراولة، الثوم، العنب، الكرنب",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "الخيار",
+     "الفراولة",
+     "الثوم"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -2012,33 +2472,46 @@
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "بدّل مع مجموعة تانية فعّالة على نفس المرض.",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "ديميثومورف وإيبروفاليكارب ومانديبروباميد — العمود الفقري لمكافحة البياض الزغبي.",
-   "image": {
-    "file": "f-40-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
+   "images": [
+    "f-40-0.jpg",
+    "f-40-1.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "41",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 41 — تثبيط تصنيع البروتين (خطوة الاستطالة)",
+   "name_en": "Tetracycline antibiotic",
+   "how_it_works": "بتوقف تصنيع البروتين في الريبوسوم عند خطوة الاستطالة، وتأثيرها بكتيري.",
+   "chemical_families_ar": "تتراسيكلين",
+   "active_ingredients": [
+    "oxytetracycline"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "f-40-1.jpg",
-    "subject_ar": "الندوة المبكرة البدرية",
-    "artist": "Clemson University - USDA Cooperative Extension Slide Series",
-    "license": "CC BY 3.0 us",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Alternaria_solani_-_leaf_lesions.jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المبكره-البدريه.webp",
-    "width": 960,
-    "height": 878
-   }
+   "resistance_risk": "مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "43",
-   "name_ar": "تفكيك البروتينات الشبيهة بالسبكترين",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 43 — تفكيك البروتينات الشبيهة بالسبكترين",
    "name_en": "Benzamides (spectrin-like proteins)",
    "how_it_works": "بتفكك بروتينات الهيكل الخلوي الشبيهة بالسبكترين، فالفطر بيفقد شكله وقدرته على الانتشار.",
    "chemical_families_ar": "بيريدينيل ميثيل-بنزاميدات",
@@ -2046,9 +2519,17 @@
     "fluopicolide",
     "fluopimomide"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [
-    "fluopicolide"
+   "top_actives": [
+    "Fluopicolide"
+   ],
+   "top_trade_names": [
+    {
+     "name": "بريفيكيور ن",
+     "active": "Fluopicolide",
+     "concentration": "68.75",
+     "form": "SC",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -2058,10 +2539,17 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الخيار"
-   ],
+   "products_count": 1,
+   "registered_crops": "الخيار",
+   "crop_focus": {
+    "crops": [
+     "الخيار"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -2071,31 +2559,33 @@
    "resistance_risk": "متوسط",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-43-0.jpg",
-    "subject_ar": "البياض الدقيقى",
-    "artist": "Schlaghecken Josef",
-    "license": "CC BY 4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomaten-Echter_Mehltau-JS-1.jpg",
-    "site_path": "images/photos/tomato/c-البياض-الدقيقي-علي-الطماطم.webp",
-    "width": 960,
-    "height": 1280
-   },
-   "image_secondary": null
+   "images": [
+    "f-43-0.jpg"
+   ]
   },
   {
    "system": "FRAC",
    "code": "45",
-   "name_ar": "تثبيط مركب III عند موقعي Qi وQo",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 45 — تثبيط مركب III عند موقعي Qi وQo",
    "name_en": "QioSI — stigmatellin binding",
    "how_it_works": "بتوقف مركب III عند موقعي Qi وQo في نفس الوقت، فمقاومتها المتقاطعة مع QoI مش مضمونة.",
    "chemical_families_ar": "تريازولو-بيريميديل أمين",
    "active_ingredients": [
     "ametoctradin"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [
-    "ametoctradin"
+   "top_actives": [
+    "Ametoctradin"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سنوكر",
+     "active": "Ametoctradin",
+     "concentration": "20",
+     "form": "SC",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -2105,10 +2595,17 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "البطاطس"
-   ],
+   "products_count": 1,
+   "registered_crops": "البطاطس",
+   "crop_focus": {
+    "crops": [
+     "البطاطس"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -2118,22 +2615,70 @@
    "resistance_risk": "متوسط إلى مرتفع",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "",
-   "image": {
-    "file": "f-45-0.jpg",
-    "subject_ar": "الندوة المتأخرة",
-    "artist": "Downtowngal",
-    "license": "CC BY-SA 3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_with_Phytophthora_infestans_(late_blight).jpg",
-    "site_path": "images/photos/tomato/c-الندوه-المتاخره.webp",
-    "width": 960,
-    "height": 484
+   "images": [
+    "f-45-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "47",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 47 — تأثير على الأكتين/الميوسين/فيبرين",
+   "name_en": "Cyanoacrylates",
+   "how_it_works": "بتعطّل الأكتين/الميوسين في خلايا الفطر.",
+   "chemical_families_ar": "أمينوسيانوأكريلات",
+   "active_ingredients": [
+    "phenamacril"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
    },
-   "image_secondary": null
+   "resistance_risk": "متوسط إلى مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "48",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 48 — ارتباط بالإرجوستيرول",
+   "name_en": "Polyene",
+   "how_it_works": "بترتبط بالإرغوستيرول في غشاء الفطر.",
+   "chemical_families_ar": "ماكروليد أمفوتيري",
+   "active_ingredients": [
+    "natamycin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   },
   {
    "system": "FRAC",
    "code": "49",
-   "name_ar": "اضطراب توازن الدهون / تثبيط بروتين OSBP",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 49 — اضطراب توازن الدهون / تثبيط بروتين OSBP",
    "name_en": "OSBPI",
    "how_it_works": "بتعطّل بروتين نقل الدهون (OSBP) في الفطر — مجموعة حديثة ضد البياض الزغبي.",
    "chemical_families_ar": "بيبردينيل-ثيازول إيزوكسازولينات",
@@ -2141,9 +2686,17 @@
     "oxathiapiprolin",
     "fluoxapiprolin"
    ],
-   "products_count": 1,
-   "active_ingredients_in_2026_book": [
-    "oxathiapiprolin"
+   "top_actives": [
+    "Oxathiapiprolin"
+   ],
+   "top_trade_names": [
+    {
+     "name": "أجروتيان",
+     "active": "Oxathiapiprolin",
+     "concentration": "80",
+     "form": "WP",
+     "crops_count": 1
+    }
    ],
    "trade_names": [
     {
@@ -2153,10 +2706,17 @@
      "form": "WP"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الخيار"
-   ],
+   "products_count": 1,
+   "registered_crops": "الخيار",
+   "crop_focus": {
+    "crops": [
+     "الخيار"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "diseases",
     "names_ar": [
@@ -2166,8 +2726,1741 @@
    "resistance_risk": "متوسط إلى مرتفع",
    "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
    "egypt_note": "أوكساثيابيبرولين جديد نسبيًا وغالي، فاستخدامه محتاج تدوير مدروس.",
-   "image": null,
-   "image_secondary": null
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "50",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 50 — تأثير على الأكتين/الميوسين (B7)",
+   "name_en": "Aryl-phenyl-ketones",
+   "how_it_works": "بتعطّل تنظيم الأنابيب الدقيقة في الفطر.",
+   "chemical_families_ar": "بنزوفينون، بنزويل بيريدين",
+   "active_ingredients": [
+    "metrafenone",
+    "pyriofenone"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "51",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 51 — تفاعل مع الجزء الدهني للغشاء الخلوي",
+   "name_en": "Polypeptide",
+   "how_it_works": "ببتيد بيأثر على الغشاء بأكتر من طريقة.",
+   "chemical_families_ar": "بولي ببتيد",
+   "active_ingredients": [
+    "ASFBIOF01-02"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "52",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 52 — تثبيط إنزيم DHODH",
+   "name_en": "DHODHI",
+   "how_it_works": "بتوقف إنزيم DHODH في تصنيع البيريميدينات.",
+   "chemical_families_ar": "فينيل بروبانول، داي هيدروإيزوكينولين، كينولين أميد",
+   "active_ingredients": [
+    "ipflufenoquin",
+    "quinofumelin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط إلى مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "53",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 53 — تعديل ديناميكية الأنابيب الدقيقة",
+   "name_en": "Pyridazine",
+   "how_it_works": "بتعدّل ديناميكية الأنابيب الدقيقة.",
+   "chemical_families_ar": "بيريدازين",
+   "active_ingredients": [
+    "pyridachlometyl"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "مرتفع",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "54",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 54 — تثبيط إنزيم ليوسيل-tRNA سينثيتاز",
+   "name_en": "Benzoxaboroles (LeuRS)",
+   "how_it_works": "بتوقف إنزيم ليوسيل-tRNA سينثيتاز، ومخصصة للاستخدام بعد الحصاد.",
+   "chemical_families_ar": "بنزوكسابورولات",
+   "active_ingredients": [
+    "tavaborole"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض (استخدام ما بعد الحصاد)",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "55",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 55 — تثبيط بروتين GWT-1 في تصنيع الـGPI",
+   "name_en": "GWT-1 inhibitors",
+   "how_it_works": "بتوقف تصنيع مرساة GPI اللي بتثبّت بروتينات جدار الفطر.",
+   "chemical_families_ar": "بيريدين كاربوكسيلات",
+   "active_ingredients": [
+    "aminopyrifen"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "56",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 56 — تثبيط هستون دياسيتيلاز من النوع II",
+   "name_en": "HDAC inhibitors",
+   "how_it_works": "بتوقف هستون دياسيتيلاز، وده بيأثر على تنظيم جينات الفطر.",
+   "chemical_families_ar": "أوكساديازول، بنزاميدات",
+   "active_ingredients": [
+    "flufenoxadiazam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "57",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود 57 — تداخل RNA (RNAi)",
+   "name_en": "RNAi-fungicides",
+   "how_it_works": "بتستخدم تداخل RNA لكبح بروتين هدف في الفطر.",
+   "chemical_families_ar": "محفزات RNA",
+   "active_ingredients": [
+    "erysichrona"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M01",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M01 — متعدد مواقع — نحاس",
+   "name_en": "Multi-site: copper",
+   "how_it_works": "متعدد المواقع: النحاس بيرسب بروتينات الفطر وبيأثر على إنزيماته بأكتر من طريقة.",
+   "chemical_families_ar": "مركبات النحاس غير العضوية",
+   "active_ingredients": [
+    "copper oxychloride",
+    "copper hydroxide",
+    "Bordeaux mixture"
+   ],
+   "top_actives": [
+    "Copper hydroxide",
+    "Copper oxychloride",
+    "Copper sulfate"
+   ],
+   "top_trade_names": [
+    {
+     "name": "شامب دى بى",
+     "active": "Copper hydroxide",
+     "concentration": "57.6",
+     "form": "WG",
+     "crops_count": 2
+    },
+    {
+     "name": "كوسيد",
+     "active": "Copper hydroxide",
+     "concentration": "53.8",
+     "form": "DF",
+     "crops_count": 2
+    },
+    {
+     "name": "أندكس",
+     "active": "Copper hydroxide",
+     "concentration": "77",
+     "form": "WP",
+     "crops_count": 1
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "شامب دى بى",
+     "active": "Copper hydroxide",
+     "concentration": "57.6",
+     "form": "WG"
+    },
+    {
+     "name": "كوسيد",
+     "active": "Copper hydroxide",
+     "concentration": "53.8",
+     "form": "DF"
+    },
+    {
+     "name": "أندكس",
+     "active": "Copper hydroxide",
+     "concentration": "77",
+     "form": "WP"
+    },
+    {
+     "name": "اى كيوفى كوبو",
+     "active": "Copper hydroxide",
+     "concentration": "61.6",
+     "form": "WG"
+    },
+    {
+     "name": "بوليكريت",
+     "active": "Copper oxychloride",
+     "concentration": "57.5",
+     "form": "WG"
+    },
+    {
+     "name": "بيور يريد",
+     "active": "Copper oxychloride",
+     "concentration": "85",
+     "form": "WP"
+    },
+    {
+     "name": "تيبواليت",
+     "active": "Copper hydroxide",
+     "concentration": "77",
+     "form": "WP"
+    },
+    {
+     "name": "زد-كوبر",
+     "active": "Copper oxychloride",
+     "concentration": "85",
+     "form": "WP"
+    },
+    {
+     "name": "كباكيت",
+     "active": "Copper oxychloride",
+     "concentration": "85",
+     "form": "WP"
+    },
+    {
+     "name": "كفروكسيد",
+     "active": "Copper hydroxide",
+     "concentration": "77",
+     "form": "WP"
+    },
+    {
+     "name": "كوبرازين",
+     "active": "Copper oxychloride",
+     "concentration": "58.8",
+     "form": "WP"
+    },
+    {
+     "name": "كوبرال",
+     "active": "Copper oxychloride",
+     "concentration": "84.3",
+     "form": "WP"
+    },
+    {
+     "name": "كوبرهسيد",
+     "active": "Copper hydroxide",
+     "concentration": "77",
+     "form": "WP"
+    },
+    {
+     "name": "نوفيكيور",
+     "active": "Copper sulfate",
+     "concentration": "70",
+     "form": "WG"
+    },
+    {
+     "name": "نيوكوبر",
+     "active": "Copper oxychloride",
+     "concentration": "85",
+     "form": "WP"
+    }
+   ],
+   "products_count": 16,
+   "registered_crops": "البطاطس، الطماطم، الخيار، البصل، المشمش، الأرز، الكمثرى",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "الطماطم",
+     "الخيار",
+     "البصل"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "البياض الزغبى",
+     "الندوة المتأخرة",
+     "الندوة المبكرة البدرية",
+     "التفحم الكاذب"
+    ]
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": [
+    "f-M01-0.jpg",
+    "f-M01-1.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "M02",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M02 — متعدد مواقع — كبريت",
+   "name_en": "Multi-site: sulphur",
+   "how_it_works": "متعدد المواقع: الكبريت بيأثر على عمليات حيوية كتير في الفطر في نفس الوقت.",
+   "chemical_families_ar": "كبريت غير عضوي",
+   "active_ingredients": [
+    "sulfur"
+   ],
+   "top_actives": [
+    "Sulfur"
+   ],
+   "top_trade_names": [
+    {
+     "name": "أجريسلفكس",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG",
+     "crops_count": 1
+    },
+    {
+     "name": "أزومو ام جى",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG",
+     "crops_count": 1
+    },
+    {
+     "name": "ترليك",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "أجريسلفكس",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "أزومو ام جى",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "ترليك",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "ثيوفيت جيت",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": ""
+    },
+    {
+     "name": "ثيوفينال سوبر",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "جرابوكس",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "د-كربيدست",
+     "active": "Sulfur",
+     "concentration": "98",
+     "form": "DP"
+    },
+    {
+     "name": "سانتورينى",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "ساوبولو",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "سكارتو",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "سلفاجرو",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": ""
+    },
+    {
+     "name": "سوريل زراعي كزد",
+     "active": "Sulfur",
+     "concentration": "98",
+     "form": "DP"
+    },
+    {
+     "name": "سوريل ميكرونى كزد",
+     "active": "Sulfur",
+     "concentration": "70",
+     "form": "WP"
+    },
+    {
+     "name": "غرينغو",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "موبى سلفر",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    }
+   ],
+   "products_count": 17,
+   "registered_crops": "الطماطم، البسلة، الشهد، المانجو، الكانتالوب، الخيار",
+   "crop_focus": {
+    "crops": [
+     "الطماطم",
+     "البسلة",
+     "المانجو",
+     "الكانتالوب"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "البياض الدقيقى",
+     "الصدأ"
+    ]
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "الكبريت منتشر جدًا في الموالح والخضر، وسعره في المتناول.",
+   "images": [
+    "f-M02-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "M03",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M03 — متعدد مواقع — داي ثيوكاربامات",
+   "name_en": "Multi-site: dithiocarbamates",
+   "how_it_works": "متعدد المواقع: الداي ثيوكاربامات بتعطّل مجموعات SH في إنزيمات الفطر.",
+   "chemical_families_ar": "داي ثيوكاربامات",
+   "active_ingredients": [
+    "mancozeb",
+    "metiram",
+    "maneb",
+    "propineb",
+    "thiram",
+    "zineb",
+    "ziram"
+   ],
+   "top_actives": [
+    "Mancozeb",
+    "Metiram"
+   ],
+   "top_trade_names": [
+    {
+     "name": "ترايدكس",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP",
+     "crops_count": 3
+    },
+    {
+     "name": "انادول",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP",
+     "crops_count": 2
+    },
+    {
+     "name": "ترايدكس سوبر",
+     "active": "Mancozeb",
+     "concentration": "75",
+     "form": "WG",
+     "crops_count": 2
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "انادول",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "ترايدكس",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "ترايدكس سوبر",
+     "active": "Mancozeb",
+     "concentration": "75",
+     "form": "WG"
+    },
+    {
+     "name": "أى بى كور",
+     "active": "Mancozeb",
+     "concentration": "72",
+     "form": "WP"
+    },
+    {
+     "name": "اسكيا",
+     "active": "Mancozeb",
+     "concentration": "523",
+     "form": "WP"
+    },
+    {
+     "name": "الندوثني",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "برمييتوكس فورت",
+     "active": "Mancozeb",
+     "concentration": "41",
+     "form": "WP"
+    },
+    {
+     "name": "بولريام دى أف",
+     "active": "Metiram",
+     "concentration": "80",
+     "form": "DF"
+    },
+    {
+     "name": "دايثني إم",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "دايكوزيب",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "ريدوسان",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "زورتكس بلس",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "سيم -ميلديو",
+     "active": "Mancozeb",
+     "concentration": "72",
+     "form": "WP"
+    },
+    {
+     "name": "كاردكس",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "كراندل",
+     "active": "Mancozeb",
+     "concentration": "75",
+     "form": "WP"
+    }
+   ],
+   "products_count": 21,
+   "registered_crops": "البطاطس، الطماطم، العنب، الفول البلدي، البصل",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "الطماطم",
+     "العنب",
+     "البصل"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "الندوة المبكرة البدرية",
+     "البياض الزغبى",
+     "الندوة المتأخرة"
+    ]
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "المانكوزيب والميتيرام أساس برامج الرش الوقائي في مصر.",
+   "images": [
+    "f-M03-0.jpg",
+    "f-M03-1.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "M04",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M04 — متعدد مواقع — فثاليميدات",
+   "name_en": "Multi-site: phthalimides",
+   "how_it_works": "متعدد المواقع: الفثاليميدات بتأثر على عمليات حيوية متعددة.",
+   "chemical_families_ar": "فثاليميدات",
+   "active_ingredients": [
+    "folpet",
+    "captan",
+    "captafol"
+   ],
+   "top_actives": [
+    "Captan"
+   ],
+   "top_trade_names": [
+    {
+     "name": "كابتان الرتا",
+     "active": "Captan",
+     "concentration": "80",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "كابتان الرتا",
+     "active": "Captan",
+     "concentration": "80",
+     "form": "WG"
+    }
+   ],
+   "products_count": 1,
+   "registered_crops": "الكمثرى",
+   "crop_focus": {
+    "crops": [
+     "الكمثرى"
+    ],
+    "types": [
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "مثمرات وأشجار فاكهة"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "الج رب"
+    ]
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M05",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M05 — متعدد مواقع — كلورونيتريلات",
+   "name_en": "Multi-site: chloronitriles",
+   "how_it_works": "متعدد المواقع: الكلورونيتريلات بتعطّل مجموعات SH.",
+   "chemical_families_ar": "كلورونيتريلات",
+   "active_ingredients": [
+    "chlorothalonil"
+   ],
+   "top_actives": [
+    "Chlorothalonil"
+   ],
+   "top_trade_names": [
+    {
+     "name": "أوبن اكسرتا",
+     "active": "Chlorothalonil",
+     "concentration": "72",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "داكونيل",
+     "active": "Chlorothalonil",
+     "concentration": "72",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "فابولوس",
+     "active": "Chlorothalonil",
+     "concentration": "80",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "أوبن اكسرتا",
+     "active": "Chlorothalonil",
+     "concentration": "72",
+     "form": "SC"
+    },
+    {
+     "name": "داكونيل",
+     "active": "Chlorothalonil",
+     "concentration": "72",
+     "form": "SC"
+    },
+    {
+     "name": "فابولوس",
+     "active": "Chlorothalonil",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "نيتور",
+     "active": "Chlorothalonil",
+     "concentration": "22.6",
+     "form": "SC"
+    }
+   ],
+   "products_count": 4,
+   "registered_crops": "الكانتالوب، البصل، الخيار، الفلفل، الشمام",
+   "crop_focus": {
+    "crops": [
+     "البصل",
+     "الخيار",
+     "الفلفل",
+     "الشمام"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "اللطعة الأرجوانية",
+     "البياض الزغبى",
+     "البياض الدقيقى"
+    ]
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": [
+    "f-M05-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "M06",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M06 — متعدد مواقع — سلفاميدات",
+   "name_en": "Multi-site: sulfamides",
+   "how_it_works": "متعدد المواقع، مفيش موقع واحد محدد.",
+   "chemical_families_ar": "سلفاميدات",
+   "active_ingredients": [
+    "dichlofluanid",
+    "tolylfluanid"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M07",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M07 — متعدد مواقع — بيس-جوانيدينات",
+   "name_en": "Multi-site: bis-guanidines",
+   "how_it_works": "متعدد المواقع، بيأثر على الغشاء والإنزيمات.",
+   "chemical_families_ar": "بيس-جوانيدينات",
+   "active_ingredients": [
+    "guazatine",
+    "iminoctadine"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M08",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M08 — متعدد مواقع — تريازينات",
+   "name_en": "Multi-site: triazines",
+   "how_it_works": "متعدد المواقع بآلية غير محددة.",
+   "chemical_families_ar": "تريازينات",
+   "active_ingredients": [
+    "anilazine"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M09",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M09 — متعدد مواقع — كينونات",
+   "name_en": "Multi-site: quinones",
+   "how_it_works": "متعدد المواقع (كينونات).",
+   "chemical_families_ar": "كينونات (أنثراكينونات)",
+   "active_ingredients": [
+    "dithianon"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M10",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M10 — متعدد مواقع — كينوكسالينات",
+   "name_en": "Multi-site: quinoxalines",
+   "how_it_works": "متعدد المواقع (كينوكسالينات).",
+   "chemical_families_ar": "كينوكسالينات",
+   "active_ingredients": [
+    "chinomethionat"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M11",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M11 — متعدد مواقع — مالييميد",
+   "name_en": "Multi-site: maleimide",
+   "how_it_works": "متعدد المواقع (مالييميد).",
+   "chemical_families_ar": "مالييميد",
+   "active_ingredients": [
+    "fluoroimide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M12",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M12 — متعدد مواقع — ثيوكاربامات",
+   "name_en": "Multi-site: thiocarbamate",
+   "how_it_works": "متعدد المواقع (ثيوكاربامات).",
+   "chemical_families_ar": "ثيوكاربامات",
+   "active_ingredients": [
+    "methasulfocarb"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "M13",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود M13 — متعدد مواقع — غير عضوي",
+   "name_en": "Multi-site: inorganic",
+   "how_it_works": "متعدد المواقع (غير عضوي).",
+   "chemical_families_ar": "أكسيد الزنك",
+   "active_ingredients": [
+    "zinc oxide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P01",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P01 — محفز دفاع النبات (مسار الساليسيليك)",
+   "name_en": "Host defence: BTH",
+   "how_it_works": "محفز دفاع: بينشط مقاومة النبات نفسه بدل ما يقتل الفطر مباشرة.",
+   "chemical_families_ar": "بنزو-ثياديازول",
+   "active_ingredients": [
+    "acibenzolar-S-methyl"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P02",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P02 — محفز دفاع النبات",
+   "name_en": "Host defence: benzisothiazole",
+   "how_it_works": "محفز دفاع نباتي.",
+   "chemical_families_ar": "بنزإيزوثيازول",
+   "active_ingredients": [
+    "probenazole"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P03",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P03 — محفز دفاع النبات",
+   "name_en": "Host defence: thiadiazole-carboxamide",
+   "how_it_works": "محفز دفاع نباتي.",
+   "chemical_families_ar": "ثياديازول-كاربوكساميد",
+   "active_ingredients": [
+    "tiadinil",
+    "isotianil"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P04",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P04 — محفز دفاع النبات (بوليساكاريد)",
+   "name_en": "Host defence: polysaccharide elicitors",
+   "how_it_works": "محفز دفاع نباتي (بوليساكاريد).",
+   "chemical_families_ar": "بوليساكاريدات",
+   "active_ingredients": [
+    "laminarin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P05",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P05 — محفز دفاع النبات (مستخلص نباتي)",
+   "name_en": "Host defence: plant extract",
+   "how_it_works": "محفز دفاع نباتي (مستخلص نباتي).",
+   "chemical_families_ar": "مستخلص رينوتريا",
+   "active_ingredients": [
+    "Reynoutria sachalinensis extract"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P06",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P06 — محفز دفاع النبات (ميكروبي)",
+   "name_en": "Host defence: microbial elicitors",
+   "how_it_works": "محفز دفاع بميكروبات.",
+   "chemical_families_ar": "بكتيريا وخمائر",
+   "active_ingredients": [
+    "Bacillus mycoides",
+    "Saccharomyces cerevisiae"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P07",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P07 — فوسفونات — تنشيط مقاومة مكتسبة",
+   "name_en": "Phosphonates",
+   "how_it_works": "فوسفونات: بتنشط مقاومة النبات وبتأثر على الفطر نفسه كذلك.",
+   "chemical_families_ar": "إيثيل فوسفونات",
+   "active_ingredients": [
+    "fosetyl-Al",
+    "phosphorous acid"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P08",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P08 — محفز دفاع النبات (ساليسيليك)",
+   "name_en": "Host defence: isothiazole ether",
+   "how_it_works": "محفز دفاع نباتي.",
+   "chemical_families_ar": "إيزوثيازوليل ميثيل إيثر",
+   "active_ingredients": [
+    "dichlobentiazox"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P09",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P09 — محفز دفاع النبات (بيبتيد)",
+   "name_en": "Host defence: flagellin peptide",
+   "how_it_works": "محفز دفاع ببتيدي.",
+   "chemical_families_ar": "بيبتيد Flg22",
+   "active_ingredients": [
+    "Flg22-Bt peptide"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P10",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P10 — محفز دفاع النبات",
+   "name_en": "Defence priming: ascaroside",
+   "how_it_works": "محفز دفاع نباتي.",
+   "chemical_families_ar": "أسكاروزيد",
+   "active_ingredients": [
+    "ascr#18"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "P11",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود P11 — محفز دفاع النبات (مستخلص نباتي)",
+   "name_en": "SAR elicitor: plant extract",
+   "how_it_works": "محفز دفاع بمستخلص نباتي.",
+   "chemical_families_ar": "تريميثيل جليسين (بنجر)",
+   "active_ingredients": [
+    "beet extract (Beta vulgaris)"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U06",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U06 — آلية تأثير غير معروفة",
+   "name_en": "Unknown: phenyl-acetamide",
+   "how_it_works": "آلية تأثير غير معروفة، والنشاط قوي على البياض الدقيقي.",
+   "chemical_families_ar": "فينيل أسيتاميد",
+   "active_ingredients": [
+    "cyflufenamid"
+   ],
+   "top_actives": [
+    "Cyflufenamid"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سيدلى توب",
+     "active": "Cyflufenamid",
+     "concentration": "14",
+     "form": "DC",
+     "crops_count": 1
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "سيدلى توب",
+     "active": "Cyflufenamid",
+     "concentration": "14",
+     "form": "DC"
+    }
+   ],
+   "products_count": 1,
+   "registered_crops": "الطماطم",
+   "crop_focus": {
+    "crops": [
+     "الطماطم"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "البياض الدقيقى"
+    ]
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": [
+    "f-U06-0.jpg"
+   ]
+  },
+  {
+   "system": "FRAC",
+   "code": "U12",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U12 — آلية تأثير غير معروفة (اضطراب الغشاء)",
+   "name_en": "Unknown: guanidines",
+   "how_it_works": "اضطراب الغشاء الخلوي (مقترح).",
+   "chemical_families_ar": "جوانيدينات",
+   "active_ingredients": [
+    "dodine"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض إلى متوسط",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U13",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U13 — آلية تأثير غير معروفة",
+   "name_en": "Unknown: thiazolidine",
+   "how_it_works": "آلية غير معروفة.",
+   "chemical_families_ar": "ثيازوليدينات",
+   "active_ingredients": [
+    "flutianil"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U14",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U14 — آلية تأثير غير معروفة",
+   "name_en": "Unknown: pyrimidinone-hydrazones",
+   "how_it_works": "آلية غير معروفة.",
+   "chemical_families_ar": "بيريميدينون-هيدرازونات",
+   "active_ingredients": [
+    "ferimzone"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U16",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U16 — تثبيط مركب III (موقع ارتباط غير معروف)",
+   "name_en": "Complex III, unknown binding site",
+   "how_it_works": "تثبيط مركب III بموقع ارتباط غير معروف.",
+   "chemical_families_ar": "٤-كينوليل أسيتات",
+   "active_ingredients": [
+    "tebufloquin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U17",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U17 — آلية تأثير غير معروفة",
+   "name_en": "Unknown: tetrazolyloximes",
+   "how_it_works": "آلية غير معروفة، ومتقاومش مع PA وQoI وCAA.",
+   "chemical_families_ar": "تيترازوليل أوكسيمات",
+   "active_ingredients": [
+    "picarbutrazox"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U18",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U18 — تثبيط إنزيم التريهالاز",
+   "name_en": "Unknown (trehalase inhibition)",
+   "how_it_works": "تثبيط إنزيم التريهالاز.",
+   "chemical_families_ar": "مضاد حيوي جلوكوبيرانيوزيل",
+   "active_ingredients": [
+    "validamycin"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "U19",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود U19 — آلية تأثير غير معروفة",
+   "name_en": "Unknown: nereistoxin analogues",
+   "how_it_works": "آلية غير معروفة (مماثلات النيريستوكسين).",
+   "chemical_families_ar": "نيريستوكسين",
+   "active_ingredients": [
+    "cartap"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "BM01",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود BM01 — مستخلصات نباتية متعددة التأثير",
+   "name_en": "Biologicals: plant extracts",
+   "how_it_works": "مستخلصات نباتية متعددة التأثير: غشاء الخلية، الجدار، وتنشيط دفاع النبات.",
+   "chemical_families_ar": "مستخلصات نباتية",
+   "active_ingredients": [
+    "Swinglea glutinosa extract",
+    "tea tree oil"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "BM02",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود BM02 — كائنات حية دقيقة متعددة التأثير",
+   "name_en": "Biologicals: microbials",
+   "how_it_works": "كائنات حية دقيقة متعددة التأثير: منافسة، تطفل، مضادات حيوية، وتنشيط دفاع.",
+   "chemical_families_ar": "Trichoderma، Bacillus، Saccharomyces وغيرها",
+   "active_ingredients": [
+    "Trichoderma spp.",
+    "Bacillus amyloliquefaciens"
+   ],
+   "top_actives": [
+    "Bacillus subtilis"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سرييناد أسو",
+     "active": "Bacillus subtilis",
+     "concentration": "1.34",
+     "form": "SC",
+     "crops_count": 1
+    }
+   ],
+   "trade_names": [
+    {
+     "name": "سرييناد أسو",
+     "active": "Bacillus subtilis",
+     "concentration": "1.34",
+     "form": "SC"
+    }
+   ],
+   "products_count": 1,
+   "registered_crops": "الخيار، البطاطس",
+   "crop_focus": {
+    "crops": [
+     "الخيار"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
+   "targets": {
+    "type": "diseases",
+    "names_ar": [
+     "اعفان الجذور وموت البادرات"
+    ]
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
+  },
+  {
+   "system": "FRAC",
+   "code": "NC",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "كود NC — غير مصنّف",
+   "name_en": "Not classified",
+   "how_it_works": "زيوت وأملاح غير مصنفة: تأثير سطحي/فيزيائي.",
+   "chemical_families_ar": "زيوت معدنية وعضوية، أملاح غير عضوية",
+   "active_ingredients": [
+    "mineral oils",
+    "organic oils",
+    "inorganic salts"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "diseases",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "شريك أو رشة تالية من مجموعة مختلفة.",
+   "egypt_note": "",
+   "images": []
   }
  ]
 }

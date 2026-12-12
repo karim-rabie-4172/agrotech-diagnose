@@ -11,46 +11,79 @@
  "meta": {
   "edition": "ديسمبر ٢٠٢٦",
   "prepared_for": "أجروتك — م. كريم ربيع",
+  "count_total": 23,
+  "count_registered": 13,
+  "count_unregistered": 10,
   "rules": [
-   "الأسماء التجارية من كتاب التوصيات المعتمدة لمكافحة الآفات الزراعية — طبعة ٢٠٢٦ فقط.",
-   "المجاميع اللي مالهاش مستحضر مسجّل مش في الملف ده (موجودة في ملحق الكتب).",
-   "الصور من ويكيميديا كومنز برخص حرة، والكريدت مرفق مع كل صورة.",
-   "مفيش معدلات رش في الملف: المعدل مرجعه العبوة أو جدول المستحضرات."
+   "الأسماء التجارية من كتاب التوصيات ٢٠٢٦ فقط.",
+   "المجاميع غير المسجّلة فيها المواد الفعالة العالمية والشرح العلمي بس، من غير أسماء تجارية مصرية.",
+   "مفيش معدلات رش في الملف.",
+   "الصور من ويكيميديا كومنز برخص حرة، والكريدت مع كل صورة."
   ]
  },
- "count": 13,
  "groups": [
   {
    "system": "HRAC",
    "code": "1",
-   "legacy_code": "A",
-   "name_ar": "تثبيط إنزيم أسيتيل كو-إيه كاربوكسيلاز",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 1 — تثبيط إنزيم أسيتيل كو-إيه كاربوكسيلاز",
    "name_en": "Inhibition of Acetyl CoA Carboxylase (ACCase)",
    "how_it_works": "بتوقف إنزيم ACCase، وهو أول إنزيم في تصنيع الأحماض الدهنية في خلايا النبات.",
    "chemical_families_ar": "أريلوكسي فينوكسي بروبيونات (FOPs)، سيكلوهكسانديونات (DIMs)، فينيل بيرازولينات",
-   "chemical_families_en": [
-    "Aryloxyphenoxypropionates (FOPs)",
-    "Carbocyclic aryl diones",
-    "Cyclohexanediones (DIMs)",
-    "Phenylpyrazoline (DEN)"
-   ],
    "active_ingredients": [
-    "Clethodim",
-    "Clodinafop-propargyl",
-    "Cyhalofop-butyl",
-    "Pinoxaden",
-    "Tralkoxydim",
     "Alloxydim",
-    "Butroxydim"
-   ],
-   "active_ingredients_in_2026_book": [
+    "Butroxydim",
     "Clethodim",
     "Clodinafop-propargyl",
+    "Clofop",
+    "Cloproxydim",
+    "Cycloxydim",
     "Cyhalofop-butyl",
+    "Diclofop-methyl",
+    "Fenoxaprop-ethyl",
+    "Fenthiaprop",
+    "Fluazifop-butyl",
+    "Haloxyfop-methyl",
+    "Isoxapyrifop",
+    "Metamifop",
+    "Metproxybicyclone",
     "Pinoxaden",
+    "Profoxydim",
+    "Propaquizafop",
+    "Quizalofop-ethyl",
+    "Sethoxydim",
+    "Tepraloxydim",
     "Tralkoxydim"
    ],
-   "products_count": 40,
+   "top_actives": [
+    "Clethodim",
+    "Pinoxaden",
+    "Fluazifop-P-butyl"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سلكت سوبر",
+     "active": "Clethodim",
+     "concentration": "12.5",
+     "form": "EC",
+     "crops_count": 3
+    },
+    {
+     "name": "جالنت سوبر",
+     "active": "Haloxyfop-P-methyl",
+     "concentration": "10.8",
+     "form": "EC",
+     "crops_count": 2
+    },
+    {
+     "name": "فارينا",
+     "active": "Clethodim",
+     "concentration": "24",
+     "form": "EC",
+     "crops_count": 2
+    }
+   ],
    "trade_names": [
     {
      "name": "سلكت سوبر",
@@ -123,114 +156,160 @@
      "active": "Fenoxaprop-P-ethyl",
      "concentration": "7.5",
      "form": "EW"
+    },
+    {
+     "name": "اجيسكا 2",
+     "active": "Cyhalofop butyl",
+     "concentration": "17.2",
+     "form": "EC"
+    },
+    {
+     "name": "احلشائش احلولية النجيلية",
+     "active": "Quizalofop-P-ethyl",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "ارت سكيب",
+     "active": "Clethodim",
+     "concentration": "24",
+     "form": "EC"
     }
    ],
-   "trade_names_total": 40,
-   "registered_crops": [
-    "القمح",
-    "بنجر السكر",
-    "الثوم",
-    "الطماطم",
-    "البطاطس",
-    "الفول السوداني",
-    "الأرز",
-    "الكرنب",
-    "المسطحات الخضراء",
-    "الموالح",
-    "العنب",
-    "البصل (الفتيل)"
-   ],
+   "products_count": 40,
+   "registered_crops": "القمح، بنجر السكر، الثوم، الطماطم، البطاطس، الفول السوداني، الأرز، الكرنب وغيرها (4)",
+   "crop_focus": {
+    "crops": [
+     "القمح",
+     "بنجر السكر",
+     "الثوم",
+     "الطماطم"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب",
+     "خض"
+    ],
+    "line": "محاصيل حقلية وحبوب · خض"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "النجيل",
-     "القنيطرة",
-     "الخرطال",
-     "الزوان",
-     "الدنيبة",
-     "الكروان",
-     "السعد",
-     "أبو ذيل",
-     "نجيل الهند"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية"
+     "الحشائش النجيلية الحولية واملعمرة",
+     "الحجنه",
+     "الحشائش الحولية النجيلية",
+     "الحشائش الحولية عريضة الأوراق والنجيلية",
+     "حشائش الآرز البداردنيبة",
+     "الحشائش الحولية عريضة الأوراق",
+     "الحشائش النجيلية الحولية واملعمرة ماعدا الحجنه",
+     "حشائش الآرز الشتلالعجرية"
     ]
    },
    "resistance_risk": "مرتفع",
    "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "أكتر مجموعة ليها مستحضرات في التوصيات ٢٠٢٦، وأغلبها على النجيليات الرفيعة في المحاصيل العريضة (بصل وثوم وطماطم وبنجر).",
-   "image": {
-    "file": "bermudagrass.jpg",
-    "subject_ar": "النجيل",
-    "artist": "Joydeep",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Cynodon_dactylon,_12_09_2012.jpg",
-    "width": 2555,
-    "height": 3694,
-    "subject_latin": "Cynodon dactylon"
-   },
-   "image_secondary": {
-    "file": "canarygrass.jpg",
-    "subject_ar": "القنيطرة",
-    "artist": "Satdeep Gill",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Phalaris_minor_in_Jalalpur,_Patiala_district_01.jpg",
-    "width": 7956,
-    "height": 5312,
-    "subject_latin": "Phalaris minor"
-   }
+   "images": [
+    "bermudagrass.jpg",
+    "canarygrass.jpg"
+   ],
+   "legacy_code": "A"
   },
   {
    "system": "HRAC",
    "code": "2",
-   "legacy_code": "B",
-   "name_ar": "تثبيط إنزيم أسيتولاكتات سينثاز",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 2 — تثبيط إنزيم أسيتولاكتات سينثاز",
    "name_en": "Inhibition of Acetolactate Synthase (ALS)",
    "how_it_works": "بتوقف إنزيم ALS اللي بيصنّع أحماض أمينية أساسية للنبات.",
    "chemical_families_ar": "سلفونيل يوريا، إيميدازولينونات، تريازولو بيريميدينات، بيريميدينيل بنزوات، سلفونانيلايد",
-   "chemical_families_en": [
-    "Imidazolinones",
-    "Pyrimidinylbenzoates",
-    "Sulfonanilides",
-    "Sulfonylureas",
-    "Triazolinones",
-    "Triazolopyrimidines - Type 1",
-    "Triazolopyrimidines - Type 2"
-   ],
    "active_ingredients": [
-    "Bensulfuron-methyl",
-    "Bispyribac-sodium",
-    "Florasulam",
-    "Flumetsulam",
-    "Foramsulfuron",
-    "Imazapic",
-    "Imazethapyr",
-    "Iodosulfuron-methyl",
     "Amidosulfuron",
-    "Azimsulfuron"
-   ],
-   "active_ingredients_in_2026_book": [
+    "Azimsulfuron",
     "Bensulfuron-methyl",
     "Bispyribac-sodium",
+    "Chlorimuron-ethyl",
+    "Chlorsulfuron",
+    "Cinosulfuron",
+    "Cloransulam-methyl",
+    "Cyclosulfamuron",
+    "Diclosulam",
+    "Ethametsulfuron-methyl",
+    "Ethoxysulfuron",
+    "Flazasulfuron",
     "Florasulam",
+    "Flucarbazone-Na",
+    "Flucetosulfuron",
     "Flumetsulam",
+    "Flupyrsulfuron-methyl-Na",
     "Foramsulfuron",
+    "Halosulfuron-methyl",
+    "Imazamethabenz-methyl",
+    "Imazamox",
     "Imazapic",
+    "Imazapyr",
+    "Imazaquin",
     "Imazethapyr",
-    "Iodosulfuron-methyl"
+    "Imazosulfuron",
+    "Iodosulfuron-methyl-Na",
+    "Mesosulfuron-methyl",
+    "Metazosulfuron",
+    "Metosulam",
+    "Metsulfuron-methyl",
+    "Nicosulfuron",
+    "Orthosulfamuron",
+    "Oxasulfuron",
+    "Penoxsulam",
+    "Primisulfuron-methyl",
+    "Propoxycarbazone-Na",
+    "Propyrisulfuron",
+    "Prosulfuron",
+    "Pyrazosulfuron-ethyl",
+    "Pyribenzoxim (prodrug of bispyribac)",
+    "Pyriftalid",
+    "Pyriminobac-methyl",
+    "Pyrimisulfan",
+    "Pyrithiobac-sodium",
+    "Pyroxsulam",
+    "Rimsulfuron",
+    "Sulfometuron-methyl",
+    "Sulfosulfuron",
+    "Thiencarbazone-methyl",
+    "Thifensulfuron-methyl",
+    "Triafamone",
+    "Triasulfuron",
+    "Tribenuron-methyl",
+    "Trifloxysulfuron-Na",
+    "Triflusulfuron-methyl",
+    "Tritosulfuron"
    ],
-   "products_count": 40,
+   "top_actives": [
+    "Halosulfuron-methyl",
+    "Imazapic",
+    "Rimsulfuron"
+   ],
+   "top_trade_names": [
+    {
+     "name": "بروند",
+     "active": "Rimsulfuron",
+     "concentration": "25",
+     "form": "EC",
+     "crops_count": 2
+    },
+    {
+     "name": "أمبيون",
+     "active": "Halosulfuron-methyl",
+     "concentration": "75",
+     "form": "WG",
+     "crops_count": 1
+    },
+    {
+     "name": "انبول",
+     "active": "Halosulfuron-methyl",
+     "concentration": "75",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "بروند",
@@ -303,109 +382,117 @@
      "active": "Penoxsulam",
      "concentration": "24",
      "form": "SC"
+    },
+    {
+     "name": "أتازان 1",
+     "active": "Nicosulfuron",
+     "concentration": "75",
+     "form": "WG"
+    },
+    {
+     "name": "أنبول",
+     "active": "Halosulfuron-methyl",
+     "concentration": "75",
+     "form": "WG"
+    },
+    {
+     "name": "اكتيف الرتا 1",
+     "active": "Nicosulfuron",
+     "concentration": "4",
+     "form": "OD"
     }
    ],
-   "trade_names_total": 40,
-   "registered_crops": [
-    "الأرز",
-    "الذرة الشامية",
-    "القمح",
-    "الفول السوداني",
-    "الطماطم",
-    "البطاطس",
-    "البسلة",
-    "الباذنجان",
-    "الحمص",
-    "البرسيم المصري",
-    "اللوبيا",
-    "البطاطا"
-   ],
+   "products_count": 40,
+   "registered_crops": "الأرز، الذرة الشامية، القمح، الفول السوداني، الطماطم، البطاطس، البسلة، الباذنجان وغيرها (4)",
+   "crop_focus": {
+    "crops": [
+     "الأرز",
+     "الذرة الشامية",
+     "القمح",
+     "الفول السوداني"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الرمرام",
-     "الحماض",
-     "عصا الراعي",
-     "الخبيزة",
-     "الخرفيش",
-     "الحندقوق",
-     "عيون القط",
-     "كيس الراعي",
-     "الدنيبة",
-     "أبو ركبة",
-     "الكروان",
-     "الزمير",
-     "أبو ذيل",
-     "السعد",
-     "الرجلة"
-    ],
-    "names_latin": [
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "عريضة الأوراق"
+     "حشيشة السعد",
+     "عريضة الاوراق",
+     "الحشائش الحولية عريضة الأوراق",
+     "حشائش الآرز البداردنيبة",
+     "الحشائش الحولية عريضة الأوراق والنجيلية",
+     "حشائش الآرز الشتلالعجرية",
+     "الحشائش الحولية عريضة الاوراق"
     ]
    },
    "resistance_risk": "مرتفع",
    "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "المجموعة التانية في الانتشار، وبتحتل الأرز والقمح والذرة. أغلب مستحضراتها سلفونيل يوريا.",
-   "image": {
-    "file": "lambsquarters.jpg",
-    "subject_ar": "الرمرام",
-    "artist": "AditiB08",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:%27Jhilimili_Xaak%27_or_White_goosefoot_or_chenopodium_album.jpg",
-    "width": 3000,
-    "height": 4000,
-    "subject_latin": "Chenopodium album"
-   },
-   "image_secondary": {
-    "file": "mallow.jpg",
-    "subject_ar": "الخبيزة",
-    "artist": "Didier Descouens",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:(MHNT)_Malva_parviflora_-_Habitus.jpg",
-    "width": 3648,
-    "height": 2462,
-    "subject_latin": "Malva parviflora"
-   }
+   "images": [
+    "lambsquarters.jpg",
+    "mallow.jpg"
+   ],
+   "legacy_code": "B"
   },
   {
    "system": "HRAC",
    "code": "3",
-   "legacy_code": "K1",
-   "name_ar": "تثبيط تجميع الميكروتيوبيولين (ألفا تيوبيولين)",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 3 — تثبيط تجميع الميكروتيوبيولين (ألفا تيوبيولين)",
    "name_en": "Inhibition of Microtubule Assembly - α-Tubulin",
    "how_it_works": "بتمنع تجميع الأنابيب الدقيقة اللي الخلية بتستخدمها وقت الانقسام.",
    "chemical_families_ar": "داي نيترو أنيلينات، بيريدينات، فوسفورو أميدات، أحماض بنزويك",
-   "chemical_families_en": [
-    "Benzoic acid",
-    "Dinitroanilines",
-    "Phosphoroamidates",
-    "Pyridines"
-   ],
    "active_ingredients": [
-    "Pendimethalin",
     "Benefin=benfluralin",
-    "Butamifos"
+    "Butamifos",
+    "Butralin",
+    "Chlorthal-dimethyl=DCPA",
+    "Dinitramine",
+    "Dithiopyr",
+    "DMPA",
+    "Ethalfluralin",
+    "Fluchloralin",
+    "Isopropalin",
+    "Nitralin",
+    "Oryzalin",
+    "Pendimethalin",
+    "Prodiamine",
+    "Profluralin",
+    "Thiazopyr",
+    "Trifluralin"
    ],
-   "active_ingredients_in_2026_book": [
-    "Pendimethalin"
+   "top_actives": [
+    "Pendimethalin",
+    "Butralin",
+    "Prodiamine"
    ],
-   "products_count": 30,
+   "top_trade_names": [
+    {
+     "name": "أرتومب",
+     "active": "Pendimethalin",
+     "concentration": "33",
+     "form": "EC",
+     "crops_count": 1
+    },
+    {
+     "name": "أفيجان ديو 4",
+     "active": "Pendimethalin",
+     "concentration": "47.5",
+     "form": "EC",
+     "crops_count": 1
+    },
+    {
+     "name": "أكارى استيب 3",
+     "active": "Pendimethalin",
+     "concentration": "45",
+     "form": "CS",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "أرتومب",
@@ -478,126 +565,121 @@
      "active": "Pendimethalin",
      "concentration": "33",
      "form": "EC"
+    },
+    {
+     "name": "بنديفيكس 1",
+     "active": "Pendimethalin",
+     "concentration": "30",
+     "form": "EC"
+    },
+    {
+     "name": "بيندا كلري 2",
+     "active": "Pendimethalin",
+     "concentration": "45",
+     "form": "CS"
+    },
+    {
+     "name": "ترينتى 3",
+     "active": "Pendimethalin",
+     "concentration": "33",
+     "form": "EC"
     }
    ],
-   "trade_names_total": 30,
-   "registered_crops": [
-    "الطماطم",
-    "الذرة الشامية",
-    "البسلة",
-    "الفول السوداني",
-    "البطاطا",
-    "البطاطس",
-    "بطيخ اللب",
-    "البصل (الفتيل)",
-    "دوار الشمس",
-    "الكرنب",
-    "المسطحات الخضراء",
-    "الثوم"
-   ],
+   "products_count": 30,
+   "registered_crops": "الطماطم، الذرة الشامية، البسلة، الفول السوداني، البطاطا، البطاطس، بطيخ اللب، البصل (الفتيل) وغيرها (4)",
+   "crop_focus": {
+    "crops": [
+     "الطماطم",
+     "الذرة الشامية",
+     "البسلة",
+     "الفول السوداني"
+    ],
+    "types": [
+     "خض",
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "خض · محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الدنيبة",
-     "أبو ركبة",
-     "الكروان",
-     "الخبيزة",
-     "الخرفيش",
-     "الخرطال",
-     "الزمير",
-     "أبو ذيل",
-     "عيون القط",
-     "الحندقوق",
-     "السعد",
-     "الهالوك",
-     "الحامول",
-     "الرجلة",
-     "نجيل الهند"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "نجيلية",
-     "متطفلة",
-     "متطفلة",
-     "عريضة الأوراق",
-     "نجيلية"
+     "الحشائش الحولية عريضة الأوراق والنجيلية",
+     "الحشائش الحولية النجيلية"
     ]
    },
    "resistance_risk": "متوسط",
-   "rotation_rule": "ما تكررش نفس المجموعة في برنامج الموسم.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "بنديميثالين هو نجم المجموعة في مصر، وأغلب استخداماته قبل الإنبات في محاصيل كتير.",
-   "image": {
-    "file": "barnyardgrass.jpg",
-    "subject_ar": "الدنيبة",
-    "artist": "Stefan.lefnaer",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Echinochloa_crus-galli_sl15.jpg",
-    "width": 2101,
-    "height": 2387,
-    "subject_latin": "Echinochloa crus-galli"
-   },
-   "image_secondary": {
-    "file": "jungle-rice.jpg",
-    "subject_ar": "أبو ركبة",
-    "artist": "Harry Rose from South West Rocks, Australia",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Echinochloa_colona_ligule1_(7119935605).jpg",
-    "width": 1945,
-    "height": 2578,
-    "subject_latin": "Echinochloa colona"
-   }
+   "images": [
+    "barnyardgrass.jpg",
+    "jungle-rice.jpg"
+   ],
+   "legacy_code": "K1"
   },
   {
    "system": "HRAC",
    "code": "4",
-   "legacy_code": "O",
-   "name_ar": "محاكيات الأوكسين",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 4 — محاكيات الأوكسين",
    "name_en": "Auxin Mimics",
    "how_it_works": "بتقلّد هرمون الأوكسين بتركيز عالي، فخلايا الساق بتتمدد بشكل غير منتظم.",
    "chemical_families_ar": "فينوكسي كاربوكسيلات، بنزوات، بيريدين كاربوكسيلات، كينولين كاربوكسيلات",
-   "chemical_families_en": [
-    "6-Arylpicolinates",
-    "6-Chloropicolinates",
-    "Benzoates",
-    "Phenoxycarboxylates",
-    "Phenylcarboxylates",
-    "Pyridyloxycarboxylates",
-    "Pyrimidinecarboxylates",
-    "Quinoline-carboxylates",
-    "no chemical class"
-   ],
    "active_ingredients": [
-    "Dicamba",
-    "Florpyrauxifen-benzyl",
-    "Fluroxypyr-meptyl",
-    "Halauxifen-methyl",
-    "MCPA",
-    "Quinclorac",
-    "Triclopyr-butotyl",
     "2,4,5-T",
-    "2,4-D"
-   ],
-   "active_ingredients_in_2026_book": [
+    "2,4-D",
+    "2,4-DB",
+    "Aminocyclopyrachlor",
+    "Aminopyralid",
+    "Benazolin-ethyl",
+    "Chloramben",
+    "Chlorfenac=fenac",
+    "Chlorfenprop",
+    "Clomeprop",
+    "Clopyralid",
     "Dicamba",
-    "Florpyrauxifen-benzyl",
-    "Fluroxypyr-meptyl",
-    "Halauxifen-methyl",
+    "Dichlorprop",
+    "Fenoprop",
+    "Florpyrauxifen",
+    "Fluroxypyr",
+    "Halauxifen",
     "MCPA",
+    "MCPB",
+    "Mecoprop",
+    "Picloram",
     "Quinclorac",
-    "Triclopyr-butotyl"
+    "Quinmerac",
+    "TBA",
+    "Triclopyr"
    ],
-   "products_count": 12,
+   "top_actives": [
+    "Quinclorac",
+    "Fluroxypyr",
+    "Dicamba"
+   ],
+   "top_trade_names": [
+    {
+     "name": "إكسرتا",
+     "active": "Dicamba",
+     "concentration": "48",
+     "form": "SL",
+     "crops_count": 1
+    },
+    {
+     "name": "دراكيوال 2",
+     "active": "Fluroxypyr",
+     "concentration": "20",
+     "form": "EC",
+     "crops_count": 1
+    },
+    {
+     "name": "ستارين",
+     "active": "Fluroxypyr",
+     "concentration": "20",
+     "form": "EC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "إكسرتا",
@@ -672,98 +754,151 @@
      "form": "SL"
     }
    ],
-   "trade_names_total": 12,
-   "registered_crops": [
-    "الأرز",
-    "الذرة الشامية",
-    "القمح",
-    "قصب السكر",
-    "الذرة الصفراء"
-   ],
+   "products_count": 12,
+   "registered_crops": "الأرز، الذرة الشامية، القمح، قصب السكر، الذرة الصفراء",
+   "crop_focus": {
+    "crops": [
+     "الأرز",
+     "الذرة الشامية",
+     "القمح",
+     "قصب السكر"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الرمرام",
-     "الحماض",
-     "عصا الراعي",
-     "الخبيزة",
-     "الخرفيش",
-     "الحندقوق",
-     "عيون القط",
-     "كيس الراعي"
-    ],
-    "names_latin": [
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق"
+     "الحشائش الحولية عريضة الأوراق",
+     "حشائش الآرز البدار الدنيبة -أبو ركبة",
+     "حشائش الآرز البداردنيبة",
+     "حشائش الآرز الشتلالعجرية",
+     "الحشائش الحولية عريضة الاوراق"
     ]
    },
    "resistance_risk": "مرتفع",
    "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "2,4-D وMCPA لسه مستخدمين في القمح والذرة، وأعراضها (الالتواء) أوضح علامة في الحقل.",
-   "image": {
-    "file": "dock.jpg",
-    "subject_ar": "الحماض",
-    "artist": "Dinesh Valke from Thane, India",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Rumex_dentatus_(4936904433).jpg",
-    "width": 4000,
-    "height": 3000,
-    "subject_latin": "Rumex dentatus"
-   },
-   "image_secondary": {
-    "file": "knotweed.jpg",
-    "subject_ar": "عصا الراعي",
-    "artist": "GT1976",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:2017-10-31_(813)_Polygonum_aviculare_(common_knotgrass)_at_Bahnhof_Markersdorf_an_der_Pielach.jpg",
-    "width": 4000,
-    "height": 3000,
-    "subject_latin": "Polygonum aviculare"
-   }
+   "images": [
+    "dock.jpg",
+    "knotweed.jpg"
+   ],
+   "legacy_code": "O"
   },
   {
    "system": "HRAC",
    "code": "5",
-   "legacy_code": "C1, C2",
-   "name_ar": "تثبيط البناء الضوئي عند PS II — موضع السيرين 264",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 5 — تثبيط البناء الضوئي عند PS II — موضع السيرين 264",
    "name_en": "Inhibition of Photosynthesis at PSII - D1 Serine 264 binders (and other non-histidine 215 binders)",
    "how_it_works": "بتقعد على موضع ارتباط محدد في مركب النظام الضوئي الثاني داخل البلاستيدة، فبتمنع انتقال الإلكترون وتوقف البناء الضوئي.",
    "chemical_families_ar": "تريازينات، يوريا، يوراسيلات، أميدات، فينيل كاربامات، تريازينونات",
-   "chemical_families_en": [
-    "Amides",
-    "Phenylcarbamates",
-    "Pyridazinones",
-    "Triazines",
-    "Triazinones",
-    "Triazolinone",
-    "Uracils",
-    "Ureas"
-   ],
    "active_ingredients": [
-    "Desmedipham",
-    "Lenacil",
-    "Metamitron",
-    "Phenmedipham",
-    "Terbuthylazine",
     "Ametryne",
-    "Amicarbazone"
-   ],
-   "active_ingredients_in_2026_book": [
+    "Amicarbazone",
+    "Atraton",
+    "Atrazine",
+    "Aziprotryne=aziprotryn",
+    "Benzthiazuron",
+    "Bromacil",
+    "Brompyrazon",
+    "Bromuron",
+    "Buturon",
+    "Chloranocryl=dicryl",
+    "Chlorazine",
+    "Chlorbromuron",
+    "Chloridazon (=pyrazon)",
+    "Chlorotoluron",
+    "Chloroxuron",
+    "Chlorprocarb",
+    "CP 17029",
+    "Cyanazine",
+    "Cyprazine",
     "Desmedipham",
+    "Desmetryne",
+    "Difenoxuron",
+    "Dimefuron",
+    "Dimethametryn",
+    "Dipropetryn",
+    "Diuron",
+    "Eglinazine-ethyl",
+    "Ethidimuron",
+    "Ethiozin",
+    "Fenuron",
+    "Fluometuron",
+    "Fluothiuron",
+    "Hexazinone",
+    "Ipazine",
+    "Isocil",
+    "Isomethiozin",
+    "Isoproturon",
+    "Isouron",
     "Lenacil",
+    "Linuron",
     "Metamitron",
+    "Methabenzthiazuron",
+    "Methoprotryne=methoprotryn",
+    "Metobenzuron",
+    "Metobromuron",
+    "Metoxuron",
+    "Metribuzin",
+    "Monolinuron",
+    "Monuron",
+    "Neburon",
+    "Parafluron",
+    "Pentanochlor",
+    "Phenisopham",
     "Phenmedipham",
-    "Terbuthylazine"
+    "procyazine",
+    "Proglinazine-ethyl",
+    "Prometon",
+    "Prometryne",
+    "Propanil",
+    "Propazine",
+    "Sebuthylazine",
+    "Secbumeton",
+    "Siduron",
+    "Simazine",
+    "Simetryne",
+    "Tebuthiuron",
+    "Terbacil",
+    "Terbumeton",
+    "Terbuthylazine",
+    "Terbutryne",
+    "Thiazafluron",
+    "Trietazine"
    ],
-   "products_count": 22,
+   "top_actives": [
+    "Metribuzin",
+    "Terbuthylazine",
+    "Metamitron"
+   ],
+   "top_trade_names": [
+    {
+     "name": "سنكور 1",
+     "active": "Metribuzin",
+     "concentration": "60",
+     "form": "SC",
+     "crops_count": 2
+    },
+    {
+     "name": "% 50",
+     "active": "Terbuthylazine",
+     "concentration": "50",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "أرمادا 1",
+     "active": "Metribuzin",
+     "concentration": "75",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "سنكور 1",
@@ -836,100 +971,96 @@
      "active": "Metribuzin",
      "concentration": "70",
      "form": "WP"
+    },
+    {
+     "name": "فريد يكور 1",
+     "active": "Metribuzin",
+     "concentration": "70",
+     "form": "WG"
+    },
+    {
+     "name": "كفرو فرست 4",
+     "active": "Metamitron",
+     "concentration": "75",
+     "form": "WG"
+    },
+    {
+     "name": "مارين النصر 1",
+     "active": "Metribuzin",
+     "concentration": "70",
+     "form": "WG"
     }
    ],
-   "trade_names_total": 22,
-   "registered_crops": [
-    "البطاطس",
-    "الذرة الشامية",
-    "الطماطم",
-    "بنجر السكر",
-    "قصب السكر"
-   ],
+   "products_count": 22,
+   "registered_crops": "البطاطس، الذرة الشامية، الطماطم، بنجر السكر، قصب السكر",
+   "crop_focus": {
+    "crops": [
+     "البطاطس",
+     "الذرة الشامية",
+     "الطماطم",
+     "بنجر السكر"
+    ],
+    "types": [
+     "خض",
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "خض · محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الزمير",
-     "الحندقوق",
-     "الرمرام",
-     "الحماض",
-     "المداد",
-     "الدنيبة",
-     "أبو ركبة",
-     "الكروان",
-     "السعد",
-     "أبو ذيل",
-     "الهالوك",
-     "الحامول",
-     "الرجلة",
-     "نجيل الهند",
-     "عرف الديك"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "متطفلة",
-     "متطفلة",
-     "عريضة الأوراق",
-     "نجيلية",
-     "عريضة الأوراق"
+     "الحشائش الحولية عريضة الأوراق والنجيلية",
+     "الحشائش الحولية عريضة الاوراق والنجيلية"
     ]
    },
    "resistance_risk": "متوسط",
-   "rotation_rule": "ما تكررش نفس المجموعة في برنامج الموسم.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "الأترازين في الذرة والبيتوران في البنجر — راقب الحشائش اللي بتفلت في الحقول اللي بتتكرر فيها نفس المجموعة.",
-   "image": {
-    "file": "johnsongrass.jpg",
-    "subject_ar": "الزمير",
-    "artist": "Daniel VILLAFRUELA.",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Sorghum_halepense-Sorgho_d%27Alep-20150622.jpg",
-    "width": 5472,
-    "height": 3648,
-    "subject_latin": "Sorghum halepense"
-   },
-   "image_secondary": {
-    "file": "sweetclover.jpg",
-    "subject_ar": "الحندقوق",
-    "artist": "Zeynel Cebeci",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Melilotus_indicus,_Karata%C5%9F,_Adana,_T%C3%BCrkiye.jpg",
-    "width": 2250,
-    "height": 1566,
-    "subject_latin": "Melilotus indicus"
-   }
+   "images": [
+    "johnsongrass.jpg",
+    "sweetclover.jpg"
+   ],
+   "legacy_code": "C1, C2"
   },
   {
    "system": "HRAC",
    "code": "6",
-   "legacy_code": "C3",
-   "name_ar": "تثبيط البناء الضوئي عند PS II — موضع الهيستيدين 215",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 6 — تثبيط البناء الضوئي عند PS II — موضع الهيستيدين 215",
    "name_en": "Inhibition of Photosynthesis at PSII - D1 Histidine 215 binders",
    "how_it_works": "بتشتغل على موضع ارتباط مختلف في نفس المركب (النظام الضوئي الثاني)، فبتوقف البناء الضوئي كمان.",
    "chemical_families_ar": "بنزوثياديازينون، فينيل بيريدازينات",
-   "chemical_families_en": [
-    "Benzothiadiazinone",
-    "Phenyl-pyridazines"
-   ],
    "active_ingredients": [
-    "Bentazone",
     "Bentazon",
     "Pyridate"
    ],
-   "active_ingredients_in_2026_book": [
+   "top_actives": [
     "Bentazone"
    ],
-   "products_count": 23,
+   "top_trade_names": [
+    {
+     "name": "دريبل 1",
+     "active": "Bentazone",
+     "concentration": "48",
+     "form": "SL",
+     "crops_count": 2
+    },
+    {
+     "name": "دريبل إكس إل 1",
+     "active": "Bentazone",
+     "concentration": "48",
+     "form": "SL",
+     "crops_count": 2
+    },
+    {
+     "name": "بازاجران",
+     "active": "Bentazone",
+     "concentration": "48",
+     "form": "AS",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "دريبل 1",
@@ -1002,88 +1133,126 @@
      "active": "Bentazone",
      "concentration": "48",
      "form": "SL"
+    },
+    {
+     "name": "ارت باز",
+     "active": "Bentazone",
+     "concentration": "48",
+     "form": "SL"
+    },
+    {
+     "name": "الفاتوب",
+     "active": "Bentazone",
+     "concentration": "48",
+     "form": "AS"
+    },
+    {
+     "name": "بازاجران 1",
+     "active": "Bentazone",
+     "concentration": "48",
+     "form": "AS"
     }
    ],
-   "trade_names_total": 23,
-   "registered_crops": [
-    "الأرز",
-    "الكتان",
-    "الذرة الشامية",
-    "البسلة",
-    "البطاطس"
-   ],
+   "products_count": 23,
+   "registered_crops": "الأرز، الكتان، الذرة الشامية، البسلة، البطاطس",
+   "crop_focus": {
+    "crops": [
+     "الأرز",
+     "الكتان",
+     "الذرة الشامية",
+     "البسلة"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب",
+     "خض"
+    ],
+    "line": "محاصيل حقلية وحبوب · خض"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الرمرام",
-     "عصا الراعي",
-     "المداد",
-     "الخبيزة",
-     "الخرفيش",
-     "الخرطال",
-     "عيون القط",
-     "الجعضيض",
-     "الرجلة",
-     "عرف الديك"
-    ],
-    "names_latin": [
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "نجيلية",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق"
+     "حشائش الآرز البداردنيبة",
+     "حشائش الآرز البدار العجرية",
+     "عريضة الاوراق",
+     "الحشائش الحولية عريضة الأوراق"
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "راقب وبدّل لو ظهرت حشائش بتفلت.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "البنتازون هو أهم مادة في المجموعة في مصر، ومركز استخدامه الأرز.",
-   "image": {
-    "file": "bindweed.jpg",
-    "subject_ar": "المداد",
-    "artist": "Svklimkin",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Convolvulus_arvensis_11.jpg",
-    "width": 3167,
-    "height": 2281,
-    "subject_latin": "Convolvulus arvensis"
+   "images": [
+    "bindweed.jpg",
+    "milk-thistle.jpg"
+   ],
+   "legacy_code": "C3"
+  },
+  {
+   "system": "HRAC",
+   "code": "9",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 9 — تثبيط إنزيم EPSPS (مسار الشيكيمات)",
+   "name_en": "Inhibition of Enolpyruvyl Shikimate Phosphate Synthase",
+   "how_it_works": "بتوقف إنزيم EPSPS في مسار الشيكيمات المسؤول عن تصنيع أحماض أمينية عطرية.",
+   "chemical_families_ar": "جلايسين (جليفوسات)",
+   "active_ingredients": [
+    "Glyphosate"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "milk-thistle.jpg",
-    "subject_ar": "الخرفيش",
-    "artist": "Christian Ferrer",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Silybum_marianum,_Saint-Gilles_01.jpg",
-    "width": 5585,
-    "height": 4468,
-    "subject_latin": "Silybum marianum"
-   }
+   "resistance_risk": "متوسط",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "الجليفوسات، وأغلب استخداماته في مصر قبل الزراعة أو بعد الحصاد وفي المحاصيل المقاومة.",
+   "images": [],
+   "legacy_code": "G"
   },
   {
    "system": "HRAC",
    "code": "10",
-   "legacy_code": "H",
-   "name_ar": "تثبيط إنزيم الجلوتامين سينثيتاز",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 10 — تثبيط إنزيم الجلوتامين سينثيتاز",
    "name_en": "Inhibition of Glutamine Synthetase (GS)",
    "how_it_works": "بتوقف إنزيم الجلوتامين سينثيتاز، فالأمونيا بتتراكم في الأنسجة والنبات بيحترق بسرعة.",
    "chemical_families_ar": "أحماض فوسفينيك",
-   "chemical_families_en": [
-    "Phosphinic acids"
-   ],
    "active_ingredients": [
-    "Glufosinate ammonium",
-    "Bialaphos/bilanafos"
+    "Bialaphos/bilanafos",
+    "Glufosinate-ammonium"
    ],
-   "active_ingredients_in_2026_book": [
+   "top_actives": [
     "Glufosinate ammonium"
    ],
-   "products_count": 26,
+   "top_trade_names": [
+    {
+     "name": "كراك",
+     "active": "Glufosinate ammonium",
+     "concentration": "20",
+     "form": "SL",
+     "crops_count": 2
+    },
+    {
+     "name": "آماليا",
+     "active": "Glufosinate ammonium",
+     "concentration": "20",
+     "form": "SL",
+     "crops_count": 1
+    },
+    {
+     "name": "أرسني",
+     "active": "Glufosinate ammonium",
+     "concentration": "20",
+     "form": "SL",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "آماليا",
@@ -1156,74 +1325,115 @@
      "active": "Glufosinate ammonium",
      "concentration": "20",
      "form": "SL"
+    },
+    {
+     "name": "جليفوتوب",
+     "active": "Glufosinate ammonium",
+     "concentration": "20",
+     "form": "AS"
+    },
+    {
+     "name": "جليفوكاربالس",
+     "active": "Glufosinate ammonium",
+     "concentration": "20",
+     "form": "AS"
+    },
+    {
+     "name": "داجملو",
+     "active": "Glufosinate ammonium",
+     "concentration": "20",
+     "form": "AS"
     }
    ],
-   "trade_names_total": 26,
-   "registered_crops": [
-    "الموالح",
-    "البطاطس",
-    "حدائق الفاكهة الحلويات وذات النواه الحجرية"
-   ],
+   "products_count": 26,
+   "registered_crops": "الموالح، البطاطس، حدائق الفاكهة الحلويات وذات النواه الحجرية",
+   "crop_focus": {
+    "crops": [
+     "الموالح",
+     "البطاطس",
+     "حدائق الفاكهة الحلويات وذات النواه الحجرية"
+    ],
+    "types": [
+     "مثمرات وأشجار فاكهة",
+     "خض"
+    ],
+    "line": "مثمرات وأشجار فاكهة · خض"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "النجيل",
-     "الزمير",
-     "السعد",
-     "المداد"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "عريضة الأوراق"
+     "الحشائش الحولية واملعمرة",
+     "الحشائش النجيلية الحولية واملعمرة"
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "راقب وبدّل لو ظهرت حشائش بتفلت.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "الجليفوسينات، وبتُستخدم غالبًا قبل الزراعة أو على حواف الحقل.",
-   "image": {
-    "file": "bermudagrass.jpg",
-    "subject_ar": "النجيل",
-    "artist": "Joydeep",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Cynodon_dactylon,_12_09_2012.jpg",
-    "width": 2555,
-    "height": 3694,
-    "subject_latin": "Cynodon dactylon"
+   "images": [
+    "bermudagrass.jpg",
+    "johnsongrass.jpg"
+   ],
+   "legacy_code": "H"
+  },
+  {
+   "system": "HRAC",
+   "code": "12",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 12 — تثبيط إنزيم فيتوين ديساتشوراز",
+   "name_en": "Inhibition of Phytoene Desaturase (PDS)",
+   "how_it_works": "بتمنع تصنيع الكاروتينات اللي بتحمي الكلوروفيل من الضوء، فالكلوروفيل بيتكسر والأوراق الجديدة بتطلع بيضاء (تبييض).",
+   "chemical_families_ar": "داي فينيل هيتيروسيكلات، فينيل إيثرات",
+   "active_ingredients": [
+    "Beflubutamid",
+    "Diflufenican",
+    "Fluridone",
+    "Flurochloridone",
+    "Flurtamone",
+    "Norflurazon",
+    "Picolinafen"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "johnsongrass.jpg",
-    "subject_ar": "الزمير",
-    "artist": "Daniel VILLAFRUELA.",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Sorghum_halepense-Sorgho_d%27Alep-20150622.jpg",
-    "width": 5472,
-    "height": 3648,
-    "subject_latin": "Sorghum halepense"
-   }
+   "resistance_risk": "متوسط",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "F1"
   },
   {
    "system": "HRAC",
    "code": "13",
-   "legacy_code": "F4",
-   "name_ar": "تثبيط إنزيم DXPS",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 13 — تثبيط إنزيم DXPS",
    "name_en": "Inhibition of Deoxy-D-Xylulose Phosphate Synthase (DXPS)",
    "how_it_works": "بتوقف مسار تصنيع مركبات الإيزوبرينويد في البلاستيدة، فالنتيجة تبييض في الأوراق الجديدة وتوقف النمو.",
    "chemical_families_ar": "إيزوكسازوليدينونات",
-   "chemical_families_en": [
-    "Isoxazolidinones"
-   ],
    "active_ingredients": [
-    "Clomazone",
-    "Bixlozone"
-   ],
-   "active_ingredients_in_2026_book": [
+    "Bixlozone",
     "Clomazone"
    ],
-   "products_count": 1,
+   "top_actives": [
+    "Clomazone"
+   ],
+   "top_trade_names": [
+    {
+     "name": "مون بيج 1",
+     "active": "Clomazone",
+     "concentration": "48",
+     "form": "EC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "مون بيج 1",
@@ -1232,52 +1442,97 @@
      "form": "EC"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "البطاطس"
-   ],
+   "products_count": 1,
+   "registered_crops": "البطاطس",
+   "crop_focus": {
+    "crops": [
+     "البطاطس"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "weeds",
-    "names_ar": [],
-    "names_latin": []
+    "names_ar": []
    },
    "resistance_risk": "متوسط",
-   "rotation_rule": "ما تكررش نفس المجموعة في برنامج الموسم.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "",
-   "image": null,
-   "image_secondary": null
+   "images": [],
+   "legacy_code": "F4"
   },
   {
    "system": "HRAC",
    "code": "14",
-   "legacy_code": "E",
-   "name_ar": "تثبيط إنزيم بروتوبورفيرينوجين أوكسيداز",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 14 — تثبيط إنزيم بروتوبورفيرينوجين أوكسيداز",
    "name_en": "Inhibition of Protoporphyrinogen Oxidase (PPO)",
    "how_it_works": "بتوقف إنزيم PPO اللي بيحمي الخلية من تراكم مركبات وسيطة سامة.",
    "chemical_families_ar": "داي فينيل إيثرات، إن-فينيل إيميدات، أوكساديازولونات، تريازولينونات",
-   "chemical_families_en": [
-    "Diphenyl ethers",
-    "N-Phenylimides",
-    "N-Phenylimides (procide)",
-    "N-Phenyloxadiazolones",
-    "N-Phenyltriazolinones",
-    "Phenylpyrazoles",
-    "Pyrazole",
-    "Uracils"
-   ],
    "active_ingredients": [
-    "Carfentrazone-ethyl",
-    "Fomesafen",
-    "Oxyfluorfen",
     "Acifluorfen",
-    "Azafenidin"
-   ],
-   "active_ingredients_in_2026_book": [
+    "Azafenidin",
+    "Bifenox",
+    "Butafenacil",
     "Carfentrazone-ethyl",
+    "Chlomethoxyfen",
+    "Chlornitrofen",
+    "Chlorphthalim",
+    "Cinidon-ethyl",
+    "Epyrifenacil",
+    "Fendioxypyracil",
+    "Flumiclorac-pentyl",
+    "Flumioxazin",
+    "Flumipropyn",
+    "Fluorodifen",
+    "Fluoroglycofen-ethyl",
+    "Fluoronitrofen",
+    "Fluthiacet-methyl",
     "Fomesafen",
-    "Oxyfluorfen"
+    "Lactofen",
+    "Nitrofen",
+    "Oxadiargyl",
+    "Oxadiazon",
+    "Oxyfluorfen",
+    "Pentoxazone",
+    "Pyraclonil",
+    "Pyraflufen-ethyl",
+    "Saflufenacil",
+    "Sulfentrazone",
+    "Tiafenacil",
+    "Trifludimoxazin"
    ],
-   "products_count": 36,
+   "top_actives": [
+    "Oxyfluorfen",
+    "Pyraflufen-ethyl",
+    "Carfentrazone-ethyl"
+   ],
+   "top_trade_names": [
+    {
+     "name": "ايكوبارت",
+     "active": "Pyraflufen-ethyl",
+     "concentration": "2",
+     "form": "SC",
+     "crops_count": 3
+    },
+    {
+     "name": "شتان",
+     "active": "Carfentrazone-ethyl",
+     "concentration": "40",
+     "form": "EC",
+     "crops_count": 1
+    },
+    {
+     "name": "أجروجول",
+     "active": "Oxyfluorfen",
+     "concentration": "24",
+     "form": "EC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "ايكوبارت",
@@ -1350,112 +1605,142 @@
      "active": "Pyraflufen-ethyl",
      "concentration": "2",
      "form": "SC"
+    },
+    {
+     "name": "برولوفني",
+     "active": "Pyraflufen-ethyl",
+     "concentration": "2",
+     "form": "SC"
+    },
+    {
+     "name": "بيالرجوال 2",
+     "active": "Oxyfluorfen",
+     "concentration": "40",
+     "form": "SC"
+    },
+    {
+     "name": "بيوجن ستار",
+     "active": "Oxyfluorfen",
+     "concentration": "24",
+     "form": "EC"
     }
    ],
-   "trade_names_total": 36,
-   "registered_crops": [
-    "البصل (الفتيل)",
-    "الثوم",
-    "الموالح",
-    "حدائق الفاكهة الحلويات وذات النواه الحجرية",
-    "البطاطس",
-    "القمح",
-    "المسطحات الخضراء",
-    "الفول السوداني"
-   ],
+   "products_count": 36,
+   "registered_crops": "البصل (الفتيل)، الثوم، الموالح، حدائق الفاكهة الحلويات وذات النواه الحجرية، البطاطس، القمح، المسطحات الخضراء، الفول السوداني",
+   "crop_focus": {
+    "crops": [
+     "البصل (الفتيل)",
+     "الثوم",
+     "الموالح",
+     "حدائق الفاكهة الحلويات وذات النواه الحجرية"
+    ],
+    "types": [
+     "خض",
+     "مثمرات وأشجار فاكهة"
+    ],
+    "line": "خض · مثمرات وأشجار فاكهة"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الرمرام",
-     "عصا الراعي",
-     "الخبيزة",
-     "المداد",
-     "الجعضيض",
-     "الرجلة",
-     "عرف الديك",
-     "الحماض",
-     "الخرفيش",
-     "الحندقوق",
-     "عيون القط",
-     "كيس الراعي",
-     "النجيل"
-    ],
-    "names_latin": [
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "نجيلية"
+     "الحشائش الحولية عريضة الأوراق",
+     "الحشائش الحولية عريضة الاوراق",
+     "الحشائش الحولية النجيلية",
+     "الحشائش الحولية عريضة الأوراق والنجيلية"
     ]
    },
    "resistance_risk": "مرتفع",
    "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "أوكسي فلورفين وفوميسافين من أهم موادها في مصر؛ أعراضها سريعة جدًا فمتأخرش الرش.",
-   "image": {
-    "file": "sowthistle.jpg",
-    "subject_ar": "الجعضيض",
-    "artist": "Christian Ferrer",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Sonchus_oleraceus,_S%C3%A8te_01.jpg",
-    "width": 4356,
-    "height": 4479,
-    "subject_latin": "Sonchus oleraceus"
-   },
-   "image_secondary": {
-    "file": "mallow.jpg",
-    "subject_ar": "الخبيزة",
-    "artist": "Didier Descouens",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:(MHNT)_Malva_parviflora_-_Habitus.jpg",
-    "width": 3648,
-    "height": 2462,
-    "subject_latin": "Malva parviflora"
-   }
+   "images": [
+    "sowthistle.jpg",
+    "mallow.jpg"
+   ],
+   "legacy_code": "E"
   },
   {
    "system": "HRAC",
    "code": "15",
-   "legacy_code": "K3",
-   "name_ar": "تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 15 — تثبيط تصنيع الأحماض الدهنية طويلة السلسلة جدًا",
    "name_en": "Inhibition of Very Long-Chain Fatty Acid Synthesis (VLCFA)",
    "how_it_works": "بتوقف تصنيع الأحماض الدهنية طويلة السلسلة جدًا، واللي منها بتتبني أغشية الخلايا.",
    "chemical_families_ar": "كلورو أسيتاميدات، ثيوكاربامات، أوكسى أسيتاميدات، إيزوكسازولينات، بنزوفيورانات",
-   "chemical_families_en": [
-    "Azolylcarboxamides",
-    "Benzofuranes",
-    "Isoxazolines",
-    "Oxiranes",
-    "Thiocarbamates",
-    "Trifluoromethanesulfonanilide",
-    "α-Chloroacetamides",
-    "α-Oxyacetamides",
-    "α-Thioacetamides"
-   ],
    "active_ingredients": [
-    "Ethofumesate",
-    "Flufenacet",
-    "Prosulfocarb",
-    "Thiobencarb",
     "Acetochlor",
-    "Alachlor"
-   ],
-   "active_ingredients_in_2026_book": [
+    "Alachlor",
+    "Allidochlor=CDAA",
+    "Anilofos",
+    "Benfuresate",
+    "Butachlor",
+    "Butenachlor",
+    "Butylate",
+    "Cafenstrole",
+    "Cycloate",
+    "Delachlor",
+    "Diethatyl-ethyl",
+    "Dimepiperate",
+    "Dimesulfazet",
+    "Dimethachlor",
+    "Dimethenamid",
+    "EPTC",
+    "Esprocarb",
     "Ethofumesate",
+    "Fenoxasulfone",
+    "Fentrazamide",
     "Flufenacet",
+    "Indanofan",
+    "Ipfencarbazone",
+    "Mefenacet",
+    "Metazachlor",
+    "Metolachlor",
+    "Molinate",
+    "Orbencarb",
+    "Pebulate",
+    "Pethoxamid",
+    "Piperophos",
+    "Pretilachlor",
+    "Propachlor",
+    "Propisochlor",
     "Prosulfocarb",
-    "Thiobencarb"
+    "Prynachlor",
+    "Pyroxasulfone",
+    "Thenylchlor",
+    "Thiobencarb (=Benthiocarb)",
+    "Tiocarbazil",
+    "Tri-allate",
+    "Tridiphane",
+    "Vernolate"
    ],
-   "products_count": 11,
+   "top_actives": [
+    "Thiobencarb",
+    "Pyroxasulfone",
+    "Flufenacet"
+   ],
+   "top_trade_names": [
+    {
+     "name": "% 50.5",
+     "active": "Thiobencarb",
+     "concentration": "50.5",
+     "form": "EC",
+     "crops_count": 1
+    },
+    {
+     "name": "ساترين 4",
+     "active": "Thiobencarb",
+     "concentration": "50",
+     "form": "EC",
+     "crops_count": 1
+    },
+    {
+     "name": "ساكورا 4",
+     "active": "Pyroxasulfone",
+     "concentration": "85",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "% 50.5",
@@ -1524,73 +1809,155 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 11,
-   "registered_crops": [
-    "الأرز",
-    "الذرة الشامية",
-    "القمح"
-   ],
+   "products_count": 11,
+   "registered_crops": "الأرز، الذرة الشامية، القمح",
+   "crop_focus": {
+    "crops": [
+     "الأرز",
+     "الذرة الشامية",
+     "القمح"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "النجيل",
-     "القنيطرة",
-     "الخرطال",
-     "الزوان"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية"
+     "حشائش الآرز البدار الدنيبة -أبو ركبة",
+     "حشائش الآرز الشتلالعجرية",
+     "الحشائش الحولية النجيلية"
     ]
    },
    "resistance_risk": "منخفض إلى متوسط",
-   "rotation_rule": "راقب وبدّل لو ظهرت حشائش بتفلت.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "فلوفيناسيت وبروسولفوكارب، وأغلب استخداماتها قبل الإنبات في القمح والبنجر.",
-   "image": {
-    "file": "wild-oat.jpg",
-    "subject_ar": "الخرطال",
-    "artist": "Kostka Martin",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Avena_fatua.jpg",
-    "width": 1466,
-    "height": 1228,
-    "subject_latin": "Avena fatua"
+   "images": [
+    "wild-oat.jpg",
+    "darnel.jpg"
+   ],
+   "legacy_code": "K3"
+  },
+  {
+   "system": "HRAC",
+   "code": "18",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 18 — تثبيط إنزيم ديهيدروبتيروات سينثاز",
+   "name_en": "Inhibition of Dihydropteroate Synthase (DHPS)",
+   "how_it_works": "بتوقف إنزيم في مسار تصنيع الفولات، وده بيوقف انقسام الخلايا.",
+   "chemical_families_ar": "كاربامات",
+   "active_ingredients": [
+    "Asulam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "darnel.jpg",
-    "subject_ar": "الزوان",
-    "artist": "Roger Culos",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Lolium_temulentum_MHNT.BOT.2015.34.16.jpg",
-    "width": 5184,
-    "height": 3456,
-    "subject_latin": "Lolium temulentum"
-   }
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "I"
+  },
+  {
+   "system": "HRAC",
+   "code": "19",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 19 — مثبطات نقل الأوكسين",
+   "name_en": "Auxin Transport Inhibitors",
+   "how_it_works": "بتمنع انتقال الأوكسين داخل النبات، فالنمو بينحرف بدل ما يتوقف بسرعة، وأعراضها أخف من محاكيات الأوكسين.",
+   "chemical_families_ar": "أريل كاربوكسيلات",
+   "active_ingredients": [
+    "Diflufenzopyr",
+    "Naptalam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "P"
+  },
+  {
+   "system": "HRAC",
+   "code": "22",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 22 — تحويل الإلكترون في النظام الضوئي الأول",
+   "name_en": "PSI Electron Diversion",
+   "how_it_works": "بتاخد إلكترونات من النظام الضوئي الأول وتحوّلها على الأكسجين، فبيتكوّن بيروكسيد بيحرق الأنسجة في ساعات.",
+   "chemical_families_ar": "بيريدينيوم",
+   "active_ingredients": [
+    "Cyperquat",
+    "Diquat",
+    "Morfamquat",
+    "Paraquat"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
+   },
+   "resistance_risk": "متوسط",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "D"
   },
   {
    "system": "HRAC",
    "code": "23",
-   "legacy_code": "K2",
-   "name_ar": "تداخل مع الميكروتيوبيولين — موقع غير محدد",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 23 — تداخل مع الميكروتيوبيولين — موقع غير محدد",
    "name_en": "Inhibition of Microtubule Assembly - α-Tubulin",
    "how_it_works": "طريقة التأثير مش مؤكدة، والتصنيف الرسمي بيقول إنها تداخل مع الميكروتيوبيولين بموقع غير محدد.",
    "chemical_families_ar": "بنزاميدات، كاربامات، إيزوكسازولينيل كاربوكساميد",
-   "chemical_families_en": [
-    "Benzamides",
-    "Carbamates",
-    "Isoxazolinyl carboxamide"
-   ],
    "active_ingredients": [
-    "propyzamide",
-    "chlorpropham",
-    "carbetamide"
+    "Barban",
+    "Carbetamide",
+    "Chlorbufam",
+    "Chlorpropham",
+    "Icafolin-methyl",
+    "Propham",
+    "Propyzamide=pronamide",
+    "Swep"
    ],
-   "active_ingredients_in_2026_book": [],
-   "products_count": 1,
+   "top_actives": [
+    "Propyzamide"
+   ],
+   "top_trade_names": [
+    {
+     "name": "كريب فلو",
+     "active": "Propyzamide",
+     "concentration": "40",
+     "form": "SC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "كريب فلو",
@@ -1599,88 +1966,71 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "البرسيم المصري"
-   ],
+   "products_count": 1,
+   "registered_crops": "البرسيم المصري",
+   "crop_focus": {
+    "crops": [
+     "البرسيم المصري"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
-    "names_ar": [
-     "النجيل",
-     "القنيطرة",
-     "الحامول",
-     "الحماض",
-     "عصا الراعي",
-     "الحندقوق",
-     "عيون القط",
-     "كيس الراعي"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "نجيلية",
-     "متطفلة",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق"
-    ]
+    "names_ar": []
    },
    "resistance_risk": "غير معروف",
-   "rotation_rule": "راقب وبدّل لو ظهرت حشائش بتفلت.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "",
-   "image": {
-    "file": "canarygrass.jpg",
-    "subject_ar": "القنيطرة",
-    "artist": "Satdeep Gill",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Phalaris_minor_in_Jalalpur,_Patiala_district_01.jpg",
-    "width": 7956,
-    "height": 5312,
-    "subject_latin": "Phalaris minor"
-   },
-   "image_secondary": {
-    "file": "dock.jpg",
-    "subject_ar": "الحماض",
-    "artist": "Dinesh Valke from Thane, India",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Rumex_dentatus_(4936904433).jpg",
-    "width": 4000,
-    "height": 3000,
-    "subject_latin": "Rumex dentatus"
-   }
+   "images": [
+    "canarygrass.jpg",
+    "dock.jpg"
+   ],
+   "legacy_code": "K2"
   },
   {
    "system": "HRAC",
    "code": "27",
-   "legacy_code": "F2",
-   "name_ar": "تثبيط إنزيم HPPD",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 27 — تثبيط إنزيم HPPD",
    "name_en": "Inhibition of Hydroxyphenyl Pyruvate Dioxygenase (HPPD)",
    "how_it_works": "بتوقف إنزيم HPPD المسؤول عن تصنيع مركبات واقية للبلاستيدة، فالورق الجديد بيطلع أبيض والنبات بيموت.",
    "chemical_families_ar": "تري كيتونات، بيرازولات، إيزوكسازولات",
-   "chemical_families_en": [
-    "Azole Carboxamide",
-    "Isoxazole",
-    "Phenoxycarboxylates",
-    "Pyrazole",
-    "Pyrazoles",
-    "Pyrazoles (procide)",
-    "Triketones",
-    "Triketones (procide)"
-   ],
    "active_ingredients": [
+    "Benzobicyclon",
+    "Benzofenap",
+    "Bicyclopyrone",
+    "Fenquinotrione",
+    "Iptriazopyrid",
     "Isoxaflutole",
     "Mesotrione",
-    "Benzobicyclon",
-    "Benzofenap"
+    "Pyrasulfotole",
+    "Pyrazolynate",
+    "Pyrazoxyfen",
+    "Sulcotrione",
+    "Tefuryltrione",
+    "Tembotrione",
+    "Tolpyralate",
+    "Topramezone",
+    "Cypyrazole",
+    "Tripyrazole",
+    "Flusulfinam"
    ],
-   "active_ingredients_in_2026_book": [
-    "Isoxaflutole",
-    "Mesotrione"
+   "top_actives": [
+    "Isoxaflutole"
    ],
-   "products_count": 1,
+   "top_trade_names": [
+    {
+     "name": "%75",
+     "active": "Isoxaflutole",
+     "concentration": "75",
+     "form": "WG",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "%75",
@@ -1689,67 +2039,156 @@
      "form": "WG"
     }
    ],
-   "trade_names_total": 1,
-   "registered_crops": [
-    "الذرة الشامية"
-   ],
+   "products_count": 1,
+   "registered_crops": "الذرة الشامية",
+   "crop_focus": {
+    "crops": [
+     "الذرة الشامية"
+    ],
+    "types": [
+     "محاصيل حقلية وحبوب"
+    ],
+    "line": "محاصيل حقلية وحبوب"
+   },
    "targets": {
     "type": "weeds",
     "names_ar": [
-     "الدنيبة",
-     "أبو ركبة",
-     "الكروان",
-     "السعد",
-     "الزمير",
-     "أبو ذيل",
-     "الرجلة",
-     "نجيل الهند",
-     "عرف الديك"
-    ],
-    "names_latin": [
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "نجيلية",
-     "عريضة الأوراق",
-     "نجيلية",
-     "عريضة الأوراق"
+     "الحشائش الحولية عريضة الأوراق والنجيلية"
     ]
    },
    "resistance_risk": "متوسط",
-   "rotation_rule": "ما تكررش نفس المجموعة في برنامج الموسم.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "ميزوتريون وإيزوكسافلوتول في الذرة؛ مقاومة بعض الحشائش لهذه المجموعة موثقة عالميًا، فالتبديل مهم.",
-   "image": {
-    "file": "barnyardgrass.jpg",
-    "subject_ar": "الدنيبة",
-    "artist": "Stefan.lefnaer",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:Echinochloa_crus-galli_sl15.jpg",
-    "width": 2101,
-    "height": 2387,
-    "subject_latin": "Echinochloa crus-galli"
+   "images": [
+    "barnyardgrass.jpg"
+   ],
+   "legacy_code": "F2"
+  },
+  {
+   "system": "HRAC",
+   "code": "28",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 28 — تثبيط إنزيم DHODH",
+   "name_en": "Inhibition of Dihydroorotate Dehydrogenase (DHODH)",
+   "how_it_works": "بتوقف إنزيم في تصنيع البيريميدينات اللازمة لانقسام الخلايا.",
+   "chemical_families_ar": "أريل بيروليدينون أنيلايد",
+   "active_ingredients": [
+    "Tetflupyrolimet"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
    },
-   "image_secondary": null
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "—"
+  },
+  {
+   "system": "HRAC",
+   "code": "29",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 29 — تثبيط تصنيع السليلوز",
+   "name_en": "Inhibition of Cellulose Synthesis",
+   "how_it_works": "بتمنع تصنيع السليلوز في جدار الخلية، فالخلايا بتتوقف عن الانقسام وأطراف الجذور بتتضخم.",
+   "chemical_families_ar": "ألكيلازينات، بنزاميدات، نيترايلات",
+   "active_ingredients": [
+    "Chlorthiamid",
+    "Dichlobenil",
+    "Flupoxam",
+    "Indaziflam",
+    "Isoxaben",
+    "Triaziflam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "L"
+  },
+  {
+   "system": "HRAC",
+   "code": "30",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 30 — تثبيط إنزيم ثايستراز الأحماض الدهنية",
+   "name_en": "Inhibition of Fatty Acid Thioesterase (FAT)",
+   "how_it_works": "بتوقف إنزيم بيفصل الأحماض الدهنية، فبتتوقف تكوين الأغشية في البادرات.",
+   "chemical_families_ar": "بنزاميدات، بنزيل إيثرات",
+   "active_ingredients": [
+    "Bromobutide",
+    "Cinmethylin",
+    "Cumyluron",
+    "Methiozolin",
+    "Oxaziclomefone",
+    "Tebutam"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
+   },
+   "resistance_risk": "منخفض",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "Q"
   },
   {
    "system": "HRAC",
    "code": "32",
-   "legacy_code": "S",
-   "name_ar": "تثبيط إنزيم SDPS",
+   "registered": true,
+   "status_ar": "مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 32 — تثبيط إنزيم SDPS",
    "name_en": "Inhibition of Solanesyl Diphosphate Synthase (SDPS)",
    "how_it_works": "بتوقف إنزيم في مسار تصنيع مركبات إيزوبرينويد طويلة، وده بيأثر على البلاستيدة.",
    "chemical_families_ar": "داي فينيل إيثر",
-   "chemical_families_en": [
-    "Diphenyl ether"
-   ],
    "active_ingredients": [
     "Aclonifen"
    ],
-   "active_ingredients_in_2026_book": [],
-   "products_count": 2,
+   "top_actives": [
+    "Aclonifen"
+   ],
+   "top_trade_names": [
+    {
+     "name": "باندور",
+     "active": "Aclonifen",
+     "concentration": "60",
+     "form": "SC",
+     "crops_count": 1
+    },
+    {
+     "name": "نوفاجاب 1",
+     "active": "Aclonifen",
+     "concentration": "60",
+     "form": "SC",
+     "crops_count": 1
+    }
+   ],
    "trade_names": [
     {
      "name": "باندور",
@@ -1764,55 +2203,110 @@
      "form": "SC"
     }
    ],
-   "trade_names_total": 2,
-   "registered_crops": [
-    "الطماطم",
-    "البطاطس"
-   ],
+   "products_count": 2,
+   "registered_crops": "الطماطم، البطاطس",
+   "crop_focus": {
+    "crops": [
+     "الطماطم",
+     "البطاطس"
+    ],
+    "types": [
+     "خض"
+    ],
+    "line": "خض"
+   },
    "targets": {
     "type": "weeds",
-    "names_ar": [
-     "الرمرام",
-     "المداد",
-     "الخبيزة",
-     "الجعضيض",
-     "الرجلة",
-     "عرف الديك"
-    ],
-    "names_latin": [
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق",
-     "عريضة الأوراق"
-    ]
+    "names_ar": []
    },
    "resistance_risk": "غير معروف",
-   "rotation_rule": "راقب وبدّل لو ظهرت حشائش بتفلت.",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
    "egypt_note": "",
-   "image": {
-    "file": "purslane.jpg",
-    "subject_ar": "الرجلة",
-    "artist": "Bobjgalindo",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:A_honey_bee_over_flower_of_common_purslane_Portulaca_oleracea_01.jpg",
-    "width": 3024,
-    "height": 4032,
-    "subject_latin": "Portulaca oleracea"
+   "images": [
+    "purslane.jpg",
+    "lambsquarters.jpg"
+   ],
+   "legacy_code": "S"
+  },
+  {
+   "system": "HRAC",
+   "code": "33",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 33 — تثبيط إنزيم HST",
+   "name_en": "Inhibition of Homogentisate Solanesyl Transferase (HST)",
+   "how_it_works": "بتوقف إنزيم في نفس المسار الحيوي لمجموعة 32، ومادتها واحدة في الجدول.",
+   "chemical_families_ar": "فينوكسي بيريدازين",
+   "active_ingredients": [
+    "Cyclopyrimorate"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
    },
-   "image_secondary": {
-    "file": "lambsquarters.jpg",
-    "subject_ar": "الرمرام",
-    "artist": "AditiB08",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "commons_page": "https://commons.wikimedia.org/wiki/File:%27Jhilimili_Xaak%27_or_White_goosefoot_or_chenopodium_album.jpg",
-    "width": 3000,
-    "height": 4000,
-    "subject_latin": "Chenopodium album"
-   }
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "T"
+  },
+  {
+   "system": "HRAC",
+   "code": "0",
+   "registered": false,
+   "status_ar": "مفيش مستحضر مسجّل في التوصيات ٢٠٢٦",
+   "name_ar": "المجموعة 0 — طريقة تأثير غير معروفة",
+   "name_en": "Unknown",
+   "how_it_works": "مبيدات قديمة أو آلية تأثيرها لسه غير مؤكدة رسميًا، فالتصنيف بيحطها في مجموعة الصفر بدل ما يخمّن.",
+   "chemical_families_ar": "عائلات متفرقة",
+   "active_ingredients": [
+    "Amitrole",
+    "Bensulide",
+    "Cacodylic acid",
+    "CAMA",
+    "Dalapon",
+    "Difenzoquat",
+    "Diphenamid",
+    "DSMA",
+    "Dymron=Daimuron",
+    "Etobenzanid",
+    "Flamprop-m",
+    "Flupropanate",
+    "Fosamine",
+    "Mefluidide",
+    "Methyldymron",
+    "Monalide",
+    "MSMA",
+    "Naproanilide",
+    "Napropamide",
+    "Oleic acid",
+    "Pelargonic acid",
+    "Perfluidone",
+    "Pyributicarb",
+    "Quinoclamine",
+    "TCA"
+   ],
+   "top_actives": [],
+   "top_trade_names": [],
+   "trade_names": [],
+   "products_count": 0,
+   "registered_crops": "",
+   "crop_focus": null,
+   "targets": {
+    "type": "weeds",
+    "names_ar": []
+   },
+   "resistance_risk": "غير معروف",
+   "rotation_rule": "بدّل بين مجاميع مختلفة وحدّد عدد الرشات في الموسم.",
+   "egypt_note": "",
+   "images": [],
+   "legacy_code": "Z"
   }
  ]
 }
