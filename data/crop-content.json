@@ -48694,7 +48694,83 @@
     "img_page": "Wikimedia Commons — Erysiphe polygoni (CC BY 4.0)",
     "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Erysiphe_polygoni_226868670.jpg — الرخصة: CC BY 4.0 — المصور: Chase G. Mayers",
     "actives_note": "مفيش أي مبيد فطري مسجّل على البرسيم في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "الصدأ-في-البرسيم",
@@ -48968,7 +49044,74 @@
      }
     ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على البرسيم في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Azoxystrobin + Dimethomorph",
+      "active_ar": "أزوكسيستروبين + ديميثومورف",
+      "group": "",
+      "crops": [
+       "العنب",
+       "الكانتالوب",
+       "الثوم",
+       "البطيخ",
+       "الخيار"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Azoxystrobin",
+      "active_ar": "أزوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الثوم",
+       "الخيار"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Dimethomorph",
+      "active_ar": "دايميثومورف",
+      "group": "FRAC 40",
+      "crops": [
+       "العنب",
+       "الخيار",
+       "الثوم"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "البصل"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Azoxystrobin + Metalaxyl-M",
+      "active_ar": "أزوكسيستروبين + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "الخيار"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "البصل",
+       "الخيار"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الساق-السوداء-الربيعية-في-البرسيم",
@@ -49640,7 +49783,83 @@
     "img_page": 19,
     "imgs": [],
     "actives_note": "مفيش أي مبيد فطري مسجّل على الحمص في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "العفن-الجاف-للجذور-في-الحمص",
@@ -52090,7 +52309,74 @@
     ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على الذرة في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Azoxystrobin + Dimethomorph",
+      "active_ar": "أزوكسيستروبين + ديميثومورف",
+      "group": "",
+      "crops": [
+       "العنب",
+       "الكانتالوب",
+       "الثوم",
+       "البطيخ",
+       "الخيار"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Azoxystrobin",
+      "active_ar": "أزوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الثوم",
+       "الخيار"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Dimethomorph",
+      "active_ar": "دايميثومورف",
+      "group": "FRAC 40",
+      "crops": [
+       "العنب",
+       "الخيار",
+       "الثوم"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "البصل"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Azoxystrobin + Metalaxyl-M",
+      "active_ar": "أزوكسيستروبين + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "الخيار"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "البصل",
+       "الخيار"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
@@ -54317,7 +54603,83 @@
     "registered_actives_on_crop_kind": [
      "Thiophanate-methyl"
     ],
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "لفحة-الألترناريا-في-السمسم",
@@ -56718,7 +57080,83 @@
     "img_page": 17,
     "imgs": [],
     "actives_note": "مفيش أي مبيد فطري مسجّل على الشعير في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "التفحم-السائب-في-الشعير",
@@ -58311,7 +58749,83 @@
     "img_page": 10,
     "imgs": [],
     "actives_note": "مفيش أي مبيد فطري مسجّل على العدس في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "موزاييك-تضخم-البسلة-في-العدس",
@@ -68245,7 +68759,83 @@
      "Propiconazole",
      "Triticonazole"
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "التبقع-السبتوري",
@@ -72329,7 +72919,83 @@
     "img_source": "Flax Council of Canada — Flax Production, Management & Diagnostic Guide (5th ed.)",
     "img_page": 37,
     "imgs": [],
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "تكسير-الساق-والاسمرار-في-الكتان",
@@ -75768,7 +76434,83 @@
      }
     ],
     "actives_note": "مفيش مستحضر مسجّل على بطيخ اللب ضد المرض ده بالتحديد في كتاب التوصيات 2026. الكتاب بيسجّل مبيدات فطرية على المحصول ضد: «البياض الزغبى» — المواد الفعالة المسجلة على المحصول من نفس النوع موجودة في الجدول، وأي استخدام لازم يتأكد من ملصق المستحضر أو جهة الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "البياض-الزغبي",
@@ -75865,7 +76607,74 @@
      }
     ],
     "actives_note": "مفيش مستحضر مسجّل على بطيخ اللب ضد المرض ده بالتحديد في كتاب التوصيات 2026. الكتاب بيسجّل مبيدات فطرية على المحصول ضد: «البياض الزغبى» — المواد الفعالة المسجلة على المحصول من نفس النوع موجودة في الجدول، وأي استخدام لازم يتأكد من ملصق المستحضر أو جهة الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Azoxystrobin + Dimethomorph",
+      "active_ar": "أزوكسيستروبين + ديميثومورف",
+      "group": "",
+      "crops": [
+       "العنب",
+       "الكانتالوب",
+       "الثوم",
+       "البطيخ",
+       "الخيار"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Azoxystrobin",
+      "active_ar": "أزوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الثوم",
+       "الخيار"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Dimethomorph",
+      "active_ar": "دايميثومورف",
+      "group": "FRAC 40",
+      "crops": [
+       "العنب",
+       "الخيار",
+       "الثوم"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "البصل"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Azoxystrobin + Metalaxyl-M",
+      "active_ar": "أزوكسيستروبين + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "الخيار"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "البصل",
+       "الخيار"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-النجيليه",
@@ -79438,7 +80247,83 @@
     ],
     "actives_note": "مفيش مستحضر مسجّل على بنجر السكر ضد المرض ده بالتحديد في كتاب التوصيات 2026. الكتاب بيسجّل مبيدات فطرية على المحصول ضد: «تبقع الأوراق» — المواد الفعالة المسجلة على المحصول من نفس النوع موجودة في الجدول، وأي استخدام لازم يتأكد من ملصق المستحضر أو جهة الإرشاد.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "الصدأ-على-بنجر-السكر",
@@ -80788,7 +81673,83 @@
       "caption": "بقع بيضاء دقيقية على الورقة"
      }
     ],
-    "actives_for_disease_note": "مفيش مادة فعالة محددة معروفة للمسبب ده في البيانات."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Penconazole",
+      "active_ar": "بينكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "الطماطم",
+       "الفلفل",
+       "الكانتالوب",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Pyraclostrobin",
+      "active_ar": "بيراكلوستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "التفاح",
+       "الفراولة",
+       "الكرنب",
+       "الكانتالوب",
+       "الخوخ"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Difenoconazole + Propiconazole",
+      "active_ar": "ديفينوكونازول + بروبيكونازول",
+      "group": "",
+      "crops": [
+       "المانجو",
+       "القرع العسلي",
+       "التفاح",
+       "الكرنب"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Propiconazole",
+      "active_ar": "بروبيكونازول",
+      "group": "FRAC 3",
+      "crops": [
+       "التفاح",
+       "الكتان",
+       "المانجو",
+       "الفراولة"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Sulfur",
+      "active_ar": "كبريت",
+      "group": "FRAC M02",
+      "crops": [
+       "الكانتالوب",
+       "الطماطم",
+       "الخيار",
+       "المانجو"
+      ],
+      "n_crops": 4
+     },
+     {
+      "active": "Trifloxystrobin",
+      "active_ar": "تريفلوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الفراولة",
+       "الخوخ",
+       "الطماطم"
+      ],
+      "n_crops": 4
+     }
+    ]
    },
    {
     "id": "عفن-الرأس-البكتيري-في-عباد-الشمس",
@@ -81569,7 +82530,74 @@
      }
     ],
     "actives_note": "مفيش مستحضر مسجّل على دوار الشمس ضد المرض ده بالتحديد في كتاب التوصيات 2026. الكتاب بيسجّل مبيدات فطرية على المحصول ضد: «البياض الدقيقى» — المواد الفعالة المسجلة على المحصول من نفس النوع موجودة في الجدول، وأي استخدام لازم يتأكد من ملصق المستحضر أو جهة الإرشاد.",
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Azoxystrobin + Dimethomorph",
+      "active_ar": "أزوكسيستروبين + ديميثومورف",
+      "group": "",
+      "crops": [
+       "العنب",
+       "الكانتالوب",
+       "الثوم",
+       "البطيخ",
+       "الخيار"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Azoxystrobin",
+      "active_ar": "أزوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الثوم",
+       "الخيار"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Dimethomorph",
+      "active_ar": "دايميثومورف",
+      "group": "FRAC 40",
+      "crops": [
+       "العنب",
+       "الخيار",
+       "الثوم"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "البصل"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Azoxystrobin + Metalaxyl-M",
+      "active_ar": "أزوكسيستروبين + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "الخيار"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "البصل",
+       "الخيار"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "الذبول-الفيرتيسيليومي-في-عباد-الشمس",
@@ -82602,7 +83630,74 @@
     ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على فول الصويا في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
     "registered_actives_on_crop_kind": [],
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Azoxystrobin + Dimethomorph",
+      "active_ar": "أزوكسيستروبين + ديميثومورف",
+      "group": "",
+      "crops": [
+       "العنب",
+       "الكانتالوب",
+       "الثوم",
+       "البطيخ",
+       "الخيار"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Azoxystrobin",
+      "active_ar": "أزوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الثوم",
+       "الخيار"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Dimethomorph",
+      "active_ar": "دايميثومورف",
+      "group": "FRAC 40",
+      "crops": [
+       "العنب",
+       "الخيار",
+       "الثوم"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "البصل"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Azoxystrobin + Metalaxyl-M",
+      "active_ar": "أزوكسيستروبين + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "الخيار"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "البصل",
+       "الخيار"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "تبقع-عين-الضفدع-في-فول-الصويا",
@@ -85167,7 +86262,74 @@
     "registered_actives_on_crop_kind": [
      "Thiophanate-methyl"
     ],
-    "actives_for_disease_note": "البيانات مفيهاش مستحضرات على الأمراض من النوع ده."
+    "actives_for_disease_note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش.",
+    "actives_for_disease": [
+     {
+      "active": "Azoxystrobin + Dimethomorph",
+      "active_ar": "أزوكسيستروبين + ديميثومورف",
+      "group": "",
+      "crops": [
+       "العنب",
+       "الكانتالوب",
+       "الثوم",
+       "البطيخ",
+       "الخيار"
+      ],
+      "n_crops": 5
+     },
+     {
+      "active": "Azoxystrobin",
+      "active_ar": "أزوكسيستروبين",
+      "group": "FRAC 11",
+      "crops": [
+       "العنب",
+       "الثوم",
+       "الخيار"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Dimethomorph",
+      "active_ar": "دايميثومورف",
+      "group": "FRAC 40",
+      "crops": [
+       "العنب",
+       "الخيار",
+       "الثوم"
+      ],
+      "n_crops": 3
+     },
+     {
+      "active": "Azoxystrobin + Difenoconazole",
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "البصل"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Azoxystrobin + Metalaxyl-M",
+      "active_ar": "أزوكسيستروبين + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "الكانتالوب",
+       "الخيار"
+      ],
+      "n_crops": 2
+     },
+     {
+      "active": "Chlorothalonil + Metalaxyl-M",
+      "active_ar": "كلوروثالونيل + ميتالاكسيل-إم",
+      "group": "",
+      "crops": [
+       "البصل",
+       "الخيار"
+      ],
+      "n_crops": 2
+     }
+    ]
    },
    {
     "id": "التخطط-الشاحب-في-قصب-السكر",
