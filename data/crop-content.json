@@ -10847,6 +10847,70 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات."
+   },
+   {
+    "id": "الصدأ-الابيض-السبانخ",
+    "name_ar": "الصدأ الأبيض",
+    "name_en": "White rust",
+    "scientific": "Albugo occidentalis",
+    "kind": "مرض فطري",
+    "symptoms": "بقع صفراء على السطح العلوي للورقة.\nبثور بيضاء صغيرة على السطح السفلي.\nالبقع بتكبر وبتلتحم وبتضعف الورقة.\nالمسبب زي البياض الزغبي (أوميسيت) مش فطر حقيقي.",
+    "timing": "بيحب الجو البارد الرطب؛ الجراثيم البيضية بتعيش في التربة وعلى التقاوي سنين.",
+    "control": {
+     "cultural": "أصناف مقاومة، دورة زراعية ٣ سنين، مكافحة الحشائش، وتقاوي سليمة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "New England Vegetable Management Guide (UMass) — Spinach, Disease Control"
+   },
+   {
+    "id": "التبقع-الكلادوسبوري-السبانخ",
+    "name_ar": "تبقع الأوراق (كلادوسبوريوم)",
+    "name_en": "Cladosporium leaf spot",
+    "scientific": "Cladosporium variabile",
+    "kind": "مرض فطري",
+    "symptoms": "بقع فاتحة بلون القش على الأوراق.\nبتتكون عليها جراثيم بلون أخضر زيتوني.\nبيزيد في الجو البارد الرطب (١٥–٢٠°م) ورطوبة فوق ٨٠٪.",
+    "timing": "بينتقل بالتقاوي، والجراثيم بتعيش على الأوراق والتقاوي الجافة سنين.",
+    "control": {
+     "cultural": "تقاوي معتمدة خالية أو معاملة حرارية/بالكلور، إزالة النباتات والبقايا والمتطوعات، وعدم تغطية النباتات المبلولة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "New England Vegetable Management Guide (UMass) — Spinach, Disease Control"
+   },
+   {
+    "id": "فيروس-موزاييك-الخيار-السبانخ",
+    "name_ar": "فيروس موزاييك الخيار",
+    "name_en": "Cucumber mosaic virus (CMV)",
+    "scientific": "CMV",
+    "kind": "فيروس",
+    "symptoms": "موزاييك وتبرقش على الأوراق.\nتقزم وتشوه في الأوراق.\nضعف النمو وقلة المحصول.",
+    "timing": "بينتشر بالمن بطريقة غير مستمرة (non-persistent)؛ الرش على المن مش بيمنع الانتشار.",
+    "control": {
+     "cultural": "تقاوي خالية من الفيروس، أصناف مقاومة، وإزالة الحشائش والنباتات المصابة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "New England Vegetable Management Guide (UMass) — Spinach, Disease Control"
+   },
+   {
+    "id": "التبقع-الاستيمفيليوم-السبانخ",
+    "name_ar": "تبقع الأوراق (استيمفيليوم)",
+    "name_en": "Stemphylium leaf spot",
+    "scientific": "Stemphylium botryosum",
+    "kind": "مرض فطري",
+    "symptoms": "بقع رمادية فاتحة أو بلون القش قطرها من ١٫٥ لـ١٢ مم.\nالبقع الكبيرة غير منتظمة، وبتجف وتبقى ورقية الملمس مع تقدمها.",
+    "timing": "بينتقل بالتقاوي؛ انتشاره في الحقل بطيء.",
+    "control": {
+     "cultural": "تقاوي معتمدة خالية أو معاملة حرارية، إزالة البقايا والمتطوعات، وعدم تغطية النباتات المبلولة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "New England Vegetable Management Guide (UMass) — Spinach, Disease Control"
    }
   ]
  },
@@ -19378,6 +19442,63 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات."
+   },
+   {
+    "id": "التبقع-الداكن-اللفت",
+    "name_ar": "التبقع الداكن (ألترناريا)",
+    "name_en": "Dark leaf spot",
+    "scientific": "Alternaria brassicae / A. brassicicola",
+    "kind": "مرض فطري",
+    "symptoms": "بقع دائرية بنية بحلقات متداخلة وحواليها هالة صفراء.\nالبقع بتكبر لـ٢ سم ومركزها بيرتفع وممكن يقطع العروق.\nالبقع بتلتحم وبتدي مظهر مسودّ سناجي.",
+    "timing": "الأعراض بعد ٢–٥ أيام من العدوى؛ محتاج بلل ورقة ١٠ ساعات ورطوبة فوق ٩٠٪ للتجرثم.",
+    "control": {
+     "cultural": "تقاوي سليمة، تقليب البقايا، دورة زراعية، وفحص أسبوعي."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ١٢",
+    "img": "images/disease-crops/cabbage-alternaria.jpg",
+    "img_source": "AHDB — Brassica diseases (best-practice guide)",
+    "img_page": 12
+   },
+   {
+    "id": "الصدأ-الابيض-اللفت",
+    "name_ar": "الصدأ الأبيض (النفخة البيضاء)",
+    "name_en": "White blister",
+    "scientific": "Albugo candida",
+    "kind": "مرض فطري",
+    "symptoms": "بقع صفراء على الأوراق بتتحول لبثور بيضاء بارزة.\nالبثور أكتر على السطح السفلي وبتطلع مسحوق أبيض لما تفتح.\nالأوراق الكبيرة المتقدمة مش بتظهر عليها بثور جديدة.",
+    "timing": "الأعراض من ٣ لـ١٤ يوم بعد العدوى، ومفيش أعراض تحت ٨°م.",
+    "control": {
+     "cultural": "شتلات سليمة، ريّ الصبح، فحص دوري، والتخلص من البقايا."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ٤٥",
+    "img": "images/disease-crops/cabbage-white-blister.jpg",
+    "img_source": "AHDB — Brassica diseases (best-practice guide)",
+    "img_page": 45
+   },
+   {
+    "id": "الفوما-اللفت",
+    "name_ar": "الفوما (الساق الأسود)",
+    "name_en": "Phoma / blackleg",
+    "scientific": "Leptosphaeria maculans",
+    "kind": "مرض فطري",
+    "symptoms": "بقع أوراق فاتحة وعليها نقط بنية داكنة (بكنديا).\nسواد في عروق الورقة.\nتقرحات غائرة على الساق السفلي والجذور بحافة سوداء.\nفي اللفت بيعمل عفن جاف في رقبة الجذر وكتفه.",
+    "timing": "من طور الفلقات؛ التقرحات بتظهر بعد أسابيع من بقع الورق.",
+    "control": {
+     "cultural": "تقاوي سليمة، دورة زراعية بمحاصيل غير صليبية، وتقليب البقايا."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ٢٣",
+    "img": "images/disease-crops/cabbage-phoma.jpg",
+    "img_source": "AHDB — Brassica diseases (best-practice guide)",
+    "img_page": 23
    }
   ]
  },
