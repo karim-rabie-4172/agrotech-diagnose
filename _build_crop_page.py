@@ -650,9 +650,9 @@ def build(key):
             for g in gal_items)
         gal_sec = ('<section class="t-sec" id="gallery"><div class="w">\n'
                    '  <h2><span class="num">%s</span> صور من الحقل</h2>\n'
-                   '  <p class="lead">%d صور موثقة من المراجع، كل صورة باسمها ومصدرها ورقم صفحتها.</p>\n'
+                   '  <p class="lead">%s من الحقل. المصدر ورقم الصفحة مكتوبين تحت الصورة اللي ليهم مصدر.</p>\n'
                    '  <div class="t-galgrid">%s</div>\n'
-                   '</div></section>') % ('٧', len(gal_items), gal_html)
+                   '</div></section>') % ('٧', ('صورة واحدة' if len(gal_items)==1 else ('صورتين' if len(gal_items)==2 else ('%d صور' % len(gal_items) if len(gal_items)<=10 else '%d صورة' % len(gal_items)))), gal_html)
         gal_sec = fold_sec(gal_sec)
         page = page.replace('</body>', GAL_CSS + '\n</body>', 1)
         idx2 = page.find('</section>', page.find('id="symptoms"'))
