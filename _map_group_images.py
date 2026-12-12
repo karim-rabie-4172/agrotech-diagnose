@@ -125,6 +125,25 @@ for s, f in (('HRAC', 'data/groups-hrac.json'), ('FRAC', 'data/groups-frac.json'
         else:
             stats['no_match'] += 1
 
+# صور إضافية موثّقة بترخيص حر من ويكيميديا كومنز (data/group-images-extra.json) — بتتقدّم على المطابقة التلقائية
+try:
+    EXTRA = json.load(io.open('data/group-images-extra.json', encoding='utf-8'))
+except Exception:
+    EXTRA = {}
+for _k, _v in EXTRA.items():
+    _p = str(_v.get('src') or '').split('?')[0]
+    if not _p or not os.path.exists(_p):
+        continue
+    try:
+        _w = Image.open(_p).size[0]
+    except Exception:
+        continue
+    if _w < 700:
+        continue
+    _v = dict(_v)
+    _v['width'] = _w
+    out[_k] = _v
+
 io.open('data/group-image-map.json', 'w', encoding='utf-8').write(json.dumps(out, ensure_ascii=False, indent=0))
 print('mapped groups:', len(out), '| skipped small:', stats['small'], '| no exact match on registered crop:', stats['no_match'])
 for k in list(out)[:6]:
