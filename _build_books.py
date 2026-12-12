@@ -6,7 +6,7 @@ import io, json, os, re, shutil, subprocess
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 KEY2AR = {c['key']: c['name'] for c in CROPS}
 KEY2AR.update({'vegetables': 'الخضروات', 'ref-frac': 'مجموعات FRAC', 'section-diseases': 'أمراض المحاصيل',
-               'section-products': 'المستحضرات'})
+               'section-products': 'المستحضرات', 'annex': '', 'disease': ''})
 
 OUT_DIR = 'downloads'
 os.makedirs(OUT_DIR, exist_ok=True)
@@ -36,12 +36,16 @@ def title_for(fn):
     m = re.match(r'(.+?)-guide-(\d+)$', base)
     if m:
         k = m.group(1)
-        nm = KEY2AR.get(k, k)
+        nm = KEY2AR.get(k, '')
+        if not nm:
+            return 'دليل زراعة', 'دليل زراعة وإنتاج: العروات والمواعيد، التغذية والري، وأهم الأمراض والآفات.'
         return 'دليل زراعة %s' % nm, 'دليل زراعة وإنتاج %s: العروات والمواعيد، التغذية والري، وأهم الأمراض والآفات.' % nm
     m = re.match(r'spray-card-(.+)$', base)
     if m:
         k = m.group(1)
-        nm = KEY2AR.get(k, k)
+        nm = KEY2AR.get(k, '')
+        if not nm:
+            return 'كارت رش', 'كارت خلط ورجعة الرش: الترتيب والتحذيرات.'
         return 'كارت رش %s' % nm, 'كارت خلط ورجعة الرش لمحصول %s: الترتيب والتحذيرات.' % nm
     return base.replace('-', ' '), ''
 
