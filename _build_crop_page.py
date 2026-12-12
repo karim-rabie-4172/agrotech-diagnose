@@ -239,7 +239,7 @@ def build(key):
     kbar_items = [('', 'الكل', len(sym))] + [(k, k, n) for k, n in sorted(kcount.items(), key=lambda x: (-x[1], x[0]))]
     kbar = ''.join('<button type="button" class="t-kf%s" data-k="%s">%s <b>%d</b></button>' % (
         ' on' if i == 0 else '', esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
-    kbar += ('<style>.t-kbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}'
+    kbar_extra = ('<style>.t-kbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}'
              '.t-kf{border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font-family:inherit;font-size:12.5px;'
              'font-weight:800;border-radius:999px;padding:7px 12px;cursor:pointer}'
              '.t-kf.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}'
@@ -335,8 +335,8 @@ def build(key):
         sec_sym = ('<section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">\n'
                    '  <h2><span class="num">%s</span> اعرف المشكلة من العَرَض</h2>\n'
                    '  <p class="lead">%s مدخل على المحصول ده، كلهم بكروت. اختار النوع من الأزرار، أو دوس على أي كارت تفتح التفاصيل والمستحضرات.</p>\n'
-                   '  %s\n'
-                   '  <div class="t-scroll" id="t-cards">%s</div>\n%s\n</div></section>' % (N['sym'], str(len(sym_cards)), kbar, ''.join(sym_cards), extra_dis))
+                   '  <div class="t-kbar" id="t-kbar">%s</div>%s\n'
+                   '  <div class="t-scroll" id="t-cards">%s</div>\n%s\n</div></section>' % (N['sym'], str(len(sym_cards)), kbar, kbar_extra, ''.join(sym_cards), extra_dis))
         nav_sym = '<a href="#symptoms">%s · الأعراض</a>' % N['sym']
     sec_cycle = nav_cycle = ''
     if cycle_cards:
