@@ -18528,6 +18528,78 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/zucchini-root-knot-nematode.webp?v=600"
+   },
+   {
+    "id": "البياض-الدقيقي-في-الكوسة",
+    "name_ar": "البياض الدقيقي",
+    "name_en": "Powdery mildew",
+    "scientific": "Podosphaera xanthii",
+    "kind": "مرض فطري",
+    "symptoms": "بقع بيضاء دقيقية دائرية على الأوراق والساق والعنق، بتكبر وبتتصل فتبقى رقع بيضاء غير منتظمة. الورقة المصابة بتصفر وتنشف وتقع، والثمار بتتعرض لحرق الشمس.",
+    "timing": "جو دافيء جاف نهاراً مع رطوبة عالية بالليل؛ الزراعة الكثيفة وسوء التهوية بيزودوا الإصابة.",
+    "control": {
+     "cultural": "أصناف مقاومة لو متاحة، تقليل الكثافة والتهوية، فصل الزرعات المتتالية، والتخلص من بقايا المحصول."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الكوسة للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/zucchini-powdery-mildew.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 18
+   },
+   {
+    "id": "البياض-الزغبي-في-الكوسة",
+    "name_ar": "البياض الزغبي",
+    "name_en": "Downy mildew",
+    "scientific": "Pseudoperonospora cubensis",
+    "kind": "مرض فطري",
+    "symptoms": "لطع صفراء محصورة بين عروق الورقة (شكل زاوي)، وعلى السطح السفلي نمو رمادي بنفسجي خفيف في الصبح الندي. اللطعة بتتحول بني وتنشف، والعنق بيفضل أخضر بعد موت الورقة.",
+    "timing": "رطوبة عالية وندى وري بالرش وتكثيف الزراعة؛ البواغ بتنتقل بالهوا لمسافات بعيدة.",
+    "control": {
+     "cultural": "أصناف مقاومة، ري بالتنقيط بدل الرش، تحسين التهوية، إزالة بقايا المحصول، وبدء الرش عند أول أعراض."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الكوسة للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/zucchini-downy-mildew.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 21
+   },
+   {
+    "id": "لفحة-الفيتوفثورا-في-الكوسة",
+    "name_ar": "لفحة الفيتوفثورا (تعفن الثمار والتاج)",
+    "name_en": "Phytophthora blight",
+    "scientific": "Phytophthora capsici",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن مائي بني في الثمرة يبدأ من الناحية الملامسة للتربة، وبتتحول لطفاية وعليها نمو أبيض رمادي. تعفن التاج بيخلي النبات ينهار ويموت بسرعة، والكوسة بتدبل من القمة النامية.",
+    "timing": "أرض غرقانة ورطوبة عالية وحرارة ٢٤-٣٢°م؛ بعد مطر غزير أو ري زيادة أو أرض سيئة الصرف.",
+    "control": {
+     "cultural": "صرف كويس وزراعة على مصاطب، ري بالتنقيط، دورة مع الذرة أو الحبوب، إزالة النباتات المصابة بالتربة حولها."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الكوسة للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/zucchini-phytophthora.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 11
+   },
+   {
+    "id": "الأنثراكنوز-في-الكوسة",
+    "name_ar": "الأنثراكنوز",
+    "name_en": "Anthracnose",
+    "scientific": "Colletotrichum orbiculare",
+    "kind": "مرض فطري",
+    "symptoms": "بقع صفراء مائية جنب العروق بتكبر وتبقى بني فاتح لداكن، وبتتصل فتضيع الورقة وتبقى ممزقة. على الثمار بقع دائرية غائرة داكنة وسائل وردي في الجو الرطب.",
+    "timing": "صيف دافيء ممطر وحرارة ٢٣-٢٦°م ورطوبة عالية؛ بينتقل بالتقاوي وبقايا المحصول وبالمياه والأدوات.",
+    "control": {
+     "cultural": "تقاوي سليمة، دورة زراعية سنتين، التخلص من البقايا والحشائش القرعية، وتجنب الري بالرش."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على الكوسة للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/zucchini-anthracnose.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 31
    }
   ],
   "gallery": [
