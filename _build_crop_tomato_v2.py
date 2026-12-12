@@ -38,7 +38,7 @@ sym.sort(key=lambda e: (0 if os.path.exists(clean_img(e['img'])) else 1, -(len(e
 SYM = sym[:18]
 
 # أمراض رئيسية لدورة الإصابة: فيروسي/بكتيري/فطري مع نص توقيت
-main = [e for e in ENTS if e.get('timing') and (e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري'))]
+main = [e for e in ENTS if e.get('timing') and (e.get('kind') in ('فيروس', 'مرض بكتيري', 'مرض فطري'))]
 MAIN = main[:3]
 
 MISTAKES = [
@@ -56,7 +56,7 @@ CHECK = [
     ("الخلط صح؟", "قواعد الخلط قبل ما تحط حاجة في التنك.", "mix.html"),
 ]
 
-stat_diseases = sum(v for k, v in kinds.items() if k in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري', 'نيماتودا'))
+stat_diseases = sum(v for k, v in kinds.items() if k in ('فيروس', 'مرض بكتيري', 'مرض فطري', 'نيماتودا', 'فيتوبلازما'))
 stat_pests = sum(v for k, v in kinds.items() if k in ('حشرة', 'أكاروس'))
 
 # ---------- بناء الأقسام ----------
