@@ -1,0 +1,259 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Builds library-diseases.html: one big disease library from crop-content.json."""
+import json, io, re
+
+CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
+CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
+NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in c}
+
+
+def flat(v):
+    if not v:
+        return ''
+    if isinstance(v, str):
+        return v
+    if isinstance(v, list):
+        return ' '.join(flat(x) for x in v)
+    if isinstance(v, dict):
+        return ' '.join(flat(x) for x in v.values())
+    return str(v)
+
+
+def bullets(text, limit=4, cut=70):
+    parts = re.split(r'[\n•]+|(?<=[.؟!])\s+', text or '')
+    out = []
+    for p in parts:
+        p = re.sub(r'\s+', ' ', p).strip(' .،')
+        if len(p) < 4:
+            continue
+        if len(p) > cut:
+            p = p[:cut].rstrip() + '…'
+        if p not in out:
+            out.append(p)
+        if len(out) >= limit:
+            break
+    return out
+
+
+rows = []
+sources = {}
+for key, crop in CONTENT.items():
+    if not isinstance(crop, dict):
+        continue
+    crop_name = crop.get('name_ar') or NAMES.get(key, key)
+    for e in (crop.get('entries') or []):
+        if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
+            continue
+        img = (e.get('img') or e.get('img2') or e.get('img3') or '').split('?')[0]
+        if not img:
+            for g in (e.get('imgs') or []):
+                if isinstance(g, dict) and g.get('src'):
+                    img = g['src'].split('?')[0]
+                    break
+                if isinstance(g, str):
+                    img = g.split('?')[0]
+                    break
+        src_name = (e.get('img_source') or '').strip()
+        src_page = e.get('img_page')
+        src = (src_name + ((' — ص ' + str(src_page)) if src_page else '')) if src_name else ''
+        if not src:
+            ss = (e.get('symptoms_source') or '').strip()
+            if ss:
+                src = ss[:110]
+        rows.append({
+            'n': e['name_ar'].strip(),
+            'c': crop_name,
+            'ck': key,
+            'id': (e.get('id') or '').strip(),
+            'k': (e.get('kind') or '').strip(),
+            'sc': (e.get('scientific') or '').strip(),
+            'img': img,
+            'b': bullets(e.get('symptoms')),
+            't': re.sub(r'\s+', ' ', flat(e.get('control'))).strip()[:170],
+            's': src,
+        })
+        if src_name:
+            d = sources.setdefault(src_name, {'n': 0, 'crops': set()})
+            d['n'] += 1
+            d['crops'].add(crop_name)
+
+src_rows = sorted(({'name': k, 'n': v['n'], 'crops': sorted(v['crops'])} for k, v in sources.items()),
+                  key=lambda r: -r['n'])
+
+data_json = json.dumps(rows, ensure_ascii=False, separators=(',', ':'))
+src_json = json.dumps(src_rows, ensure_ascii=False, separators=(',', ':'))
+
+PAGE = '''<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مكتبة الأمراض — اجرو تيك جروب</title>
+<meta name="description" content="مكتبة واحدة لكل أمراض وآفات المحاصيل: صورة المرض، الأعراض، العلاج، والمصدر ورقم الصفحة.">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
+<link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">
+<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon-2026.svg?v=570">
+<link rel="apple-touch-icon" sizes="180x180" href="/agrotech-diagnose/icons/agrotech-180-2026.png?v=570">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit}
+.w{max-width:900px;margin:0 auto;padding:0 14px}
+header{background:#0b2e22;color:#f4e4b6;padding:14px 0 16px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15px}
+.brand i{width:26px;height:26px;border-radius:8px;background:#c8a24a;display:inline-block}
+h1{font-size:21px;margin:12px 0 4px}
+.sub{margin:0;font-size:13px;opacity:.85}
+.stats{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(244,228,182,.35);border-radius:12px;padding:8px 12px;font-size:12.5px;font-weight:800}
+.stat b{font-size:16px;color:#fff}
+.bar{position:sticky;top:0;z-index:5;background:#f7f4ec;border-bottom:1px solid #e3ddcc;padding:10px 0}
+.sbox{display:flex;gap:8px}
+.sbox input{flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:12px;padding:11px 14px;font:inherit;font-size:15px;background:#fff;color:#0b2e22}
+.sbox input:focus{outline:3px solid #c8a24a}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;-webkit-overflow-scrolling:touch}
+.filters select,.filters button{border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:800;white-space:nowrap;cursor:pointer}
+.filters button.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
+main{padding:12px 0 30px}
+.count{font-size:13px;color:#5d6f64;font-weight:800;margin:6px 0 12px}
+.grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;background:#eef3ea;display:block}
+.noimg{height:74px;background:#eef3ea;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#7d8d83}
+.cbody{padding:11px 13px 13px}
+.kind{display:inline-block;font-size:11px;font-weight:900;background:#eef3ea;color:#0b2e22;border-radius:999px;padding:2px 9px;margin-bottom:5px}
+.card h2{font-size:15.5px;margin:0 0 3px;font-weight:900}
+.crop{font-size:12px;color:#5d6f64;font-weight:800;margin:0 0 7px}
+ul.b{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+ul.b li{font-size:11.5px;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:3px 8px;color:#33463b}
+.treat{font-size:12.5px;color:#0b2e22;margin:0 0 8px;background:#eef3ea;border-radius:9px;padding:6px 9px}
+.src{font-size:11px;color:#6b7a70;font-weight:700;margin:0}
+.more{display:block;width:100%;margin:16px 0 0;border:0;border-radius:14px;background:#0b2e22;color:#f4e4b6;font:inherit;font-weight:900;padding:14px;cursor:pointer}
+.srclist{margin:26px 0 0;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:14px}
+.srclist h2{margin:0 0 4px;font-size:17px}
+.srclist p.h{margin:0 0 10px;font-size:12.5px;color:#5d6f64}
+.srclist li{font-size:12.5px;margin-bottom:7px}
+.srclist li b{font-weight:900}
+.empty{background:#fff;border:1.5px dashed #d9d2bd;border-radius:14px;padding:18px;text-align:center;color:#5d6f64;font-size:14px}
+footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <div class="brand"><i></i> اجرو تيك جروب</div>
+  <h1>مكتبة الأمراض</h1>
+  <p class="sub">كل مرض وآفة في الموقع في مكان واحد: الصورة، الأعراض، العلاج، والمصدر ورقم الصفحة.</p>
+  <div class="stats">
+    <div class="stat"><b id="s-total">0</b> مرض/آفة</div>
+    <div class="stat"><b id="s-img">0</b> بصورة</div>
+    <div class="stat"><b id="s-crop">0</b> محصول</div>
+  </div>
+</div></header>
+<div class="bar"><div class="w">
+  <div class="sbox"><input id="q" type="search" placeholder="ابحث في المكتبة: اسم مرض، عرض، محصول…" aria-label="بحث" autocomplete="off"></div>
+  <div class="filters">
+    <select id="fcrop" aria-label="المحصول"><option value="">كل المحاصيل</option></select>
+    <button type="button" data-k="">كل الأنواع</button>
+  </div>
+</div></div>
+<main><div class="w">
+  <p class="count" id="count"></p>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more" type="button" hidden>حمّل أكتر</button>
+  <div class="srclist">
+    <h2>المصادر</h2>
+    <p class="h">كل مرجع استخدمنا منه صور في المكتبة، وعدد الأمراض اللي اتسحبت منه، والمحاصيل اللي ظهر فيها.</p>
+    <ul id="srclist" style="list-style:none;padding:0;margin:0"></ul>
+  </div>
+</div></main>
+<footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b></div></footer>
+<script>
+var DATA = __DATA__;
+var SRC = __SRC__;
+var PAGE = 60, shown = 0, list = [];
+function norm(s){s=(s||'').toString();s=s.replace(/[\\u064B-\\u0652\\u0670\\u0640]/g,'');s=s.replace(/[\\u0623\\u0625\\u0622\\u0671]/g,'\\u0627');s=s.replace(/\\u0629/g,'\\u0647');s=s.replace(/\\u0649/g,'\\u064A');s=s.replace(/\\u0624/g,'\\u0648');s=s.replace(/\\u0626/g,'\\u064A');s=s.replace(/\\s+/g,' ').toLowerCase();return s.trim();}
+DATA.forEach(function(d){ d._h = norm(d.n+' '+d.c+' '+d.k+' '+d.sc+' '+(d.b||[]).join(' ')+' '+d.t); });
+var crops = {};
+DATA.forEach(function(d){ crops[d.c] = (crops[d.c]||0)+1; });
+var sel = document.getElementById('fcrop');
+Object.keys(crops).sort().forEach(function(c){
+  var o = document.createElement('option'); o.value = c; o.textContent = c + ' (' + crops[c] + ')'; sel.appendChild(o);
+});
+var kinds = {};
+DATA.forEach(function(d){ if(d.k) kinds[d.k] = (kinds[d.k]||0)+1; });
+var fbar = document.querySelector('.filters');
+Object.keys(kinds).sort(function(a,b){return kinds[b]-kinds[a];}).forEach(function(k){
+  var b = document.createElement('button'); b.type='button'; b.dataset.k = k; b.textContent = k + ' (' + kinds[k] + ')'; fbar.appendChild(b);
+});
+document.getElementById('s-total').textContent = DATA.length;
+document.getElementById('s-img').textContent = DATA.filter(function(d){return !!d.img;}).length;
+document.getElementById('s-crop').textContent = Object.keys(crops).length;
+document.getElementById('srclist').innerHTML = SRC.map(function(s){
+  return '<li><b>' + esc(s.name) + '</b> — ' + s.n + ' مرض · ' + esc(s.crops.slice(0,6).join('، ')) + (s.crops.length>6?'…':'') + '</li>';
+}).join('');
+function esc(s){return (s||'').replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+var kind = '', onlyImg = false;
+fbar.addEventListener('click', function(e){
+  var b = e.target.closest('button'); if(!b) return;
+  kind = b.dataset.k || '';
+  [].forEach.call(fbar.querySelectorAll('button'), function(x){ x.classList.toggle('on', x===b); });
+  apply();
+});
+sel.addEventListener('change', apply);
+document.getElementById('q').addEventListener('input', apply);
+function apply(){
+  var nq = norm(document.getElementById('q').value);
+  var crop = sel.value;
+  list = DATA.filter(function(d){
+    if (crop && d.c !== crop) return false;
+    if (kind && d.k !== kind) return false;
+    if (onlyImg && !d.img) return false;
+    if (nq && d._h.indexOf(nq) === -1) return false;
+    return true;
+  });
+  document.getElementById('count').textContent = 'المعروض: ' + Math.min(PAGE, list.length) + ' من ' + list.length + ' نتيجة';
+  document.getElementById('grid').innerHTML = '';
+  shown = 0;
+  more();
+}
+function card(d){
+  var url = 'crop.html?c=' + encodeURIComponent(d.ck) + '&d=' + encodeURIComponent(d.id);
+  var img = d.img ? '<img loading="lazy" decoding="async" src="' + d.img + '" alt="' + esc(d.n) + '">' : '<div class="noimg">من غير صورة</div>';
+  var b = (d.b && d.b.length) ? '<ul class="b">' + d.b.map(function(x){return '<li>'+esc(x)+'</li>';}).join('') + '</ul>' : '';
+  var t = d.t ? '<p class="treat">العلاج: ' + esc(d.t) + '</p>' : '';
+  var s = d.s ? '<p class="src">' + esc(d.s) + '</p>' : '';
+  return '<a class="card" href="' + url + '">' + img + '<div class="cbody">'
+       + (d.k ? '<span class="kind">' + esc(d.k) + '</span>' : '')
+       + '<h2>' + esc(d.n) + '</h2><p class="crop">' + esc(d.c) + (d.sc ? ' · ' + esc(d.sc) : '') + '</p>'
+       + b + t + s + '</div></a>';
+}
+function more(){
+  var grid = document.getElementById('grid');
+  var next = list.slice(shown, shown + PAGE);
+  grid.insertAdjacentHTML('beforeend', next.map(card).join(''));
+  shown += next.length;
+  var btn = document.getElementById('more');
+  btn.hidden = shown >= list.length;
+  btn.textContent = 'حمّل أكتر (' + Math.max(0, list.length - shown) + ' باقي)';
+  document.getElementById('count').textContent = 'المعروض: ' + shown + ' من ' + list.length + ' نتيجة';
+  if (!list.length) grid.innerHTML = '<div class="empty">مفيش نتيجة للفلتر ده. جرّب محصول تاني أو نوع تاني.</div>';
+}
+document.getElementById('more').addEventListener('click', more);
+window.addEventListener('scroll', function(){
+  if (shown >= list.length) return;
+  if (window.innerHeight + window.scrollY > document.body.offsetHeight - 900) more();
+});
+apply();
+</script>
+</body>
+</html>
+'''
+
+page = PAGE.replace('__DATA__', data_json).replace('__SRC__', src_json)
+io.open('library-diseases.html', 'w', encoding='utf-8').write(page)
+print('library-diseases.html: %d entries, %d sources, %d bytes' % (len(rows), len(src_rows), len(page)))
