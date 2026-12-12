@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 406,
+ "total": 407,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5326,6 +5326,16 @@
    "license_status": "clear",
    "note": "File:Phoma macdonaldii on sunflower plant - 2.jpg",
    "verify_url": "https://commons.wikimedia.org/wiki/File:Phoma_macdonaldii_on_sunflower_plant_-_2.jpg"
+  },
+  {
+   "crop": "cotton",
+   "entry": "اعفان-الجذور-وموت-البادرات",
+   "file": "images/disease-crops/cotton-root-rot-damping-off.jpg",
+   "source": "Bugwood / IPM Images — Clemson University - USDA Cooperative Extension Slide Series (imgnum 1436001)",
+   "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1436001",
+   "license_status": "Bugwood — استخدام تعليمي مع نسبة المصدر",
+   "note": "1536×1024 أصلية، من غير قص ولا تكبير؛ الصورة على القطن",
+   "verify_url": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1436001"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
