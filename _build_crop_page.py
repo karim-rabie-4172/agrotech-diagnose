@@ -64,8 +64,15 @@ def img_w(p):
     return w
 
 
+OWN_PREFIXES = ('images/gallery/', 'images/pests/', 'images/weeds/', 'images/photos/', 'images/disease-crops/')
+
+
 def ok_img(p):
-    return bool(p) and os.path.exists(p) and img_w(p) >= MINW
+    if not p or not os.path.exists(p.split('?')[0]):
+        return False
+    if p.split('?')[0].startswith(OWN_PREFIXES):
+        return True
+    return img_w(p) >= MINW
 
 try:
     VAR = json.load(io.open('data/img-variants.json', encoding='utf-8'))
