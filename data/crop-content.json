@@ -38817,6 +38817,30 @@
     "img_page": "",
     "symptoms_source": "",
     "differ": ""
+   },
+   {
+    "id": "العقدة-السوداء",
+    "name_ar": "العقدة السوداء",
+    "name_en": "Black knot",
+    "scientific": "Apiosporina morbosa (Dibotryon morbosum)",
+    "kind": "مرض فطري",
+    "symptoms": "نموات غير طبيعية على الأفرع والأغصان تتضخم كل سنة وقد تصل ٣٠ سم طولاً.\nفي أواخر الربيع تظهر على العقد نموات فطرية زيتونية اللون وأبواغ، ثم تصبح صلبة هشة سوداء في بقية الموسم.\nفي النهاية يحدث تحليق للفرع فيموت، والفطر يشتّي داخل العقد.",
+    "timing": "يظهر وينمو خلال الربيع والصيف، وأعراضه أوضح في أواخر الربيع وأوائل الصيف، ويشتد في المناطق الرطبة وفي الأفرع المجروحة.",
+    "control": {
+     "cultural": "تقليم العقد والأفرع المصابة وإزالتها وحرقها قبل بداية الموسم (القص ١٥-٢٠ سم تحت العقدة)، وتقليم لتحسين التهوية، وتجنب الجروح.",
+     "biological": "لا يذكر الدليل مكافحة حيوية محددة لهذا المرض.",
+     "chemical": "من المواد الفعالة المستخدمة: المستحضرات النحاسية ومبيدات الفطريات المسجلة على اللوزيات حسب بطاقة المستحضر، مع التركيز على فترة أواخر الشتاء وقبل التبرعم."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/plum-black-knot.jpg",
+    "img_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)",
+    "img_page": "6",
+    "symptoms_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)، ص6",
+    "img2": "",
+    "img3": "",
+    "differ": ""
    }
   ]
  },
@@ -42597,11 +42621,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/peach-phytophthora-crown-rot.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)",
+    "img_page": "9",
     "symptoms_source": "",
     "differ": ""
    },
@@ -42747,6 +42771,78 @@
     "img_source": "",
     "img_page": "",
     "symptoms_source": "",
+    "differ": ""
+   },
+   {
+    "id": "بق-البندق-البني-المرمر",
+    "name_ar": "بق البندق البني المرمر",
+    "name_en": "Brown marmorated stink bug",
+    "scientific": "Halyomorpha halys",
+    "kind": "حشرة",
+    "symptoms": "الحشرات الكاملة درعية الشكل (٢ سم) بنية مرقشة، بحافة ملساء بين العين وزاوية الصدر، وبقع بيضاء وبنية متبادلة على حافة البطن، وكل قرن استشعار فيه شريطان فاتحان.\nالحوريات لها أشرطة بيضاء على السيقان.\nضرر الثمار: تشوه وتفلطح (catface) ونزول صمغ وتصلب الأنسجة الداخلية (corky flesh).",
+    "timing": "ينشط من الربيع حتى الخريف، وأعداده تزداد على حدود البستان، ويهاجم الثمار في مرحلة النضج.",
+    "control": {
+     "cultural": "مسح صفوف حدود البستان لمتابعة الأعداد، وإزالة الحشائش والعوائل البديلة، وتقليل الكثافة.",
+     "biological": "المفترسات والطيور تقلل الأعداد، ويُحفظ دورها بتجنب الرش العشوائي.",
+     "chemical": "من المواد الفعالة المستخدمة: البيرثرويدات المسجلة على الخوخ عند الحاجة حسب بطاقة المستحضر."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/peach-brown-marmorated-stink-bug.jpg",
+    "img_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)",
+    "img_page": "10",
+    "symptoms_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)، ص10",
+    "img2": "",
+    "img3": "",
+    "differ": ""
+   },
+   {
+    "id": "حفار-قاعدة-الجذع",
+    "name_ar": "حفار الخوخ (حفار قاعدة الجذع)",
+    "name_en": "Peachtree borer",
+    "scientific": "Synanthedon exitiosa",
+    "kind": "حشرة",
+    "symptoms": "فراشات تشبه الدبابير، الأنثى داكنة أزرق بخطوط صفراء رفيعة، واليرقات كريمية اللون برأس بني داكن.\nاليرقات تهاجم عند قاعدة الجذع وتتغذى تحت القلف فتظهر كتل صمغية ونشارة بنية عند سطح التربة، وضعف عام وقد تجف الشجرة.",
+    "timing": "جيل واحد في السنة غالباً، واليرقات تنشط من الصيف حتى الربيع، وأشد الضرر على الأشجار الصغيرة.",
+    "control": {
+     "cultural": "فحص قاعدة الجذع دورياً وإزالة الأتربة عن منطقة التاج، وطلاء الجذع بالبلاستيك أو الحواجز لمنع وضع البيض، وإزالة الأشجار المصابة بشدة.",
+     "biological": "الطفيليات النيماتودية والفرمونات الجاذبة للفراشات تقلل الإصابة.",
+     "chemical": "من المواد الفعالة المستخدمة: المستحضرات المسجلة على منطقة الجذع حسب بطاقة المستحضر."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/peach-peachtree-borer.jpg",
+    "img_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)",
+    "img_page": "12",
+    "symptoms_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)، ص12",
+    "img2": "",
+    "img3": "",
+    "differ": ""
+   },
+   {
+    "id": "سوسة-البرقوق",
+    "name_ar": "سوسة البرقوق",
+    "name_en": "Plum curculio",
+    "scientific": "Conotrachelus nenuphar",
+    "kind": "حشرة",
+    "symptoms": "خنافس منقية صغيرة (٦ مم) بنية داكنة ببقع بيضاء أو رمادية وأربع نتوءات واضحة على غمد الأجنحة.\nاليرقات عديمة الأرجل رمادية بيضاء برأس بني.\nالأثر المميز جرح هلالي (١/٨ بوصة) على سطح الثمرة عند وضع البيض، ثم تعفن وتشوه وتساقط الثمار.",
+    "timing": "ينشط من الربيع بعد خروج الحشرات الكاملة من التربة، ويهاجم الثمار بعد العقد مباشرة.",
+    "control": {
+     "cultural": "جمع الثمار المتساقطة والتخلص منها، وحراثة التربة تحت الأشجار في الخريف، وتقليل المخلفات.",
+     "biological": "المفترسات الأرضية لليرقات ضمن برنامج متكامل.",
+     "chemical": "من المواد الفعالة المستخدمة: المستحضرات المسجلة عند ظهور الضرر أو عند بداية تغطية الثمار حسب بطاقة المستحضر."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/peach-plum-curculio.jpg",
+    "img_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)",
+    "img_page": "13",
+    "symptoms_source": "University of Kentucky Cooperative Extension — An IPM Scouting Guide for Common Problems of Peach in Kentucky (ID-260)، ص13",
+    "img2": "",
+    "img3": "",
     "differ": ""
    }
   ]
