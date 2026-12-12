@@ -258,43 +258,50 @@
       "trade": "أوبيرون SC%24",
       "active": "Spiromesifen",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروميسيفين"
      },
      {
       "trade": "أورتس سوبر EC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 1
+      "phi": 1,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "بيبرولورد SC%25",
       "active": "Buprofezin",
       "rate": "400 سم3/فدان",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "بيوبروفيزين"
      },
      {
       "trade": "بيروكسيم النصر EC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "سبينر SC%10",
       "active": "Abamectin",
       "rate": "10 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "سبينر-اكسترا EC%10",
       "active": "Abamectin",
       "rate": "10 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فوليتان اكسترا SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "فينبيروكسيميت"
      }
     ],
     "products_note": "",
@@ -427,36 +434,42 @@
       "trade": "دريم لاين EC %11.2",
       "active": "Acetamiprid 6.4% + Emamectin benzoate 4.8%",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد + إيماميكتين بنزوات"
      },
      {
       "trade": "دوجما EC %7.5",
       "active": "Acetamiprid 5% + Bifenthrin 2.5%",
-      "rate": "50 سم3/100 لتر ماء"
+      "rate": "50 سم3/100 لتر ماء",
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "دوجما بلس EC %7.5",
       "active": "Acetamiprid 5% + Bifenthrin 2.5%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "روبيك - اكسترا WP %50",
       "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "مافايلان SP % 20",
       "active": "Acetamiprid",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "هاي بيفل SP % 20",
       "active": "Acetamiprid",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "أسيتامبريد"
      }
     ],
     "products_note": "",
@@ -545,7 +558,8 @@
       "trade": "جرين تك SC % 48",
       "active": "Spinosad",
       "rate": "50 سم3/فدان (فقس حديث)",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "سبينوساد"
      }
     ],
     "products_note": "",
@@ -662,7 +676,8 @@
       "trade": "بندو - اكسترا EW % 10",
       "active": "Beta-Cyfluthrin",
       "rate": "60 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيتا سيفلوثرين"
      }
     ],
     "products_note": "",
@@ -933,49 +948,57 @@
       "trade": "ايزوپريد بلس WG %80",
       "active": "Sulfur",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "كبريت"
      },
      {
       "trade": "توباس EC % 10",
       "active": "Penconazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "بينكونازول"
      },
      {
       "trade": "تيبوكسيم SC %30",
       "active": "Kresoxim-methyl 15% + Tebuconazole 15%",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "جارودر WG %50",
       "active": "Trifloxystrobin",
       "rate": "17 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تريفلوكسيستروبين"
      },
      {
       "trade": "جرينز WG %50",
       "active": "Trifloxystrobin",
       "rate": "20 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تريفلوكسيستروبين"
      },
      {
       "trade": "سيفاجن WG%80",
       "active": "Sulfur",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "كبريت"
      },
      {
       "trade": "فابريك SC %30",
       "active": "Kresoxim-methyl 15% + Tebuconazole 15%",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "ميستك جولد EW %25",
       "active": "Tebuconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -1130,7 +1153,8 @@
       "trade": "ورماتين EC %5",
       "active": "Lufenuron",
       "rate": "160 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "لوفينورون"
      }
     ],
     "products_note": "",
@@ -1151,13 +1175,15 @@
       "trade": "انفكتوس WP %16",
       "active": "Dithianon 12% + Pyraclostrobin 4%",
       "rate": "150 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيراكلوستروبين"
      },
      {
       "trade": "تيمسبور WP%80",
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "مانكوزيب"
      }
     ],
     "products_note": "",
@@ -1564,7 +1590,8 @@
       "trade": "الإيفن FS%10",
       "active": "Fludioxonil 4% + Tebuconazole 6%",
       "rate": "2 سم3/1 لتر ماء (معاملة شتلات)",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "فلوديوكسونيل + تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -1927,43 +1954,50 @@
       "trade": "اسماصينج SC% 43",
       "active": "Tebuconazole",
       "rate": "15 سم3/لتر ماء (غمر شتلات) ثم الرش 150 سم3/100 لتر ماء بعد الزراعة بـ6 أسابيع ثم بنفس الجرعة بعد الأولى بـ6 أسابيع",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "تراست EW%25",
       "active": "Tebuconazole",
       "rate": "25 سم3/لتر ماء غمر الشتلات + رش 187.5 سم3/100 لتر ماء مرتين بعد 6 و12 أسبوع",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "تيبوزين EW% 25",
       "active": "Tebuconazole",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "دلتازول EC% 25",
       "active": "Tebuconazole",
       "rate": "25 سم3/لتر ماء (غمر شتلات) ثم الرش 187.5 سم3/100 لتر ماء بعد الزراعة بـ6 أسابيع ثم بنفس الجرعة بعد الأولى بـ6 أسابيع",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "سوبركور EC% 25",
       "active": "Tebuconazole",
       "rate": "25 سم3/لتر ماء غمر الشتلات + رش 187.5 سم3/100 لتر ماء مرتين بعد 6 و12 أسبوع",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "فوليكور EC% 25",
       "active": "Tebuconazole",
       "rate": "25 سم3/لتر ماء غمر الشتلات + رش 187.5 سم3/100 لتر ماء مرتين بعد 6 و12 أسبوع",
-      "phi": 28
+      "phi": 28,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "ميلدوزول EW% 25",
       "active": "Tebuconazole",
       "rate": "25 سم3/لتر ماء (غمر شتلات) ثم الرش 187.5 سم3/100 لتر ماء بعد الزراعة بـ6 أسابيع ثم بنفس الجرعة بعد الأولى بـ6 أسابيع",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -2412,13 +2446,15 @@
       "trade": "تانيس EC %25",
       "active": "Difenoconazole",
       "rate": "3 سم3/1 لتر ماء",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "دايفنج SC %40",
       "active": "Difenoconazole",
       "rate": "2 سم3/1 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ديفينوكونازول"
      }
     ],
     "products_note": "",
@@ -2922,67 +2958,78 @@
       "trade": "أرت كليم WG %5.7",
       "active": "Emamectin benzoate",
       "rate": "80 جم/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "امازين WG %9.1",
       "active": "Emamectin benzoate",
       "rate": "50 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "ايموزت WG %9.1",
       "active": "Emamectin benzoate",
       "rate": "50 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "بندريكا WG %5.7",
       "active": "Emamectin benzoate",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "بينومكت WG %9.1",
       "active": "Emamectin benzoate",
       "rate": "50 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "دوكارب WG %30",
       "active": "Indoxacarb",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "دوكساب WG %30",
       "active": "Indoxacarb",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "سياتس WG %5.7",
       "active": "Emamectin benzoate",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "فيردكت WG %9.1",
       "active": "Emamectin benzoate",
       "rate": "50 جم/فدان",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "كريستور SG %5",
       "active": "Emamectin benzoate",
       "rate": "80 جم/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "لينكارب SC %30",
       "active": "Indoxacarb",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      }
     ],
     "products_note": "",
@@ -4016,61 +4063,71 @@
       "trade": "افكت باور EC%5",
       "active": "Lambda-cyhalothrin",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "الكاب EC%5",
       "active": "Lambda-cyhalothrin",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "توب ستار EC%5",
       "active": "Lambda-cyhalothrin",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "ديوك-افكت EC%5",
       "active": "Lambda-cyhalothrin",
       "rate": "400 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "فلكسترين EC%20",
       "active": "Bifenthrin",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "بيفنثرين"
      },
      {
       "trade": "كونفور EC%5",
       "active": "Lambda-cyhalothrin",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "كيمست EC%5",
       "active": "Lambda-cyhalothrin",
       "rate": "200 سم3/فدان",
-      "phi": 70
+      "phi": 70,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "كيميست 10 EC%",
       "active": "Bifenthrin",
       "rate": "200 سم3/فدان",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "بيفنثرين"
      },
      {
       "trade": "كيميست EC%10",
       "active": "Bifenthrin",
       "rate": "200 سم3/فدان",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "بيفنثرين"
      },
      {
       "trade": "هفتسرين EC%20",
       "active": "Bifenthrin",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "بيفنثرين"
      }
     ],
     "products_note": "",
@@ -4091,19 +4148,22 @@
       "trade": "ران واى SC%25",
       "active": "Buprofezin",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيوبروفيزين"
      },
      {
       "trade": "هاى ليف SP%20",
       "active": "Acetamiprid",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "هيروانول SC%30",
       "active": "Etofenprox",
       "rate": "250 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيتوفينبروكس"
      }
     ],
     "products_note": "",
@@ -4432,58 +4492,68 @@
       "trade": "اكس فاكتور SC%50",
       "active": "Azoxystrobin 20% + Fluazinam 30%",
       "rate": "500 سم3/طن درنات",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أزوكسيستروبين + فلوزينام"
      },
      {
       "trade": "اميستو SC%25",
       "active": "Azoxystrobin",
       "rate": "1 لتر/طن درنات",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "ايستميست FS%5",
       "active": "Penflufen",
       "rate": "40 سم3/100 كجم درنات",
-      "phi": 65
+      "phi": 65,
+      "active_ar": "بنفلوفين"
      },
      {
       "trade": "بيوكونترول T34 WP%12",
       "active": "Trichoderma asperellum",
-      "rate": "250 جم/طن درنات"
+      "rate": "250 جم/طن درنات",
+      "active_ar": "ترايكوديرما أسبرلوم"
      },
      {
       "trade": "دريفت FS%11",
       "active": "Azoxystrobin 6.6% + Fludioxonil 1.1% + Metalaxyl-M 3.3%",
       "rate": "400 سم3/طن درنات",
-      "phi": 70
+      "phi": 70,
+      "active_ar": "أزوكسيستروبين + فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "سيرينتاد أسو SC%1.34",
       "active": "Bacillus subtilis",
-      "rate": "2 لتر/فدان"
+      "rate": "2 لتر/فدان",
+      "active_ar": "باسيلس سبتيليس"
      },
      {
       "trade": "سيلبست FS%10",
       "active": "Fludioxonil",
       "rate": "200 سم3/طن درنات",
-      "phi": 6
+      "phi": 6,
+      "active_ar": "فلوديوكسونيل"
      },
      {
       "trade": "فرمود WP%56",
       "active": "Hymexazol 16% + Thiophanate-methyl 40%",
       "rate": "1 جم/لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "هايميكسازول + ثيوفانات ميثيل"
      },
      {
       "trade": "كرونزماكس بوتيتو FS%42",
       "active": "Fludioxonil 8.4% + Thiamethoxam 33.6%",
       "rate": "240 سم3/طن درنات",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "فلوديوكسونيل + ثياميثوكسام"
      },
      {
       "trade": "مومنتو SC%25",
       "active": "Pencycuron",
-      "rate": "1 سم3/كجم درنات"
+      "rate": "1 سم3/كجم درنات",
+      "active_ar": "بنسيكيورون"
      }
     ],
     "products_note": "",
@@ -5602,7 +5672,8 @@
       "conc": "70",
       "rate": "لرت ماء100/ جم175 (tribasic) WG يور 1386",
       "phi": 3,
-      "reg_no": "1386"
+      "reg_no": "1386",
+      "active_ar": "كبريتات النحاس القاعدية"
      },
      {
       "trade": "—",
@@ -5618,145 +5689,169 @@
       "trade": "اكاجن برو WG 52.5%",
       "active": "Cymoxanil 30% + Famoxadone 22.5%",
       "rate": "40 جم/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "سيموكسانيل + فاموكسادون"
      },
      {
       "trade": "اكوافيل EW %50",
       "active": "Dimethomorph",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "دايميثومورف"
      },
      {
       "trade": "التراميسك SE %29.78",
       "active": "Tetraconazole 2.09% + Chlorothalonil 27.69%",
       "rate": "250 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيتراكونازول + كلوروثالونيل"
      },
      {
       "trade": "انتيمو تريكس WG %52.5",
       "active": "Cymoxanil 30% + Famoxadone 22.5%",
       "rate": "40 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سيموكسانيل + فاموكسادون"
      },
      {
       "trade": "اندك WP%77",
       "active": "Copper hydroxide",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "هيدروكسيد النحاس"
      },
      {
       "trade": "اندول WP%80",
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "اويتيما EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 4
+      "phi": 4,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "اي بي كور WP%72",
       "active": "Cymoxanil 8% + Mancozeb 64%",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "سيموكسانيل + مانكوزيب"
      },
      {
       "trade": "ايرون WG%48.9",
       "active": "Copper hydroxide 24.5% + Copper oxychloride 24.4%",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيدروكسيد النحاس + أوكسي كلوريد النحاس"
      },
      {
       "trade": "ايمثان WG%75",
       "active": "Mancozeb",
       "rate": "200 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "باريدوم WG%18.7",
       "active": "Dimethomorph 12% + Pyraclostrobin 6.7%",
       "rate": "200 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "دايميثومورف + بيراكلوستروبين"
      },
      {
       "trade": "بروكسانيل SC%45",
       "active": "Cymoxanil 5% + Propamocarb hydrochloride 40%",
       "rate": "250 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "سيموكسانيل"
      },
      {
       "trade": "بنج WG %75",
       "active": "Tebucanozole 50% + Trifloxystrobin 25%",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيبوكونازول + تريفلوكسيستروبين"
      },
      {
       "trade": "بوليرام (دى اف) DF%80",
       "active": "Metiram",
       "rate": "200 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "ميتيرام"
      },
      {
       "trade": "بيلنكوبت WP%40",
       "active": "Iminoctadine tris (albesilate)",
       "rate": "100 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمينوكتادين"
      },
      {
       "trade": "ترايدكس WP %80",
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "ترايدكس سوبر WG%75",
       "active": "Mancozeb",
       "rate": "200 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "توليدو SC %43",
       "active": "Tebucanozole",
       "rate": "35 جم/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "جليندر EW %40",
       "active": "Difenoconazole",
       "rate": "35 جم/100 لتر ماء",
-      "phi": 4
+      "phi": 4,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "جينكس WP%72",
       "active": "Mancozeb 64% + Metalaxyl 8%",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "مانكوزيب + ميتالاكسيل"
      },
      {
       "trade": "دارجوكين WG %52.5",
       "active": "Cymoxanil 30% + Famoxadone 22.5%",
       "rate": "40 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سيموكسانيل + فاموكسادون"
      },
      {
       "trade": "كرندل WP %75",
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "نافيلون ستار EC %11.2",
       "active": "Dimethomorph 7.2% + Pyraclostrobin 4%",
       "rate": "250 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "دايميثومورف + بيراكلوستروبين"
      },
      {
       "trade": "وارث WP%72",
       "active": "Mancozeb 64% + Metalaxyl 8%",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "مانكوزيب + ميتالاكسيل"
      }
     ],
     "products_note": "",
@@ -6693,37 +6788,43 @@
       "trade": "أجريڤورون EC%5",
       "active": "Lufenuron",
       "rate": "160 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "أفوست WG%30",
       "active": "Indoxacarb",
       "rate": "50 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "اجرى اندوكس EC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بينى SC%9",
       "active": "Emamectin benzoate 1.5% + Indoxacarb 7.5%",
       "rate": "200 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيماميكتين بنزوات + إندوكساكارب"
      },
      {
       "trade": "تريسر SC%24",
       "active": "Spinosad",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "روجاسين SC%48",
       "active": "Spinosad",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبينوساد"
      }
     ],
     "products_note": "",
@@ -7249,13 +7350,15 @@
       "trade": "أشور FS%22",
       "active": "Fludioxonil 2% + Thiamethoxam 20%",
       "rate": "3 سم3/كجم تقاوى",
-      "phi": 70
+      "phi": 70,
+      "active_ar": "فلوديوكسونيل + ثياميثوكسام"
      },
      {
       "trade": "كورنر FS%27",
       "active": "Difenoconazole 2.2% + Fludioxonil 2.2% + Thiamethoxam 22.6%",
       "rate": "3 سم3/كجم تقاوى",
-      "phi": 70
+      "phi": 70,
+      "active_ar": "ديفينوكونازول + فلوديوكسونيل + ثياميثوكسام"
      }
     ],
     "products_note": "",
@@ -7491,25 +7594,29 @@
       "trade": "بروميتا SC %36",
       "active": "Chlorfenapyr",
       "rate": "55 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "تسانص SC %24",
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "توماجا EC %10.1",
       "active": "Abamectin 1.3% + Bifenthrin 8.8%",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين + بيفنثرين"
      },
      {
       "trade": "صيلبا SC %36",
       "active": "Chlorfenapyr",
       "rate": "55 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "بروميتا",
@@ -7649,7 +7756,8 @@
       "trade": "رايتنج WG %5.7",
       "active": "Emamectin benzoate",
       "rate": "60 جم/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "إيمامكتين بنزوات"
      }
     ],
     "products_note": "",
@@ -7867,19 +7975,22 @@
       "trade": "ايجى زول EC%25",
       "active": "Propiconazole",
       "rate": "200 سم3/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "تليفريك WG%50",
       "active": "Trifloxystrobin",
       "rate": "20 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "تريفلوكسيستروبين"
      },
      {
       "trade": "جيناكون WG% 18.7",
       "active": "Dimethomorph 12% + Pyraclostrobin 6.7%",
       "rate": "100 جم/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "دايميثومورف + بيراكلوستروبين"
      },
      {
       "trade": "إيجى زول",
@@ -7938,13 +8049,15 @@
       "trade": "أزورين SC %25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "الاباما WG %75",
       "active": "Tebuconazole 10% + Sulfur 65%",
       "rate": "175 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيبوكونازول + كبريت"
      }
     ],
     "products_note": "",
@@ -8036,7 +8149,8 @@
       "trade": "بينكرافت SL %24",
       "active": "Oxamyl",
       "rate": "3 لتر/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أوكساميل"
      }
     ],
     "products_note": "",
@@ -8104,18 +8218,21 @@
       "trade": "دوجما EC %7.5",
       "active": "Acetamiprid 5% + Bifenthrin 2.5%",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "دوجما بلس EC %7.5",
       "active": "Acetamiprid 5% + Bifenthrin 2.5%",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "روبيك WP %50",
       "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
-      "rate": "25 جم/100 لتر ماء"
+      "rate": "25 جم/100 لتر ماء",
+      "active_ar": "أسيتامبريد + بيفنثرين"
      }
     ],
     "products_note": "",
@@ -10598,7 +10715,8 @@
       "trade": "سوبر توكس سبيشيال SC%37",
       "active": "Bifenthrin 24.7% + Clothianidin 12.3%",
       "rate": "200 سم3/فدان (صوب)",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيفنثرين + كلوثيانيدين"
      }
     ],
     "products_note": "",
@@ -10859,13 +10977,15 @@
      {
       "trade": "روبيك WP %50",
       "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
-      "rate": "25 جم/100 لتر ماء"
+      "rate": "25 جم/100 لتر ماء",
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "فلكس - اكسترا SC % 15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "إندوكساكارب"
      }
     ],
     "products_note": "",
@@ -13298,7 +13418,8 @@
       "conc": "189",
       "rate": "1سم/3لرت ماء",
       "phi": 45,
-      "reg_no": "30"
+      "reg_no": "30",
+      "active_ar": "هيميكسازول ألومنيوم"
      },
      {
       "trade": "بيومكتني",
@@ -14032,7 +14153,8 @@
       "conc": "70",
       "rate": "لرت ماء100/ جم175 (tribasic)",
       "phi": 7,
-      "reg_no": "1386"
+      "reg_no": "1386",
+      "active_ar": "كبريتات النحاس القاعدية"
      },
      {
       "trade": "نيوروان",
@@ -14494,7 +14616,8 @@
      {
       "trade": "ابيرم WP%13",
       "active": "Bacillus amyloliquefaciens",
-      "rate": "155 جم/فدان (معاملة تربة)"
+      "rate": "155 جم/فدان (معاملة تربة)",
+      "active_ar": "باسيلس أميلوليكويفاشينس (بكتيريا)"
      }
     ],
     "products_note": "",
@@ -14968,79 +15091,92 @@
       "trade": "أجرى WG%50",
       "active": "Bacillus thuringiensis",
       "rate": "500 جم/فدان",
-      "phi": 1
+      "phi": 1,
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "أفيرم SG%5",
       "active": "Emamectin benzoate",
       "rate": "120 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيماميكتين بنزوات"
      },
      {
       "trade": "ابكار SC%18.5",
       "active": "Abamectin 3.3% + Thiamethoxam 15.2%",
       "rate": "240 سم3/فدان (صوب)",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين + ثياميثوكسام"
      },
      {
       "trade": "افيسكت WG%75",
       "active": "Thiocyclam hydrogen oxalate",
       "rate": "325 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوسيكلام"
      },
      {
       "trade": "اكيو EC%10",
       "active": "Novaluron",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "نوفالورون"
      },
      {
       "trade": "الفريدى SC%24",
       "active": "Metaflumizone",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ميتافلوميزون"
      },
      {
       "trade": "اندوبريم WG%30",
       "active": "Indoxacarb",
       "rate": "15 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بالكربتس EC%10",
       "active": "Hexaflumuron",
       "rate": "200 جم/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "هيكسافلومورون"
      },
      {
       "trade": "تاكومى WG%20",
       "active": "Flubendiamide",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "فلوبيندياميد"
      },
      {
       "trade": "تريجارد WP%75",
       "active": "Cyromazine",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سيرومازين"
      },
      {
       "trade": "تكنو اندوكس SC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "تويست رايد SP%40",
       "active": "Acetamiprid",
       "rate": "20 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "فوليام فليكس WG%40",
       "active": "Chlorantraniliprole 20% + Thiamethoxam 20%",
       "rate": "80 جم/فدان (صوب)",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلورانترانيليبريل + ثياميثوكسام"
      }
     ],
     "products_note": "",
@@ -15764,49 +15900,57 @@
       "trade": "اكيوت WG%5.7",
       "active": "Emamectin benzoate",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيماميكتين بنزوات"
      },
      {
       "trade": "بيليو EC%50",
       "active": "Pyridalyl",
       "rate": "100 سم3/فدان",
-      "phi": 2
+      "phi": 2,
+      "active_ar": "بيريداليل"
      },
      {
       "trade": "تاكومى WG%20",
       "active": "Flubendiamide",
       "rate": "100 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "فلوبيندياميد"
      },
      {
       "trade": "تريسر SC%24",
       "active": "Spinosad",
       "rate": "50 سم3/فدان (فقس حديث)",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "جردانو EC%5",
       "active": "Lufenuron",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 6
+      "phi": 6,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "ديفلوريت WP%25",
       "active": "Diflubenzuron",
       "rate": "70 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ديفلوبينزورون"
      },
      {
       "trade": "رتش SC%24",
       "active": "Methoxyfenozide",
       "rate": "37.5 سم3/100 لتر ماء",
-      "phi": 2
+      "phi": 2,
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "روكسى EC%10",
       "active": "Novaluron",
       "rate": "200 سم3/فدان",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "نوفالورون"
      }
     ],
     "products_note": "",
@@ -15887,7 +16031,8 @@
       "conc": "1.9",
       "rate": "250سم/3فدان",
       "phi": 3,
-      "reg_no": "1237"
+      "reg_no": "1237",
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "بينى",
@@ -15969,37 +16114,43 @@
       "trade": "أفيرم SG%5",
       "active": "Emamectin benzoate",
       "rate": "80 جم/فدان",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "إيماميكتين بنزوات"
      },
      {
       "trade": "اكيو EC%10",
       "active": "Novaluron",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "نوفالورون"
      },
      {
       "trade": "ايبزو WG%30",
       "active": "Indoxacarb",
       "rate": "60 جم/فدان",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بينى SC%9",
       "active": "Emamectin benzoate 1.5% + Indoxacarb 7.5%",
       "rate": "150 سم3/فدان",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "إيماميكتين بنزوات + إندوكساكارب"
      },
      {
       "trade": "سندر EC%5",
       "active": "Esfenvalerate",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 6
+      "phi": 6,
+      "active_ar": "إسفينفاليرات"
      },
      {
       "trade": "مولتريس SC%22",
       "active": "Metaflumizone",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "ميتافلوميزون"
      }
     ],
     "products_note": "",
@@ -16431,7 +16582,7 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
+    "products_note": "توصيات لجنة المبيدات اللي في بيانات الموقع مفيهاش ولا مستحضر للمجموعة البكتيرية على أي محصول (المجموعات الموجودة: حشرات، فطريات، حشائش، أكاروسات، نيماتودا) — عشان كده الخانة فاضية، مش صفر.",
     "img": "images/disease-crops/tomato-canker.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 132"
@@ -16447,7 +16598,7 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
+    "products_note": "توصيات لجنة المبيدات اللي في بيانات الموقع مفيهاش ولا مستحضر للمجموعة البكتيرية على أي محصول (المجموعات الموجودة: حشرات، فطريات، حشائش، أكاروسات، نيماتودا) — عشان كده الخانة فاضية، مش صفر.",
     "img": "images/disease-crops/tomato-pith-necrosis.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 136"
@@ -16463,7 +16614,7 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
+    "products_note": "توصيات لجنة المبيدات اللي في بيانات الموقع مفيهاش ولا مستحضر للمجموعة البكتيرية على أي محصول (المجموعات الموجودة: حشرات، فطريات، حشائش، أكاروسات، نيماتودا) — عشان كده الخانة فاضية، مش صفر.",
     "img": "images/disease-crops/tomato-speck.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 138"
@@ -16479,7 +16630,7 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
+    "products_note": "توصيات لجنة المبيدات اللي في بيانات الموقع مفيهاش ولا مستحضر للمجموعة البكتيرية على أي محصول (المجموعات الموجودة: حشرات، فطريات، حشائش، أكاروسات، نيماتودا) — عشان كده الخانة فاضية، مش صفر.",
     "img": "images/disease-crops/tomato-soft-rot.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 134"
@@ -16500,35 +16651,40 @@
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
       "phi": 5,
-      "page": 81
+      "page": 81,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "اروميل ناسص WP%50",
       "active": "Copper oxychloride 35% + Metalaxyl 15%",
       "rate": "150 جم/100 لتر ماء",
       "phi": 21,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس + ميتالاكسيل"
      },
      {
       "trade": "ازوستار SC%25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "اناكوب SC%69",
       "active": "Copper oxychloride",
       "rate": "200 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "أوين SC%72",
       "active": "Chlorothalonil",
       "rate": "350 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "كلوروثالونيل"
      }
     ],
     "products_note": "مستحضرات مسجّلة على الطماطم ضد «الندوة المبكرة (البدرية)» (ص 81) — يعني مسجّلة على الطماطم للمجموعة دي، مش باسم المرض ده تحديداً.",
@@ -16552,35 +16708,40 @@
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
       "phi": 5,
-      "page": 81
+      "page": 81,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "اروميل ناسص WP%50",
       "active": "Copper oxychloride 35% + Metalaxyl 15%",
       "rate": "150 جم/100 لتر ماء",
       "phi": 21,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس + ميتالاكسيل"
      },
      {
       "trade": "ازوستار SC%25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "اناكوب SC%69",
       "active": "Copper oxychloride",
       "rate": "200 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "أوين SC%72",
       "active": "Chlorothalonil",
       "rate": "350 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "كلوروثالونيل"
      }
     ],
     "products_note": "مستحضرات مسجّلة على الطماطم ضد «الندوة المبكرة (البدرية)» (ص 81) — يعني مسجّلة على الطماطم للمجموعة دي، مش باسم المرض ده تحديداً.",
@@ -16604,35 +16765,40 @@
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
       "phi": 5,
-      "page": 81
+      "page": 81,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "اروميل ناسص WP%50",
       "active": "Copper oxychloride 35% + Metalaxyl 15%",
       "rate": "150 جم/100 لتر ماء",
       "phi": 21,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس + ميتالاكسيل"
      },
      {
       "trade": "ازوستار SC%25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "اناكوب SC%69",
       "active": "Copper oxychloride",
       "rate": "200 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "أوين SC%72",
       "active": "Chlorothalonil",
       "rate": "350 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "كلوروثالونيل"
      }
     ],
     "products_note": "مستحضرات مسجّلة على الطماطم ضد «الندوة المبكرة (البدرية)» (ص 81) — يعني مسجّلة على الطماطم للمجموعة دي، مش باسم المرض ده تحديداً.",
@@ -16656,35 +16822,40 @@
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
       "phi": 5,
-      "page": 81
+      "page": 81,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "اروميل ناسص WP%50",
       "active": "Copper oxychloride 35% + Metalaxyl 15%",
       "rate": "150 جم/100 لتر ماء",
       "phi": 21,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس + ميتالاكسيل"
      },
      {
       "trade": "ازوستار SC%25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "اناكوب SC%69",
       "active": "Copper oxychloride",
       "rate": "200 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "أوين SC%72",
       "active": "Chlorothalonil",
       "rate": "350 سم3/100 لتر ماء",
       "phi": 3,
-      "page": 81
+      "page": 81,
+      "active_ar": "كلوروثالونيل"
      }
     ],
     "products_note": "مستحضرات مسجّلة على الطماطم ضد «الندوة المبكرة (البدرية)» (ص 81) — يعني مسجّلة على الطماطم للمجموعة دي، مش باسم المرض ده تحديداً.",
@@ -16708,35 +16879,40 @@
       "active": "Metalaxyl-M",
       "rate": "200 سم3/100 لتر ماء",
       "phi": 45,
-      "page": 79
+      "page": 79,
+      "active_ar": "ميتالاكسيل إم"
      },
      {
       "trade": "دوفيكس SC%50",
       "active": "Azoxystrobin 20% + Tebuconazole 30%",
       "rate": "1 سم3/لتر ماء",
       "phi": 45,
-      "page": 79
+      "page": 79,
+      "active_ar": "أزوكسيستروبين + تيبوكونازول"
      },
      {
       "trade": "ريستارت WP%56",
       "active": "Hymexazol 16% + Thiophanate-methyl 40%",
       "rate": "400 جم/فدان",
       "phi": 45,
-      "page": 79
+      "page": 79,
+      "active_ar": "هايميكسازول + ثيوفانات ميثيل"
      },
      {
       "trade": "سافو EW%25",
       "active": "Tebuconazole",
       "rate": "50 سم3/100 لتر ماء",
       "phi": 60,
-      "page": 79
+      "page": 79,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "مونك WP%25",
       "active": "Flutolanil",
       "rate": "3 جم/كجم بذرة",
       "phi": null,
-      "page": 79
+      "page": 79,
+      "active_ar": "فلوتولانيل"
      }
     ],
     "products_note": "مستحضرات مسجّلة على الطماطم ضد «أعفان الجذور وموت البادرات» (ص 79) — يعني مسجّلة على الطماطم للمجموعة دي، مش باسم المرض ده تحديداً.",
@@ -16835,13 +17011,15 @@
      {
       "trade": "بيوكنترول T34 WP % 12",
       "active": "Trichoderma asperellum",
-      "rate": "2 جم/كجم تقاوى"
+      "rate": "2 جم/كجم تقاوى",
+      "active_ar": "ترايكوديرما أسبرلوم"
      },
      {
       "trade": "هاتريك FS%6",
       "active": "Tebuconazole",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 50
+      "phi": 50,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "—",
@@ -17030,19 +17208,22 @@
      {
       "trade": "اكتارا WG %25",
       "active": "Thiamethoxam",
-      "rate": "80 جم/فدان (صوب)"
+      "rate": "80 جم/فدان (صوب)",
+      "active_ar": "ثياميثوكسام"
      },
      {
       "trade": "سوبرتوكس -1 SC%48",
       "active": "Clothianidin",
       "rate": "200 سم3/فدان (صوب)",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "كلوثيانيدين"
      },
      {
       "trade": "موتيب WG %50",
       "active": "Pirimicarb",
       "rate": "200 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريميكارب"
      }
     ],
     "products_note": "",
@@ -17100,7 +17281,8 @@
       "trade": "فابريك SC%30",
       "active": "Kresoxim-methyl 15% + Tebuconazole 15%",
       "rate": "35 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -17420,7 +17602,8 @@
       "trade": "راييت SC%12",
       "active": "Spinetoram",
       "rate": "100 سم3/فدان",
-      "phi": 6
+      "phi": 6,
+      "active_ar": "سبينيتورام"
      },
      {
       "trade": "اكتارا",
@@ -17472,19 +17655,22 @@
       "trade": "اكثار WG%25",
       "active": "Thiamethoxam",
       "rate": "80 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثياميثوكسام"
      },
      {
       "trade": "جات فاست-اكسترا SC%12",
       "active": "Abamectin 2% + Thiamethoxam 10%",
       "rate": "200 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين + ثياميثوكسام"
      },
      {
       "trade": "كوفكس SC%24",
       "active": "Spiromesifen",
       "rate": "240 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروميسيفين"
      }
     ],
     "products_note": "",
@@ -17563,13 +17749,15 @@
       "trade": "فاست مايت WG%50",
       "active": "Bifenazate",
       "rate": "35 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيفينازات"
      },
      {
       "trade": "مايت SC%24",
       "active": "Bifenazate",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "بيفينازات"
      }
     ],
     "products_note": "",
@@ -17608,43 +17796,50 @@
       "trade": "أفنجي WG%40",
       "active": "Dinotefuran",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "دينوتيفوران"
      },
      {
       "trade": "ران واى SC%25",
       "active": "Buprofezin",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيوبروفيزين"
      },
      {
       "trade": "سكار بلس SC%30",
       "active": "Bifenthrin 10% + Imidacloprid 20%",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيفنثرين + إيميداكلوبريد"
      },
      {
       "trade": "سوبر توكس SC%48",
       "active": "Clothianidin",
       "rate": "200 سم3/فدان",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "كلوثيانيدين"
      },
      {
       "trade": "شيونك SC%35",
       "active": "Imidacloprid",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "إيميداكلوبريد"
      },
      {
       "trade": "شيونك بلس SC%35",
       "active": "Imidacloprid",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "إيميداكلوبريد"
      },
      {
       "trade": "لوكسا بلس SC%48",
       "active": "Clothianidin",
       "rate": "200 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "كلوثيانيدين"
      }
     ],
     "products_note": "",
@@ -17669,13 +17864,15 @@
       "trade": "فاست مايت WG%50",
       "active": "Bifenazate",
       "rate": "35 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيفينازات"
      },
      {
       "trade": "كوبر SC%37",
       "active": "Bifenthrin 24.7% + Clothianidin 12.3%",
       "rate": "200 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيفنثرين + كلوثيانيدين"
      },
      {
       "trade": "فاست مايت",
@@ -17819,7 +18016,8 @@
       "trade": "أورى توب SC %32.5",
       "active": "Azoxystrobin 20% + Difenoconazole 12.5%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول"
      }
     ],
     "products_note": "",
@@ -17861,7 +18059,8 @@
       "trade": "روبيك WP %50",
       "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد + بيفنثرين"
      }
     ],
     "products_note": "",
@@ -18185,13 +18384,15 @@
       "trade": "أبهولد SC% 36",
       "active": "Spinetoram 6% + Methoxyfenozide 30%",
       "rate": "100 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبينيتورام + ميثوكسي فينوزيد"
      },
      {
       "trade": "فينوزيد SC %24",
       "active": "Methoxyfenozide",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "ميثوكسي فينوزيد"
      }
     ],
     "products_note": "",
@@ -18216,7 +18417,8 @@
       "trade": "تانجى WG %75",
       "active": "Tebuconazole 50% + Trifloxystrobin 25%",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "تيبوكونازول + تريفلوكسيستروبين"
      }
     ],
     "products_note": "",
@@ -18300,14 +18502,16 @@
       "active": "Dimethomorph",
       "rate": "250 سم3/100 لتر ماء",
       "phi": 7,
-      "page": 181
+      "page": 181,
+      "active_ar": "دايميثومورف"
      },
      {
       "trade": "أجرويج WG % 50",
       "active": "Dimethomorph",
       "rate": "50 جم/100 لتر ماء",
       "phi": 7,
-      "page": 181
+      "page": 181,
+      "active_ar": "دايميثومورف"
      }
     ],
     "products_note": "المستحضرين من توصيات لجنة المبيدات على الكرنب، ص ١٨١.",
@@ -18395,13 +18599,15 @@
       "trade": "بيكا SC %30",
       "active": "Chlorfenapyr 20% + Pyriproxyfen 10%",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلورفينابير + بيريبروكسيفين"
      },
      {
       "trade": "جرينتون SC %30",
       "active": "Chlorfenapyr 20% + Pyriproxyfen 10%",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "كلورفينابير + بيريبروكسيفين"
      }
     ],
     "products_note": "",
@@ -18453,7 +18659,8 @@
       "trade": "كلوز SC %24",
       "active": "Sulfoxaflor",
       "rate": "40 سم3/فدان",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "سلفوكسافلور"
      }
     ],
     "products_note": "",
@@ -18478,85 +18685,99 @@
       "trade": "أكيسوس EC% 1.9",
       "active": "Emamectin benzoate",
       "rate": "250 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "اجروفنك SC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "استراكلين WG%5.7",
       "active": "Emamectin benzoate",
       "rate": "80 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "افيرم SG%5",
       "active": "Emamectin benzoate",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "اندروسل EC%1.9",
       "active": "Emamectin benzoate",
       "rate": "150 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "بروميد SG%5",
       "active": "Emamectin benzoate",
       "rate": "60 جم/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "بندو اكسترا EC%10",
       "active": "Beta cyfluthrin",
       "rate": "60 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيتا سيفلوثرين"
      },
      {
       "trade": "بولوائد SC%15",
       "active": "Indoxacarb",
       "rate": "100 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بيكسل SC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "تلمب EC%2.5",
       "active": "Deltamethrin",
       "rate": "150 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "دلتامثرين"
      },
      {
       "trade": "دياكوكس SC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "رادينت SC%12",
       "active": "Spinetoram",
       "rate": "35 سم3/فدان",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "سبينيتورام"
      },
      {
       "trade": "روتوفوكس EC%5",
       "active": "Deltamethrin",
       "rate": "100 سم3/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "دلتامثرين"
      },
      {
       "trade": "ياما EC% 1.9",
       "active": "Emamectin benzoate",
       "rate": "250 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "أفريم",
@@ -18673,7 +18894,8 @@
       "active": "Tebuconazole 50% + Trifloxystrobin 25%",
       "rate": "25 جم/100 لتر ماء",
       "phi": 60,
-      "page": 182
+      "page": 182,
+      "active_ar": "تيبوكونازول + تريفلوكسيستروبين"
      }
     ],
     "products_note": "المستحضر مسجّل على أعفان الجذور وموت البادرات في الكرنب (ص ١٨٢)، مش على التبقع الحلقي؛ بيتحط هنا لأنه فيه مادتين من برنامج م. كريم.",
@@ -19093,43 +19315,50 @@
       "trade": "اورست SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "برنس EC%10",
       "active": "Hexythiazox",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "تشكمان SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "راجنو SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "سيلفرونا SC%20",
       "active": "Cyflumetofen",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سيفلوميتوفين"
      },
      {
       "trade": "شونجدون SC%10",
       "active": "Abamectin",
       "rate": "10 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "هايمون WP%25",
       "active": "Buprofezin",
       "rate": "100 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيوبروفيزين"
      }
     ],
     "products_note": "",
@@ -19174,7 +19403,8 @@
       "trade": "ابيدون EC%2.3",
       "active": "Emamectin benzoate",
       "rate": "250 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إيمامكتين بنزوات"
      }
     ],
     "products_note": "",
@@ -19413,13 +19643,15 @@
       "trade": "استيصن WG %70",
       "active": "Acetamiprid",
       "rate": "50 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "اسياتشو WG %70",
       "active": "Acetamiprid",
       "rate": "50 جم/فدان",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "أسيتامبريد"
      }
     ],
     "products_note": "",
@@ -19477,7 +19709,8 @@
       "trade": "أيبدون EC %2.3",
       "active": "Emamectin benzoate",
       "rate": "250 سم3/فدان",
-      "phi": 1
+      "phi": 1,
+      "active_ar": "إيمامكتين بنزوات"
      }
     ],
     "products_note": "",
@@ -19507,7 +19740,8 @@
       "form": "WP",
       "conc": "40",
       "rate": "250جم /فدان 3176",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "بينوكسولام"
      },
      {
       "trade": "2 % 50.5",
@@ -19677,7 +19911,8 @@
       "trade": "كوبرال 84.3 WP%",
       "active": "Copper oxychloride",
       "rate": "1 كجم/فدان",
-      "phi": 16
+      "phi": 16,
+      "active_ar": "أوكسي كلوريد النحاس"
      }
     ],
     "products_note": "",
@@ -19699,25 +19934,29 @@
       "trade": "أكسترا كاب GR%10",
       "active": "Ethoprophos",
       "rate": "3 كجم/فدان",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "إيثوبروفوس"
      },
      {
       "trade": "ايركاب GR%10",
       "active": "Ethoprophos",
       "rate": "3 كجم/فدان",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "إيثوبروفوس"
      },
      {
       "trade": "ميريتان - إس GR%10",
       "active": "Ethoprophos",
       "rate": "3 كجم/فدان",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "إيثوبروفوس"
      },
      {
       "trade": "ميريتان GR%10",
       "active": "Ethoprophos",
       "rate": "3 كجم/فدان",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "إيثوبروفوس"
      }
     ],
     "products_note": "",
@@ -19738,43 +19977,50 @@
       "trade": "بيم WP%75",
       "active": "Tricyclazole",
       "rate": "100 جم/فدان (رشتين)",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "ترايسيكلازول"
      },
      {
       "trade": "دك كوب جولد SL%23.5",
       "active": "Copper sulfate Pentahydrate",
       "rate": "1 لتر/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "كبريتات النحاس المائية"
      },
      {
       "trade": "سانتا - رول EC%40",
       "active": "Isoprothiolane",
       "rate": "400 سم3/فدان (رشتين)",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أيزوبروثيولان"
      },
      {
       "trade": "فرايكو SC%40",
       "active": "Tricyclazole",
       "rate": "200 سم3/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "ترايسيكلازول"
      },
      {
       "trade": "فوجى وان EC%40",
       "active": "Isoprothiolane",
       "rate": "400 سم3/فدان (رشتين)",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أيزوبروثيولان"
      },
      {
       "trade": "ليدر EC%45",
       "active": "Prochloraz",
       "rate": "400 سم3/100 لتر ماء",
-      "phi": 1
+      "phi": 1,
+      "active_ar": "بروكلوراز"
      },
      {
       "trade": "نصرسيلازول WP%75",
       "active": "Tricyclazole",
       "rate": "100 جم/فدان (رشتين)",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "ترايسيكلازول"
      }
     ],
     "products_note": "",
@@ -19807,7 +20053,8 @@
       "form": "SC",
       "conc": "10",
       "rate": "160سم/3فدان",
-      "phi": 110
+      "phi": 110,
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "روزيتا 2",
@@ -19816,7 +20063,8 @@
       "conc": "14",
       "rate": "750سم /3فدان",
       "phi": 100,
-      "reg_no": "3174"
+      "reg_no": "3174",
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "رينبو 2",
@@ -19877,7 +20125,8 @@
       "form": "SL",
       "conc": "2",
       "rate": "800سم/3فدان",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "نوفلكت 3",
@@ -19896,7 +20145,8 @@
       "conc": "2",
       "rate": "800سم/3فدان",
       "phi": 85,
-      "reg_no": "696"
+      "reg_no": "696",
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "نومينى 1",
@@ -19905,7 +20155,8 @@
       "conc": "2",
       "rate": "400سم/3فدان",
       "phi": 90,
-      "reg_no": "1382"
+      "reg_no": "1382",
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "نومينى كزد 1",
@@ -19913,7 +20164,8 @@
       "form": "SL",
       "conc": "2",
       "rate": "800سم/3فدان",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "نومينى كزد 1",
@@ -20144,7 +20396,8 @@
       "conc": "13.6",
       "rate": "900سم/3فدان",
       "phi": 100,
-      "reg_no": "2249"
+      "reg_no": "2249",
+      "active_ar": "بينوكسولام"
      },
      {
       "trade": "تونيكل 1",
@@ -20390,7 +20643,8 @@
       "conc": "10",
       "rate": "200سم/3فدان",
       "phi": 110,
-      "reg_no": "3930"
+      "reg_no": "3930",
+      "active_ar": "بنسلفورون ميثيل"
      },
      {
       "trade": "—",
@@ -20665,13 +20919,15 @@
       "trade": "بوناكين FS%6",
       "active": "Tebuconazole",
       "rate": "0.6 سم3/كجم تقاوى",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "دريفت FS%11",
       "active": "Azoxystrobin 6.6% + Fludioxonil 1.1% + Metalaxyl-M 3.3%",
       "rate": "1.5 سم3/كجم تقاوى",
-      "phi": 70
+      "phi": 70,
+      "active_ar": "أزوكسيستروبين + فلوديوكسونيل + ميتالاكسيل إم"
      }
     ],
     "products_note": "",
@@ -21368,96 +21624,112 @@
       "trade": "أجريكا ستار FS%3.5",
       "active": "Fludioxonil 2.5% + Metalaxyl-M 1%",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "اوكادرو FS%11",
       "active": "Azoxystrobin 6.6% + Fludioxonil 1.1% + Metalaxyl-M 3.3%",
       "rate": "1.5 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "أزوكسيستروبين + فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "ايفن FS%10",
       "active": "Fludioxonil 4% + Tebuconazole 6%",
       "rate": "0.8 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوديوكسونيل + تيبوكونازول"
      },
      {
       "trade": "بريمس النرو FS%2.5",
       "active": "Triticonazole",
       "rate": "2.5 سم3/كجم تقاوى",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "تريتيكونازول"
      },
      {
       "trade": "بلنس SC%12.5",
       "active": "Flutriafol",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوتريافول"
      },
      {
       "trade": "تيبونيل FS%10",
       "active": "Fludioxonil 4% + Tebuconazole 6%",
       "rate": "0.8 سم3/كجم تقاوى",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "فلوديوكسونيل + تيبوكونازول"
      },
      {
       "trade": "جيزمو FS%6",
       "active": "Tebuconazole",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "دريفت FS%11",
       "active": "Azoxystrobin 6.6% + Fludioxonil 1.1% + Metalaxyl-M 3.3%",
       "rate": "1.5 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "أزوكسيستروبين + فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "دفندر SS%11.1",
       "active": "Copper sulfate anhydrous",
       "rate": "5 جم/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "كبريتات النحاس اللامائية"
      },
      {
       "trade": "فريجيا FS%3.5",
       "active": "Fludioxonil 2.5% + Metalaxyl-M 1%",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "كيين FS%6",
       "active": "Tebuconazole",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "ماكتريك FS%3.5",
       "active": "Fludioxonil 2.5% + Metalaxyl-M 1%",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "ماكسيم اكس ال FS%3.5",
       "active": "Fludioxonil 2.5% + Metalaxyl-M 1%",
-      "rate": "1 سم3/كجم تقاوى"
+      "rate": "1 سم3/كجم تقاوى",
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "ماكسيمو FS%3.5",
       "active": "Fludioxonil 2.5% + Metalaxyl-M 1%",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 110
+      "phi": 110,
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "موريون ام اكس FS%6.25",
       "active": "Fludioxonil 2.5% + Metalaxyl-M 3.75%",
       "rate": "60 سم3/100 كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوديوكسونيل + ميتالاكسيل إم"
      },
      {
       "trade": "هاتريك FS%6",
       "active": "Tebuconazole",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -21748,19 +22020,22 @@
       "trade": "سباركيل EC%25",
       "active": "Cypermethrin",
       "rate": "250 سم3/فدان (طعم سام)",
-      "phi": 6
+      "phi": 6,
+      "active_ar": "سايبرمثرين"
      },
      {
       "trade": "فيورى EW%10",
       "active": "Zeta-cypermethrin",
       "rate": "100 سم3/فدان (طعم سام)",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "زيتا سايبرمثرين"
      },
      {
       "trade": "كيشرين EC%50",
       "active": "Cypermethrin",
       "rate": "100 سم3/فدان (طعم سام)",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "سايبرمثرين"
      }
     ],
     "products_note": "",
@@ -21946,18 +22221,21 @@
       "trade": "تاكومي WG%20",
       "active": "Flubendiamide",
       "rate": "100 جم/فدان",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "فلوبيندياميد"
      },
      {
       "trade": "درونز EC%15",
       "active": "Indoxacarb",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "ماتش EC%5",
       "active": "Lufenuron",
-      "rate": "210 سم3/فدان"
+      "rate": "210 سم3/فدان",
+      "active_ar": "لوفينورون"
      }
     ],
     "products_note": "",
@@ -22013,90 +22291,106 @@
      {
       "trade": "أزميكارب DF%6.4",
       "active": "Bacillus thuringiensis",
-      "rate": "400 جم/فدان"
+      "rate": "400 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "أمارون SG%5.7",
       "active": "Emamectin benzoate",
       "rate": "80 جم/فدان",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "أوكوتولو SC%9.75",
       "active": "Indoxacarb 4.5% + Novaluron 5.25%",
       "rate": "350 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "إندوكساكارب + نوفالورون"
      },
      {
       "trade": "ابيزو WG%30",
       "active": "Indoxacarb",
-      "rate": "60 جم/فدان"
+      "rate": "60 جم/فدان",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بروتكتو WP%9.4",
       "active": "Bacillus thuringiensis",
-      "rate": "400 جم/فدان (فقس حديث)"
+      "rate": "400 جم/فدان (فقس حديث)",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "دولف إكس EC%5",
       "active": "Lambda cyhalothrin",
-      "rate": "400 جم/فدان"
+      "rate": "400 جم/فدان",
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "رادينت SC%12",
       "active": "Spinetoram",
       "rate": "65 سم3/فدان",
-      "phi": 28
+      "phi": 28,
+      "active_ar": "سبينيتورام"
      },
      {
       "trade": "روبيك WP%50",
       "active": "Acetamiprid 22.7% + Bifenthrin 27.3%",
-      "rate": "100 جم/فدان"
+      "rate": "100 جم/فدان",
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "سيديو WG%5.7",
       "active": "Emamectin benzoate",
-      "rate": "80 جم/فدان"
+      "rate": "80 جم/فدان",
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "فانتس SC%24",
       "active": "Chlorfenapyr",
-      "rate": "240 سم3/فدان"
+      "rate": "240 سم3/فدان",
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "فراش EC%5",
       "active": "Lufenuron",
       "rate": "160 سم3/فدان",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "فورتيز FS%60",
       "active": "Cyantraniliprole",
       "rate": "300 سم3/100 لتر ماء",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "سيانترانيليبريل"
      },
      {
       "trade": "فينوزيد SC%24",
       "active": "Methoxyfenozide",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "كالار WG%30",
       "active": "Indoxacarb",
       "rate": "60 جم/فدان",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "كوردجن SC%20",
       "active": "Chlorantraniliprole",
-      "rate": "60 سم3/فدان"
+      "rate": "60 سم3/فدان",
+      "active_ar": "كلورانترانيليبريل"
      },
      {
       "trade": "كوزلو EC%5",
       "active": "Lufenuron",
       "rate": "210 سم3/فدان",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "لوفينورون"
      }
     ],
     "products_note": "",
@@ -22335,7 +22629,8 @@
      {
       "trade": "ماتش EC%5",
       "active": "Lufenuron",
-      "rate": "210 سم3/فدان"
+      "rate": "210 سم3/فدان",
+      "active_ar": "لوفينورون"
      }
     ],
     "products_note": "",
@@ -22476,7 +22771,8 @@
       "trade": "ايفن FS%10",
       "active": "Fludioxonil 4% + Tebuconazole 6%",
       "rate": "1 سم3/كجم تقاوى",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فلوديوكسونيل + تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -22801,13 +23097,15 @@
       "trade": "بروكسان WP%80",
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "مانكوزيب"
      },
      {
       "trade": "ريتش WP%80",
       "active": "Mancozeb",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "مانكوزيب"
      }
     ],
     "products_note": "",
@@ -22899,7 +23197,8 @@
       "trade": "ريانول SG %20",
       "active": "Dinotefuran",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 2
+      "phi": 2,
+      "active_ar": "دينوتيفوران"
      }
     ],
     "products_note": "",
@@ -23129,13 +23428,15 @@
       "trade": "بانير SC%50",
       "active": "Chlorothalonil",
       "rate": "7.5 لتر/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلوروثالونيل"
      },
      {
       "trade": "مون كت WP%25",
       "active": "Flutolanil",
       "rate": "400 جم/فدان",
-      "phi": 40
+      "phi": 40,
+      "active_ar": "فلوتولانيل"
      }
     ],
     "products_note": "",
@@ -23487,67 +23788,78 @@
       "trade": "أوت دوبلس SC%32",
       "active": "Azoxystrobin 20% + Propiconazole 12%",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أزوكسيستروبين + بروبيكونازول"
      },
      {
       "trade": "اميردان ارجى SC%18",
       "active": "Azoxystrobin 10% + Tetraconazole 8%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أزوكسيستروبين + تيتراكونازول"
      },
      {
       "trade": "برودكاست SC%50",
       "active": "Fluazinam",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "فلوزينام"
      },
      {
       "trade": "بروك سوير EW%50",
       "active": "Difenoconazole + Propiconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 50
+      "phi": 50,
+      "active_ar": "ديفينوكونازول + بروبيكونازول"
      },
      {
       "trade": "تيبوكروس SC%43",
       "active": "Tebuconazole",
       "rate": "35 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "جرانولاد SC%40",
       "active": "Difenoconazole",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "ريكون SC%28",
       "active": "Azoxystrobin 20% + Cyproconazole 8%",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أزوكسيستروبين + سايبروكونازول"
      },
      {
       "trade": "ريون EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "سكور EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 22
+      "phi": 22,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "كيرف EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "كيرف بنتا EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ديفينوكونازول"
      }
     ],
     "products_note": "",
@@ -23659,25 +23971,29 @@
       "trade": "آرت نيما GR%10",
       "active": "Fosthiazate",
       "rate": "12.5 كجم/فدان",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "فاتشير GR%10",
       "active": "Fosthiazate",
       "rate": "12.5 كجم/فدان",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "فورموزا GR%10",
       "active": "Fosthiazate",
       "rate": "12.5 كجم/فدان",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "نيمازون GR%10",
       "active": "Fosthiazate",
       "rate": "12.5 كجم/فدان",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "فوسثيازات"
      }
     ],
     "products_note": "",
@@ -23943,7 +24259,8 @@
       "trade": "أسيترين النصر EC%4.6",
       "active": "Acetamiprid 1.6% + Lambda-cyhalothrin 3%",
       "rate": "250 سم3/فدان (طعم سام)",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "أسيتامبريد + لامبدا سيهالوثرين"
      }
     ],
     "products_note": "",
@@ -24149,13 +24466,15 @@
       "trade": "اتامن SP%20",
       "active": "Acetamiprid",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "نيوسبت SP%20",
       "active": "Acetamiprid",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "أسيتامبريد"
      }
     ],
     "products_note": "",
@@ -24180,124 +24499,145 @@
       "trade": "السيسيتن 48 SC%",
       "active": "Triflumuron",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "تريفلومورون"
      },
      {
       "trade": "ايبزو بلس WG%30",
       "active": "Indoxacarb",
       "rate": "60 جم/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "ايزو WG%30",
       "active": "Indoxacarb",
       "rate": "60 جم/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بريكو نتيج WP%10",
       "active": "Lambda-cyhalothrin",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "توبورون - إس EC%5",
       "active": "Chlorfluazuron",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "كلوروفلويازورون"
      },
      {
       "trade": "توبورون EC%5",
       "active": "Chlorfluazuron",
-      "rate": "400 سم3/فدان"
+      "rate": "400 سم3/فدان",
+      "active_ar": "كلوروفلويازورون"
      },
      {
       "trade": "دامشو 48 SC%",
       "active": "Diflubenzuron",
       "rate": "125 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "ديفلوبينزورون"
      },
      {
       "trade": "درونز EC%15",
       "active": "Indoxacarb",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "دفلوكس 48 SC%",
       "active": "Diflubenzuron",
       "rate": "125 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "ديفلوبينزورون"
      },
      {
       "trade": "ديمفيرون WP%25",
       "active": "Diflubenzuron",
       "rate": "250 جم/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "ديفلوبينزورون"
      },
      {
       "trade": "ديملين 48 SC%",
       "active": "Diflubenzuron",
-      "rate": "125 سم3/فدان"
+      "rate": "125 سم3/فدان",
+      "active_ar": "ديفلوبينزورون"
      },
      {
       "trade": "ديميرون EC%10",
       "active": "Hexaflumuron",
-      "rate": "200 سم3/فدان"
+      "rate": "200 سم3/فدان",
+      "active_ar": "هيكسافلومورون"
      },
      {
       "trade": "ديميرون اس EC%10",
       "active": "Hexaflumuron",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "هيكسافلومورون"
      },
      {
       "trade": "سكورش EC%10",
       "active": "Hexaflumuron",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "هيكسافلومورون"
      },
      {
       "trade": "فيرارى EC%5",
       "active": "Lufenuron",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "كابريس EC%5",
       "active": "Chlorfluazuron",
       "rate": "400 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "كلوروفلويازورون"
      },
      {
       "trade": "كفرو سيل EC%5",
       "active": "Lufenuron",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "كليجرون EC%10",
       "active": "Flufenoxuron",
       "rate": "200 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "فلوفينوكسورون"
      },
      {
       "trade": "كليفرون EC%5",
       "active": "Lufenuron",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "ماتش EC%5",
       "active": "Lufenuron",
       "rate": "100 سم3/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "نوفو DC%10",
       "active": "Flufenoxuron",
       "rate": "200 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "فلوفينوكسورون"
      },
      {
       "trade": "إييزو",
@@ -24509,12 +24849,14 @@
      {
       "trade": "بروتكتو WP%9.4",
       "active": "Bacillus thuringiensis",
-      "rate": "300 جم/فدان"
+      "rate": "300 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "بيوتكت WP%9.4",
       "active": "Bacillus thuringiensis",
-      "rate": "300 جم/فدان"
+      "rate": "300 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      }
     ],
     "products_note": "",
@@ -25104,7 +25446,8 @@
       "trade": "بريمس الترا FS% 2.5",
       "active": "Triticonazole",
       "rate": "2.5 سم3/كجم تقاوى",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تريتيكونازول"
      }
     ],
     "products_note": "",
@@ -25125,19 +25468,22 @@
       "trade": "%25 SC اأميصتار جولد",
       "active": "Azoxystrobin 12.5% + Difenoconazole 12.5%",
       "rate": "315 سم3/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول"
      },
      {
       "trade": "%28 SC كوادرض اإكصرتا",
       "active": "Azoxystrobin 20% + Cyproconazole 8%",
       "rate": "300 سم3/فدان",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "أزوكسيستروبين + سايبروكونازول"
      },
      {
       "trade": "فارم زول25 EC%",
       "active": "Propiconazole",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      }
     ],
     "products_note": "",
@@ -25196,78 +25542,91 @@
       "trade": "11.5 % FS ديفيديند اكصرتمي",
       "active": "Difenoconazole 9.2% + Metalaxyl-M 2.3%",
       "rate": "1.2 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "ديفينوكونازول + ميتالاكسيل إم"
      },
      {
       "trade": "اليفن 10 % FS",
       "active": "Fludioxanil 4% + Tebuconazole 6%",
       "rate": "1 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "فلوديوكسونيل + تيبوكونازول"
      },
      {
       "trade": "باونتى %6 FS",
       "active": "Tebuconazole",
       "rate": "0.6 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "بوتاكني %6 FS",
       "active": "Tebuconazole",
       "rate": "0.6 سم3/ كجم تقاوي",
-      "phi": 130
+      "phi": 130,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "تكصريون %28 FS",
       "active": "Triticonazole",
-      "rate": "0.2 سم3/ كجم تقاوي"
+      "rate": "0.2 سم3/ كجم تقاوي",
+      "active_ar": "تريتيكونازول"
      },
      {
       "trade": "تيبوزيد %6 FS",
       "active": "Tebuconazole",
       "rate": "0.6 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "جيزمو6 FS%",
       "active": "Tebuconazole",
       "rate": "0.6 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "صن زول SC%2.5",
       "active": "Triticonazole",
       "rate": "2 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تريتيكونازول"
      },
      {
       "trade": "صيلونا- اكض %28 FS",
       "active": "Triticonazole",
       "rate": "0.2 سم3/ كجم تقاوي",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "تريتيكونازول"
      },
      {
       "trade": "فيتازد %34 SC",
       "active": "Carboxin",
       "rate": "1.5 سم3/ كجم تقاوي",
-      "phi": 130
+      "phi": 130,
+      "active_ar": "كاربوكسين"
      },
      {
       "trade": "كيبا %6 FS",
       "active": "Tebuconazole",
       "rate": "0.7 سم3/ كجم تقاوي",
-      "phi": 130
+      "phi": 130,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "كيني %6 FS",
       "active": "Tebuconazole",
       "rate": "0.6 سم3/ كجم تقاوي",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "هاتريك %6 FS",
       "active": "Tebuconazole",
       "rate": "0.7 سم3/ كجم تقاوي",
-      "phi": 130
+      "phi": 130,
+      "active_ar": "تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -26041,115 +26400,134 @@
       "trade": "%30.4 EC صرتوجن - اكض",
       "active": "Pyraclostrobin 18.7% + Propiconazole 11.7%",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "بيراكلوستروبين + بروبيكونازول"
      },
      {
       "trade": "اإكض- صتار %22.5 SC",
       "active": "Picoxystrobin",
       "rate": "250 سم3/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "بيكوكسيستروبين"
      },
      {
       "trade": "بروباز %25 EC",
       "active": "Propiconazole",
       "rate": "25 سم3/ 100لترماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "بينوزد %25 EC",
       "active": "Propiconazole",
       "rate": "25 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "تلتزول EC%25",
       "active": "Propiconazole",
       "rate": "25 سم3/ 100لترماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "تندرو اإكض %22.8 EC",
       "active": "Trifloxystrobin 11.4% + Propiconazole 11.4%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "تريفلوكسيستروبين + بروبيكونازول"
      },
      {
       "trade": "راصت- اإند %28 SC",
       "active": "Azoxystrobin 20% + Cyproconazole 8%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "أزوكسيستروبين + سايبروكونازول"
      },
      {
       "trade": "زولفانيل %25 EC",
       "active": "Propiconazole",
       "rate": "25 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "كانزازول %28 SC",
       "active": "Azoxystrobin 20% + Cyproconazole 8%",
       "rate": "300 سم3/فدان",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "أزوكسيستروبين + سايبروكونازول"
      },
      {
       "trade": "كروان EC%25",
       "active": "Propiconazole",
       "rate": "30 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "كومبيالكت %25 EC",
       "active": "Propiconazole",
       "rate": "25 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "كينول EC%25",
       "active": "Propiconazole",
       "rate": "25 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "ليدر %45 EC",
       "active": "Prochloraz",
       "rate": "400 سم3/فدان",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروكلوراز"
      },
      {
       "trade": "ليكوبار %40 SE",
       "active": "Azoxystrobin 16% + Propiconazole 24%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أزوكسيستروبين + بروبيكونازول"
      },
      {
       "trade": "مومينتوض %34.6 SC",
       "active": "Fluazinam 17% + Tebuconazole 17.6%",
       "rate": "400 سم3/فدان",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "فلوزينام + تيبوكونازول"
      },
      {
       "trade": "مونتورو 30 EC%",
       "active": "Difenoconazole 15% + Propiconazole 15%",
       "rate": "40 سم3/ 100لترماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "ديفينوكونازول + بروبيكونازول"
      },
      {
       "trade": "ميكوزولن EC%25",
       "active": "Propiconazole",
       "rate": "30 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "مينارا %41 EC",
       "active": "Cyproconazole 16% + Propiconazole 25%",
       "rate": "200 سم3/فدان",
-      "phi": 42
+      "phi": 42,
+      "active_ar": "سايبروكونازول + بروبيكونازول"
      },
      {
       "trade": "نصرزول EC%25",
       "active": "Propiconazole",
       "rate": "30 سم3/ 100لترماء",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "بروبيكونازول"
      },
      {
       "trade": "إند-راست",
@@ -26472,13 +26850,15 @@
       "trade": "ديفيد يند اكستريم FS %11.5",
       "active": "Difenoconazole 9.2% + Metalaxyl-M 2.3%",
       "rate": "120 سم3/100 كجم تقاوى",
-      "phi": 120
+      "phi": 120,
+      "active_ar": "ديفينوكونازول + ميتالاكسيل إم"
      },
      {
       "trade": "كانزا براند FS %4.8",
       "active": "Difenoconazole 2.4% + Fludioxonil 2.4%",
       "rate": "2 سم3/كجم تقاوى",
-      "phi": 110
+      "phi": 110,
+      "active_ar": "ديفينوكونازول + فلوديوكسونيل"
      }
     ],
     "products_note": "",
@@ -27338,7 +27718,8 @@
       "trade": "ديسبير WG % 20",
       "active": "Dinotefuran",
       "rate": "125 جم/100 لتر ماء (صوب)",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "دينوتيفوران"
      }
     ],
     "products_note": "",
@@ -27363,12 +27744,14 @@
       "trade": "توماچا EC %10.1",
       "active": "Abamectin 1.3% + Bifenthrin 8.8%",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أبامكتين + بيفنثرين"
      },
      {
       "trade": "شلنجر سوبر SC % 24",
       "active": "Chlorfenapyr",
-      "rate": "60 سم3/100 لتر ماء"
+      "rate": "60 سم3/100 لتر ماء",
+      "active_ar": "كلورفينابير"
      }
     ],
     "products_note": "",
@@ -27438,13 +27821,15 @@
       "trade": "اورجاثرين EC %5",
       "active": "Lambda-cyhalothrin",
       "rate": "370 سم3/فدان",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "ديكلير بلس EC %5",
       "active": "Lambda-cyhalothrin",
       "rate": "370 سم3/فدان",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "لامبدا سيهالوثرين"
      }
     ],
     "products_note": "",
@@ -27507,7 +27892,8 @@
       "trade": "أزوتوب SC %32.5",
       "active": "Azoxystrobin 20% + Difenoconazole 12.5%",
       "rate": "75 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول"
      }
     ],
     "products_note": "",
@@ -27528,19 +27914,22 @@
       "trade": "أرت زوكس SC %25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "فلنس SC %56",
       "active": "Azoxystrobin 6% + Chlorothalonil 50%",
       "rate": "250 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أزوكسيستروبين + كلوروثالونيل"
      },
      {
       "trade": "كانزا مورف WP %72",
       "active": "Dimethomorph 12% + Mancozeb 60%",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "دايميثومورف + مانكوزيب"
      }
     ],
     "products_note": "",
@@ -27590,7 +27979,8 @@
       "trade": "شوتز SP %20",
       "active": "Acetamiprd",
       "rate": "25 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد"
      }
     ],
     "products_note": "",
@@ -27615,7 +28005,8 @@
       "trade": "أرت وزور EC %5",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      }
     ],
     "products_note": "",
@@ -27640,7 +28031,8 @@
       "trade": "بريتو WG %50",
       "active": "Flonicamid",
       "rate": "20 جم/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "فلونكاميد"
      }
     ],
     "products_note": "",
@@ -27665,7 +28057,8 @@
       "trade": "سبانر CS %4.9",
       "active": "Lambda cyhalothrin",
       "rate": "200 سم3/فدان",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "بلمارش",
@@ -29085,7 +29478,8 @@
      {
       "trade": "دوفيكس- بلس SC%50",
       "active": "Azoxystrobin 20% + Tebuconazole 30%",
-      "rate": "1 سم3/1 لتر ماء (معاملة تقاوى)"
+      "rate": "1 سم3/1 لتر ماء (معاملة تقاوى)",
+      "active_ar": "أزوكسيستروبين + تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -29416,7 +29810,8 @@
       "trade": "ترونز EW%25",
       "active": "Tebuconazole",
       "rate": "75 سم3/100 لتر ماء (نقع عقل)",
-      "phi": 17
+      "phi": 17,
+      "active_ar": "تيبوكونازول"
      }
     ],
     "products_note": "",
@@ -29506,43 +29901,50 @@
       "trade": "ادامفين EC%10",
       "active": "Pyriproxyfen",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريبروكسيفين"
      },
      {
       "trade": "ايبوك SP%20",
       "active": "Acetamiprid",
       "rate": "35 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "جريدنو EC%10",
       "active": "Pyriproxyfen",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريبروكسيفين"
      },
      {
       "trade": "جلستير EC%10",
       "active": "Pyriproxyfen",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريبروكسيفين"
      },
      {
       "trade": "موسيلان SP%20",
       "active": "Acetamiprid",
       "rate": "30 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد"
      },
      {
       "trade": "مولجان EC%10",
       "active": "Pyriproxyfen",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريبروكسيفين"
      },
      {
       "trade": "ميسيل EC%10",
       "active": "Pyriproxyfen",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريبروكسيفين"
      }
     ],
     "products_note": "",
@@ -29562,12 +29964,14 @@
      {
       "trade": "أفيرم SG%5",
       "active": "Emamectin benzoate",
-      "rate": "80 جم/فدان"
+      "rate": "80 جم/فدان",
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "ماتش EC%5",
       "active": "Lufenuron",
-      "rate": "210 سم3/فدان"
+      "rate": "210 سم3/فدان",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "ماتش",
@@ -29601,7 +30005,8 @@
      {
       "trade": "اكتاميل WP%70",
       "active": "Thiophanate-methyl",
-      "rate": "1 جم/1 لتر ماء (نقع عقل)"
+      "rate": "1 جم/1 لتر ماء (نقع عقل)",
+      "active_ar": "ثيوفانات ميثيل"
      }
     ],
     "products_note": "",
@@ -30332,151 +30737,176 @@
       "trade": "أرزن WP %70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "أونست WP %70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "إيجرسين WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "ابو كاليبس WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "اريو WP %70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "اكتاكيدر WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "اكتسن WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "اكوبس SC 50%",
       "active": "Kresoxim-methyl",
       "rate": "10 سم3/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "كريسوكسيم ميثيل"
      },
      {
       "trade": "الماكاتين WG%80",
       "active": "Captan",
       "rate": "125 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "كابتان"
      },
      {
       "trade": "تايوكير WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "تروستير EC %25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "ثيودين WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "ثيوفيل WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "سكاب ديل WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "سلييت SC %40",
       "active": "Dodine",
       "rate": "140 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "دودين"
      },
      {
       "trade": "سيبلاش WG%80",
       "active": "Captan",
       "rate": "150 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "كابتان"
      },
      {
       "trade": "شوتوب WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "شوتير SC % 30",
       "active": "Boscalid 20% + Pyraclostrobin 10%",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بوسكاليد + بيراكلوستروبين"
      },
      {
       "trade": "شوجرو WP%70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "فكسين WG % 38",
       "active": "Boscalid 25.2% + Pyraclostrobin 12.8%",
       "rate": "30 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بوسكاليد + بيراكلوستروبين"
      },
      {
       "trade": "كابتن اكترا WG %80",
       "active": "Captan",
       "rate": "125 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "كابتان"
      },
      {
       "trade": "كانوبلس WG %80",
       "active": "Captan",
       "rate": "150 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كابتان"
      },
      {
       "trade": "كومبالى WG % 38",
       "active": "Boscalid 25.2% + Pyraclostrobin 12.8%",
       "rate": "30 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بوسكاليد + بيراكلوستروبين"
      },
      {
       "trade": "نوسكيب WG %50",
       "active": "Kresoxim-methyl",
       "rate": "10 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "كريسوكسيم ميثيل"
      },
      {
       "trade": "واشر باور WP %70",
       "active": "Thiophanate-methyl",
       "rate": "65 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ثيوفانات ميثيل"
      },
      {
       "trade": "أرزن",
@@ -30862,7 +31292,8 @@
       "trade": "فلونيس EC %10",
       "active": "Bifenthrin",
       "rate": "110 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيفنثرين"
      }
     ],
     "products_note": "",
@@ -31119,37 +31550,43 @@
       "trade": "أجر SC %20",
       "active": "Abamectin 2% + Spirodiclofen 18%",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين + سبيروديكلوفين"
      },
      {
       "trade": "أورتس SC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "بيومكتين EC %5",
       "active": "Abamectin",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "سيبنر - اكسترا EC %10",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ماجينيكو EC %5",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "ميكروس أبك WP %10",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "ماجنيفكو",
@@ -31194,7 +31631,8 @@
       "trade": "كارات زيون CS %10",
       "active": "Lambda-cyhalothrin",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 6
+      "phi": 6,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "كارات زيون",
@@ -31235,19 +31673,22 @@
       "trade": "اميستار توب SC %32.5-",
       "active": "Azoxystrobin 20% + Difenoconazole 12.5%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول"
      },
      {
       "trade": "ترولز EW %25",
       "active": "Tebuconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "تيبوكونازول"
      },
      {
       "trade": "لاسيرتا ماكس SC %32.5",
       "active": "Azoxystrobin 20% + Difenoconazole 12.5%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أزوكسيستروبين + ديفينوكونازول"
      }
     ],
     "products_note": "",
@@ -31268,31 +31709,36 @@
       "trade": "أجر SC %20",
       "active": "Abamectin 2% + Spirodiclofen 18%",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين + سبيروديكلوفين"
      },
      {
       "trade": "أورتس SC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "بيومكتين EC %5",
       "active": "Abamectin",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "بيومكتين اكسترا EC %5",
       "active": "Abamectin",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ماجينيكو EC %5",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      }
     ],
     "products_note": "",
@@ -31568,7 +32014,8 @@
       "trade": "شامبيون WP % 77",
       "active": "Copper hydroxide",
       "rate": "180 جم/100 لتر ماء",
-      "phi": 12
+      "phi": 12,
+      "active_ar": "هيدروكسيد النحاس"
      }
     ],
     "products_note": "",
@@ -31590,13 +32037,15 @@
       "trade": "راست - اند SC % 28",
       "active": "Azoxystrobin 20% + Cyproconazole 8%",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 70
+      "phi": 70,
+      "active_ar": "أزوكسيستروبين + سايبروكونازول"
      },
      {
       "trade": "مايتونيل EC % 25",
       "active": "Myclobutanil",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "مايكلوبوتانيل"
      }
     ],
     "products_note": "",
@@ -31639,30 +32088,35 @@
       "trade": "افازد EC %10",
       "active": "Alpha-cypermethrin",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "ألفا سايبرمثرين"
      },
      {
       "trade": "ايم النصر EC %10",
       "active": "Alpha-cypermethrin",
       "rate": "65 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ألفا سايبرمثرين"
      },
      {
       "trade": "دايبل (دى اف) DF%6.4",
       "active": "Bacillus thuringiensis",
-      "rate": "200 جم/فدان"
+      "rate": "200 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "كاريبوت النصر EC %2.5",
       "active": "Lambda-cyhalothrin",
       "rate": "400 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "لبرين EC %5",
       "active": "Lambda-cyhalothrin",
       "rate": "200 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "كاريلوت النصر",
@@ -31693,13 +32147,15 @@
       "trade": "اوجيف WP %10",
       "active": "Lambda-cyhalothrin",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "لامبدا سيهالوثرين"
      },
      {
       "trade": "لمبارور SC %10",
       "active": "Lambda-cyhalothrin",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "لامبدا سيهالوثرين"
      }
     ],
     "products_note": "",
@@ -31840,7 +32296,8 @@
       "trade": "نصر كوبر WP%85",
       "active": "Copper oxychloride",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "أوكسي كلوريد النحاس"
      }
     ],
     "products_note": "",
@@ -31874,7 +32331,8 @@
      {
       "trade": "دايبل (دى اف) DF%6.4",
       "active": "Bacillus thuringiensis",
-      "rate": "200 جم/فدان"
+      "rate": "200 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "—",
@@ -32631,7 +33089,8 @@
      {
       "trade": "بالداريو EW%10",
       "active": "Bifenthrin",
-      "rate": "100 سم3/100 لتر ماء"
+      "rate": "100 سم3/100 لتر ماء",
+      "active_ar": "بيفنثرين"
      }
     ],
     "products_note": "",
@@ -32808,199 +33267,238 @@
      {
       "trade": "أبهولد SC%36",
       "active": "Methoxyfenozide 30% + Spinetoram 6%",
-      "rate": "35 سم3/100 لتر ماء"
+      "rate": "35 سم3/100 لتر ماء",
+      "active_ar": "ميثوكسي فينوزيد + سبينيتورام"
      },
      {
       "trade": "إيثر بلس WG%30",
       "active": "Indoxacarb",
-      "rate": "60 جم/فدان"
+      "rate": "60 جم/فدان",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "ادفانتج SC%15",
       "active": "Indoxacarb",
-      "rate": "150 سم3/فدان"
+      "rate": "150 سم3/فدان",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "اندوكسى SC%30",
       "active": "Indoxacarb",
-      "rate": "14 سم3/100 لتر ماء"
+      "rate": "14 سم3/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "ايكو كارب SC%14.5",
       "active": "Indoxacarb",
-      "rate": "175 سم3/فدان"
+      "rate": "175 سم3/فدان",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "بينزا فاست EC%2.3",
       "active": "Emamectin benzoate",
-      "rate": "40 سم3/100 لتر ماء"
+      "rate": "40 سم3/100 لتر ماء",
+      "active_ar": "إيمامكتين بنزوات"
      },
      {
       "trade": "بيوساد SC%22.8",
       "active": "Spinosad",
-      "rate": "10 سم3/100 لتر ماء"
+      "rate": "10 سم3/100 لتر ماء",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "تريسر SC%24",
       "active": "Spinosad",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "توفا SC%24",
       "active": "Methoxyfenozide",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "جريب ساد SC%48",
       "active": "Spinosad",
-      "rate": "10 سم3/100 لتر ماء"
+      "rate": "10 سم3/100 لتر ماء",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "جلامى SC%24",
       "active": "Methoxyfenozide",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "دايبل (دى إف) DF%6.4",
       "active": "Bacillus thuringiensis",
-      "rate": "300 جم/فدان"
+      "rate": "300 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "رادينت SC%12",
       "active": "Spinetoram",
-      "rate": "20 سم3/100 لتر ماء"
+      "rate": "20 سم3/100 لتر ماء",
+      "active_ar": "سبينيتورام"
      },
      {
       "trade": "رنر SC%24",
       "active": "Methoxyfenozide",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "روفيتان SC%24",
       "active": "Spinosad",
-      "rate": "20 سم3/100 لتر ماء"
+      "rate": "20 سم3/100 لتر ماء",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "زينتارى WG%54",
       "active": "Bacillus thuringiensis",
-      "rate": "300 جم/فدان"
+      "rate": "300 جم/فدان",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "سايمكس EC%5",
       "active": "Lufenuron",
-      "rate": "40 سم3/100 لتر ماء"
+      "rate": "40 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "سبنسر SC%24",
       "active": "Spinosad",
-      "rate": "100 سم3/فدان"
+      "rate": "100 سم3/فدان",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "سبينوكيم SC%22.8",
       "active": "Spinosad",
-      "rate": "20 سم3/100 لتر ماء"
+      "rate": "20 سم3/100 لتر ماء",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "سيجاتوب EC%5",
       "active": "Lufenuron",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "سيمبرا EC%5",
       "active": "Lufenuron",
-      "rate": "40 سم3/100 لتر ماء"
+      "rate": "40 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "غلورى EC%5",
       "active": "Lufenuron",
-      "rate": "40 سم3/100 لتر ماء"
+      "rate": "40 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "فلاكس SC%15",
       "active": "Indoxacarb",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "فلاكس اكسترا SC%15",
       "active": "Indoxacarb",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "فيرارى EC%5",
       "active": "Lufenuron",
-      "rate": "40 سم3/100 لتر ماء"
+      "rate": "40 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "فينوزيد SC%24",
       "active": "Methoxyfenozide",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "كاسترو EC%10",
       "active": "Lufenuron",
-      "rate": "20 سم3/100 لتر ماء"
+      "rate": "20 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "كاسترو بنتا EC%10",
       "active": "Lufenuron",
-      "rate": "20 سم3/100 لتر ماء"
+      "rate": "20 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "كامفال EC%15",
       "active": "Indoxacarb",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "كان كون SC%40",
       "active": "Triflumuron",
-      "rate": "30 سم3/100 لتر ماء"
+      "rate": "30 سم3/100 لتر ماء",
+      "active_ar": "تريفلومورون"
      },
      {
       "trade": "كانفاس SC%20",
       "active": "Tebufenozide",
-      "rate": "75 سم3/100 لتر ماء"
+      "rate": "75 سم3/100 لتر ماء",
+      "active_ar": "تيبوفينوزيد"
      },
      {
       "trade": "كايجو SC%15",
       "active": "Indoxacarb",
-      "rate": "100 سم3/فدان"
+      "rate": "100 سم3/فدان",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "كفروساد SC%24",
       "active": "Spinosad",
-      "rate": "100 سم3/فدان"
+      "rate": "100 سم3/فدان",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "كواترو اكت SC%2.5",
       "active": "Spinosad",
-      "rate": "240 سم3/100 لتر ماء"
+      "rate": "240 سم3/100 لتر ماء",
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "ماتش EC%5",
       "active": "Lufenuron",
-      "rate": "40 سم3/100 لتر ماء"
+      "rate": "40 سم3/100 لتر ماء",
+      "active_ar": "لوفينورون"
      },
      {
       "trade": "مونتارى SC%24",
       "active": "Methoxyfenozide",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "ميترو WG%30",
       "active": "Indoxacarb",
-      "rate": "10 جم/100 لتر ماء"
+      "rate": "10 جم/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "هوبرول اكسترا WG%30",
       "active": "Indoxacarb",
-      "rate": "13.5 جم/100 لتر ماء"
+      "rate": "13.5 جم/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      },
      {
       "trade": "يماسون EC%15",
       "active": "Indoxacarb",
-      "rate": "25 سم3/100 لتر ماء"
+      "rate": "25 سم3/100 لتر ماء",
+      "active_ar": "إندوكساكارب"
      }
     ],
     "products_note": "",
@@ -33193,25 +33691,29 @@
       "trade": "أرسى جروس SP%70",
       "active": "Hymexazol",
       "rate": "100 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "هايميكسازول"
      },
      {
       "trade": "الييت WP%80",
       "active": "Fosetyl-Aluminium",
       "rate": "150 جم/100 لتر ماء",
-      "phi": 45
+      "phi": 45,
+      "active_ar": "فوسيتيل ألومنيوم"
      },
      {
       "trade": "ايمكساتون SP%70",
       "active": "Hymexazol",
       "rate": "100 جم/100 لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "هايميكسازول"
      },
      {
       "trade": "تريكسام WP%70",
       "active": "Hymexazol",
       "rate": "100 جم/100 لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "هايميكسازول"
      }
     ],
     "products_note": "",
@@ -33739,25 +34241,29 @@
       "trade": "دايفوزد EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "سكور EC%25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "فولتاكس WG%80",
       "active": "Folpet",
       "rate": "200 جم/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "فولبيت"
      },
      {
       "trade": "كورتيانو WP%50",
       "active": "Captan",
       "rate": "200 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "كابتان"
      }
     ],
     "products_note": "",
@@ -33781,19 +34287,22 @@
      {
       "trade": "أجرى WG%50",
       "active": "Bacillus thuringiensis",
-      "rate": "250 جم/فدان (فقس حديث)"
+      "rate": "250 جم/فدان (فقس حديث)",
+      "active_ar": "باسيلس ثورينجينسيس"
      },
      {
       "trade": "روكسى EC%10",
       "active": "Novaluron",
       "rate": "300 سم3/فدان",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "نوفالورون"
      },
      {
       "trade": "ونسور SC%24",
       "active": "Methoxyfenozide",
       "rate": "37.5 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "ميثوكسي فينوزيد"
      },
      {
       "trade": "ونسور",
@@ -33917,7 +34426,8 @@
       "trade": "كوبوكس WP % 84",
       "active": "Copper oxychloride",
       "rate": "500 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أوكسي كلوريد النحاس"
      }
     ],
     "products_note": "",
@@ -34290,13 +34800,15 @@
       "trade": "كونسرف CB%0.024",
       "active": "Spinosad",
       "rate": "500 سم3/4 لتر ماء (رش جزئي)",
-      "phi": 1
+      "phi": 1,
+      "active_ar": "سبينوساد"
      },
      {
       "trade": "كيتاجرو EC %10",
       "active": "Beta-cyfluthrin",
       "rate": "20 سم3/20 لتر ماء + 5% مادة جاذبة",
-      "phi": 2
+      "phi": 2,
+      "active_ar": "بيتا سيفلوثرين"
      }
     ],
     "products_note": "",
@@ -34352,13 +34864,15 @@
       "trade": "زيت رويال 82%مايونيز",
       "active": "Mineral oil",
       "rate": "2 لتر/100 لتر ماء (رش شتوي)",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "زيت معدني"
      },
      {
       "trade": "مصرونا 85%مايونيز",
       "active": "Mineral oil",
       "rate": "2 لتر/100 لتر ماء (رش شتوي)",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "زيت معدني"
      },
      {
       "trade": "مصرونا %85مايونيز",
@@ -34691,7 +35205,8 @@
       "trade": "ستاركوبر WP % 50",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "أوكسي كلوريد النحاس"
      }
     ],
     "products_note": "",
@@ -34869,67 +35384,78 @@
       "trade": "أنفيكتوس WP %16",
       "active": "Dithianon 12% + Pyraclostrobin 4%",
       "rate": "150 جم/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "بيراكلوستروبين"
      },
      {
       "trade": "اسكودو SC% 25",
       "active": "Azoxystrobin",
       "rate": "45 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "بوليرام (دى أف) DF%80",
       "active": "Metiram",
       "rate": "400 جم/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "ميتيرام"
      },
      {
       "trade": "تراى تب WG %75",
       "active": "Tebuconazole 50% + Trifloxystrobin 25%",
       "rate": "30 جم/100 لتر ماء",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "تيبوكونازول + تريفلوكسيستروبين"
      },
      {
       "trade": "داج روكسى WP %87.72",
       "active": "Copper oxychloride",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "سكور EC % 25",
       "active": "Difenoconazole",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "ديفينوكونازول"
      },
      {
       "trade": "كفروستار SC%25",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "أزوكسيستروبين"
      },
      {
       "trade": "كوسيد DF%53.8(2000)",
       "active": "Copper hydroxide",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "هيدروكسيد النحاس"
      },
      {
       "trade": "كونابين WG %75",
       "active": "Tebuconazole 50% + Trifloxystrobin 25%",
       "rate": "30 جم/100 لتر ماء",
-      "phi": 90
+      "phi": 90,
+      "active_ar": "تيبوكونازول + تريفلوكسيستروبين"
      },
      {
       "trade": "ناتيفو WG %75",
       "active": "Tebuconazole 50% + Trifloxystrobin 25%",
       "rate": "30 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "تيبوكونازول + تريفلوكسيستروبين"
      },
      {
       "trade": "نصر ستروبين SC%23",
       "active": "Azoxystrobin",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أزوكسيستروبين"
      }
     ],
     "products_note": "",
@@ -34990,25 +35516,29 @@
       "trade": "ايمنت EW % 12.5",
       "active": "Tetraconazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "تيتراكونازول"
      },
      {
       "trade": "توبكول EC % 10",
       "active": "Penconazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بينكونازول"
      },
      {
       "trade": "راست - اند SC % 28",
       "active": "Azoxystrobin 20% + Cyproconazole 8%",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "أزوكسيستروبين + سايبروكونازول"
      },
      {
       "trade": "ليبرا EW % 12.5",
       "active": "Tetraconazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "تيتراكونازول"
      }
     ],
     "products_note": "",
@@ -35225,7 +35755,8 @@
       "trade": "تيبتيكاى SC %50",
       "active": "Thiabendazole",
       "rate": "900 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "ثيابندازول"
      }
     ],
     "products_note": "",
@@ -35522,25 +36053,29 @@
       "trade": "أنجر SC %20",
       "active": "Abamectin 2% + Spirodiclofen 18%",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين + سبيروديكلوفين"
      },
      {
       "trade": "أورتس سوير EC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "بيسكار EC %5",
       "active": "Fenpyroximate",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "فانتس SC%24",
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "كلورفينابير"
      }
     ],
     "products_note": "",
@@ -35562,133 +36097,155 @@
       "trade": "أرتوكس SC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "أفيكس EW %5",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "أنتاروس SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "أورانشى EC %10",
       "active": "Hexythiazox",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "أورتا توب SC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "أورتس SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "اجريفوكس SC%5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "اكارى زد EC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "بولد يور WP %20",
       "active": "Tebufenpyrad",
       "rate": "40 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "تيبوفينبيراد"
      },
      {
       "trade": "بيومكتين - اكسترا EC%5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "بيومكتين EC%5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "توكسال SC %11",
       "active": "Etoxazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "إيتوكسازول"
      },
      {
       "trade": "تيبوركس WP %20",
       "active": "Tebufenpyrad",
       "rate": "40 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "تيبوفينبيراد"
      },
      {
       "trade": "تيبوسال WP %20",
       "active": "Tebufenpyrad",
       "rate": "40 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "تيبوفينبيراد"
      },
      {
       "trade": "تيمبريد SC %45.4",
       "active": "Abamectin 2.2% + Bifenazate 43.2%",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "جرينتوكس EW %5",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "ماجنفيكو EC %5",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "ماكوميت WP %10",
       "active": "Hexythiazox",
       "rate": "20 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "هاى بوينت EC%10",
       "active": "Abamectin 1% + Hexythiazox 9%",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين + هيكسيثيازوكس"
      },
      {
       "trade": "هورى فيجن SC %5",
       "active": "Fenpyroximate",
       "rate": "50 سم3/100 لتر ماء",
-      "phi": 12
+      "phi": 12,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "هيكسا توب EC %10",
       "active": "Hexythiazox",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      },
      {
       "trade": "هيكسا جرو EC %5",
       "active": "Hexythiazox",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "هيكسيثيازوكس"
      }
     ],
     "products_note": "",
@@ -36253,319 +36810,372 @@
       "trade": "أجرو مكتين EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "أريستون SC %43",
       "active": "Bifenazate",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيفينازات"
      },
      {
       "trade": "أنفجر SC %33",
       "active": "Abamectin 3% + Bifenazate 30%",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "أنفور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "أورتس سوير EC % 5",
       "active": "Fenpyroximate",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "أورجا مكتين EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "إيفيشنت SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "ابامكول EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ادوجار SC %11",
       "active": "Etoxazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيتوكسازول"
      },
      {
       "trade": "اسبيكال هد ME %5",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "اكارى هوب SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "اكروزان EC %3.2",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "انفوجرين SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "بروك ماكسفين SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "بلوتو EC %8.4",
       "active": "Abamectin",
       "rate": "10 سم3/100 لتر ماء",
-      "phi": 4
+      "phi": 4,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "بيراميدال WP%20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "بيكترام سوبر EC %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "بيكورت SC %50",
       "active": "Clofentezine",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "كلوفنتزين"
      },
      {
       "trade": "جرو مايت WP % 20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "دومكتين EC %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ديكلوفين SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "ديلان SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "رامبوتان SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "رايدفيل SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "رومكتين EC%1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "سامنيت WP%20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "سبايدر جولد ME %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ستور جارد EC % 15",
       "active": "Pyridaben",
       "rate": "200 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "سماش SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "سوبرد فكس WP % 20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "سيبيريدور SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "سينو اس EC %5",
       "active": "Fenpyroximate",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "سييسترا SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "شاندجر سوبر SC %24",
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "شنفادوكس SC %32",
       "active": "Abamectin 2% + Bifenazate 30%",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "فاست ماكس بلص EC%5.4",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فانت اكسترا SC %24",
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "فايتوس جولد SC %50",
       "active": "Clofentezine",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلوفنتزين"
      },
      {
       "trade": "فلو اكسبيرت SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "فيدور SC %34",
       "active": "Spirodiclofen",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "فير مكس EC%1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 9
+      "phi": 9,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فيرت مكتين EC %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 2
+      "phi": 2,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فيرتيميك EC % 1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "كانزا اتاك SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "كلاد يوس SC %50",
       "active": "Clofentezine",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 12
+      "phi": 12,
+      "active_ar": "كلوفنتزين"
      },
      {
       "trade": "كوباكتير SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "كوتكور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "كونكور - بالس SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "ليستوميد SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "مستر جربن EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "هاي كين EC%5.4",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "هوريدور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "واتنور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "سبيروديكلوفين"
      }
     ],
     "products_note": "",
@@ -36587,49 +37197,57 @@
       "trade": "اسكوب WP% 85",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "اندكس WP % 77",
       "active": "Copper hydroxide",
       "rate": "350 جم/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "هيدروكسيد النحاس"
      },
      {
       "trade": "اوكسى بلص WP %47.89",
       "active": "Copper oxychloride",
       "rate": "250 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "دوجر بين WP85%",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "ستار كوبر WP %50",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "كوبرال WP %84.3",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 20
+      "phi": 20,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "كوبرين WP85%",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 20
+      "phi": 20,
+      "active_ar": "أوكسي كلوريد النحاس"
      },
      {
       "trade": "كوبوكس WP %84",
       "active": "Copper oxychloride",
       "rate": "300 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أوكسي كلوريد النحاس"
      }
     ],
     "products_note": "",
@@ -36852,7 +37470,8 @@
       "conc": "50",
       "rate": "1.8 لتر/فدان",
       "phi": 10,
-      "reg_no": "1181"
+      "reg_no": "1181",
+      "active_ar": "جليفوسات أحادي بوتاسيوم"
      },
      {
       "trade": "تامير أوف",
@@ -36960,7 +37579,8 @@
       "conc": "15",
       "rate": "1.5 لتر/فدان",
       "phi": 30,
-      "reg_no": "3665"
+      "reg_no": "3665",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "جليفوكاربالس",
@@ -36999,7 +37619,8 @@
       "conc": "20",
       "rate": "1.5 لتر/فدان",
       "phi": 30,
-      "reg_no": "4303"
+      "reg_no": "4303",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "داجملو",
@@ -37028,7 +37649,8 @@
       "conc": "20",
       "rate": "1.5 لتر/فدان",
       "phi": 30,
-      "reg_no": "3713"
+      "reg_no": "3713",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "ديانكل",
@@ -37087,7 +37709,8 @@
       "conc": "20",
       "rate": "1.5 لتر/فدان",
       "phi": 30,
-      "reg_no": "4337"
+      "reg_no": "4337",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "شيسرت",
@@ -37146,7 +37769,8 @@
       "conc": "20",
       "rate": "1.5 لتر/فدان",
       "phi": 30,
-      "reg_no": "4375"
+      "reg_no": "4375",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "قيم فرتة تصنيف",
@@ -37215,7 +37839,8 @@
       "conc": "20",
       "rate": "2 لتر/فدان",
       "phi": 30,
-      "reg_no": "4140"
+      "reg_no": "4140",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "كراك بلس",
@@ -37342,7 +37967,8 @@
       "conc": "74.7",
       "rate": "1.5 كجم/فدان",
       "phi": 10,
-      "reg_no": "2376"
+      "reg_no": "2376",
+      "active_ar": "جليفوسات أمونيوم"
      },
      {
       "trade": "ويند ستورم",
@@ -38028,79 +38654,92 @@
       "trade": "توداكيم SL %24",
       "active": "Oxamyl",
       "rate": "4 لتر/فدان (مرتين)",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "أوكساميل"
      },
      {
       "trade": "جوبتر اكس GR % 10",
       "active": "Fosthiazate",
       "rate": "12.5 كجم/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "دوسيت GR % 10",
       "active": "Fosthiazate",
       "rate": "12.5 كجم/فدان",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "راجبى GR%10",
       "active": "Cadusafos",
       "rate": "24 كجم/فدان نثراً على سطح التربة والخلط الجيد والرى بعد المعاملة خلال فبراير ومارس",
-      "phi": 100
+      "phi": 100,
+      "active_ar": "كادوسافوس"
      },
      {
       "trade": "سمارت-ان EC%40",
       "active": "Ethoprophos",
       "rate": "5 لتر/فدان (مرتين)",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "إيثوبروفوس"
      },
      {
       "trade": "فايديت SL%24",
       "active": "Oxamyl",
       "rate": "4 لتر/فدان (مرتين)",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أوكساميل"
      },
      {
       "trade": "فورجى EC % 50",
       "active": "Fosthiazate",
       "rate": "3 لتر/فدان (مرتين)",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "فورنيا SL %24",
       "active": "Oxamyl",
       "rate": "4 لتر/فدان (مرتين)",
-      "phi": 60
+      "phi": 60,
+      "active_ar": "أوكساميل"
      },
      {
       "trade": "كرينكل EC%75",
       "active": "Fosthiazate",
       "rate": "2 لتر/فدان",
-      "phi": 80
+      "phi": 80,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "كرينكل بلس EC%75",
       "active": "Fosthiazate",
       "rate": "2 لتر/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "كيور - اكس SL %24",
       "active": "Oxamyl",
       "rate": "4 لتر/فدان (مرتين)",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أوكساميل"
      },
      {
       "trade": "لافيدا SL %24",
       "active": "Oxamyl",
       "rate": "4 لتر/فدان (مرتين)",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أوكساميل"
      },
      {
       "trade": "مياكور CS % 30",
       "active": "Fosthiazate",
       "rate": "2 لتر/فدان",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "فوسثيازات"
      },
      {
       "trade": "أورنيال",
@@ -38155,7 +38794,8 @@
       "trade": "فايديت GR %10",
       "active": "Oxamyl",
       "rate": "25 كجم/فدان",
-      "phi": 35
+      "phi": 35,
+      "active_ar": "أوكساميل"
      },
      {
       "trade": "—",
@@ -38185,319 +38825,372 @@
       "trade": "أجرو مكتين EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "أريستون SC %43",
       "active": "Bifenazate",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيفينازات"
      },
      {
       "trade": "أنفجر SC %33",
       "active": "Abamectin 3% + Bifenazate 30%",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 30
+      "phi": 30,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "أنفور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "أورتس سوير EC % 5",
       "active": "Fenpyroximate",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "أورجا مكتين EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "إيفيشنت SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "ابامكول EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ادوجار SC %11",
       "active": "Etoxazole",
       "rate": "25 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "إيتوكسازول"
      },
      {
       "trade": "اسبيكال هد ME %5",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "اكارى هوب SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "اكروزان EC %3.2",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "انفوجرين SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "بروك ماكسفين SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "بلوتو EC %8.4",
       "active": "Abamectin",
       "rate": "10 سم3/100 لتر ماء",
-      "phi": 4
+      "phi": 4,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "بيراميدال WP%20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "بيكترام سوبر EC %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "بيكورت SC %50",
       "active": "Clofentezine",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "كلوفنتزين"
      },
      {
       "trade": "جرو مايت WP % 20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "دومكتين EC %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ديكلوفين SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "ديلان SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "رامبوتان SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "رايدفيل SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "رومكتين EC%1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "سامنيت WP%20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "سبايدر جولد ME %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "ستور جارد EC % 15",
       "active": "Pyridaben",
       "rate": "200 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "سماش SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "سوبرد فكس WP % 20",
       "active": "Pyridaben",
       "rate": "50 جم/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "بيريدابين"
      },
      {
       "trade": "سيبيريدور SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "سينو اس EC %5",
       "active": "Fenpyroximate",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "فينبيروكسيميت"
      },
      {
       "trade": "سييسترا SC%24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "شاندجر سوبر SC %24",
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 21
+      "phi": 21,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "شنفادوكس SC %32",
       "active": "Abamectin 2% + Bifenazate 30%",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 15
+      "phi": 15,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "فاست ماكس بلص EC%5.4",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 3
+      "phi": 3,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فانت اكسترا SC %24",
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلورفينابير"
      },
      {
       "trade": "فايتوس جولد SC %50",
       "active": "Clofentezine",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "كلوفنتزين"
      },
      {
       "trade": "فلو اكسبيرت SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "فيدور SC %34",
       "active": "Spirodiclofen",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "فير مكس EC%1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 9
+      "phi": 9,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فيرت مكتين EC %5",
       "active": "Abamectin",
       "rate": "20 سم3/100 لتر ماء",
-      "phi": 2
+      "phi": 2,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "فيرتيميك EC % 1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "كانزا اتاك SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "كلاد يوس SC %50",
       "active": "Clofentezine",
       "rate": "40 سم3/100 لتر ماء",
-      "phi": 12
+      "phi": 12,
+      "active_ar": "كلوفنتزين"
      },
      {
       "trade": "كوباكتير SC %20",
       "active": "Abamectin 1% + Bifenazate 19%",
       "rate": "70 سم3/100 لتر ماء",
-      "phi": 14
+      "phi": 14,
+      "active_ar": "أبامكتين + بيفينازات"
      },
      {
       "trade": "كوتكور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "كونكور - بالس SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "ليستوميد SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "مستر جربن EC %1.8",
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "هاي كين EC%5.4",
       "active": "Abamectin",
       "rate": "15 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أبامكتين"
      },
      {
       "trade": "هوريدور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "واتنور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 5
+      "phi": 5,
+      "active_ar": "سبيروديكلوفين"
      }
     ],
     "products_note": "",
@@ -38732,13 +39425,15 @@
       "trade": "كونكور SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "سبيروديكلوفين"
      },
      {
       "trade": "كونكور بلس SC %24",
       "active": "Spirodiclofen",
       "rate": "30 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "سبيروديكلوفين"
      }
     ],
     "products_note": "",
@@ -38784,13 +39479,15 @@
       "trade": "بالميتو جولد EC %25",
       "active": "Citronella oil 5% + Jasmine oil 5% + Mineral oil 15%",
       "rate": "60 سم3/لتر ماء (حقن)",
-      "phi": 8
+      "phi": 8,
+      "active_ar": "زيت معدني"
      },
      {
       "trade": "هاتشى EC %15",
       "active": "Tolfenpyrad",
       "rate": "1 سم3/لتر ماء",
-      "phi": 7
+      "phi": 7,
+      "active_ar": "تولفينبيراد"
      }
     ],
     "products_note": "",
@@ -38862,13 +39559,15 @@
       "trade": "دوجما بلس EC %7.5",
       "active": "Acetamiprid 5% + Bifenthrin 2.5%",
       "rate": "100 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "أسيتامبريد + بيفنثرين"
      },
      {
       "trade": "كاستلو EC %10",
       "active": "Lufenuron",
       "rate": "80 سم3/100 لتر ماء",
-      "phi": 10
+      "phi": 10,
+      "active_ar": "لوفينورون"
      }
     ],
     "products_note": "",
