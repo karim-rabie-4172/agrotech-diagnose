@@ -215,6 +215,43 @@ def clean_entries(ents):
     return kept
 
 
+FOLD_CSS = ('<style>'
+            '.t-sec>.w>h2{display:none}'
+            '.t-foldbtn{width:100%;display:flex;align-items:center;gap:10px;justify-content:space-between;'
+            'text-align:right;background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;padding:14px 16px;'
+            'font-family:inherit;font-size:16px;font-weight:900;color:#0b2e22;cursor:pointer;margin:0 0 10px;'
+            'box-shadow:0 6px 18px -16px rgba(0,0,0,.5)}'
+            '.t-foldbtn .num{background:#c8a24a;color:#1d1503;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:900}'
+            '.t-foldbtn .arw{margin-inline-start:auto;font-size:12px;color:#5d6b60}'
+            '.t-foldbtn.on{background:#0b2e22;border-color:#0b2e22;color:#f4e4b6}'
+            '.t-foldbtn.on .num{background:#c8a24a;color:#1d1503}'
+            '.t-foldbody{padding:2px 2px 8px}'
+            '</style>')
+
+FOLD_JS = ('<script>(function(){'
+           'function open(sec,btn,body){body.hidden=false;btn.classList.add("on");btn.setAttribute("aria-expanded","true");}'
+           '[].forEach.call(document.querySelectorAll("section.t-sec"),function(sec){'
+           'var h2=sec.querySelector("h2"); if(!h2) return;'
+           'var btn=document.createElement("button"); btn.type="button"; btn.className="t-foldbtn";'
+           'btn.setAttribute("aria-expanded","false");'
+           'btn.innerHTML=h2.innerHTML+"<span class=\\"arw\\">▼</span>";'
+           'var body=document.createElement("div"); body.className="t-foldbody"; body.hidden=true;'
+           'var n=h2.nextSibling; while(n){var nx=n.nextSibling; body.appendChild(n); n=nx;}'
+           'h2.parentNode.insertBefore(btn,h2.nextSibling);'
+           'h2.parentNode.insertBefore(body,btn.nextSibling); h2.parentNode.removeChild(h2);'
+           'btn.addEventListener("click",function(){'
+           'if(body.hidden){open(sec,btn,body);}else{body.hidden=true;btn.classList.remove("on");btn.setAttribute("aria-expanded","false");}'
+           '});'
+           'sec.__fold={btn:btn,body:body};'
+           '});'
+           'function openHash(){var h=(location.hash||"").replace("#",""); if(!h) return;'
+           'var el=document.getElementById(h); if(!el) return;'
+           'var sec=el.closest?el.closest("section.t-sec"):null; if(sec&&sec.__fold){open(sec,sec.__fold.btn,sec.__fold.body);}'
+           '}'
+           'window.addEventListener("hashchange",openHash); openHash();'
+           '})();</script>')
+
+
 def build(key):
     cc = CONTENT.get(key) or {}
     ents = cc.get('entries') or []
@@ -252,7 +289,11 @@ def build(key):
              'font-weight:800;border-radius:999px;padding:7px 12px;cursor:pointer}'
              '.t-kf.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}'
              '.t-kf b{font-weight:900;opacity:.7;font-size:11px}'
-             '.t-card[hidden]{display:none!important}</style>'
+             '.t-card[hidden]{display:none!important}'
+             '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
+             '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
+             '.t-gal img{width:100%;height:92px;object-fit:cover;display:block}'
+             '.t-gal figcaption{font-size:10.5px;color:#6b7a70;padding:4px 6px;line-height:1.5}</style>'
              '<script>(function(){var bar=document.getElementById("t-kbar");if(!bar)return;'
              'bar.addEventListener("click",function(e){var b=e.target.closest(".t-kf");if(!b)return;'
              '[].forEach.call(bar.querySelectorAll(".t-kf"),function(x){x.classList.toggle("on",x===b)});'
@@ -260,7 +301,7 @@ def build(key):
              '[].forEach.call(document.querySelectorAll("#t-cards .t-card"),function(c){'
              'c.hidden=!!k && (c.getAttribute("data-k")||"")!==k;});'
              'var h=document.getElementById("t-khint"); if(h) h.hidden=true;});})();</script>')
-    main = [e for e in ents if e.get('timing') and e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري')]
+    main = [e for e in ents if e.get('timing') and canon_kind(e.get('kind')) in ('فيروس', 'مرض بكتيري', 'مرض فطري')]
 
     OLD_DIS, OLD_PDFS = old_assets(key)
     by_text = {t: u for u, t in OLD_DIS if t}
@@ -277,10 +318,27 @@ def build(key):
         if link.startswith('disease-'):
             used_dis.add(link)
         kd = canon_kind(e.get('kind'))
-        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
+        gal = []
+        for _g in (e.get('imgs') or []):
+            if not isinstance(_g, dict):
+                continue
+            _src = clean_img(_g.get('src'))
+            if not _src or not os.path.exists(_src):
+                continue
+            _cap = (str(_g.get('source') or '').strip())
+            if _g.get('page'):
+                _cap = (_cap + ' — ص ' + str(_g.get('page'))).strip(' —')
+            gal.append((_src, _cap, str(_g.get('caption') or '').strip()))
+        gal_html = ''
+        if gal:
+            gal_html = ('<div class="t-gal">' + ''.join(
+                '<figure><img src="%s" alt="%s" loading="lazy" decoding="async"><figcaption>%s</figcaption></figure>' % (
+                    esc(g[0]), esc(g[2] or e['name_ar']), esc(g[1] or 'المصدر غير مذكور'))
+                for g in gal[:4]) + '</div>')
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s</div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
-            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
+            ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), gal_html))
 
     cycle_cards = []
     for e in main[:3]:
@@ -407,8 +465,14 @@ def build(key):
     pdfs = uniq
     pdfs_html = ''.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (u, t) for u, t in pdfs[:8])
 
-    stat_d = sum(v for k, v in kinds.items() if k in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري', 'نيماتودا'))
-    stat_p = sum(v for k, v in kinds.items() if k in ('حشرة', 'أكاروس'))
+    kinds = {}
+    for _e in ents:
+        _k = canon_kind(_e.get('kind'))
+        kinds[_k] = kinds.get(_k, 0) + 1
+    DIS_KINDS = ('مرض فطري', 'مرض بكتيري', 'فيروس', 'نيماتودا', 'فيتوبلازما')
+    PEST_KINDS = ('حشرة', 'أكاروس')
+    stat_d = sum(v for k, v in kinds.items() if k in DIS_KINDS)
+    stat_p = sum(v for k, v in kinds.items() if k in PEST_KINDS)
 
     sec_check = ('<section class="t-sec" id="check"><div class="w">\n'
                  '  <h2><span class="num">%s</span> قبل ما ترش — أربع أسئلة</h2>\n'
@@ -438,6 +502,7 @@ def build(key):
                 pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})))
     for k, v in VALS.items():
         page = page.replace('@@%s@@' % k, str(v))
+    page = page.replace('</body>', FOLD_CSS + FOLD_JS + '\n</body>', 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
