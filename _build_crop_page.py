@@ -72,13 +72,59 @@ def img_w(p):
     return w
 
 
-OWN_PREFIXES = ('images/gallery/', 'images/pests/', 'images/weeds/', 'images/photos/', 'images/disease-crops/')
+# الصورة بتتقبل بأي عرض لو مصدرها مادة كريم نفسه (مكتبة الموقع أو كتبه)،
+# والصور الخارجية (ويكيميديا/iNaturalist/Bugwood/أي أرشيف أو رخصة) لازم 700 بكسل.
+OWN_BOOK_MARKS = ('لوحات', 'كتاب لجنة المبيدات', 'Diseases and Pests of Vegetable Crops', 'الكتاب الكندي', '.pdf')
+EXT_MARKS = ('http', 'CC0', 'CC BY', 'CC-BY', 'Public domain', 'Wikimedia', 'iNaturalist', 'Bugwood',
+             'IPM Images', 'Pestoscope', 'LucidCentral', 'استخدام تعليمي', 'رخصة')
+
+
+def _src_text_map():
+    _m = {}
+    for _k, _v in (CONTENT or {}).items():
+        if not isinstance(_v, dict):
+            continue
+        for _e in (_v.get('entries') or []):
+            if not isinstance(_e, dict):
+                continue
+            _s = (_e.get('img_source') or '').strip()
+            for _f in ('img', 'img2', 'img3'):
+                _p = (_e.get(_f) or '')
+                if _p:
+                    _m.setdefault(_p.split('?')[0], _s)
+    return _m
+
+
+SRC_TEXT = _src_text_map()
+GAL_OWN, GAL_EXT = set(), set()
+for _g in (GAL_LIB if isinstance(GAL_LIB, list) else []):
+    if isinstance(_g, dict) and _g.get('img'):
+        (GAL_EXT if (_g.get('credit') or '').strip() else GAL_OWN).add(_g['img'].split('?')[0])
+
+
+def is_own_img(p):
+    b = (p or '').split('?')[0]
+    if not b:
+        return False
+    if b in GAL_OWN:
+        return True
+    if b in GAL_EXT:
+        return False
+    s = SRC_TEXT.get(b) or ''
+    if not s:
+        return False
+    if any(t in s for t in EXT_MARKS):
+        return False
+    return any(t in s for t in OWN_BOOK_MARKS)
 
 
 def ok_img(p):
-    if not p or not os.path.exists(p.split('?')[0]):
+    if not p:
         return False
-    if p.split('?')[0].startswith(OWN_PREFIXES):
+    b = p.split('?')[0]
+    if not os.path.exists(b):
+        return False
+    if is_own_img(b):
         return True
     return img_w(p) >= MINW
 
