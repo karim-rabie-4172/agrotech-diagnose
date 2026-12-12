@@ -3773,7 +3773,14 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي للديدان القارضة"
+    "symptoms_source": "وصف قياسي للديدان القارضة",
+    "imgs": [
+     {
+      "src": "images/disease-crops/sweetpotato-armyworm.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "أوراق بطاطا مثقوبة بأكل يرقات"
+     }
+    ]
    },
    {
     "id": "التربس-البطاطا",
@@ -4198,7 +4205,14 @@
     "products_note": "",
     "img": "images/disease-crops/potato-alternaria-brown-spot.webp",
     "page": "disease-potato-alternaria.html",
-    "symptoms_source": "وصف قياسي للفحة المبكرة في البطاطس — النص القديم كان تعليق على صفحة مش وصف أعراض"
+    "symptoms_source": "وصف قياسي للفحة المبكرة في البطاطس — النص القديم كان تعليق على صفحة مش وصف أعراض",
+    "imgs": [
+     {
+      "src": "images/disease-crops/potato-brown-spot.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع بنية على أوراق البطاطس"
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق",
@@ -7647,7 +7661,14 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/potato-tuber-moth.webp?v=571",
-    "symptoms_source": "Plantix — عثة درنات البطاطا (Phthorimaea operculella): https://plantix.net/ar/library/plant-diseases/600117/potato-tuber-moth/"
+    "symptoms_source": "Plantix — عثة درنات البطاطا (Phthorimaea operculella): https://plantix.net/ar/library/plant-diseases/600117/potato-tuber-moth/",
+    "imgs": [
+     {
+      "src": "images/disease-crops/potato-tuber-moth-field.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "فراشة دودة درنات البطاطس"
+     }
+    ]
    },
    {
     "id": "دوده-ورق",
@@ -17888,6 +17909,16 @@
       "src": "images/disease-crops/tomato-tswv-fruit.webp",
       "source": "مكتبة صور الموقع (images/disease-crops)",
       "caption": "حلقات على ثمار خضراء (TSWV)"
+     },
+     {
+      "src": "images/disease-crops/tomato-gray-mold-spores.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على الساق مع سبورات"
+     },
+     {
+      "src": "images/disease-crops/tomato-gray-mold-stem-node.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على الساق مع سبورات"
      }
     ]
    },
@@ -23103,7 +23134,14 @@
     "symptoms_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide ص ٣٦",
     "img": "images/disease-crops/cucurbit-als-leaf.jpg",
     "img_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 38
+    "img_page": 38,
+    "imgs": [
+     {
+      "src": "images/disease-crops/cucurbit-angular-leaf-spot.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع زاوية على أوراق قرعيات"
+     }
+    ]
    },
    {
     "id": "الجرب-الكوسة-اللبناني",
