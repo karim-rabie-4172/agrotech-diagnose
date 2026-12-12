@@ -11,7 +11,7 @@ CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
-MINW = 500
+MINW = 700
 try:
     IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
 except Exception:

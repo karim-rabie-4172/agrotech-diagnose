@@ -8,7 +8,7 @@ CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in c}
 
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
-MINW = 500
+MINW = 700
 try:
     IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
 except Exception:
