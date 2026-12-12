@@ -159829,9 +159829,14 @@
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [],
-    "hidden_low_res": true,
-    "hidden_reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها",
+    "imgs": [
+     {
+      "src": "images/disease-crops/quince-scab-inat.jpg",
+      "source": "iNaturalist — مشاهدة رقم 405874811 (جرب على ثمرة سفرجل Cydonia oblonga)، تصوير marcellomanara، رخصة CC BY (https://www.inaturalist.org/observations/405874811).",
+      "page": "https://www.inaturalist.org/observations/405874811",
+      "caption": "الجرب على ثمرة سفرجل: بقع داكنة فلينية بارزة على القشرة"
+     }
+    ],
     "product_names": [
      {
       "product": "أفدال جوفيز",
@@ -159878,7 +159883,10 @@
       ],
       "registered_on": "الكمثرى"
      }
-    ]
+    ],
+    "img": "images/disease-crops/quince-scab-inat.jpg",
+    "img_source": "iNaturalist — مشاهدة رقم 405874811 (جرب على ثمرة سفرجل Cydonia oblonga)، تصوير marcellomanara، رخصة CC BY (https://www.inaturalist.org/observations/405874811).",
+    "img_page": "https://www.inaturalist.org/observations/405874811"
    },
    {
     "id": "اللفحة-النارية",
@@ -160834,11 +160842,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/quince-powdery-mildew-inat.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "iNaturalist — مشاهدة رقم 404243033 (بياض دقيقي على أوراق سفرجل Cydonia oblonga)، تصوير cf125، رخصة CC BY (https://www.inaturalist.org/observations/404243033).",
+    "img_page": "https://www.inaturalist.org/observations/404243033",
     "symptoms_source": "",
     "differ": "الفرق عن البياض الزغبي: الدقيقي مسحوق أبيض جاف على السطح العلوي للورقة وبينتشر بالهوا، والزغبي بقع صفراء على العلوي وخيوط بيضاء على السفلي وبيحتاج رطوبة عالية وندى.",
     "registered_actives_on_crop": [
@@ -161091,6 +161099,14 @@
        "FRAC 11"
       ],
       "registered_on": "الطماطم"
+     }
+    ],
+    "imgs": [
+     {
+      "src": "images/disease-crops/quince-powdery-mildew-inat.jpg",
+      "source": "iNaturalist — مشاهدة رقم 404243033 (بياض دقيقي على أوراق سفرجل Cydonia oblonga)، تصوير cf125، رخصة CC BY (https://www.inaturalist.org/observations/404243033).",
+      "page": "https://www.inaturalist.org/observations/404243033",
+      "caption": "البياض الدقيقي على أوراق السفرجل: طبقة بيضاء دقيقية على السطح السفلي مع التفاف الأوراق"
      }
     ]
    },
@@ -197644,9 +197660,14 @@
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [],
-    "hidden_low_res": true,
-    "hidden_reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها",
+    "imgs": [
+     {
+      "src": "images/disease-crops/citrus-sooty-mould-inat.jpg",
+      "source": "iNaturalist — مشاهدة رقم 356107860 (عفن هبابي على ورقة موالح)، تصوير serpophaga، رخصة CC BY (https://www.inaturalist.org/observations/356107860).",
+      "page": "https://www.inaturalist.org/observations/356107860",
+      "caption": "العفن الهبابي: طبقة سوداء دقيقة تغطي سطح ورقة موالح"
+     }
+    ],
     "product_names": [
      {
       "product": "اعفان الثمار اخليار",
@@ -197712,7 +197733,10 @@
       ],
       "registered_on": "العنب"
      }
-    ]
+    ],
+    "img": "images/disease-crops/citrus-sooty-mould-inat.jpg",
+    "img_source": "iNaturalist — مشاهدة رقم 356107860 (عفن هبابي على ورقة موالح)، تصوير serpophaga، رخصة CC BY (https://www.inaturalist.org/observations/356107860).",
+    "img_page": "https://www.inaturalist.org/observations/356107860"
    },
    {
     "id": "البياض-الدقيقي",
