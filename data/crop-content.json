@@ -7961,13 +7961,15 @@
      }
     ],
     "products_note": "المكافحة الكيميائية موثّقة في مصدرين مصريين: رش موجّه بجلايفوسيت ٧ سم³/٢٠ لتر على الهالوك بس، أو رش على الفول بجرعات منخفضة (٣٧٫٥–٧٥ مل جلايفوسيت/فدان أو ١٠٠ مل إيمازابيك/فدان) في طور الدرنة والبرعم. مفيش مستحضر مسجّل باسم الهالوك في جداول لجنة المبيدات، والأرقام دي من تجارب ومقالات إرشادية مش من جدول تسجيل، وفترة الأمان مش مذكورة في المصادر. الرش الموجّه أنسب وأأمن للمحصول.",
-    "img": "images/photos/species/orobanche-crenata.jpg",
+    "img": "images/pea/weed-broomrape.jpg",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Julia Scher, #5376572",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5376572"
    },
    {
     "id": "weed-dodder",
@@ -8183,10 +8185,10 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/pea-powdery-mildew.jpg",
+    "img": "images/pea/البياض-الدقيقي.jpg",
     "symptoms_source": "Montana State University — Diseases of Cool Season Legumes (EB0207, 2023) ص ١٢",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (البازلاء)",
-    "img_page": 8,
+    "img_source": "Bugwood.org — Gerald Holmes, #1573178",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1573178",
     "registered_actives_on_crop": [
      "Mancozeb",
      "Dithianon 12% + Pyraclostrobin 4%"
@@ -10677,9 +10679,9 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/onion-black-mould.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases",
-    "img_page": 38,
+    "img": "images/onion/العفن-الاسود-Black-mold.jpg",
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5360332",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5360332",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٨",
     "imgs": [
      {
@@ -10702,7 +10704,6 @@
     "registered_actives_on_crop_kind": [
      "Tebuconazole"
     ],
-    "img2": "images/disease-crops/onion-العفن-الاسود-Black-mold-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 5544133 — صورة: Barbara Shew (Aspergillus niger) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5544133",
     "efficacy": {
@@ -11129,8 +11130,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/onion-b14.webp?v=620",
-    "img2": "images/disease-crops/onion-stemphylium.webp?v=620",
+    "img": "images/onion/اللطعه-الارجوانيه-في-البصل.jpg",
     "imgs": [
      {
       "src": "images/disease-crops/onion-purple-blotch.webp",
@@ -11291,7 +11291,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «اللطعة الأرجوانية / لفحة الاستيمفيليوم»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5362727",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5362727"
    },
    {
     "id": "تبقع-الاوراق-كلادوسبوريوم",
@@ -11837,9 +11839,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/onion-neck-rot.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases",
-    "img_page": 32,
+    "img": "images/onion/عفن-الرقبه-Neck-rot.jpg",
+    "img_source": "Bugwood.org — Ron Jones, #1525104",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1525104",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٢",
     "imgs": [
      {
@@ -11862,7 +11864,6 @@
     "registered_actives_on_crop_kind": [
      "Tebuconazole"
     ],
-    "img2": "images/disease-crops/onion-عفن-الرقبه-Neck-rot-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 1525104 — صورة: Ron Jones (Botrytis spp.) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1525104",
     "efficacy": {
@@ -13228,7 +13229,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/leptinotarsa-decemlineata.jpg",
+    "img": "images/sweetpotato/colorado_potato_beetle.jpg",
     "registered_actives_on_crop": [
      "Acetamiprid",
      "Emamectin benzoate",
@@ -13386,7 +13387,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «خنفساء البطاطس»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — C. Trouvé, #0725016",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0725016"
    },
    {
     "id": "اعفان-الجذور",
@@ -20088,7 +20091,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/potato-black-scurf.webp",
+    "img": "images/potato/القشره-السوداء.jpg",
     "registered_actives_on_crop": [
      "Azoxystrobin",
      "Penflufen",
@@ -20105,7 +20108,9 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Oliver T. Neher, #5449445",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5449445"
    },
    {
     "id": "القلب-الاجوف",
@@ -23867,7 +23872,7 @@
     },
     "control_extra": "",
     "products": [],
-    "img": "images/disease-crops/potato-common-scab.webp",
+    "img": "images/potato/الجرب-العادي.jpg",
     "registered_actives_on_crop": [
      "Fludioxonil 2% + Thiamethoxam 20%",
      "Difenoconazole 2.2% + Fludioxonil 2.2% + Thiamethoxam 22.6%",
@@ -23885,7 +23890,9 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Blair Janson, #5485731",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5485731"
    },
    {
     "id": "pink-rot",
@@ -24286,7 +24293,10 @@
       "active": "Chlorfenapyr",
       "rate": "60 سم3/100 لتر ماء"
      }
-    ]
+    ],
+    "img": "images/garlic/citrus_rust_mite.jpg",
+    "img_source": "Bugwood.org — Florida Division of Plant Industry, #5198035",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5198035"
    },
    {
     "id": "اكاروس-جفاف-رؤوس-الثوم",
@@ -28260,12 +28270,11 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الجزر للمرض ده في توصيات لجنة المبيدات.",
     "symptoms_source": "UMass Amherst — Carrots, Identifying Diseases (تحديث سبتمبر ٢٠٢٢)",
-    "img": "images/disease-crops/carrot-cavity-spot.jpg",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٦ (الجزر)",
-    "img_page": 7,
+    "img": "images/carrot/تجويف-الجذر-وموت-الجذور-الجزر.jpg",
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5361373",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5361373",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
-    "img2": "images/disease-crops/carrot-تجويف-الجذر-وموت-الجذور-الجزر-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 5361373 — صورة: Howard F. Schwartz (Pythium spp.) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5361373",
     "efficacy": {
@@ -28631,12 +28640,11 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الجزر للمرض ده في توصيات لجنة المبيدات.",
     "symptoms_source": "UMass Amherst — Carrots, Identifying Diseases (تحديث سبتمبر ٢٠٢٢)",
-    "img": "images/disease-crops/carrot-aster-yellows.jpg",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٦ (الجزر)",
-    "img_page": 12,
+    "img": "images/carrot/الاصفرار-الاسترالي-الجزر.jpg",
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5359186",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5359186",
     "registered_actives_on_crop": [],
     "actives_note": "مفيش مواد فعالة من نفس نوع المشكلة مسجّلة على الجزر في جداول اللجنة. راجع دليل المستحضرات وملصق العبوة، والاعتماد على المكافحة الزراعية والحيوية.",
-    "img2": "images/disease-crops/carrot-الاصفرار-الاسترالي-الجزر-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 5359186 — صورة: Howard F. Schwartz (Candidatus Phytoplasma spp.) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5359186",
     "efficacy": {
@@ -29517,12 +29525,11 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الجزر للمرض/الآفة دي في توصيات لجنة المبيدات.",
     "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — فصل الجزر (DPVCC ch.6) ص 21",
-    "img": "images/disease-crops/carrot-ذبابة-صدأ-الجزر.jpg",
-    "img_source": "PlantVillage (Penn State University) — صورة:  — ترخيص: Creative Commons Attribution 3.0 Unported",
-    "img_page": "http://en.wikipedia.org/wiki/File:Chamaepsila_rosae,_wortelvlieg_(2).jpg",
+    "img": "images/carrot/ذبابة-صدأ-الجزر.jpg",
+    "img_source": "Bugwood.org — Whitney Cranshaw, #1243119",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1243119",
     "registered_actives_on_crop": [],
     "actives_note": "مفيش مواد فعالة من نفس نوع المشكلة مسجّلة على الجزر في جداول اللجنة. راجع دليل المستحضرات وملصق العبوة، والاعتماد على المكافحة الزراعية والحيوية.",
-    "img2": "images/disease-crops/carrot-ذبابة-صدأ-الجزر-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 1243119 — صورة: Whitney Cranshaw (Psila rosae) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1243119",
     "efficacy": {
@@ -32671,9 +32678,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "img": "images/disease-crops/lettuce-downy-mildew.jpg",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١١ (الخس)",
-    "img_page": 7,
+    "img": "images/lettuce/البياض-الزغبي-الخس.jpg",
+    "img_source": "Bugwood.org — Gerald Holmes, #1571018",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1571018",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
     "efficacy": {
@@ -34769,7 +34776,10 @@
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «اللفحة البكتيرية»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
     },
-    "product_names": []
+    "product_names": [],
+    "img": "images/lettuce/اللفحة-البكتيرية-الخس.jpg",
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5362294",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5362294"
    },
    {
     "id": "الذبول-الفيوزاريومي-الخس",
@@ -35163,7 +35173,10 @@
       "active": "Abamectin",
       "rate": "30 سم3/100 لتر ماء"
      }
-    ]
+    ],
+    "img": "images/cucumber/citrus_rust_mite.jpg",
+    "img_source": "Bugwood.org — Florida Division of Plant Industry, #5198035",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5198035"
    },
    {
     "id": "cmv",
@@ -40513,9 +40526,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/cucumber-bacterial-wilt.jpg",
-    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 33,
+    "img": "images/cucumber/الذبول-البكتيري-في-الخيار.jpg",
+    "img_source": "Bugwood.org — Penn State Department of Plant Pathology & Environmental Microbiology Archives, #1634017",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1634017",
     "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ ص ١ (9.2a/b)",
     "imgs": [],
     "registered_actives_on_crop": [
@@ -40524,7 +40537,6 @@
     ],
     "actives_note": "مواد فعالة مسجّلة على الخيار عموماً، مش على «الذبول البكتيري» بالتحديد — أكّد التسجيل على الآفة دي من الملصق أو من دليل المستحضرات قبل الرش. مفيش معدل ولا فترة أمان هنا لأن مفيش صف مسجّل على الآفة دي في جداول اللجنة.",
     "registered_actives_on_crop_kind": [],
-    "img2": "images/disease-crops/cucumber-الذبول-البكتيري-في-الخيار-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 1634017 — صورة: Penn State Department of Plant Pathology & Environmental Microbiology Archives (Erwinia tracheiphila) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1634017",
     "efficacy": {
@@ -44749,7 +44761,7 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/tomato-russet-mite-damage.webp?v=590",
+    "img": "images/tomato/الحلم-الدودي-في-الطماطم.jpg",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -44899,7 +44911,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «الحلم الدودي في الطماطم»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Florida Division of Plant Industry, #5198035",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5198035"
    },
    {
     "id": "الدوده-القارضه",
@@ -54515,7 +54529,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/bean-fly.webp?v=625",
+    "img": "images/beans/bean-fly.jpg",
     "symptoms_source": "وصف قياسي لذبابة بذور الفاصوليا",
     "registered_actives_on_crop": [
      "Clothianidin",
@@ -54530,7 +54544,6 @@
      "Pirimicarb",
      "Thiamethoxam"
     ],
-    "img2": "images/disease-crops/beans-bean-fly-2.jpg",
     "img2_source": "IPM Images / Bugwood.org — imgnum 5368105 — صورة: Merle Shepard, Gerald R.Carner, and P.A.C Ooi (Ophiomyia phaseoli) — الرقم المطبوع أسفل الصورة هو رقمها في الموقع",
     "img2_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5368105",
     "efficacy": {
@@ -54677,7 +54690,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «ذبابة الفاصوليا»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Merle Shepard, Gerald R.Carner, and P.A.C Ooi, #5368105",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5368105"
    },
    {
     "id": "bean_weevil",
@@ -54695,7 +54710,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/acanthoscelides-obtectus.jpg",
+    "img": "images/beans/bean_weevil.jpg",
     "registered_actives_on_crop": [
      "Clothianidin",
      "Cyromazine",
@@ -54853,7 +54868,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «سوسة الفاصوليا»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Pest and Diseases Image Library (PaDIL), #5460494",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5460494"
    },
    {
     "id": "green_stink_bug",
@@ -56023,7 +56040,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/beans-cercospora-leaf-spot.webp?v=620",
+    "img": "images/beans/تبقع-الاوراق.jpg",
     "symptoms_source": "وصف قياسي لتبقع السركوسبورا على الفاصوليا — النص القديم كان بيوصف البصل والكراث بالغلط",
     "registered_actives_on_crop": [
      "Prochloraz 25% + Tetraconazole 10%",
@@ -56163,7 +56180,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «تبقع السركوسبورا»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Penn State Department of Plant Pathology & Environmental Microbiology Archives, #1634088",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1634088"
    },
    {
     "id": "صانعات-الانفاق",
@@ -56384,9 +56403,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "img": "images/disease-crops/beans-common-blight.jpg",
-    "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (الفاصوليا)",
-    "img_page": 16,
+    "img": "images/beans/التبقع-البكتيري-الفاصوليا.jpg",
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5359778",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5359778",
     "registered_actives_on_crop": [
      "Difenoconazole 15% + Propiconazole 15%",
      "Kresoxim-methyl 15% + Tebuconazole 15%"
@@ -58048,8 +58067,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/pepper-anthracnose-fruit.webp?v=625",
-    "img2": "images/disease-crops/pepper-anthracnose.webp",
+    "img": "images/pepper/الانثراكنوز.jpg",
     "imgs": [
      {
       "src": "images/disease-crops/pepper-anthracnose.webp",
@@ -58188,7 +58206,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «الأنثراكنوز»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Edward Sikora, #1568069",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1568069"
    },
    {
     "id": "البياض-الدقيقي-علي-الفلفل",
@@ -109241,7 +109261,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/hibiscus-b40.webp?v=292",
+    "img": "images/hibiscus/البياض-الدقيقي.jpg",
     "symptoms_source": "وصف قياسي للبياض الدقيقي — النص القديم كان وصف صورة فيها كلمة مطبوعة",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
@@ -109250,7 +109270,9 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Cesar Calderon, #2175023",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=2175023"
    },
    {
     "id": "الذبابة-البيضاء-الكركديه",
@@ -110384,7 +110406,10 @@
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «التربس»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
     },
-    "product_names": []
+    "product_names": [],
+    "img": "images/hibiscus/التربس-الكركديه.jpg",
+    "img_source": "Bugwood.org — Whitney Cranshaw, #5364129",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364129"
    },
    {
     "id": "اللفحة-الجنوبية-الكركديه",
@@ -110549,7 +110574,10 @@
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «اللفحة الجنوبية (ذبول السكليروشيوم)»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
     },
-    "product_names": []
+    "product_names": [],
+    "img": "images/hibiscus/اللفحة-الجنوبية-الكركديه.jpg",
+    "img_source": "Bugwood.org — Howard F. Schwartz, #5360385",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5360385"
    },
    {
     "id": "نقص-الحديد-الكركديه",
@@ -111670,7 +111698,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/acanthoscelides-obtectus.jpg",
+    "img": "images/cowpea/bean_weevil.jpg",
     "registered_actives_on_crop": [
      "Dinotefuran",
      "Lambda-cyhalothrin"
@@ -111824,7 +111852,9 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «سوسة الفاصوليا»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Pest and Diseases Image Library (PaDIL), #5460494",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5460494"
    },
    {
     "id": "green_stink_bug",
@@ -168201,7 +168231,7 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/strawberry-b193.webp?v=292",
+    "img": "images/strawberry/البياض-الدقيقي.jpg",
     "symptoms_source": "وصف قياسي للبياض الدقيقي — النص القديم كان وصف صورة فيها كلمة مطبوعة",
     "registered_actives_on_crop": [
      "Dimethomorph 38% + Pyraclostrobin 10%",
@@ -168219,7 +168249,9 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "Bugwood.org — Elizabeth Bush, #5383149",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5383149"
    },
    {
     "id": "العنكبوت-الاحمر",
