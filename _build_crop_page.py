@@ -8,6 +8,7 @@ CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 RATES = json.load(io.open('data/rates-parsed.json', encoding='utf-8'))
 LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
+GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
 COLORS = {'tomato':'#c0392b','cucumber':'#2f7d32','wheat':'#c9a227','maize':'#d9a441','potato':'#8d6e63',
  'onion':'#7b5ea7','garlic':'#6d8f4e','pepper':'#d35400','eggplant':'#5b3a8e','okra':'#4e7d3a',
@@ -594,17 +595,45 @@ def build(key):
         gmap[gkey]['rows'].append({'trade': r.get('trade'), 'raw': raw, 'value': r.get('value'), 'unit': r.get('unit'),
                                   'basis': r.get('basis') or '', 'kind': kind, 'phi': r.get('phi')})
     gal_items = []
-    for _g in (cc.get('gallery') or []):
-        if not isinstance(_g, dict):
+    _seen_n, _picked = set(), []
+    for _g in GAL_LIB:
+        if not isinstance(_g, dict) or name not in (_g.get('crops') or []):
             continue
-        _src = clean_img(_g.get('src'))
-        if not _src or not os.path.exists(_src):
+        _n = re.sub(r'\s+', ' ', str(_g.get('name') or '')).strip()
+        _img = clean_img(_g.get('img'))
+        if not _n or not _img or _n in _seen_n or not os.path.exists(_img):
             continue
-        _cap = re.sub(r'\s+', ' ', str(_g.get('caption') or '')).strip()
-        _srcname = str(_g.get('source') or '').strip()
+        _seen_n.add(_n)
+        _picked.append(_g)
+        if len(_picked) >= 6:
+            break
+    for _g in _picked:
+        _src = clean_img(_g.get('img'))
+        _cap = re.sub(r'\s+', ' ', str(_g.get('name') or '')).strip()
+        _type = str(_g.get('type') or '').strip()
+        _file = str(_g.get('file') or '').strip()
         _page = _g.get('page')
-        _meta = _srcname + ((' — ص ' + str(_page)) if _page else '') if _srcname else (('ص ' + str(_page)) if _page else '')
-        gal_items.append((_src, _cap, _meta))
+        _credit = str(_g.get('credit') or '').strip()
+        _bits = []
+        if _file:
+            _bits.append(_file + ((' — ص ' + str(_page)) if _page else ''))
+        elif _page:
+            _bits.append('ص ' + str(_page))
+        if _credit:
+            _bits.append(_credit)
+        gal_items.append((_src, _cap + ((' — ' + _type) if _type else ''), ' · '.join(_bits)))
+    if not gal_items:
+      for _g in (cc.get('gallery') or []):
+          if not isinstance(_g, dict):
+              continue
+          _src = clean_img(_g.get('src'))
+          if not _src or not os.path.exists(_src):
+              continue
+          _cap = re.sub(r'\s+', ' ', str(_g.get('caption') or '')).strip()
+          _srcname = str(_g.get('source') or '').strip()
+          _page = _g.get('page')
+          _meta = _srcname + ((' — ص ' + str(_page)) if _page else '') if _srcname else (('ص ' + str(_page)) if _page else '')
+          gal_items.append((_src, _cap, _meta))
     if gal_items:
         gal_html = ''.join(
             '<figure class="t-galfig"><a class="t-galzoom" href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>'
@@ -615,7 +644,7 @@ def build(key):
             for g in gal_items)
         gal_sec = ('<section class="t-sec" id="gallery"><div class="w">\n'
                    '  <h2><span class="num">%s</span> صور من الحقل</h2>\n'
-                   '  <p class="lead">%d صورة من الحقل والمراجع، كل صورة بوصفها. المصدر ورقم الصفحة مكتوبين تحت الصورة اللي ليهم مصدر.</p>\n'
+                   '  <p class="lead">%d صور موثقة من المراجع، كل صورة باسمها ومصدرها ورقم صفحتها.</p>\n'
                    '  <div class="t-galgrid">%s</div>\n'
                    '</div></section>') % ('٧', len(gal_items), gal_html)
         gal_sec = fold_sec(gal_sec)
