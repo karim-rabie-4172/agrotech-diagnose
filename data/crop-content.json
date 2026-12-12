@@ -28524,10 +28524,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
-    "img": "",
-    "img_source": "",
-    "img_page": null,
-    "imgs": []
+    "img": "images/disease-crops/lentil-fusarium-wilt-plant.jpg",
+    "img_source": "https://gd.eppo.int/taxon/FUSALE/photos",
+    "img_page": "EPPO Global Database — FUSALE photos",
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-fusarium-wilt-plant.jpg",
+      "source": "https://gd.eppo.int/taxon/FUSALE/photos",
+      "page": "EPPO — FUSALE",
+      "caption": "نبات عدس ذابل بالفيوزاريوم"
+     }
+    ],
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/FUSALE/photos"
    },
    {
     "id": "صدأ-العدس",
@@ -30459,12 +30467,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/peanut-cercospora-leaf-spots.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/peanut-cercospora-leaf-spots.jpg",
+      "source": "https://gd.eppo.int/taxon/MYCOAR/photos",
+      "page": "EPPO — MYCOAR",
+      "caption": "لطخات سيركوسبورا على ورقة فول سوداني"
+     }
+    ],
+    "img_source": "https://gd.eppo.int/taxon/MYCOAR/photos",
+    "img_page": "EPPO Global Database — MYCOAR photos",
+    "img_note": "المصدر: EPPO Global Database — https://gd.eppo.int/taxon/MYCOAR/photos"
    },
    {
     "id": "الأنثراكنوز-في-الفول-السوداني",
