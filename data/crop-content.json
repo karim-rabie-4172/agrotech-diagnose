@@ -30037,8 +30037,18 @@
      }
     ],
     "products_note": "",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/peanut-root-knot-galled-roots.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/peanut-root-knot-galled-roots.jpg",
+      "source": "Bugwood / IPM Images",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5442268",
+      "caption": "جذور فول سوداني متعقدة"
+     }
+    ],
+    "img_source": "Bugwood / IPM Images",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5442268",
+    "img_note": "المصدر: Bugwood Image Database (IPM Images) — المصور: Virginia Tech Plant Pathology، Virginia Polytechnic Institute and State University، bugwood.org — https://www.ipmimages.org/browse/detail.cfm?imgnum=5442268"
    },
    {
     "id": "التبقع-المتأخر-في-الفول-السوداني",
@@ -30444,12 +30454,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/peanut-web-blotch-leaves.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/peanut-web-blotch-leaves.jpg",
+      "source": "Bugwood / IPM Images",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5332046",
+      "caption": "ويب بلوتش على أوراق فول سوداني"
+     }
+    ],
+    "img_source": "Bugwood / IPM Images",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5332046",
+    "img_note": "المصدر: Bugwood Image Database (IPM Images) — المصور: Virginia Tech Plant Pathology، Virginia Polytechnic Institute and State University، bugwood.org — https://www.ipmimages.org/browse/detail.cfm?imgnum=5332046"
    },
    {
     "id": "لفحة-سيركوسبورا-في-الفول-السوداني",
@@ -30478,6 +30498,12 @@
       "source": "https://gd.eppo.int/taxon/MYCOAR/photos",
       "page": "EPPO — MYCOAR",
       "caption": "لطخات سيركوسبورا على ورقة فول سوداني"
+     },
+     {
+      "src": "images/disease-crops/peanut-cercospora-early-leaf-spot.jpg",
+      "source": "Bugwood / IPM Images",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5453985",
+      "caption": "لطعة سيركوسبورا على ورقة فول سوداني"
      }
     ],
     "img_source": "https://gd.eppo.int/taxon/MYCOAR/photos",
@@ -30621,6 +30647,12 @@
       "source": "https://gd.eppo.int/taxon/VERTDA/photos",
       "page": "EPPO — VERTDA",
       "caption": "ساق قطن باصفرار وتلون وعائي (Verticillium)"
+     },
+     {
+      "src": "images/disease-crops/cotton-verticillium-wilt.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "ساق قطن مصاب بالفيرتيسيليوم"
      }
     ],
     "img_source": "https://gd.eppo.int/taxon/VERTDA/photos",
@@ -31852,6 +31884,12 @@
       "source": "https://gd.eppo.int/taxon/ALTEMC/photos",
       "page": "EPPO — ALTEMC",
       "caption": "لطخات ألترناريا على ورقة قطن"
+     },
+     {
+      "src": "images/disease-crops/cotton-alternaria-leaf-spot.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "لطخات ألترناريّا على ورقة قطن"
      }
     ],
     "img_source": "https://gd.eppo.int/taxon/ALTEMC/photos",
@@ -31880,6 +31918,12 @@
       "source": "https://gd.eppo.int/taxon/XANTMA/photos",
       "page": "EPPO — XANTMA",
       "caption": "لطخات بكتيرية زاوية على ورقة قطن"
+     },
+     {
+      "src": "images/disease-crops/cotton-bacterial-blight.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "لطعة بكتيرية على ورقة قطن"
      }
     ],
     "img_source": "https://gd.eppo.int/taxon/XANTMA/photos",
@@ -31949,6 +31993,12 @@
       "source": "https://gd.eppo.int/taxon/THIEBA/photos",
       "page": "EPPO — THIEBA",
       "caption": "جذور بتقرحات سوداء (Thielaviopsis basicola)"
+     },
+     {
+      "src": "images/disease-crops/cotton-black-root-rot.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "عفن أسود في جذور القطن"
      }
     ],
     "img_source": "https://gd.eppo.int/taxon/THIEBA/photos",
@@ -31970,8 +32020,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-boll-rot.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-boll-rot.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "عفن اللوز في القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "الذبول-الفيوزاريومي-في-القطن",
@@ -31988,8 +32048,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-fusarium-wilt.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-fusarium-wilt.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "ذبول فيوزاريومي في القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "عفن-بذور-القطن",
@@ -32006,8 +32076,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-seed-rot.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-seed-rot.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "عفن بذور القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "أمراض-بادرات-القطن",
@@ -32065,8 +32145,18 @@
      }
     ],
     "products_note": "",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-seedling-disease.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-seedling-disease.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "أعراض مرض بادرات القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "الذبول-المفاجئ-في-القطن",
@@ -32083,8 +32173,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-sudden-wilt.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-sudden-wilt.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "ذبول مفاجئ في القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "فيروس-تبرقش-التبغ-في-القطن",
@@ -32101,8 +32201,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-tobacco-streak-virus.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-tobacco-streak-virus.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "أعراض فيروس تبرقش التبغ على القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "الصدأ-الاستوائي-في-القطن",
@@ -32119,8 +32229,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-tropical-rust.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-tropical-rust.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "صدأ استوائي على أوراق القطن"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "تجعد-ورق-القطن-CLCuD",
@@ -32137,8 +32257,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على القطن للمرض ده؛ المسجّل على القطن: ديدان اللوز، دودة ورق القطن، العنكبوت الأحمر، الذبابة البيضاء، أعفان الجذور وموت البادرات، والحشائش.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/cotton-leaf-curl.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-leaf-curl.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "تجعد ورق القطن (CLCuD)"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "تجعد-قمة-القطن",
@@ -32156,12 +32286,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/cotton-bunchy-top-bolls.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/cotton-bunchy-top-bolls.jpg",
+      "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+      "page": "https://www.cottoninfo.com.au/",
+      "caption": "كبسولات مصابة بتجعد القمة"
+     }
+    ],
+    "img_source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
+    "img_page": "https://www.cottoninfo.com.au/",
+    "img_note": "المصدر: CottonInfo (صناعة القطن الأسترالية) — Cotton Symptoms Guide (ط1، 2012) — https://www.cottoninfo.com.au/"
    },
    {
     "id": "المرض-الأزرق-في-القطن",
