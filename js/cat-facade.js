@@ -215,9 +215,49 @@
     return true;
   }
 
+  /* ===== صفحة الصوتيات: أزرار الأقسام ===== */
+  function audio() {
+    var grid = document.querySelector('.audio-grid');
+    if (!grid) return false;
+    var secs = [], cur = null;
+    [].slice.call(grid.children).forEach(function (k) {
+      if (k.classList.contains('audio-sec')) {
+        cur = { head: k, cards: [], label: txt(k.querySelector('h3')), count: txt(k.querySelector('.group-count')) };
+        secs.push(cur);
+      } else if (k.classList.contains('audio-card') && cur) {
+        cur.cards.push(k);
+      }
+    });
+    if (!secs.length) return false;
+    var labels = secs.map(function (s) {
+      var m = s.count.match(/\d+/);
+      return { k: s.label, label: s.label, count: m ? m[0] : s.cards.length };
+    });
+    function hideAll() {
+      secs.forEach(function (s) { s.head.hidden = true; s.cards.forEach(function (c) { c.hidden = true; }); });
+    }
+    var bar = buildBar(labels, function (tag) {
+      secs.forEach(function (s) {
+        var on = s.label === tag;
+        s.head.hidden = !on;
+        s.cards.forEach(function (c) { c.hidden = !on; });
+      });
+      var hint = document.querySelector('.catf-hint');
+      if (hint) hint.hidden = true;
+    });
+    hideAll();
+    grid.parentNode.insertBefore(bar, grid);
+    var hint = document.createElement('p');
+    hint.className = 'catf-hint';
+    hint.textContent = 'اختار قسم من الأزرار فوق عشان تسمع المقاطع.';
+    grid.parentNode.insertBefore(hint, bar.nextSibling);
+    return true;
+  }
+
   function run() {
     if (document.body.hasAttribute('data-catf-diseases')) { diseases(); return; }
     if (document.body.hasAttribute('data-catf-library')) { library(); return; }
+    if (document.body.hasAttribute('data-catf-audio')) { audio(); return; }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(run, 400); });

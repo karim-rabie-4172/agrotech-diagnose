@@ -137,9 +137,10 @@
 (function(){
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function mmss(s){var m=Math.floor(s/60),x=Math.round(s%60);return m+':'+(x<10?'0':'')+x}
-  var D=null,cat='';
+  var D=null,cat=null;
   function render(){
     var g=document.getElementById('v-grid');
+    if(cat===null){ g.innerHTML='<p style="margin:6px 0 0;color:#6b7a70;font-size:13.5px;font-weight:700;text-align:center">اختار قسم من الأزرار فوق عشان تشوف الحلقات.</p>'; return; }
     var list=(D.videos||[]).filter(function(v){return !cat||v.cat===cat});
     g.innerHTML=list.map(function(v){
       return '<button type="button" class="v-card" data-id="'+esc(v.id)+'">'
@@ -171,7 +172,7 @@
       D=d;
       var cats=[]; d.videos.forEach(function(v){ if(cats.indexOf(v.cat)<0) cats.push(v.cat) });
       var c=document.getElementById('v-chips');
-      c.innerHTML='<button type="button" class="on" data-cat="">الكل ('+d.videos.length+')</button>'+cats.map(function(x){return '<button type="button" data-cat="'+esc(x)+'">'+esc(x)+'</button>'}).join('');
+      c.innerHTML='<button type="button" data-cat="">الكل ('+d.videos.length+')</button>'+cats.map(function(x){return '<button type="button" data-cat="'+esc(x)+'">'+esc(x)+'</button>'}).join('');
       c.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
         c.querySelectorAll('button').forEach(function(x){x.classList.remove('on')}); b.classList.add('on');
         cat=b.getAttribute('data-cat')||''; render();

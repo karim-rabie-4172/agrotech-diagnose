@@ -165,6 +165,7 @@
   function phi(p){ if(p==null||p===''||p==='—') return '<span style="color:#8a9a90">—</span>'; var s=String(p); return /^\d+$/.test(s)? s+' يوم' : '<span style="color:#8a9a90">—</span>'; }
   function render(){
     var g=document.getElementById('wg-grid');
+    if(!curCat && !curCrop){ g.innerHTML=''; return; }
     var list=(D.species||[]).filter(function(x){
       if(curCat && x.cat!==curCat) return false;
       if(curCrop && !x.crops.some(function(c){return c.crop===curCrop})) return false;
@@ -211,20 +212,33 @@
       D=d;
       var cats=['نجيلية','عريضة الأوراق','متطفلة'];
       var crops={}; (d.species||[]).forEach(function(x){x.crops.forEach(function(c){crops[c.crop]=1})});
+      var counts={}; (d.species||[]).forEach(function(x){counts[x.cat]=(counts[x.cat]||0)+1});
       var f=document.getElementById('wg-filters');
-      var h='<button type="button" class="wg-f on" data-crop="" data-cat="">الكل</button>';
-      cats.forEach(function(c){h+='<button type="button" class="wg-f" data-cat="'+esc(c)+'">'+esc(c)+'</button>'});
-      Object.keys(crops).forEach(function(c){h+='<button type="button" class="wg-f" data-crop="'+esc(c)+'">'+esc(c)+'</button>'});
-      f.innerHTML=h;
-      f.querySelectorAll('.wg-f').forEach(function(b){
-        b.style.cssText='border:1px solid #cfdccf;background:#fff;color:#0b2e22;padding:6px 11px;border-radius:999px;font-size:12.5px;cursor:pointer;font-family:inherit';
-        b.addEventListener('click',function(){
-          f.querySelectorAll('.wg-f').forEach(function(x){x.style.background='#fff';x.style.color='#0b2e22'});
-          b.style.background='#0b2e22';b.style.color='#fff';
-          curCrop=b.getAttribute('data-crop')||''; curCat=b.getAttribute('data-cat')||'';
-          render();
-        });
+      var st=document.createElement('style');
+      st.textContent='#wg-filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 10px}'
+        +'@media(min-width:700px){#wg-filters{grid-template-columns:repeat(3,1fr)}}'
+        +'.wg-f{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font-family:inherit;font-size:14px;font-weight:900;border-radius:14px;padding:9px 8px;cursor:pointer;line-height:1.3}'
+        +'.wg-f i{font-style:normal;background:#eee7d5;color:#6b5a2a;border-radius:999px;padding:1px 8px;font-size:12px}'
+        +'.wg-f.on{background:#0b2e22;border-color:#0b2e22;color:#f4e4b6}'
+        +'.wg-f.on i{background:#c8a24a;color:#1d1503}'
+        +'.wg-sel{width:100%;min-height:48px;border:1.5px solid #dcd7c6;border-radius:14px;background:#fff;color:#0b2e22;font-family:inherit;font-size:14.5px;font-weight:800;padding:10px 12px;margin:0 0 12px}';
+      document.head.appendChild(st);
+      f.innerHTML=cats.map(function(c){return '<button type="button" class="wg-f" data-cat="'+esc(c)+'">'+esc(c)+'<i>'+(counts[c]||0)+'</i></button>'}).join('');
+      var sel=document.createElement('select');
+      sel.className='wg-sel'; sel.setAttribute('aria-label','تصفية بالمحصول');
+      sel.innerHTML='<option value="">كل المحاصيل</option>'+Object.keys(crops).map(function(c){return '<option value="'+esc(c)+'">'+esc(c)+'</option>'}).join('');
+      f.parentNode.insertBefore(sel, f.nextSibling);
+      var hint=document.createElement('p');
+      hint.className='catf-hint';
+      hint.style.cssText='margin:0 0 14px;color:#6b7a70;font-size:13px;font-weight:700;text-align:center';
+      hint.textContent='اختار نوع الحشيشة من الأزرار فوق، أو اختار محصول من القايمة.';
+      sel.parentNode.insertBefore(hint, sel.nextSibling);
+      f.addEventListener('click', function(e){
+        var b=e.target.closest('.wg-f'); if(!b) return;
+        f.querySelectorAll('.wg-f').forEach(function(x){x.classList.toggle('on', x===b)});
+        curCat=b.getAttribute('data-cat')||''; hint.hidden=true; render();
       });
+      sel.addEventListener('change', function(){ curCrop=sel.value||''; if(curCat||curCrop) hint.hidden=true; render(); });
       render();
     }).catch(function(){document.getElementById('wg-grid').innerHTML='<p style="font-size:13px;color:#6b7f72">مش قادر أحمّل بيانات الحشائش.</p>'});
   });
