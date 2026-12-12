@@ -1296,6 +1296,22 @@
     "img": "images/disease-crops/brassica-damping-off.jpg",
     "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٨ (الكرنبيات)",
     "img_page": 11
+   },
+   {
+    "id": "عفن-الراس-الطري-البروكلي",
+    "name_ar": "عفن الرأس الطري (بكتيري)",
+    "name_en": "Head rot (soft rot)",
+    "scientific": "",
+    "kind": "مرض بكتيري",
+    "symptoms": "الرأس بيلين ويتعفن، والأنسجة المصابة ريحتها كريهة جدًا.\nالبكتيريا مش بتقدر تدخل النسيج السليم، فالإصابة بتبدأ من أي جرح: تغذية حشرات، خدوش، ضرر حرارة أو مرض تاني.\nالرأس اللي بيفضل مبلول لفترة طويلة بيبقى أنسب ظرف للإصابة.",
+    "timing": "بيزيد في الجو الرطب والمطر، والرؤوس المبلولة لفترات طويلة.",
+    "control": {
+     "cultural": "منع الجروح (مكافحة الحشرات وتجنب الخدش أثناء العمليات)، حصاد الرأس في وقته وعدم تأخيره، تحسين التهوية والمسافات، والتخلص من الرؤوس المصابة فورًا."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر بكتيري مسجّل على البروكلي في توصيات لجنة المبيدات — التوصية وقائية بالكامل.",
+    "symptoms_source": "Cornell LiveGPath — Head rot (soft rot) of broccoli — https://blogs.cornell.edu/livegpath/gallery/crucifers-cole-crops/head-rot-soft-rot-of-broccoli/"
    }
   ]
  },
