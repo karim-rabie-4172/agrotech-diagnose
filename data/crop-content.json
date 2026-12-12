@@ -27757,7 +27757,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/schistocerca-gregaria.jpg"
+    "img": "images/photos/species/schistocerca-gregaria.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-grasshopper.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 2,
+      "caption": "جرادة على نبات العدس"
+     }
+    ]
    },
    {
     "id": "rodents",
@@ -27832,7 +27840,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
     "img": "images/disease-crops/lentil-ascochyta.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 1
+    "img_page": 1,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-ascochyta-leaf-lesion.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 1,
+      "caption": "بقع الأسكوكيتا على الورقة"
+     }
+    ]
    },
    {
     "id": "الأنثراكنوز-في-العدس",
@@ -27851,7 +27867,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
     "img": "images/disease-crops/lentil-anthracnose.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 1
+    "img_page": 1,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-anthracnose-stem-lesion.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 1,
+      "caption": "قرحة الأنثراكنوز على الساق قرب سطح التربة"
+     }
+    ]
    },
    {
     "id": "العفن-الرمادي-في-العدس",
@@ -27870,7 +27894,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
     "img": "images/disease-crops/lentil-botrytis.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 1
+    "img_page": 1,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-botrytis-stem.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 1,
+      "caption": "عفن رمادي زغبي على الساق"
+     }
+    ]
    },
    {
     "id": "العفن-الأبيض-في-العدس",
@@ -27889,7 +27921,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
     "img": "images/disease-crops/lentil-sclerotinia.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 1
+    "img_page": 1,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-sclerotinia-white-mould.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 1,
+      "caption": "نمو أبيض قطني على النباتات (سكليروتينيا)"
+     }
+    ]
    },
    {
     "id": "لفحة-الستيمفيليوم-في-العدس",
@@ -27908,7 +27948,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
     "img": "images/disease-crops/lentil-stemphylium.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 1
+    "img_page": 1,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-stemphylium-early-field.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 1,
+      "caption": "أعراض مبكرة في الحقل"
+     },
+     {
+      "src": "images/disease-crops/lentil-stemphylium-late-field.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 1,
+      "caption": "أعراض متأخرة في الحقل"
+     }
+    ]
    },
    {
     "id": "الهالوك-في-العدس",
@@ -27955,7 +28009,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على محصول العدس، فالمكافحة الكيميائية هنا إرشادية من المصادر المذكورة ومش تسجيل رسمي، وفترة الأمان غير منشورة.",
     "img": "images/disease-crops/lentil-pea-aphid.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 2
+    "img_page": 2,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-pea-aphid-pod.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 2,
+      "caption": "من البسلة على القرون والأوراق"
+     }
+    ]
    },
    {
     "id": "الدودة-القارضة-في-العدس",
@@ -27973,7 +28035,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ فيها صفر مستحضرات مسجّلة على العدس.",
     "img": "images/disease-crops/lentil-cutworm.jpg",
     "img_source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan Ministry of Agriculture)",
-    "img_page": 2
+    "img_page": 2,
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-cutworm-larva.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 2,
+      "caption": "يرقة الدودة القارضة ملتفة كما تفعل عند الإزعاج"
+     }
+    ]
    },
    {
     "id": "عفن-البذور-والبادرات-بالبيثيوم-في-العدس",
@@ -28118,6 +28188,38 @@
     "img": "images/disease-crops/lentil-bean-leafroll.jpg",
     "img_source": "NDSU Extension — Lentil Disease Diagnostic Series (PP1913) — PP1913-13",
     "img_page": 13
+   },
+   {
+    "id": "الأسلاك-السلكية-في-العدس",
+    "name_ar": "الأسلاك السلكية (يرقات الكبسوليات)",
+    "name_en": "Wireworms in lentil",
+    "scientific": "Agriotes spp. (Elateridae)",
+    "kind": "حشرة",
+    "symptoms": "اليرقات أسطوانية صلبة لامعة صفراء إلى بنية تعيش في التربة وتثقب البذور والجذور والسويقات تحت سطح الأرض.\nالنباتات المصابة تذبل أو تموت في بقع، ويسهل انتزاع الشتلة من التربة لأن الجذر مقطوع أسفل سطحها.",
+    "timing": "تهاجم من الزراعة حتى مرحلة البادرة، وتشتد في الحقول التي سبق فيها زراعة نجيلية أو في أرض بكر، وفي التربة الرطبة المعتدلة البرودة.",
+    "control": {
+     "cultural": "حراثة عميقة صيفية تعرض اليرقات والحاضنات للشمس والطيور، وتدوير المحصول بغير النجيليات، وتقاوي معتمدة عالية الحيوية، وتجنب زراعة العدس بعد محصول نجيلي في نفس الأرض.",
+     "biological": "المكافحة الحيوية محدودة لهذه اليرقات؛ يفيد تأخير الحراثة وتقليل المخلفات لتشجيع الأعداء الطبيعية.",
+     "chemical": "معاملة التقاوي أو طعوم الحبوب بمادة فعالة مسجلة للعدس من جدول المواد الفعالة بالموقع، مع الاعتماد على الحراثة أولًا."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/lentil-wireworm.jpg",
+    "img2": "",
+    "img3": "",
+    "img_source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+    "img_page": 2,
+    "symptoms_source": "",
+    "differ": "",
+    "imgs": [
+     {
+      "src": "images/disease-crops/lentil-wireworm.jpg",
+      "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
+      "page": 2,
+      "caption": "يرقات الأسلاك السلكية في التربة"
+     }
+    ]
    }
   ]
  },
@@ -33043,7 +33145,15 @@
     "products_note": "مفيش مستحضر حشري مسجّل على الكتان في جداول لجنة المبيدات ٢٠٢٦.",
     "img": "images/disease-crops/flax-cutworm.jpg",
     "img_source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-    "img_page": 33
+    "img_page": 33,
+    "imgs": [
+     {
+      "src": "images/disease-crops/flax-pale-western-cutworm.jpg",
+      "source": "Growing Flax — Flax Council of Canada (Photo 7-1/7-2)",
+      "page": 31,
+      "caption": "الدودة القارضة الغربية الشاحبة (Agrotis orthogonia)"
+     }
+    ]
    },
    {
     "id": "دودة-كوز-الكتان",
@@ -33203,7 +33313,17 @@
     },
     "products": [],
     "products_note": "مفيش مستحضر حشري مسجّل على الكتان في جداول ٢٠٢٦.",
-    "img": ""
+    "img": "images/disease-crops/flax-redbacked-cutworm.jpg",
+    "img_source": "Growing Flax — Flax Council of Canada (Photo 7-1/7-2)",
+    "img_page": 31,
+    "imgs": [
+     {
+      "src": "images/disease-crops/flax-redbacked-cutworm.jpg",
+      "source": "Growing Flax — Flax Council of Canada (Photo 7-1/7-2)",
+      "page": 31,
+      "caption": "يرقات الدودة القارضة ذات الظهر الأحمر في التربة"
+     }
+    ]
    },
    {
     "id": "أضرار-مبيدات-الحشائش-في-الكتان",
