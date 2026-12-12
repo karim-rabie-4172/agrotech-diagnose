@@ -189659,25 +189659,16 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "",
+    "img": "images/disease-crops/Brachycaudus_helichrysi.jpg",
     "imgs": [
      {
-      "src": "images/disease-crops/apricot-leaf-curl.webp",
-      "source": "University of California ANR — Leaf Curl Disease in Apricots (2024)",
-      "page": "ucanr.edu",
-      "caption": "تجعد وتبرقش أوراق المشمش بفعل المن",
-      "img_text_ar": "الكلام المطبوع على الصورة: سطر حقوق برنامج UC IPM — «UC Statewide IPM Project © Regents of the University of California» (حقوق جامعة كاليفورنيا)."
-     },
-     {
-      "src": "images/disease-crops/apricot-mealy-plum-aphid.jpg",
-      "source": "University of California Statewide IPM Program — Apricot Pest Management Guidelines (ipm.ucanr.edu)",
-      "page": "I-HO-HPRU-CO.007",
-      "caption": "من البرقوق الدقيقي على ورقة مشمش (سبب تجعد الأوراق)",
-      "img_text_ar": "الكلام المطبوع على الصورة: سطر حقوق برنامج UC IPM — «UC Statewide IPM Project © Regents of the University of California» (حقوق جامعة كاليفورنيا)."
+      "src": "images/disease-crops/Brachycaudus_helichrysi.jpg",
+      "source": "Wikimedia Commons — Brachycaudus helichrysi (صورة الآفة نفسها)",
+      "page": "",
+      "caption": "صورة الآفة نفسها — من المشمش (Brachycaudus helichrysi)",
+      "kind": "pest"
      }
     ],
-    "hidden_low_res": true,
-    "hidden_reason": "أقصى عرض متاح للصورة 640 بكسل، والحد الأدنى المطلوب 800",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -189862,7 +189853,9 @@
       ],
       "registered_on": "الطماطم"
      }
-    ]
+    ],
+    "img_source": "Wikimedia Commons — Brachycaudus helichrysi (صورة الآفة نفسها)",
+    "img_page": ""
    },
    {
     "id": "العفن-البني",
