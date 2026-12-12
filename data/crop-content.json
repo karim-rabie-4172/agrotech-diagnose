@@ -123956,11 +123956,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Aphis_gossypii.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+    "img_page": "File:Aphis_gossypii_252211071.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التربس: المن حشرات طرية بتفرز ندوة عسلية وتسبب تجعد والتواء الأوراق، والتربس حشرات طويلة رفيعة بتسبب خدوش فضية وبقع سوداء من الإفرازات.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -124088,7 +124088,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Aphis_gossypii.jpg",
+      "source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+      "page": "File:Aphis_gossypii_252211071.jpg",
+      "caption": "مستعمرة من على الساق (Aphis gossypii)"
+     }
+    ]
    },
    {
     "id": "لسعة-الشمس",
@@ -125609,11 +125617,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Phytophthora_palmivora.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Phytophthora_blight_of_papaya_(5794539135).jpg» (صورة في مقال Phytophthora palmivora على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Phytophthora_blight_of_papaya_(5794539135).jpg",
+    "img_page": "File:Phytophthora_blight_of_papaya_(5794539135).jpg",
     "symptoms_source": "",
     "differ": "الفرق عن نقص العناصر: عفن الجذور والتاج بيسوّد الجذور أو القلف عند خط التربة وبيسبب ذبول غير متناظر، ونقص العناصر اصفرار منتظم في أوراق قديمة أو حديثة من غير تعفن في الجذور أو القلف.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -125771,7 +125779,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Phytophthora_palmivora.jpg",
+      "source": "Wikimedia Commons — ملف «Phytophthora_blight_of_papaya_(5794539135).jpg» (صورة في مقال Phytophthora palmivora على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Phytophthora_blight_of_papaya_(5794539135).jpg",
+      "page": "File:Phytophthora_blight_of_papaya_(5794539135).jpg",
+      "caption": "عفن فيتوفثوري على الثمرة (Phytophthora palmivora)"
+     }
+    ]
    },
    {
     "id": "البق-الدقيقي",
@@ -134421,11 +134437,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Alternaria_alternata.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+    "img_page": "File:Alternariaalternata.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "registered_actives_on_crop": [
@@ -134600,7 +134616,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Alternaria_alternata.jpg",
+      "source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+      "page": "File:Alternariaalternata.jpg",
+      "caption": "تبقع الأوراق الألترناري: بقع بنية داكنة على الورقة"
+     }
+    ]
    },
    {
     "id": "الصدا",
@@ -135210,11 +135234,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Chondrostereum_purpureum.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Chondrostereum_purpureum_051120A.jpg» (صورة في مقال Chondrostereum purpureum على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Chondrostereum_purpureum_051120A.jpg",
+    "img_page": "File:Chondrostereum_purpureum_051120A.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "registered_actives_on_crop": [
@@ -135389,7 +135413,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Chondrostereum_purpureum.jpg",
+      "source": "Wikimedia Commons — ملف «Chondrostereum_purpureum_051120A.jpg» (صورة في مقال Chondrostereum purpureum على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Chondrostereum_purpureum_051120A.jpg",
+      "page": "File:Chondrostereum_purpureum_051120A.jpg",
+      "caption": "التصفيح الفضي: فطر على الخشب (Chondrostereum purpureum)"
+     }
+    ]
    },
    {
     "id": "من-التفاح-الوردي",
@@ -136908,11 +136940,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Phytophthora_palmivora.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Phytophthora_blight_of_papaya_(5794539135).jpg» (صورة في مقال Phytophthora palmivora على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Phytophthora_blight_of_papaya_(5794539135).jpg",
+    "img_page": "File:Phytophthora_blight_of_papaya_(5794539135).jpg",
     "symptoms_source": "",
     "differ": "الفرق بين أعفان الثمار: العفن البني (مونيليا) بقع طرية بتطلع منها كتل رمادية، والعفن الأزرق/الأخضر (بنسيليوم) بودرة زرقاء مخضرة على قشرة الثمرة، والعفن الأسود (أنثراكنوز) بقع غائرة بمراكز برتقالية، والعفن الطري انهيار مائي سريع برائحة.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -137047,7 +137079,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Phytophthora_palmivora.jpg",
+      "source": "Wikimedia Commons — ملف «Phytophthora_blight_of_papaya_(5794539135).jpg» (صورة في مقال Phytophthora palmivora على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Phytophthora_blight_of_papaya_(5794539135).jpg",
+      "page": "File:Phytophthora_blight_of_papaya_(5794539135).jpg",
+      "caption": "عفن فيتوفثوري على الثمرة (Phytophthora palmivora)"
+     }
+    ]
    },
    {
     "id": "البياض-الدقيقي",
@@ -137264,11 +137304,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Aphis_gossypii.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+    "img_page": "File:Aphis_gossypii_252211071.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التربس: المن حشرات طرية بتفرز ندوة عسلية وتسبب تجعد والتواء الأوراق، والتربس حشرات طويلة رفيعة بتسبب خدوش فضية وبقع سوداء من الإفرازات.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -137396,7 +137436,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Aphis_gossypii.jpg",
+      "source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+      "page": "File:Aphis_gossypii_252211071.jpg",
+      "caption": "مستعمرة من على الساق (Aphis gossypii)"
+     }
+    ]
    },
    {
     "id": "الحشرات-القشرية",
@@ -137795,11 +137843,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Alternaria_alternata.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+    "img_page": "File:Alternariaalternata.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -137951,7 +137999,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Alternaria_alternata.jpg",
+      "source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+      "page": "File:Alternariaalternata.jpg",
+      "caption": "تبقع الأوراق الألترناري: بقع بنية داكنة على الورقة"
+     }
+    ]
    },
    {
     "id": "تدهور-الافرع",
@@ -137968,11 +138024,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Botryosphaeria_dothidea.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Botryosphaeria_dothidea.jpg» (صورة في مقال Botryosphaeria dothidea على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Botryosphaeria_dothidea.jpg",
+    "img_page": "File:Botryosphaeria_dothidea.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن نقص العناصر: عفن الجذور والتاج بيسوّد الجذور أو القلف عند خط التربة وبيسبب ذبول غير متناظر، ونقص العناصر اصفرار منتظم في أوراق قديمة أو حديثة من غير تعفن في الجذور أو القلف.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -138130,7 +138186,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Botryosphaeria_dothidea.jpg",
+      "source": "Wikimedia Commons — ملف «Botryosphaeria_dothidea.jpg» (صورة في مقال Botryosphaeria dothidea على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Botryosphaeria_dothidea.jpg",
+      "page": "File:Botryosphaeria_dothidea.jpg",
+      "caption": "تدهور الأفرع: تقرح على الفرع (Botryosphaeria dothidea)"
+     }
+    ]
    },
    {
     "id": "التبقع-البكتيري",
@@ -138148,11 +138212,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Xanthomonas_campestris.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Black_rot_of_crucifers_(16230703946).jpg» (صورة في مقال Xanthomonas campestris على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Black_rot_of_crucifers_(16230703946).jpg",
+    "img_page": "File:Black_rot_of_crucifers_(16230703946).jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -138161,7 +138225,15 @@
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Xanthomonas_campestris.jpg",
+      "source": "Wikimedia Commons — ملف «Black_rot_of_crucifers_(16230703946).jpg» (صورة في مقال Xanthomonas campestris على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Black_rot_of_crucifers_(16230703946).jpg",
+      "page": "File:Black_rot_of_crucifers_(16230703946).jpg",
+      "caption": "التبقع البكتيري على الورقة (Xanthomonas campestris)"
+     }
+    ]
    },
    {
     "id": "التربس",
@@ -139488,11 +139560,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Schistocerca_gregaria.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «SGR_laying.jpg» (صورة في مقال Schistocerca gregaria على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:SGR_laying.jpg",
+    "img_page": "File:SGR_laying.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الديدان: الجراد بيقرض الأوراق من الحافة ويترك أعناق وسيقان، والديدان بتدخل في الثمار أو السيقان.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -139501,7 +139573,15 @@
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مادة مسجلة على الآفة دي تحديدًا في المحاصيل اللي بنغطيها. اختار مجموعة IRAC مناسبة للمرحلة، وأكد تسجيلها على المحصول من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Schistocerca_gregaria.jpg",
+      "source": "Wikimedia Commons — ملف «SGR_laying.jpg» (صورة في مقال Schistocerca gregaria على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:SGR_laying.jpg",
+      "page": "File:SGR_laying.jpg",
+      "caption": "الجراد الصحراوي (Schistocerca gregaria)"
+     }
+    ]
    },
    {
     "id": "نيماتودا-الجذور",
@@ -151268,11 +151348,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Schistocerca_gregaria.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «SGR_laying.jpg» (صورة في مقال Schistocerca gregaria على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:SGR_laying.jpg",
+    "img_page": "File:SGR_laying.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الديدان: الجراد بيقرض الأوراق من الحافة ويترك أعناق وسيقان، والديدان بتدخل في الثمار أو السيقان.",
     "registered_actives_on_crop": [
@@ -151324,7 +151404,15 @@
      ],
      "text": "المواد دي مسجلة على المحصول نفسه في كتاب لجنة المبيدات 2026 (أبو دقيق، المن)، لكن التسجيل على المرض/الآفة دي بالتحديد مش مؤكد من الكتاب؛ اختار الأقرب لبرنامجك وأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Schistocerca_gregaria.jpg",
+      "source": "Wikimedia Commons — ملف «SGR_laying.jpg» (صورة في مقال Schistocerca gregaria على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:SGR_laying.jpg",
+      "page": "File:SGR_laying.jpg",
+      "caption": "الجراد الصحراوي (Schistocerca gregaria)"
+     }
+    ]
    },
    {
     "id": "نقص-الحديد",
@@ -154004,11 +154092,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Planococcus_ficus.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Mealybugs_on_flower_stem,_Yogyakarta,_2014-10-31.jpg» (صورة في مقال Planococcus ficus على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Mealybugs_on_flower_stem,_Yogyakarta,_2014-10-31.jpg",
+    "img_page": "File:Mealybugs_on_flower_stem,_Yogyakarta,_2014-10-31.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الحشرات القشرية: البق الدقيقي جسم رخو مغطى بشمع أبيض بيتحرك وبيفرز ندوة عسلية، والقشرية درع ملتصق بالسطح مش بيتحرك.",
     "registered_actives_on_crop": [
@@ -154121,7 +154209,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Planococcus_ficus.jpg",
+      "source": "Wikimedia Commons — ملف «Mealybugs_on_flower_stem,_Yogyakarta,_2014-10-31.jpg» (صورة في مقال Planococcus ficus على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Mealybugs_on_flower_stem,_Yogyakarta,_2014-10-31.jpg",
+      "page": "File:Mealybugs_on_flower_stem,_Yogyakarta,_2014-10-31.jpg",
+      "caption": "البق الدقيقي على فرع (Planococcus ficus)"
+     }
+    ]
    },
    {
     "id": "الحلزون-والقواقع",
@@ -155092,11 +155188,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Venturia_pirina.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Birnenschorf.jpg» (صورة في مقال Venturia pirina على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Birnenschorf.jpg",
+    "img_page": "File:Birnenschorf.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التبقع البكتيري: الجرب قشور فلينية بارزة بخشونة على السطح وبلا هالة مائية، والتبقع البكتيري بقع مائية غامقة بحواف صفراء بتهلّل بالضوء.",
     "registered_actives_on_crop": [
@@ -155218,7 +155314,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Venturia_pirina.jpg",
+      "source": "Wikimedia Commons — ملف «Birnenschorf.jpg» (صورة في مقال Venturia pirina على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Birnenschorf.jpg",
+      "page": "File:Birnenschorf.jpg",
+      "caption": "الجرب على ثمرة كمثرى (Venturia pirina)"
+     }
+    ]
    },
    {
     "id": "اللفحة-النارية",
@@ -155275,11 +155379,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Monilinia_fructigena.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Monilinia_fructigena_a1_(2).jpg» (صورة في مقال Monilinia fructigena على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Monilinia_fructigena_a1_(2).jpg",
+    "img_page": "File:Monilinia_fructigena_a1_(2).jpg",
     "symptoms_source": "",
     "differ": "الفرق عن نقص العناصر: عفن الجذور والتاج بيسوّد الجذور أو القلف عند خط التربة وبيسبب ذبول غير متناظر، ونقص العناصر اصفرار منتظم في أوراق قديمة أو حديثة من غير تعفن في الجذور أو القلف.",
     "registered_actives_on_crop": [
@@ -155453,7 +155557,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Monilinia_fructigena.jpg",
+      "source": "Wikimedia Commons — ملف «Monilinia_fructigena_a1_(2).jpg» (صورة في مقال Monilinia fructigena على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Monilinia_fructigena_a1_(2).jpg",
+      "page": "File:Monilinia_fructigena_a1_(2).jpg",
+      "caption": "العفن البني: ثمرة مجففة معلقة على الشجرة (Monilinia fructigena)"
+     }
+    ]
    },
    {
     "id": "تبقع-الاوراق",
@@ -156260,11 +156372,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Zeuzera_pyrina.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Zeuzera_pyrina,_gestippelde_houtvlinder.jpg» (صورة في مقال Zeuzera pyrina على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Zeuzera_pyrina,_gestippelde_houtvlinder.jpg",
+    "img_page": "File:Zeuzera_pyrina,_gestippelde_houtvlinder.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن ديدان الثمار: حفار الساق بيدخل من قاعدة الساق أو الأفرع وبيعمل نشارة وذبول مفاجئ للفرع، وديدان الثمار بتصيب الثمرة نفسها.",
     "registered_actives_on_crop": [
@@ -156281,7 +156393,15 @@
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مادة مسجلة على الآفة دي تحديدًا في المحاصيل اللي بنغطيها. اختار مجموعة IRAC مناسبة للمرحلة، وأكد تسجيلها على المحصول من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Zeuzera_pyrina.jpg",
+      "source": "Wikimedia Commons — ملف «Zeuzera_pyrina,_gestippelde_houtvlinder.jpg» (صورة في مقال Zeuzera pyrina على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Zeuzera_pyrina,_gestippelde_houtvlinder.jpg",
+      "page": "File:Zeuzera_pyrina,_gestippelde_houtvlinder.jpg",
+      "caption": "حفار ساق التفاحيات البالغ (Zeuzera pyrina)"
+     }
+    ]
    },
    {
     "id": "المن",
@@ -156299,11 +156419,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Aphis_pomi.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Snodgrass_Aphis_pomi.jpg» (صورة في مقال Aphis pomi على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Snodgrass_Aphis_pomi.jpg",
+    "img_page": "File:Snodgrass_Aphis_pomi.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التربس: المن حشرات طرية بتفرز ندوة عسلية وتسبب تجعد والتواء الأوراق، والتربس حشرات طويلة رفيعة بتسبب خدوش فضية وبقع سوداء من الإفرازات.",
     "registered_actives_on_crop": [
@@ -156439,7 +156559,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Aphis_pomi.jpg",
+      "source": "Wikimedia Commons — ملف «Snodgrass_Aphis_pomi.jpg» (صورة في مقال Aphis pomi على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Snodgrass_Aphis_pomi.jpg",
+      "page": "File:Snodgrass_Aphis_pomi.jpg",
+      "caption": "لوحة توضيحية لحشرة المن Aphis pomi بأطوارها"
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -157359,11 +157487,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Cydia_pomonella.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Cydia_pomonella_male_dorsal.jpg» (صورة في مقال Cydia pomonella على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Cydia_pomonella_male_dorsal.jpg",
+    "img_page": "File:Cydia_pomonella_male_dorsal.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن ديدان الثمار: حفار الساق بيدخل من قاعدة الساق أو الأفرع وبيعمل نشارة وذبول مفاجئ للفرع، وديدان الثمار بتصيب الثمرة نفسها.",
     "registered_actives_on_crop": [
@@ -157496,7 +157624,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Cydia_pomonella.jpg",
+      "source": "Wikimedia Commons — ملف «Cydia_pomonella_male_dorsal.jpg» (صورة في مقال Cydia pomonella على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Cydia_pomonella_male_dorsal.jpg",
+      "page": "File:Cydia_pomonella_male_dorsal.jpg",
+      "caption": "دودة التفاح البالغة (Cydia pomonella)"
+     }
+    ]
    },
    {
     "id": "التربس",
@@ -160542,11 +160678,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Colomerus_vitis.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Erinose_de_la_vigne,_vue_de_dessous-dessus.jpg» (صورة في مقال Colomerus vitis على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Erinose_de_la_vigne,_vue_de_dessous-dessus.jpg",
+    "img_page": "File:Erinose_de_la_vigne,_vue_de_dessous-dessus.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن حلم الصدأ: العنكبوت الأحمر بيغزل خيوط عنكبوتية دقيقة وبيسبب تنقيط وتبرنّز الأوراق، وحلم الصدأ بيسوّد أو يبني سطح الثمار من غير خيوط.",
     "registered_actives_on_crop": [
@@ -160729,7 +160865,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Colomerus_vitis.jpg",
+      "source": "Wikimedia Commons — ملف «Erinose_de_la_vigne,_vue_de_dessous-dessus.jpg» (صورة في مقال Colomerus vitis على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Erinose_de_la_vigne,_vue_de_dessous-dessus.jpg",
+      "page": "File:Erinose_de_la_vigne,_vue_de_dessous-dessus.jpg",
+      "caption": "الإرينيم على ورقة عنب: نتوءات وتجعد (Colomerus vitis)"
+     }
+    ]
    },
    {
     "id": "امراض-الخشب",
@@ -165974,11 +166118,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Aphis_gossypii.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+    "img_page": "File:Aphis_gossypii_252211071.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التربس: المن حشرات طرية بتفرز ندوة عسلية وتسبب تجعد والتواء الأوراق، والتربس حشرات طويلة رفيعة بتسبب خدوش فضية وبقع سوداء من الإفرازات.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -166106,7 +166250,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Aphis_gossypii.jpg",
+      "source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+      "page": "File:Aphis_gossypii_252211071.jpg",
+      "caption": "مستعمرة من على الساق (Aphis gossypii)"
+     }
+    ]
    },
    {
     "id": "نيماتودا-الجذور",
@@ -169448,11 +169600,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Ceroplastes_japonicus.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Ceroplastes_japonicus02.jpg» (صورة في مقال Ceroplastes japonicus على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Ceroplastes_japonicus02.jpg",
+    "img_page": "File:Ceroplastes_japonicus02.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن البق الدقيقي: الحشرات القشرية درع ملتصق بالسطح وبيتشال بصعوبة، والبق الدقيقي جسم رخو مغطى بشمع أبيض بيتحرك.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -169606,7 +169758,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Ceroplastes_japonicus.jpg",
+      "source": "Wikimedia Commons — ملف «Ceroplastes_japonicus02.jpg» (صورة في مقال Ceroplastes japonicus على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Ceroplastes_japonicus02.jpg",
+      "page": "File:Ceroplastes_japonicus02.jpg",
+      "caption": "حشرة قشرية شمعية بيضاء على فرع (Ceroplastes japonicus)"
+     }
+    ]
    },
    {
     "id": "عفن-الثمار-الطري",
@@ -169623,11 +169783,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Alternaria_alternata.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+    "img_page": "File:Alternariaalternata.jpg",
     "symptoms_source": "",
     "differ": "الفرق بين أعفان الثمار: العفن البني (مونيليا) بقع طرية بتطلع منها كتل رمادية، والعفن الأزرق/الأخضر (بنسيليوم) بودرة زرقاء مخضرة على قشرة الثمرة، والعفن الأسود (أنثراكنوز) بقع غائرة بمراكز برتقالية، والعفن الطري انهيار مائي سريع برائحة.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -169762,7 +169922,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Alternaria_alternata.jpg",
+      "source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+      "page": "File:Alternariaalternata.jpg",
+      "caption": "تبقع الأوراق الألترناري: بقع بنية داكنة على الورقة"
+     }
+    ]
    },
    {
     "id": "المن",
@@ -169780,11 +169948,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Aphis_gossypii.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+    "img_page": "File:Aphis_gossypii_252211071.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التربس: المن حشرات طرية بتفرز ندوة عسلية وتسبب تجعد والتواء الأوراق، والتربس حشرات طويلة رفيعة بتسبب خدوش فضية وبقع سوداء من الإفرازات.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -169912,7 +170080,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Aphis_gossypii.jpg",
+      "source": "Wikimedia Commons — ملف «Aphis_gossypii_252211071.jpg» (صورة في مقال Aphis gossypii على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Aphis_gossypii_252211071.jpg",
+      "page": "File:Aphis_gossypii_252211071.jpg",
+      "caption": "مستعمرة من على الساق (Aphis gossypii)"
+     }
+    ]
    },
    {
     "id": "التربس",
@@ -172343,11 +172519,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Monilinia_fructigena.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Monilinia_fructigena_a1_(2).jpg» (صورة في مقال Monilinia fructigena على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Monilinia_fructigena_a1_(2).jpg",
+    "img_page": "File:Monilinia_fructigena_a1_(2).jpg",
     "symptoms_source": "",
     "differ": "الفرق بين أعفان الثمار: العفن البني (مونيليا) بقع طرية بتطلع منها كتل رمادية، والعفن الأزرق/الأخضر (بنسيليوم) بودرة زرقاء مخضرة على قشرة الثمرة، والعفن الأسود (أنثراكنوز) بقع غائرة بمراكز برتقالية، والعفن الطري انهيار مائي سريع برائحة.",
     "registered_actives_on_crop": [
@@ -172497,7 +172673,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Monilinia_fructigena.jpg",
+      "source": "Wikimedia Commons — ملف «Monilinia_fructigena_a1_(2).jpg» (صورة في مقال Monilinia fructigena على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Monilinia_fructigena_a1_(2).jpg",
+      "page": "File:Monilinia_fructigena_a1_(2).jpg",
+      "caption": "العفن البني: ثمرة مجففة معلقة على الشجرة (Monilinia fructigena)"
+     }
+    ]
    },
    {
     "id": "حفار-الساق",
@@ -174247,11 +174431,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Alternaria_alternata.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+    "img_page": "File:Alternariaalternata.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -174403,7 +174587,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Alternaria_alternata.jpg",
+      "source": "Wikimedia Commons — ملف «Alternariaalternata.jpg» (صورة في مقال Alternaria alternata على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Alternariaalternata.jpg",
+      "page": "File:Alternariaalternata.jpg",
+      "caption": "تبقع الأوراق الألترناري: بقع بنية داكنة على الورقة"
+     }
+    ]
    },
    {
     "id": "الحشرات-القشرية",
@@ -175655,11 +175847,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Pseudococcus_viburni.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Pseudococcus_affinis.JPG» (صورة في مقال Pseudococcus viburni على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Pseudococcus_affinis.JPG",
+    "img_page": "File:Pseudococcus_affinis.JPG",
     "symptoms_source": "",
     "differ": "الفرق عن الحشرات القشرية: البق الدقيقي جسم رخو مغطى بشمع أبيض بيتحرك وبيفرز ندوة عسلية، والقشرية درع ملتصق بالسطح مش بيتحرك.",
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
@@ -175761,7 +175953,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Pseudococcus_viburni.jpg",
+      "source": "Wikimedia Commons — ملف «Pseudococcus_affinis.JPG» (صورة في مقال Pseudococcus viburni على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Pseudococcus_affinis.JPG",
+      "page": "File:Pseudococcus_affinis.JPG",
+      "caption": "البق الدقيقي (Pseudococcus viburni) عن قرب"
+     }
+    ]
    },
    {
     "id": "لفافة-الاوراق",
@@ -176000,11 +176200,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Eurytoma_amygdali.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «E._amygdali-female.JPG» (صورة في مقال Eurytoma amygdali على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:E._amygdali-female.JPG",
+    "img_page": "File:E._amygdali-female.JPG",
     "symptoms_source": "",
     "differ": "الفرق عن ديدان الثمار: حفار الساق بيدخل من قاعدة الساق أو الأفرع وبيعمل نشارة وذبول مفاجئ للفرع، وديدان الثمار بتصيب الثمرة نفسها.",
     "registered_actives_on_crop": [
@@ -176029,7 +176229,15 @@
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مادة مسجلة على الآفة دي تحديدًا في المحاصيل اللي بنغطيها. اختار مجموعة IRAC مناسبة للمرحلة، وأكد تسجيلها على المحصول من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Eurytoma_amygdali.jpg",
+      "source": "Wikimedia Commons — ملف «E._amygdali-female.JPG» (صورة في مقال Eurytoma amygdali على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:E._amygdali-female.JPG",
+      "page": "File:E._amygdali-female.JPG",
+      "caption": "دبور اللوز (Eurytoma amygdali) على ثمرة"
+     }
+    ]
    },
    {
     "id": "العفن-البني",
@@ -181151,11 +181359,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Fusarium_mangiferae.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Mango_Buds_infected_by_Fusarium_mangiferae.jpg» (صورة في مقال Fusarium mangiferae على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Mango_Buds_infected_by_Fusarium_mangiferae.jpg",
+    "img_page": "File:Mango_Buds_infected_by_Fusarium_mangiferae.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز الزهري: المالفورميشن بيخلي النورة متضخمة وخضراء بدون أزهار طبيعية، والأنثراكنوز بيحرق النورة ويسوّدها.",
     "registered_actives_on_crop": [
@@ -181348,7 +181556,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Fusarium_mangiferae.jpg",
+      "source": "Wikimedia Commons — ملف «Mango_Buds_infected_by_Fusarium_mangiferae.jpg» (صورة في مقال Fusarium mangiferae على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Mango_Buds_infected_by_Fusarium_mangiferae.jpg",
+      "page": "File:Mango_Buds_infected_by_Fusarium_mangiferae.jpg",
+      "caption": "التشوه الزهري في المانجو: نورة متضخمة (Fusarium mangiferae)"
+     }
+    ]
    },
    {
     "id": "التبقع-البكتيري",
@@ -181366,11 +181582,8 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -181379,7 +181592,10 @@
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [],
+    "hidden_low_res": true,
+    "hidden_reason": "صورة غير مطابقة للمحصول (تقرح الموالح على الموالح مش المانجو)"
    },
    {
     "id": "الزيز",
@@ -191356,11 +191572,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Colletotrichum_musae.jpeg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Colletotrichum_musae_-_Bevan_Weir_-_1209583.jpeg» (صورة في مقال Colletotrichum musae على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Colletotrichum_musae_-_Bevan_Weir_-_1209583.jpeg",
+    "img_page": "File:Colletotrichum_musae_-_Bevan_Weir_-_1209583.jpeg",
     "symptoms_source": "",
     "differ": "الفرق عن العفن البني (مونيليا): الأنثراكنوز بقع غائرة داكنة بمراكز برتقالية وترتيب دائري على الثمرة، والعفن البني بقع بنية طرية بتطلع منها كتل رمادية وتظهر غالبًا على الثمار الناضجة.",
     "registered_actives_on_crop": [
@@ -191526,7 +191742,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Colletotrichum_musae.jpeg",
+      "source": "Wikimedia Commons — ملف «Colletotrichum_musae_-_Bevan_Weir_-_1209583.jpeg» (صورة في مقال Colletotrichum musae على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Colletotrichum_musae_-_Bevan_Weir_-_1209583.jpeg",
+      "page": "File:Colletotrichum_musae_-_Bevan_Weir_-_1209583.jpeg",
+      "caption": "أنثراكنوز الموز: عفن غائر على الثمرة (Colletotrichum musae)"
+     }
+    ]
    },
    {
     "id": "الذبول-البكتيري",
@@ -191544,11 +191768,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Ralstonia_solanacearum.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Ralstonia_solanacearum_symptoms.jpg» (صورة في مقال Ralstonia solanacearum على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Ralstonia_solanacearum_symptoms.jpg",
+    "img_page": "File:Ralstonia_solanacearum_symptoms.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن نقص الماء: الذبول الفيوزاريومي بيبدأ من فرع أو ناحية واحدة وبيبقى دائم، والجفاف بيصيب الشجرة كلها في نفس الوقت وبيتحسن بالري.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -191557,7 +191781,15 @@
      "actives": [],
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Ralstonia_solanacearum.jpg",
+      "source": "Wikimedia Commons — ملف «Ralstonia_solanacearum_symptoms.jpg» (صورة في مقال Ralstonia solanacearum على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Ralstonia_solanacearum_symptoms.jpg",
+      "page": "File:Ralstonia_solanacearum_symptoms.jpg",
+      "caption": "الذبول البكتيري: تلون بني في نسيج الساق (Ralstonia solanacearum)"
+     }
+    ]
    },
    {
     "id": "نيماتودا-الرحل",
@@ -192164,11 +192396,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/wp5-Pentalonia_nigronervosa.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — ملف «Pentalonia_nigronervosa_imported_from_iNaturalist_photo_20413376_on_3_September_2020.jpg» (صورة في مقال Pentalonia nigronervosa على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Pentalonia_nigronervosa_imported_from_iNaturalist_photo_20413376_on_3_September_2020.jpg",
+    "img_page": "File:Pentalonia_nigronervosa_imported_from_iNaturalist_photo_20413376_on_3_September_2020.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن التربس: المن حشرات طرية بتفرز ندوة عسلية وتسبب تجعد والتواء الأوراق، والتربس حشرات طويلة رفيعة بتسبب خدوش فضية وبقع سوداء من الإفرازات.",
     "registered_actives_on_crop": [
@@ -192311,7 +192543,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/wp5-Pentalonia_nigronervosa.jpg",
+      "source": "Wikimedia Commons — ملف «Pentalonia_nigronervosa_imported_from_iNaturalist_photo_20413376_on_3_September_2020.jpg» (صورة في مقال Pentalonia nigronervosa على ويكيبيديا). اسم المصور والرخصة على صفحة الملف: https://commons.wikimedia.org/wiki/File:Pentalonia_nigronervosa_imported_from_iNaturalist_photo_20413376_on_3_September_2020.jpg",
+      "page": "File:Pentalonia_nigronervosa_imported_from_iNaturalist_photo_20413376_on_3_September_2020.jpg",
+      "caption": "من الموز على الساق (Pentalonia nigronervosa)"
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر",
