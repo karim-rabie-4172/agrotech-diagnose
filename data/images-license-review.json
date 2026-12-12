@@ -3,11 +3,14 @@
  "scope": "صور محاصيل الفاكهة والموالح (24 محصول) في data/crop-content.json + الخضر (٢٩ محصول خضراوات، أُضيفت بواسطة وكيل الخضر)",
  "purpose": "حصر الصور التي ترخيصها غير واضح او غير مسجل، لمراجعتها واستبدالها لو أصبح الموقع تجاريا",
  "summary": {
-  "unclear": 224,
+  "unclear": 280,
   "none": 66,
-  "clear": 5
+  "clear": 5,
+  "noncommercial": 5,
+  "internal-guide": 1,
+  "upscaled": 1
  },
- "total": 356,
+ "total": 357,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -3932,6 +3935,19 @@
    "license_status": "unclear",
    "note": "IPM Images / Bugwood.org — imgnum 1572332 — صورة: Gerald Holmes",
    "verify_url": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1572332"
+  },
+  {
+   "crop": "wheat",
+   "entry": "نقص-الفوسفور",
+   "file": "images/book5/croptxt/pg-512.jpg",
+   "source": "كتاب أمراض المحاصيل (صور الكتاب) — صفحة 512",
+   "page": "512",
+   "license_status": "internal-guide",
+   "note": "مقصوصة من صفحة الكتاب لإزالة العنوان المطبوع وعلامة الصح، ومكبّرة من 310 بكسل عرض إلى 600 بـLanczos + شارب خفيف. الأصل محفوظ: images/book5/pg-512.jpg",
+   "verify_url": "",
+   "upscaled": true,
+   "original_width": 310,
+   "final_width": 600
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width."
