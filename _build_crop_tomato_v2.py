@@ -140,12 +140,13 @@ a{color:var(--t-green)}
 .t-nav a{color:#ffe6d6;text-shadow:0 1px 6px rgba(0,0,0,.45);text-decoration:none;font-size:13.5px;font-weight:800;margin-inline-start:12px}
 /* هيرو */
 .t-hero{position:relative;background:#5e1a12 url('images/heroes/tomato.jpg') center/cover no-repeat;color:#fff6ee;padding:92px 0 0;overflow:hidden}
-.t-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(70,18,12,.93) 0%,rgba(160,44,32,.78) 42%,rgba(24,62,38,.62) 100%)}
+.t-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(56,14,10,.82) 0%,rgba(120,32,22,.55) 40%,rgba(18,48,28,.34) 100%)}
+.bc-bar{display:none!important}
 
 .t-hero .w{position:relative;z-index:2;padding-bottom:46px}
 .t-kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:4px 14px;font-size:12.5px;font-weight:900;letter-spacing:.3px}
-.t-hero h1{font-size:clamp(38px,9vw,64px);font-weight:900;line-height:1.05;margin:14px 0 8px;letter-spacing:-1px}
-.t-hero p{font-size:16px;font-weight:700;color:#ffe3d5;max-width:640px;margin:0 0 18px}
+.t-hero h1{text-shadow:0 3px 18px rgba(0,0,0,.45);font-size:clamp(38px,9vw,64px);font-weight:900;line-height:1.05;margin:14px 0 8px;letter-spacing:-1px}
+.t-hero p{text-shadow:0 1px 10px rgba(0,0,0,.4);font-size:16px;font-weight:700;color:#ffe3d5;max-width:640px;margin:0 0 18px}
 .t-stats{display:flex;gap:10px;flex-wrap:wrap}
 .t-stat{background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:9px 14px;min-width:120px}
 .t-stat b{display:block;font-size:24px;font-weight:900;color:#ffd9a8;line-height:1.2}
