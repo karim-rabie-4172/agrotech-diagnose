@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 382,
+ "total": 383,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5085,6 +5085,16 @@
    "page": "https://gd.eppo.int/taxon/SCLESC/photos",
    "license_status": "clear",
    "note": "EPPO — SCLESC",
+   "verify_url": ""
+  },
+  {
+   "crop": "sugarcane",
+   "entry": "لفحة-الأوراق-في-قصب-السكر",
+   "file": "images/disease-crops/sugarcane-leaf-scald-hd.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/XANTAL/photos",
+   "license_status": "clear",
+   "note": "EPPO — XANTAL",
    "verify_url": ""
   }
  ],
