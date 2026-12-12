@@ -238,6 +238,17 @@ FOLD_JS = ('<script>(function(){'
            'window.addEventListener("hashchange",openHash);openHash();})();</script>')
 
 
+GAL_CSS = ('<style>'
+           '.t-galgrid{display:grid;grid-template-columns:1fr;gap:12px}'
+           '@media(min-width:700px){.t-galgrid{grid-template-columns:1fr 1fr}}'
+           '.t-galfig{margin:0;background:#fff;border:1.5px solid #dcd7c6;border-radius:14px;overflow:hidden}'
+           '.t-galfig img{width:100%;height:200px;object-fit:cover;display:block;background:#f4f1e6}'
+           '.t-galfig figcaption{padding:9px 11px 11px;font-size:12.5px;line-height:1.8;color:#0b2e22}'
+           '.t-galfig figcaption b{display:block;font-weight:800;margin-bottom:4px}'
+           '.t-galfig figcaption span{display:block;font-size:11px;color:#6b7a70;margin-top:4px}'
+           '</style>')
+
+
 CALC_CSS = ('<style>'
             '.t-calc{background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;padding:14px;display:grid;gap:10px}'
             '.t-calc label{display:grid;gap:5px;font-size:12.5px;font-weight:800;color:#0b2e22}'
@@ -588,6 +599,35 @@ def build(key):
             groups.append(gmap[gkey])
         gmap[gkey]['rows'].append({'raw': raw, 'value': r.get('value'), 'unit': r.get('unit'),
                                   'basis': r.get('basis') or '', 'kind': kind, 'phi': r.get('phi')})
+    gal_items = []
+    for _g in (cc.get('gallery') or []):
+        if not isinstance(_g, dict):
+            continue
+        _src = clean_img(_g.get('src'))
+        if not _src or not os.path.exists(_src):
+            continue
+        _cap = re.sub(r'\s+', ' ', str(_g.get('caption') or '')).strip()
+        _srcname = str(_g.get('source') or '').strip()
+        _page = _g.get('page')
+        _meta = _srcname + ((' — ص ' + str(_page)) if _page else '') if _srcname else (('ص ' + str(_page)) if _page else '')
+        gal_items.append((_src, _cap, _meta))
+    if gal_items:
+        gal_html = ''.join(
+            '<figure class="t-galfig"><img src="%s" alt="%s" loading="lazy" decoding="async">'
+            '<figcaption><b>%s</b>%s</figcaption></figure>' % (
+                esc(g[0]), esc(g[1][:80] or 'صورة من الحقل'), esc(g[1]),
+                ('<span>%s</span>' % esc(g[2])) if g[2] else '')
+            for g in gal_items)
+        gal_sec = ('<section class="t-sec" id="gallery"><div class="w">\n'
+                   '  <h2><span class="num">%s</span> صور من الحقل</h2>\n'
+                   '  <p class="lead">%d صورة من الحقل والمراجع، كل صورة بوصفها. المصدر ورقم الصفحة مكتوبين تحت الصورة اللي ليهم مصدر.</p>\n'
+                   '  <div class="t-galgrid">%s</div>\n'
+                   '</div></section>') % ('٧', len(gal_items), gal_html)
+        gal_sec = fold_sec(gal_sec)
+        page = page.replace('</body>', GAL_CSS + '\n</body>', 1)
+        idx2 = page.find('</section>', page.find('id="symptoms"'))
+        if idx2 > -1:
+            page = page[:idx2 + len('</section>')] + '\n' + gal_sec + page[idx2 + len('</section>'):]
     if groups:
         opts = ''.join('<option value="%d" data-rows="%s">%s — %s</option>' % (
             i, esc(json.dumps(g['rows'], ensure_ascii=False)), esc(g['trade']), esc(g['active']))
