@@ -260,7 +260,9 @@ def build(key):
                 if lab and not is_junk_name(lab):
                     return lab
         t = re.sub(r'\s+', ' ', (t or '')).strip()
-        return t if (t and not is_junk_name(t)) else ''
+        if not t or is_junk_name(t) or len(t) > 60:
+            return ''
+        return t
 
     extra = [(u, chip_label(u, t)) for u, t in OLD_DIS if u not in used_dis]
     extra = [(u, t) for u, t in extra if t]
