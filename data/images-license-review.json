@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 404,
+ "total": 406,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5306,6 +5306,26 @@
    "license_status": "unclear",
    "note": "Bugwood imgnum 5490498",
    "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5490498"
+  },
+  {
+   "crop": "rice",
+   "entry": "عفن-القدم-واستطاله-البادرات-الباكانا",
+   "file": "images/disease-crops/rice-commons-d8b9d981.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Gibberella_fujikuroi.jpg",
+   "license_status": "clear",
+   "note": "File:Gibberella fujikuroi.jpg",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Gibberella_fujikuroi.jpg"
+  },
+  {
+   "crop": "sunflower",
+   "entry": "تبقع-الساق-الأسود-في-عباد-الشمس",
+   "file": "images/disease-crops/sunflower-commons-d8aad8a8.webp",
+   "source": "Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Phoma_macdonaldii_on_sunflower_plant_-_2.jpg",
+   "license_status": "clear",
+   "note": "File:Phoma macdonaldii on sunflower plant - 2.jpg",
+   "verify_url": "https://commons.wikimedia.org/wiki/File:Phoma_macdonaldii_on_sunflower_plant_-_2.jpg"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
