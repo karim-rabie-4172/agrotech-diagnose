@@ -23224,7 +23224,15 @@
     "img": "images/disease-crops/rice-blast.jpg",
     "symptoms_source": "Plantix — لفحة الأرز (Magnaporthe grisea): https://plantix.net/ar/library/plant-diseases/100058/blast-of-rice/",
     "img_source": "IRRI — Diagnosis of Common Diseases of Rice (Elazegui & Islam, 2003)",
-    "img_page": 13
+    "img_page": 13,
+    "imgs": [
+     {
+      "src": "images/disease-crops/rice-blast.webp",
+      "source": "USDA/ARS (public domain) — Public domain — https://commons.wikimedia.org/wiki/File:Rice_blast_Magnaporthe_grisea.jpg",
+      "page": "",
+      "caption": "بقعة اللفحة المغزلية على نصل الأرز"
+     }
+    ]
    },
    {
     "id": "حشائش-الارز-البدار-الدنيبه-ابو-ركبه",
@@ -24575,7 +24583,18 @@
     },
     "control_extra": [],
     "products": [],
-    "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده."
+    "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده.",
+    "img": "images/disease-crops/berseem-collar-rot.jpg",
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/disease-crops/berseem-collar-rot.jpg",
+      "source": "أرشيف صور الموقع (استخدام تعليمي)",
+      "page": "",
+      "caption": "تعفن الطوق عند قاعدة ساق البرسيم"
+     }
+    ]
    },
    {
     "id": "من-البرسيم-المرقط",
@@ -25655,7 +25674,15 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/maize-downy-mildew-1.webp?v=569",
-    "img2": "images/disease-crops/maize-downy-mildew-2.webp?v=569"
+    "img2": "images/disease-crops/maize-downy-mildew-2.webp?v=569",
+    "imgs": [
+     {
+      "src": "images/disease-crops/maize-downy-mildew-2.webp",
+      "source": "British Society for Plant Pathology — استخدام تعليمي — https://www.bspp.org.uk/bspp-plant-doctor-quiz-35-february-2024/",
+      "page": "",
+      "caption": "تخططات صفراء على نصل الذرة بسبب البياض الزغبي"
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق-والنجيليه",
@@ -25941,7 +25968,15 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/maize-vivipary-1.webp?v=571",
-    "img2": "images/disease-crops/maize-vivipary-2.webp?v=571"
+    "img2": "images/disease-crops/maize-vivipary-2.webp?v=571",
+    "imgs": [
+     {
+      "src": "images/disease-crops/maize-vivipary-2.webp",
+      "source": "Purdue University — استخدام تعليمي — https://www.agry.purdue.edu/ext/corn/news/timeless/Vivipary.html",
+      "page": "",
+      "caption": "إنبات الحبوب على الكوز قبل الحصاد"
+     }
+    ]
    },
    {
     "id": "ثاقبات",
@@ -26471,7 +26506,15 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/maize-armyworm-whorl-damage.webp?v=602"
+    "img": "images/disease-crops/maize-armyworm-whorl-damage.webp?v=602",
+    "imgs": [
+     {
+      "src": "images/disease-crops/maize-armyworm.webp",
+      "source": "Bioprotection Portal — استخدام تعليمي — https://bioprotectionportal.com/",
+      "page": "",
+      "caption": "تغذية يرقة الحشد على نصل الذرة"
+     }
+    ]
    },
    {
     "id": "ضعف-التلقيح-وتكوين-كوز-مشوه-سن-العجوزه",
@@ -26487,7 +26530,15 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/maize-poor-pollination-ear.webp?v=580"
+    "img": "images/disease-crops/maize-poor-pollination-ear.webp?v=580",
+    "imgs": [
+     {
+      "src": "images/disease-crops/maize-poor-pollination-cob.webp",
+      "source": "استخدام تعليمي — https://apps.extension.umn.edu/garden/diagnose/plant/vegetable/corn/kernalpoorfill.html",
+      "page": "",
+      "caption": "كوز بحبوب ناقصة بسبب ضعف التلقيح"
+     }
+    ]
    },
    {
     "id": "عدم-اكتمال-صفوف-كيزان-الذره",
@@ -26710,6 +26761,12 @@
       "source": "",
       "page": "",
       "caption": ""
+     },
+     {
+      "src": "images/disease-crops/sesame-stinkbug-nymphs.webp",
+      "source": "أرشيف صور الموقع (استخدام تعليمي)",
+      "page": "",
+      "caption": "حوريات البق الأخضر على كبسولة سمسم"
      }
     ]
    },
@@ -30290,6 +30347,12 @@
       "source": "",
       "page": "",
       "caption": ""
+     },
+     {
+      "src": "images/disease-crops/cotton-regrowth-2.webp",
+      "source": "Cotton Farming — استخدام تعليمي — https://www.cottonfarming.com/",
+      "page": "",
+      "caption": "نمو خضري جديد (أجذار) في حقل قطن"
      }
     ]
    },
@@ -30313,6 +30376,12 @@
       "source": "",
       "page": "",
       "caption": ""
+     },
+     {
+      "src": "images/disease-crops/cotton-anthracnose-2.webp",
+      "source": "Plantix library — استخدام تعليمي — https://plantix.net/en/library/plant-diseases/100105/anthracnose-of-cotton",
+      "page": "",
+      "caption": "قرحة الأنثراكنوز على الكبسولة"
      }
     ]
    },
@@ -30888,6 +30957,18 @@
       "source": "",
       "page": "",
       "caption": ""
+     },
+     {
+      "src": "images/disease-crops/cotton-leafworm-larva.webp",
+      "source": "استخدام تعليمي — https://www.alamy.com/stock-photo-cotton-leafworm-or-armyworm-spodoptera-littoralis-caterpillar-feeding-21756468.html",
+      "page": "",
+      "caption": "يرقة دودة ورق القطن على الورقة"
+     },
+     {
+      "src": "images/disease-crops/cotton-armyworm-plant.webp",
+      "source": "Bioprotection Portal — استخدام تعليمي — https://bioprotectionportal.com/",
+      "page": "",
+      "caption": "إصابة حقل قطن بتآكل الأوراق"
      }
     ]
    },
@@ -31167,6 +31248,12 @@
       "source": "",
       "page": "",
       "caption": ""
+     },
+     {
+      "src": "images/disease-crops/cotton-pink-bollworm-2.webp",
+      "source": "AZ Animals — استخدام تعليمي — https://a-z-animals.com/animals/pink-bollworm/",
+      "page": "",
+      "caption": "يرقة دودة اللوز الوردية داخل الكبسولة"
      }
     ]
    },
@@ -32013,9 +32100,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/wheat-septoria-tritici.jpg",
-    "img_source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-    "img_page": 18
+    "img": "images/disease-crops/wheat-septoria-blotch.webp",
+    "img_source": "أرشيف صور الموقع (استخدام تعليمي)",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/disease-crops/wheat-septoria-blotch.webp",
+      "source": "أرشيف صور الموقع (استخدام تعليمي)",
+      "page": "",
+      "caption": "تبقع السبتوريا على أوراق القمح"
+     }
+    ]
    },
    {
     "id": "التحجيم-في-القمح",
@@ -33012,9 +33107,19 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/wheat-boron-heads.webp?v=571",
+    "img": "images/disease-crops/wheat-boron-shrivelled-ears.webp",
     "img2": "images/disease-crops/wheat-boron-shrivelled-ears.webp?v=573",
-    "symptoms_source": "نقص البورون — بيانات التغذية على الموقع (المصدر: FAO)"
+    "symptoms_source": "نقص البورون — بيانات التغذية على الموقع (المصدر: FAO)",
+    "img_source": "استخدام تعليمي — https://agriculture.borax.com/crop-guides/cereals-and-sugar-cane/wheat",
+    "img_page": "",
+    "imgs": [
+     {
+      "src": "images/disease-crops/wheat-boron-shrivelled-ears.webp",
+      "source": "استخدام تعليمي — https://agriculture.borax.com/crop-guides/cereals-and-sugar-cane/wheat",
+      "page": "",
+      "caption": "سنابل سليمة (يمين) مقابل سنابل مشرشرة من نقص البورون"
+     }
+    ]
    },
    {
     "id": "الصدا-البني",
@@ -33775,6 +33880,38 @@
     "img": "images/disease-crops/wheat-spot-blotch.jpg",
     "img_source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
     "img_page": 22
+   },
+   {
+    "id": "الصدأ-البني-في-القمح",
+    "name_ar": "الصدأ البني (صدأ أوراق القمح)",
+    "name_en": "Wheat leaf rust",
+    "scientific": "Puccinia triticina",
+    "kind": "مرض فطري",
+    "symptoms": "بثرات صغيرة مستديرة برتقالية إلى بنية على السطح العلوي للأوراق، موزعة عشوائيًا لا في خطوط طولية.\nالبثرات تمسح بسهولة على الإصبع، وعند اشتداد الإصابة تتحد وتجف الورقة مبكرًا.\nالحبوب تكون ضامرة والسنابل خفيفة في الإصابة الشديدة.",
+    "timing": "يبدأ عادة في أواخر الشتاء ويشتد مع ارتفاع الحرارة والرطوبة في الربيع؛ يحتاج بلل ورقة لفترة طويلة للعدوى.",
+    "control": {
+     "cultural": "زراعة أصناف مقاومة أو متحملة، وزراعة في الميعاد المناسب، وتقليل كثافة الزراعة، والتخلص من الحشائش النجيلية العائلة، وتجنب الإفراط في النيتروجين.",
+     "biological": "الترايكودرما والمستخلصات النباتية ضمن برنامج وقائي محدود الفعالية مع الأصناف المقاومة.",
+     "chemical": "الرش بمادة فعالة مسجلة للقمح ضد الصدأ من جدول المواد الفعالة بالموقع عند ظهور أول البثرات، مع المناوبة بين المجاميع."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/wheat-brown-rust.webp",
+    "img2": "",
+    "img3": "",
+    "img_source": "James Kolmer — Public domain — https://commons.wikimedia.org/wiki/File:Wheat_leaf_rust_on_wheat.jpg",
+    "img_page": "",
+    "symptoms_source": "",
+    "differ": "",
+    "imgs": [
+     {
+      "src": "images/disease-crops/wheat-brown-rust.webp",
+      "source": "James Kolmer — Public domain — https://commons.wikimedia.org/wiki/File:Wheat_leaf_rust_on_wheat.jpg",
+      "page": "",
+      "caption": "بثرات الصدأ البني على نصل القمح"
+     }
+    ]
    }
   ]
  },
@@ -34950,7 +35087,15 @@
     "products_note": "",
     "img": "images/disease-crops/seedmelon-powdery-mildew.jpg",
     "img_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 16
+    "img_page": 16,
+    "imgs": [
+     {
+      "src": "images/disease-crops/seedmelon-powdery-mildew.webp",
+      "source": "استخدام تعليمي — http://cuccap.org/disease-management/watermelon/powdery-mildew/",
+      "page": "",
+      "caption": "نمو أبيض دقيقي على الأوراق"
+     }
+    ]
    },
    {
     "id": "البياض-الزغبي",
@@ -34988,7 +35133,15 @@
     "products_note": "",
     "img": "images/disease-crops/seedmelon-downy-mildew.jpg",
     "img_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 19
+    "img_page": 19,
+    "imgs": [
+     {
+      "src": "images/disease-crops/seedmelon-downy-mildew.webp",
+      "source": "University of Florida IFAS — استخدام تعليمي — https://blogs.ifas.ufl.edu/",
+      "page": "",
+      "caption": "بقع صفراء على أوراق بطيخ اللب من البياض الزغبي"
+     }
+    ]
    },
    {
     "id": "الحشائش-الحوليه-النجيليه",
@@ -35210,7 +35363,15 @@
     "products_note": "",
     "img": "images/disease-crops/seedmelon-gummy-stem-blight.jpg",
     "img_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 26
+    "img_page": 26,
+    "imgs": [
+     {
+      "src": "images/disease-crops/seedmelon-gummy-stem-blight.webp",
+      "source": "استخدام تعليمي — https://extension.umn.edu/diseases/gummy-stem-blight-and-black-rot",
+      "page": "",
+      "caption": "إفراز صمغي على الساق"
+     }
+    ]
    },
    {
     "id": "لفحة-الفيتوفثورا-في-بطيخ-اللب",
@@ -35248,7 +35409,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على بطيخ اللب للمرض ده.",
     "img": "images/disease-crops/seedmelon-anthracnose.jpg",
     "img_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 31
+    "img_page": 31,
+    "imgs": [
+     {
+      "src": "images/disease-crops/watermelon-anthracnose.webp",
+      "source": "أرشيف صور الموقع (استخدام تعليمي)",
+      "page": "",
+      "caption": "بقع الأنثراكنوز على الورقة"
+     }
+    ]
    },
    {
     "id": "التبقع-الزاوي-البكتيري-في-بطيخ-اللب",
@@ -36296,7 +36465,15 @@
      }
     ],
     "img_source": "UNL Extension EC1879 — Sugarbeet Disease Profiles II",
-    "img_page": 1
+    "img_page": 1,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sugarbeet-cercospora-leaf-spot.webp",
+      "source": "أرشيف صور الموقع (استخدام تعليمي)",
+      "page": "",
+      "caption": "تبقع سيركوسبورا على أوراق البنجر في الحقل"
+     }
+    ]
    },
    {
     "id": "خنفساء-البنجر-السلحفائيه",
@@ -38857,7 +39034,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ للقصب للمستحضرات المسجّلة على المن.",
     "img": "images/disease-crops/sugarcane-aphid.jpg",
     "img_source": "عالم الزراعة (AgricultureEgypt) — الآفات الحشرية التي تصيب محصول قصب السكر",
-    "img_page": null
+    "img_page": null,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sugarcane-woolly-aphid.webp",
+      "source": "王沐 — CC0 — https://commons.wikimedia.org/wiki/File:Ceratovacuna_lanigera_-_%E7%8E%8B%E6%B2%90_-_716386542.jpeg",
+      "page": "",
+      "caption": "من صوفي على ساق القصب"
+     }
+    ]
    },
    {
     "id": "نيماتودا-تعقد-الجذور-في-قصب-السكر",
