@@ -368,7 +368,7 @@
     if(!AS){ return setTimeout(start,150); }
     AS.load().then(function(){
       AS.pestIndex();
-      fetch('data/disease-images.json?v=622').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
+      fetch('data/disease-images.json?v=625').then(function(r){return r.json()}).then(function(x){ IMGS=x; }).catch(function(){});
       fetch('data/library.json?v=567').then(function(r){return r.json()}).then(function(raw){
         (raw||[]).map(libRow).forEach(function(r){
           if(!r.pest) return;
