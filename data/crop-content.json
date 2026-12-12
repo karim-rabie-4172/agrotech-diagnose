@@ -7932,14 +7932,17 @@
     "name_en": "European pepper moth",
     "scientific": "Duponchelia fovealis",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتتغذى على الأوراق والأزهار والثمار.\nثقوب في الثمار قرب سطح التربة ومعاها فضلات وخيوط حريرية.\nالثمار المصابة بتتعفن بسرعة نتيجة الجروح.\nفي الصوب اليرقات ممكن تدخل من قاعدة الساق وتعمل أنفاق وتوقف نمو النبات.",
+    "timing": "بينشط في الجو الدافئ الرطب؛ أخطر فتراته داخل الصوب وفي الزراعات الكثيفة.",
+    "control": {
+     "cultural": "تهوية الصوب وتقليل الرطوبة، إزالة الثمار والأوراق المصابة، فحص النباتات قرب سطح التربة، وتركيب مصائد فرمونية للمتابعة."
+    },
     "control_extra": [],
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-moth-adult.webp?v=625",
-    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625"
+    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625",
+    "symptoms_source": "وصف قياسي لعثة الفلفل الأوروبية (Duponchelia fovealis) — الاسم العلمي مكتوب في نفس المدخل"
    },
    {
     "id": "citrus_rust_mite",
@@ -10701,14 +10704,17 @@
     "name_en": "European pepper moth",
     "scientific": "Duponchelia fovealis",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتتغذى على الأوراق والأزهار والثمار.\nثقوب في الثمار قرب سطح التربة ومعاها فضلات وخيوط حريرية.\nالثمار المصابة بتتعفن بسرعة نتيجة الجروح.\nفي الصوب اليرقات ممكن تدخل من قاعدة الساق وتعمل أنفاق وتوقف نمو النبات.",
+    "timing": "بينشط في الجو الدافئ الرطب؛ أخطر فتراته داخل الصوب وفي الزراعات الكثيفة.",
+    "control": {
+     "cultural": "تهوية الصوب وتقليل الرطوبة، إزالة الثمار والأوراق المصابة، فحص النباتات قرب سطح التربة، وتركيب مصائد فرمونية للمتابعة."
+    },
     "control_extra": [],
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-moth-adult.webp?v=625",
-    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625"
+    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625",
+    "symptoms_source": "وصف قياسي لعثة الفلفل الأوروبية (Duponchelia fovealis) — الاسم العلمي مكتوب في نفس المدخل"
    },
    {
     "id": "bacterial_wilt",
@@ -12542,19 +12548,20 @@
    },
    {
     "id": "الذبول-المتبقي-علي-الطماطم",
-    "name_ar": "الذبول المتبقي على الطماطم",
-    "name_en": "",
-    "scientific": "",
-    "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
-    "control_extra": [
-     "لا علاج كيماوي بعد الإصابة. البيانات يوصي بمكافحة ناقل المرض (التربس)."
-    ],
+    "name_ar": "اللفحة الجنوبية (ذبول السكليروشيوم)",
+    "name_en": "Southern blight",
+    "scientific": "Athelia rolfsii (Sclerotium rolfsii)",
+    "kind": "مرض فطري",
+    "symptoms": "ذبول مفاجئ للنبات في عز النهار ورجوعه بالليل في الأول، وبعدها بيموت.\nتعفن بني في قاعدة الساق عند سطح التربة.\nنمو أبيض قطني على قاعدة الساق وسطح التربة حوالينها.\nأجسام مستديرة بنية صغيرة زي بذور الخردل (إسكلروشيا) على النمو الأبيض.\nالمرض بينتشر من نبات لنبات بالملامسة ومن التربة.",
+    "timing": "بينشط في الجو الدافئ الرطب (٢٥–٣٥°م) مع رطوبة عالية وبقايا نباتية على سطح التربة.",
+    "control": {
+     "cultural": "ردم البقايا النباتية بعمق، تحسين الصرف، زراعة على مصاطب، إزالة النباتات المصابة بالتربة حوالين الجذور، وحرث وتشميس التربة."
+    },
+    "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/tomato-southern-blight.webp?v=571"
+    "img": "images/disease-crops/tomato-southern-blight.webp?v=571",
+    "symptoms_source": "وصف قياسي للفحة الجنوبية — صورة المدخل هي southern blight في الطماطم"
    },
    {
     "id": "الريزوكتونيا",
@@ -13923,13 +13930,15 @@
    },
    {
     "id": "امراض-التربه",
-    "name_ar": "أمراض التربة",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "name_ar": "أمراض التربة (أعفان الجذور وموت البادرات)",
+    "name_en": "Soil-borne root and seedling diseases",
+    "scientific": "Pythium / Rhizoctonia / Fusarium spp.",
+    "kind": "مرض فطري",
+    "symptoms": "موت البادرات قبل أو بعد الإنبات وفراغات في الصفوف.\nتقرحات بنية عند قاعدة الساق عند سطح التربة.\nاصفرار وذبول الأوراق السفلية ثم النبات بالكامل.\nالجذور بنية ومتعفنة وسهلة النزع من التربة.\nالانتشار في البقع المنخفضة الرطبة وبعد الري الغزير.",
+    "timing": "من الزراعة لأول مراحل النمو؛ بيزيد في التربة الباردة أو الغدقة ومع التقاوي المصابة.",
+    "control": {
+     "cultural": "تقاوي وشتلات سليمة، تربة جيدة الصرف، تجنب الإغراق، دورة زراعية، وتشميس التربة."
+    },
     "control_extra": [],
     "products": [
      {
@@ -13939,7 +13948,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/tomato-b87.webp?v=292"
+    "img": "images/gallery/tomato-b87.webp?v=292",
+    "symptoms_source": "وصف عام لمجموعة أمراض التربة (مدخل تجميعي)"
    },
    {
     "id": "انثراكنوز-الطماطم",
@@ -16552,14 +16562,17 @@
     "name_en": "European pepper moth",
     "scientific": "Duponchelia fovealis",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتتغذى على الأوراق والأزهار والثمار.\nثقوب في الثمار قرب سطح التربة ومعاها فضلات وخيوط حريرية.\nالثمار المصابة بتتعفن بسرعة نتيجة الجروح.\nفي الصوب اليرقات ممكن تدخل من قاعدة الساق وتعمل أنفاق وتوقف نمو النبات.",
+    "timing": "بينشط في الجو الدافئ الرطب؛ أخطر فتراته داخل الصوب وفي الزراعات الكثيفة.",
+    "control": {
+     "cultural": "تهوية الصوب وتقليل الرطوبة، إزالة الثمار والأوراق المصابة، فحص النباتات قرب سطح التربة، وتركيب مصائد فرمونية للمتابعة."
+    },
     "control_extra": [],
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-moth-adult.webp?v=625",
-    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625"
+    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625",
+    "symptoms_source": "وصف قياسي لعثة الفلفل الأوروبية (Duponchelia fovealis) — الاسم العلمي مكتوب في نفس المدخل"
    },
    {
     "id": "bacterial_wilt",
@@ -34048,14 +34061,17 @@
     "name_en": "European pepper moth",
     "scientific": "Duponchelia fovealis",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتتغذى على الأوراق والأزهار والثمار.\nثقوب في الثمار قرب سطح التربة ومعاها فضلات وخيوط حريرية.\nالثمار المصابة بتتعفن بسرعة نتيجة الجروح.\nفي الصوب اليرقات ممكن تدخل من قاعدة الساق وتعمل أنفاق وتوقف نمو النبات.",
+    "timing": "بينشط في الجو الدافئ الرطب؛ أخطر فتراته داخل الصوب وفي الزراعات الكثيفة.",
+    "control": {
+     "cultural": "تهوية الصوب وتقليل الرطوبة، إزالة الثمار والأوراق المصابة، فحص النباتات قرب سطح التربة، وتركيب مصائد فرمونية للمتابعة."
+    },
     "control_extra": [],
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-moth-adult.webp?v=625",
-    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625"
+    "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625",
+    "symptoms_source": "وصف قياسي لعثة الفلفل الأوروبية (Duponchelia fovealis) — الاسم العلمي مكتوب في نفس المدخل"
    },
    {
     "id": "اعراض-الفيتوفثورا-علي-الفراوله",
