@@ -18,19 +18,25 @@ except Exception:
     IMGW = {}
 
 
+_WCACHE = {}
+
+
 def img_w(p):
     if not p:
         return 0
     p = p.split('?')[0]
-    v = IMGW.get(p)
-    if v:
-        return v[0]
+    if p in _WCACHE:
+        return _WCACHE[p]
+    w = 0
     try:
         from PIL import Image
         with Image.open(p) as im:
-            return im.size[0]
+            w = im.size[0]
     except Exception:
-        return 0
+        v = IMGW.get(p)
+        w = v[0] if v else 0
+    _WCACHE[p] = w
+    return w
 
 
 def ok_img(p):
