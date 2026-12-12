@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 397,
+ "total": 399,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5236,6 +5236,26 @@
    "license_status": "unclear",
    "note": "Bugwood imgnum 1858053",
    "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=1858053"
+  },
+  {
+   "crop": "peanut",
+   "entry": "اعفان-الجذور-وموت-البادرات",
+   "file": "images/disease-crops/peanut-bugwood-5500517.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5500517",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5500517",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5500517"
+  },
+  {
+   "crop": "sesame",
+   "entry": "اللفحة-البكتيرية-في-السمسم",
+   "file": "images/disease-crops/sesame-bugwood-5465834.webp",
+   "source": "Bugwood.org / IPM Images",
+   "page": "https://images.bugwood.org/browse/detail.cfm?imgnum=5465834",
+   "license_status": "unclear",
+   "note": "Bugwood imgnum 5465834",
+   "verify_url": "https://images.bugwood.org/browse/detail.cfm?imgnum=5465834"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
