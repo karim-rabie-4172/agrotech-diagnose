@@ -37,35 +37,88 @@
   }
 
   /* ===== صفحة فهرس الأمراض ===== */
+  function canonKind(raw) {
+    var t = (raw || '').replace(/\s+/g, '');
+    if (t.indexOf('فطر') > -1) return 'فطري';
+    if (t.indexOf('بكتير') > -1) return 'بكتيري';
+    if (t.indexOf('فيروس') > -1) return 'فيروسي';
+    if (t.indexOf('حشر') > -1) return 'حشري';
+    if (t.indexOf('كاروس') > -1) return 'أكاروسي';
+    if (t.indexOf('نيماتو') > -1) return 'نيماتودا';
+    if (!t || t === '—') return '';
+    return 'أخرى';
+  }
+
   function diseases() {
-    var box = document.querySelector('.di-sec');
-    if (!box) return false;
-    var host = box.parentNode;
+    var first = document.querySelector('.di-sec');
+    if (!first) return false;
+    var host = first.parentNode;
     var secs = [].slice.call(host.querySelectorAll('.di-sec'));
     var kinds = {};
     secs.forEach(function (s) {
       [].forEach.call(s.querySelectorAll('.di-kind'), function (k) {
-        var t = txt(k);
-        if (t && t !== '—') kinds[t] = (kinds[t] || 0) + 1;
+        var c = canonKind(txt(k));
+        if (c) kinds[c] = (kinds[c] || 0) + 1;
       });
     });
     var labels = Object.keys(kinds).map(function (k) { return { k: k, label: k, count: kinds[k] }; });
-    var bar = buildBar(labels, function (kind) {
+    var cropSel = null, curKind = null;
+
+    function apply() {
       secs.forEach(function (s) {
-        var hit = [].some.call(s.querySelectorAll('.di-kind'), function (k) { return txt(k) === kind; });
-        s.hidden = !hit;
-        if (hit) {
+        var crop = txt(s.querySelector('.di-btn'));
+        var okCrop = !cropSel || !cropSel.value || crop === cropSel.value;
+        var hit = false;
+        if (curKind) {
+          hit = [].some.call(s.querySelectorAll('.di-kind'), function (k) { return canonKind(txt(k)) === curKind; });
+        }
+        s.hidden = !(okCrop && hit);
+        if (!s.hidden) {
           var btn = s.querySelector('.di-btn'), panel = s.querySelector('.lib-panel');
           if (btn && panel) { btn.setAttribute('aria-expanded', 'true'); panel.hidden = false; s.classList.add('open'); }
         }
       });
+      var hint = document.querySelector('.catf-hint');
+      if (hint) hint.hidden = !!curKind;
+    }
+
+    var bar = buildBar(labels, function (kind) { curKind = kind; apply(); });
+
+    cropSel = document.createElement('select');
+    cropSel.className = 'catf-sel';
+    cropSel.setAttribute('aria-label', 'تصفية بالمحصول');
+    cropSel.innerHTML = '<option value="">كل المحاصيل</option>' + secs.map(function (s) {
+      var n = txt(s.querySelector('.di-btn'));
+      return n ? '<option value="' + n + '">' + n + '</option>' : '';
+    }).join('');
+    cropSel.addEventListener('change', function () {
+      if (!curKind) {
+        // لو اختار محصول قبل النوع، نعرض كل أمراضه
+        secs.forEach(function (s) {
+          var ok = txt(s.querySelector('.di-btn')) === cropSel.value || !cropSel.value;
+          s.hidden = !ok;
+          if (ok) {
+            var b = s.querySelector('.di-btn'), p = s.querySelector('.lib-panel');
+            if (b && p) { b.setAttribute('aria-expanded', 'true'); p.hidden = false; }
+          }
+        });
+        var h2 = document.querySelector('.catf-hint'); if (h2) h2.hidden = true;
+        return;
+      }
+      apply();
     });
+    var st = document.createElement('style');
+    st.textContent = '.catf-sel{width:100%;min-height:48px;border:1.5px solid #dcd7c6;border-radius:14px;background:#fff;color:#0b2e22;'
+      + 'font-family:inherit;font-size:14.5px;font-weight:800;padding:10px 12px;margin:0 0 14px}';
+    document.head.appendChild(st);
+
     secs.forEach(function (s) { s.hidden = true; });
     host.insertBefore(bar, host.firstChild);
+    host.insertBefore(cropSel, bar.nextSibling);
     var hint = document.createElement('p');
     hint.className = 'catf-hint';
-    hint.textContent = 'اختار نوع الإصابة من الأزرار فوق عشان تشوف الأمراض والآفات.';
-    host.insertBefore(hint, bar.nextSibling);
+    hint.textContent = 'اختار نوع الإصابة من الأزرار فوق، أو اختار محصول من القايمة.';
+    host.insertBefore(hint, cropSel.nextSibling);
     return true;
   }
 
