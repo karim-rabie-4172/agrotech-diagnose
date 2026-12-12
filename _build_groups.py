@@ -252,9 +252,16 @@ for sysname in ('HRAC', 'FRAC', 'IRAC'):
         if not imgs:
             m = IMGMAP.get('%s|%s' % (sysname, g.get('code')))
             if m and os.path.exists(str(m.get('src') or '').split('?')[0]):
-                imgs = ('<img class="thumb" src="%s" alt="%s" loading="lazy" decoding="async">'
+                _w = 0
+                try:
+                    from PIL import Image as _I
+                    _w = _I.open(str(m.get('src')).split('?')[0]).size[0]
+                except Exception:
+                    _w = 0
+                _dim = (' style="max-width:%dpx"' % _w) if _w else ''
+                imgs = ('<img class="thumb" src="%s" alt="%s"%s loading="lazy" decoding="async">'
                         '<p class="credit">صورة: %s — %s</p>') % (
-                    esc(m.get('src')), esc(m.get('subject') or ''), esc(m.get('subject') or ''),
+                    esc(m.get('src')), esc(m.get('subject') or ''), _dim, esc(m.get('subject') or ''),
                     esc(m.get('credit') or ''))
         legacy = g.get('legacy_code')
         sub = esc(g.get('name_en') or '') + (' · الكود القديم: %s' % esc(legacy) if legacy else '')
