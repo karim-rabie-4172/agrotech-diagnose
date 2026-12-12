@@ -149170,17 +149170,15 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/peach-powdery-mildew-5364412.jpg",
     "imgs": [
      {
-      "src": "images/disease-crops/peach-powdery-mildew-fruit.webp",
-      "source": "Washington State University — Hortsense: Peach Powdery Mildew",
-      "page": "hortsense.cahnrs.wsu.edu",
-      "caption": "البياض الدقيقي على ثمرة الخوخ"
+      "src": "images/disease-crops/peach-powdery-mildew-5364412.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 5364412 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5364412) — بقع صدئية على ثمار خوخ ناتجة عن الإصابة بالبياض الدقيقي. اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364412",
+      "caption": "بقع صدئية على ثمار الخوخ بسبب البياض الدقيقي"
      }
     ],
-    "hidden_low_res": true,
-    "hidden_reason": "أقصى عرض متاح للصورة 640 بكسل، والحد الأدنى المطلوب 800",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -149412,7 +149410,9 @@
       ],
       "registered_on": "الخوخ"
      }
-    ]
+    ],
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 5364412 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5364412) — بقع صدئية على ثمار خوخ ناتجة عن الإصابة بالبياض الدقيقي. اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364412"
    },
    {
     "id": "العفن-البني",
@@ -177936,11 +177936,11 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "",
+    "img": "images/disease-crops/pear-powdery-mildew-5364410.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 5364410 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5364410) — أعراض البياض الدقيقي على قمة نامية في شجرة كمثرى. اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364410",
     "symptoms_source": "",
     "differ": "الفرق عن البياض الزغبي: الدقيقي مسحوق أبيض جاف على السطح العلوي للورقة وبينتشر بالهوا، والزغبي بقع صفراء على العلوي وخيوط بيضاء على السفلي وبيحتاج رطوبة عالية وندى.",
     "registered_actives_on_crop": [
@@ -178192,6 +178192,14 @@
        "FRAC 11"
       ],
       "registered_on": "الطماطم"
+     }
+    ],
+    "imgs": [
+     {
+      "src": "images/disease-crops/pear-powdery-mildew-5364410.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 5364410 (https://www.ipmimages.org/browse/detail.cfm?imgnum=5364410) — أعراض البياض الدقيقي على قمة نامية في شجرة كمثرى. اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364410",
+      "caption": "البياض الدقيقي على القمة النامية لفرع الكمثرى"
      }
     ]
    },
