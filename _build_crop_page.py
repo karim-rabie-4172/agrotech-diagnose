@@ -437,6 +437,7 @@ def build(key):
              '.t-act{display:block;margin-top:6px;font-size:11.5px;font-weight:800;color:#0b2e22;background:#eef3ea;border-radius:8px;padding:5px 8px;line-height:1.6}'
              '.t-treat{display:block;margin-top:6px;font-size:11.5px;color:#33463b;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:5px 8px;line-height:1.6}'
              '.t-card img{object-fit:contain!important;background:#f4f1e6}'
+             '.t-gal img{height:auto;max-height:92px;width:auto;max-width:100%;object-fit:contain;margin:0 auto}'
              '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
              '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
              '.t-gal img{width:100%;height:92px;object-fit:cover;display:block}'

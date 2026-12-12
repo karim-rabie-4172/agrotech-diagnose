@@ -299,8 +299,10 @@ window.addEventListener('load', function(){
   var q = '';
   try { q = new URLSearchParams(location.search).get('crop') || ''; } catch(e) {}
   if (!q) return;
-  var ok = [].slice.call(sel.options).some(function(o){ return o.value === q; });
-  if (ok) { sel.value = q; apply(); }
+  var k2n = {}; DATA.forEach(function(d){ if (d.ck) k2n[d.ck] = d.c; });
+  var want = k2n[q] || q;
+  var ok = [].slice.call(sel.options).some(function(o){ return o.value === want; });
+  if (ok) { sel.value = want; apply(); }
 });
 document.getElementById('q').addEventListener('input', apply);
 function apply(){
