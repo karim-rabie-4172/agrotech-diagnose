@@ -25113,10 +25113,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده.",
-    "img": "",
-    "img_source": "",
-    "img_page": null,
-    "imgs": []
+    "img": "images/disease-crops/berseem-curvularia-leaf-spot.jpg",
+    "img_source": "Wikimedia Commons — Curvularia leaf spot (CC BY 3.0 au)",
+    "img_page": "Wikimedia Commons — Curvularia leaf spot (CC BY 3.0 au)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/berseem-curvularia-leaf-spot.jpg",
+      "source": "Wikimedia Commons — Curvularia leaf spot (CC BY 3.0 au)",
+      "page": "Wikimedia Commons — Curvularia leaf spot (CC BY 3.0 au)",
+      "caption": "لطخات Curvularia على أوراق (نفس الجنس على محصول آخر)"
+     }
+    ],
+    "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Leaf_spot_on_oil_palm_from_which_Curvularia_oryzae_was_isolated.jpg — الرخصة: CC BY 3.0 au — المصورة: Srisurang Likhitekaraj — الصورة على نخيل الزيت بنفس جنس الفطر (Curvularia)"
    },
    {
     "id": "عفن-الطوق-في-البرسيم",
@@ -25181,10 +25189,18 @@
     "control_extra": [],
     "products": [],
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) فيها على البرسيم مجموعة واحدة لدودة ورق القطن بس، مفيش مستحضر مسجّل على البرسيم للمرض ده.",
-    "img": "",
-    "img_source": "",
-    "img_page": null,
-    "imgs": []
+    "img": "images/disease-crops/berseem-leafminer-moth.jpg",
+    "img_source": "Wikimedia Commons — Aproaerema sp. adult (CC BY 2.0)",
+    "img_page": "Wikimedia Commons — Aproaerema sp. adult (CC BY 2.0)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/berseem-leafminer-moth.jpg",
+      "source": "Wikimedia Commons — Aproaerema sp. adult (CC BY 2.0)",
+      "page": "Wikimedia Commons — Aproaerema sp. adult (CC BY 2.0)",
+      "caption": "الحشرة الكاملة لصانعة الأنفاق (Aproaerema sp.)"
+     }
+    ],
+    "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Aproaerema_sp._(43901793404).jpg — الرخصة: CC BY 2.0 — المصور: Donald Hobern — الحشرة الكاملة من نفس الجنس (Aproaerema sp.)"
    },
    {
     "id": "البياض-الدقيقي-في-البرسيم",
@@ -27921,8 +27937,18 @@
     },
     "products": [],
     "products_note": "المصدر بيوصي بمكافحة غير كيميائية أساساً (إزالة الأعشاش والحشرات الماصة)؛ راجع جدول لجنة المبيدات ٢٠٢٦ للسمسم للمستحضرات المصرية.",
-    "img": "",
-    "imgs": []
+    "img": "images/disease-crops/sesame-ants-aphids-stem.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/sesame-ants-aphids-stem.jpg",
+      "source": "Wikimedia Commons — ants tending aphids (CC BY-SA 3.0)",
+      "page": "Wikimedia Commons — ants tending aphids (CC BY-SA 3.0)",
+      "caption": "نمل على ساق نبات مع مستعمرة من"
+     }
+    ],
+    "img_source": "Wikimedia Commons — ants tending aphids (CC BY-SA 3.0)",
+    "img_page": "Wikimedia Commons — ants tending aphids (CC BY-SA 3.0)",
+    "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Epilobium_tetragonum_with_Aphis_fabae_and_ants,_kantige_basterdwederik_zwarte_bonenluis_met_mieren.jpg — الرخصة: CC BY-SA 3.0 — المصور: Rasbak — نمل يعتني بالمن على ساق نبات"
    },
    {
     "id": "الذبابة-البيضاء-في-السمسم",
@@ -28102,12 +28128,22 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "",
+    "img": "images/disease-crops/sesame-bacterial-blight-soybean.jpg",
     "img2": "",
     "img3": "",
     "symptoms_source": "",
     "differ": "",
-    "imgs": []
+    "imgs": [
+     {
+      "src": "images/disease-crops/sesame-bacterial-blight-soybean.jpg",
+      "source": "Wikimedia Commons — Pseudomonas syringae leaf spot (CC0)",
+      "page": "Wikimedia Commons — Pseudomonas syringae leaf spot (CC0)",
+      "caption": "لطخات بكتيرية على ورقة (نفس نوع المسبب على محصول آخر)"
+     }
+    ],
+    "img_source": "Wikimedia Commons — Pseudomonas syringae leaf spot (CC0)",
+    "img_page": "Wikimedia Commons — Pseudomonas syringae leaf spot (CC0)",
+    "img_note": "المصدر: Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Soybean_Bacterial_leaf_spot_(Pathogen_Pseudomonas_syringae_pv._glycinea)_(12074577444).jpg — الرخصة: CC0 — المصور: Scot Nelson — نفس نوع البكتيريا (Pseudomonas syringae) على فول الصويا"
    }
   ]
  },
