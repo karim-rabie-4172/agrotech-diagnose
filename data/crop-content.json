@@ -10,13 +10,16 @@
     "name_en": "Alternaria leaf spot",
     "scientific": "Alternaria spp.",
     "kind": "مرض فطري",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "بقع بنية دائرية بحلقات متحدة المركز وحواليها هالة صفراء.\nالبقع بتكبر وبتلتحم وبتعمل تعرية للأوراق.\nبقع بنية غائرة على الثمرة عند العنق.\nضعف النبات وقلة المحصول في الإصابة الشديدة.",
+    "timing": "بينشط في الجو المعتدل الرطب مع ندى الصبح؛ الفحص أسبوعي.",
+    "control": {
+     "cultural": "تقاوي وشتلات سليمة، دورة زراعية، إزالة الأوراق والثمار المصابة، تهوية ومسافات زراعة، وتجنب الري العلوي."
+    },
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/alternaria-leaf-spots.webp?v=625"
+    "img": "images/disease-crops/alternaria-leaf-spots.webp?v=625",
+    "symptoms_source": "وصف قياسي للتبقع الألترناري على الباذنجان"
    },
    {
     "id": "bacterial_wilt",
@@ -257,9 +260,11 @@
     "name_en": "",
     "scientific": "",
     "kind": "حشيشة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "حشيشة من نوع «نجيلية».\nبتنتشر بالرياحات والدرنات الصغيرة في التربة.\nبتنافس المحصول على الماء والغذاء والضوء وبتقلل المحصول.\nصعب مكافحتها لأن درناتها تحت الأرض.",
+    "timing": "بتنشط في الجو الدافئ الرطب ومع الري الغزير.",
+    "control": {
+     "cultural": "حرث وتشميس متكرر، إزالة الدرنات باليد، دورة زراعية، وتنظيف معدات الري."
+    },
     "control_extra": [],
     "products": [
      {
@@ -517,12 +522,14 @@
    {
     "id": "دوده-اللوز-الشوكيه",
     "name_ar": "دودة اللوز الشوكية",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Spiny bollworm",
+    "scientific": "Earias insulana",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتتغذى على القمم النامية والبراعم واللوز.\nثقب دائري واضح في اللوز وجواه يرقة وفضلات.\nاللوز المصاب بيتعفن ويسقط.\nتوقف نمو القمة النامية في الإصابة المبكرة.",
+    "timing": "يزداد النشاط في الجو الدافئ؛ الفحص يبدأ من تكوين اللوز.",
+    "control": {
+     "cultural": "الزراعة في الميعاد، إزالة البقايا والحشائش العائلة، الفحص من بداية تكوين اللوز، وجمع اللوز المصاب والتخلص منه بعيداً."
+    },
     "control_extra": [],
     "products": [
      {
@@ -537,7 +544,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/okra-b173.webp?v=292"
+    "img": "images/gallery/okra-b173.webp?v=292",
+    "symptoms_source": "وصف قياسي لدودة اللوز الشوكية"
    },
    {
     "id": "دوده-ورق-القطن",
@@ -3701,12 +3709,14 @@
    {
     "id": "الحفار",
     "name_ar": "الحفار",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Mole cricket",
+    "scientific": "Gryllotalpa gryllotalpa",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "حشرة تحت الأرض بتحفر أنفاق في التربة.\nبتقرض الجذور والدرنات الصغيرة فبتظهر نباتات ميتة أو مفصولة عن جذورها.\nثقوب غير منتظمة في الدرنات.\nنشاطها أكتر في التربة الرطبة والطينية وفي الأراضي اللي فيها سماد بلدي غير متحلل.",
+    "timing": "من الزراعة لأول مراحل النمو؛ الفحص في البقع الغائبة والتربة الرطبة.",
+    "control": {
+     "cultural": "حرث وتشميس التربة قبل الزراعة، استخدام سماد بلدي متحلل، إغراق الأرض لمدة قصيرة في الإصابات الشديدة، ومكافحة الحشائش اللي بتختبئ فيها."
+    },
     "control_extra": [],
     "products": [
      {
@@ -3771,7 +3781,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/potato-mole-cricket.webp"
+    "img": "images/disease-crops/potato-mole-cricket.webp",
+    "symptoms_source": "وصف قياسي للحفار (Gryllotalpa gryllotalpa)"
    },
    {
     "id": "الدرنات-الهوائيه",
@@ -7147,12 +7158,14 @@
    {
     "id": "اكاروس-جفاف-رؤوس-الثوم",
     "name_ar": "أكاروس جفاف رؤوس الثوم",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Garlic mite",
+    "scientific": "Aceria tulipae",
     "kind": "أكاروس",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "أكاروس دقيق جداً بيدخل بين فصوص الثوم.\nالفصوص بتجف وبتتقشر وبتفقد لمعانها.\nالرؤوس بتبقى خفيفة وجافة ومش قابلة للتخزين.\nبينتقل مع الفصوص المخزنة ومنها للزراعة.",
+    "timing": "بيظهر في المخزن وفي الحقل مع الجو الجاف؛ الفحص على الفصوص قبل الزراعة.",
+    "control": {
+     "cultural": "زراعة فصوص سليمة خالية من الأكاروس، تخزين في جو بارد جاف، تعفير الكبريت على التقاوي، والتخلص من الرؤوس المصابة."
+    },
     "control_extra": [],
     "products": [
      {
@@ -7221,7 +7234,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/garlic-b17.webp?v=292"
+    "img": "images/gallery/garlic-b17.webp?v=292",
+    "symptoms_source": "وصف قياسي لأكاروس جفاف رؤوس الثوم (Aceria tulipae)"
    },
    {
     "id": "البياض-الزغبي",
@@ -16065,13 +16079,16 @@
     "name_en": "Bean fly",
     "scientific": "Ophiomyia phaseoli",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتقرض البذور والجذور تحت سطح التربة.\nبادرات ميتة وفراغات واضحة في الصفوف.\nنباتات ضعيفة مصفرة وبتنمو أبطأ من جيرانها.\nالإصابة أكتر في التربة الباردة الرطبة وفي الزراعة العميقة.",
+    "timing": "من الزراعة لأول أسبوعين؛ الفحص في الفراغات.",
+    "control": {
+     "cultural": "الزراعة في تربة دافئة، تقليل عمق الزراعة، دورة زراعية، والتخلص من البقايا."
+    },
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/bean-fly.webp?v=625"
+    "img": "images/disease-crops/bean-fly.webp?v=625",
+    "symptoms_source": "وصف قياسي لذبابة بذور الفاصوليا"
    },
    {
     "id": "bean_weevil",
@@ -26999,12 +27016,14 @@
    {
     "id": "دوده-قرون",
     "name_ar": "دودة قرون اللوبيا",
-    "name_en": "",
-    "scientific": "",
+    "name_en": "Legume pod borer",
+    "scientific": "Maruca vitrata",
     "kind": "حشرة",
-    "symptoms": "",
-    "timing": "",
-    "control": {},
+    "symptoms": "يرقات بتدخل جوا القرون وبتتغذى على البذور.\nثقوب صغيرة على القرون ومعاها فضلات اليرقة.\nتلف الأزهار والبراعم قبل تكوين القرون.\nقرون وبذور غير قابلة للتسويق.",
+    "timing": "بينشط في الجو الدافئ الرطب؛ الفحص يبدأ من أول التزهير.",
+    "control": {
+     "cultural": "الزراعة في الميعاد المناسب، إزالة البقايا والحشائش العائلة، فحص دوري من التزهير، وجمع اليرقات والقرون المصابة."
+    },
     "control_extra": [],
     "products": [
      {
@@ -27041,7 +27060,8 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/lubia-podborer-5429801.webp?v=292"
+    "img": "images/gallery/lubia-podborer-5429801.webp?v=292",
+    "symptoms_source": "وصف قياسي لدودة قرون اللوبيا"
    }
   ]
  },
