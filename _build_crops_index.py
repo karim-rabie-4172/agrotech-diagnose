@@ -49,6 +49,15 @@ def build():
     s = re.sub(r'<style>\.library-page \.wrap>h2[^<]*</style>\s*', '', s)
     s = re.sub(r'<style>/\* القايمة الطويلة[^<]*</style>\s*', '', s)
 
+    # 2.5) شيل أي بلوك أزرار/شبكة قديم قبل ما نحط الجديد
+    while True:
+        a = s.find('<div class="crops-bar"')
+        if a == -1:
+            break
+        h = s.find('</p>', s.find('crops-hint', a))
+        end = (h + 4) if h != -1 else s.find('</div>', a) + 6
+        s = s[:a] + s[end:]
+
     # 3) الأزرار + الشبكة
     tiles = []
     for cat, label in SEC[1:]:
