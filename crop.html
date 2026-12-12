@@ -202,18 +202,12 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     }
     return out.join(' + ');
   }
-  function doseText(d){
+  function doseRate(d){
     if (!d || typeof d !== 'object') return '';
-    var rate = (d.rate==null?'':String(d.rate)).trim(), unit = (d.unit||'').trim(), prod = (d.product||'').trim();
+    var rate = (d.rate==null?'':String(d.rate)).trim(), unit = (d.unit||'').trim();
     if (!rate) return '';
     if (unit && rate.indexOf(unit) === -1) rate = (rate + ' ' + unit).trim();
-    var line = rate;
-    if (prod) line += ' ('+prod+')';
-    if (d.phi != null && d.phi !== '' && d.phi !== 0 && d.phi !== '0') line += ' — فترة أمان '+d.phi+' أيام';
-    var reg = Array.isArray(d.registered_on) ? d.registered_on.filter(function(x){return x && String(x).trim();})
-              : String(d.registered_on||'').split('،').map(function(x){return x.trim()}).filter(Boolean);
-    if (reg.length) line += ' — مسجل على: ' + reg.join('، ');
-    return 'المعدل المسجل: ' + line;
+    return rate;
   }
   function effBlock(e){
     var ef = e.efficacy, le = e.actives_effective, title, acts = [], text = '', note = '';
@@ -238,15 +232,10 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
       return '';
     }
     var body = acts.map(function(a){
-      var bits = [];
-      if (a.ar) bits.push(a.ar + (a.a ? ' ('+a.a+')' : ''));
-      else if (a.a) bits.push(a.a);
-      if (a.g && a.g.length) bits.push(a.g.join(' · '));
-      if (a.c && a.c.length) bits.push('مسجّلة على: ' + a.c.join('، '));
-      var dl = doseText(a.d);
-      return '<li style="margin:0 0 4px">'+esc(bits.join(' — '))
-        + (dl ? '<span style="display:block;font-size:11px;opacity:.9;padding-top:2px">'+esc(dl)+'</span>' : '')
-        + '</li>';
+      var nm = a.ar ? (a.ar + (a.a ? ' ('+a.a+')' : '')) : (a.a || '');
+      var rt = doseRate(a.d);
+      var line = nm ? (nm + (rt ? ' — ' + rt : '')) : rt;
+      return line ? '<li style="margin:0 0 4px">'+esc(line)+'</li>' : '';
     }).join('');
     if (!acts.length && text) body = '<li style="margin:0 0 4px">'+esc(text)+'</li>';
     return '<span class="cc-h">'+esc(title)+'</span>'

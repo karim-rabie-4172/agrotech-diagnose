@@ -78,8 +78,8 @@ def _reg_list(v):
 OLD_NOTE_MARK = 'المعدل وفترة الأمان بيتحددوا'
 
 
-def dose_line(d):
-    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش rate."""
+def dose_rate(d):
+    """نص المعدل بس (من غير مستحضر ولا فترة أمان ولا محاصيل)."""
     if not isinstance(d, dict):
         return ''
     rate = str(d.get('rate') or '').strip()
@@ -88,17 +88,7 @@ def dose_line(d):
     unit = str(d.get('unit') or '').strip()
     if unit and unit not in rate:
         rate = (rate + ' ' + unit).strip()
-    line = rate
-    prod = str(d.get('product') or '').strip()
-    if prod:
-        line += ' (%s)' % prod
-    phi = d.get('phi')
-    if phi not in (None, '', 0, '0'):
-        line += ' — فترة أمان %s أيام' % phi
-    reg = _reg_list(d.get('registered_on'))
-    if reg:
-        line += ' — مسجل على: ' + '، '.join(reg)
-    return 'المعدل المسجل: ' + line
+    return rate
 
 
 def efficacy_of(e):
@@ -264,7 +254,7 @@ for key, crop in CONTENT.items():
             'w': img_w(img),
             'h': img_h(img),
             'ss': srcset_for(img),
-            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'g': a['g'], 'c': a['c'][:4], 'd': dose_line(a.get('dose'))} for a in _x['actives']], 'x': _x['text'][:300], 'n': ('' if OLD_NOTE_MARK in _x['note'] else _x['note']), 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
+            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'd': dose_rate(a.get('dose'))} for a in _x['actives']], 'x': _x['text'][:300], 'n': ('' if OLD_NOTE_MARK in _x['note'] else _x['note']), 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
         })
         if src_name:
             d = sources.setdefault(src_name, {'n': 0, 'crops': set()})
@@ -442,13 +432,9 @@ function card(d){
   var ef = '';
   if (d.ef) {
     var rows = (d.ef.a || []).map(function(a){
-      var bits = [];
-      if (a.ar) bits.push(a.ar + (a.a ? ' (' + a.a + ')' : ''));
-      else if (a.a) bits.push(a.a);
-      if (a.g && a.g.length) bits.push(a.g.join(' · '));
-      if (a.c && a.c.length) bits.push('مسجّلة على: ' + a.c.join('، '));
-      return '<span style="display:block;padding:1px 0">• ' + esc(bits.join(' — ')) + '</span>'
-        + (a.d ? '<span style="display:block;padding:0 0 3px 10px;font-size:10.5px;opacity:.9">' + esc(a.d) + '</span>' : '');
+      var nm = a.ar ? (a.ar + (a.a ? ' (' + a.a + ')' : '')) : (a.a || '');
+      var line = nm ? (nm + (a.d ? ' — ' + a.d : '')) : (a.d || '');
+      return line ? '<span style="display:block;padding:1px 0">• ' + esc(line) + '</span>' : '';
     }).join('');
     var more = (d.ef.n_act > (d.ef.a || []).length) ? '<span style="display:block;opacity:.75">+' + (d.ef.n_act - d.ef.a.length) + ' مادة كمان</span>' : '';
     var body = rows || (d.ef.x ? '<span style="display:block">' + esc(d.ef.x) + '</span>' : '');

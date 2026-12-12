@@ -99,8 +99,8 @@ def _reg_list(v):
 OLD_NOTE_MARK = 'المعدل وفترة الأمان بيتحددوا'
 
 
-def dose_line(d):
-    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش rate."""
+def dose_rate(d):
+    """نص المعدل بس (من غير مستحضر ولا فترة أمان ولا محاصيل)."""
     if not isinstance(d, dict):
         return ''
     rate = str(d.get('rate') or '').strip()
@@ -109,17 +109,7 @@ def dose_line(d):
     unit = str(d.get('unit') or '').strip()
     if unit and unit not in rate:
         rate = (rate + ' ' + unit).strip()
-    line = rate
-    prod = str(d.get('product') or '').strip()
-    if prod:
-        line += ' (%s)' % prod
-    phi = d.get('phi')
-    if phi not in (None, '', 0, '0'):
-        line += ' — فترة أمان %s أيام' % phi
-    reg = _reg_list(d.get('registered_on'))
-    if reg:
-        line += ' — مسجل على: ' + '، '.join(reg)
-    return 'المعدل المسجل: ' + line
+    return rate
 
 
 def eff_html(e, acts_fallback=None, compact=False):
@@ -128,20 +118,11 @@ def eff_html(e, acts_fallback=None, compact=False):
         head = '<b style="display:block;font-size:11.5px;margin-bottom:3px">%s</b>' % esc(ef['title'])
         rows = []
         for a in ef['actives']:
-            bits = []
-            if a['ar']:
-                bits.append(a['ar'] + ((' (%s)' % a['a']) if a['a'] else ''))
-            elif a['a']:
-                bits.append(a['a'])
-            if a['g']:
-                bits.append(' · '.join(a['g']))
-            if a['c']:
-                bits.append('مسجّلة على: ' + '، '.join(a['c'][:6]))
-            if bits:
-                rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(' — '.join(bits)))
-            _dl = dose_line(a.get('dose'))
-            if _dl:
-                rows.append('<span style="display:block;padding:0 0 3px 10px;font-size:10.8px;opacity:.9">%s</span>' % esc(_dl))
+            nm = (a['ar'] + ((' (%s)' % a['a']) if a['a'] else '')) if a['ar'] else a['a']
+            rt = dose_rate(a.get('dose'))
+            line = (nm + (' — ' + rt if rt else '')) if nm else rt
+            if line:
+                rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(line))
         more = ''
         body = ''.join(rows)
         if not ef['actives'] and ef['text']:
