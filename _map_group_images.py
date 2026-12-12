@@ -59,6 +59,8 @@ def credit_of(e):
         m = re.search(r'(\d\.\d)', lic)
         if 'Creative Commons' in lic or lic.upper().startswith('CC'):
             lic = 'CC BY ' + (m.group(1) if m else '')
+    if not (base or photo or lic):
+        return ''
     bits = []
     if base:
         bits.append(base)
