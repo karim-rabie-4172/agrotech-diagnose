@@ -93,8 +93,9 @@
 .acc-b.acc-dl{background:#c9a227;color:#0b2e22}
 .acc-none{margin:0 0 9px;font-size:12.5px;color:#8a8f7f;font-weight:700}
 .acc-page{display:inline-block;font-size:12.5px;font-weight:800;color:#1f7a4d;text-decoration:none;border-bottom:1px dashed #9dc0a9;padding-bottom:1px}
-#crop-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:12px 0 6px}
-#crop-chips button{flex:0 0 auto;border:1px solid #d8e4da;background:#fff;color:#0b2e22;font:inherit;font-size:13px;font-weight:800;border-radius:999px;padding:8px 14px;cursor:pointer;white-space:nowrap}
+#crop-chips{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 0 8px}
+@media(min-width:700px){#crop-chips{grid-template-columns:repeat(4,1fr)}}
+#crop-chips button{width:100%;min-height:48px;border:1.5px solid #d8e4da;background:#fff;color:#0b2e22;font:inherit;font-size:14px;font-weight:900;border-radius:14px;padding:10px 8px;cursor:pointer;white-space:normal;line-height:1.3}
 #crop-chips button[aria-pressed="true"]{background:#0b2e22;color:#fff;border-color:#0b2e22}
 .cf-hide{display:none!important}
 .acc-n{font-style:normal;font-size:11.5px;font-weight:800;color:#8a6413;margin-inline-start:6px}
