@@ -405,6 +405,18 @@ def build(key):
     used_dis = set()
     for e in sym:
         img = clean_img(e.get('img'))
+        if not (img and os.path.exists(img)):
+            for _alt in ('img2', 'img3'):
+                _c = clean_img(e.get(_alt))
+                if _c and os.path.exists(_c):
+                    img = _c
+                    break
+        if not (img and os.path.exists(img)):
+            for _g in (e.get('imgs') or []):
+                _c = clean_img(_g.get('src') if isinstance(_g, dict) else _g)
+                if _c and os.path.exists(_c):
+                    img = _c
+                    break
         has_img = bool(img) and os.path.exists(img)
         link = 'disease-%s-%s.html' % (key, e['id'].replace('_', '-'))
         if not os.path.exists(link) and e['name_ar'] in by_text:
@@ -449,6 +461,8 @@ def build(key):
             _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
             if _ra:
                 _aline = '<span class="t-act">مواد فعالة مسجلة على المحصول: %s</span>' % esc('، '.join(_ra[:4]))
+        if not has_img:
+            continue
         sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s</div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),

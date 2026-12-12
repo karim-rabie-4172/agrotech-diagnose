@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """Builds library-diseases.html: one big disease library from crop-content.json."""
-import json, io, re
+import json, io, os, re
 
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
@@ -80,6 +80,8 @@ for key, crop in CONTENT.items():
             ss = (e.get('symptoms_source') or '').strip()
             if ss:
                 src = ss[:110]
+        if not img or not os.path.exists(img):
+            continue
         rows.append({
             'n': e['name_ar'].strip(),
             'c': crop_name,
@@ -89,7 +91,7 @@ for key, crop in CONTENT.items():
             'sc': (e.get('scientific') or '').strip(),
             'img': img,
             'b': bullets(e.get('symptoms')),
-            't': re.sub(r'\s+', ' ', flat(e.get('control'))).strip()[:170],
+            't': (re.sub(r'\s+', ' ', flat(e.get('control'))).strip() or re.sub(r'\s+', ' ', flat(e.get('control_extra'))).strip())[:170],
             'ra': [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()],
             'an': re.sub(r'\s+', ' ', str(e.get('actives_note') or '')).strip()[:220],
             'pn': re.sub(r'\s+', ' ', str(e.get('products_note') or '')).strip()[:220],
