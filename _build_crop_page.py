@@ -188,8 +188,10 @@ def canon_kind(raw):
         return 'حشائش'
     if 'نقص' in n or 'عنصر' in n:
         return 'نقص عنصري'
-    if 'فيروس' in n:
-        return 'فيروس'
+    if 'اضطراب' in n or 'فسيولوج' in n or 'وراث' in n:
+        return 'اضطراب فسيولوجي'
+    if 'غير محدد' in n:
+        return 'أخرى'
     return 'أخرى'
 
 
@@ -237,8 +239,8 @@ def build(key):
         _k = canon_kind(_e.get('kind'))
         kcount[_k] = kcount.get(_k, 0) + 1
     kbar_items = [('', 'الكل', len(sym))] + [(k, k, n) for k, n in sorted(kcount.items(), key=lambda x: (-x[1], x[0]))]
-    kbar = ''.join('<button type="button" class="t-kf%s" data-k="%s">%s <b>%d</b></button>' % (
-        ' on' if i == 0 else '', esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
+    kbar = ''.join('<button type="button" class="t-kf" data-k="%s">%s <b>%d</b></button>' % (
+        esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
     kbar_extra = ('<style>.t-kbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}'
              '.t-kf{border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font-family:inherit;font-size:12.5px;'
              'font-weight:800;border-radius:999px;padding:7px 12px;cursor:pointer}'
@@ -248,9 +250,10 @@ def build(key):
              '<script>(function(){var bar=document.getElementById("t-kbar");if(!bar)return;'
              'bar.addEventListener("click",function(e){var b=e.target.closest(".t-kf");if(!b)return;'
              '[].forEach.call(bar.querySelectorAll(".t-kf"),function(x){x.classList.toggle("on",x===b)});'
-             'var k=b.getAttribute("data-k");'
+             'var k=b.getAttribute("data-k")||"";'
              '[].forEach.call(document.querySelectorAll("#t-cards .t-card"),function(c){'
-             'c.hidden=!!k && (c.getAttribute("data-k")||"")!==k;});});})();</script>')
+             'c.hidden=!!k && (c.getAttribute("data-k")||"")!==k;});'
+             'var h=document.getElementById("t-khint"); if(h) h.hidden=true;});})();</script>')
     main = [e for e in ents if e.get('timing') and e.get('kind') in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري')]
 
     OLD_DIS, OLD_PDFS = old_assets(key)
@@ -268,7 +271,7 @@ def build(key):
         if link.startswith('disease-'):
             used_dis.add(link)
         kd = canon_kind(e.get('kind'))
-        sym_cards.append('<a class="t-card" data-k="%s" href="%s">%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s<div class="t-cbody">%s<b>%s</b><p>%s</p></div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110))))
@@ -335,8 +338,9 @@ def build(key):
     if sym_cards:
         sec_sym = ('<section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">\n'
                    '  <h2><span class="num">%s</span> اعرف المشكلة من العَرَض</h2>\n'
-                   '  <p class="lead">%s مدخل على المحصول ده، كلهم بكروت. اختار النوع من الأزرار، أو دوس على أي كارت تفتح التفاصيل والمستحضرات.</p>\n'
+                   '  <p class="lead">%s مدخل على المحصول ده. اختار النوع من الأزرار فوق عشان تشوف الكروت.</p>\n'
                    '  <div class="t-kbar" id="t-kbar">%s</div>%s\n'
+                   '  <p class="catf-hint" id="t-khint" style="margin:0 0 12px;color:#6b7a70;font-size:13px;font-weight:700;text-align:center">اختار نوع من الأزرار فوق، وبعدها دوس على أي كارت تفتح التفاصيل والمستحضرات.</p>\n'
                    '  <div class="t-scroll" id="t-cards">%s</div>\n%s\n</div></section>' % (N['sym'], str(len(sym_cards)), kbar, kbar_extra, ''.join(sym_cards), extra_dis))
         nav_sym = '<a href="#symptoms">%s · الأعراض</a>' % N['sym']
     sec_cycle = nav_cycle = ''
