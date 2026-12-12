@@ -94,9 +94,16 @@ def template():
     t = t.replace('#c0392b', '@@color@@').replace('#5e1a12', '@@dark@@')
     t = t.replace('rgba(192,57,43', 'rgba(@@rgb@@').replace('rgba(94,26,18', 'rgba(@@rgbd@@')
     # سكشن الأخطاء: يظهر بس للمحاصيل اللي ليها قائمة أخطاء في المولّد
-    i = t.index('<section class="t-sec" id="mistakes">')
-    j = t.index('<section class="t-sec" id="check">')
-    t = t[:i] + '@@mistakes_block@@\n\n' + t[j:]
+    a = t.index('<section class="t-sec" id="mistakes">')
+    b = t.index('</section>', a) + len('</section>')
+    t = t[:a] + '@@mistakes_block@@' + t[b:]
+    for sid, tok in (('symptoms', 'sec_sym'), ('cycle', 'sec_cycle'), ('program', 'sec_prog'), ('check', 'sec_check')):
+        a = t.index('<section class="t-sec" id="%s">' % sid)
+        b = t.index('</section>', a) + len('</section>')
+        t = t[:a] + '@@%s@@' % tok + t[b:]
+    t = t.replace('<a href="#symptoms">١ · الأعراض</a>', '@@nav_sym@@')
+    t = t.replace('<a href="#cycle">٢ · دورة الإصابة</a>', '@@nav_cycle@@')
+    t = t.replace('<a href="#program">٣ · برنامج الرش</a>', '@@nav_prog@@')
     t = t.replace('<a href="#mistakes">٤ · أخطاء متكررة</a>', '@@nav_mistakes@@')
     t = t.replace('<a href="#check">٥ · قبل ما ترش</a>', '<a href="#check">@@num_check@@ · قبل ما ترش</a>')
     t = t.replace('<span class="num">٥</span> قبل ما ترش', '<span class="num">@@num_check@@</span> قبل ما ترش')
@@ -166,18 +173,53 @@ def build(key):
                     '<div class="t-tablewrap"><table class="t-table"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th><th>صفحة</th></tr></thead><tbody>%s</tbody></table></div>%s</details>' % (
                         esc(p), len(rows), trs, more))
 
+    NUM = '١٢٣٤٥٦٧'
     mist = MISTAKES_BY_CROP.get(key) or old_mistakes(key)
+    order = []
+    if sym_cards: order.append('sym')
+    if cycle_cards: order.append('cycle')
+    order.append('prog')
+    if mist: order.append('mist')
+    order.append('check')
+    N = {k: NUM[i] for i, k in enumerate(order)}
+
+    sec_sym = nav_sym = ''
+    if sym_cards:
+        sec_sym = ('<section class="t-sec" id="symptoms"><a id="diseases"></a><div class="w">\n'
+                   '  <h2><span class="num">%s</span> اعرف المشكلة من العَرَض</h2>\n'
+                   '  <p class="lead">صور وأعراض من صفحات الأمراض نفسها. دوس على الكارت تفتح الصفحة الكاملة بالمستحضرات.</p>\n'
+                   '  <div class="t-scroll">%s</div>\n</div></section>' % (N['sym'], ''.join(sym_cards)))
+        nav_sym = '<a href="#symptoms">%s · الأعراض</a>' % N['sym']
+    sec_cycle = nav_cycle = ''
+    if cycle_cards:
+        sec_cycle = ('<section class="t-sec" id="cycle"><div class="w">\n'
+                     '  <h2><span class="num">%s</span> دورة الإصابة — من نص البيانات</h2>\n'
+                     '  <p class="lead">تلات خطوات لكل مرض: إمتى بيظهر، الأعراض، والوقائي المكتوب في البيانات. مفيش جملة مضافة من عندنا.</p>\n'
+                     '  %s\n</div></section>' % (N['cycle'], ''.join(cycle_cards)))
+        nav_cycle = '<a href="#cycle">%s · دورة الإصابة</a>' % N['cycle']
+    if prog:
+        sec_prog = ('<section class="t-sec" id="program"><a id="spray"></a><div class="w">\n'
+                    '  <h2><span class="num">%s</span> برنامج الرش — %d مستحضر مسجّل</h2>\n'
+                    '  <p class="lead">مجمّع بالآفة. كل سطر منقول من توصيات لجنة المبيدات كما هي في المكتبة، ورقم الصفحة جنبه. راجع ملصق العبوة قبل الاستخدام.</p>\n'
+                    '  %s\n</div></section>' % (N['prog'], len(lib), ''.join(prog)))
+    else:
+        sec_prog = ('<section class="t-sec" id="program"><div class="w">\n'
+                    '  <h2><span class="num">%s</span> برنامج الرش</h2>\n'
+                    '  <p class="lead">مفيش مستحضر مسجّل على %s في بيانات المكتبة لحد دلوقتي. راجع <a href="products.html">دليل المستحضرات</a> وملصق العبوة قبل أي رش.</p>\n'
+                    '</div></section>' % (N['prog'], esc(name)))
+    nav_prog = '<a href="#program">%s · برنامج الرش</a>' % N['prog']
+
     if mist:
         mistakes_block = ('<section class="t-sec" id="mistakes"><div class="w">\n'
-                          '  <h2><span class="num">٤</span> أخطاء بتتكرر وبتكلف الموسم</h2>\n'
+                          '  <h2><span class="num">%s</span> أخطاء بتتكرر وبتكلف الموسم</h2>\n'
                           '  <p class="lead">من دليل المحصول على الموقع.</p>\n'
                           '  <ul class="t-mistakes">%s</ul>\n</div></section>\n'
-                          % ''.join('<li><b>%s</b><span>%s</span></li>' % (esc(a), esc(b)) for a, b in mist))
-        nav_mistakes = '<a href="#mistakes">٤ · أخطاء متكررة</a>'
-        num_check = '٥'
+                          % (N['mist'], ''.join('<li><b>%s</b><span>%s</span></li>' % (esc(a), esc(b)) for a, b in mist)))
+        nav_mistakes = '<a href="#mistakes">%s · أخطاء متكررة</a>' % N['mist']
+        num_check = N['check']
         title_tail = '— اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم'
     else:
-        mistakes_block, nav_mistakes, num_check = '', '', '٤'
+        mistakes_block, nav_mistakes, num_check = '', '', N['check']
         title_tail = '— اعرف المرض وبرنامج الرش'
 
     CHECK = [("هل التشخيص صح؟", "ابدأ من العَرَض والصورة قبل اسم المستحضر.", "diseases-index.html"),
@@ -185,6 +227,7 @@ def build(key):
              ("فترة الأمان كام يوم؟", "احسب آخر يوم رش قبل الحصاد.", "phi.html"),
              ("الخلط صح؟", "قواعد الخلط قبل ما تحط حاجة في التنك.", "mix.html")]
     checks = ''.join('<a class="t-check" href="%s"><b>%s</b><span>%s</span></a>' % (esc(u), esc(q), esc(d)) for q, d, u in CHECK)
+
 
     pdfs = []
     for f in sorted(os.listdir('pdf')):
@@ -208,6 +251,20 @@ def build(key):
     stat_d = sum(v for k, v in kinds.items() if k in ('فيروس', 'بكتيريا', 'مرض فطري', 'فطر', 'فطري', 'نيماتودا'))
     stat_p = sum(v for k, v in kinds.items() if k in ('حشرة', 'أكاروس'))
 
+    sec_check = ('<section class="t-sec" id="check"><div class="w">\n'
+                 '  <h2><span class="num">%s</span> قبل ما ترش — أربع أسئلة</h2>\n'
+                 '  <p class="lead">الترتيب ده بيوفر فلوس ورشات.</p>\n'
+                 '  <div class="t-checks">%s</div>\n'
+                 '  <h3 class="t-pdfs-h">أدلة %s PDF</h3>\n'
+                 '  <div class="t-pdfs">%s</div>\n'
+                 '  <div class="t-sign"><div><b>م. كريم ربيع</b><span>مهندس مكافحة آفات — اجرو تيك جروب</span></div><div class="mark">%s</div></div>\n'
+                 '  <p class="t-src">\n'
+                 '    المصادر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة واستصلاح الأراضي، إصدار ٢٠٢٥ (صفحات %s في بيانات الموقع)، وبيانات صفحات الأمراض في الموقع.\n'
+                 '    الأرقام والمعدلات منقولة كما هي؛ اللي مش موجود في البيانات مكتوب «—» ومش بنحسبه بالنيابة.\n'
+                 '  </p>\n</div></section>' % (
+                     num_check, checks, esc(name), pdfs_html, esc(name.split()[0] if name.split() else name),
+                     '، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')}))))
+
     page = template()
     VALS = dict(crop=name, cropshort=name.split()[0] if name.split() else name, hero=hero,
                 color=color, dark=dark, rgb=hex2rgb(color), rgbd=hex2rgb(dark), key=key,
@@ -215,12 +272,17 @@ def build(key):
                 phi_min=min(phis) if phis else '—', phi_max=max(phis) if phis else '—',
                 sym_cards=''.join(sym_cards), cycle_cards=''.join(cycle_cards), prog=''.join(prog),
                 mistakes_block=mistakes_block, nav_mistakes=nav_mistakes, num_check=num_check,
+                sec_sym=sec_sym, sec_cycle=sec_cycle, sec_prog=sec_prog, sec_check=sec_check,
+                nav_sym=nav_sym, nav_cycle=nav_cycle, nav_prog=nav_prog,
                 title_tail=title_tail,
                 checks=checks, pdfs=pdfs_html,
                 pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})))
     for k, v in VALS.items():
         page = page.replace('@@%s@@' % k, str(v))
     out = 'crop-%s.html' % key
+    if os.environ.get('DRY'):
+        print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
+        return
     io.open(out, 'w', encoding='utf-8').write(page)
     left = re.findall(r'@@[a-z_]+@@', page)
     print('%s: %d bytes | entries %d | lib %d | pests %d | pdfs %d | left %s' % (
