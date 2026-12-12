@@ -135,7 +135,7 @@
     if (t.indexOf('مرض') > -1 || t.indexOf('أمراض') > -1) return 'أمراض';
     if (t.indexOf('بطاق') > -1) return 'بطاقة الرش';
     if (t.indexOf('مرجع') > -1) return 'مراجع';
-    return 'ملفات المحاصيل';
+    return 'أمراض وحشائش المحاصيل';
   }
 
   function cards(sel, tagSel, hintText) {
