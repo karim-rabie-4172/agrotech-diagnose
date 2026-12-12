@@ -2500,7 +2500,14 @@
     "img": "images/disease-crops/onion-neck-rot.jpg",
     "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases",
     "img_page": 32,
-    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٢"
+    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٢",
+    "imgs": [
+     {
+      "src": "images/disease-crops/onion-neck-rot.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بصلتين بعنق متعفن"
+     }
+    ]
    },
    {
     "id": "عفن-القاعده-الفيوزاريومي-Fusarium-basal-rot",
@@ -2883,7 +2890,14 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/onion-downy-mildew.webp"
+    "img": "images/disease-crops/onion-downy-mildew.webp",
+    "imgs": [
+     {
+      "src": "images/disease-crops/onion-downy-mildew-field.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع على أوراق البصل في الحقل"
+     }
+    ]
    },
    {
     "id": "التفحم-في-البصل",
@@ -4737,7 +4751,29 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش علاج كيميائي للساق السوداء — المرض بكتيري والرش مابيوصلش للبكتيريا جوه الساق.",
-    "img": "images/photos/species/pectobacterium-atrosepticum.jpg"
+    "img": "images/photos/species/pectobacterium-atrosepticum.jpg",
+    "imgs": [
+     {
+      "src": "images/disease-crops/potato-blackleg-field.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ساق سوداء متعفنة ودرنة متعفنة"
+     },
+     {
+      "src": "images/disease-crops/potato-blackleg-plant.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ساق سوداء متعفنة ودرنة متعفنة"
+     },
+     {
+      "src": "images/disease-crops/potato-blackleg-tuber.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ساق سوداء متعفنة ودرنة متعفنة"
+     },
+     {
+      "src": "images/disease-crops/potato-blackleg.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ساق سوداء متعفنة ودرنة متعفنة"
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -6337,7 +6373,8 @@
     "img": "images/disease-crops/potato-early-blight.jpg",
     "symptoms_source": "كتاب «٥٠٠ مرض نباتي في الخضر» — ص 66، بطاقة «الندوة المبكرة (اللفحة المبكرة للبطاطس)»",
     "img_source": "Potato Field Guide (Ontario) — Insects, Diseases and Defects",
-    "img_page": 59
+    "img_page": 59,
+    "imgs": []
    },
    {
     "id": "الندوه-المتاخره",
@@ -7222,7 +7259,19 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/potato-tuber-cracks-1.webp"
+    "img": "images/disease-crops/potato-tuber-cracks-1.webp",
+    "imgs": [
+     {
+      "src": "images/disease-crops/potato-tuber-cracks-2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "شقوق في الدرنات"
+     },
+     {
+      "src": "images/disease-crops/potato-tuber-cracks-3.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "شقوق في الدرنات"
+     }
+    ]
    },
    {
     "id": "دوده-درنات-في-الحقل",
@@ -11250,7 +11299,14 @@
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/cuke-als.jpg",
     "img_source": "Wikimedia Commons (صورة بترخيص حر)",
-    "img_page": "تبقع زاوي على أوراق الخيار — Angular leaf spot of cucumber (Commons)"
+    "img_page": "تبقع زاوي على أوراق الخيار — Angular leaf spot of cucumber (Commons)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cucumber-angular-leaf-spot.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع زاوية على أوراق الخيار"
+     }
+    ]
    },
    {
     "id": "التربس",
@@ -11299,7 +11355,14 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/cucumber-scab-leaf.webp",
-    "img2": "images/disease-crops/cucumber-scab-fruit.webp"
+    "img2": "images/disease-crops/cucumber-scab-fruit.webp",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cucumber-scab-fruit.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع جربية على ثمرة خيار"
+     }
+    ]
    },
    {
     "id": "الذبابه-البيضاء",
@@ -11492,7 +11555,19 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/cucumber-botrytis-stem.webp",
-    "img2": "images/disease-crops/cucumber-gray-mold-2.webp?v=571"
+    "img2": "images/disease-crops/cucumber-gray-mold-2.webp?v=571",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cucumber-gray-mold-1.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على ورقة وثمرة خيار"
+     },
+     {
+      "src": "images/disease-crops/cucumber-gray-mold-2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على ورقة وثمرة خيار"
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر-الافه-الاااروسات",
@@ -12805,7 +12880,14 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "وصف قياسي للديدان القارضة"
+    "symptoms_source": "وصف قياسي للديدان القارضة",
+    "imgs": [
+     {
+      "src": "images/disease-crops/spinach-armyworm-larvae.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "يرقات على أوراق سبانخ"
+     }
+    ]
    },
    {
     "id": "البزاق-السبانخ",
@@ -13732,7 +13814,14 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/tomato-powdery-mildew.webp",
-    "symptoms_source": "وصف قياسي للبياض الدقيقي في الطماطم — النص القديم كان وصف صورة فيها كلمة مطبوعة"
+    "symptoms_source": "وصف قياسي للبياض الدقيقي في الطماطم — النص القديم كان وصف صورة فيها كلمة مطبوعة",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-powdery-mildew-plant.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع بيضاء دقيقية على أوراق الطماطم"
+     }
+    ]
    },
    {
     "id": "الحلم-الدودي-في-الطماطم",
@@ -14831,7 +14920,29 @@
     "products_note": "المسجّل لنفس المرض على الفلفل: ترون أف WG%62.5 (سايبرودينيل + فلوديوكسونيل) — 60 جم/100 لتر ماء، فترة أمان 10 أيام. وعلى الفراولة والعنب لنفس المجموعة: سويتش WG%62.5. راجع ملصق العبوة ورقم التسجيل قبل الاستخدام على الطماطم.",
     "img": "images/disease-crops/tomato-gray-mold.webp",
     "img2": "images/disease-crops/tomato-gray-mold-canker.webp",
-    "page": "disease-tomato-gray-mold.html"
+    "page": "disease-tomato-gray-mold.html",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-gray-mold-canker.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على الساق والأوراق والثمار"
+     },
+     {
+      "src": "images/disease-crops/tomato-gray-mold-ghost.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على الساق والأوراق والثمار"
+     },
+     {
+      "src": "images/disease-crops/tomato-gray-mold-leaf.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على الساق والأوراق والثمار"
+     },
+     {
+      "src": "images/disease-crops/tomato-gray-mold-plant.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن رمادي على الساق والأوراق والثمار"
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -17653,7 +17764,14 @@
     ],
     "products_note": "",
     "img": "images/gallery/tomato-b73.webp?v=292",
-    "symptoms_source": "مزرعة عيون الياسمين — دودة اللوز الأمريكية (ضرر الثمار): https://eyesofjasmine.com/ar/knowledge-base/pests/cotton-bollworm-old-world-bollworm-53fd9488-cf16-4448-b601-0c28c060c911"
+    "symptoms_source": "مزرعة عيون الياسمين — دودة اللوز الأمريكية (ضرر الثمار): https://eyesofjasmine.com/ar/knowledge-base/pests/cotton-bollworm-old-world-bollworm-53fd9488-cf16-4448-b601-0c28c060c911",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-armyworm.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "يرقة داخل ثمرة طماطم مع فضلات"
+     }
+    ]
    },
    {
     "id": "صدا-الحلم-في-الطماطم-Tomato-russet-mite",
@@ -17694,7 +17812,14 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/tomato-puffiness-2.webp?v=571",
-    "symptoms_source": "Plantix — ظاهرة السحاب في الطماطم: https://plantix.net/ar/library/plant-diseases/800102/tomato-zippering/"
+    "symptoms_source": "Plantix — ظاهرة السحاب في الطماطم: https://plantix.net/ar/library/plant-diseases/800102/tomato-zippering/",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-puffiness-1.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ثمرة مقطوعة جواها فراغ (سوسته)"
+     }
+    ]
    },
    {
     "id": "فيروس-تبقع-اوراق-الطماطم-TSWV",
@@ -17715,7 +17840,14 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/tomato-tswv.webp",
-    "img2": "images/disease-crops/tomato-tswv-fruit.webp"
+    "img2": "images/disease-crops/tomato-tswv-fruit.webp",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-tswv-fruit.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "حلقات على ثمار خضراء (TSWV)"
+     }
+    ]
    },
    {
     "id": "نيماتودا-تعقد-الجذور",
@@ -17872,7 +18004,24 @@
     "control_extra": "",
     "products": [],
     "img": "images/disease-crops/tomato-ber-k1.webp",
-    "img2": "images/disease-crops/tomato-ber-k2.webp"
+    "img2": "images/disease-crops/tomato-ber-k2.webp",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-ber-k2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن الطرف الزهري: بقعة سوداء غائرة في طرف الثمرة"
+     },
+     {
+      "src": "images/disease-crops/tomato-ber-karim.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن الطرف الزهري: بقعة سوداء غائرة في طرف الثمرة"
+     },
+     {
+      "src": "images/disease-crops/tomato-blossom-end-rot.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "عفن الطرف الزهري: بقعة سوداء غائرة في طرف الثمرة"
+     }
+    ]
    },
    {
     "id": "alfalfa-mosaic-virus",
@@ -17959,7 +18108,14 @@
     "control_extra": "",
     "products": [],
     "img": "images/disease-crops/tomato-yellow-shoulder-1.webp?v=570",
-    "img2": "images/disease-crops/tomato-yellow-shoulder-2.webp?v=571"
+    "img2": "images/disease-crops/tomato-yellow-shoulder-2.webp?v=571",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-yellow-shoulder-2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "اصفرار حول كتف الثمرة"
+     }
+    ]
    },
    {
     "id": "zippering",
@@ -17977,7 +18133,14 @@
     "control_extra": "",
     "products": [],
     "img": "images/disease-crops/tomato-zippering-1.webp?v=571",
-    "img2": "images/disease-crops/tomato-zippering-2.webp?v=571"
+    "img2": "images/disease-crops/tomato-zippering-2.webp?v=571",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-zippering-2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "شقوق طولية على ثمار خضراء (زيبيرينج)"
+     }
+    ]
    },
    {
     "id": "التقرح-البكتيري",
@@ -18013,7 +18176,14 @@
     "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
     "img": "images/disease-crops/tomato-pith-necrosis.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
-    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 136"
+    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 136",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-pith-necrosis-2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ساق مشقوقة ولبها بني مت necrosis"
+     }
+    ]
    },
    {
     "id": "التبقع-البكتيري",
@@ -18032,7 +18202,19 @@
     "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة البكتيرية في توصيات لجنة المبيدات؛ عشان كده الخانة فاضية (مش صفر).",
     "img": "images/disease-crops/tomato-speck.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
-    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 138"
+    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 138",
+    "imgs": [
+     {
+      "src": "images/disease-crops/tomato-bacterial-spot-1.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "تبقع بكتيري: نقط غامقة صغيرة على الأوراق"
+     },
+     {
+      "src": "images/disease-crops/tomato-bacterial-spot-2.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "تبقع بكتيري: نقط غامقة صغيرة على الأوراق"
+     }
+    ]
    },
    {
     "id": "العفن-الطري-البكتيري",
@@ -18364,7 +18546,8 @@
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 36",
     "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-    "img_page": "حشرة من خضراء على ورقة"
+    "img_page": "حشرة من خضراء على ورقة",
+    "imgs": []
    },
    {
     "id": "صانعة-أنفاق-الأوراق",
@@ -18609,7 +18792,14 @@
     "products_note": "",
     "img": "images/disease-crops/beans-anthracnose.jpg",
     "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (الفاصوليا)",
-    "img_page": 19
+    "img_page": 19,
+    "imgs": [
+     {
+      "src": "images/disease-crops/beans-anthracnose.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع أنثراكنوز على أوراق وقرون الفاصوليا"
+     }
+    ]
    },
    {
     "id": "الصدا",
@@ -18647,7 +18837,14 @@
     "img": "images/disease-crops/beans-rust.jpg",
     "symptoms_source": "وصف قياسي لصدأ الفاصوليا (Uromyces appendiculatus) — النص القديم كان بيوصف الكراث بالغلط",
     "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ١٥ (الفاصوليا)",
-    "img_page": 23
+    "img_page": 23,
+    "imgs": [
+     {
+      "src": "images/disease-crops/beans-rust-leaf.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بثرات صدأ على ورقة فاصوليا"
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -18732,7 +18929,14 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/lubia-b168.webp?v=292"
+    "img": "images/gallery/lubia-b168.webp?v=292",
+    "imgs": [
+     {
+      "src": "images/disease-crops/beans-black-aphid.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "من أسود على ساق الفاصوليا"
+     }
+    ]
    },
    {
     "id": "تبقع-الاوراق",
@@ -19062,7 +19266,14 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/pepper-anthracnose-fruit.webp?v=625",
-    "img2": "images/disease-crops/pepper-anthracnose.webp"
+    "img2": "images/disease-crops/pepper-anthracnose.webp",
+    "imgs": [
+     {
+      "src": "images/disease-crops/pepper-anthracnose.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "ثمار فلفل عليها بقع غائرة (أنثراكنوز)"
+     }
+    ]
    },
    {
     "id": "البياض-الدقيقي-علي-الفلفل",
@@ -19178,7 +19389,19 @@
     "products_note": "",
     "img": "images/disease-crops/pepper-powdery-mildew-leaf.webp",
     "img_source": "مكتبة صور الموقع (images/disease-crops)",
-    "img_page": "ورقة فلفل مغطاة بنمو أبيض دقيقي"
+    "img_page": "ورقة فلفل مغطاة بنمو أبيض دقيقي",
+    "imgs": [
+     {
+      "src": "images/disease-crops/pepper-powdery-mildew-leaf.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "نمو أبيض دقيقي على أوراق الفلفل"
+     },
+     {
+      "src": "images/disease-crops/pepper-white-patches-leaf.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "نمو أبيض دقيقي على أوراق الفلفل"
+     }
+    ]
    },
    {
     "id": "التربس",
@@ -19496,7 +19719,14 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/pepper-blossom-end-rot-2.webp?v=571"
+    "img": "images/disease-crops/pepper-blossom-end-rot-2.webp?v=571",
+    "imgs": [
+     {
+      "src": "images/disease-crops/pepper-blossom-end-rot-1.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقعة سوداء في طرف ثمرة الفلفل"
+     }
+    ]
    },
    {
     "id": "لسعه-الشمس",
@@ -20251,7 +20481,14 @@
     "img3": "images/disease-crops/cabbage-downy-mildew-spots.jpg",
     "symptoms_source": "محتوى وصور من م. كريم ربيع (١٢ ديسمبر ٢٠٢٦)",
     "img2_source": "AHDB — Brassica diseases (best-practice guide)",
-    "img2_page": 16
+    "img2_page": 16,
+    "imgs": [
+     {
+      "src": "images/disease-crops/cauliflower-downy-mildew-curd.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "تعفن بني على قرص القرنبيط"
+     }
+    ]
    },
    {
     "id": "العفن-الأسود-القرنبيط",
@@ -20690,7 +20927,19 @@
     "img": "images/disease-crops/cabbage-downy-mildew-leaf.jpg",
     "img2": "images/disease-crops/cabbage-downy-mildew-fuzz.jpg",
     "img3": "images/disease-crops/cabbage-downy-mildew-spots.jpg",
-    "symptoms_source": "محتوى وصور من م. كريم ربيع (١٢ ديسمبر ٢٠٢٦)"
+    "symptoms_source": "محتوى وصور من م. كريم ربيع (١٢ ديسمبر ٢٠٢٦)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cabbage-downy-mildew-fuzz.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع وسبورات البياض الزغبي على ورق الكرنب"
+     },
+     {
+      "src": "images/disease-crops/cabbage-downy-mildew-spots.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع وسبورات البياض الزغبي على ورق الكرنب"
+     }
+    ]
    },
    {
     "id": "الذبابه-البيضاء",
@@ -21637,7 +21886,14 @@
     "symptoms_source": "وصف قياسي لذبول الفيوزاريوم في الشمام",
     "img": "images/disease-crops/cantaloupe-fusarium.jpg",
     "img_source": "Diseases and Pests of Vegetable Crops in Canada — لوحات ألوان الفصل ٩ (القرعيات)",
-    "img_page": 4
+    "img_page": 4,
+    "imgs": [
+     {
+      "src": "images/disease-crops/cantaloupe-fusarium-wilt.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "حقل شمام فيه نباتات ذابلة"
+     }
+    ]
    },
    {
     "id": "التبقع-الالترناري-الكنتالوب",
@@ -41095,7 +41351,14 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/watermelon-anthracnose.webp",
-    "symptoms_source": "وصف قياسي لأنثراكنوز البطيخ — النص القديم كان تعليق على صفحة"
+    "symptoms_source": "وصف قياسي لأنثراكنوز البطيخ — النص القديم كان تعليق على صفحة",
+    "imgs": [
+     {
+      "src": "images/disease-crops/cucurbit-anthracnose-fruit.jpg",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "بقع غائرة على ثمرة قرعيات"
+     }
+    ]
    },
    {
     "id": "البياض-الدقيقي",
@@ -49037,7 +49300,14 @@
     },
     "control_extra": [],
     "products": [],
-    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات."
+    "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
+    "imgs": [
+     {
+      "src": "images/disease-crops/strawberry-crown-cut.webp",
+      "source": "مكتبة صور الموقع (images/disease-crops)",
+      "caption": "تاج فراولة مقطوع وفيه تعفن بني"
+     }
+    ]
    },
    {
     "id": "التبقع-البكتيري-الفراولة",
