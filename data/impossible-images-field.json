@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-12",
- "note": "مداخل محاصيل الحقل المخفية: صورة أقل من 700 بكسل أو مش على نفس المحصول",
- "count": 59,
+ "note": "مداخل محاصيل الحقل المخفية: مفيش صورة حقيقية على نفس المحصول بدقة 700+",
+ "count": 60,
  "entries": [
   {
    "crop": "wheat",
@@ -353,6 +353,15 @@
    "width": 659,
    "source": "FAO — Handbook on the integrated crop management of groundnut and sesame for farmer field schools in the central dry zon",
    "reason": "أكبر صورة متاحة 659 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+  },
+  {
+   "crop": "sesame",
+   "entry": "اللفحة-البكتيرية-في-السمسم",
+   "name_ar": "اللفحة البكتيرية في السمسم",
+   "img": "",
+   "width": 0,
+   "source": "",
+   "reason": "مفيش صورة على نفس المحصول بدقة 700+"
   },
   {
    "crop": "flax",
