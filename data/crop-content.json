@@ -20,11 +20,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/alternaria-leaf-spots.webp?v=625",
+    "img": "images/disease-crops/eggplant-alternaria-leaf-spot.jpg",
     "symptoms_source": "وصف قياسي للتبقع الألترناري على الباذنجان",
     "registered_actives_on_crop": [],
     "actives_note": "مفيش مستحضر مسجّل على الباذنجان ضد الآفة دي في كتاب اللجنة.",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.)",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
     "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5362697",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -13075,9 +13075,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
-    "img": "images/disease-crops/onion-smut.jpg",
-    "img_source": "AHDB — Allium Crop Walkers Guide",
-    "img_page": 42,
+    "img": "images/disease-crops/onion-التفحم-في-البصل.jpg",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5364050 — صورة: Howard F. Schwartz (Urocystis cepulae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364050",
     "registered_actives_on_crop": [
      "Dimethomorph 9% + Mancozeb 60%",
      "Azoxystrobin 20% + Difenoconazole 12.5%",
@@ -16616,13 +16616,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/ralstonia-solanacearum.jpg",
+    "img": "images/disease-crops/potato-bacterial_wilt.jpg",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "IPM Images / Bugwood.org — imgnum 0725083 — صورة: National Plant Protection Organization, the Netherlands (Ralstonia solanacearum (except Race 3 Biovar 2)) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0725083"
    },
    {
     "id": "colorado_potato_beetle",
@@ -30262,7 +30264,7 @@
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
     "img": "images/disease-crops/artichoke-البياض-الدقيقي-الخرشوف.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5367339 — صورة: S. K. Mohan (Leveillula taurica)",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5367339 — صورة: S. K. Mohan (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
     "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5367339",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -30447,7 +30449,7 @@
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
     "img": "images/disease-crops/artichoke-ذبول-الفيرتيسيليوم-الخرشوف.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae)",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
     "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5365933",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -42922,8 +42924,8 @@
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
     },
-    "img_source": "PlantVillage — جامعة ولاية بنسلفانيا — صورة: A field of tomato with high bacterial wilt incidence (80-90%",
-    "img_page": "https://plantvillage.psu.edu/topics/tomato/infos"
+    "img_source": "IPM Images / Bugwood.org — imgnum 5473709 — صورة: Don Ferrin (Ralstonia solanacearum (except Race 3 Biovar 2)) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5473709"
    },
    {
     "id": "magnesium-deficiency",
@@ -44553,8 +44555,8 @@
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
     },
-    "img_source": "IPM Images / Bugwood.org — imgnum 5367339 — صورة: S. K. Mohan (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
-    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5367339"
+    "img_source": "IPM Images / Bugwood.org — imgnum 1573898 — صورة: Gerald Holmes (Leveillula taurica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1573898"
    },
    {
     "id": "الحلم-الدودي-في-الطماطم",
@@ -57074,7 +57076,7 @@
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي للفحة الشمس",
     "img": "images/disease-crops/beans-لفحة-الشمس-الفاصوليا.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5364027 — صورة: Howard F. Schwartz",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5364027 — صورة: Howard F. Schwartz — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
     "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364027",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -57619,13 +57621,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/cmv-tomato-bush.webp",
+    "img": "images/disease-crops/pepper-cmv.jpg",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [],
      "text": "مفيش مادة فعّالة بتقتل الفيروس نفسه — المكافحة بتبقى على الحشرة الناقلة (من/ذبابة بيضاء/تربس) مع إزالة النباتات المصابة وزراعة شتلات نظيفة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "IPM Images / Bugwood.org — imgnum 1634297 — صورة: Penn State Department of Plant Pathology & Environmental Microbiology Archives (Cucumovirus CMV) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1634297"
    },
    {
     "id": "green_stink_bug",
@@ -57831,7 +57835,7 @@
      "Cyprodinil 37.5% + Fludioxanil 25%"
     ],
     "actives_note": "مستحضرات مسجّلة في كتاب لجنة المبيدات على الفلفل، والاسم جنب كل مستحضر هو المرض المسجّل عليه. راجع الملصق ورقم التسجيل قبل الرش.",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae)",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5365933 — صورة: Howard F. Schwartz (Verticillium dahliae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
     "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5365933",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -60345,9 +60349,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/pepper-alternaria-fruit-rot.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5362697 — صورة: Howard F. Schwartz (Alternaria spp.)",
-    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5362697",
+    "img": "images/disease-crops/pepper-لفحة-الالترناريا-على-ثمار-الفلفل.jpg",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5537754 — صورة: Cesar Calderon (Alternaria spp.) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5537754",
     "registered_actives_on_crop": [
      "Cyprodinil 37.5% + Fludioxanil 25%"
     ],
@@ -61513,8 +61517,8 @@
     ],
     "actives_note": "مستحضرات مسجّلة في كتاب لجنة المبيدات على القرع العسلي، والاسم جنب كل مستحضر هو المرض المسجّل عليه. راجع الملصق ورقم التسجيل قبل الرش.",
     "img": "images/disease-crops/pumpkin-اعفان-الجذور-القرع.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5076076 — صورة: David B. Langston (Pythium spp.)",
-    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5076076",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5361372 — صورة: Howard F. Schwartz (Rhizoctonia solani) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5361372",
     "registered_actives_on_crop_kind": [],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -61668,8 +61672,8 @@
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي للفحة الشمس",
     "img": "images/disease-crops/pumpkin-لفحة-الشمس-القرع.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5364027 — صورة: Howard F. Schwartz",
-    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364027",
+    "img_source": "IPM Images / Bugwood.org — imgnum 1575608 — صورة: Gerald Holmes — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1575608",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -64012,7 +64016,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على القرنبيط للبياض الزغبي في بيانات التوصيات.",
-    "img": "images/disease-crops/cabbage-downy-mildew-leaf.jpg",
+    "img": "images/disease-crops/cauliflower-البياض-الزغبي.jpg",
     "img2": "images/disease-crops/cauliflower-downy-mildew-curd.jpg",
     "img3": "images/disease-crops/cabbage-downy-mildew-spots.jpg",
     "symptoms_source": "محتوى وصور من م. كريم ربيع (١٢ ديسمبر ٢٠٢٦)",
@@ -64035,7 +64039,9 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "IPM Images / Bugwood.org — imgnum 5331071 — صورة: Robert Wick (Hyaloperonospora parasitica) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5331071"
    },
    {
     "id": "العفن-الأسود-القرنبيط",
@@ -66127,7 +66133,7 @@
      }
     ],
     "products_note": "المستحضرين من توصيات لجنة المبيدات على الكرنب، ص ١٨١.",
-    "img": "images/disease-crops/cabbage-downy-mildew-leaf.jpg",
+    "img": "images/disease-crops/cabbage-البياض-الزغبي.jpg",
     "img2": "images/disease-crops/cabbage-downy-mildew-fuzz.jpg",
     "img3": "images/disease-crops/cabbage-downy-mildew-spots.jpg",
     "symptoms_source": "محتوى وصور من م. كريم ربيع (١٢ ديسمبر ٢٠٢٦)",
@@ -66152,7 +66158,9 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_source": "IPM Images / Bugwood.org — imgnum 1634067 — صورة: Penn State Department of Plant Pathology & Environmental Microbiology Archives (Hyaloperonospora brassicae) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1634067"
    },
    {
     "id": "الذبابه-البيضاء",
@@ -72263,9 +72271,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الكوسة للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
-    "img": "images/disease-crops/zucchini-phytophthora.jpg",
-    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 11,
+    "img": "images/disease-crops/zucchini-لفحة-الفيتوفثورا-في-الكوسة.jpg",
+    "img_source": "IPM Images / Bugwood.org — imgnum 1575170 — صورة: Gerald Holmes (Phytophthora capsici) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1575170",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
     "efficacy": {
@@ -73822,9 +73830,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "AHDB — Brassica diseases (best-practice guide) ص ٤٥",
-    "img": "images/disease-crops/cabbage-white-blister.jpg",
-    "img_source": "AHDB — Brassica diseases (best-practice guide)",
-    "img_page": 45,
+    "img": "images/disease-crops/turnip-الصدأ-الابيض-اللفت.jpg",
+    "img_source": "IPM Images / Bugwood.org — imgnum 1578330 — صورة: Gerald Holmes (Albugo candida) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1578330",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
     "efficacy": {
@@ -76668,9 +76676,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide ص ١١",
-    "img": "images/disease-crops/cucurbit-phytophthora-fruit.jpg",
-    "img_source": "UMass Extension — Diseases of Cucurbit Crops: Scouting & Management Guide",
-    "img_page": 13,
+    "img": "images/disease-crops/kousa-lub-لفحة-الفيتوفثورا-الكوسة.jpg",
+    "img_source": "IPM Images / Bugwood.org — imgnum 5363722 — صورة: Howard F. Schwartz (Phytophthora capsici) — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5363722",
     "registered_actives_on_crop": [],
     "actives_note": "الكتاب مفيهوش أي مبيد فطري مسجّل على المحصول ده.",
     "efficacy": {
@@ -76837,8 +76845,8 @@
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "وصف قياسي للفحة الشمس",
     "img": "images/disease-crops/kousa-lub-لفحة-الشمس-الكوسة.jpg",
-    "img_source": "IPM Images / Bugwood.org — imgnum 5364027 — صورة: Howard F. Schwartz",
-    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=5364027",
+    "img_source": "IPM Images / Bugwood.org — imgnum 1575675 — صورة: Gerald Holmes — الكود المطبوع أسفل الصورة هو رقمها في الموقع",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1575675",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
