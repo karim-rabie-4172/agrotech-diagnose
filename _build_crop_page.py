@@ -594,22 +594,39 @@ def build(key):
             groups.append(gmap[gkey])
         gmap[gkey]['rows'].append({'trade': r.get('trade'), 'raw': raw, 'value': r.get('value'), 'unit': r.get('unit'),
                                   'basis': r.get('basis') or '', 'kind': kind, 'phi': r.get('phi')})
-    gal_items = []
-    _seen_n, _picked = set(), []
+    gal_items, _seen_src = [], set()
+    # 1) Karim's own field photos (crop-content gallery) come first
+    for _g in (cc.get('gallery') or []):
+        if not isinstance(_g, dict):
+            continue
+        _src = clean_img(_g.get('src'))
+        if not _src or _src in _seen_src or not os.path.exists(_src):
+            continue
+        _lines = [re.sub(r'\s+', ' ', _l).strip() for _l in str(_g.get('caption') or '').split('\n')]
+        _lines = [x for x in _lines if x]
+        if not _lines:
+            continue
+        _seen_src.add(_src)
+        _srcname = str(_g.get('source') or '').strip()
+        _page = _g.get('page')
+        _meta = (_srcname + ((' — ص ' + str(_page)) if _page else '')) if _srcname else (('ص ' + str(_page)) if _page else '')
+        gal_items.append((_src, _lines[0], _meta))
+    # 2) reference photos from the image library, only photos whose own crop is this crop
+    _seen_n = set()
     for _g in GAL_LIB:
-        if not isinstance(_g, dict) or name not in (_g.get('crops') or []):
+        if len(gal_items) >= 6:
+            break
+        if not isinstance(_g, dict):
+            continue
+        _cs = _g.get('crops') or []
+        if not _cs or _cs[0] != name:
             continue
         _n = re.sub(r'\s+', ' ', str(_g.get('name') or '')).strip()
         _img = clean_img(_g.get('img'))
-        if not _n or not _img or _n in _seen_n or not os.path.exists(_img):
+        if not _n or not _img or _n in _seen_n or _img in _seen_src or not os.path.exists(_img):
             continue
         _seen_n.add(_n)
-        _picked.append(_g)
-        if len(_picked) >= 6:
-            break
-    for _g in _picked:
-        _src = clean_img(_g.get('img'))
-        _cap = re.sub(r'\s+', ' ', str(_g.get('name') or '')).strip()
+        _seen_src.add(_img)
         _type = str(_g.get('type') or '').strip()
         _file = str(_g.get('file') or '').strip()
         _page = _g.get('page')
@@ -621,19 +638,8 @@ def build(key):
             _bits.append('ص ' + str(_page))
         if _credit:
             _bits.append(_credit)
-        gal_items.append((_src, _cap + ((' — ' + _type) if _type else ''), ' · '.join(_bits)))
-    if not gal_items:
-      for _g in (cc.get('gallery') or []):
-          if not isinstance(_g, dict):
-              continue
-          _src = clean_img(_g.get('src'))
-          if not _src or not os.path.exists(_src):
-              continue
-          _cap = re.sub(r'\s+', ' ', str(_g.get('caption') or '')).strip()
-          _srcname = str(_g.get('source') or '').strip()
-          _page = _g.get('page')
-          _meta = _srcname + ((' — ص ' + str(_page)) if _page else '') if _srcname else (('ص ' + str(_page)) if _page else '')
-          gal_items.append((_src, _cap, _meta))
+        gal_items.append((_img, _n + ((' — ' + _type) if _type else ''), ' · '.join(_bits)))
+    gal_items = gal_items[:6]
     if gal_items:
         gal_html = ''.join(
             '<figure class="t-galfig"><a class="t-galzoom" href="%s" target="_blank" rel="noopener"><img src="%s" alt="%s" loading="lazy" decoding="async"></a>'
