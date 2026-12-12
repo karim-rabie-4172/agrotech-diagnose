@@ -1,0 +1,2955 @@
+{
+ "generated": "2026-12-12",
+ "total_missing": 244,
+ "note": "مداخل محاصيل الفاكهة والموالح بدون صورة موثقة بعد فحص المصادر المذكورة لكل محصول. مطلوب قرار: صورة من مصدر عام بكريدت، أو إبقاء المدخل بدون صورة، أو حذف المدخل.",
+ "entries": [
+  {
+   "crop": "citrus",
+   "entry": "الحشائش-النجيليه-الحوليه-واملعمره-ماعدا-الحجنه",
+   "name_en": "Annual and perennial grasses (except nutgrass)",
+   "scientific": "",
+   "kind": "حشيشة",
+   "reason": "حشائش — تحتاج صور حشائش محددة، غير متوفرة",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "البق-الدقيقي",
+   "name_en": "Citrus mealybug",
+   "scientific": "Planococcus citri",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "فيروس-تريستيزا",
+   "name_en": "Citrus tristeza virus (CTV)",
+   "scientific": "Citrus tristeza virus",
+   "kind": "فيروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "انشقاق-الثمار",
+   "name_en": "Fruit splitting",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "انشقاق الثمار — اضطراب فيسيولوجي، صوره قليلة",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron deficiency chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency (little leaf / mottle leaf)",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "عفن-الهباب",
+   "name_en": "Sooty mould",
+   "scientific": "Capnodium spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "citrus",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Citrus powdery mildew",
+   "scientific": "Oidium tingitaninum",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Citrus PMG (ipm.ucanr.edu/agriculture/citrus)",
+    "UF/IFAS A Guide to Citrus Disease Identification",
+    "LSU citrus guide",
+    "UC CE Placer/Nevada Citrus Pest ID"
+   ]
+  },
+  {
+   "crop": "mango",
+   "entry": "التشوه-الزهري",
+   "name_en": "Mango malformation",
+   "scientific": "Fusarium mangiferae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "OISAT mango field guide",
+    "Growables (UH CTAHR) mango diseases",
+    "Openverse/Wikimedia Commons"
+   ]
+  },
+  {
+   "crop": "mango",
+   "entry": "التبقع-البكتيري",
+   "name_en": "Bacterial black spot",
+   "scientific": "Xanthomonas citri pv. mangiferaeindicae",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "OISAT mango field guide",
+    "Growables (UH CTAHR) mango diseases",
+    "Openverse/Wikimedia Commons"
+   ]
+  },
+  {
+   "crop": "mango",
+   "entry": "اكاروس-المانجو",
+   "name_en": "Mango spider mite",
+   "scientific": "Oligonychus mangiferus",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "OISAT mango field guide",
+    "Growables (UH CTAHR) mango diseases",
+    "Openverse/Wikimedia Commons"
+   ]
+  },
+  {
+   "crop": "mango",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita / M. javanica",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "OISAT mango field guide",
+    "Growables (UH CTAHR) mango diseases",
+    "Openverse/Wikimedia Commons"
+   ]
+  },
+  {
+   "crop": "mango",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency in mango",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "OISAT mango field guide",
+    "Growables (UH CTAHR) mango diseases",
+    "Openverse/Wikimedia Commons"
+   ]
+  },
+  {
+   "crop": "grape",
+   "entry": "الحلم-المورق",
+   "name_en": "Grape erineum mite",
+   "scientific": "Colomerus vitis",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Grape PMG",
+    "University of Kentucky IPM Scouting Guide (ID-254)"
+   ]
+  },
+  {
+   "crop": "grape",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency (millerandage)",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Grape PMG",
+    "University of Kentucky IPM Scouting Guide (ID-254)"
+   ]
+  },
+  {
+   "crop": "apple",
+   "entry": "عفن-ما-بعد-الجمع",
+   "name_en": "Blue mould of stored apples",
+   "scientific": "Penicillium expansum",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apple PMG",
+    "Penn State Field Guide to Tree Fruit Disorders",
+    "University of Kentucky ID-219",
+    "University of Arkansas Common Apple Diseases"
+   ]
+  },
+  {
+   "crop": "apple",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Alternaria leaf spot",
+   "scientific": "Alternaria alternata",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apple PMG",
+    "Penn State Field Guide to Tree Fruit Disorders",
+    "University of Kentucky ID-219",
+    "University of Arkansas Common Apple Diseases"
+   ]
+  },
+  {
+   "crop": "apple",
+   "entry": "التبقع-الفضي",
+   "name_en": "Silver leaf",
+   "scientific": "Chondrostereum purpureum",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apple PMG",
+    "Penn State Field Guide to Tree Fruit Disorders",
+    "University of Kentucky ID-219",
+    "University of Arkansas Common Apple Diseases"
+   ]
+  },
+  {
+   "crop": "apple",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency (corky core)",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Apple PMG",
+    "Penn State Field Guide to Tree Fruit Disorders",
+    "University of Kentucky ID-219",
+    "University of Arkansas Common Apple Diseases"
+   ]
+  },
+  {
+   "crop": "peach",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita / M. javanica",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Peach PMG",
+    "University of Kentucky ID-260"
+   ]
+  },
+  {
+   "crop": "peach",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Peach PMG",
+    "University of Kentucky ID-260"
+   ]
+  },
+  {
+   "crop": "peach",
+   "entry": "التربس",
+   "name_en": "Thrips on peach",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Peach PMG",
+    "University of Kentucky ID-260"
+   ]
+  },
+  {
+   "crop": "peach",
+   "entry": "تشقق-الثمار",
+   "name_en": "Fruit cracking",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "تشقق الثمار — اضطراب فيسيولوجي، صوره في الأدلة قليلة وغير واضحة",
+   "sources_checked": [
+    "UC IPM Peach PMG",
+    "University of Kentucky ID-260"
+   ]
+  },
+  {
+   "crop": "guava",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Guava powdery mildew",
+   "scientific": "Oidium psidii",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Florida Plant Disease Management Guide: Guava (PP-232)",
+    "TNAU IPM Schedule for Guava",
+    "TNAU micronutrient deficiencies",
+    "ITFNET guava guide",
+    "EAGRI guava"
+   ]
+  },
+  {
+   "crop": "guava",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn on guava",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Florida Plant Disease Management Guide: Guava (PP-232)",
+    "TNAU IPM Schedule for Guava",
+    "TNAU micronutrient deficiencies",
+    "ITFNET guava guide",
+    "EAGRI guava"
+   ]
+  },
+  {
+   "crop": "guava",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency in guava",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UF/IFAS Florida Plant Disease Management Guide: Guava (PP-232)",
+    "TNAU IPM Schedule for Guava",
+    "TNAU micronutrient deficiencies",
+    "ITFNET guava guide",
+    "EAGRI guava"
+   ]
+  },
+  {
+   "crop": "olive",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency in olive",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Olive PMG"
+   ]
+  },
+  {
+   "crop": "olive",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Olive PMG"
+   ]
+  },
+  {
+   "crop": "olive",
+   "entry": "البق-الدقيقي",
+   "name_en": "Mealybug on olive",
+   "scientific": "Planococcus ficus / Saissetia oleae",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Olive PMG"
+   ]
+  },
+  {
+   "crop": "olive",
+   "entry": "نقص-البوتاسيوم",
+   "name_en": "Potassium deficiency in olive",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Olive PMG"
+   ]
+  },
+  {
+   "crop": "olive",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "UC IPM Olive PMG"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Pear powdery mildew",
+   "scientific": "Podosphaera leucotricha",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Bitter rot of pear",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "العفن-البني",
+   "name_en": "Brown rot of pear",
+   "scientific": "Monilinia fructigena / M. laxa",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "حفار-الساق",
+   "name_en": "Leopard moth",
+   "scientific": "Zeuzera pyrina",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "التقرح-الاورامي",
+   "name_en": "Crown gall",
+   "scientific": "Agrobacterium tumefaciens (Rhizobium radiobacter)",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pear",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "UC IPM Pear PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "اللفحة-السوداء",
+   "name_en": "Black scorch",
+   "scientific": "Ceratocystis radicicola / Thielaviopsis punctulata",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "الحشرات-القشرية",
+   "name_en": "Date palm scale",
+   "scientific": "Parlatoria blanchardii",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "نقص-البوتاسيوم",
+   "name_en": "Potassium deficiency in date palm",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "التربس",
+   "name_en": "Thrips on date palm",
+   "scientific": "Thrips spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "نقص-المغنيسيوم",
+   "name_en": "Magnesium deficiency in date palm",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis in date palm",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "ملوحة-التربة",
+   "name_en": "Salt injury / tip burn",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "الطيور-والقوارض",
+   "name_en": "Birds and rodents",
+   "scientific": "Passer spp. / Rattus spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "البق-الدقيقي",
+   "name_en": "Mealybug on date palm",
+   "scientific": "Planococcus citri / Rastrococcus spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "datepalm",
+   "entry": "تعفن-العناقيد",
+   "name_en": "Bacterial bunch rot",
+   "scientific": "Erwinia / Pectobacterium spp.",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "ICARDA Date Palm Pests and Diseases Guide (2018)"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "الجرب",
+   "name_en": "Apricot scab",
+   "scientific": "Cladosporium carpophilum",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "اللفحة-البكتيرية",
+   "name_en": "Bacterial spot of apricot",
+   "scientific": "Xanthomonas arboricola pv. pruni",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Apricot anthracnose",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "الصدا",
+   "name_en": "Apricot rust",
+   "scientific": "Tranzschelia pruni-spinosae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "حفار-الثمار",
+   "name_en": "Oriental fruit moth",
+   "scientific": "Grapholita molesta",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "عفن-التاج",
+   "name_en": "Gummosis and crown rot",
+   "scientific": "Phytophthora spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "التربس",
+   "name_en": "Thrips on apricot",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "تشقق-الثمار",
+   "name_en": "Fruit cracking",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "تشقق الثمار — اضطراب فيسيولوجي، صوره في الأدلة قليلة وغير واضحة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "apricot",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "UC IPM Apricot PMG"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Fig fruit anthracnose / end rot",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita / M. javanica",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "عفن-الثمار-الفيتوفثوري",
+   "name_en": "Fig fruit rot (Phytophthora)",
+   "scientific": "Phytophthora palmivora",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Fig powdery mildew",
+   "scientific": "Oidium erysiphoides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "المن",
+   "name_en": "Fig aphid",
+   "scientific": "Aphis gossypii",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Fig leaf spot",
+   "scientific": "Alternaria alternata / Cercospora fici",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "تدهور-الافرع",
+   "name_en": "Fig dieback and canker",
+   "scientific": "Botryosphaeria dothidea / Lasiodiplodia theobromae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "التبقع-البكتيري",
+   "name_en": "Fig bacterial spot",
+   "scientific": "Xanthomonas campestris pv. fici",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "التربس",
+   "name_en": "Thrips on fig",
+   "scientific": "Thrips spp. / Scirtothrips dorsalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "البق-الدقيقي",
+   "name_en": "Mealybug on fig",
+   "scientific": "Planococcus citri / Ferrisia virgata",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "نقص-البوتاسيوم",
+   "name_en": "Potassium deficiency in fig",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "تشقق-الثمار",
+   "name_en": "Fruit cracking and splitting",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "تشقق الثمار — اضطراب فيسيولوجي، صوره في الأدلة قليلة وغير واضحة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "fig",
+   "entry": "الحلزون-والقواقع",
+   "name_en": "Snails and slugs",
+   "scientific": "Helix spp. / Deroceras spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Fig PMG",
+    "UF/IFAS Florida Plant Disease Management Guide: Fig",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "التبقع-البكتيري",
+   "name_en": "Bacterial blight of pomegranate",
+   "scientific": "Xanthomonas axonopodis pv. punicae",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "انشقاق-الثمار",
+   "name_en": "Pomegranate fruit cracking",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "انشقاق الثمار — اضطراب فيسيولوجي، صوره قليلة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "التربس",
+   "name_en": "Thrips on pomegranate",
+   "scientific": "Scirtothrips dorsalis / Thrips spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency in pomegranate",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "عفن-الجذور",
+   "name_en": "Root and crown rot",
+   "scientific": "Phytophthora spp. / Fusarium solani",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Powdery mildew on pomegranate",
+   "scientific": "Oidium spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "الذبول-الفيوزاريومي",
+   "name_en": "Fusarium wilt of pomegranate",
+   "scientific": "Fusarium oxysporum",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "الجراد",
+   "name_en": "Locusts",
+   "scientific": "Schistocerca gregaria / Locusta migratoria",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "pomegranate",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Diseases of Pomegranate in Florida (PP349)",
+    "UC IPM Pomegranate PMG"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "دبور-اللوز",
+   "name_en": "Almond seed wasp",
+   "scientific": "Eurytoma amygdali",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita / M. javanica",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Almond anthracnose",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "المن",
+   "name_en": "Aphids on almond",
+   "scientific": "Brachycaudus amygdalinus / Myzus persicae",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "التربس",
+   "name_en": "Thrips on almond",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "almond",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "UC IPM Almond PMG",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "الجرب",
+   "name_en": "Quince scab",
+   "scientific": "Venturia pirina",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "اللفحة-النارية",
+   "name_en": "Fire blight",
+   "scientific": "Erwinia amylovora",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "العفن-البني",
+   "name_en": "Brown rot of quince",
+   "scientific": "Monilinia fructigena / M. laxa",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Quince leaf blight (anthracnose)",
+   "scientific": "Diplocarpon mespili (Entomosporium maculatum)",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "الحشرات-القشرية",
+   "name_en": "Scale insects",
+   "scientific": "Quadraspidiotus perniciosus / Parthenolecanium corni",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Bitter rot of quince",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Powdery mildew on quince",
+   "scientific": "Podosphaera leucotricha",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "نقص-الكالسيوم",
+   "name_en": "Calcium-related bitter pit",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "حفار-الساق",
+   "name_en": "Leopard moth",
+   "scientific": "Zeuzera pyrina",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "المن",
+   "name_en": "Aphids on quince",
+   "scientific": "Aphis pomi / Dysaphis spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "European red mite",
+   "scientific": "Panonychus ulmi",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "عفن-التاج",
+   "name_en": "Gummosis and crown rot",
+   "scientific": "Phytophthora spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "التقرح-الاورامي",
+   "name_en": "Crown gall",
+   "scientific": "Agrobacterium tumefaciens",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "التبقع-الحلقي",
+   "name_en": "Shot hole disease",
+   "scientific": "Wilsonomyces carpophilus",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "حفار-الثمار",
+   "name_en": "Codling moth",
+   "scientific": "Cydia pomonella",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "التربس",
+   "name_en": "Thrips on quince",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "quince",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "University of Maine Plant Disease Images: Quince",
+    "Pacific Northwest Pest Management Handbooks: Quince",
+    "Penn State Field Guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn on kiwifruit",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Kiwifruit leaf spot",
+   "scientific": "Alternaria alternata / Pseudocercospora spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "الحشرات-القشرية",
+   "name_en": "Armoured scale on kiwifruit",
+   "scientific": "Hemiberlesia lataniae / Aspidiotus nerii",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "ذبابة-الفاكهة",
+   "name_en": "Mediterranean fruit fly (medfly)",
+   "scientific": "Ceratitis capitata",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Kiwifruit anthracnose",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "التربس",
+   "name_en": "Thrips on kiwifruit",
+   "scientific": "Thrips obscuratus / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "تدهور-الكرمة",
+   "name_en": "Kiwifruit vine decline",
+   "scientific": "Fusarium / Cylindrocarpon / Phytophthora complex",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "البق-الدقيقي",
+   "name_en": "Mealybug on kiwifruit",
+   "scientific": "Pseudococcus viburni / Planococcus citri",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "الحلزون-والقواقع",
+   "name_en": "Snails and slugs",
+   "scientific": "Helix spp. / Deroceras spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency in kiwifruit",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "نقص-المغنيسيوم",
+   "name_en": "Magnesium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "kiwi",
+   "entry": "البرد",
+   "name_en": "Hail damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر برد — الأدلة تصفه نصيا بدون صورة",
+   "sources_checked": [
+    "UC IPM Kiwifruit PMG",
+    "OSU kiwi guide"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "المن",
+   "name_en": "Aphids on cherimoya",
+   "scientific": "Aphis gossypii",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "عفن-الجذور",
+   "name_en": "Cherimoya root and crown rot",
+   "scientific": "Phytophthora cinnamomi / P. palmivora",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Cherimoya powdery mildew",
+   "scientific": "Oidium annonae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "تقرح-الافرع-البكتيري",
+   "name_en": "Bacterial canker of branches",
+   "scientific": "Pseudomonas syringae",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "حفار-الساق",
+   "name_en": "Stem borer",
+   "scientific": "Curculionidae / Cerambycidae spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "التربس",
+   "name_en": "Thrips on cherimoya",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "cherimoya",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland Custard Apple Problem Solver (Agrilink 1998)"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Prickly pear fruit rot",
+   "scientific": "Colletotrichum gloeosporioides / Alternaria spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "عفن-التاج",
+   "name_en": "Crown and root rot",
+   "scientific": "Phytophthora spp. / Fusarium solani",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "ذبابة-الفاكهة",
+   "name_en": "Mediterranean fruit fly (medfly)",
+   "scientific": "Ceratitis capitata",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "الجراد",
+   "name_en": "Locusts",
+   "scientific": "Schistocerca gregaria / Locusta migratoria",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita / M. javanica",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "البق-الدقيقي",
+   "name_en": "Mealybug on prickly pear",
+   "scientific": "Planococcus citri / Ferrisia virgata",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "الحلزون-والقواقع",
+   "name_en": "Snails and slugs",
+   "scientific": "Helix spp. / Deroceras spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn on prickly pear",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "العفن-البكتيري-الطري",
+   "name_en": "Bacterial soft rot",
+   "scientific": "Pectobacterium carotovorum / Erwinia spp.",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "العفن-الجاف",
+   "name_en": "Dry rot of fruit",
+   "scientific": "Alternaria / Cladosporium spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "تبقع-الالواح",
+   "name_en": "Leaf spot on pads",
+   "scientific": "Alternaria spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "التربس",
+   "name_en": "Thrips on prickly pear",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "نقص-المغنيسيوم",
+   "name_en": "Magnesium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "pricklypear",
+   "entry": "الصقيع",
+   "name_en": "Frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر صقيع — الأدلة تصفه نصيا بدون صورة قريبة",
+   "sources_checked": [
+    "Texas A&M AgriLife B6215 (Managing Insect Pests of Cacti)",
+    "Arizona cactus guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "فيروس-التورد-القمي",
+   "name_en": "Banana bunchy top virus",
+   "scientific": "Banana bunchy top virus (BBTV)",
+   "kind": "فيروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Banana crown and fruit anthracnose",
+   "scientific": "Colletotrichum musae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "الذبول-البكتيري",
+   "name_en": "Moko disease / bacterial wilt",
+   "scientific": "Ralstonia solanacearum (race 2)",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "التربس",
+   "name_en": "Banana thrips",
+   "scientific": "Hercinothrips bicinctus / Thrips spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "البق-الدقيقي",
+   "name_en": "Banana mealybug",
+   "scientific": "Dysmicoccus brevipes",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "مرض-البقعة-الدمية",
+   "name_en": "Blood disease of banana",
+   "scientific": "Blood disease bacterium (Ralstonia syzygii subsp. celebesensis)",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "فيروس-الموزايك-الموز",
+   "name_en": "Banana mosaic virus",
+   "scientific": "Banana mild mosaic virus / Cucumber mosaic virus",
+   "kind": "فيروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "المن",
+   "name_en": "Aphids on banana",
+   "scientific": "Pentalonia nigronervosa / Rhopalosiphum spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "الحلزون-والقواقع",
+   "name_en": "Snails and slugs",
+   "scientific": "Helix spp. / Deroceras spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "نقص-المغنيسيوم",
+   "name_en": "Magnesium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "banana",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland Tropical Banana Problem Solver (1998)",
+    "IITA/Bioversity Banana Diseases and Pests Field Guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Papaya anthracnose",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "عفن-الجذور",
+   "name_en": "Papaya root and crown rot",
+   "scientific": "Phytophthora palmivora",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "البق-الدقيقي",
+   "name_en": "Papaya mealybug",
+   "scientific": "Paracoccus marginatus",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "ذبابة-الفاكهة",
+   "name_en": "Mediterranean fruit fly (medfly)",
+   "scientific": "Ceratitis capitata",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Papaya black spot",
+   "scientific": "Cercospora papayae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "التبقع-البكتيري",
+   "name_en": "Papaya bacterial spot",
+   "scientific": "Erwinia papayae / Pseudomonas spp.",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "الحشرات-القشرية",
+   "name_en": "Scale insects on papaya",
+   "scientific": "Aonidiella orientalis / Coccus hesperidum",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "ذبول-الباباظ-البكتيري",
+   "name_en": "Papaya dieback",
+   "scientific": "Erwinia papayae / Erwinia mallotivora",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "فيروس-القمة-المتجمعة",
+   "name_en": "Papaya bunchy top",
+   "scientific": "Papaya bunchy top virus",
+   "kind": "فيروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "الذبابة-البيضاء",
+   "name_en": "Whitefly on papaya",
+   "scientific": "Bemisia tabaci / Trialeurodes vaporariorum",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "حفار-الساق",
+   "name_en": "Papaya stem borer",
+   "scientific": "Pseudococcidae / Cerambycidae spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "الحلزون-والقواقع",
+   "name_en": "Snails and slugs",
+   "scientific": "Helix spp. / Deroceras spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "papaya",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "University of Hawaii Papaya Diseases (Hine, Holtzmann & Raabe)",
+    "Queensland Papaw Problem Solver (2000)",
+    "UF/IFAS papaya disease guide"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron deficiency chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Powdery mildew (minor fruit crops)",
+   "scientific": "Oidium spp. / Podosphaera spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "عفن-الجذور",
+   "name_en": "Root and crown rot",
+   "scientific": "Phytophthora spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita / M. javanica",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Leaf spot (minor fruit crops)",
+   "scientific": "Alternaria / Cercospora spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "التربس",
+   "name_en": "Thrips",
+   "scientific": "Scirtothrips dorsalis / Thrips spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "نقص-الزنك",
+   "name_en": "Zinc deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "العفن-البني",
+   "name_en": "Brown rot",
+   "scientific": "Monilinia spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "الجرب",
+   "name_en": "Scab",
+   "scientific": "Venturia / Cladosporium spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "التبقع-البكتيري",
+   "name_en": "Bacterial spot",
+   "scientific": "Xanthomonas arboricola",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "فيروس-تبرقش-الاوراق",
+   "name_en": "Leaf mottle virus",
+   "scientific": "Various fruit tree viruses",
+   "kind": "فيروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "المن",
+   "name_en": "Aphids",
+   "scientific": "Aphis spp. / Myzus persicae",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "minor-fruits",
+   "entry": "نقص-البورون",
+   "name_en": "Boron deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland/Hort Innovation Field Guide to Pests, Diseases and Disorders of Lychee (2020)"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "ابو-دقيق-السايكس",
+   "name_en": "Cycad blue butterfly",
+   "scientific": "Chilades pandava",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "تبقع-الاوراق",
+   "name_en": "Cycad leaf spot",
+   "scientific": "Alternaria / Pestalotiopsis spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "عفن-التاج",
+   "name_en": "Cycad crown and root rot",
+   "scientific": "Phytophthora spp. / Fusarium spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "البق-الدقيقي-الجذري",
+   "name_en": "Root mealybug",
+   "scientific": "Rhizoecus spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Powdery mildew on cycad",
+   "scientific": "Oidium spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "الحلزون-والقواقع",
+   "name_en": "Snails and slugs",
+   "scientific": "Helix spp. / Deroceras spp.",
+   "kind": "غير مصنّف",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn on cycad",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "نقص-المغنيسيوم",
+   "name_en": "Magnesium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "جفاف-الاطراف",
+   "name_en": "Leaf tip burn (salt injury)",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "انثراكنوز-الاوراق",
+   "name_en": "Anthracnose of fronds",
+   "scientific": "Colletotrichum spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "التبقع-البكتيري",
+   "name_en": "Bacterial leaf spot",
+   "scientific": "Pseudomonas / Erwinia spp.",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne spp.",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "التربس",
+   "name_en": "Thrips on cycad",
+   "scientific": "Thrips spp. / Frankliniella occidentalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "المن",
+   "name_en": "Aphids on cycad",
+   "scientific": "Aphis spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "نقص-البوتاسيوم",
+   "name_en": "Potassium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "cycadpalm",
+   "entry": "البرد",
+   "name_en": "Cold and frost damage",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "ضرر برد — الأدلة تصفه نصيا بدون صورة",
+   "sources_checked": [
+    "UF/IFAS Key Plant Key Pests: Sago Palm (ENH1344)",
+    "UF/IFAS EDIS cycad aulacaspis scale"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "الجرب",
+   "name_en": "Plum scab",
+   "scientific": "Cladosporium carpophilum",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Plum anthracnose",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "جيوب-البرقوق",
+   "name_en": "Pocket plum (Taphrina)",
+   "scientific": "Taphrina pruni",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "الصدا",
+   "name_en": "Plum rust",
+   "scientific": "Tranzschelia pruni-spinosae",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "نقص-البوتاسيوم",
+   "name_en": "Potassium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "plum",
+   "entry": "تشقق-الثمار",
+   "name_en": "Fruit cracking",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "تشقق الثمار — اضطراب فيسيولوجي، صوره في الأدلة قليلة وغير واضحة",
+   "sources_checked": [
+    "UC IPM Plum PMG",
+    "Queensland low chill stonefruit problem solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "انثراكنوز-الثمار",
+   "name_en": "Persimmon anthracnose",
+   "scientific": "Colletotrichum gloeosporioides",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Persimmon powdery mildew",
+   "scientific": "Phyllactinia kakicola",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "تساقط-الثمار",
+   "name_en": "Physiological fruit drop",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "الحشرات-القشرية",
+   "name_en": "Scale insects on persimmon",
+   "scientific": "Ceroplastes japonicus / Pseudaulacaspis pentagona",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "عفن-الثمار-الطري",
+   "name_en": "Soft fruit rot",
+   "scientific": "Alternaria alternata / Rhizopus spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "المن",
+   "name_en": "Aphids on persimmon",
+   "scientific": "Aphis gossypii / Myzus persicae",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "التربس",
+   "name_en": "Thrips on persimmon",
+   "scientific": "Thrips spp. / Scirtothrips dorsalis",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "العنكبوت-الاحمر",
+   "name_en": "Twospotted spider mite",
+   "scientific": "Tetranychus urticae",
+   "kind": "أكاروس",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "عفن-الجذور",
+   "name_en": "Phytophthora root and crown rot",
+   "scientific": "Phytophthora spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "التقرح-البكتيري",
+   "name_en": "Bacterial canker",
+   "scientific": "Pseudomonas syringae",
+   "kind": "مرض بكتيري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "العفن-الرمادي",
+   "name_en": "Grey mould",
+   "scientific": "Botrytis cinerea",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne spp.",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "حفار-الثمار",
+   "name_en": "Fruit borer",
+   "scientific": "Cydia / Grapholita spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "persimmon",
+   "entry": "نقص-الحديد",
+   "name_en": "Iron chlorosis",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "Queensland Persimmon Information Kit: Problem Solver"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "نيماتودا-الجذور",
+   "name_en": "Root-knot nematode",
+   "scientific": "Meloidogyne incognita",
+   "kind": "نيماتودا",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "المن",
+   "name_en": "Aphids on avocado",
+   "scientific": "Aphis gossypii / Persea aphid",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "لسعة-الشمس",
+   "name_en": "Sunburn on avocado",
+   "scientific": "",
+   "kind": "اضطراب فيسيولوجي",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "جرب-الافوكادو",
+   "name_en": "Avocado scab",
+   "scientific": "Elsinoe perseae (Sphaceloma perseae)",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "البياض-الدقيقي",
+   "name_en": "Powdery mildew",
+   "scientific": "Oidium / Podosphaera spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "عفن-الثمار-الطري",
+   "name_en": "Post-harvest soft rot",
+   "scientific": "Colletotrichum / Dothiorella / Rhizopus spp.",
+   "kind": "مرض فطري",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "البق-الدقيقي",
+   "name_en": "Mealybug",
+   "scientific": "Pseudococcus / Planococcus spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "ذبابة-الفاكهة",
+   "name_en": "Fruit fly",
+   "scientific": "Ceratitis capitata / Bactrocera spp.",
+   "kind": "حشرة",
+   "reason": "لا توجد صورة واضحة مسموحة في المصادر المفحوصة",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  },
+  {
+   "crop": "avocado",
+   "entry": "نقص-المغنيسيوم",
+   "name_en": "Magnesium deficiency",
+   "scientific": "",
+   "kind": "نقص عنصري",
+   "reason": "نقص عنصري — نادرا ما يكون له صورة في الأدلة الزراعية؛ الموجود عادة ورقة نبات آخر",
+   "sources_checked": [
+    "UC IPM Avocado PMG",
+    "Queensland Avocado Information Kit: Problem Solver (2001)"
+   ]
+  }
+ ]
+}
