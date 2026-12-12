@@ -100,6 +100,19 @@ EN_SLUGS = {}
 for c in CROPS:
     EN_SLUGS[c['key']] = c['key'].split('-')[0]
 
+_DNS = set()
+for _ck, _cv in d.items():
+    if not isinstance(_cv, dict):
+        continue
+    for _e in (_cv.get('entries') or []):
+        _n = str(_e.get('name_ar') or '').strip()
+        if len(_n) >= 6:
+            _DNS.add(_n)
+            _p = re.sub(r'\s*\([^)]*\)\s*', ' ', _n).strip()
+            if len(_p) >= 6:
+                _DNS.add(_p)
+ALL_DISEASE_NAMES = sorted(_DNS, key=len, reverse=True)
+
 rows = []
 flags = {}
 for ck, crop_ar, eid, ename, img, e in shown:
@@ -130,11 +143,31 @@ for ck, crop_ar, eid, ename, img, e in shown:
                     hits.add(k)
     if hits:
         reasons.append('اسم الملف فيه: ' + '، '.join(KEY2AR.get(h, h) for h in sorted(hits)))
-    # (3) الكريدت/الكابشن بيذكر محصول تاني
+    # (3) الكريدت/الكابشن بيذكر محصول تاني — من غير اسم المدخل نفسه
     txt = ' '.join([str(e.get('img_source') or ''), str(e.get('img_note') or ''),
+                    ' '.join(str(g.get('source') or '') for g in (e.get('imgs') or []) if isinstance(g, dict)),
                     ' '.join(str(g.get('caption') or '') for g in (e.get('imgs') or []) if isinstance(g, dict))])
+    # نشيل اسم المدخل من النص قبل المطابقة: اسم المرض نفسه ممكن يكون فيه كلمة محصول
+    # (مثال: «عفن اللوز» في القطن — اللوز هنا كبسولة القطن مش فاكهة اللوز)
+    ename_full = str(ename or '').strip()
+    variants = {ename_full}
+    if ename_full:
+        variants.add(re.sub(r'\s*\([^)]*\)\s*', ' ', ename_full).strip())
+        variants.add(re.sub(r'\s+في\s+.*$', '', ename_full).strip())
+    for v in sorted(variants, key=len, reverse=True):
+        if len(v) >= 6:
+            txt = txt.replace(v, ' ')
+    # أسماء أمراض الموقع كلها: كلمة محصول جوه اسم مرض مش دليل على محصول تاني
+    # (مثال: «عفن اللوز في القطن» — اللوز هنا كبسولة القطن)
+    for dn in ALL_DISEASE_NAMES:
+        if dn in txt:
+            txt = txt.replace(dn, ' ')
+    name_norm = re.sub(r'\s+', ' ', ename_full)
     for ar, k in AR_NAMES:
         if k == ck:
+            continue
+        # لو اسم المحصول التاني جزء من اسم المدخل نفسه، مش دليل على محصول تاني
+        if ar in name_norm:
             continue
         if re.search(r'(?<![\u0621-\u064A])' + re.escape(ar) + r'(?![\u0621-\u064A])', txt):
             reasons.append('الكريدت/الكابشن بيذكر: ' + ar)
