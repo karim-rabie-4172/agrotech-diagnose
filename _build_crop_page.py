@@ -426,6 +426,10 @@ def build(key):
             if _a and _a not in _acts:
                 _acts.append(_a)
         _aline = ('<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(_acts[:3]))) if _acts else ''
+        if not _acts:
+            _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop') or []) if str(x).strip()]
+            if _ra:
+                _aline = '<span class="t-act">مواد فعالة مسجلة على المحصول: %s</span>' % esc('، '.join(_ra[:4]))
         sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s</div></a>' % (
             esc(kd), link,
             ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),

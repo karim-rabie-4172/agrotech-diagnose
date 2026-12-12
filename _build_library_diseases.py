@@ -71,6 +71,9 @@ for key, crop in CONTENT.items():
             'img': img,
             'b': bullets(e.get('symptoms')),
             't': re.sub(r'\s+', ' ', flat(e.get('control'))).strip()[:170],
+            'ra': [str(x).strip() for x in (e.get('registered_actives_on_crop') or []) if str(x).strip()],
+            'an': re.sub(r'\s+', ' ', str(e.get('actives_note') or '')).strip()[:220],
+            'pn': re.sub(r'\s+', ' ', str(e.get('products_note') or '')).strip()[:220],
             's': src,
         })
         if src_name:
@@ -134,6 +137,8 @@ ul.b{list-style:none;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:5p
 ul.b li{font-size:11.5px;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:3px 8px;color:#33463b}
 .treat{font-size:12.5px;color:#0b2e22;margin:0 0 8px;background:#eef3ea;border-radius:9px;padding:6px 9px}
 .src{font-size:11px;color:#6b7a70;font-weight:700;margin:0}
+.ra{font-size:11.5px;margin:0 0 6px;color:#0b2e22;background:#eef3ea;border-radius:9px;padding:5px 8px}
+.note{font-size:11px;margin:0 0 6px;color:#5d6f64;line-height:1.5}
 .more{display:block;width:100%;margin:16px 0 0;border:0;border-radius:14px;background:#0b2e22;color:#f4e4b6;font:inherit;font-weight:900;padding:14px;cursor:pointer}
 .srclist{margin:26px 0 0;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:14px}
 .srclist h2{margin:0 0 4px;font-size:17px}
@@ -228,11 +233,14 @@ function card(d){
   var img = d.img ? '<img loading="lazy" decoding="async" src="' + d.img + '" alt="' + esc(d.n) + '">' : '<div class="noimg">من غير صورة</div>';
   var b = (d.b && d.b.length) ? '<ul class="b">' + d.b.map(function(x){return '<li>'+esc(x)+'</li>';}).join('') + '</ul>' : '';
   var t = d.t ? '<p class="treat">العلاج: ' + esc(d.t) + '</p>' : '';
+  var ra = (d.ra && d.ra.length) ? '<p class="ra"><b>مواد فعالة مسجلة على المحصول:</b> ' + esc(d.ra.slice(0,6).join('، ')) + '</p>' : '';
+  var an = d.an ? '<p class="note">' + esc(d.an) + '</p>' : '';
+  var pn = d.pn ? '<p class="note">' + esc(d.pn) + '</p>' : '';
   var s = d.s ? '<p class="src">' + esc(d.s) + '</p>' : '';
   return '<a class="card" href="' + url + '">' + img + '<div class="cbody">'
        + (d.k ? '<span class="kind">' + esc(d.k) + '</span>' : '')
        + '<h2>' + esc(d.n) + '</h2><p class="crop">' + esc(d.c) + (d.sc ? ' · ' + esc(d.sc) : '') + '</p>'
-       + b + t + s + '</div></a>';
+       + b + t + ra + an + pn + s + '</div></a>';
 }
 function more(){
   var grid = document.getElementById('grid');

@@ -61,7 +61,7 @@
 .cc-prate span{color:#8a7a4e;font-weight:700}
 .cc-comp{display:block;font-size:11px;color:#6b7a70;font-weight:700;margin-top:2px}.cc-prods .ac{color:#0b6b3a;font-weight:800;direction:ltr;display:block;text-align:right}
 .cc-prods .ac-ar{color:#0b6b3a;font-weight:700;font-size:12px}
-.cc-none{margin:8px 0 0;font-size:12.5px;color:#7a6a3a;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:10px;padding:8px 10px}
+.cc-none{margin:8px 0 0;font-size:12.5px;color:#7a6a3a;background:#fbf3e2;border:1px solid #f0e0bf;border-radius:10px;padding:8px 10px}.cc-act{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}.cc-act span{font-size:12px;background:#eef3ea;border:1px solid #dbe5d6;border-radius:999px;padding:4px 10px;font-weight:700}
 </style>
 </head>
 <body data-share="1">
@@ -244,6 +244,8 @@
         +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+escbr(e.timing)+'</p>':'')
         +ctlHtml
         +(e.differ&&e.differ.length?'<span class="cc-h">متلخبطهوش مع</span><div class="cc-differ">'+e.differ.map(function(x){return '<a href="?c='+encodeURIComponent(x.crop||key)+'&d='+encodeURIComponent(x.id)+'">'+esc(x.label||x.id)+'</a>';}).join('')+'</div>':'')
+        +(e.registered_actives_on_crop&&e.registered_actives_on_crop.length?'<span class="cc-h">مواد فعالة مسجلة على المحصول</span><div class="cc-act">'+e.registered_actives_on_crop.map(function(x){return '<span>'+esc(x)+'</span>';}).join('')+'</div>':'')
+        +(e.actives_note?'<p class="cc-none">'+esc(e.actives_note)+'</p>':'')
         +(e.products_note?'<p class="cc-none">'+esc(e.products_note)+'</p>':'')
         +prodsHtml
         +'</div></div>';
