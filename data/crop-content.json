@@ -43424,6 +43424,35 @@
     "img_page": "",
     "symptoms_source": "",
     "differ": ""
+   },
+   {
+    "id": "الصدا",
+    "name_ar": "الصدأ",
+    "name_en": "Fig rust",
+    "scientific": "Cerotelium fici (Physopella fici)",
+    "kind": "مرض فطري",
+    "symptoms": "بقع حمراء-بنية على السطح العلوي للورقة.\nعلى السطح السفلي تظهر بثرات صغيرة بارزة تحتوي الأبواغ البنية وحيدة الخلية، وقد تتشقق الأنسجة وتسقط فتظهر ثقوب.",
+    "timing": "الأبواغ تعيش بين المواسم على الأوراق المتساقطة المصابة، والرطوبة وبلل الأوراق يشجعان الإصابة؛ تظهر الأعراض خلال موسم النمو الرطب.",
+    "control": {
+     "cultural": "جمع وإتلاف الأوراق المتساقطة المصابة قبل الموسم التالي، وتقليم لتحسين التهوية داخل الشجرة، وتجنب بل الأوراق عند الري.",
+     "biological": "لا يوجد علاج حيوي موثق لهذا المرض.",
+     "chemical": "الدليل لا يذكر مبيدات مسجلة على التين في فلوريدا؛ راجع جدول المستحضرات المسجلة على المحصول في الموقع للتوصيات المعتمدة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/fig-rust-upper.jpg",
+    "img_source": "UF/IFAS Extension — Florida Plant Disease Management Guide: Fig (Ficus carica) (PDMG-V3-14)",
+    "img_page": 3,
+    "symptoms_source": "UF/IFAS Extension — Florida Plant Disease Management Guide: Fig (Ficus carica) (PDMG-V3-14)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/fig-rust-underside.jpg",
+      "source": "UF/IFAS Extension — Florida Plant Disease Management Guide: Fig (Ficus carica) (PDMG-V3-14)",
+      "page": 3,
+      "caption": "بثرات الصدأ البارزة على السطح السفلي لورقة التين (Figure 2)"
+     }
+    ]
    }
   ]
  },
