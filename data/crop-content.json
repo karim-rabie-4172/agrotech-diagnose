@@ -135901,7 +135901,14 @@
     ],
     "actives_note": "المواد الفعالة دي مسجلة على المحصول في جدول المواد الفعالة بالموقع، لكن التسجيل على المحصول عموما مش على الآفة دي تحديدا. أي استخدام محتاج تأكيد التسجيل على الآفة دي والالتزام بالمعدل وفترة الأمان من الملصق المسجل. مفيش معدلات مخترعة هنا.",
     "registered_actives_on_crop_kind": [],
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/datepalm-dust-mite-hires.jpg",
+      "source": "ICARDA — Date Palm Pests and Diseases: Integrated Management Guide (2018)",
+      "page": "128",
+      "caption": "صورة الآفة نفسها — حلم الغبار (Oligonychus afrasiaticus) على عذق نخيل"
+     }
+    ],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -135985,7 +135992,10 @@
       ],
       "registered_on": "نخيل السايكس"
      }
-    ]
+    ],
+    "img": "images/disease-crops/datepalm-dust-mite-hires.jpg",
+    "img_source": "ICARDA — Date Palm Pests and Diseases: Integrated Management Guide (2018)",
+    "img_page": "128"
    },
    {
     "id": "الاكاروس-الاحمر-الاوروبي-الاطوار-المتحركه",
@@ -150115,13 +150125,13 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/gallery/peach-b257.webp?v=292",
+    "img": "images/disease-crops/panonychus-ulmi-european-red-mite.jpg",
     "imgs": [
      {
-      "src": "images/gallery/peach-b257.webp?v=292",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "العنكبوت الأحمر"
+      "src": "images/disease-crops/panonychus-ulmi-european-red-mite.jpg",
+      "source": "iNaturalist — مشاهدة رقم 222405547 — صورة: frankashwood — الرخصة: cc-by",
+      "page": "https://www.inaturalist.org/observations/222405547",
+      "caption": "صورة الآفة نفسها — عنكبوت أحمر (Panonychus ulmi) ونسيجه على الفرع"
      }
     ],
     "efficacy": {
@@ -150287,7 +150297,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن حلم الصدأ: العنكبوت الأحمر بيغزل خيوط عنكبوتية دقيقة وبيسبب تنقيط وتبرنّز الأوراق، وحلم الصدأ بيسوّد أو يبني سطح الثمار من غير خيوط.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "iNaturalist — مشاهدة رقم 222405547 — صورة: frankashwood — الرخصة: cc-by",
+    "img_page": "https://www.inaturalist.org/observations/222405547"
    },
    {
     "id": "تجعد-اوراق-الخوخ",
@@ -164317,14 +164328,14 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/gallery/grape-b226.webp?v=292",
+    "img": "images/disease-crops/planococcus-ficus-vine-mealybug.jpg",
     "symptoms_source": "Plantix — البق الدقيقي: https://plantix.net/ar/library/plant-diseases/600019/mealybug/",
     "imgs": [
      {
-      "src": "images/gallery/grape-b226.webp?v=292",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "البق الدقيقى"
+      "src": "images/disease-crops/planococcus-ficus-vine-mealybug.jpg",
+      "source": "iNaturalist — مشاهدة رقم 272957025 — صورة: igor117 — الرخصة: cc-by",
+      "page": "https://www.inaturalist.org/observations/272957025",
+      "caption": "صورة الآفة نفسها — بق دقيقي (Planococcus ficus) على سطح ورقة"
      }
     ],
     "efficacy": {
@@ -164427,7 +164438,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن الحشرات القشرية: البق الدقيقي جسم رخو مغطى بشمع أبيض بيتحرك وبيفرز ندوة عسلية، والقشرية درع ملتصق بالسطح مش بيتحرك.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "iNaturalist — مشاهدة رقم 272957025 — صورة: igor117 — الرخصة: cc-by",
+    "img_page": "https://www.inaturalist.org/observations/272957025"
    },
    {
     "id": "البياض-الدقيقي",
@@ -165213,13 +165225,13 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/photos/grape/mite-cc.jpg",
+    "img": "images/disease-crops/panonychus-ulmi-european-red-mite.jpg",
     "imgs": [
      {
-      "src": "images/photos/grape/mite-cc.jpg",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "العنكبوت الأحمر"
+      "src": "images/disease-crops/panonychus-ulmi-european-red-mite.jpg",
+      "source": "iNaturalist — مشاهدة رقم 222405547 — صورة: frankashwood — الرخصة: cc-by",
+      "page": "https://www.inaturalist.org/observations/222405547",
+      "caption": "صورة الآفة نفسها — العنكبوت الأحمر الأوروبي (Panonychus ulmi) ونسيجه على الفرع"
      }
     ],
     "efficacy": {
@@ -165388,7 +165400,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن حلم الصدأ: العنكبوت الأحمر بيغزل خيوط عنكبوتية دقيقة وبيسبب تنقيط وتبرنّز الأوراق، وحلم الصدأ بيسوّد أو يبني سطح الثمار من غير خيوط.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "iNaturalist — مشاهدة رقم 222405547 — صورة: frankashwood — الرخصة: cc-by",
+    "img_page": "https://www.inaturalist.org/observations/222405547"
    },
    {
     "id": "دوده-ثمار-العنب",
@@ -177750,7 +177763,14 @@
     ],
     "actives_note": "المواد الفعالة دي مسجلة على المحصول في جدول المواد الفعالة بالموقع، لكن التسجيل على المحصول عموما مش على الآفة دي تحديدا. أي استخدام محتاج تأكيد التسجيل على الآفة دي والالتزام بالمعدل وفترة الأمان من الملصق المسجل. مفيش معدلات مخترعة هنا.",
     "registered_actives_on_crop_kind": [],
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/datepalm-dust-mite-hires.jpg",
+      "source": "ICARDA — Date Palm Pests and Diseases: Integrated Management Guide (2018)",
+      "page": "128",
+      "caption": "صورة الآفة نفسها — حلم الغبار (Oligonychus afrasiaticus) على عذق نخيل"
+     }
+    ],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -177834,7 +177854,10 @@
       ],
       "registered_on": "نخيل السايكس"
      }
-    ]
+    ],
+    "img": "images/disease-crops/datepalm-dust-mite-hires.jpg",
+    "img_source": "ICARDA — Date Palm Pests and Diseases: Integrated Management Guide (2018)",
+    "img_page": "128"
    },
    {
     "id": "الاشنات",
@@ -194953,14 +194976,14 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/gallery/citrus-b205.webp?v=292",
+    "img": "images/disease-crops/panonychus-citri-citrus-red-mite.jpg",
     "symptoms_source": "الأرض — «3 أنواع للأكاروسات على أشجار الموالح»: https://www.elaard.com/article/104407",
     "imgs": [
      {
-      "src": "images/gallery/citrus-b205.webp?v=292",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "أكاروس الموالح الأحمر"
+      "src": "images/disease-crops/panonychus-citri-citrus-red-mite.jpg",
+      "source": "iNaturalist — مشاهدة رقم 345268296 — صورة: the_natural_moment — الرخصة: cc-by",
+      "page": "https://www.inaturalist.org/observations/345268296",
+      "caption": "صورة الآفة نفسها — أكاروس الموالح الأحمر (Panonychus citri) على سطح ثمرة موالح"
      }
     ],
     "efficacy": {
@@ -195129,7 +195152,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن حلم الصدأ: الأكاروس الأحمر بيغزل خيوط ويسبب تنقيط الأوراق، وحلم الصدأ بيبني سطح الثمار والأوراق من غير خيوط.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "iNaturalist — مشاهدة رقم 345268296 — صورة: the_natural_moment — الرخصة: cc-by",
+    "img_page": "https://www.inaturalist.org/observations/345268296"
    },
    {
     "id": "اكاروس-الموالح-البني",
@@ -207361,7 +207385,14 @@
      }
     ],
     "products_note": "",
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/datepalm-dust-mite-hires.jpg",
+      "source": "ICARDA — Date Palm Pests and Diseases: Integrated Management Guide (2018)",
+      "page": "128",
+      "caption": "صورة الآفة نفسها — حلم الغبار (Oligonychus afrasiaticus) على عذق نخيل"
+     }
+    ],
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -207445,7 +207476,10 @@
       ],
       "registered_on": "نخيل السايكس"
      }
-    ]
+    ],
+    "img": "images/disease-crops/datepalm-dust-mite-hires.jpg",
+    "img_source": "ICARDA — Date Palm Pests and Diseases: Integrated Management Guide (2018)",
+    "img_page": "128"
    },
    {
     "id": "الحشرة-القشرية-السايكسية",
