@@ -11,7 +11,7 @@ CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
-MINW = 800
+MINW = 500
 try:
     IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
 except Exception:
@@ -35,6 +35,23 @@ def img_w(p):
 
 def ok_img(p):
     return bool(p) and os.path.exists(p) and img_w(p) >= MINW
+
+try:
+    VAR = json.load(io.open('data/img-variants.json', encoding='utf-8'))
+except Exception:
+    VAR = {}
+
+
+def img_tag(src, alt, sizes='(max-width:699px) 78vw, 320px'):
+    v = VAR.get(src) or {}
+    w = img_w(src)
+    h = (IMGW.get(src) or [0, 0])[1]
+    parts = ['%s %sw' % (v[t], t) for t in sorted(v, key=lambda x: int(x))]
+    if w:
+        parts.append('%s %dw' % (src, w))
+    ss = (' srcset="%s" sizes="%s"' % (esc(', '.join(parts)), esc(sizes))) if len(parts) > 1 else ''
+    dim = (' width="%d" height="%d" style="max-width:%dpx"' % (w, h, w)) if w and h else ''
+    return '<img src="%s"%s%s alt="%s" loading="lazy" decoding="async">' % (esc(src), ss, dim, esc(alt))
 
 AKM = json.load(io.open('data/active-kind-map.json', encoding='utf-8'))
 def _ak(x):
@@ -413,6 +430,7 @@ def build(key):
              '.t-imgsrc{display:block;font-size:10.5px;color:#6b7a70;line-height:1.5;padding:5px 9px 0;text-align:center;font-weight:700}'
              '.t-act{display:block;margin-top:6px;font-size:11.5px;font-weight:800;color:#0b2e22;background:#eef3ea;border-radius:8px;padding:5px 8px;line-height:1.6}'
              '.t-treat{display:block;margin-top:6px;font-size:11.5px;color:#33463b;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:5px 8px;line-height:1.6}'
+             '.t-card img{object-fit:contain!important;background:#f4f1e6}'
              '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
              '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
              '.t-gal img{width:100%;height:92px;object-fit:cover;display:block}'
@@ -506,7 +524,7 @@ def build(key):
             continue
         sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s%s</div></a>' % (
             esc(kd), link,
-            ('<img src="%s" alt="%s" loading="lazy" decoding="async">' % (esc(img), esc(e['name_ar']))) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
+            (img_tag(img, e['name_ar'])) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             _iline,
             ('' if kd in ('', 'غير محدد') else '<span class="t-kind">%s</span>' % esc(kd)), esc(e['name_ar']), esc(short(e.get('symptoms'), 110)), _tline, _aline, gal_html))
 

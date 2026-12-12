@@ -8,7 +8,7 @@ CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in c}
 
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
-MINW = 800
+MINW = 500
 try:
     IMGW = json.load(io.open('data/img-widths.json', encoding='utf-8'))
 except Exception:
@@ -32,6 +32,27 @@ def img_w(p):
 
 def ok_img(p):
     return bool(p) and os.path.exists(p) and img_w(p) >= MINW
+
+try:
+    VAR = json.load(io.open('data/img-variants.json', encoding='utf-8'))
+except Exception:
+    VAR = {}
+
+
+def srcset_for(p):
+    v = VAR.get(p) or {}
+    w = img_w(p)
+    parts = []
+    for t in sorted(v, key=lambda x: int(x)):
+        parts.append('%s %sw' % (v[t], t))
+    if w:
+        parts.append('%s %dw' % (p, w))
+    return ', '.join(parts) if len(parts) > 1 else ''
+
+
+def img_h(p):
+    v = IMGW.get((p or '').split('?')[0])
+    return v[1] if v else 0
 
 AKM = json.load(io.open('data/active-kind-map.json', encoding='utf-8'))
 def _ak(x):
@@ -127,6 +148,9 @@ for key, crop in CONTENT.items():
             'an': re.sub(r'\s+', ' ', str(e.get('actives_note') or '')).strip()[:220],
             'pn': re.sub(r'\s+', ' ', str(e.get('products_note') or '')).strip()[:220],
             's': src,
+            'w': img_w(img),
+            'h': img_h(img),
+            'ss': srcset_for(img),
         })
         if src_name:
             d = sources.setdefault(src_name, {'n': 0, 'crops': set()})
@@ -179,7 +203,7 @@ main{padding:12px 0 30px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 @media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
 .card{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-width:0}
-.card img{width:100%;height:190px;object-fit:cover;background:#eef3ea;display:block}
+.card img{width:100%;height:210px;object-fit:contain;background:#f4f1e6;display:block;margin:0 auto}
 .noimg{height:74px;background:#eef3ea;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#7d8d83}
 .cbody{padding:11px 13px 13px}
 .kind{display:inline-block;font-size:11px;font-weight:900;background:#eef3ea;color:#0b2e22;border-radius:999px;padding:2px 9px;margin-bottom:5px}
@@ -282,7 +306,10 @@ function apply(){
 }
 function card(d){
   var url = 'crop.html?c=' + encodeURIComponent(d.ck) + '&d=' + encodeURIComponent(d.id);
-  var img = d.img ? '<img loading="lazy" decoding="async" src="' + d.img + '" alt="' + esc(d.n) + '">' : '<div class="noimg">من غير صورة</div>';
+  var img = d.img ? '<img loading="lazy" decoding="async" src="' + d.img + '"'
+      + (d.ss ? ' srcset="' + d.ss + '" sizes="(max-width:699px) 92vw, 430px"' : '')
+      + (d.w ? ' width="' + d.w + '" height="' + d.h + '" style="max-width:' + d.w + 'px"' : '')
+      + ' alt="' + esc(d.n) + '">' : '<div class="noimg">من غير صورة</div>';
   var b = (d.b && d.b.length) ? '<ul class="b">' + d.b.map(function(x){return '<li>'+esc(x)+'</li>';}).join('') + '</ul>' : '';
   var t = d.t ? '<p class="treat">العلاج: ' + esc(d.t) + '</p>' : '';
   var ra = (d.ra && d.ra.length) ? '<p class="ra"><b>مواد فعالة مسجلة على المحصول:</b> ' + esc(d.ra.slice(0,6).join('، ')) + '</p>' : '';
