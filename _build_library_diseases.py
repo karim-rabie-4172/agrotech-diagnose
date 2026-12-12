@@ -60,28 +60,45 @@ EFF_TITLE = 'مواد فعالة بتكافح المرض ده'
 
 
 
+def _grp_txt(g):
+    """المجموعة ممكن تكون نص أو dict {committee, code, name}."""
+    if isinstance(g, dict):
+        c = str(g.get('committee') or '').strip()
+        code = str(g.get('code') or '').strip()
+        return (c + ' ' + code).strip() if (c or code) else str(g.get('name') or '').strip()
+    return str(g).strip()
+
+
+def _reg_list(v):
+    if isinstance(v, (list, tuple)):
+        return [str(x).strip() for x in v if str(x).strip()]
+    return [x.strip() for x in str(v or '').split('،') if x.strip()]
+
+
+OLD_NOTE_MARK = 'المعدل وفترة الأمان بيتحددوا'
+
+
 def dose_line(d):
-    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش dose."""
+    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش rate."""
     if not isinstance(d, dict):
         return ''
-    bits = []
     rate = str(d.get('rate') or '').strip()
     if not rate:
         return ''
     unit = str(d.get('unit') or '').strip()
+    if unit and unit not in rate:
+        rate = (rate + ' ' + unit).strip()
+    line = rate
     prod = str(d.get('product') or '').strip()
-    if rate:
-        bits.append((rate + (' ' + unit if unit else '')).strip())
     if prod:
-        bits.append('(%s)' % prod)
-    line = ' '.join(bits)
+        line += ' (%s)' % prod
     phi = d.get('phi')
     if phi not in (None, '', 0, '0'):
-        line = (line + ' — ' if line else '') + 'فترة أمان %s أيام' % phi
-    reg = [str(x).strip() for x in (d.get('registered_on') or []) if str(x).strip()]
+        line += ' — فترة أمان %s أيام' % phi
+    reg = _reg_list(d.get('registered_on'))
     if reg:
-        line = (line + ' — ' if line else '') + 'مسجل على: ' + '، '.join(reg)
-    return ('المعدل المسجل: ' + line) if line else ''
+        line += ' — مسجل على: ' + '، '.join(reg)
+    return 'المعدل المسجل: ' + line
 
 
 def efficacy_of(e):
@@ -94,7 +111,7 @@ def efficacy_of(e):
                 continue
             acts.append({'a': str(x.get('active') or '').strip(),
                          'ar': str(x.get('active_ar') or '').strip(),
-                         'g': [str(g).strip() for g in (x.get('group') or []) if str(g).strip()],
+                         'g': [_grp_txt(g) for g in (x.get('group') or []) if _grp_txt(g)],
                          'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()],
                          'dose': x.get('dose')})
         return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
@@ -247,7 +264,7 @@ for key, crop in CONTENT.items():
             'w': img_w(img),
             'h': img_h(img),
             'ss': srcset_for(img),
-            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'g': a['g'], 'c': a['c'][:4], 'd': dose_line(a.get('dose'))} for a in _x['actives'][:4]], 'x': _x['text'][:300], 'n': _x['note'], 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
+            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'g': a['g'], 'c': a['c'][:4], 'd': dose_line(a.get('dose'))} for a in _x['actives']], 'x': _x['text'][:300], 'n': ('' if OLD_NOTE_MARK in _x['note'] else _x['note']), 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
         })
         if src_name:
             d = sources.setdefault(src_name, {'n': 0, 'crops': set()})

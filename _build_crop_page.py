@@ -61,7 +61,7 @@ def efficacy_of(e):
                 continue
             acts.append({'a': str(x.get('active') or '').strip(),
                          'ar': str(x.get('active_ar') or '').strip(),
-                         'g': [str(g).strip() for g in (x.get('group') or []) if str(g).strip()],
+                         'g': [_grp_txt(g) for g in (x.get('group') or []) if _grp_txt(g)],
                          'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()],
                          'dose': x.get('dose')})
         return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
@@ -81,28 +81,45 @@ def efficacy_of(e):
 
 
 
+def _grp_txt(g):
+    """المجموعة ممكن تكون نص أو dict {committee, code, name}."""
+    if isinstance(g, dict):
+        c = str(g.get('committee') or '').strip()
+        code = str(g.get('code') or '').strip()
+        return (c + ' ' + code).strip() if (c or code) else str(g.get('name') or '').strip()
+    return str(g).strip()
+
+
+def _reg_list(v):
+    if isinstance(v, (list, tuple)):
+        return [str(x).strip() for x in v if str(x).strip()]
+    return [x.strip() for x in str(v or '').split('،') if x.strip()]
+
+
+OLD_NOTE_MARK = 'المعدل وفترة الأمان بيتحددوا'
+
+
 def dose_line(d):
-    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش dose."""
+    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش rate."""
     if not isinstance(d, dict):
         return ''
-    bits = []
     rate = str(d.get('rate') or '').strip()
     if not rate:
         return ''
     unit = str(d.get('unit') or '').strip()
+    if unit and unit not in rate:
+        rate = (rate + ' ' + unit).strip()
+    line = rate
     prod = str(d.get('product') or '').strip()
-    if rate:
-        bits.append((rate + (' ' + unit if unit else '')).strip())
     if prod:
-        bits.append('(%s)' % prod)
-    line = ' '.join(bits)
+        line += ' (%s)' % prod
     phi = d.get('phi')
     if phi not in (None, '', 0, '0'):
-        line = (line + ' — ' if line else '') + 'فترة أمان %s أيام' % phi
-    reg = [str(x).strip() for x in (d.get('registered_on') or []) if str(x).strip()]
+        line += ' — فترة أمان %s أيام' % phi
+    reg = _reg_list(d.get('registered_on'))
     if reg:
-        line = (line + ' — ' if line else '') + 'مسجل على: ' + '، '.join(reg)
-    return ('المعدل المسجل: ' + line) if line else ''
+        line += ' — مسجل على: ' + '، '.join(reg)
+    return 'المعدل المسجل: ' + line
 
 
 def eff_html(e, acts_fallback=None, compact=False):
@@ -110,7 +127,7 @@ def eff_html(e, acts_fallback=None, compact=False):
     if ef:
         head = '<b style="display:block;font-size:11.5px;margin-bottom:3px">%s</b>' % esc(ef['title'])
         rows = []
-        for a in ef['actives'][:3 if compact else 12]:
+        for a in ef['actives']:
             bits = []
             if a['ar']:
                 bits.append(a['ar'] + ((' (%s)' % a['a']) if a['a'] else ''))
@@ -126,12 +143,11 @@ def eff_html(e, acts_fallback=None, compact=False):
             if _dl:
                 rows.append('<span style="display:block;padding:0 0 3px 10px;font-size:10.8px;opacity:.9">%s</span>' % esc(_dl))
         more = ''
-        if compact and len(ef['actives']) > 3:
-            more = '<span style="display:block;opacity:.75">+%d مادة كمان</span>' % (len(ef['actives']) - 3)
         body = ''.join(rows)
         if not ef['actives'] and ef['text']:
             body = '<span style="display:block">%s</span>' % esc(ef['text'][:400])
-        note = ('<i style="display:block;font-size:10.5px;opacity:.8;margin-top:3px">%s</i>' % esc(ef['note'])) if ef['note'] else ''
+        _nt = '' if OLD_NOTE_MARK in ef['note'] else ef['note']
+        note = ('<i style="display:block;font-size:10.5px;opacity:.8;margin-top:3px">%s</i>' % esc(_nt)) if _nt else ''
         return '<span class="t-act">%s%s%s%s</span>' % (head, body, more, note)
     if acts_fallback:
         return '<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(acts_fallback[:3]))
