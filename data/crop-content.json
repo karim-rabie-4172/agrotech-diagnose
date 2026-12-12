@@ -17046,6 +17046,78 @@
     ],
     "products_note": "",
     "img": "images/gallery/pumpkin-b142-15.webp?v=292"
+   },
+   {
+    "id": "لفحة-الفيتوفثورا-في-القرع",
+    "name_ar": "لفحة الفيتوفثورا (تعفن الثمار والتاج)",
+    "name_en": "Phytophthora blight",
+    "scientific": "Phytophthora capsici",
+    "kind": "مرض فطري",
+    "symptoms": "تعفن مائي بني في الثمرة بيبدأ من الناحية الملامسة للتربة، وبيتحول لطفاية في النص، وعليه نمو أبيض رمادي دقيقي في الجو الرطب. تعفن التاج بيخلي النبات ينهار ويموت بسرعة.",
+    "timing": "أرض غرقانة ورطوبة عالية وحرارة ٢٤-٣٢°م؛ بيظهر بعد مطر غزير أو ري زيادة أو أرض سيئة الصرف، وأول إصابات في المنخفضات. الفطر بيعيش في التربة سنين.",
+    "control": {
+     "cultural": "صرف كويس وزراعة على مصاطب، ري بالتنقيط، دورة مع الذرة أو الحبوب، إزالة النباتات المصابة بالتربة حولها، وتنضيف المعدات."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على القرع للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/pumpkin-phytophthora.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 11
+   },
+   {
+    "id": "بليتسبوريوم-في-القرع",
+    "name_ar": "لفحة البليكتوسبوريوم",
+    "name_en": "Plectosporium blight",
+    "scientific": "Plectosporium tabacinum",
+    "kind": "مرض فطري",
+    "symptoms": "لطع مستطيلة رفيعة زي العدسة على الساق والعنق، لونها بني فاتح لفضي، وبتتصل ببعضها. على الثمرة اللطعة دايرية والثمار الصغيرة بتتشوه.",
+    "timing": "جو رطب دافيء ورطوبة عالية وندى غزير، وتكرار زراعة القرعيات في نفس الأرض.",
+    "control": {
+     "cultural": "دورة زراعية مع محصول غير قرعي، التخلص من بقايا المحصول، تحسين الصرف والتهوية."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على القرع للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/pumpkin-plectosporium.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 22
+   },
+   {
+    "id": "العفن-الأسود-في-القرع",
+    "name_ar": "العفن الأسود (لفحة الساق الصمغية)",
+    "name_en": "Black rot",
+    "scientific": "Didymella bryoniae",
+    "kind": "مرض فطري",
+    "symptoms": "بقع داكنة على الثمرة بتكبر بحلقات متحدة المركز، وتقرحات بنية على الساق بتفرز سائل صمغي، وموت أنسجة الورق من الحافة على شكل مثلثات.",
+    "timing": "رطوبة نسبية أعلى من ٨٥٪ وبلل على الورق أكتر من ساعة، وحرارة ٢٤-٢٥°م؛ الفطر بيتنقل بالتقاوي وببقايا المحصول.",
+    "control": {
+     "cultural": "تقاوي سليمة، دورة زراعية، التخلص من بقايا المحصول، تقليل الكثافة والتهوية، وتجنب الجروح."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على القرع للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/pumpkin-black-rot.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 26
+   },
+   {
+    "id": "الأنثراكنوز-في-القرع",
+    "name_ar": "الأنثراكنوز",
+    "name_en": "Anthracnose",
+    "scientific": "Colletotrichum orbiculare",
+    "kind": "مرض فطري",
+    "symptoms": "بقع صفراء مائية جنب العروق بتكبر وتتحول بني فاتح لداكن، وبتتصل فتمدمر الورقة وتبقى ممزقة. على الثمار بقع دائرية غائرة داكنة ويفرز منها سائل وردي في الجو الرطب.",
+    "timing": "صيف دافيء ممطر: حرارة ٢٣-٢٦°م ورطوبة عالية؛ بينتقل بالتقاوي وبقايا المحصول والحشائش القرعية وبالمياه والأدوات.",
+    "control": {
+     "cultural": "تقاوي خالية من المرض، دورة زراعية سنتين، التخلص من البقايا والحشائش القرعية، وتجنب الري بالرش."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على القرع للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/pumpkin-anthracnose.jpg",
+    "img_source": "UMass — Diseases of Cucurbit Crops: Scouting & Management Guide",
+    "img_page": 31
    }
   ]
  },
