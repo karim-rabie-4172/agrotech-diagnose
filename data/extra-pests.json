@@ -1898,5 +1898,200 @@
   "href": "weeds.html",
   "symptoms": "حشيشة من نوع «متطفلة». الصورة والمكافحة في دليل الحشائش: مبيدات ما بعد الإنبات المسجلة في البيانات لكل محصول بمعدلاتها وفترة الأمان.",
   "timing": "المكافحة حسب المحصول وميعاد الزراعة — التفاصيل في دليل الحشائش."
+ },
+ {
+  "id": "wax_scale_fig",
+  "name": "حشرة التين الشمعية",
+  "aliases": [
+   "التين الشمعية",
+   "الحشرة الشمعية",
+   "Ceroplastes rusci"
+  ],
+  "name_en": "Fig wax scale",
+  "scientific": "Ceroplastes rusci",
+  "type": "حشرة",
+  "crops": [
+   "الجوافة",
+   "التين",
+   "الزيتون",
+   "المانجو"
+  ],
+  "symptoms": "",
+  "timing": "",
+  "control": {},
+  "actives": [],
+  "products": [],
+  "image": "images/disease-crops/wax-scale-branch.webp?v=622",
+  "image_credit": "م. كريم ربيع",
+  "image_license": "",
+  "image_source": "",
+  "image_shows": "أفرع مصابة بالحشرة الشمعية",
+  "image_note": "",
+  "images": [
+   {
+    "path": "images/disease-crops/wax-scale-branch.webp?v=622",
+    "label": "أفرع مصابة",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   },
+   {
+    "path": "images/disease-crops/wax-scale-leaf.webp?v=622",
+    "label": "إصابة الأوراق",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   },
+   {
+    "path": "images/disease-crops/wax-scale-hand.webp?v=622",
+    "label": "الحشرات في اليد",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   }
+  ],
+  "sources": [],
+  "gaps": [
+   "الأعراض وظروف الظهور والمكافحة مش مكتوبة في بيانات الموقع للمرض ده — الموجود صور من المهندس كريم ربيع."
+  ],
+  "status": "صور فقط"
+ },
+ {
+  "id": "pepper_moth",
+  "name": "حشرة الفلفل الأوروبية",
+  "aliases": [
+   "فراشة الفلفل الأوروبية",
+   "Duponchelia fovealis",
+   "دودة ثمار الفراولة"
+  ],
+  "name_en": "European pepper moth",
+  "scientific": "Duponchelia fovealis",
+  "type": "حشرة",
+  "crops": [
+   "الفراولة",
+   "الفلفل",
+   "الطماطم",
+   "الخيار"
+  ],
+  "symptoms": "",
+  "timing": "",
+  "control": {},
+  "actives": [],
+  "products": [],
+  "image": "images/disease-crops/pepper-moth-adult.webp?v=622",
+  "image_credit": "م. كريم ربيع",
+  "image_license": "",
+  "image_source": "",
+  "image_shows": "الفراشة البالغة على ورقة فراولة",
+  "image_note": "",
+  "images": [
+   {
+    "path": "images/disease-crops/pepper-moth-adult.webp?v=622",
+    "label": "الفراشة البالغة على ورقة فراولة",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   },
+   {
+    "path": "images/disease-crops/pepper-moth-fruit-damage.webp?v=622",
+    "label": "إصابة ثمرة فراولة",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   }
+  ],
+  "sources": [],
+  "gaps": [
+   "الأعراض وظروف الظهور والمكافحة مش مكتوبة في بيانات الموقع للمرض ده — الموجود صور من المهندس كريم ربيع."
+  ],
+  "status": "صور فقط"
+ },
+ {
+  "id": "bean_fly",
+  "name": "ذبابة الفاصوليا",
+  "aliases": [
+   "ذبابة ساق الفاصوليا",
+   "Ophiomyia phaseoli"
+  ],
+  "name_en": "Bean fly",
+  "scientific": "Ophiomyia phaseoli",
+  "type": "حشرة",
+  "crops": [
+   "الفاصوليا"
+  ],
+  "symptoms": "",
+  "timing": "",
+  "control": {},
+  "actives": [],
+  "products": [],
+  "image": "images/disease-crops/bean-fly.webp?v=622",
+  "image_credit": "م. كريم ربيع",
+  "image_license": "",
+  "image_source": "",
+  "image_shows": "إصابة على ساق الفاصوليا",
+  "image_note": "",
+  "images": [
+   {
+    "path": "images/disease-crops/bean-fly.webp?v=622",
+    "label": "إصابة على ساق الفاصوليا",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   }
+  ],
+  "sources": [],
+  "gaps": [
+   "الأعراض وظروف الظهور والمكافحة مش مكتوبة في بيانات الموقع للمرض ده — الموجود صور من المهندس كريم ربيع."
+  ],
+  "status": "صور فقط"
+ },
+ {
+  "id": "capnodis_borer",
+  "name": "حفار ساق اللوزيات (الكابنودس)",
+  "aliases": [
+   "الكابنودس",
+   "حفار ساق الخوخ",
+   "Capnodis tenebrionis"
+  ],
+  "name_en": "Peach flat-headed root borer",
+  "scientific": "Capnodis tenebrionis",
+  "type": "حشرة",
+  "crops": [
+   "الخوخ",
+   "المشمش",
+   "اللوز"
+  ],
+  "symptoms": "",
+  "timing": "",
+  "control": {},
+  "actives": [],
+  "products": [],
+  "image": "images/disease-crops/capnodis-tenebrionis.webp?v=622",
+  "image_credit": "م. كريم ربيع",
+  "image_license": "",
+  "image_source": "",
+  "image_shows": "الحشرة البالغة على إيد في بستان أشجار ميتة",
+  "image_note": "",
+  "images": [
+   {
+    "path": "images/disease-crops/capnodis-tenebrionis.webp?v=622",
+    "label": "الحشرة البالغة",
+    "credit": "م. كريم ربيع",
+    "license": "",
+    "source": "",
+    "note": ""
+   }
+  ],
+  "sources": [],
+  "gaps": [
+   "الأعراض وظروف الظهور والمكافحة مش مكتوبة في بيانات الموقع للمرض ده — الموجود صور من المهندس كريم ربيع."
+  ],
+  "status": "صور فقط"
  }
 ]

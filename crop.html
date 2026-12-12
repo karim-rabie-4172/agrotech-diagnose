@@ -391,7 +391,7 @@
   var WEEDS={}, CC={}, GROWTH=[];
   function jget(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()});}
   function jget2(u){return jget(u).catch(function(){return new Promise(function(res){setTimeout(res,600)}).then(function(){return jget(u+(u.indexOf('?')>-1?'&':'?')+'r='+Date.now())})}).catch(function(){return jget('/agrotech-diagnose/'+u.replace(/^\/+/, ''))});}
-  Promise.all([jget2('data/crop-content.json?v=568').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}}),jget2('data/growth.json?v=567').catch(function(){return {sections:[]}}),jget2('data/actives-ar.json?v=567').catch(function(){return {}})]).then(function(res){
+  Promise.all([jget2('data/crop-content.json?v=622').catch(function(){return {}}), jget2('data/crops.json?v=567').catch(function(){try{var c=JSON.parse(localStorage.getItem('agrotech.crops')||'null');if(c&&c.length)return c;}catch(e){}throw 0;}),jget2('data/crop-weeds.json?v=567').catch(function(){return {}}),jget2('data/growth.json?v=567').catch(function(){return {sections:[]}}),jget2('data/actives-ar.json?v=567').catch(function(){return {}})]).then(function(res){
     var crops=res[1]; CC=res[0]||{};
     try{localStorage.setItem('agrotech.crops',JSON.stringify(crops));}catch(e){} WEEDS=res[2]||{}; GROWTH=(res[3]&&res[3].sections)||[]; ACTAR=res[4]||{};
     var key=new URLSearchParams(location.search).get('c');

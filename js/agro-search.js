@@ -135,11 +135,11 @@
       fetch('data/rates.json').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/actives-ar.json?v=492').then(function(r){return r.json()}).catch(function(){return {}}),
       fetch('data/nutrients.json?v=492').then(function(r){return r.json()}).catch(function(){return []}),
-      fetch('data/disease-images.json?v=492').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/disease-images.json?v=622').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/growth.json?v=492').then(function(r){return r.json()}).catch(function(){return {sections:[]}}),
       fetch('data/crops.json?v=492').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/nutrient-images.json?v=492').then(function(r){return r.json()}).catch(function(){return {items:[]}}),
-      fetch('data/extra-pests.json?v=492').then(function(r){return r.json()}).catch(function(){return []}),
+      fetch('data/extra-pests.json?v=622').then(function(r){return r.json()}).catch(function(){return []}),
       fetch('data/book2026.json?v=492').then(function(r){return r.json()}).catch(function(){return {products:[]}})
     ]).then(function(a){
       var lib=(a[0]||[]).map(normRow), oldR=(a[1]||[]);
