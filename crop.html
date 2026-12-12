@@ -202,17 +202,28 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     }
     return out.join(' + ');
   }
+  function doseText(d){
+    if (!d || typeof d !== 'object') return '';
+    var bits = [], rate = (d.rate==null?'':String(d.rate)).trim(), unit = (d.unit||'').trim(), prod = (d.product||'').trim();
+    if (rate) bits.push((rate + (unit ? ' '+unit : '')).trim());
+    if (prod) bits.push('('+prod+')');
+    var line = bits.join(' ');
+    if (d.phi != null && d.phi !== '' && d.phi !== 0 && d.phi !== '0') line = (line ? line + ' — ' : '') + 'فترة أمان '+d.phi+' أيام';
+    var reg = (d.registered_on||[]).filter(function(x){return x && String(x).trim();});
+    if (reg.length) line = (line ? line + ' — ' : '') + 'مسجل على: ' + reg.join('، ');
+    return line ? 'المعدل المسجل: ' + line : '';
+  }
   function effBlock(e){
     var ef = e.efficacy, le = e.actives_effective, title, acts = [], text = '', note = '';
     if (ef && typeof ef === 'object'){
       title = ef.title || 'مواد فعالة بتكافح المرض ده';
       acts = (ef.actives||[]).filter(function(x){return x&&typeof x==='object'}).map(function(x){
-        return {ar:x.active_ar||'', a:x.active||'', g:(x.group||[]), c:(x.crops_registered||[])};});
+        return {ar:x.active_ar||'', a:x.active||'', g:(x.group||[]), c:(x.crops_registered||[]), d:x.dose||null};});
       text = ef.text || ''; note = ef.note || '';
     } else if (le && le.length){
       title = 'مواد فعالة بتكافح المرض ده';
       acts = le.filter(function(x){return x&&typeof x==='object'}).map(function(x){
-        return {ar:'', a:x.active||'', g:[], c:(x.registered_on||[])};});
+        return {ar:'', a:x.active||'', g:[], c:(x.registered_on||[]), d:null};});
       note = e.actives_effective_note || '';
     } else if (le && le.length === 0){
       title = 'مواد فعالة بتكافح المرض ده'; note = e.actives_effective_note || '';
@@ -228,7 +239,10 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
       else if (a.a) bits.push(a.a);
       if (a.g && a.g.length) bits.push(a.g.join(' · '));
       if (a.c && a.c.length) bits.push('مسجّلة على: ' + a.c.join('، '));
-      return '<li style="margin:0 0 4px">'+esc(bits.join(' — '))+'</li>';
+      var dl = doseText(a.d);
+      return '<li style="margin:0 0 4px">'+esc(bits.join(' — '))
+        + (dl ? '<span style="display:block;font-size:11px;opacity:.9;padding-top:2px">'+esc(dl)+'</span>' : '')
+        + '</li>';
     }).join('');
     if (!acts.length && text) body = '<li style="margin:0 0 4px">'+esc(text)+'</li>';
     return '<span class="cc-h">'+esc(title)+'</span>'

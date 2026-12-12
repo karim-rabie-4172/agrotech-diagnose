@@ -62,7 +62,8 @@ def efficacy_of(e):
             acts.append({'a': str(x.get('active') or '').strip(),
                          'ar': str(x.get('active_ar') or '').strip(),
                          'g': [str(g).strip() for g in (x.get('group') or []) if str(g).strip()],
-                         'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()]})
+                         'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()],
+                         'dose': x.get('dose')})
         return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
                 'text': str(ef.get('text') or '').strip(), 'note': str(ef.get('note') or '').strip(),
                 'legacy': False}
@@ -77,6 +78,29 @@ def efficacy_of(e):
         return {'title': EFF_TITLE, 'actives': acts, 'text': '',
                 'note': str(e.get('actives_effective_note') or '').strip(), 'legacy': True}
     return None
+
+
+
+def dose_line(d):
+    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش dose."""
+    if not isinstance(d, dict):
+        return ''
+    bits = []
+    rate = str(d.get('rate') or '').strip()
+    unit = str(d.get('unit') or '').strip()
+    prod = str(d.get('product') or '').strip()
+    if rate:
+        bits.append((rate + (' ' + unit if unit else '')).strip())
+    if prod:
+        bits.append('(%s)' % prod)
+    line = ' '.join(bits)
+    phi = d.get('phi')
+    if phi not in (None, '', 0, '0'):
+        line = (line + ' — ' if line else '') + 'فترة أمان %s أيام' % phi
+    reg = [str(x).strip() for x in (d.get('registered_on') or []) if str(x).strip()]
+    if reg:
+        line = (line + ' — ' if line else '') + 'مسجل على: ' + '، '.join(reg)
+    return ('المعدل المسجل: ' + line) if line else ''
 
 
 def eff_html(e, acts_fallback=None, compact=False):
@@ -96,6 +120,9 @@ def eff_html(e, acts_fallback=None, compact=False):
                 bits.append('مسجّلة على: ' + '، '.join(a['c'][:6]))
             if bits:
                 rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(' — '.join(bits)))
+            _dl = dose_line(a.get('dose'))
+            if _dl:
+                rows.append('<span style="display:block;padding:0 0 3px 10px;font-size:10.8px;opacity:.9">%s</span>' % esc(_dl))
         more = ''
         if compact and len(ef['actives']) > 3:
             more = '<span style="display:block;opacity:.75">+%d مادة كمان</span>' % (len(ef['actives']) - 3)

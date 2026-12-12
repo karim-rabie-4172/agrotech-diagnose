@@ -59,6 +59,29 @@ def srcset_for(p):
 EFF_TITLE = 'مواد فعالة بتكافح المرض ده'
 
 
+
+def dose_line(d):
+    """سطر المعدل المسجل تحت المادة. بيرجع '' لو مفيش dose."""
+    if not isinstance(d, dict):
+        return ''
+    bits = []
+    rate = str(d.get('rate') or '').strip()
+    unit = str(d.get('unit') or '').strip()
+    prod = str(d.get('product') or '').strip()
+    if rate:
+        bits.append((rate + (' ' + unit if unit else '')).strip())
+    if prod:
+        bits.append('(%s)' % prod)
+    line = ' '.join(bits)
+    phi = d.get('phi')
+    if phi not in (None, '', 0, '0'):
+        line = (line + ' — ' if line else '') + 'فترة أمان %s أيام' % phi
+    reg = [str(x).strip() for x in (d.get('registered_on') or []) if str(x).strip()]
+    if reg:
+        line = (line + ' — ' if line else '') + 'مسجل على: ' + '، '.join(reg)
+    return ('المعدل المسجل: ' + line) if line else ''
+
+
 def efficacy_of(e):
     """يقرأ efficacy الجديد، ولو مش موجود يرجع للمفاتيح القديمة actives_effective."""
     ef = e.get('efficacy')
@@ -70,7 +93,8 @@ def efficacy_of(e):
             acts.append({'a': str(x.get('active') or '').strip(),
                          'ar': str(x.get('active_ar') or '').strip(),
                          'g': [str(g).strip() for g in (x.get('group') or []) if str(g).strip()],
-                         'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()]})
+                         'c': [str(c).strip() for c in (x.get('crops_registered') or []) if str(c).strip()],
+                         'dose': x.get('dose')})
         return {'title': str(ef.get('title') or EFF_TITLE).strip(), 'actives': acts,
                 'text': str(ef.get('text') or '').strip(), 'note': str(ef.get('note') or '').strip(),
                 'legacy': False}
@@ -221,7 +245,7 @@ for key, crop in CONTENT.items():
             'w': img_w(img),
             'h': img_h(img),
             'ss': srcset_for(img),
-            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'g': a['g'], 'c': a['c'][:4]} for a in _x['actives'][:4]], 'x': _x['text'][:300], 'n': _x['note'], 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
+            'ef': (lambda _x: ({'t': _x['title'], 'a': [{'ar': a['ar'], 'a': a['a'], 'g': a['g'], 'c': a['c'][:4], 'd': dose_line(a.get('dose'))} for a in _x['actives'][:4]], 'x': _x['text'][:300], 'n': _x['note'], 'n_act': len(_x['actives']), 'lg': _x['legacy']} if _x else None))(efficacy_of(e)),
         })
         if src_name:
             d = sources.setdefault(src_name, {'n': 0, 'crops': set()})
@@ -404,7 +428,8 @@ function card(d){
       else if (a.a) bits.push(a.a);
       if (a.g && a.g.length) bits.push(a.g.join(' · '));
       if (a.c && a.c.length) bits.push('مسجّلة على: ' + a.c.join('، '));
-      return '<span style="display:block;padding:1px 0">• ' + esc(bits.join(' — ')) + '</span>';
+      return '<span style="display:block;padding:1px 0">• ' + esc(bits.join(' — ')) + '</span>'
+        + (a.d ? '<span style="display:block;padding:0 0 3px 10px;font-size:10.5px;opacity:.9">' + esc(a.d) + '</span>' : '');
     }).join('');
     var more = (d.ef.n_act > (d.ef.a || []).length) ? '<span style="display:block;opacity:.75">+' + (d.ef.n_act - d.ef.a.length) + ' مادة كمان</span>' : '';
     var body = rows || (d.ef.x ? '<span style="display:block">' + esc(d.ef.x) + '</span>' : '');
