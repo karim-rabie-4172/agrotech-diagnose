@@ -599,7 +599,7 @@ def build(key):
         if gkey not in gmap:
             gmap[gkey] = {'trade': r.get('trade'), 'active': r.get('active'), 'rows': []}
             groups.append(gmap[gkey])
-        gmap[gkey]['rows'].append({'raw': raw, 'value': r.get('value'), 'unit': r.get('unit'),
+        gmap[gkey]['rows'].append({'trade': r.get('trade'), 'raw': raw, 'value': r.get('value'), 'unit': r.get('unit'),
                                   'basis': r.get('basis') or '', 'kind': kind, 'phi': r.get('phi')})
     gal_items = []
     for _g in (cc.get('gallery') or []):
