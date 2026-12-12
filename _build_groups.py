@@ -24,6 +24,18 @@ def ar(n):
     return str(n).translate(AR)
 
 
+def is_reg(g):
+    if 'registered' in g:
+        return bool(g.get('registered'))
+    return bool(g.get('trade_names') or g.get('products_count'))
+
+
+def reg_badge(g):
+    if is_reg(g):
+        return '<span class="badge ok">مسجّل في التوصيات ٢٠٢٦</span>'
+    return '<span class="badge no">مفيش مستحضر مسجّل في مصر</span>'
+
+
 def slug(code):
     return re.sub(r'[^a-z0-9]+', '-', str(code).lower()).strip('-')
 
@@ -79,6 +91,10 @@ th{background:#f4f1e6;font-weight:900}
 footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
 footer b{color:#fff}
 .note{font-size:12.5px;color:#4d6156}
+.fbtn{background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:6px 12px;font-family:inherit;font-weight:800;font-size:12px;color:#0b2e22;margin:0 0 10px 0;cursor:pointer}
+.fbtn.on{background:#0b2e22;color:#f4e4b6;border-color:#0b2e22}
+.card[hidden]{display:none}
+.ok{background:#eef3ea;color:#2c5a48}.no{background:#f1efe7;color:#7a6b4d}
 '''
 
 HEAD = '''<!DOCTYPE html>
@@ -152,16 +168,26 @@ for sysname, path in SRC.items():
     for g in groups:
         fn = 'group-%s-%s.html' % (sysname.lower(), slug(g.get('code')))
         cards.append(
-            '<a class="card" href="%s"><span class="code" style="background:%s">%s</span>'
-            '<span class="cb"><b>%s</b><p>%s</p><p>%s مستحضر · %s</p></span></a>' % (
-                fn, acc, esc(g.get('code')), esc(g.get('name_ar')), esc(g.get('name_en')),
-                ar(g.get('products_count') or 0), risk_badge(g.get('resistance_risk'))))
+            '<a class="card" href="%s" data-reg="%d"><span class="code" style="background:%s">%s</span>'
+            '<span class="cb"><b>%s</b><p>%s</p><p>%s%s</p></span></a>' % (
+                fn, 1 if is_reg(g) else 0, acc, esc(g.get('code')), esc(g.get('name_ar')), esc(g.get('name_en')),
+                reg_badge(g),
+                (risk_badge(g.get('resistance_risk')) if g.get('resistance_risk') else '')))
+    nreg = sum(1 for g in groups if is_reg(g))
+    filt = ('<div style="margin:0 0 12px"><button class="fbtn on" data-f="all">الكل (%s)</button> '
+            '<button class="fbtn" data-f="1">مسجّل في التوصيات ٢٠٢٦ (%s)</button> '
+            '<button class="fbtn" data-f="0">مفيش مستحضر مسجّل في مصر (%s)</button></div>') % (
+        ar(len(groups)), ar(nreg), ar(len(groups) - nreg))
+    js = ("<script>document.querySelectorAll('.fbtn').forEach(function(b){b.onclick=function(){"
+          "document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');"
+          "var f=b.getAttribute('data-f');document.querySelectorAll('.card').forEach(function(c){"
+          "c.hidden=(f!=='all'&&c.getAttribute('data-reg')!==f)})}});</script>")
     body = ('<main><div class="w"><h1>%s</h1><p class="sub">%s مجموعة · كل مجموعة بصفحة لوحدها فيها الشرح والمواد الفعالة '
-            'والمستحضرات والمحاصيل المستهدفة.<br>المصدر: %s · المستحضرات: %s</p><div class="grid">%s</div></div></main>') % (
+            'والمستحضرات والمحاصيل المستهدفة.<br>المصدر: %s · المستحضرات: %s</p>%s<div class="grid">%s</div>%s</div></main>') % (
         TITLE[sysname], ar(len(groups)),
         esc((d.get('source') or {}).get('name') or ''),
         esc((d.get('products_source') or {}).get('name') or ''),
-        ''.join(cards))
+        filt, ''.join(cards), js)
     page = HEAD % (TITLE[sysname], TITLE[sysname] + ' — كل مجموعة بصفحتها', CSS) + body + FOOT
     fn = '%s.html' % sysname.lower()
     io.open(fn, 'w', encoding='utf-8').write(page)
@@ -208,6 +234,10 @@ for sysname, path in SRC.items():
             blocks.append('<div class="blk"><h2>ملاحظة مصر</h2><p class="note">%s</p></div>' % esc(g.get('egypt_note')))
         legacy = g.get('legacy_code')
         sub = esc(g.get('name_en')) + (' · الكود القديم: %s' % esc(legacy) if legacy else '')
+        blocks.insert(0, '<div class="blk">%s</div>' % reg_badge(g))
+        if not is_reg(g):
+            blocks.insert(1, '<div class="blk"><h2>المستحضرات</h2><p class="note">مفيش مستحضر مسجّل للمجموعة دي في '
+                             'كتاب التوصيات المعتمدة ٢٠٢٦، فمفيش أسماء تجارية مصرية أو معدلات هنا. الشرح العلمي بس.</p></div>')
         body = ('<main><div class="w"><p class="sub" style="margin-top:14px"><a href="%s.html">%s</a> › %s</p>'
                 '<h1>%s — %s</h1><p class="sub">%s</p>%s%s</div></main>') % (
             sysname.lower(), sysname, esc(g.get('code')),
