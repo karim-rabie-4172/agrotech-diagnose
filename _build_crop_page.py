@@ -5,6 +5,7 @@
 import json, io, os, re, html, sys
 
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
+RATES = json.load(io.open('data/rates-parsed.json', encoding='utf-8'))
 LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 
@@ -216,40 +217,25 @@ def clean_entries(ents):
 
 
 FOLD_CSS = ('<style>'
+            '.t-fold{background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;margin:0 0 10px;'
+            'box-shadow:0 6px 18px -16px rgba(0,0,0,.5);overflow:hidden}'
+            '.t-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;'
+            'padding:14px 16px;font-size:16px;font-weight:900;color:#0b2e22}'
+            '.t-fold>summary::-webkit-details-marker{display:none}'
+            '.t-fold>summary .num{background:#c8a24a;color:#1d1503;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:900}'
+            '.t-fold>summary:after{content:"\\25BC";margin-inline-start:auto;font-size:12px;color:#5d6b60}'
+            '.t-fold[open]>summary{background:#0b2e22;color:#f4e4b6}'
+            '.t-fold[open]>summary:after{content:"\\25B2";color:#f4e4b6}'
+            '.t-fold-in{padding:10px 14px 14px}'
             '.t-sec>.w>h2{display:none}'
-            '.t-foldbtn{width:100%;display:flex;align-items:center;gap:10px;justify-content:space-between;'
-            'text-align:right;background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;padding:14px 16px;'
-            'font-family:inherit;font-size:16px;font-weight:900;color:#0b2e22;cursor:pointer;margin:0 0 10px;'
-            'box-shadow:0 6px 18px -16px rgba(0,0,0,.5)}'
-            '.t-foldbtn .num{background:#c8a24a;color:#1d1503;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:900}'
-            '.t-foldbtn .arw{margin-inline-start:auto;font-size:12px;color:#5d6b60}'
-            '.t-foldbtn.on{background:#0b2e22;border-color:#0b2e22;color:#f4e4b6}'
-            '.t-foldbtn.on .num{background:#c8a24a;color:#1d1503}'
-            '.t-foldbody{padding:2px 2px 8px}'
             '</style>')
 
 FOLD_JS = ('<script>(function(){'
-           'function open(sec,btn,body){body.hidden=false;btn.classList.add("on");btn.setAttribute("aria-expanded","true");}'
-           '[].forEach.call(document.querySelectorAll("section.t-sec"),function(sec){'
-           'var h2=sec.querySelector("h2"); if(!h2) return;'
-           'var btn=document.createElement("button"); btn.type="button"; btn.className="t-foldbtn";'
-           'btn.setAttribute("aria-expanded","false");'
-           'btn.innerHTML=h2.innerHTML+"<span class=\\"arw\\">▼</span>";'
-           'var body=document.createElement("div"); body.className="t-foldbody"; body.hidden=true;'
-           'var n=h2.nextSibling; while(n){var nx=n.nextSibling; body.appendChild(n); n=nx;}'
-           'h2.parentNode.insertBefore(btn,h2.nextSibling);'
-           'h2.parentNode.insertBefore(body,btn.nextSibling); h2.parentNode.removeChild(h2);'
-           'btn.addEventListener("click",function(){'
-           'if(body.hidden){open(sec,btn,body);}else{body.hidden=true;btn.classList.remove("on");btn.setAttribute("aria-expanded","false");}'
-           '});'
-           'sec.__fold={btn:btn,body:body};'
-           '});'
-           'function openHash(){var h=(location.hash||"").replace("#",""); if(!h) return;'
-           'var el=document.getElementById(h); if(!el) return;'
-           'var sec=el.closest?el.closest("section.t-sec"):null; if(sec&&sec.__fold){open(sec,sec.__fold.btn,sec.__fold.body);}'
-           '}'
-           'window.addEventListener("hashchange",openHash); openHash();'
-           '})();</script>')
+           'function openHash(){var h=(location.hash||"").replace("#","");if(!h)return;'
+           'var el=document.getElementById(h);if(!el)return;'
+           'var sec=el.closest?el.closest("section.t-sec"):null;if(!sec)return;'
+           'var d=sec.querySelector("details.t-fold");if(d)d.open=true;}'
+           'window.addEventListener("hashchange",openHash);openHash();})();</script>')
 
 
 CALC_CSS = ('<style>'
@@ -258,54 +244,81 @@ CALC_CSS = ('<style>'
             '.t-calc select,.t-calc input{width:100%;box-sizing:border-box;min-height:46px;border:1.5px solid #dcd7c6;'
             'border-radius:12px;padding:9px 11px;font-family:inherit;font-size:14px;color:#0b2e22;background:#fdfcf7}'
             '.t-calc-out{background:#f4f1e6;border:1px solid #e2ded0;border-radius:12px;padding:11px 12px;'
-            'font-size:13.5px;line-height:1.9;color:#0b2e22}'
-            '.t-calc-out b{color:#0b2e22}'
+            'font-size:13.5px;line-height:1.95;color:#0b2e22}'
             '.t-calc-out .warn{color:#8a5a00;font-weight:800}'
+            '.t-variant{display:flex;gap:8px;flex-wrap:wrap}'
+            '.t-variant label{display:flex;align-items:center;gap:6px;background:#fdfcf7;border:1.5px solid #dcd7c6;'
+            'border-radius:999px;padding:7px 12px;font-size:12.5px;font-weight:800;cursor:pointer}'
+            '.t-variant input{width:auto;min-height:0}'
             '.t-comp{display:block;font-size:11px;color:#6b7a70;font-weight:700;margin-top:2px}'
             '</style>')
 
 CALC_JS = ('<script>(function(){'
            'var sel=document.getElementById("tc-prod"),tank=document.getElementById("tc-tank"),'
-           'fw=document.getElementById("tc-fw"),fww=document.getElementById("tc-fw-wrap"),out=document.getElementById("tc-out");'
+           'area=document.getElementById("tc-area"),areaw=document.getElementById("tc-area-wrap"),'
+           'fw=document.getElementById("tc-fw"),fww=document.getElementById("tc-fw-wrap"),'
+           'varw=document.getElementById("tc-var-wrap"),out=document.getElementById("tc-out");'
            'if(!sel||!tank||!out) return;'
-           'function ar2en(x){return String(x||"").replace(/[\\u0660-\\u0669]/g,function(d){return "\\u0660\\u0661\\u0662\\u0663\\u0664\\u0665\\u0666\\u0667\\u0668\\u0669".indexOf(d);});}'
-           'function parseRate(t){'
-           'var s=ar2en(t).replace(/\\u0663/g,"3");'
-           'var m=s.match(/([0-9]+(?:[.,][0-9]+)?)\\s*(سم3|سم\\u00b3|جم|جرام|كجم|كيلو|لتر|مل)/);'
-           'if(!m) return null;'
-           'var v=parseFloat(m[1].replace(",","."));var u=m[2];'
-           'if(u==="سم3"||u==="سم\\u00b3") u="سم3";'
-           'var per="";'
-           'if(/فدان/.test(s)) per="feddan";'
-           'else if(/100\\s*لتر/.test(s)) per="100L";'
-           'else if(/لتر\\s*ماء/.test(s)) per="L";'
-           'return {v:v,u:u,per:per,raw:t};'
-           '}'
+           'function num(x){var v=parseFloat(String(x||"").replace(/[\\u0660-\\u0669]/g,function(d){return "\\u0660\\u0661\\u0662\\u0663\\u0664\\u0665\\u0666\\u0667\\u0668\\u0669".indexOf(d);}).replace(",","."));return isFinite(v)?v:NaN;}'
            'function fmt(n){return (Math.round(n*100)/100).toString();}'
+           'function rows(){var o=sel.options[sel.selectedIndex];if(!o) return [];try{return JSON.parse(o.getAttribute("data-rows")||"[]");}catch(e){return [];}}'
+           'function pickVariant(rs){'
+           'var kinds=[];rs.forEach(function(r){if(r.kind&&kinds.indexOf(r.kind)<0)kinds.push(r.kind);});'
+           'if(varw){varw.innerHTML="";varw.hidden=kinds.length<2;}'
+           'if(kinds.length<2){return rs[0];}'
+           'var html="";kinds.forEach(function(k,i){html+="<label><input type=\\"radio\\" name=\\"tc-var\\" value=\\""+k+"\\""+(i===0?" checked":"")+">"+k+"</label>";});'
+           'varw.innerHTML="<span style=\\"font-size:12.5px;font-weight:800;color:#0b2e22\\">المعدل فيه أكتر من حالة — اختار:</span><div class=\\"t-variant\\">"+html+"</div>";'
+           'varw.querySelectorAll("input").forEach(function(r){r.addEventListener("change",calc);});'
+           'return rs[0];'
+           '}'
+           'function chosen(rs){var r=document.querySelector("input[name=tc-var]:checked");if(!r) return rs[0];var k=r.value;'
+           'for(var i=0;i<rs.length;i++){if(rs[i].kind===k) return rs[i];}return rs[0];}'
            'function calc(){'
-           'var o=sel.options[sel.selectedIndex];if(!o) return;'
-           'var rate=o.getAttribute("data-rate")||"";var name=o.textContent.trim();'
-           'var r=parseRate(rate);var T=parseFloat(ar2en(tank.value));'
-           'if(!r){out.innerHTML="<span class=\\"warn\\">المعدل المسجّل («"+rate+"») مش قابل للتحويل لكمية. راجع ملصق العبوة.</span>";return;}'
-           'if(!(T>0)){out.innerHTML="اكتب كمية الماء في التانك باللتر.";return;}'
-           'if(r.per==="100L"||r.per==="L"){'
-           'var base=(r.per==="100L")?100:1;'
-           'var amount=r.v*T/base;'
-           'out.innerHTML="<b>"+name+"</b><br>المعدل المسجّل: "+rate+"<br>كمية المبيد للتانك: <b>"+fmt(amount)+" "+r.u+"</b> في "+fmt(T)+" لتر ماء.";'
-           '}else if(r.per==="feddan"){'
-           'var W=parseFloat(ar2en(fw&&fw.value));'
-           'if(W>0){var fd=T/W;var amt=r.v*fd;'
-           'out.innerHTML="<b>"+name+"</b><br>المعدل المسجّل: "+rate+"<br>تانك "+fmt(T)+" لتر على أساس "+fmt(W)+" لتر ماء للفدان يغطي <b>"+fmt(fd)+" فدان</b>، وتحتاج <b>"+fmt(amt)+" "+r.u+"</b>.";'
-           '}else{'
-           'out.innerHTML="<b>"+name+"</b><br>المعدل مسجّل بالفدان: <b>"+r.v+" "+r.u+"/فدان</b>. البيانات مفيهاش لتر ماء الفدان، فاكتبه فوق (لو تعرفه) عشان الحاسبة تقولك التانك يكفي كام فدان والكمية المطلوبة.";'
+           'var rs=rows();if(!rs.length){out.innerHTML="<span class=\\"warn\\">مفيش معدل مسجّل للمستحضر ده في البيانات.</span>";return;}'
+           'pickVariant(rs);var r=chosen(rs);'
+           'if(areaw) areaw.hidden=(r.basis!=="perFeddan");'
+           'if(fww) fww.hidden=(r.basis!=="perFeddan");'
+           'if(r.value==null||!r.basis){out.innerHTML="<span class=\\"warn\\">المعدل مش واضح في الجدول — راجع البطاقة.</span><br><span style=\\"font-size:12px\\">المكتوب: "+r.raw+"</span>";return;}'
+           'var T=num(tank.value),A=num(area&&area.value),W=num(fw&&fw.value);'
+           'var head="<b>"+r.trade+"</b><br>المعدل المسجّل: "+r.raw+"<br>";'
+           'if(r.basis==="per100L"){'
+           'if(!(T>0)){out.innerHTML=head+"اكتب لتر الماء في التانك.";return;}'
+           'var amt=r.value*T/100;'
+           'out.innerHTML=head+"الكمية للتانك: <b>"+fmt(amt)+" "+r.unit+"</b> في "+fmt(T)+" لتر ماء.";'
+           '}else if(r.basis==="perL"){'
+           'if(!(T>0)){out.innerHTML=head+"اكتب لتر الماء في التانك.";return;}'
+           'var amt2=r.value*T;'
+           'out.innerHTML=head+"الكمية للتانك: <b>"+fmt(amt2)+" "+r.unit+"</b> في "+fmt(T)+" لتر ماء.";'
+           '}else if(r.basis==="perFeddan"||r.basis==="perArea"){'
+           'var txt=head;'
+           'if(A>0){var amt3=r.value*A;txt+="المساحة المدخلة "+fmt(A)+" فدان → الكمية: <b>"+fmt(amt3)+" "+r.unit+"</b>.";}'
+           'else if(W>0){var fd=T/W;txt+="تانك "+fmt(T)+" لتر على أساس "+fmt(W)+" لتر ماء للفدان يغطي تقريبًا <b>"+fmt(fd)+" فدان</b>، وتحتاج <b>"+fmt(r.value*fd)+" "+r.unit+"</b> (تقديري — مساحة الرش مش مدخلة).";}'
+           'else{txt+="المعدل مسجّل للمساحة ("+r.value+" "+r.unit+"). اكتب مساحة الرش بالفدان، أو لتر ماء الفدان، عشان تطلع الكمية — البيانات مفيهاش لتر ماء الفدان فمش بنخمّن.";}'
+           'out.innerHTML=txt;'
+           '}else{out.innerHTML=head+"<span class=\\"warn\\">المعدل مش واضح في الجدول — راجع البطاقة.</span>";}'
            '}'
-           '}else{out.innerHTML="<span class=\\"warn\\">المعدل المسجّل («"+rate+"») مكتوب من غير وحدة مساحة أو ماء، مش بنخمّن. راجع ملصق العبوة.</span>";}'
-           '}'
-           'sel.addEventListener("change",function(){var o=sel.options[sel.selectedIndex];var rr=o?o.getAttribute("data-rate")||"":"";'
-           'if(fww) fww.hidden=!/فدان/.test(rr);calc();});'
-           'tank.addEventListener("input",calc);if(fw) fw.addEventListener("input",calc);'
-           'sel.dispatchEvent(new Event("change"));'
+           'sel.addEventListener("change",function(){tank.value=tank.value;calc();});'
+           'tank.addEventListener("input",calc);if(area) area.addEventListener("input",calc);if(fw) fw.addEventListener("input",calc);'
+           'calc();'
            '})();</script>')
+
+
+def fold_sec(sec):
+    """يحوّل القسم لـ<details> مقفول في الـHTML نفسه — مش معتمد على JS."""
+    if not sec or 'class="t-sec"' not in sec:
+        return sec
+    m = re.search(r'<h2[^>]*>(.*?)</h2>', sec, re.S)
+    if not m:
+        return sec
+    inner = m.group(1).strip()
+    sec = (sec[:m.start()]
+           + '<details class="t-fold"><summary>' + inner + '</summary><div class="t-fold-in">'
+           + sec[m.end():])
+    tail = '</div></section>'
+    idx = sec.rfind(tail)
+    if idx > -1:
+        sec = sec[:idx] + '</div></details></div></section>' + sec[idx + len(tail):]
+    return sec
 
 
 def build(key):
@@ -550,37 +563,48 @@ def build(key):
                 n_ent=len(ents), n_lib=len(lib), stat_d=stat_d, stat_p=stat_p,
                 phi_min=min(phis) if phis else '—', phi_max=max(phis) if phis else '—',
                 sym_cards=''.join(sym_cards), cycle_cards=''.join(cycle_cards), prog=''.join(prog),
-                mistakes_block=mistakes_block, nav_mistakes=nav_mistakes, num_check=num_check,
-                sec_sym=sec_sym, sec_cycle=sec_cycle, sec_prog=sec_prog, sec_check=sec_check,
+                mistakes_block=fold_sec(mistakes_block), nav_mistakes=nav_mistakes, num_check=num_check,
+                sec_sym=fold_sec(sec_sym), sec_cycle=fold_sec(sec_cycle), sec_prog=fold_sec(sec_prog),
+                sec_check=fold_sec(sec_check),
                 nav_sym=nav_sym, nav_cycle=nav_cycle, nav_prog=nav_prog,
                 title_tail=title_tail,
                 checks=checks, pdfs=pdfs_html,
                 pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})))
     for k, v in VALS.items():
         page = page.replace('@@%s@@' % k, str(v))
-    rows = []
-    _seen = set()
-    for r in lib:
-        if not r.get('rate'):
-            continue
-        _k = (r.get('trade'), r.get('rate'))
-        if _k in _seen:
-            continue
-        _seen.add(_k)
-        rows.append(r)
-    if rows:
-        opts = ''.join('<option value="%d" data-rate="%s">%s — %s</option>' % (
-            i, esc(r.get('rate')), esc(r.get('trade')), esc(r.get('active'))) for i, r in enumerate(rows))
+    rows = [r for r in RATES if isinstance(r, dict) and r.get('crop') == name and r.get('trade')]
+    groups = []
+    gmap = {}
+    for r in rows:
+        raw = str(r.get('rate_raw') or '')
+        kind = ''
+        if '(صوب)' in raw or 'صوب' in raw:
+            kind = 'صوب'
+        elif '(مكشوف)' in raw or 'مكشوف' in raw:
+            kind = 'مكشوف'
+        gkey = (r.get('trade'), r.get('active'))
+        if gkey not in gmap:
+            gmap[gkey] = {'trade': r.get('trade'), 'active': r.get('active'), 'rows': []}
+            groups.append(gmap[gkey])
+        gmap[gkey]['rows'].append({'raw': raw, 'value': r.get('value'), 'unit': r.get('unit'),
+                                  'basis': r.get('basis') or '', 'kind': kind, 'phi': r.get('phi')})
+    if groups:
+        opts = ''.join('<option value="%d" data-rows="%s">%s — %s</option>' % (
+            i, esc(json.dumps(g['rows'], ensure_ascii=False)), esc(g['trade']), esc(g['active']))
+            for i, g in enumerate(groups))
         calc_sec = ('<section class="t-sec" id="calc"><div class="w">\n'
                     '  <h2><span class="num">%s</span> حاسبة محلول الرش</h2>\n'
-                    '  <p class="lead">اختار المستحضر، اكتب كمية الماء في التانك، والحاسبة تحسب الكمية من المعدل المسجّل في البيانات زي ما هو — مفيش أرقام من عندنا.</p>\n'
+                    '  <p class="lead">اختار المستحضر، اكتب لتر الماء في التانك، والحاسبة تحسب الكمية من المعدل المسجّل في البيانات. مفيش أرقام من عندنا.</p>\n'
                     '  <div class="t-calc">\n'
                     '    <label>المستحضر<select id="tc-prod">%s</select></label>\n'
-                    '    <label>كمية الماء في التانك (لتر)<input id="tc-tank" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 100"></label>\n'
-                    '    <label id="tc-fw-wrap" hidden>لتر ماء للفدان (لو تعرفه)<input id="tc-fw" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 200"></label>\n'
-                    '    <div class="t-calc-out" id="tc-out">اختار مستحضر واكتب كمية الماء.</div>\n'
+                    '    <label>لتر الماء في التانك<input id="tc-tank" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 100"></label>\n'
+                    '    <div id="tc-var-wrap" hidden></div>\n'
+                    '    <label id="tc-area-wrap" hidden>مساحة الرش بالفدان (لو المعدل للمساحة)<input id="tc-area" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 1"></label>\n'
+                    '    <label id="tc-fw-wrap" hidden>لتر ماء الفدان (لو تعرفه — للتغطية التقديرية)<input id="tc-fw" type="number" min="0" step="any" inputmode="decimal" placeholder="مثال: 200"></label>\n'
+                    '    <div class="t-calc-out" id="tc-out">اختار مستحضر واكتب لتر الماء.</div>\n'
                     '  </div>\n'
                     '</div></section>') % ('٦', opts)
+        calc_sec = fold_sec(calc_sec)
         page = page.replace('</body>', CALC_CSS + CALC_JS + FOLD_CSS + FOLD_JS + '\n</body>', 1)
         idx = page.find('</section>', page.find('id="program"'))
         if idx > -1:

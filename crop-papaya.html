@@ -160,19 +160,19 @@ footer a{margin:0 6px}
 
 
 <section class="t-sec" id="program"><div class="w">
-  <h2><span class="num">١</span> برنامج الرش</h2>
+  <details class="t-fold"><summary><span class="num">١</span> برنامج الرش</summary><div class="t-fold-in">
   <p class="lead">مفيش مستحضر مسجّل على الباباظ في بيانات المكتبة لحد دلوقتي. راجع <a href="products.html">دليل المستحضرات</a> وملصق العبوة قبل أي رش.</p>
-</div></section>
+</div></details></div></section>
 
 <section class="t-sec" id="mistakes"><div class="w">
-  <h2><span class="num">٢</span> أخطاء بتتكرر وبتكلف الموسم</h2>
+  <details class="t-fold"><summary><span class="num">٢</span> أخطاء بتتكرر وبتكلف الموسم</summary><div class="t-fold-in">
   <p class="lead">من دليل المحصول على الموقع.</p>
   <ul class="t-mistakes"><li><b>زراعة في أرض سيئة الصرف</b><span>موت الشتلة.</span></li><li><b>زراعة في وقت صقيع</b><span>خسارة كاملة.</span></li><li><b>شتلة من مصدر مجهول</b><span>فيروس تبرقش.</span></li><li><b>ري بماء مالح</b><span>حرق أوراق وضعف.</span></li></ul>
-</div></section>
+</div></details></div></section>
 
 
 <section class="t-sec" id="check"><div class="w">
-  <h2><span class="num">٣</span> قبل ما ترش — أربع أسئلة</h2>
+  <details class="t-fold"><summary><span class="num">٣</span> قبل ما ترش — أربع أسئلة</summary><div class="t-fold-in">
   <p class="lead">الترتيب ده بيوفر فلوس ورشات.</p>
   <div class="t-checks"><a class="t-check" href="diseases-index.html"><b>هل التشخيص صح؟</b><span>ابدأ من العَرَض والصورة قبل اسم المستحضر.</span></a><a class="t-check" href="products.html"><b>هل المستحضر مسجّل على الباباظ؟</b><span>كل مستحضر في الدليل له محصوله ومعدله.</span></a><a class="t-check" href="phi.html"><b>فترة الأمان كام يوم؟</b><span>احسب آخر يوم رش قبل الحصاد.</span></a><a class="t-check" href="mix.html"><b>الخلط صح؟</b><span>قواعد الخلط قبل ما تحط حاجة في التنك.</span></a></div>
   <h3 class="t-pdfs-h">أدلة الباباظ PDF</h3>
@@ -182,7 +182,7 @@ footer a{margin:0 6px}
     المصادر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة واستصلاح الأراضي، إصدار ٢٠٢٥ (صفحات  في بيانات الموقع)، وبيانات صفحات الأمراض في الموقع.
     الأرقام والمعدلات منقولة كما هي؛ اللي مش موجود في البيانات مكتوب «—» ومش بنحسبه بالنيابة.
   </p>
-</div></section>
+</div></details></div></section>
 
 <footer><div class="w">
   <a href="index.html">الرئيسية</a> · <a href="crops.html">فهرس المحاصيل</a> · <a href="products.html">دليل المستحضرات</a> · <a href="phi.html">فترة الأمان</a> · <a href="sitemap.html">خريطة الموقع</a>
@@ -196,6 +196,6 @@ footer a{margin:0 6px}
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/crop-chips.js?v=570"></script>
 <script src="js/wx-chip.js?v=567" defer></script>
-<style>.t-sec>.w>h2{display:none}.t-foldbtn{width:100%;display:flex;align-items:center;gap:10px;justify-content:space-between;text-align:right;background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;padding:14px 16px;font-family:inherit;font-size:16px;font-weight:900;color:#0b2e22;cursor:pointer;margin:0 0 10px;box-shadow:0 6px 18px -16px rgba(0,0,0,.5)}.t-foldbtn .num{background:#c8a24a;color:#1d1503;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:900}.t-foldbtn .arw{margin-inline-start:auto;font-size:12px;color:#5d6b60}.t-foldbtn.on{background:#0b2e22;border-color:#0b2e22;color:#f4e4b6}.t-foldbtn.on .num{background:#c8a24a;color:#1d1503}.t-foldbody{padding:2px 2px 8px}</style><script>(function(){function open(sec,btn,body){body.hidden=false;btn.classList.add("on");btn.setAttribute("aria-expanded","true");}[].forEach.call(document.querySelectorAll("section.t-sec"),function(sec){var h2=sec.querySelector("h2"); if(!h2) return;var btn=document.createElement("button"); btn.type="button"; btn.className="t-foldbtn";btn.setAttribute("aria-expanded","false");btn.innerHTML=h2.innerHTML+"<span class=\"arw\">▼</span>";var body=document.createElement("div"); body.className="t-foldbody"; body.hidden=true;var n=h2.nextSibling; while(n){var nx=n.nextSibling; body.appendChild(n); n=nx;}h2.parentNode.insertBefore(btn,h2.nextSibling);h2.parentNode.insertBefore(body,btn.nextSibling); h2.parentNode.removeChild(h2);btn.addEventListener("click",function(){if(body.hidden){open(sec,btn,body);}else{body.hidden=true;btn.classList.remove("on");btn.setAttribute("aria-expanded","false");}});sec.__fold={btn:btn,body:body};});function openHash(){var h=(location.hash||"").replace("#",""); if(!h) return;var el=document.getElementById(h); if(!el) return;var sec=el.closest?el.closest("section.t-sec"):null; if(sec&&sec.__fold){open(sec,sec.__fold.btn,sec.__fold.body);}}window.addEventListener("hashchange",openHash); openHash();})();</script>
+<style>.t-fold{background:#fff;border:1.5px solid #dcd7c6;border-radius:16px;margin:0 0 10px;box-shadow:0 6px 18px -16px rgba(0,0,0,.5);overflow:hidden}.t-fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 16px;font-size:16px;font-weight:900;color:#0b2e22}.t-fold>summary::-webkit-details-marker{display:none}.t-fold>summary .num{background:#c8a24a;color:#1d1503;border-radius:999px;padding:2px 9px;font-size:13px;font-weight:900}.t-fold>summary:after{content:"\25BC";margin-inline-start:auto;font-size:12px;color:#5d6b60}.t-fold[open]>summary{background:#0b2e22;color:#f4e4b6}.t-fold[open]>summary:after{content:"\25B2";color:#f4e4b6}.t-fold-in{padding:10px 14px 14px}.t-sec>.w>h2{display:none}</style><script>(function(){function openHash(){var h=(location.hash||"").replace("#","");if(!h)return;var el=document.getElementById(h);if(!el)return;var sec=el.closest?el.closest("section.t-sec"):null;if(!sec)return;var d=sec.querySelector("details.t-fold");if(d)d.open=true;}window.addEventListener("hashchange",openHash);openHash();})();</script>
 </body>
 </html>
