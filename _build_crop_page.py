@@ -7,6 +7,14 @@ import json, io, os, re, html, sys
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 RATES = json.load(io.open('data/rates-parsed.json', encoding='utf-8'))
 LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
+try:
+    DMAP = json.load(io.open('data/disease-page-map.json', encoding='utf-8'))
+except Exception:
+    DMAP = {}
+_DREV = {}
+for _c, _m in DMAP.items():
+    for _n, _eid in _m.items():
+        _DREV[(_c, _eid)] = 'disease-%s-%s.html' % (_c, _n)
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
@@ -630,7 +638,7 @@ def build(key):
                     img = _c
                     break
         has_img = ok_img(img)
-        link = 'disease-%s-%s.html' % (key, e['id'].replace('_', '-'))
+        link = _DREV.get((key, e['id'])) or ('disease-%s-%s.html' % (key, e['id'].replace('_', '-')))
         if not os.path.exists(link) and e['name_ar'] in by_text:
             link = by_text[e['name_ar']]
         if not os.path.exists(link):
@@ -894,18 +902,25 @@ def build(key):
     stat_d = sum(v for k, v in kinds.items() if k in DIS_KINDS)
     stat_p = sum(v for k, v in kinds.items() if k in PEST_KINDS)
 
+    _dm = DMAP.get(key) or {}
+    _byname = {x.get('id'): x.get('name_ar') for x in ents}
+    dis_pages_html = ''.join(
+        '<a href="disease-%s-%s.html">%s</a>' % (key, n, esc(_byname.get(_dm[n]) or ('صفحة %s' % n)))
+        for n in sorted(_dm, key=lambda z: int(z))) if _dm else ''
     sec_check = ('<section class="t-sec" id="check"><div class="w">\n'
                  '  <h2><span class="num">%s</span> قبل ما ترش — أربع أسئلة</h2>\n'
                  '  <p class="lead">الترتيب ده بيوفر فلوس ورشات.</p>\n'
                  '  <div class="t-checks">%s</div>\n'
                  '  <h3 class="t-pdfs-h">أدلة %s PDF</h3>\n'
                  '  <div class="t-pdfs">%s</div>\n'
+                 '  <h3 class="t-pdfs-h">صفحات الأمراض التفصيلية</h3>\n'
+                 '  <div class="t-pdfs">%s</div>\n'
                  '  <div class="t-sign"><div><b>م. كريم ربيع</b><span>مهندس مكافحة آفات — اجرو تيك جروب</span></div><div class="mark">%s</div></div>\n'
                  '  <p class="t-src">\n'
                  '    المصادر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة واستصلاح الأراضي، إصدار ٢٠٢٥ (صفحات %s في بيانات الموقع)، وبيانات صفحات الأمراض في الموقع.\n'
                  '    الأرقام والمعدلات منقولة كما هي؛ اللي مش موجود في البيانات مكتوب «—» ومش بنحسبه بالنيابة.\n'
                  '  </p>\n</div></section>' % (
-                     num_check, checks, esc(name), pdfs_html, esc(name.split()[0] if name.split() else name),
+                     num_check, checks, esc(name), pdfs_html, dis_pages_html, esc(name.split()[0] if name.split() else name),
                      '، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')}))))
 
     page = template()

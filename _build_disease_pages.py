@@ -8,6 +8,10 @@ CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 CROP_AR = {c['key']: c['name'] for c in CROPS}
 
 PAGES = [('eggplant', 1, 10), ('lettuce', 1, 10), ('cucumber', 1, 10), ('zucchini', 1, 10)]
+try:
+    MAP = json.load(io.open('data/disease-page-map.json', encoding='utf-8'))
+except Exception:
+    MAP = {}
 
 KIND = {
     'فطري': dict(accent='#2f6d3a', label='مرض فطري', icon='🍄',
@@ -77,13 +81,20 @@ def build(crop, n):
     title = re.sub(r'<[^>]+>', '', h1.group(1)).strip() if h1 else ''
     crop_ar = CROP_AR.get(crop, crop)
     name = title.replace('في ' + crop_ar, '').strip() or title
-    e = find_entry(crop, name) or {}
+    eid = (MAP.get(crop) or {}).get(str(n))
+    e = None
+    if eid:
+        e = next((x for x in ((CONTENT.get(crop) or {}).get('entries') or []) if x.get('id') == eid), None)
+    e = e or find_entry(crop, name) or {}
     k = kind_of(name, e)
     K = KIND[k]
-    rows = [r for r in LIB if r.get('crop') == crop_ar and norm(r.get('pest') or '') == norm(name)]
-    if not rows:
-        rows = [r for r in LIB if r.get('crop') == crop_ar and norm(name) in norm(r.get('pest') or '')]
-    phis = [r['phi'] for r in rows if isinstance(r.get('phi'), int)]
+    ep = [p for p in (e.get('products') or []) if isinstance(p, dict)]
+    rows = []
+    if not ep:
+        rows = [r for r in LIB if r.get('crop') == crop_ar and norm(r.get('pest') or '') == norm(name)]
+        if not rows:
+            rows = [r for r in LIB if r.get('crop') == crop_ar and norm(name) in norm(r.get('pest') or '')]
+    phis = [r['phi'] for r in rows if isinstance(r.get('phi'), int)] + [p['phi'] for p in ep if isinstance(p.get('phi'), int)]
     img = (e.get('img') or '').split('?')[0]
     if not (img and os.path.exists(img)):
         img = 'images/heroes/%s.jpg' % crop
@@ -93,14 +104,27 @@ def build(crop, n):
     if not isinstance(ctrl, dict):
         ctrl = {}
 
-    prod_rows = ''.join(
-        '<tr><td data-l="المستحضر"><b>%s</b></td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td>'
-        '<td data-l="فترة الأمان">%s</td><td data-l="صفحة">%s</td></tr>' % (
-            esc(r.get('trade')), esc(r.get('active')), esc(r.get('rate')),
-            esc(r.get('phi') if r.get('phi') is not None else '—'), esc(r.get('book_page'))) for r in rows[:20])
-    prod_block = ('<div class="tw"><table class="t"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th>'
-                  '<th>فترة الأمان (يوم)</th><th>صفحة التوصيات</th></tr></thead><tbody>%s</tbody></table></div>'
-                  % prod_rows) if rows else '<p class="muted">مفيش مستحضر مسجّل على «%s» نفسه في بيانات المكتبة. راجع <a href="products.html">دليل المستحضرات</a> وملصق العبوة.</p>' % esc(name)
+    if ep:
+        prod_rows = ''.join(
+            '<tr><td data-l="المستحضر"><b>%s</b>%s</td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td>'
+            '<td data-l="فترة الأمان">%s</td><td data-l="صفحة">%s</td></tr>' % (
+                esc(p.get('trade')), (' <span class="t-comp">%s%s</span>' % (esc(p.get('form') or ''), esc((' %s%%' % p['conc']) if p.get('conc') else ''))) if (p.get('form') or p.get('conc')) else '',
+                esc(p.get('active')), esc(p.get('rate')),
+                esc(p.get('phi') if p.get('phi') is not None else '—'), esc(p.get('page'))) for p in ep[:20])
+        prod_block = ('<div class="tw"><table class="t"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th>'
+                      '<th>فترة الأمان (يوم)</th><th>صفحة توصيات 2026</th></tr></thead><tbody>%s</tbody></table></div>'
+                      % prod_rows)
+        if len(ep) > 20:
+            prod_block += '<p class="muted">و%d مستحضر تاني على نفس الآفة في <a href="products.html">دليل المستحضرات</a>.</p>' % (len(ep) - 20)
+    else:
+        prod_rows = ''.join(
+            '<tr><td data-l="المستحضر"><b>%s</b></td><td data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td>'
+            '<td data-l="فترة الأمان">%s</td><td data-l="صفحة">%s</td></tr>' % (
+                esc(r.get('trade')), esc(r.get('active')), esc(r.get('rate')),
+                esc(r.get('phi') if r.get('phi') is not None else '—'), esc(r.get('book_page'))) for r in rows[:20])
+        prod_block = ('<div class="tw"><table class="t"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th>'
+                      '<th>فترة الأمان (يوم)</th><th>صفحة التوصيات</th></tr></thead><tbody>%s</tbody></table></div>'
+                      % prod_rows) if rows else '<p class="muted">مفيش مستحضر مسجّل على «%s» على %s في جدول توصيات 2026. راجع <a href="products.html">دليل المستحضرات</a> وملصق العبوة.</p>' % (esc(name), esc(crop_ar))
 
     chem = ctrl.get('chemical') or ''
     facts = [('المحصول', crop_ar), ('نوع المسبب', K['label']),
@@ -186,7 +210,7 @@ footer a{color:#c8a24a;text-decoration:none;margin-inline-end:10px}
   </div>
   <div class="nav-links"><a href="crop-@@cropkey@@.html">ملف @@crop@@ كامل</a><a href="diseases-index.html">فهرس الأمراض</a><a href="library.html">مكتبة الأمراض</a></div>
   <div class="sign"><div><b>م. كريم ربيع</b><span>مهندس مكافحة آفات — اجرو تيك جروب</span></div><div>@@crop@@</div></div>
-  <p class="muted" style="margin-top:10px">كل الأرقام منقولة من بيانات الموقع (توصيات لجنة مبيدات الآفات الزراعية — إصدار ٢٠٢٥). اللي مش موجود في البيانات مكتوب «—» ومش بنحسبه بالنيابة. راجع ملصق العبوة ورقم التسجيل قبل أي استخدام.</p>
+  <p class="muted" style="margin-top:10px">كل الأرقام منقولة من بيانات الموقع (توصيات لجنة مبيدات الآفات الزراعية — إصدار ٢٠٢٦). اللي مش موجود في البيانات مكتوب «—» ومش بنحسبه بالنيابة. راجع ملصق العبوة ورقم التسجيل قبل أي استخدام.</p>
 </div>
 
 <footer><div class="w"><a href="index.html">الرئيسية</a><a href="crops.html">المحاصيل</a><a href="sections.html">كل الأقسام</a></div></footer>
