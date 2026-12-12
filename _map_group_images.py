@@ -54,11 +54,19 @@ def credit_of(e):
             lic = re.sub(r'^ترخيص\s*:?\s*', '', p).strip()
         elif not base:
             base = p
-    who = photo or base
-    out = who
+    # الشكل المطلوب: المصدر · المصور · الرخصة
     if lic:
-        out = (out + ' · ' + lic) if out else lic
-    return out.strip(' ·—')[:110]
+        m = re.search(r'(\d\.\d)', lic)
+        if 'Creative Commons' in lic or lic.upper().startswith('CC'):
+            lic = 'CC BY ' + (m.group(1) if m else '')
+    bits = []
+    if base:
+        bits.append(base)
+    if photo and photo != base:
+        bits.append(photo)
+    if lic:
+        bits.append(lic)
+    return ' · '.join(bits).strip(' ·—')[:120]
 
 
 def crops_of(g):
