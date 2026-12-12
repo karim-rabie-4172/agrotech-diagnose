@@ -118,6 +118,10 @@ h1{font-size:22px;margin:18px 0 6px}
 .gh span{font-size:12px;font-weight:800;background:#e7efe7;color:#2c5a48;border-radius:999px;padding:2px 10px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
 @media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
+.rf{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:12px 13px}
+.rf b{display:block;font-size:14px;line-height:1.55;margin-bottom:3px}
+.rf p{margin:0 0 4px;font-size:12.5px;color:#4d6156}
+.nolink{display:inline-block;margin-top:4px;font-size:11.5px;font-weight:800;color:#8a8f88;background:#f1efe7;border-radius:999px;padding:5px 11px}
 .bk{display:flex;gap:11px;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:11px}
 .ic{flex:0 0 46px;height:58px;border-radius:9px;background:#0b2e22;color:#f4e4b6;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:900;letter-spacing:.5px}
 .bd{min-width:0;flex:1}
@@ -141,7 +145,12 @@ __CARDS__
 </html>
 '''
 
-page = HTML.replace('__CARDS__', '\n'.join(CARDS))
+refs = ''
+try:
+    refs = io.open('/tmp/refs_section.html', encoding='utf-8').read()
+except Exception:
+    refs = ''
+page = HTML.replace('__CARDS__', '\n'.join(CARDS) + '\n' + refs)
 io.open('books.html', 'w', encoding='utf-8').write(page)
 print('books.html written: %d bytes' % len(page))
 print('groups:', {g: sum(1 for i in items if i['g'] == g) for g, _ in groups})
