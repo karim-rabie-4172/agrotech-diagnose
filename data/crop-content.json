@@ -24790,6 +24790,78 @@
     "img": "images/disease-crops/chickpea-mosaic.jpg",
     "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
     "img_page": 40
+   },
+   {
+    "id": "عفن-القدم-في-الحمص",
+    "name_ar": "عفن القدم في الحمص",
+    "name_en": "Foot rot (chickpea)",
+    "scientific": "Operculella padwickii",
+    "kind": "مرض فطري",
+    "symptoms": "نباتات ميتة بتظهر في بقع أو متفرقة في الحقل.\nالأعراض فوق سطح التربة شبه الفيوزاريوم: تدلي الأعناق والسويقات، لكن الفرق إن التعفن من منطقة الطوق لتحت واضح، وبدون نمو ميسيليوم ظاهر.",
+    "timing": "بيتشجع برطوبة التربة العالية والحرارة المعتدلة، وبينتقل بالتربة والتقاوي.",
+    "control": {
+     "cultural": "تقاوي سليمة، دورة زراعية، تحسين الصرف وتجنب الرطوبة الزائدة، والتخلص من البقايا.",
+     "chemical": "معاملة التقاوي بالمبيدات الفطرية الموصى بها قبل الزراعة."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المرض ده في جداول لجنة المبيدات ٢٠٢٦ للحمص.",
+    "img": "images/disease-crops/chickpea-foot-rot.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 35
+   },
+   {
+    "id": "التضاعف-الفيروسي-في-الحمص",
+    "name_ar": "التضاعف (Proliferation) الفيروسي في الحمص",
+    "name_en": "Proliferation (cucumber mosaic virus)",
+    "scientific": "Cucumber mosaic virus (CMV)",
+    "kind": "فيروس",
+    "symptoms": "نباتات متقزمة ومتفرعة بكثافة (شكل شجيري)، وبتطلع أزهار وقرون قليلة جداً، وكثير منها بيموت قبل ميعاده.\nالمرض بيشتبه مع أمراض فيروسية تانية بتعمل نفس الأعراض.",
+    "timing": "بينتقل بالمن (Aphis craccivora وMyzus persicae)، والنباتات المعزولة اللي حوالينها بقوليات تانية بتجذب المن بتبقى أكتر إصابة.",
+    "control": {
+     "cultural": "تقاوي سليمة، زراعة بعيد عن البقوليات المصابة، ومكافحة الحشائش العائلة.",
+     "chemical": "مكافحة المن الناقل بالمبيدات الموصى بها لتقليل الانتشار."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المرض ده في جداول لجنة المبيدات ٢٠٢٦ للحمص.",
+    "img": "images/disease-crops/chickpea-proliferation.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 41
+   },
+   {
+    "id": "الورقة-الرفيعة-الفيروسية-في-الحمص",
+    "name_ar": "الورقة الرفيعة (Narrow leaf) الفيروسية في الحمص",
+    "name_en": "Narrow leaf (bean yellow mosaic virus)",
+    "scientific": "Bean yellow mosaic virus (BYMV)",
+    "kind": "فيروس",
+    "symptoms": "اصفرار وجفاف النباتات، وأوراق ريشية مشوهة ورفيعة جداً.\nفي النباتات الملقحة صناعياً: التواء البرعم الطرفي بعد ٦–٧ أيام، وبعدها أوراق رفيعة جداً بتطلع من البراعم الجديدة وبتظهر بعد حوالي ١٥ يوم.",
+    "timing": "بينتقل بالمن، والإصابة المبكرة بتأثر على النمو والتزهير.",
+    "control": {
+     "cultural": "تقاوي سليمة، مكافحة الحشائش والعوائل، وزراعة بعيد عن حقول مصابة.",
+     "chemical": "مكافحة المن الناقل لتقليل العدوى."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المرض ده في جداول لجنة المبيدات ٢٠٢٦ للحمص.",
+    "img": "images/disease-crops/chickpea-narrow-leaf.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 42
+   },
+   {
+    "id": "النخر-الفيروسي-في-الحمص",
+    "name_ar": "النخر الفيروسي (Lettuce necrotic yellows) في الحمص",
+    "name_en": "Necrosis (lettuce necrotic yellows virus)",
+    "scientific": "Lettuce necrotic yellows virus (LNYV)",
+    "kind": "فيروس",
+    "symptoms": "الأعراض أوضح على قمم الأفرع الرئيسية والجانبية اللي بتبقى ملتوية، وأحدث الأوراق بيظهر عليها حرق نخرى مبيض عند الطرف.\nالساق وقواعد الأوراق الكبيرة بتظهر عليها بقع بني محمر خصوصاً عند العقد.\nالأعراض على الوريقات بتبدأ كبقع صفراء على العروق وبتكبر لاصفرار عام.",
+    "timing": "المرض محدود الانتشار (مسجّل في أستراليا)، وبينتقل بالمن، والأعراض بتظهر أوضح على القمم النامية.",
+    "control": {
+     "cultural": "تقاوي سليمة، مكافحة الحشائش والعوائل، وزراعة في ميعاد يقل فيه نشاط المن.",
+     "chemical": "مكافحة المن الناقل بالمبيدات الموصى بها."
+    },
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على المرض ده في جداول لجنة المبيدات ٢٠٢٦ للحمص.",
+    "img": "images/disease-crops/chickpea-necrosis-virus.jpg",
+    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
+    "img_page": 43
    }
   ]
  },
