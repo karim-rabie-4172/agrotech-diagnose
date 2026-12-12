@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 383,
+ "total": 386,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5095,6 +5095,36 @@
    "page": "https://gd.eppo.int/taxon/XANTAL/photos",
    "license_status": "clear",
    "note": "EPPO — XANTAL",
+   "verify_url": ""
+  },
+  {
+   "crop": "wheat",
+   "entry": "التفحم-السائب-في-القمح",
+   "file": "images/disease-crops/ustint-eppo.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/USTINT/photos",
+   "license_status": "clear",
+   "note": "EPPO — USTINT",
+   "verify_url": ""
+  },
+  {
+   "crop": "barley",
+   "entry": "تخطيط-الأوراق-في-الشعير",
+   "file": "images/disease-crops/pyrngr-eppo.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/PYRNGR/photos",
+   "license_status": "clear",
+   "note": "EPPO — PYRNGR",
+   "verify_url": ""
+  },
+  {
+   "crop": "chickpea",
+   "entry": "عفن-الطوق-في-الحمص",
+   "file": "images/disease-crops/scloro-eppo.webp",
+   "source": "EPPO Global Database",
+   "page": "https://gd.eppo.int/taxon/SCLORO/photos",
+   "license_status": "clear",
+   "note": "EPPO — SCLORO",
    "verify_url": ""
   }
  ],

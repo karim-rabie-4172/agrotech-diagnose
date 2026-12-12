@@ -82373,10 +82373,17 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/chickpea-collar-rot.jpg",
-    "img_source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-    "img_page": 27,
-    "imgs": [],
+    "img": "images/disease-crops/scloro-eppo.webp",
+    "img_source": "EPPO Global Database — SCLORO — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/SCLORO/photos",
+    "imgs": [
+     {
+      "src": "images/disease-crops/chickpea-collar-rot.jpg",
+      "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
+      "page": "27",
+      "caption": ""
+     }
+    ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على الحمص في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -90002,10 +90009,17 @@
      }
     ],
     "products_note": "المستحضرات دي منقولة من فهرس بيانات الموقع (لجنة مبيدات الآفات الزراعية) بمعدلها وفترة أمانها زي ما هما مكتوبين، وجنب كل مستحضر الآفة المسجل عليها في البيانات. لو الآفة المسجل عليها مختلفة عن آفة الصفحة، يبقى محتاج تأكيد من الجهة الإرشادية قبل الاستخدام. راجع ملصق العبوة والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/disease-crops/barley-leaf-stripe.jpg",
-    "img_source": "AHDB — Barley disease management guide (updated February 2016)",
-    "img_page": 6,
-    "imgs": [],
+    "img": "images/disease-crops/pyrngr-eppo.webp",
+    "img_source": "EPPO Global Database — PYRNGR — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/PYRNGR/photos",
+    "imgs": [
+     {
+      "src": "images/disease-crops/barley-leaf-stripe.jpg",
+      "source": "AHDB — Barley disease management guide (updated February 2016)",
+      "page": "6",
+      "caption": ""
+     }
+    ],
     "actives_note": "مفيش أي مبيد فطري مسجّل على الشعير في كتاب التوصيات 2026 (لا مستحضر ولا مادة فعالة)، فالمكافحة زراعية وحيوية زي المكتوب فوق، وأي مستحضر يُستخدم لازم يكون مسجّل على المحصول ومُوصى به من الإرشاد.",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
@@ -103051,10 +103065,17 @@
      }
     ],
     "products_note": "المعدل وفترة الأمان (PHI) ورقم الصفحة ورقم التسجيل زي ما هما مطبوعين في بيانات 2026. البيانات بتوصف المرض كمسحوق جراثيم داكن على السنابل والسنابل المصابة بتطرد قبل السليمة، وده وصف التفحم السائب.",
-    "img": "images/disease-crops/wheat-loose-smut.jpg",
-    "img_source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-    "img_page": 23,
-    "imgs": [],
+    "img": "images/disease-crops/ustint-eppo.webp",
+    "img_source": "EPPO Global Database — USTINT — صورة من قاعدة EPPO",
+    "img_page": "https://gd.eppo.int/taxon/USTINT/photos",
+    "imgs": [
+     {
+      "src": "images/disease-crops/wheat-loose-smut.jpg",
+      "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
+      "page": "23",
+      "caption": ""
+     }
+    ],
     "registered_actives_on_crop": [
      "Azoxystrobin + Cyproconazole",
      "Carboxin",
