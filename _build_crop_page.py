@@ -10,6 +10,25 @@ LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
+AKM = json.load(io.open('data/active-kind-map.json', encoding='utf-8'))
+def _ak(x):
+    return AKM.get(re.sub(r'[^a-z0-9]', '', str(x).lower()), '')
+def want_kind(kind):
+    k = (kind or '').strip()
+    if k == 'مرض فطري':
+        return 'frac'
+    if k in ('حشرة', 'أكاروس', 'نيماتودا'):
+        return 'irac'
+    if k in ('حشيشة', 'حشائش'):
+        return 'hrac'
+    return ''
+def filter_actives(kind, actives):
+    w = want_kind(kind)
+    if not w:
+        return []
+    return [x for x in actives if _ak(x) == w]
+
+
 COLORS = {'tomato':'#c0392b','cucumber':'#2f7d32','wheat':'#c9a227','maize':'#d9a441','potato':'#8d6e63',
  'onion':'#7b5ea7','garlic':'#6d8f4e','pepper':'#d35400','eggplant':'#5b3a8e','okra':'#4e7d3a',
  'grape':'#6a2c70','citrus':'#e08b1e','mango':'#e6a817','strawberry':'#c2185b','banana':'#d4b106',
@@ -427,7 +446,7 @@ def build(key):
                 _acts.append(_a)
         _aline = ('<span class="t-act">المادة الفعالة: %s</span>' % esc('، '.join(_acts[:3]))) if _acts else ''
         if not _acts:
-            _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop') or []) if str(x).strip()]
+            _ra = [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()]
             if _ra:
                 _aline = '<span class="t-act">مواد فعالة مسجلة على المحصول: %s</span>' % esc('، '.join(_ra[:4]))
         sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s</div></a>' % (

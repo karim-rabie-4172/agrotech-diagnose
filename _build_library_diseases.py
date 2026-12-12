@@ -7,6 +7,25 @@ CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 NAMES = {c['key']: c['name'] for c in CROPS if isinstance(c, dict) and 'key' in c}
 
+AKM = json.load(io.open('data/active-kind-map.json', encoding='utf-8'))
+def _ak(x):
+    return AKM.get(re.sub(r'[^a-z0-9]', '', str(x).lower()), '')
+def want_kind(kind):
+    k = (kind or '').strip()
+    if k == 'مرض فطري':
+        return 'frac'
+    if k in ('حشرة', 'أكاروس', 'نيماتودا'):
+        return 'irac'
+    if k in ('حشيشة', 'حشائش'):
+        return 'hrac'
+    return ''
+def filter_actives(kind, actives):
+    w = want_kind(kind)
+    if not w:
+        return []
+    return [x for x in actives if _ak(x) == w]
+
+
 
 def flat(v):
     if not v:
@@ -71,7 +90,7 @@ for key, crop in CONTENT.items():
             'img': img,
             'b': bullets(e.get('symptoms')),
             't': re.sub(r'\s+', ' ', flat(e.get('control'))).strip()[:170],
-            'ra': [str(x).strip() for x in (e.get('registered_actives_on_crop') or []) if str(x).strip()],
+            'ra': [str(x).strip() for x in (e.get('registered_actives_on_crop_kind') or []) if str(x).strip()],
             'an': re.sub(r'\s+', ' ', str(e.get('actives_note') or '')).strip()[:220],
             'pn': re.sub(r'\s+', ' ', str(e.get('products_note') or '')).strip()[:220],
             's': src,
@@ -234,7 +253,8 @@ function card(d){
   var b = (d.b && d.b.length) ? '<ul class="b">' + d.b.map(function(x){return '<li>'+esc(x)+'</li>';}).join('') + '</ul>' : '';
   var t = d.t ? '<p class="treat">العلاج: ' + esc(d.t) + '</p>' : '';
   var ra = (d.ra && d.ra.length) ? '<p class="ra"><b>مواد فعالة مسجلة على المحصول:</b> ' + esc(d.ra.slice(0,6).join('، ')) + '</p>' : '';
-  var an = d.an ? '<p class="note">' + esc(d.an) + '</p>' : '';
+  var an = (d.ra && d.ra.length) ? (d.an ? '<p class="note">' + esc(d.an) + '</p>' : '')
+         : '<p class="note">مفيش مواد فعالة مسجلة على المحصول من نفس نوع الآفة ده في بيانات الموقع.</p>';
   var pn = d.pn ? '<p class="note">' + esc(d.pn) + '</p>' : '';
   var s = d.s ? '<p class="src">' + esc(d.s) + '</p>' : '';
   return '<a class="card" href="' + url + '">' + img + '<div class="cbody">'
