@@ -17,6 +17,13 @@ def esc(x):
     return html.escape(str(x if x is not None else ''))
 
 
+AR = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
+
+
+def ar(n):
+    return str(n).translate(AR)
+
+
 def slug(code):
     return re.sub(r'[^a-z0-9]+', '-', str(code).lower()).strip('-')
 
@@ -43,10 +50,11 @@ CSS = '''
 body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75}
 a{color:inherit}
 .w{max-width:900px;margin:0 auto;padding:0 14px}
-header{background:#0b2e22;color:#f4e4b6;padding:14px 0}
-header .w{display:flex;align-items:center;justify-content:space-between;gap:10px}
-header b{font-size:16px;color:#fff}
-header nav a{color:#f4e4b6;font-weight:800;font-size:12.5px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:6px 12px;margin-inline-start:6px}
+header{background:#0b2e22;color:#f4e4b6;padding:11px 0}
+header .w{display:block}
+header b{display:block;font-size:15px;color:#fff;margin-bottom:7px;white-space:nowrap}
+header nav{display:flex;flex-wrap:wrap;gap:6px}
+header nav a{color:#f4e4b6;font-weight:800;font-size:11.5px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:5px 10px}
 h1{font-size:22px;margin:18px 0 4px;line-height:1.4}
 .sub{color:#5d6f64;font-size:13.5px;margin:0 0 14px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
@@ -147,10 +155,10 @@ for sysname, path in SRC.items():
             '<a class="card" href="%s"><span class="code" style="background:%s">%s</span>'
             '<span class="cb"><b>%s</b><p>%s</p><p>%s مستحضر · %s</p></span></a>' % (
                 fn, acc, esc(g.get('code')), esc(g.get('name_ar')), esc(g.get('name_en')),
-                esc(g.get('products_count') or 0), risk_badge(g.get('resistance_risk'))))
+                ar(g.get('products_count') or 0), risk_badge(g.get('resistance_risk'))))
     body = ('<main><div class="w"><h1>%s</h1><p class="sub">%s مجموعة · كل مجموعة بصفحة لوحدها فيها الشرح والمواد الفعالة '
             'والمستحضرات والمحاصيل المستهدفة.<br>المصدر: %s · المستحضرات: %s</p><div class="grid">%s</div></div></main>') % (
-        TITLE[sysname], len(groups),
+        TITLE[sysname], ar(len(groups)),
         esc((d.get('source') or {}).get('name') or ''),
         esc((d.get('products_source') or {}).get('name') or ''),
         ''.join(cards))
@@ -177,22 +185,22 @@ for sysname, path in SRC.items():
             blocks.append('<div class="blk"><h2>العائلات الكيميائية</h2>%s</div>' % fam)
         ai = g.get('active_ingredients') or []
         if ai:
-            blocks.append('<div class="blk"><h2>المواد الفعالة (%d)</h2><div class="chips">%s</div>%s</div>' % (
-                len(ai), ''.join('<span>%s</span>' % esc(a) for a in ai),
+            blocks.append('<div class="blk"><h2>المواد الفعالة (%s)</h2><div class="chips">%s</div>%s</div>' % (
+                ar(len(ai)), ''.join('<span>%s</span>' % esc(a) for a in ai),
                 ('<p class="credit">في التوصيات ٢٠٢٦: %s</p>' % esc('، '.join(g.get('active_ingredients_in_2026_book') or [])))
                 if g.get('active_ingredients_in_2026_book') else ''))
         if crops:
-            blocks.append('<div class="blk"><h2>المحاصيل المسجّلة (%d)</h2><div class="chips">%s</div></div>' % (
-                len(crops), ''.join('<span>%s</span>' % esc(c) for c in crops)))
+            blocks.append('<div class="blk"><h2>المحاصيل المسجّلة (%s)</h2><div class="chips">%s</div></div>' % (
+                ar(len(crops)), ''.join('<span>%s</span>' % esc(c) for c in crops)))
         if tn:
-            blocks.append('<div class="blk"><h2>الأهداف: %s (%d)</h2><div class="chips">%s</div></div>' % (
+            blocks.append('<div class="blk"><h2>الأهداف: %s (%s)</h2><div class="chips">%s</div></div>' % (
                 esc({'weeds': 'حشائش', 'diseases': 'أمراض', 'pests': 'آفات'}.get(targets.get('type'), '')),
-                len(tn), ''.join('<span>%s</span>' % esc(t) for t in tn)))
+                ar(len(tn)), ''.join('<span>%s</span>' % esc(t) for t in tn)))
         if tr_rows:
-            blocks.append('<div class="blk"><h2>المستحضرات المسجّلة (%d من %d)</h2>'
+            blocks.append('<div class="blk"><h2>المستحضرات المسجّلة (%s من %s)</h2>'
                           '<table><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>التركيز</th></tr></thead>'
                           '<tbody>%s</tbody></table>%s</div>' % (
-                              len(trades), g.get('trade_names_total') or len(trades), tr_rows,
+                              ar(len(trades)), ar(g.get('trade_names_total') or len(trades)), tr_rows,
                               '<p class="credit">الأسماء من كتاب التوصيات ٢٠٢٦. المعدل على العبوة أو في جدول المستحضرات.</p>'))
         blocks.append('<div class="blk"><h2>المقاومة والتبديل</h2><p>%s</p><p class="note">%s</p></div>' % (
             risk_badge(g.get('resistance_risk')), esc(g.get('rotation_rule'))))
