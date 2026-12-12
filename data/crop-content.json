@@ -180107,11 +180107,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/pear-frost-flowers-commons.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — Pyrus communis flowers frost damage (1).jpg، رخصة CC BY-SA 3.0. صفحة الملف تحمل اسم المصور وشروط النسب.",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Pyrus_communis_flowers_frost_damage_(1).jpg",
     "symptoms_source": "",
     "differ": "الفرق عن لسعة الشمس: الصقيع بيضرب الأوراق والأفرع من أعلى لأسفل بعد ليلة صقيع ويسوّد الأنسجة بالكامل، واللسعة على الأجزاء المعرّضة للشمس فقط.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -180121,7 +180121,15 @@
      "text": "مفيش رش يعالج العرض الفسيولوجي ده. الحل إدارة: تظليل أو ري منتظم أو تغذية متوازنة أو حماية من الصقيع حسب الحالة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "product_names": []
+    "product_names": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/pear-frost-flowers-commons.jpg",
+      "source": "Wikimedia Commons — Pyrus communis flowers frost damage (1).jpg، رخصة CC BY-SA 3.0. صفحة الملف تحمل اسم المصور وشروط النسب.",
+      "page": "https://commons.wikimedia.org/wiki/File:Pyrus_communis_flowers_frost_damage_(1).jpg",
+      "caption": "أزهار كمثرى محترقة بعد ليلة صقيع (أضرار الصقيع على الأزهار)"
+     }
+    ]
    }
   ]
  },
@@ -207614,11 +207622,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/cycad-root-mealybug-base.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Wikimedia Commons — Cycas revoluta-fungus infection.jpg، رخصة CC BY-SA 2.5. صفحة الملف تحمل اسم المصور وشروط النسب.",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Cycas_revoluta-fungus_infection.jpg",
     "symptoms_source": "",
     "differ": "الفرق عن الحشرات القشرية: البق الدقيقي جسم رخو مغطى بشمع أبيض بيتحرك وبيفرز ندوة عسلية، والقشرية درع ملتصق بالسطح مش بيتحرك.",
     "registered_actives_on_crop": [
@@ -207772,6 +207780,14 @@
        "IRAC 4C"
       ],
       "registered_on": "العنب"
+     }
+    ],
+    "imgs": [
+     {
+      "src": "images/disease-crops/cycad-root-mealybug-base.jpg",
+      "source": "Wikimedia Commons — Cycas revoluta-fungus infection.jpg، رخصة CC BY-SA 2.5. صفحة الملف تحمل اسم المصور وشروط النسب.",
+      "page": "https://commons.wikimedia.org/wiki/File:Cycas_revoluta-fungus_infection.jpg",
+      "caption": "كتل بيضاء شمعية متجمعة على قاعدة ساق نبات سيكاس فوق سطح التربة"
      }
     ]
    },
