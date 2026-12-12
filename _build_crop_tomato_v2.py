@@ -111,13 +111,13 @@ page = '''<!DOCTYPE html>
 <script src="js/pageface.js?v=567"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الطماطم — اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم | اجرو تيك جروب</title>
-<meta name="description" content="صفحة الطماطم: %(n_ent)d مدخل مرضي وحشري من بيانات الموقع بصور الأعراض، دورة الإصابة، برنامج الرش بـ%(n_lib)d مستحضر مسجّل بالمعدل وفترة الأمان ورقم صفحة التوصيات — م. كريم ربيع.">
+<meta name="description" content="صفحة الطماطم: @@n_ent@@ مدخل مرضي وحشري من بيانات الموقع بصور الأعراض، دورة الإصابة، برنامج الرش بـ@@n_lib@@ مستحضر مسجّل بالمعدل وفترة الأمان ورقم صفحة التوصيات — م. كريم ربيع.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/crop-tomato.html">
 <meta name="theme-color" content="#7a1f12">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="اجرو تيك جروب">
 <meta property="og:title" content="الطماطم — اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم">
-<meta property="og:description" content="%(n_ent)d مدخل مرضي وحشري بصور الأعراض، دورة الإصابة، و%(n_lib)d مستحضر مسجّل على الطماطم بالمعدل وفترة الأمان.">
+<meta property="og:description" content="@@n_ent@@ مدخل مرضي وحشري بصور الأعراض، دورة الإصابة، و@@n_lib@@ مستحضر مسجّل على الطماطم بالمعدل وفترة الأمان.">
 <meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/crop-tomato.html">
 <meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/images/heroes/tomato.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -225,10 +225,10 @@ footer a{margin:0 6px}
   <h1>الطماطم</h1>
   <p>من العَرَض اللي على الورقة لحد آخر رشة: اعرف المشكلة، شوف إمتى بتحصل، واقرا المستحضر المسجّل بمعدله وفترة أمانه ورقم صفحة التوصية.</p>
   <div class="t-stats">
-    <div class="t-stat"><b>%(stat_d)d</b><span>مرض مسجّل</span></div>
-    <div class="t-stat"><b>%(stat_p)d</b><span>آفة حشرية وأكاروسية</span></div>
-    <div class="t-stat"><b>%(n_lib)d</b><span>مستحضر مسجّل على الطماطم</span></div>
-    <div class="t-stat"><b>%(phi_min)d–%(phi_max)d</b><span>فترة أمان (يوم)</span></div>
+    <div class="t-stat"><b>@@stat_d@@</b><span>مرض مسجّل</span></div>
+    <div class="t-stat"><b>@@stat_p@@</b><span>آفة حشرية وأكاروسية</span></div>
+    <div class="t-stat"><b>@@n_lib@@</b><span>مستحضر مسجّل على الطماطم</span></div>
+    <div class="t-stat"><b>@@phi_min@@–@@phi_max@@</b><span>فترة أمان (يوم)</span></div>
   </div>
 </div></div>
 
@@ -253,7 +253,7 @@ footer a{margin:0 6px}
 </div></section>
 
 <section class="t-sec" id="program"><a id="spray"></a><div class="w">
-  <h2><span class="num">٣</span> برنامج الرش — %(n_lib)d مستحضر مسجّل</h2>
+  <h2><span class="num">٣</span> برنامج الرش — @@n_lib@@ مستحضر مسجّل</h2>
   <p class="lead">مجمّع بالآفة. كل سطر منقول من توصيات لجنة المبيدات كما هي في المكتبة، ورقم الصفحة جنبه. راجع ملصق العبوة قبل الاستخدام.</p>
   @@prog@@
 </div></section>
@@ -292,7 +292,6 @@ footer a{margin:0 6px}
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/crop-chips.js?v=570"></script>
 <script src="js/wx-chip.js?v=567" defer></script>
-<script src="js/agro-topsearch.js?v=568" defer></script>
 </body>
 </html>
 '''
