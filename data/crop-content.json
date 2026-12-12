@@ -2621,8 +2621,7 @@
     "control": {},
     "control_extra": [],
     "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/onion-manganese-deficiency.webp?v=571"
+    "products_note": ""
    },
    {
     "id": "البياض-الزغبي-في-البصل",
@@ -2947,8 +2946,8 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البصل للفيروس نفسه في توصيات لجنة المبيدات؛ المكافحة على التربس الناقل.",
     "img": "images/disease-crops/onion-iysv.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases",
-    "img_page": 39,
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "أعراض فيروس IYSV على البصل",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٩"
    }
   ]
@@ -8381,7 +8380,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الثوم في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
-    "img": "images/disease-crops/garlic-white-rot.jpg"
+    "img": "images/disease-crops/garlic-white-rot.jpg",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "العفن الأبيض على بصلة ثوم"
    },
    {
     "id": "عفن-الرقبة-الثوم",
@@ -8398,9 +8399,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٢",
-    "img": "images/disease-crops/garlic-neckrot.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 32
+    "img": "images/disease-crops/onion-neck-rot.jpg",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "عفن الرقبة في بصلة مقطوعة"
    },
    {
     "id": "التفحم-الثوم",
@@ -8417,9 +8418,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٤٢",
-    "img": "images/disease-crops/garlic-smut.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases",
-    "img_page": 42
+    "img": "images/disease-crops/onion-smut.jpg",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "التفحم على شتلات الثوميات"
    },
    {
     "id": "فيروس-البقعة-الايريس-الثوم",
@@ -8436,9 +8437,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٩",
-    "img": "images/disease-crops/garlic-iysv.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 39
+    "img": "images/disease-crops/onion-iysv.jpg",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "أعراض فيروس IYSV على الثوميات"
    },
    {
     "id": "عثة-الكراث-الثوم",
@@ -8546,10 +8547,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمرض/الآفة دي في توصيات لجنة المبيدات.",
-    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ١٨",
-    "img": "images/disease-crops/garlic-onionfly.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 18
+    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ١٨"
    },
    {
     "id": "الانزلاق-القشري-الثوم",
@@ -8565,10 +8563,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمرض/الآفة دي في توصيات لجنة المبيدات.",
-    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٢٥",
-    "img": "images/disease-crops/garlic-slippery-skin.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 25
+    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٢٥"
    },
    {
     "id": "القشرة-الحامضة-الثوم",
@@ -8603,10 +8598,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمرض/الآفة دي في توصيات لجنة المبيدات.",
-    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٢٧",
-    "img": "images/disease-crops/garlic-blue-mould.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 27
+    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٢٧"
    },
    {
     "id": "الفيوزاريوم-القاعدي-الثوم",
@@ -8623,9 +8615,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمرض/الآفة دي في توصيات لجنة المبيدات.",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٢٩",
-    "img": "images/disease-crops/garlic-fusarium.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 29
+    "img": "images/disease-crops/onion-fusarium.jpg",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "تعفن القاعدة الفيوزاريومي"
    },
    {
     "id": "التبقع-الورقي-الثوم",
@@ -8641,10 +8633,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الثوم للمرض/الآفة دي في توصيات لجنة المبيدات.",
-    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٣١",
-    "img": "images/disease-crops/garlic-leafblotch.jpg",
-    "img_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests",
-    "img_page": 31
+    "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases & Pests ص ٣١"
    }
   ]
  },
@@ -8680,8 +8669,10 @@
      }
     ],
     "products_note": "",
-    "img": "images/gallery/carrot-b116.webp?v=292",
-    "symptoms_source": "وصف قياسي للبياض الدقيقي في الجزر — النص القديم كان وصف صورة فيها كلمة مطبوعة"
+    "img": "images/disease-crops/carrot-powdery.jpg",
+    "symptoms_source": "وصف قياسي للبياض الدقيقي في الجزر — النص القديم كان وصف صورة فيها كلمة مطبوعة",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "بياض دقيقي على أوراق الجزر"
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -18345,7 +18336,9 @@
     "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة دي في توصيات لجنة المبيدات اللي في بيانات الموقع؛ المكافحة زراعية وحيوية (أعداء طبيعية) — الخانة فاضية مش صفر.",
     "img": "images/disease-crops/tomato-thrips.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
-    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 34"
+    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 34",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "حشرات التربس على سطح ورقة"
    },
    {
     "id": "المن",
@@ -18359,9 +18352,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الطماطم للمجموعة دي في توصيات لجنة المبيدات اللي في بيانات الموقع؛ المكافحة زراعية وحيوية (أعداء طبيعية) — الخانة فاضية مش صفر.",
-    "img": "images/disease-crops/tomato-aphids.jpg",
+    "img": "images/disease-crops/aphid.jpg",
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
-    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 36"
+    "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 36",
+    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
+    "img_page": "حشرة من خضراء على ورقة"
    },
    {
     "id": "صانعة-أنفاق-الأوراق",
