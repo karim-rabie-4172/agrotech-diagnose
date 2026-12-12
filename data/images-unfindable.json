@@ -1,27 +1,13 @@
 {
  "updated": "2026-12-12",
  "min_width_px": 700,
- "count": 211,
+ "count": 156,
  "note": "مداخل مش ظاهرة: مفيش صورة على نفس المحصول بعرض 700+",
  "entries": [
   {
    "crop": "citrus",
-   "id": "الحشائش-النجيليه-الحوليه-واملعمره-ماعدا-الحجنه",
-   "name": "الحشائش النجيلية الحولية واملعمرة ماعدا (الحجنه)",
-   "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "citrus",
    "id": "انشقاق-الثمار",
    "name": "انشقاق الثمار",
-   "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "citrus",
-   "id": "نقص-الحديد",
-   "name": "نقص الحديد (الاصفرار الورقي)",
    "scientific": "",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
@@ -51,13 +37,6 @@
    "id": "اكاروس-المانجو",
    "name": "العنكبوت الأحمر في المانجو",
    "scientific": "Oligonychus mangiferus",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "mango",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita / M. javanica",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -101,13 +80,6 @@
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "peach",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
   },
   {
    "crop": "peach",
@@ -160,13 +132,6 @@
   },
   {
    "crop": "olive",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "olive",
    "id": "نقص-البوتاسيوم",
    "name": "نقص البوتاسيوم",
    "scientific": "",
@@ -205,13 +170,6 @@
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار (العفن المر)",
    "scientific": "Colletotrichum gloeosporioides",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pear",
-   "id": "نقص-الحديد",
-   "name": "نقص الحديد",
-   "scientific": "",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -258,20 +216,6 @@
   },
   {
    "crop": "datepalm",
-   "id": "نقص-البوتاسيوم",
-   "name": "نقص البوتاسيوم",
-   "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "datepalm",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp.",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "datepalm",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم",
    "scientific": "",
@@ -296,13 +240,6 @@
    "id": "الطيور-والقوارض",
    "name": "الطيور والقوارض",
    "scientific": "Passer spp. / Rattus spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "datepalm",
-   "id": "البق-الدقيقي",
-   "name": "البق الدقيقي",
-   "scientific": "Planococcus citri / Rastrococcus spp.",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -363,13 +300,6 @@
   },
   {
    "crop": "apricot",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "apricot",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -391,13 +321,6 @@
   },
   {
    "crop": "fig",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita / M. javanica",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "fig",
    "id": "تدهور-الافرع",
    "name": "تدهور الأفرع وتقرحها",
    "scientific": "Botryosphaeria dothidea / Lasiodiplodia theobromae",
@@ -409,20 +332,6 @@
    "name": "التبقع البكتيري",
    "scientific": "Xanthomonas campestris pv. fici",
    "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "fig",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Scirtothrips dorsalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "fig",
-   "id": "البق-الدقيقي",
-   "name": "البق الدقيقي",
-   "scientific": "Planococcus citri / Ferrisia virgata",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
    "crop": "fig",
@@ -450,13 +359,6 @@
    "id": "انشقاق-الثمار",
    "name": "انشقاق الثمار",
    "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pomegranate",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Scirtothrips dorsalis / Thrips spp.",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -489,20 +391,6 @@
   },
   {
    "crop": "pomegranate",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pomegranate",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pomegranate",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -517,37 +405,9 @@
   },
   {
    "crop": "almond",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita / M. javanica",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "almond",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار",
    "scientific": "Colletotrichum gloeosporioides",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "almond",
-   "id": "المن",
-   "name": "المن",
-   "scientific": "Brachycaudus amygdalinus / Myzus persicae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "almond",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "almond",
-   "id": "نقص-الحديد",
-   "name": "نقص الحديد",
-   "scientific": "",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -601,13 +461,6 @@
   },
   {
    "crop": "quince",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "quince",
    "id": "عفن-التاج",
    "name": "التصمغ وعفن التاج (فيتوفثورا)",
    "scientific": "Phytophthora spp.",
@@ -619,13 +472,6 @@
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "quince",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
   },
   {
    "crop": "quince",
@@ -664,30 +510,9 @@
   },
   {
    "crop": "kiwi",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "kiwi",
-   "id": "ذبابة-الفاكهة",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "kiwi",
    "id": "انثراكنوز-الثمار",
    "name": "أنثراكنوز الثمار",
    "scientific": "Colletotrichum gloeosporioides",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "kiwi",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips obscuratus / Frankliniella occidentalis",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -734,13 +559,6 @@
   },
   {
    "crop": "cherimoya",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "cherimoya",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج (فيتوفثورا)",
    "scientific": "Phytophthora cinnamomi / P. palmivora",
@@ -751,13 +569,6 @@
    "id": "البياض-الدقيقي",
    "name": "البياض الدقيقي",
    "scientific": "Oidium annonae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "cherimoya",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -790,13 +601,6 @@
   },
   {
    "crop": "cherimoya",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "cherimoya",
    "id": "نقص-البورون",
    "name": "نقص البورون",
    "scientific": "",
@@ -821,27 +625,6 @@
    "id": "عفن-التاج",
    "name": "عفن التاج والجذور (فيتوفثورا)",
    "scientific": "Phytophthora spp. / Fusarium solani",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pricklypear",
-   "id": "ذبابة-الفاكهة",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pricklypear",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita / M. javanica",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "pricklypear",
-   "id": "البق-الدقيقي",
-   "name": "البق الدقيقي",
-   "scientific": "Planococcus citri / Ferrisia virgata",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -874,13 +657,6 @@
   },
   {
    "crop": "pricklypear",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "pricklypear",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم",
    "scientific": "",
@@ -909,30 +685,9 @@
   },
   {
    "crop": "banana",
-   "id": "التربس",
-   "name": "التربس (خدوش الثمار)",
-   "scientific": "Hercinothrips bicinctus / Thrips spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "banana",
    "id": "مرض-البقعة-الدمية",
    "name": "مرض البقعة الدموية (الذبول البكتيري)",
    "scientific": "Blood disease bacterium (Ralstonia syzygii subsp. celebesensis)",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "banana",
-   "id": "نقص-المغنيسيوم",
-   "name": "نقص المغنيسيوم",
-   "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "banana",
-   "id": "نقص-الزنك",
-   "name": "نقص الزنك",
-   "scientific": "",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -958,30 +713,9 @@
   },
   {
    "crop": "papaya",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "papaya",
-   "id": "ذبابة-الفاكهة",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "papaya",
    "id": "التبقع-البكتيري",
    "name": "التبقع البكتيري",
    "scientific": "Erwinia papayae / Pseudomonas spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "papaya",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -1035,23 +769,9 @@
   },
   {
    "crop": "minor-fruits",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita / M. javanica",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "minor-fruits",
    "id": "تبقع-الاوراق",
    "name": "تبقع الأوراق",
    "scientific": "Alternaria / Cercospora spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "minor-fruits",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Scirtothrips dorsalis / Thrips spp.",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -1101,13 +821,6 @@
    "id": "فيروس-تبرقش-الاوراق",
    "name": "فيروس تبرقش الأوراق",
    "scientific": "Various fruit tree viruses",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "minor-fruits",
-   "id": "المن",
-   "name": "المن",
-   "scientific": "Aphis spp. / Myzus persicae",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -1168,13 +881,6 @@
   },
   {
    "crop": "cycadpalm",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "cycadpalm",
    "id": "البياض-الدقيقي",
    "name": "البياض الدقيقي",
    "scientific": "Oidium spp.",
@@ -1184,13 +890,6 @@
    "crop": "cycadpalm",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
-   "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "cycadpalm",
-   "id": "نقص-المغنيسيوم",
-   "name": "نقص المغنيسيوم",
    "scientific": "",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
@@ -1217,27 +916,6 @@
   },
   {
    "crop": "cycadpalm",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne spp.",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "cycadpalm",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Frankliniella occidentalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "cycadpalm",
-   "id": "المن",
-   "name": "المن",
-   "scientific": "Aphis spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "cycadpalm",
    "id": "نقص-الحديد",
    "name": "نقص الحديد",
    "scientific": "",
@@ -1255,13 +933,6 @@
    "id": "البرد",
    "name": "أضرار البرد والصقيع",
    "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "plum",
-   "id": "انثراكنوز-الثمار",
-   "name": "أنثراكنوز الثمار",
-   "scientific": "Colletotrichum gloeosporioides",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
@@ -1322,20 +993,6 @@
   },
   {
    "crop": "persimmon",
-   "id": "التربس",
-   "name": "التربس",
-   "scientific": "Thrips spp. / Scirtothrips dorsalis",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
-  },
-  {
-   "crop": "persimmon",
-   "id": "العنكبوت-الاحمر",
-   "name": "العنكبوت الأحمر",
-   "scientific": "Tetranychus urticae",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "persimmon",
    "id": "عفن-الجذور",
    "name": "عفن الجذور والتاج (فيتوفثورا)",
    "scientific": "Phytophthora spp.",
@@ -1354,13 +1011,6 @@
    "name": "العفن الرمادي",
    "scientific": "Botrytis cinerea",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "persimmon",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne spp.",
-   "reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها"
   },
   {
    "crop": "persimmon",
@@ -1385,13 +1035,6 @@
   },
   {
    "crop": "avocado",
-   "id": "انثراكنوز-الثمار",
-   "name": "أنثراكنوز الثمار (التبقع البني)",
-   "scientific": "Colletotrichum gloeosporioides",
-   "reason": "أقصى عرض متاح للصورة 490 بكسل، والحد الأدنى المطلوب 800"
-  },
-  {
-   "crop": "avocado",
    "id": "العنكبوت-الاحمر",
    "name": "العنكبوت الأحمر (الأكاروس البني)",
    "scientific": "Oligonychus punicae",
@@ -1406,22 +1049,8 @@
   },
   {
    "crop": "avocado",
-   "id": "نيماتودا-الجذور",
-   "name": "نيماتودا تعقد الجذور",
-   "scientific": "Meloidogyne incognita",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "avocado",
    "id": "لسعة-الشمس",
    "name": "لسعة الشمس",
-   "scientific": "",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "avocado",
-   "id": "نقص-الحديد",
-   "name": "نقص الحديد (الاصفرار الورقي)",
    "scientific": "",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
@@ -1444,20 +1073,6 @@
    "id": "عفن-الثمار-الطري",
    "name": "عفن الثمار الطري بعد الجمع",
    "scientific": "Colletotrichum / Dothiorella / Rhizopus spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "avocado",
-   "id": "البق-الدقيقي",
-   "name": "البق الدقيقي",
-   "scientific": "Pseudococcus / Planococcus spp.",
-   "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
-  },
-  {
-   "crop": "avocado",
-   "id": "ذبابة-الفاكهة",
-   "name": "ذبابة الفاكهة",
-   "scientific": "Ceratitis capitata / Bactrocera spp.",
    "reason": "مفيش صورة على نفس المحصول بعرض 700 بكسل أو أكثر"
   },
   {
