@@ -82,6 +82,8 @@ for key, crop in CONTENT.items():
                 src = ss[:110]
         if not img or not os.path.exists(img):
             continue
+        if not (flat(e.get('control')).strip() or flat(e.get('control_extra')).strip()):
+            continue
         rows.append({
             'n': e['name_ar'].strip(),
             'c': crop_name,
