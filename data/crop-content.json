@@ -156899,13 +156899,14 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/gallery/olive-b240.webp?v=292",
+    "img": "images/disease-crops/olive-leaf-worm-palpita.jpg",
     "imgs": [
      {
-      "src": "images/gallery/olive-b240.webp?v=292",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "دودة أوراق الزيتون"
+      "src": "images/disease-crops/olive-leaf-worm-palpita.jpg",
+      "source": "Wikimedia Commons — Palpita unionalis (Hübner, 1796) (19543794914).jpg، تصوير Len Worthington، رخصة CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Palpita_unionalis_(H%C3%BCbner,_1796)_(19543794914).jpg).",
+      "page": "https://commons.wikimedia.org/wiki/File:Palpita_unionalis_(H%C3%BCbner,_1796)_(19543794914).jpg",
+      "caption": "صورة الآفة نفسها — فراشة دودة أوراق الزيتون (Palpita unionalis)",
+      "kind": "pest"
      }
     ],
     "efficacy": {
@@ -157031,7 +157032,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن ذباب الفاكهة: عثة الثمار بتفتح مدخل واضح بصمغ وخيوط حريرية ويرقتها بتحفر داخل الثمرة، والذبابة بتحط البيض تحت القشرة من غير خيوط.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "Wikimedia Commons — Palpita unionalis (Hübner, 1796) (19543794914).jpg، تصوير Len Worthington، رخصة CC BY-SA 2.0 (https://commons.wikimedia.org/wiki/File:Palpita_unionalis_(H%C3%BCbner,_1796)_(19543794914).jpg).",
+    "img_page": "https://commons.wikimedia.org/wiki/File:Palpita_unionalis_(H%C3%BCbner,_1796)_(19543794914).jpg"
    },
    {
     "id": "ذبابة-ثمار-الزيتون",
