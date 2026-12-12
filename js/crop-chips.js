@@ -154,3 +154,26 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
 })();
+
+/* ===== لينك «الفيديوهات» في هيدر وفوتر صفحة المحصول =====
+   صفحات المحاصيل بتتبني من أكتر من قالب، فبعض النسخ بتطلع من غير اللينك.
+   الكود ده بيضمنه موجود في الهيدر والفوتر لو الصفحة نفسها مش حاطّاه. */
+(function(){
+  if(window.__agroCropVideoLink) return; window.__agroCropVideoLink=1;
+  if(!/\/crop-[a-z0-9-]+\.html$/.test(location.pathname)) return;
+  function boot(){
+    var nav=document.querySelector('header .t-nav')||document.querySelector('header nav');
+    if(nav && !nav.querySelector('a[href*="videos.html"]')){
+      var a=document.createElement('a'); a.href='videos.html'; a.textContent='الفيديوهات';
+      nav.appendChild(a);
+    }
+    var f=document.querySelector('footer');
+    if(f && !f.querySelector('a[href*="videos.html"]')){
+      var box=f.querySelector('.w')||f.querySelector('.wrap')||f;
+      var b=document.createElement('a'); b.href='videos.html'; b.textContent='الفيديوهات';
+      box.appendChild(document.createTextNode(' · '));
+      box.appendChild(b);
+    }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
+})();
