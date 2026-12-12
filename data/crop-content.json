@@ -12817,7 +12817,10 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "symptoms_source": "New England Vegetable Management Guide (UMass) — Spinach, Disease Control"
+    "symptoms_source": "New England Vegetable Management Guide (UMass) — Spinach, Disease Control",
+    "img": "images/disease-crops/spinach-white-rust-cornell.jpg",
+    "img_source": "Cornell LiveGPath (Plant Disease Galleries)",
+    "img_page": "https://blogs.cornell.edu/livegpath/gallery/spinach/white-rust/"
    },
    {
     "id": "التبقع-الكلادوسبوري-السبانخ",
@@ -48814,7 +48817,15 @@
     ],
     "products_note": "",
     "img": "images/gallery/strawberry-b192.webp?v=292",
-    "symptoms_source": "وصف عام لأعفان ثمار الفراولة (بوتريتيس/فيتوفثورا/ريزوبس)"
+    "symptoms_source": "وصف عام لأعفان ثمار الفراولة (بوتريتيس/فيتوفثورا/ريزوبس)",
+    "imgs": [
+     {
+      "src": "images/disease-crops/strawberry-gray-mold-cornell.jpg",
+      "source": "Cornell LiveGPath (Plant Disease Galleries)",
+      "page": "https://blogs.cornell.edu/livegpath/gallery/strawberries/gray-mold-of-strawberry/",
+      "caption": "عفن رمادي يغطي ثمرة فراولة"
+     }
+    ]
    },
    {
     "id": "اعفان-الجذور",
@@ -49409,7 +49420,15 @@
     ],
     "products_note": "",
     "img": "images/gallery/strawberry-b195.webp?v=292",
-    "symptoms_source": "وصف قياسي لتبقع الأوراق الأرجواني في الفراولة — النص القديم كان عن البصل والكراث"
+    "symptoms_source": "وصف قياسي لتبقع الأوراق الأرجواني في الفراولة — النص القديم كان عن البصل والكراث",
+    "imgs": [
+     {
+      "src": "images/disease-crops/strawberry-leaf-spot-cornell.jpg",
+      "source": "Cornell LiveGPath (Plant Disease Galleries)",
+      "page": "https://blogs.cornell.edu/livegpath/gallery/strawberries/leaf-spot-of-strawberry/",
+      "caption": "بقع أرجوانية صغيرة على وريقات فراولة"
+     }
+    ]
    },
    {
     "id": "دوده-ورق-القطن",
@@ -49477,7 +49496,10 @@
       "source": "مكتبة صور الموقع (images/disease-crops)",
       "caption": "تاج فراولة مقطوع وفيه تعفن بني"
      }
-    ]
+    ],
+    "img": "images/disease-crops/strawberry-anthracnose-cornell.jpg",
+    "img_source": "Cornell LiveGPath (Plant Disease Galleries)",
+    "img_page": "https://blogs.cornell.edu/livegpath/gallery/strawberries/anthracnose/"
    },
    {
     "id": "التبقع-البكتيري-الفراولة",
