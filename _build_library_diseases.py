@@ -603,7 +603,10 @@ SEARCH_FORM = ('<form class="ag-srch" action="search.html" method="get" role="se
                'style="flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:999px;padding:9px 14px;'
                'font:inherit;font-size:13.5px;background:#fff;color:#0b2e22">'
                '<button type="submit" style="border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;'
-               'font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>')
+               'font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>'
+               '<a href="books.html" style="margin:8px 0 0;display:inline-block;font-size:12.5px;'
+               'font-weight:800;color:#0b2e22;background:#f4e4b6;border-radius:999px;padding:6px 12px;'
+               'text-decoration:none">الكتب والملفات</a>')
 
 page = PAGE.replace('__DATA__', data_json).replace('__SRC__', src_json).replace('__NODATA__', no_json)
 if 'ag-srch' not in page and page.count('</header>') == 1:
