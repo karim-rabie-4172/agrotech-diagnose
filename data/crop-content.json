@@ -2187,6 +2187,96 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على البصل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/onion-white-rot.jpg"
+   },
+   {
+    "id": "العفن-الأسود-في-البصل",
+    "name_ar": "العفن الأسود",
+    "name_en": "Black mould",
+    "scientific": "Aspergillus niger",
+    "kind": "مرض فطري",
+    "symptoms": "نمو أسود مسحوقي (بودرة جراثيم سوداء) بين حراشف البصلة، خصوصاً عند الرقبة أو مكان جرح، والأنسجة تحته بتلين. أكتر في الأبصال المخزنة في جو دافيء رطب.",
+    "timing": "بيحب الحرارة العالية والرطوبة في التخزين؛ بيدخل من الجروح والخدوش أثناء الحصاد والتداول.",
+    "control": {
+     "cultural": "تجفيف الأبصال كويس قبل التخزين، تخزين بارد جاف مهوي، تجنب الجروح أثناء الحصاد، وتنضيف المخزن والصناديق."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/onion-black-mould.jpg",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 38
+   },
+   {
+    "id": "فيروس-البصل-الأصفر-القزم",
+    "name_ar": "فيروس البصل الأصفر القزم (OYDV)",
+    "name_en": "Onion yellow dwarf virus",
+    "scientific": "Onion yellow dwarf virus (OYDV)",
+    "kind": "فيروس",
+    "symptoms": "خطوط صفراء طولية على الأوراق، والورق بيتلوى ويتجعد ويقع، والنبات بيتقزم والبصلة بتصغر. في الإصابة الشديدة النبات بيفضل صغير ومحصوله قليل.",
+    "timing": "بينتقل بالمن (خصوصاً من البصل والثوم المصاب)، وبيتنقل كمان بالتقاوي والأبصال.",
+    "control": {
+     "cultural": "تقاوي وأبصال سليمة، مكافحة المن من بداية الموسم، إزالة النباتات المصابة، وفصل مشاتل التقاوي عن حقول الإنتاج."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "فيروسات مفيش لها مستحضرات مسجّلة في جداول لجنة المبيدات ٢٠٢٦ (مفيش مجموعة فيروسات). الوقاية هي المكافحة.",
+    "img": "images/disease-crops/onion-oydv.jpg",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 40
+   },
+   {
+    "id": "التفحم-في-البصل",
+    "name_ar": "التفحم",
+    "name_en": "Onion smut",
+    "scientific": "Urocystis cepulae",
+    "kind": "مرض فطري",
+    "symptoms": "لطع داكنة رمادية-سوداء على الأوراق والحراشف الخارجية للشتلات، ومع نضجها بتتحول لبودرة سوداء من الجراثيم. الشتلات المصابة بتبقى ضعيفة وأوراقها بتلتوي، وممكن تموت.",
+    "timing": "الفطر بيعيش في التربة سنين طويلة؛ الإصابة بتحصل في المشتل والشتلات الصغيرة، والتربة الرطبة الباردة بتزودها.",
+    "control": {
+     "cultural": "تقاوي وأرض مشتل نضيفة، دورة زراعية طويلة، تجنب زراعة البصل في أرض مصابة، وصرف كويس."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "مفيش مستحضر مسجّل على البصل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json).",
+    "img": "images/disease-crops/onion-smut.jpg",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 42
+   },
+   {
+    "id": "تصدع-الأبصال",
+    "name_ar": "تصدع الأبصال",
+    "name_en": "Bulb splitting",
+    "scientific": "Physiological disorder",
+    "kind": "اضطراب فيسيولوجي",
+    "symptoms": "شقوق في قاعدة البصلة أو انفصال الحراشف، وممكن البصلة تطلع منها نموات جديدة من القاعدة. الأبصال المتصدعة بتفقد قيمتها التسويقية وبتفسد أسرع.",
+    "timing": "بيحصل غالباً بعد فترة جفاف ورطوبة عالية مفاجئة أو تسميد آزوتي زيادة في نهاية الموسم.",
+    "control": {
+     "cultural": "ري منتظم، تسميد متوازن من غير زيادة آزوت في آخر الموسم، والحصاد في الوقت المناسب."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "دي مش مرض ممرض — مفيش مستحضرات.",
+    "img": "images/disease-crops/onion-bulb-splitting.jpg",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 64
+   },
+   {
+    "id": "الرقاب-السميكة",
+    "name_ar": "الرقاب السميكة",
+    "name_en": "Thicknecks",
+    "scientific": "Physiological disorder",
+    "kind": "اضطراب فيسيولوجي",
+    "symptoms": "رقبة البصلة بتفضل سميكة وخضراء ومش بتجف، والبصلة نفسها مش مكتملة النضج. الأبصال دي بتخزن وحش وبتتعفن بسرعة.",
+    "timing": "حصاد قبل اكتمال تكوين البصلة، أو نقص فسفور أثناء النمو.",
+    "control": {
+     "cultural": "الحصاد بعد اكتمال النضج وسقوط السعف، تسميد فسفوري كافي، وتجنب الآزوت الزيادة في آخر الموسم."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "دي مش مرض ممرض — مفيش مستحضرات.",
+    "img": "images/disease-crops/onion-thickneck.jpg",
+    "img_source": "AHDB — Allium Crop Walkers Guide",
+    "img_page": 67
    }
   ],
   "gallery": [
