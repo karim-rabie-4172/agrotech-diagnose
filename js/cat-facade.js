@@ -127,19 +127,30 @@
   }
 
   /* ===== صفحات المكتبة والمعرض والمقالات: تصفية بالكارت ===== */
+  function canonTag(raw) {
+    var t = raw || '';
+    if (t.indexOf('دليل') > -1) return 'دليل زراعة';
+    if (t.indexOf('مبيد') > -1) return 'جدول مبيدات';
+    if (t.indexOf('حشائش') > -1) return 'حشائش';
+    if (t.indexOf('مرض') > -1 || t.indexOf('أمراض') > -1) return 'أمراض';
+    if (t.indexOf('بطاق') > -1) return 'بطاقة الرش';
+    if (t.indexOf('مرجع') > -1) return 'مراجع';
+    return 'ملفات المحاصيل';
+  }
+
   function cards(sel, tagSel, hintText) {
     var items = [].slice.call(document.querySelectorAll(sel));
     if (!items.length) return false;
     var tags = {};
     items.forEach(function (c) {
-      var t = txt(c.querySelector(tagSel));
-      if (t) tags[t] = (tags[t] || 0) + 1;
+      var t = canonTag(txt(c.querySelector(tagSel)));
+      tags[t] = (tags[t] || 0) + 1;
     });
     var labels = Object.keys(tags).map(function (t) { return { k: t, label: t, count: tags[t] }; });
     if (!labels.length) return false;
     var host = items[0].closest('.wrap') || items[0].parentNode;
     var bar = buildBar(labels, function (tag) {
-      items.forEach(function (c) { c.hidden = (txt(c.querySelector(tagSel)) !== tag); });
+      items.forEach(function (c) { c.hidden = (canonTag(txt(c.querySelector(tagSel))) !== tag); });
       document.querySelectorAll('.lib-grid').forEach(function (g) {
         var vis = [].filter.call(g.children, function (c) { return !c.hidden; }).length;
         g.hidden = vis === 0;
