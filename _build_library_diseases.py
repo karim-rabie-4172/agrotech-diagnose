@@ -209,7 +209,7 @@ main{padding:12px 0 30px}
 .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
 @media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
 .card{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;min-width:0}
-.card img{width:100%;height:210px;object-fit:contain;background:#f4f1e6;display:block;margin:0 auto}
+.card img{width:auto;height:auto;max-width:100%;max-height:260px;object-fit:contain;background:#f4f1e6;display:block;margin:0 auto}
 .noimg{height:74px;background:#eef3ea;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;color:#7d8d83}
 .cbody{padding:11px 13px 13px}
 .kind{display:inline-block;font-size:11px;font-weight:900;background:#eef3ea;color:#0b2e22;border-radius:999px;padding:2px 9px;margin-bottom:5px}

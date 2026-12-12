@@ -454,7 +454,7 @@ def build(key):
              '.t-imgsrc{display:block;font-size:10.5px;color:#6b7a70;line-height:1.5;padding:5px 9px 0;text-align:center;font-weight:700}'
              '.t-act{display:block;margin-top:6px;font-size:11.5px;font-weight:800;color:#0b2e22;background:#eef3ea;border-radius:8px;padding:5px 8px;line-height:1.6}'
              '.t-treat{display:block;margin-top:6px;font-size:11.5px;color:#33463b;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:5px 8px;line-height:1.6}'
-             '.t-card img{object-fit:contain!important;background:#f4f1e6}'
+             '.t-card img{object-fit:contain!important;background:#f4f1e6;width:auto!important;height:auto!important;max-width:100%;max-height:360px;margin:0 auto;display:block}'
              '.t-gal img{height:auto;max-height:92px;width:auto;max-width:100%;object-fit:contain;margin:0 auto}'
              '.t-gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0 0}'
              '.t-gal figure{margin:0;background:#f7f3e8;border:1px solid #e6e0cf;border-radius:10px;overflow:hidden}'
