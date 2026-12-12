@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-12",
- "note": "مداخل محاصيل الحقل المخفية: مفيش صورة حقيقية على نفس المحصول بدقة 700+",
- "count": 61,
+ "note": "مداخل محاصيل الحقل بدون صورة 700+ على نفس المحصول — ظاهرة في قسم «أمراض من غير صورة»",
+ "count": 49,
  "entries": [
   {
    "crop": "wheat",
@@ -10,7 +10,7 @@
    "img": "images/disease-crops/wheat-fusarium-head-blight.webp",
    "width": 560,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 560 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 560 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "wheat",
@@ -19,7 +19,7 @@
    "img": "images/disease-crops/wheat-boron-deficiency.webp?v=571",
    "width": 400,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 400 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "wheat",
@@ -28,25 +28,7 @@
    "img": "images/disease-crops/wheat-copper-deficiency.webp?v=571",
    "width": 400,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 400 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "wheat",
-   "entry": "لفحة-السنبلة-الفيوزاريومية-FHB",
-   "name_ar": "لفحة السنبلة الفيوزاريومية (FHB)",
-   "img": "images/disease-crops/wheat-fusarium-head-blight.jpg",
-   "width": 567,
-   "source": "NPPC Bhutan — A Pictorial Guide for Field Identification of Wheat Diseases (2025)",
-   "reason": "أكبر صورة متاحة 567 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "maize",
-   "entry": "دوده-ورق-القطن",
-   "name_ar": "دودة ورق القطن",
-   "img": "images/disease-crops/maize-armyworm-whorl-damage.webp?v=602",
-   "width": 432,
-   "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 432 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "maize",
@@ -55,7 +37,7 @@
    "img": "images/disease-crops/maize-silk-clipped.webp?v=571",
    "width": 500,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 500 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 500 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "maize",
@@ -64,43 +46,7 @@
    "img": "images/disease-crops/maize-gray-leaf-spot.jpg",
    "width": 532,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "أكبر صورة متاحة 532 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "maize",
-   "entry": "تفحم-الرأس-في-الذرة",
-   "name_ar": "تفحم الرأس في الذرة",
-   "img": "images/disease-crops/maize-head-smut.jpg",
-   "width": 691,
-   "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "أكبر صورة متاحة 691 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "maize",
-   "entry": "الذبول-المتأخر-والحزمة-السوداء-في-الذرة",
-   "name_ar": "الذبول المتأخر والحزمة السوداء في الذرة",
-   "img": "images/disease-crops/maize-late-wilt.jpg",
-   "width": 578,
-   "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "أكبر صورة متاحة 578 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "maize",
-   "entry": "عفن-الحبوب-الأسبرجيللس-وأفلاتوكسين",
-   "name_ar": "عفن الحبوب بالأسبرجيللس (أفلاتوكسين)",
-   "img": "images/disease-crops/maize-aspergillus-ear-rot.jpg",
-   "width": 498,
-   "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "أكبر صورة متاحة 498 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "maize",
-   "entry": "عفن-الحبوب-الفيوزاريومي-والجيبيريلا",
-   "name_ar": "عفن الحبوب الفيوزاريومي والجيبيريلا",
-   "img": "images/disease-crops/maize-fusarium-ear-rot.jpg",
-   "width": 604,
-   "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "أكبر صورة متاحة 604 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 532 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "maize",
@@ -109,7 +55,7 @@
    "img": "images/disease-crops/maize-streak-virus.jpg",
    "width": 603,
    "source": "CIMMYT — Maize Diseases: A Guide for Field Identification (4th ed., 2004)",
-   "reason": "أكبر صورة متاحة 603 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 603 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "cotton",
@@ -118,25 +64,7 @@
    "img": "images/disease-crops/cotton-black-root-rot-seedling.jpg",
    "width": 541,
    "source": "https://guide.utcrops.com/cotton/cotton-seedling-diseases/black-root-rot/",
-   "reason": "أكبر صورة متاحة 541 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "cotton",
-   "entry": "الانثراكنوز-في-القطن",
-   "name_ar": "الأنثراكنوز في القطن",
-   "img": "images/disease-crops/cotton-anthracnose-1.webp?v=570",
-   "width": 550,
-   "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 550 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "cotton",
-   "entry": "أمراض-بادرات-القطن",
-   "name_ar": "أمراض بادرات القطن (موت البادرات)",
-   "img": "images/disease-crops/cotton-seedling-disease.jpg",
-   "width": 401,
-   "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-   "reason": "أكبر صورة متاحة 401 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 541 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "cotton",
@@ -145,7 +73,7 @@
    "img": "images/disease-crops/cotton-bunchy-top-bolls.jpg",
    "width": 510,
    "source": "CottonInfo — Cotton Symptoms Guide (ط1، 2012)",
-   "reason": "أكبر صورة متاحة 510 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 510 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "rice",
@@ -154,7 +82,7 @@
    "img": "images/gallery/rice-b41.webp?v=292",
    "width": 491,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 491 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 491 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "rice",
@@ -163,7 +91,7 @@
    "img": "images/disease-crops/rice-bakanae-seedlings.jpg",
    "width": 640,
    "source": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/bakanae",
-   "reason": "أكبر صورة متاحة 640 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 640 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "rice",
@@ -172,7 +100,7 @@
    "img": "images/disease-crops/rice-iron-deficiency-field.webp?v=603",
    "width": 640,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 640 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 640 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "berseem",
@@ -181,7 +109,7 @@
    "img": "images/disease-crops/berseem-collar-rot.jpg",
    "width": 581,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 581 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 581 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "berseem",
@@ -190,7 +118,7 @@
    "img": "images/disease-crops/berseem-anthracnose.jpg",
    "width": 581,
    "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.7 (Anthracnose crown rot)",
-   "reason": "أكبر صورة متاحة 581 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 581 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "berseem",
@@ -199,7 +127,7 @@
    "img": "images/disease-crops/berseem-damping-off.jpg",
    "width": 625,
    "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.1 (damping-off)",
-   "reason": "أكبر صورة متاحة 625 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 625 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "berseem",
@@ -208,7 +136,7 @@
    "img": "images/disease-crops/berseem-fusarium-wilt.jpg",
    "width": 504,
    "source": "UC ANR Publication 8296 — Alfalfa Diseases and Management — Color Plate 10.15 (Fusarium wilt)",
-   "reason": "أكبر صورة متاحة 504 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 504 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "peanut",
@@ -217,7 +145,7 @@
    "img": "images/disease-crops/peanut-pod-rot-pods.jpg",
    "width": 600,
    "source": "Wikimedia Commons — Rhizoctonia solani infected pods (CC BY 4.0)",
-   "reason": "أكبر صورة متاحة 600 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "peanut",
@@ -226,16 +154,7 @@
    "img": "images/disease-crops/peanut-sclerotium-crown-rot.jpg",
    "width": 600,
    "source": "https://commons.wikimedia.org/wiki/File:White-mycelial-growth-of-Sclerotium-rolfsii-on-crown-of-peanut-plant-with-sclero",
-   "reason": "أكبر صورة متاحة 600 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "peanut",
-   "entry": "عفن-الطوق-في-الفول-السوداني",
-   "name_ar": "عفن الطوق في الفول السوداني (أسبرجيللس نايجر)",
-   "img": "images/disease-crops/peanut-collar-rot.jpg",
-   "width": 592,
-   "source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
-   "reason": "أكبر صورة متاحة 592 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "peanut",
@@ -244,7 +163,7 @@
    "img": "images/disease-crops/peanut-bacterial-wilt.jpg",
    "width": 596,
    "source": "ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin no. 36, revised 2012)",
-   "reason": "أكبر صورة متاحة 596 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 596 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "peanut",
@@ -253,7 +172,7 @@
    "img": "images/disease-crops/peanut-anthracnose.jpg",
    "width": 527,
    "source": "Field Diagnosis of Groundnut Diseases — ICRISAT (Subrahmanyam et al.)",
-   "reason": "أكبر صورة متاحة 527 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 527 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "peanut",
@@ -262,7 +181,7 @@
    "img": "images/disease-crops/peanut-fusarium-wilt-plant.jpg",
    "width": 512,
    "source": "Bugwood / IPM Images — Fusarium wilt",
-   "reason": "أكبر صورة متاحة 512 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 512 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sugarcane",
@@ -271,7 +190,7 @@
    "img": "images/disease-crops/sugarcane-soft-scale.webp?v=605",
    "width": 400,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 400 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 400 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sugarcane",
@@ -280,7 +199,7 @@
    "img": "images/gallery/sugarcane-b51.webp?v=292",
    "width": 507,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 507 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 507 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sugarcane",
@@ -289,7 +208,7 @@
    "img": "images/disease-crops/sugarcane-mosaic.jpg",
    "width": 693,
    "source": "Bangladesh Agricultural University (GAU) — Diseases of Sugarcane (handout, 11 pp.)",
-   "reason": "أكبر صورة متاحة 693 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 693 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sugarcane",
@@ -298,7 +217,7 @@
    "img": "images/disease-crops/sugarcane-pokkah-boeng.jpg",
    "width": 608,
    "source": "Bangladesh Agricultural University (GAU) — Diseases of Sugarcane (handout, 11 pp.)",
-   "reason": "أكبر صورة متاحة 608 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 608 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "barley",
@@ -307,7 +226,7 @@
    "img": "images/disease-crops/barley-darnel.webp?v=571",
    "width": 600,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 600 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "barley",
@@ -316,7 +235,7 @@
    "img": "images/disease-crops/barley-fusarium-ear-blight.jpg",
    "width": 495,
    "source": "AHDB — Barley disease management guide (updated February 2016)",
-   "reason": "أكبر صورة متاحة 495 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 495 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "barley",
@@ -325,7 +244,7 @@
    "img": "images/disease-crops/barley-soilborne-mosaic.jpg",
    "width": 693,
    "source": "AHDB — Barley disease management guide (updated February 2016)",
-   "reason": "أكبر صورة متاحة 693 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 693 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sesame",
@@ -334,7 +253,7 @@
    "img": "images/disease-crops/sesame-phyllody.jpg",
    "width": 675,
    "source": "Dr. S. Parthasarathy — Diseases of Sesame (College of Agricultural Technology, Theni)",
-   "reason": "أكبر صورة متاحة 675 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 675 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sesame",
@@ -343,7 +262,7 @@
    "img": "images/disease-crops/sesame-hawk-moth.jpg",
    "width": 651,
    "source": "TNAU Agritech Portal — Crop Protection: Pest of Sesamum — Hawk moth",
-   "reason": "أكبر صورة متاحة 651 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 651 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sesame",
@@ -352,7 +271,7 @@
    "img": "images/disease-crops/sesame-leafhopper.jpg",
    "width": 659,
    "source": "FAO — Handbook on the integrated crop management of groundnut and sesame for farmer field schools in the central dry zon",
-   "reason": "أكبر صورة متاحة 659 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 659 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sesame",
@@ -361,7 +280,7 @@
    "img": "",
    "width": 0,
    "source": "",
-   "reason": "مفيش صورة على نفس المحصول بدقة 700+"
+   "reason": "مفيش صورة على نفس المحصول"
   },
   {
    "crop": "flax",
@@ -370,7 +289,7 @@
    "img": "images/disease-crops/flax-seedling-blight.jpg",
    "width": 637,
    "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "أكبر صورة متاحة 637 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 637 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "flax",
@@ -379,7 +298,7 @@
    "img": "images/disease-crops/flax-aster-yellows.jpg",
    "width": 655,
    "source": "Flax Council of Canada — Flax Production Manual (Growing Flax: pests and diseases chapters)",
-   "reason": "أكبر صورة متاحة 655 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 655 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "flax",
@@ -388,7 +307,7 @@
    "img": "images/disease-crops/flax-fritillary.jpg",
    "width": 658,
    "source": "Flax Council of Canada — Flax Production Manual (Chapter 7: Field Insect Pests)",
-   "reason": "أكبر صورة متاحة 658 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 658 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "flax",
@@ -397,7 +316,7 @@
    "img": "images/disease-crops/flax-redbacked-cutworm.jpg",
    "width": 649,
    "source": "Growing Flax — Flax Council of Canada (Photo 7-1/7-2)",
-   "reason": "أكبر صورة متاحة 649 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 649 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "flax",
@@ -406,16 +325,7 @@
    "img": "images/disease-crops/flax-herbicide-injury.jpg",
    "width": 428,
    "source": "Growing Flax — Production, Management & Diagnostic Guide (Flax Council of Canada), Photo 9-5",
-   "reason": "أكبر صورة متاحة 428 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "soybean",
-   "entry": "العنكبوت-الاحمر",
-   "name_ar": "العنكبوت الأحمر",
-   "img": "images/disease-crops/soybean-spider-mite-field.webp?v=600",
-   "width": 432,
-   "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 432 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 428 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sunflower",
@@ -424,7 +334,7 @@
    "img": "images/disease-crops/sunflower-basal-rot-lesion.webp?v=613",
    "width": 600,
    "source": "أرشيف صور الموقع (استخدام تعليمي)",
-   "reason": "أكبر صورة متاحة 600 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 600 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sunflower",
@@ -433,7 +343,7 @@
    "img": "images/disease-crops/sunflower-phoma-black-stem.jpg",
    "width": 645,
    "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-   "reason": "أكبر صورة متاحة 645 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 645 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sunflower",
@@ -442,7 +352,7 @@
    "img": "images/disease-crops/sunflower-phomopsis-stem-canker.jpg",
    "width": 650,
    "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-   "reason": "أكبر صورة متاحة 650 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 650 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sunflower",
@@ -451,7 +361,7 @@
    "img": "images/disease-crops/sunflower-verticillium-wilt.jpg",
    "width": 550,
    "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-   "reason": "أكبر صورة متاحة 550 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 550 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "sunflower",
@@ -460,7 +370,7 @@
    "img": "images/disease-crops/sunflower-sclerotinia-midstem.jpg",
    "width": 551,
    "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-   "reason": "أكبر صورة متاحة 551 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 551 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "lentil",
@@ -469,7 +379,7 @@
    "img": "images/disease-crops/lentil-anthracnose.jpg",
    "width": 610,
    "source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan ",
-   "reason": "أكبر صورة متاحة 610 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 610 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "lentil",
@@ -478,7 +388,7 @@
    "img": "images/disease-crops/lentil-botrytis.jpg",
    "width": 675,
    "source": "Saskatchewan Pulse Growers & Alberta Pulse Growers — Disease & Insect Identification Guide: Lentil (الصور: Saskatchewan ",
-   "reason": "أكبر صورة متاحة 675 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 675 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "lentil",
@@ -487,16 +397,7 @@
    "img": "images/disease-crops/lentil-wireworm.jpg",
    "width": 606,
    "source": "SaskPulse / Alberta Pulse Growers — Lentil Disease & Insect Identification Guide (2023)",
-   "reason": "أكبر صورة متاحة 606 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "chickpea",
-   "entry": "لفحة-الأسكوكيتا-في-الحمص",
-   "name_ar": "لفحة الأسكوكيتا في الحمص",
-   "img": "images/disease-crops/chickpea-ascochyta-blight.jpg",
-   "width": 681,
-   "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-   "reason": "أكبر صورة متاحة 681 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 606 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "chickpea",
@@ -505,7 +406,7 @@
    "img": "images/disease-crops/chickpea-collar-rot.jpg",
    "width": 548,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-   "reason": "أكبر صورة متاحة 548 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 548 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "chickpea",
@@ -514,7 +415,7 @@
    "img": "images/disease-crops/chickpea-black-root-rot.jpg",
    "width": 514,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin 28, 2012)",
-   "reason": "أكبر صورة متاحة 514 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 514 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "chickpea",
@@ -523,7 +424,7 @@
    "img": "images/disease-crops/chickpea-black-root-rot.jpg",
    "width": 514,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
-   "reason": "أكبر صورة متاحة 514 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 514 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "chickpea",
@@ -532,7 +433,7 @@
    "img": "images/disease-crops/chickpea-phytophthora-root-rot.jpg",
    "width": 601,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
-   "reason": "أكبر صورة متاحة 601 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
+   "reason": "أكبر صورة حقيقية متاحة 601 بكسل ومفيش نسخة 700+ على نفس المحصول"
   },
   {
    "crop": "chickpea",
@@ -541,16 +442,7 @@
    "img": "images/disease-crops/chickpea-narrow-leaf.jpg",
    "width": 669,
    "source": "ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Information Bulletin No. 28, revised 2012)",
-   "reason": "أكبر صورة متاحة 669 بكسل ومش لاقي صورة حقيقية على نفس المحصول بدقة 700+"
-  },
-  {
-   "crop": "lentil",
-   "entry": "موزاييك-تضخم-البسلة-في-العدس",
-   "name_ar": "",
-   "img": "",
-   "width": 0,
-   "source": "",
-   "reason": "صورته الحالية مشتركة/مذكورة بمحصول تاني (فيروس — اسم الملف فيه: البسلة) ومحتاج صورة على نفس المحصول 700+"
+   "reason": "أكبر صورة حقيقية متاحة 669 بكسل ومفيش نسخة 700+ على نفس المحصول"
   }
  ]
 }
