@@ -1,0 +1,3285 @@
+{
+ "system": "IRAC",
+ "source": {
+  "name": "IRAC MoA Classification v11.5 (February 2026)",
+  "url": "https://irac-online.org/documents/moa-classification/"
+ },
+ "products_source": {
+  "name": "كتاب التوصيات المعتمدة لمكافحة الآفات الزراعية ٢٠٢٦",
+  "url": "https://karim-rabie-4172.github.io/agrotech-diagnose/downloads/altawsiyat-2026.pdf"
+ },
+ "meta": {
+  "edition": "ديسمبر ٢٠٢٦",
+  "prepared_for": "أجروتك — م. كريم ربيع",
+  "rules": [
+   "الأسماء التجارية من كتاب التوصيات المعتمدة لمكافحة الآفات الزراعية — طبعة ٢٠٢٦ فقط.",
+   "المجاميع اللي مالهاش مستحضر مسجّل مش في الملف ده (موجودة في ملحق الكتب).",
+   "الصور من ويكيميديا كومنز برخص حرة، والكريدت مرفق مع كل صورة.",
+   "مفيش معدلات رش في الملف: المعدل مرجعه العبوة أو جدول المستحضرات."
+  ]
+ },
+ "count": 30,
+ "groups": [
+  {
+   "system": "IRAC",
+   "code": "UN",
+   "name_ar": "طريقة تأثير غير معروفة أو غير مؤكدة",
+   "name_en": "Unknown or uncertain MoA",
+   "how_it_works": "مبيدات طبيعية أو قديمة بآلية غير مؤكدة — زي الكبريت والمانكوزيب والأزاديراختين.",
+   "chemical_families_ar": "مواد متفرقة",
+   "active_ingredients": [
+    "sulfur",
+    "mancozeb",
+    "azadirachtin",
+    "dicofol",
+    "lime sulfur"
+   ],
+   "active_ingredients_in_2026_book": [
+    "sulfur",
+    "mancozeb"
+   ],
+   "products_count": 7,
+   "trade_names": [
+    {
+     "name": "بيليو",
+     "active": "Pyridalyl",
+     "concentration": "50",
+     "form": "EC"
+    },
+    {
+     "name": "انتيجرانيل",
+     "active": "Pyridalyl",
+     "concentration": "50",
+     "form": "EC"
+    },
+    {
+     "name": "بايتون",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "ريتش",
+     "active": "Mancozeb",
+     "concentration": "80",
+     "form": "WP"
+    },
+    {
+     "name": "سرينتى",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    },
+    {
+     "name": "سيف أويل",
+     "active": "Azadirachtin",
+     "concentration": "0.03",
+     "form": "EC"
+    },
+    {
+     "name": "كبتاريت",
+     "active": "Sulfur",
+     "concentration": "80",
+     "form": "WG"
+    }
+   ],
+   "trade_names_total": 7,
+   "registered_crops": [
+    "الطماطم",
+    "البطاطس",
+    "البسلة",
+    "العنب",
+    "الشهد",
+    "المانجو",
+    "البصل",
+    "الفول البلدي",
+    "الكانتالوب",
+    "بنجر السكر",
+    "الذرة الشامية",
+    "الخيار"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "التربس",
+     "دوره ورق القطن",
+     "دوده ورق",
+     "دودة ورق",
+     "ذباب الفاكهة",
+     "العنكبوت الاحمر",
+     "الذبابة البيضاء",
+     "نيماتودا تعقد الجذور"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "فيها الكبريت والمانكوزيب، وهم مستخدمين كأكاروسيدات/حشريبات بجانب دورهم الفطري.",
+   "image": {
+    "file": "i-UN-0.jpg",
+    "subject_ar": "دوده ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-UN-1.jpg",
+    "subject_ar": "العنكبوت الاحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "UNF",
+   "name_ar": "كائنات فطرية ممرضة بآلية غير معروفة",
+   "name_en": "Fungal agents, unknown MoA",
+   "how_it_works": "فطريات ممرضة للحشرات، بتصيب الحشرة عن طريق الجلد.",
+   "chemical_families_ar": "فطريات",
+   "active_ingredients": [
+    "Beauveria bassiana",
+    "Metarhizium brunneum"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 3,
+   "trade_names": [
+    {
+     "name": "بيوسيانا",
+     "active": "Beauveria bassiana",
+     "concentration": "2.5",
+     "form": "WP"
+    },
+    {
+     "name": "بيومتيا",
+     "active": "Metarhizium anisopliae",
+     "concentration": "2.5",
+     "form": "WP"
+    },
+    {
+     "name": "بيوميتا",
+     "active": "Metarhizium anisopliae",
+     "concentration": "2.5",
+     "form": "WP"
+    }
+   ],
+   "trade_names_total": 3,
+   "registered_crops": [
+    "الذرة الشامية",
+    "النخيل",
+    "الخيار"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "دوده ورق",
+     "الإفستيا",
+     "العنكبوت الاحمر"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-UNF-0.jpg",
+    "subject_ar": "دوده ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-UNF-1.jpg",
+    "subject_ar": "العنكبوت الاحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "UNM",
+   "name_ar": "مدمّرات فيزيائية وميكانيكية غير نوعية",
+   "name_en": "Non-specific mechanical and physical disruptors",
+   "how_it_works": "مدمّرات فيزيائية زي التراب الدياتومي والزيوت المعدنية.",
+   "chemical_families_ar": "مواد معدنية وزيوت",
+   "active_ingredients": [
+    "diatomaceous earth",
+    "mineral oil"
+   ],
+   "active_ingredients_in_2026_book": [
+    "mineral oil"
+   ],
+   "products_count": 19,
+   "trade_names": [
+    {
+     "name": "كزد أويل",
+     "active": "Mineral oil",
+     "concentration": "95",
+     "form": "EC"
+    },
+    {
+     "name": "تايجر",
+     "active": "Mineral oil",
+     "concentration": "97",
+     "form": "EC"
+    },
+    {
+     "name": "دايفر",
+     "active": "Mineral oil",
+     "concentration": "97",
+     "form": "EC"
+    },
+    {
+     "name": "زيت رويال %82مايونيز",
+     "active": "Mineral oil",
+     "concentration": "",
+     "form": ""
+    },
+    {
+     "name": "سوبر مصرونا",
+     "active": "Mineral oil",
+     "concentration": "94",
+     "form": "EC"
+    },
+    {
+     "name": "مصرونا %85مايونيز",
+     "active": "Mineral oil",
+     "concentration": "",
+     "form": ""
+    },
+    {
+     "name": "البوليوم",
+     "active": "Mineral oil",
+     "concentration": "50",
+     "form": "WP"
+    },
+    {
+     "name": "البوليوم %80مايونيز",
+     "active": "Mineral oil",
+     "concentration": "",
+     "form": ""
+    },
+    {
+     "name": "بريانكا اويل",
+     "active": "Mineral oil",
+     "concentration": "95",
+     "form": "EC"
+    },
+    {
+     "name": "بريانكا سوبر اويل",
+     "active": "Mineral oil",
+     "concentration": "",
+     "form": ""
+    },
+    {
+     "name": "زيت سوبر رويال",
+     "active": "Mineral oil",
+     "concentration": "95",
+     "form": ""
+    },
+    {
+     "name": "سوبر رويال",
+     "active": "Mineral oil",
+     "concentration": "95",
+     "form": ""
+    }
+   ],
+   "trade_names_total": 19,
+   "registered_crops": [
+    "الموالح",
+    "المانجو",
+    "فول الصويا",
+    "الجوافة",
+    "الخيار",
+    "التفاح",
+    "العنب",
+    "الزيتون",
+    "الكمثرى"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "العنكبوت الاحمر",
+     "الحشرات القشرية",
+     "الأكاروس الأحمر الأوروبى البيض الشتوى",
+     "العنكبوت الأحمر",
+     "البق الدقيقى",
+     "البق الدقيقى الحشرات الآفة",
+     "الحشره القشرية الرخوة",
+     "صانعات الانفاق"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-UNM-0.jpg",
+    "subject_ar": "العنكبوت الاحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "1A",
+   "name_ar": "تثبيط إنزيم أسيتيل كولين إستيراز (AChE)",
+   "name_en": "Acetylcholinesterase inhibitors",
+   "how_it_works": "بتوقف إنزيم أسيتيل كولين إستيراز، فالأسيتيل كولين بيتراكم في الوصلات العصبية والحشرة بتدخل في تشنج وتموت.",
+   "chemical_families_ar": "كاربامات",
+   "active_ingredients": [
+    "methomyl",
+    "carbaryl",
+    "oxamyl",
+    "pirimicarb",
+    "thiodicarb"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 3,
+   "trade_names": [
+    {
+     "name": "بنزاهري",
+     "active": "Pirimicarb",
+     "concentration": "50",
+     "form": "WP"
+    },
+    {
+     "name": "رينوكيد",
+     "active": "Pirimicarb",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "موتيف",
+     "active": "Pirimicarb",
+     "concentration": "50",
+     "form": "WG"
+    }
+   ],
+   "trade_names_total": 3,
+   "registered_crops": [
+    "الطماطم",
+    "الفاصوليا"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "المن المن"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-1A-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "1B",
+   "name_ar": "تثبيط إنزيم أسيتيل كولين إستيراز (AChE)",
+   "name_en": "Acetylcholinesterase inhibitors",
+   "how_it_works": "نفس الآلية (تثبيط الأسيتيل كولين إستيراز) لكن بمجموعة الأورجانوفوسفات، وسميتها للحشرات أعلى من الكاربامات في الغالب.",
+   "chemical_families_ar": "أورجانوفوسفات",
+   "active_ingredients": [
+    "chlorpyrifos",
+    "dimethoate",
+    "malathion",
+    "profenofos",
+    "phosmet"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 36,
+   "trade_names": [
+    {
+     "name": "راجبى",
+     "active": "Cadusafos",
+     "concentration": "20",
+     "form": "CS"
+    },
+    {
+     "name": "أبيوان سريف",
+     "active": "Fosthiazate",
+     "concentration": "15",
+     "form": "EC"
+    },
+    {
+     "name": "أروجتا هوب",
+     "active": "Fosthiazate",
+     "concentration": "15",
+     "form": "GR"
+    },
+    {
+     "name": "أورنيال",
+     "active": "Fosthiazate",
+     "concentration": "50",
+     "form": "EC"
+    },
+    {
+     "name": "أوسالوتودا",
+     "active": "Fosthiazate",
+     "concentration": "30",
+     "form": "CS"
+    },
+    {
+     "name": "إس- تيليتون",
+     "active": "Profenofos",
+     "concentration": "72",
+     "form": "EC"
+    },
+    {
+     "name": "إيثوميد",
+     "active": "Ethoprophos",
+     "concentration": "20",
+     "form": "EC"
+    },
+    {
+     "name": "الرتبة واخللط اجليد والري بعد",
+     "active": "Cadusafos",
+     "concentration": "",
+     "form": ""
+    },
+    {
+     "name": "امفاكس",
+     "active": "Fosthiazate",
+     "concentration": "30",
+     "form": "EC"
+    },
+    {
+     "name": "ايفركاب بلس",
+     "active": "Fosthiazate",
+     "concentration": "10",
+     "form": "GR"
+    },
+    {
+     "name": "بست ميكاب",
+     "active": "Ethoprophos",
+     "concentration": "20",
+     "form": "EC"
+    },
+    {
+     "name": "تيليتون",
+     "active": "Profenofos",
+     "concentration": "72",
+     "form": "EC"
+    }
+   ],
+   "trade_names_total": 36,
+   "registered_crops": [
+    "الموز",
+    "الموالح",
+    "القطن",
+    "السمسم",
+    "بنجر السكر",
+    "الكوسة",
+    "البطاطس",
+    "البامية",
+    "العنب",
+    "البطاطا",
+    "الطماطم"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "نيماتودا تعقد الجذور",
+     "النيماتودانيماتودا التدهور البطئ فى الأشجار المثمرة الآفة",
+     "ديدان اللوز",
+     "دودة ورق",
+     "نيماتودا التقرح",
+     "نيماتودا التدهور البطيء في الأشجار المثمرة"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-1B-0.jpg",
+    "subject_ar": "نيماتودا تعقد الجذور",
+    "artist": "Plant pests and diseases",
+    "license": "CC0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_(Solanum_lycopersicum)-_Root_knot_-_27443861719.jpg",
+    "site_path": "images/photos/tomato/c-نيماتودا-تعقد-الجذور.webp",
+    "width": 960,
+    "height": 961
+   },
+   "image_secondary": {
+    "file": "i-1B-1.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "3A",
+   "name_ar": "تعديل قنوات الصوديوم العصبية",
+   "name_en": "Sodium channel modulators",
+   "how_it_works": "بتفتح قنوات الصوديوم وتخليها مش بتقفل، فالعصب بيبعت إشارات متكررة — تأثير ضرب سريع (knockdown).",
+   "chemical_families_ar": "بيريثرويدات وبيريثرينات",
+   "active_ingredients": [
+    "bifenthrin",
+    "lambda-cyhalothrin",
+    "cypermethrin",
+    "deltamethrin",
+    "permethrin",
+    "esfenvalerate"
+   ],
+   "active_ingredients_in_2026_book": [
+    "bifenthrin",
+    "lambda-cyhalothrin"
+   ],
+   "products_count": 40,
+   "trade_names": [
+    {
+     "name": "برميو",
+     "active": "Etofenprox",
+     "concentration": "10",
+     "form": "SC"
+    },
+    {
+     "name": "اكسرتا",
+     "active": "Beta-cyfluthrin",
+     "concentration": "10",
+     "form": "EW"
+    },
+    {
+     "name": "توماجا",
+     "active": "Bifenthrin",
+     "concentration": "10.1",
+     "form": "EC"
+    },
+    {
+     "name": "سباركيل",
+     "active": "Cypermethrin",
+     "concentration": "25",
+     "form": "EC"
+    },
+    {
+     "name": "كاريلوت النصر",
+     "active": "Lambda-cyhalothrin",
+     "concentration": "2.5",
+     "form": "EC"
+    },
+    {
+     "name": "كفروثرين",
+     "active": "Deltamethrin",
+     "concentration": "2.5",
+     "form": "EC"
+    },
+    {
+     "name": "ملداثرين",
+     "active": "Lambda-cyhalothrin",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "أتووكانتني",
+     "active": "Etofenprox",
+     "concentration": "10",
+     "form": "SC"
+    },
+    {
+     "name": "أوجيف",
+     "active": "Lambda-cyhalothrin",
+     "concentration": "10",
+     "form": "WP"
+    },
+    {
+     "name": "أورجاثرين",
+     "active": "Lambda-cyhalothrin",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "إكس-دولف",
+     "active": "Lambda-cyhalothrin",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "إيسانس",
+     "active": "Etofenprox",
+     "concentration": "10",
+     "form": "EW"
+    }
+   ],
+   "trade_names_total": 40,
+   "registered_crops": [
+    "القطن",
+    "الطماطم",
+    "الرمان",
+    "البطاطا",
+    "المسطحات الخضراء",
+    "التفاح",
+    "البطاطس",
+    "الخرشوف",
+    "بنجر السكر",
+    "المانجو",
+    "الباذنجان",
+    "الكانتالوب"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "ابو دقيق الكرنب",
+     "دودة ورق القطن",
+     "اكاروس جفاف ر ؤوس",
+     "العنكبوت الاحمر",
+     "ديدان اللوز",
+     "الدودة القارضة",
+     "أبو دقيق",
+     "المن",
+     "دودة قرون"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "البيريثرويدات هي أوسع مجموعة في السوق من حيث عدد الشركات.",
+   "image": {
+    "file": "i-3A-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": {
+    "file": "i-3A-1.jpg",
+    "subject_ar": "دودة ورق القطن",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "4A",
+   "name_ar": "معدّلات تنافسية لمستقبلات الأسيتيل كولين النيكوتينية",
+   "name_en": "nAChR competitive modulators",
+   "how_it_works": "بترتبط بمستقبل الأسيتيل كولين النيكوتيني، فبتعطّل النقل العصبي، وموادها جهازية بتدخل النبات وبتوصل للحشرات الماصة.",
+   "chemical_families_ar": "نيونيكوتينويدات",
+   "active_ingredients": [
+    "acetamiprid",
+    "clothianidin",
+    "imidacloprid",
+    "thiamethoxam"
+   ],
+   "active_ingredients_in_2026_book": [
+    "acetamiprid",
+    "clothianidin",
+    "imidacloprid",
+    "thiamethoxam"
+   ],
+   "products_count": 38,
+   "trade_names": [
+    {
+     "name": "موسبيالن",
+     "active": "Acetamiprid",
+     "concentration": "20",
+     "form": "SP"
+    },
+    {
+     "name": "أفينيو",
+     "active": "Imidacloprid",
+     "concentration": "70",
+     "form": "WG"
+    },
+    {
+     "name": "اكتارا",
+     "active": "Thiamethoxam",
+     "concentration": "25",
+     "form": "WG"
+    },
+    {
+     "name": "آس النصر",
+     "active": "Acetamiprid",
+     "concentration": "20",
+     "form": "SP"
+    },
+    {
+     "name": "أجروبرايد",
+     "active": "Acetamiprid",
+     "concentration": "20",
+     "form": "SP"
+    },
+    {
+     "name": "أرموالبا",
+     "active": "Imidacloprid",
+     "concentration": "70",
+     "form": "WG"
+    },
+    {
+     "name": "أسيتا أجريكا",
+     "active": "Acetamiprid",
+     "concentration": "70",
+     "form": "WG"
+    },
+    {
+     "name": "أسيتا جولد",
+     "active": "Acetamiprid",
+     "concentration": "20",
+     "form": "SP"
+    },
+    {
+     "name": "أسيتابوند",
+     "active": "Acetamiprid",
+     "concentration": "70",
+     "form": "WG"
+    },
+    {
+     "name": "أسيتاجرو",
+     "active": "Acetamiprid",
+     "concentration": "20",
+     "form": "SP"
+    },
+    {
+     "name": "أسيتاكري",
+     "active": "Acetamiprid",
+     "concentration": "70",
+     "form": "SP"
+    },
+    {
+     "name": "أسيتاكلني",
+     "active": "Acetamiprid",
+     "concentration": "70",
+     "form": "WG"
+    }
+   ],
+   "trade_names_total": 38,
+   "registered_crops": [
+    "الطماطم",
+    "الخيار",
+    "البطاطا",
+    "البطاطس",
+    "اللفت",
+    "الموالح",
+    "قصب السكر",
+    "الفلفل",
+    "الكرنب",
+    "اللوبيا"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "المن",
+     "الرتبس",
+     "الم ن",
+     "صانعات الأنفاق",
+     "دودة قرون",
+     "الحشرات القشرية",
+     "حشرة توتا أبسليوتا",
+     "صانعات الانفاق"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "ثاني أكبر مجموعة، والنيونيكوتينويدات أساس مكافحة المن والذباب الأبيض في مصر.",
+   "image": {
+    "file": "i-4A-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": {
+    "file": "i-4A-1.jpg",
+    "subject_ar": "حشرة توتا أبسليوتا",
+    "artist": "Metin GULESCI, Leaf Tobacco, Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tuta_absoluta_Tomato_loss.jpg",
+    "site_path": "images/photos/tomato/c-توتا-ابسليوتا.webp",
+    "width": 960,
+    "height": 658
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "4C",
+   "name_ar": "معدّلات تنافسية لمستقبلات الأسيتيل كولين النيكوتينية",
+   "name_en": "nAChR competitive modulators",
+   "how_it_works": "سلفوكسافلور بنفس المستقبل، وبيُستخدم كبديل للنيونيكوتينويدات في مقاومة الحشرات الماصة.",
+   "chemical_families_ar": "سلفوكسيمينات",
+   "active_ingredients": [
+    "sulfoxaflor"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 1,
+   "trade_names": [
+    {
+     "name": "كلوزر",
+     "active": "Sulfoxaflor",
+     "concentration": "24",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 1,
+   "registered_crops": [
+    "الطماطم",
+    "البطاطس",
+    "الكوسة",
+    "الكرنب",
+    "العنب",
+    "التفاح"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "المن",
+     "نيماتودا تعقد الجذور",
+     "البق الدقيقى",
+     "من التفاح الصوفى"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-4C-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": {
+    "file": "i-4C-1.jpg",
+    "subject_ar": "نيماتودا تعقد الجذور",
+    "artist": "Plant pests and diseases",
+    "license": "CC0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tomato_(Solanum_lycopersicum)-_Root_knot_-_27443861719.jpg",
+    "site_path": "images/photos/tomato/c-نيماتودا-تعقد-الجذور.webp",
+    "width": 960,
+    "height": 961
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "4D",
+   "name_ar": "معدّلات تنافسية لمستقبلات الأسيتيل كولين النيكوتينية",
+   "name_en": "nAChR competitive modulators",
+   "how_it_works": "فلوبيرادي فيورون بنفس المستقبل بمجموعة مختلفة.",
+   "chemical_families_ar": "بيوتينوليدات",
+   "active_ingredients": [
+    "flupyradifurone"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 2,
+   "trade_names": [
+    {
+     "name": "سيفانتو برامي",
+     "active": "Flupyradifurone",
+     "concentration": "20",
+     "form": "SL"
+    },
+    {
+     "name": "سيفانتوبرامي",
+     "active": "Flupyradifurone",
+     "concentration": "20",
+     "form": "SL"
+    }
+   ],
+   "trade_names_total": 2,
+   "registered_crops": [
+    "الطماطم",
+    "الخيار",
+    "العنب"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "المن",
+     "البق الدقيقى"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-4D-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "5",
+   "name_ar": "معدّلات ألوستيرية لمستقبلات الأسيتيل كولين (موقع I)",
+   "name_en": "nAChR allosteric modulators – site I",
+   "how_it_works": "بتعدّل مستقبل الأسيتيل كولين بشكل ألوستيري، فبتسبب فرط تنشيط العصب — سبينوساد وسبينيتورام.",
+   "chemical_families_ar": "سبينوسينات",
+   "active_ingredients": [
+    "spinosad",
+    "spinetoram"
+   ],
+   "active_ingredients_in_2026_book": [
+    "spinosad",
+    "spinetoram"
+   ],
+   "products_count": 13,
+   "trade_names": [
+    {
+     "name": "رادينت",
+     "active": "Spinetoram",
+     "concentration": "12",
+     "form": "SC"
+    },
+    {
+     "name": "تريسر",
+     "active": "Spinosad",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "سبانفك",
+     "active": "Spinosad",
+     "concentration": "10",
+     "form": "SC"
+    },
+    {
+     "name": "اسرتيكتو",
+     "active": "Spinosad",
+     "concentration": "22.8",
+     "form": "SC"
+    },
+    {
+     "name": "الخـــوخ",
+     "active": "Spinosad",
+     "concentration": "0.024",
+     "form": "CB"
+    },
+    {
+     "name": "جرين تك",
+     "active": "Spinosad",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "روجاساين",
+     "active": "Spinosad",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "سباركوساد",
+     "active": "Spinosad",
+     "concentration": "0.1",
+     "form": "WP"
+    },
+    {
+     "name": "قره تيك",
+     "active": "Spinosad",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "كاشيما",
+     "active": "Spinosad",
+     "concentration": "30.9",
+     "form": "SC"
+    },
+    {
+     "name": "كانزاساد",
+     "active": "Spinosad",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "كفروساد",
+     "active": "Spinosad",
+     "concentration": "24",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 13,
+   "registered_crops": [
+    "الطماطم",
+    "البطاطس",
+    "الموالح",
+    "بنجر السكر",
+    "الذرة الشامية",
+    "البصل",
+    "العنب",
+    "الخوخ",
+    "البامية"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "التربس",
+     "خنفساء البنجر السلحفائية",
+     "دوده ورق",
+     "حشرة توتا أبسليوتا",
+     "دودة اللوز الأمريكية",
+     "دودة ورق",
+     "دودة درنات فى الحقل",
+     "دودة ثمار",
+     "ذباب الفاكهة",
+     "ذبابة أوراق البنجر"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-5-0.jpg",
+    "subject_ar": "دوده ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-5-1.jpg",
+    "subject_ar": "حشرة توتا أبسليوتا",
+    "artist": "Metin GULESCI, Leaf Tobacco, Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tuta_absoluta_Tomato_loss.jpg",
+    "site_path": "images/photos/tomato/c-توتا-ابسليوتا.webp",
+    "width": 960,
+    "height": 658
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "6",
+   "name_ar": "معدّلات ألوستيرية لقنوات الكلوريد المرتبطة بالجلوتامات",
+   "name_en": "GluCl allosteric modulators",
+   "how_it_works": "بتفتح قناة الكلوريد المرتبطة بالجلوتامات، فالشلل بيحصل بسرعة — أبامكتين وإيمامكتين بنزوات.",
+   "chemical_families_ar": "أفيرميكتينات وميلبيمايسينات",
+   "active_ingredients": [
+    "abamectin",
+    "emamectin benzoate",
+    "milbemectin"
+   ],
+   "active_ingredients_in_2026_book": [
+    "abamectin",
+    "emamectin benzoate"
+   ],
+   "products_count": 36,
+   "trade_names": [
+    {
+     "name": "سبيدو",
+     "active": "Emamectin benzoate",
+     "concentration": "5.7",
+     "form": "WG"
+    },
+    {
+     "name": "فريتيميك",
+     "active": "Abamectin",
+     "concentration": "1.8",
+     "form": "EC"
+    },
+    {
+     "name": "أفريم",
+     "active": "Emamectin benzoate",
+     "concentration": "5",
+     "form": "SG"
+    },
+    {
+     "name": "أمازون",
+     "active": "Emamectin benzoate",
+     "concentration": "5.7",
+     "form": "SG"
+    },
+    {
+     "name": "اجرمييك جولد",
+     "active": "Abamectin",
+     "concentration": "8.4",
+     "form": "SC"
+    },
+    {
+     "name": "اورجامكتني",
+     "active": "Abamectin",
+     "concentration": "1.8",
+     "form": "EC"
+    },
+    {
+     "name": "باشا",
+     "active": "Emamectin benzoate",
+     "concentration": "1.9",
+     "form": "EC"
+    },
+    {
+     "name": "بيومكتني",
+     "active": "Abamectin",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "جولد",
+     "active": "Abamectin",
+     "concentration": "1.8",
+     "form": "EC"
+    },
+    {
+     "name": "سبيرن",
+     "active": "Abamectin",
+     "concentration": "10",
+     "form": "SC"
+    },
+    {
+     "name": "فريمتيك",
+     "active": "Abamectin",
+     "concentration": "1.8",
+     "form": "EC"
+    },
+    {
+     "name": "كيلميت",
+     "active": "Abamectin",
+     "concentration": "1.8",
+     "form": "EC"
+    }
+   ],
+   "trade_names_total": 36,
+   "registered_crops": [
+    "الطماطم",
+    "الموالح",
+    "الخيار",
+    "البطاطا",
+    "البطاطس",
+    "بنجر السكر",
+    "القطن",
+    "الفراولة",
+    "القرنبيط",
+    "التفاح",
+    "الكرنب",
+    "فول الصويا"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "خنفساء البنجر السلحفائية",
+     "دوره ورق القطن",
+     "دودة ورق",
+     "العنكبوت الاحمر",
+     "العنكبوت الأحمر",
+     "ديدان ثمار",
+     "دودة ورق القطن",
+     "دوده ورق",
+     "صانعات الانفاق",
+     "العنكبوت الأحمر الآفة الأآاروسات"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "أكبر مجموعة في التوصيات ٢٠٢٦ من حيث عدد المستحضرات، وأغلبها أبامكتين وإيمامكتين على الأكاروسات ودودة ورق.",
+   "image": {
+    "file": "i-6-0.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-6-1.jpg",
+    "subject_ar": "العنكبوت الاحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "7C",
+   "name_ar": "معدّلات مستقبل الهرمون الشبابي",
+   "name_en": "Juvenile hormone receptor modulators",
+   "how_it_works": "بيريبروكسيفين بيمنع تحول الحورية للبالغة، ومهم في برامج مكافحة الذباب الأبيض والقشريات.",
+   "chemical_families_ar": "بيريبروكسيفين",
+   "active_ingredients": [
+    "pyriproxyfen"
+   ],
+   "active_ingredients_in_2026_book": [
+    "pyriproxyfen"
+   ],
+   "products_count": 17,
+   "trade_names": [
+    {
+     "name": "أدمريال جولد",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "أدمافني",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "أدمى جرين",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "الهار",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "بروفى",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": ""
+    },
+    {
+     "name": "بروكسى إس",
+     "active": "Pyriproxyfen",
+     "concentration": "31",
+     "form": "DC"
+    },
+    {
+     "name": "بروكسيمو",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "بريوفيكس",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "جلستري",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "روكسال",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "ريفوان",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "سباناكا",
+     "active": "Pyriproxyfen",
+     "concentration": "10",
+     "form": "EC"
+    }
+   ],
+   "trade_names_total": 17,
+   "registered_crops": [
+    "الموالح",
+    "الخيار",
+    "الطماطم",
+    "قصب السكر"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "الحشرات القشرية"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-7C-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "9D",
+   "name_ar": "معدّلات أعضاء الحس الوترية (TRPV)",
+   "name_en": "Chordotonal organ TRPV channel modulators",
+   "how_it_works": "أفيدوبيروبين بنفس الآلية، ومستخدم ضد الحشرات الماصة.",
+   "chemical_families_ar": "بيروبينات",
+   "active_ingredients": [
+    "afidopyropen"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 1,
+   "trade_names": [
+    {
+     "name": "فرسيس",
+     "active": "Afidopyropen",
+     "concentration": "10",
+     "form": "DC"
+    }
+   ],
+   "trade_names_total": 1,
+   "registered_crops": [
+    "الطماطم",
+    "البطاطس"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "المن"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-9D-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "10A",
+   "name_ar": "مثبطات نمو الأكاروس (CHS1)",
+   "name_en": "Mite growth inhibitors affecting CHS1",
+   "how_it_works": "بتمنع نمو الأكاروس في أطواره الصغيرة (البيض واليرقة).",
+   "chemical_families_ar": "كلوفنتيزين، هيكسيثيازوكس",
+   "active_ingredients": [
+    "clofentezine",
+    "hexythiazox",
+    "diflovidazin"
+   ],
+   "active_ingredients_in_2026_book": [
+    "hexythiazox"
+   ],
+   "products_count": 20,
+   "trade_names": [
+    {
+     "name": "ماكوميت",
+     "active": "Hexythiazox",
+     "concentration": "10",
+     "form": "WP"
+    },
+    {
+     "name": "برنس",
+     "active": "Hexythiazox",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "أزوكب",
+     "active": "Clofentezine",
+     "concentration": "50",
+     "form": "SC"
+    },
+    {
+     "name": "أورانشى",
+     "active": "Hexythiazox",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "إراديكون",
+     "active": "Hexythiazox",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "افدال هيكزرن",
+     "active": "Hexythiazox",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "جرينتوكس",
+     "active": "Hexythiazox",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "جرينو",
+     "active": "Hexythiazox",
+     "concentration": "10",
+     "form": "WP"
+    },
+    {
+     "name": "داسرت",
+     "active": "Hexythiazox",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "داش",
+     "active": "Hexythiazox",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "داميت",
+     "active": "Hexythiazox",
+     "concentration": "10",
+     "form": "WP"
+    },
+    {
+     "name": "روسينانت",
+     "active": "Hexythiazox",
+     "concentration": "6.8",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 20,
+   "registered_crops": [
+    "الخيار",
+    "الموالح",
+    "البطيخ",
+    "التفاح",
+    "الطماطم",
+    "الفراولة",
+    "الفاصوليا",
+    "الفول السوداني",
+    "الكانتالوب",
+    "العنب"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "العنكبوت الاحمر",
+     "العنكبوت الأحمر",
+     "العنكبوت الأحمر الآفة الأآاروسات",
+     "اكاروس البنى",
+     "الاكاروس الاحمر الاوروبى الاطوار المتحركة"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-10A-0.jpg",
+    "subject_ar": "العنكبوت الاحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "10B",
+   "name_ar": "مثبطات نمو الأكاروس (CHS1)",
+   "name_en": "Mite growth inhibitors affecting CHS1",
+   "how_it_works": "إيتوكسازول بيمنع نمو الأكاروس بآلية مختلفة عن 10A.",
+   "chemical_families_ar": "إيتوكسازول",
+   "active_ingredients": [
+    "etoxazole"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 12,
+   "trade_names": [
+    {
+     "name": "أزيتيك",
+     "active": "Etoxazole",
+     "concentration": "11",
+     "form": "SC"
+    },
+    {
+     "name": "أوتشاين",
+     "active": "Etoxazole",
+     "concentration": "11",
+     "form": "SC"
+    },
+    {
+     "name": "توكسال",
+     "active": "Etoxazole",
+     "concentration": "11",
+     "form": "SC"
+    },
+    {
+     "name": "جوبس",
+     "active": "Etoxazole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "داجر زووم",
+     "active": "Etoxazole",
+     "concentration": "10",
+     "form": "SC"
+    },
+    {
+     "name": "زوالسيف",
+     "active": "Etoxazole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "سانبا",
+     "active": "Etoxazole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "سبيدر جولد ماكس",
+     "active": "Etoxazole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "سيفلو",
+     "active": "Etoxazole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "كاتش",
+     "active": "Etoxazole",
+     "concentration": "11",
+     "form": "SC"
+    },
+    {
+     "name": "كلوين وان",
+     "active": "Etoxazole",
+     "concentration": "11",
+     "form": "SC"
+    },
+    {
+     "name": "وادروك",
+     "active": "Etoxazole",
+     "concentration": "20",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 12,
+   "registered_crops": [
+    "التفاح",
+    "الموالح",
+    "الفاصوليا",
+    "البطيخ",
+    "الفراولة",
+    "الطماطم"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "العنكبوت الأحمر",
+     "اكاروس البنى",
+     "الأكاروس الأحمر الأوروبى البيض الشتوى",
+     "العنكبوت الاحمر"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-10B-0.jpg",
+    "subject_ar": "العنكبوت الأحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "11A",
+   "name_ar": "مدمّرات ميكروبية لغشاء الأمعاء المتوسط",
+   "name_en": "Microbial disruptors of insect midgut membranes",
+   "how_it_works": "بكتيريا بتفرز بروتينات سامة على غشاء الأمعاء المتوسط، والحشرة بتتوقف عن الأكل وتموت.",
+   "chemical_families_ar": "بكتيريا Bacillus thuringiensis وبروتيناتها",
+   "active_ingredients": [
+    "B.t. subsp. kurstaki",
+    "aizawai",
+    "israelensis"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 5,
+   "trade_names": [
+    {
+     "name": "زينتارى",
+     "active": "Bacillus thuringiensis",
+     "concentration": "54",
+     "form": "WG"
+    },
+    {
+     "name": "البرسيم",
+     "active": "Bacillus thuringiensis",
+     "concentration": "6.4",
+     "form": "DF"
+    },
+    {
+     "name": "بروتكتو",
+     "active": "Bacillus thuringiensis",
+     "concentration": "9.4",
+     "form": "WP"
+    },
+    {
+     "name": "دايبل",
+     "active": "Bacillus thuringiensis",
+     "concentration": "6.4",
+     "form": "WP"
+    },
+    {
+     "name": "دايبل دى إف",
+     "active": "Bacillus thuringiensis",
+     "concentration": "6.4",
+     "form": "DF"
+    }
+   ],
+   "trade_names_total": 5,
+   "registered_crops": [
+    "البطاطس",
+    "الطماطم",
+    "العنب",
+    "البرسيم"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "دودة ورق",
+     "دودة درنات فى الحقل",
+     "دودة ثمار",
+     "دودة ورق القطن"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-11A-0.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "13",
+   "name_ar": "فك ارتباط الفسفرة التأكسدية",
+   "name_en": "Uncouplers of oxidative phosphorylation",
+   "how_it_works": "بتفك الفسفرة التأكسدية، فالحشرة بتموت بسبب فقد الطاقة — كلورفينابير أهمها.",
+   "chemical_families_ar": "بيرولات وداي نيتروفينولات",
+   "active_ingredients": [
+    "chlorfenapyr",
+    "DNOC",
+    "sulfluramid"
+   ],
+   "active_ingredients_in_2026_book": [
+    "chlorfenapyr"
+   ],
+   "products_count": 12,
+   "trade_names": [
+    {
+     "name": "أسينابري بلس",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "بستبري",
+     "active": "Chlorfenapyr",
+     "concentration": "36",
+     "form": "SC"
+    },
+    {
+     "name": "تشانس",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "توقيتكلوروشني",
+     "active": "Chlorfenapyr",
+     "concentration": "36",
+     "form": "SC"
+    },
+    {
+     "name": "ريبانفو",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "سيلبا",
+     "active": "Chlorfenapyr",
+     "concentration": "36",
+     "form": "SC"
+    },
+    {
+     "name": "شالنجرسوبر",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "فانتى",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "كلوبرو",
+     "active": "Chlorfenapyr",
+     "concentration": "36",
+     "form": "SC"
+    },
+    {
+     "name": "كونكورد",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "كيليس",
+     "active": "Chlorfenapyr",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "وندر",
+     "active": "Chlorfenapyr",
+     "concentration": "36",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 12,
+   "registered_crops": [
+    "البطاطس",
+    "الخوخ",
+    "الثوم",
+    "البطاطا",
+    "بنجر السكر",
+    "الذرة الشامية",
+    "الموالح",
+    "الطماطم"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "العنكبوت الأحمر",
+     "دوره ورق القطن",
+     "اكاروس جفاف ر ؤوس",
+     "العنكبوت الاحمر",
+     "دوده ورق"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-13-0.jpg",
+    "subject_ar": "العنكبوت الأحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": {
+    "file": "i-13-1.jpg",
+    "subject_ar": "دوده ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "15",
+   "name_ar": "تثبيط تصنيع الكيتين (CHS1)",
+   "name_en": "Inhibitors of chitin biosynthesis affecting CHS1",
+   "how_it_works": "بتمنع تصنيع الكيتين في جدار الحشرة، فالانسلاخ بيفشل والحشرة بتموت في الطور اليرقي.",
+   "chemical_families_ar": "بنزويل يوريا",
+   "active_ingredients": [
+    "lufenuron",
+    "novaluron",
+    "diflubenzuron",
+    "hexaflumuron",
+    "teflubenzuron",
+    "triflumuron"
+   ],
+   "active_ingredients_in_2026_book": [
+    "lufenuron",
+    "novaluron"
+   ],
+   "products_count": 40,
+   "trade_names": [
+    {
+     "name": "ماتش",
+     "active": "Lufenuron",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "روكسى",
+     "active": "Novaluron",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "دايلوبني",
+     "active": "Diflubenzuron",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "دفلوكس",
+     "active": "Diflubenzuron",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "دميريون",
+     "active": "Hexaflumuron",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "دميريون اس",
+     "active": "Hexaflumuron",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "دمييفرون",
+     "active": "Diflubenzuron",
+     "concentration": "25",
+     "form": ""
+    },
+    {
+     "name": "دمييلني",
+     "active": "Diflubenzuron",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "سكورش",
+     "active": "Hexaflumuron",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "كابريس",
+     "active": "Chlorfluazuron",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "كاستلو",
+     "active": "Lufenuron",
+     "concentration": "10",
+     "form": "EC"
+    },
+    {
+     "name": "كفروسيل",
+     "active": "Lufenuron",
+     "concentration": "5",
+     "form": "EC"
+    }
+   ],
+   "trade_names_total": 40,
+   "registered_crops": [
+    "بنجر السكر",
+    "الطماطم",
+    "البطاطس",
+    "القطن",
+    "الذرة الشامية",
+    "الكرنب",
+    "قصب السكر",
+    "القرنبيط",
+    "العنب",
+    "البطاطا",
+    "البسلة"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "دوره ورق القطن",
+     "دودة القصب الكربى",
+     "دودة ورق",
+     "دودة درنات فى الحقل",
+     "دودة ورق القطن",
+     "حشرة توتا أبسليوتا",
+     "دوده ورق",
+     "ديدان ثمار",
+     "دودة ثمار",
+     "الذبابة البيضاء"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "لوفينيورون ونوفالورون من أهم موادها ضد ديدان الثمار.",
+   "image": {
+    "file": "i-15-0.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-15-1.jpg",
+    "subject_ar": "حشرة توتا أبسليوتا",
+    "artist": "Metin GULESCI, Leaf Tobacco, Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tuta_absoluta_Tomato_loss.jpg",
+    "site_path": "images/photos/tomato/c-توتا-ابسليوتا.webp",
+    "width": 960,
+    "height": 658
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "16",
+   "name_ar": "تثبيط تصنيع الكيتين — النوع 1",
+   "name_en": "Inhibitors of chitin biosynthesis, type 1",
+   "how_it_works": "بوبروفيزين بيمنع تصنيع الكيتين بآلية مختلفة عن البنزويل يوريا، ومهم في الذباب الأبيض والنطاطات.",
+   "chemical_families_ar": "بوبروفيزين",
+   "active_ingredients": [
+    "buprofezin"
+   ],
+   "active_ingredients_in_2026_book": [
+    "buprofezin"
+   ],
+   "products_count": 9,
+   "trade_names": [
+    {
+     "name": "ران واى",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "SC"
+    },
+    {
+     "name": "ابلوود",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "SC"
+    },
+    {
+     "name": "سوالنو",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "WP"
+    },
+    {
+     "name": "بلمارش",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "SC"
+    },
+    {
+     "name": "جروفيزين",
+     "active": "Buprofezin",
+     "concentration": "50",
+     "form": "SC"
+    },
+    {
+     "name": "دلتازين",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "SC"
+    },
+    {
+     "name": "فيتيفاى",
+     "active": "Buprofezin",
+     "concentration": "50",
+     "form": "SC"
+    },
+    {
+     "name": "نصر فيزن",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "SC"
+    },
+    {
+     "name": "هاميون",
+     "active": "Buprofezin",
+     "concentration": "25",
+     "form": "WP"
+    }
+   ],
+   "trade_names_total": 9,
+   "registered_crops": [
+    "الموالح",
+    "القطن",
+    "الطماطم",
+    "الفلفل",
+    "بطيخ اللب",
+    "البطيخ"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "الرتبس",
+     "الحشرات القشرية",
+     "العنكبوت الأحمر",
+     "دودة ورق"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-16-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": {
+    "file": "i-16-1.jpg",
+    "subject_ar": "العنكبوت الأحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "17",
+   "name_ar": "إعاقة الانسلاخ في ثنائيات الأجنحة",
+   "name_en": "Moulting disruptors, Dipteran",
+   "how_it_works": "سيرومازين بيعطّل الانسلاخ في يرقات الذباب.",
+   "chemical_families_ar": "سيرومازين",
+   "active_ingredients": [
+    "cyromazine"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 5,
+   "trade_names": [
+    {
+     "name": "تريجارد",
+     "active": "Cyromazine",
+     "concentration": "75",
+     "form": "WP"
+    },
+    {
+     "name": "جاردن بلو",
+     "active": "Cyromazine",
+     "concentration": "30",
+     "form": "SC"
+    },
+    {
+     "name": "جراند اير",
+     "active": "Cyromazine",
+     "concentration": "75",
+     "form": "WP"
+    },
+    {
+     "name": "سريا جراد",
+     "active": "Cyromazine",
+     "concentration": "75",
+     "form": "WP"
+    },
+    {
+     "name": "فاب -جارد",
+     "active": "Cyromazine",
+     "concentration": "75",
+     "form": "WP"
+    }
+   ],
+   "trade_names_total": 5,
+   "registered_crops": [
+    "الطماطم",
+    "الفاصوليا",
+    "البطاطس"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "صانعات الانفاق",
+     "دودة درنات فى الحقل",
+     "حشرة توتا أبسليوتا",
+     "ديدان ثمار"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-17-0.jpg",
+    "subject_ar": "حشرة توتا أبسليوتا",
+    "artist": "Metin GULESCI, Leaf Tobacco, Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tuta_absoluta_Tomato_loss.jpg",
+    "site_path": "images/photos/tomato/c-توتا-ابسليوتا.webp",
+    "width": 960,
+    "height": 658
+   },
+   "image_secondary": {
+    "file": "i-17-1.jpg",
+    "subject_ar": "ديدان ثمار",
+    "artist": "Quatar",
+    "license": "CC BY-SA 3.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Caterpillar_in_tomato.jpg",
+    "site_path": "images/photos/tomato/c-ديدان-ثمار-الطماطم.webp",
+    "width": 960,
+    "height": 838
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "18",
+   "name_ar": "ناهضات مستقبل الإيكدايزون",
+   "name_en": "Ecdysone receptor agonists",
+   "how_it_works": "ناهضات الإيكدايزون: بتسرّع الانسلاخ بشكل غير طبيعي، فالحشرة بتموت قبل ما تكمل تطورها.",
+   "chemical_families_ar": "داي أسيل هيدرازينات",
+   "active_ingredients": [
+    "methoxyfenozide",
+    "tebufenozide",
+    "chromafenozide"
+   ],
+   "active_ingredients_in_2026_book": [
+    "methoxyfenozide"
+   ],
+   "products_count": 13,
+   "trade_names": [
+    {
+     "name": "رنر",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "فريتو",
+     "active": "Chromafenozide",
+     "concentration": "5",
+     "form": "SC"
+    },
+    {
+     "name": "فينوزيد",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "مارسا",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "بانزر",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "بريانا",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "جنابرى",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "رانو",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "كاميو سريف",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "مابوزيد",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "مايثوران",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "هدريز",
+     "active": "Methoxyfenozide",
+     "concentration": "24",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 13,
+   "registered_crops": [
+    "الطماطم",
+    "بنجر السكر",
+    "البطاطس",
+    "البروكلي",
+    "العنب",
+    "الذرة الشامية",
+    "الكرنب",
+    "الفراولة"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "دوره ورق القطن",
+     "دودة ورق",
+     "دودة درنات فى الحقل",
+     "دودة ثمار",
+     "دوده ورق",
+     "ابو دقيق",
+     "ابو دقيق الكرنب",
+     "دودة ورق القطن"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-18-0.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "20D",
+   "name_ar": "مثبطات مركب III لنقل الإلكترون (موقع Qo)",
+   "name_en": "Mitochondrial complex III electron transport inhibitors – Qo",
+   "how_it_works": "بيفينازيت بيوقف مركب III عند Qo، وأهم استخداماته ضد الأكاروسات المتحركة.",
+   "chemical_families_ar": "بيفينازيت",
+   "active_ingredients": [
+    "bifenazate"
+   ],
+   "active_ingredients_in_2026_book": [
+    "bifenazate"
+   ],
+   "products_count": 22,
+   "trade_names": [
+    {
+     "name": "سولو",
+     "active": "Bifenazate",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "أبيدكس رو",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "اكراميت",
+     "active": "Bifenazate",
+     "concentration": "42.47",
+     "form": "SC"
+    },
+    {
+     "name": "الفروكايزر",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "بازاروف",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "بيفيناروس",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "بينفت",
+     "active": "Bifenazate",
+     "concentration": "48",
+     "form": "SC"
+    },
+    {
+     "name": "تالنت",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "جروفينا",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "جوفاسيد",
+     "active": "Bifenazate",
+     "concentration": "43",
+     "form": "SC"
+    },
+    {
+     "name": "داكشا",
+     "active": "Bifenazate",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "ديوراميت",
+     "active": "Bifenazate",
+     "concentration": "24",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 22,
+   "registered_crops": [
+    "الفراولة",
+    "الطماطم",
+    "الموالح",
+    "الخيار",
+    "الفلفل",
+    "العنب",
+    "التفاح"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "العنكبوت الأحمر",
+     "العنكبوت الاحمر",
+     "دورة ورق"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-20D-0.jpg",
+    "subject_ar": "العنكبوت الأحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "21A",
+   "name_ar": "مثبطات مركب I لنقل الإلكترون (METI)",
+   "name_en": "Mitochondrial complex I electron transport inhibitors",
+   "how_it_works": "أكاروسيدات METI بتوقف مركب I في سلسلة التنفس، فالأكاروس بيبطّل الحركة ويموت.",
+   "chemical_families_ar": "أكاروسيدات ومبيدات METI",
+   "active_ingredients": [
+    "fenpyroximate",
+    "fenazaquin",
+    "pyridaben",
+    "tebufenpyrad",
+    "tolfenpyrad"
+   ],
+   "active_ingredients_in_2026_book": [
+    "fenpyroximate"
+   ],
+   "products_count": 32,
+   "trade_names": [
+    {
+     "name": "أورتس سوبر",
+     "active": "Fenpyroximate",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "أورتس",
+     "active": "Fenpyroximate",
+     "concentration": "5",
+     "form": "SC"
+    },
+    {
+     "name": "اكارى زد",
+     "active": "Fenpyroximate",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "سامنيت",
+     "active": "Pyridaben",
+     "concentration": "20",
+     "form": "WP"
+    },
+    {
+     "name": "أرتوكس",
+     "active": "Fenpyroximate",
+     "concentration": "5",
+     "form": "SC"
+    },
+    {
+     "name": "أكارى نيل",
+     "active": "Pyridaben",
+     "concentration": "20",
+     "form": "WP"
+    },
+    {
+     "name": "اجريفوكس",
+     "active": "Fenpyroximate",
+     "concentration": "5",
+     "form": "SC"
+    },
+    {
+     "name": "الندرمال",
+     "active": "Tolfenpyrad",
+     "concentration": "15",
+     "form": "SC"
+    },
+    {
+     "name": "انتى -مايت",
+     "active": "Pyridaben",
+     "concentration": "40",
+     "form": "WP"
+    },
+    {
+     "name": "بايروميت",
+     "active": "Pyridaben",
+     "concentration": "20",
+     "form": "WP"
+    },
+    {
+     "name": "بريوكسيم النصر",
+     "active": "Fenpyroximate",
+     "concentration": "5",
+     "form": "EC"
+    },
+    {
+     "name": "بولد يور",
+     "active": "Tebufenpyrad",
+     "concentration": "20",
+     "form": "WP"
+    }
+   ],
+   "trade_names_total": 32,
+   "registered_crops": [
+    "الموالح",
+    "الفراولة",
+    "فول الصويا",
+    "التفاح",
+    "الجزر",
+    "الطماطم",
+    "الباذنجان",
+    "بنجر السكر",
+    "البامية",
+    "الفول البلدي",
+    "القطن"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء",
+     "العنكبوت الأحمر",
+     "اكاروس البنى",
+     "دوره ورق القطن",
+     "العنكبوت الاحمر"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "فينبيروكسيميت من أشهر أكاروسيدات مصر.",
+   "image": {
+    "file": "i-21A-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": {
+    "file": "i-21A-1.jpg",
+    "subject_ar": "العنكبوت الأحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "22A",
+   "name_ar": "سدّ قنوات الصوديوم المعتمدة على الجهد",
+   "name_en": "Voltage-dependent sodium channel blockers",
+   "how_it_works": "إندوكساكارب بيسدّ قنوات الصوديوم، فالعصب بيتوقف والحشرة بتموت — مهم ضد دودة ورق القطن.",
+   "chemical_families_ar": "أوكساديازينات",
+   "active_ingredients": [
+    "indoxacarb"
+   ],
+   "active_ingredients_in_2026_book": [
+    "indoxacarb"
+   ],
+   "products_count": 39,
+   "trade_names": [
+    {
+     "name": "إييزو",
+     "active": "Indoxacarb",
+     "concentration": "30",
+     "form": "WG"
+    },
+    {
+     "name": "أفوست",
+     "active": "Indoxacarb",
+     "concentration": "30",
+     "form": "WG"
+    },
+    {
+     "name": "اييزو بلس",
+     "active": "Indoxacarb",
+     "concentration": "30",
+     "form": "WG"
+    },
+    {
+     "name": "درونز",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "EC"
+    },
+    {
+     "name": "أجرى اندوكسى",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "SC"
+    },
+    {
+     "name": "أفيا إى سى",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "EC"
+    },
+    {
+     "name": "أوالكس",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "SC"
+    },
+    {
+     "name": "إييزو -بلس",
+     "active": "Indoxacarb",
+     "concentration": "30",
+     "form": "WG"
+    },
+    {
+     "name": "افانت",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "EC"
+    },
+    {
+     "name": "ان سايت",
+     "active": "Indoxacarb",
+     "concentration": "30",
+     "form": "SC"
+    },
+    {
+     "name": "براجيك",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "SC"
+    },
+    {
+     "name": "بلوالند",
+     "active": "Indoxacarb",
+     "concentration": "15",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 39,
+   "registered_crops": [
+    "الطماطم",
+    "البطاطس",
+    "بنجر السكر",
+    "القطن",
+    "الذرة الشامية",
+    "الكرنب",
+    "البطاطا",
+    "البامية"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "خنفساء البنجر السلحفائية",
+     "دوره ورق القطن",
+     "دودة ورق",
+     "دوده ورق",
+     "ديدان ثمار",
+     "دودة درنات فى الحقل",
+     "ثاقبات",
+     "حشرة توتا أبسليوتا",
+     "دودة ورق القطن",
+     "حشرة توتا ابسليوتا"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "إندوكساكارب أساس برامج دودة ورق القطن في مصر.",
+   "image": {
+    "file": "i-22A-0.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-22A-1.jpg",
+    "subject_ar": "ديدان ثمار",
+    "artist": "Quatar",
+    "license": "CC BY-SA 3.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Caterpillar_in_tomato.jpg",
+    "site_path": "images/photos/tomato/c-ديدان-ثمار-الطماطم.webp",
+    "width": 960,
+    "height": 838
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "22B",
+   "name_ar": "سدّ قنوات الصوديوم المعتمدة على الجهد",
+   "name_en": "Voltage-dependent sodium channel blockers",
+   "how_it_works": "ميتافلوميزون بنفس الآلية لكن بمجموعة كيميائية مختلفة.",
+   "chemical_families_ar": "سيميكاربازونات",
+   "active_ingredients": [
+    "metaflumizone"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 5,
+   "trade_names": [
+    {
+     "name": "ميتازون",
+     "active": "Metaflumizone",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "انرتاسبت",
+     "active": "Metaflumizone",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "زومنيتا",
+     "active": "Metaflumizone",
+     "concentration": "22.6",
+     "form": "SC"
+    },
+    {
+     "name": "كويوتى",
+     "active": "Metaflumizone",
+     "concentration": "22",
+     "form": "SC"
+    },
+    {
+     "name": "مرتجني",
+     "active": "Metaflumizone",
+     "concentration": "22",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 5,
+   "registered_crops": [
+    "القطن",
+    "الطماطم",
+    "البطاطس",
+    "بنجر السكر"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "ديدان اللوز",
+     "حشرة توتا أبسليوتا",
+     "دودة ورق",
+     "دوره ورق القطن"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-22B-0.jpg",
+    "subject_ar": "حشرة توتا أبسليوتا",
+    "artist": "Metin GULESCI, Leaf Tobacco, Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tuta_absoluta_Tomato_loss.jpg",
+    "site_path": "images/photos/tomato/c-توتا-ابسليوتا.webp",
+    "width": 960,
+    "height": 658
+   },
+   "image_secondary": {
+    "file": "i-22B-1.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "23",
+   "name_ar": "تثبيط إنزيم أسيتيل كو-إيه كاربوكسيلاز",
+   "name_en": "Inhibitors of acetyl-CoA carboxylase",
+   "how_it_works": "سبيروديكلوفين وسبيروتترامات بيوقفوا إنزيم ACCase في الحشرة، فتصنيع الدهون بيتوقف والنمو بيتعطل.",
+   "chemical_families_ar": "مشتقات التترونيك والتتراميك",
+   "active_ingredients": [
+    "spirodiclofen",
+    "spirotetramat",
+    "spiromesifen",
+    "spidoxamat"
+   ],
+   "active_ingredients_in_2026_book": [
+    "spirodiclofen",
+    "spirotetramat"
+   ],
+   "products_count": 23,
+   "trade_names": [
+    {
+     "name": "كونكور",
+     "active": "Spirodiclofen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "موفينتو",
+     "active": "Spirotetramat",
+     "concentration": "10",
+     "form": "SC"
+    },
+    {
+     "name": "أتشيف",
+     "active": "Spirodiclofen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "أرتوييس",
+     "active": "Spiromesifen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "أوبريون",
+     "active": "Spiromesifen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "الدون",
+     "active": "Spiromesifen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "باروسني",
+     "active": "Spiromesifen",
+     "concentration": "22.9",
+     "form": "SC"
+    },
+    {
+     "name": "بستبري",
+     "active": "Spirodiclofen",
+     "concentration": "36",
+     "form": "SC"
+    },
+    {
+     "name": "ديفيلوبر",
+     "active": "Spirodiclofen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "ديكالك",
+     "active": "Spirodiclofen",
+     "concentration": "40",
+     "form": "SC"
+    },
+    {
+     "name": "سبريوتكس",
+     "active": "Spirodiclofen",
+     "concentration": "24",
+     "form": "SC"
+    },
+    {
+     "name": "سبريوم أبك",
+     "active": "Spirodiclofen",
+     "concentration": "24",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 23,
+   "registered_crops": [
+    "الموالح",
+    "الطماطم",
+    "التفاح",
+    "نخيل السايكس",
+    "العنب",
+    "الفراولة",
+    "القطن",
+    "الخوخ",
+    "البطاطا",
+    "الجزر"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "العنكبوت الاحمر",
+     "اكاروس غبار",
+     "العنكبوت الأحمر",
+     "الذبابة البيضاء",
+     "البق الدقيقى",
+     "الاكاروس الاحمر الاوروبى الاطوار المتحركة",
+     "الحشرات القشرية"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-23-0.jpg",
+    "subject_ar": "العنكبوت الاحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": {
+    "file": "i-23-1.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "25A",
+   "name_ar": "مثبطات مركب II لنقل الإلكترون",
+   "name_en": "Mitochondrial complex II electron transport inhibitors",
+   "how_it_works": "ساينوبيرافين وسايفلوميتوفين بيوقفوا مركب II في التنفس، وأغلب استخداماتهم أكاروسية.",
+   "chemical_families_ar": "مشتقات بيتا-كيتونيتريل",
+   "active_ingredients": [
+    "cyenopyrafen",
+    "cyflumetofen"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 3,
+   "trade_names": [
+    {
+     "name": "الأآاروس الأحمر الأوروبي البيض الشتوى",
+     "active": "Cyflumetofen",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "دانيسرابا",
+     "active": "Cyflumetofen",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "سيفلورابا",
+     "active": "Cyflumetofen",
+     "concentration": "20",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 3,
+   "registered_crops": [
+    "التفاح",
+    "فول الصويا",
+    "البطيخ"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الاكاروس الاحمر الاوروبى الاطوار المتحركة",
+     "العنكبوت الأحمر"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-25A-0.jpg",
+    "subject_ar": "العنكبوت الأحمر",
+    "artist": "Clemson University - USDA Cooperative Extension Slide Series , Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_-_spider_mite_-Clemson_University_-_USDA.jpg",
+    "site_path": "images/photos/tomato/c-العنكبوت-الاحمر.webp",
+    "width": 960,
+    "height": 878
+   },
+   "image_secondary": null
+  },
+  {
+   "system": "IRAC",
+   "code": "28",
+   "name_ar": "معدّلات مستقبل الريانودين",
+   "name_en": "Ryanodine receptor modulators",
+   "how_it_works": "دياميدات بتفتح مستقبل الريانودين وتخلي العضلة تنقبض باستمرار، فالحشرة بتتوقف عن التغذية.",
+   "chemical_families_ar": "دياميدات",
+   "active_ingredients": [
+    "chlorantraniliprole",
+    "cyantraniliprole",
+    "flubendiamide",
+    "cyclaniliprole"
+   ],
+   "active_ingredients_in_2026_book": [
+    "chlorantraniliprole"
+   ],
+   "products_count": 7,
+   "trade_names": [
+    {
+     "name": "كوراجن",
+     "active": "Chlorantraniliprole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "اجنيان",
+     "active": "Chlorantraniliprole",
+     "concentration": "18.5",
+     "form": "SC"
+    },
+    {
+     "name": "اكسرييل",
+     "active": "Cyantraniliprole",
+     "concentration": "10",
+     "form": "SE"
+    },
+    {
+     "name": "تاكومى",
+     "active": "Flubendiamide",
+     "concentration": "20",
+     "form": "WG"
+    },
+    {
+     "name": "درالن",
+     "active": "Chlorantraniliprole",
+     "concentration": "18.5",
+     "form": "SC"
+    },
+    {
+     "name": "راديكالبريشوت",
+     "active": "Chlorantraniliprole",
+     "concentration": "20",
+     "form": "SC"
+    },
+    {
+     "name": "مومبابالك",
+     "active": "Chlorantraniliprole",
+     "concentration": "20",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 7,
+   "registered_crops": [
+    "الطماطم",
+    "بنجر السكر",
+    "البطاطس",
+    "الموالح"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "حشرة توتا أبسليوتا",
+     "دودة درنات فى الحقل",
+     "دودة ورق القطن",
+     "ذباب الفاكهة",
+     "دودة ورق"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "كلورانترانيليبول أساس مكافحة ديدان الثمار والحفارات، ومقاومته لازم تتدارك بالتبديل.",
+   "image": {
+    "file": "i-28-0.jpg",
+    "subject_ar": "حشرة توتا أبسليوتا",
+    "artist": "Metin GULESCI, Leaf Tobacco, Bugwood.org",
+    "license": "CC BY 3.0 us",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tuta_absoluta_Tomato_loss.jpg",
+    "site_path": "images/photos/tomato/c-توتا-ابسليوتا.webp",
+    "width": 960,
+    "height": 658
+   },
+   "image_secondary": {
+    "file": "i-28-1.jpg",
+    "subject_ar": "دودة ورق القطن",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "29",
+   "name_ar": "مثبطات إنزيم النيكوتيناميداز في أعضاء الحس",
+   "name_en": "Chordotonal organ nicotinamidase inhibitors",
+   "how_it_works": "فلونيكاميد بيوقف تغذية الحشرات الماصة بآلية على أعضاء الحس.",
+   "chemical_families_ar": "فلونيكاميد",
+   "active_ingredients": [
+    "flonicamid"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 11,
+   "trade_names": [
+    {
+     "name": "كت داون",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "أنينزبرو",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "اب ستيدج",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "اكزاراتور",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "SG"
+    },
+    {
+     "name": "برافوتني",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "بريتيو",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "تبيكو ستار",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "تيبيكى",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "سيناتور",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "فلوديكيم",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    },
+    {
+     "name": "فلوكاد",
+     "active": "Flonicamid",
+     "concentration": "50",
+     "form": "WG"
+    }
+   ],
+   "trade_names_total": 11,
+   "registered_crops": [
+    "البطاطس",
+    "البصل",
+    "الطماطم",
+    "القمح"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "المن",
+     "التربس",
+     "دودة ورق",
+     "الذبابة البيضاء"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-29-0.jpg",
+    "subject_ar": "دودة ورق",
+    "artist": "Katja Schulz from Washington, D. C., USA",
+    "license": "CC BY 2.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Mediterranean_Brocade_(23748559140).jpg",
+    "site_path": "images/photos/tomato/c-دوده-ورق-القطن.webp",
+    "width": 960,
+    "height": 1280
+   },
+   "image_secondary": {
+    "file": "i-29-1.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   }
+  },
+  {
+   "system": "IRAC",
+   "code": "34",
+   "name_ar": "مثبطات مركب III لنقل الإلكترون (موقع Qi)",
+   "name_en": "Mitochondrial complex III electron transport inhibitors – Qi",
+   "how_it_works": "فلوميتوكين بيوقف مركب III عند موقع Qi، ومتقاومش مع مجموعة 20.",
+   "chemical_families_ar": "فلوميتوكين",
+   "active_ingredients": [
+    "flometoquin"
+   ],
+   "active_ingredients_in_2026_book": [],
+   "products_count": 1,
+   "trade_names": [
+    {
+     "name": "كاجورا",
+     "active": "Flometoquin",
+     "concentration": "10",
+     "form": "SC"
+    }
+   ],
+   "trade_names_total": 1,
+   "registered_crops": [
+    "الطماطم"
+   ],
+   "targets": {
+    "type": "pests",
+    "names_ar": [
+     "الذبابة البيضاء"
+    ]
+   },
+   "resistance_risk": null,
+   "rotation_rule": "ما تكررش نفس المجموعة على أجيال متتالية — بدّل لمجموعة مختلفة.",
+   "egypt_note": "",
+   "image": {
+    "file": "i-34-0.jpg",
+    "subject_ar": "الذبابة البيضاء",
+    "artist": "Wee Hong",
+    "license": "CC BY-SA 4.0",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bemisia_tabaci_under_leaf_of_eggplant.jpg",
+    "site_path": "images/photos/tomato/c-الذبابه-البيضاء.webp",
+    "width": 960,
+    "height": 540
+   },
+   "image_secondary": null
+  }
+ ]
+}

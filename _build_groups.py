@@ -3,11 +3,12 @@
 """صفحات مجاميع HRAC / FRAC / IRAC: صفحة رئيسية لكل نظام + صفحة لكل مجموعة."""
 import io, json, os, re, html
 
-SRC = {
-    'HRAC': '/downloads/groups-hrac-2026-3619cd47.json',
-    'FRAC': '/downloads/groups-frac-2026-05e91d79.json',
-    'IRAC': '/downloads/groups-irac-2026-ad7e9dd2.json',
+_CAND = {
+    'HRAC': ('data/groups-hrac.json', '/downloads/groups-hrac-2026-3619cd47.json'),
+    'FRAC': ('data/groups-frac.json', '/downloads/groups-frac-2026-05e91d79.json'),
+    'IRAC': ('data/groups-irac.json', '/downloads/groups-irac-2026-ad7e9dd2.json'),
 }
+SRC = {k: (a if os.path.exists(a) else b) for k, (a, b) in _CAND.items()}
 ACCENT = {'HRAC': '#2f6d3a', 'FRAC': '#1f4e79', 'IRAC': '#8a4b1e'}
 TITLE = {'HRAC': 'مجاميع HRAC — مقاومة الحشائش', 'FRAC': 'مجاميع FRAC — مقاومة الفطريات',
          'IRAC': 'مجاميع IRAC — مقاومة الحشرات والأكاروس'}

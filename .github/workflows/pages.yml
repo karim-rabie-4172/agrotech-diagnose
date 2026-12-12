@@ -29,6 +29,7 @@ jobs:
           python3 _build_img_widths.py
           python3 _build_img_variants.py
           python3 _build_library_diseases.py
+          python3 _build_groups.py
           python3 _build_search.py
           KEYS=$(python3 -c "import json,io;d=json.load(io.open('data/crop-content.json',encoding='utf-8'));print(' '.join(k for k in d if isinstance(d[k],dict)))")
           python3 _build_crop_page.py $KEYS

@@ -10,6 +10,26 @@ LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
 CROPS = json.load(io.open('data/crops.json', encoding='utf-8'))
 GAL_LIB = json.load(io.open('data/gallery.json', encoding='utf-8'))
 
+
+def _slug(c):
+    return re.sub(r'[^a-z0-9]+', '-', str(c).lower()).strip('-')
+
+
+# خريطة «FRAC 3» → صفحة المجموعة على الموقع (من ملفات المجاميع)
+GROUP_PAGES = {}
+for _sysname, _fn in (('HRAC', 'data/groups-hrac.json'), ('FRAC', 'data/groups-frac.json'), ('IRAC', 'data/groups-irac.json')):
+    try:
+        _d = json.load(io.open(_fn, encoding='utf-8'))
+    except Exception:
+        continue
+    for _g in (_d.get('groups') or []):
+        _code = str(_g.get('code') or '').strip()
+        if _code:
+            GROUP_PAGES['%s %s' % (_sysname, _code)] = 'group-%s-%s.html' % (_sysname.lower(), _slug(_code))
+
+GREF = ('display:inline-block;font-size:10.5px;font-weight:800;color:#2c5a48;background:#eef3ea;'
+        'border:1px solid #dbe6db;border-radius:999px;padding:0 7px;margin-inline-start:4px;text-decoration:none')
+
 # حد أدنى لعرض الصورة المعروضة (بكسل) - أقل من كده تتشال من العرض
 MINW = 700
 
@@ -130,8 +150,14 @@ def eff_html(e, acts_fallback=None, compact=False):
             nm = (a['ar'] + ((' (%s)' % a['a']) if a['a'] else '')) if a['ar'] else a['a']
             rt = active_rate(a)
             line = (nm + (' — ' + rt if rt else '')) if nm else rt
+            gl = ''
+            for t in (a.get('g') or []):
+                if t in GROUP_PAGES:
+                    gl += '<a href="%s" style="%s">%s</a>' % (GROUP_PAGES[t], GREF, esc(t))
+                else:
+                    gl += '<span style="%s">%s</span>' % (GREF, esc(t))
             if line:
-                rows.append('<span style="display:block;padding:2px 0">• %s</span>' % esc(line))
+                rows.append('<span style="display:block;padding:2px 0">• %s%s</span>' % (esc(line), gl))
         more = ''
         body = ''.join(rows)
         if not ef['actives'] and ef['text']:
