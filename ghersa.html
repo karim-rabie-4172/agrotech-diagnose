@@ -174,5 +174,6 @@ h2{font-size:24px;font-weight:900;color:var(--g900);margin:30px 0 12px;padding-r
   }).catch(function(){ box.innerHTML='<p style="font-size:14px;color:#5c6b62;font-weight:700">مش قادر أحمّل الأرشيف دلوقتي.</p>'; });
 })();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
 </body>
 </html>

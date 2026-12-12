@@ -154,5 +154,6 @@ footer a{margin:0 6px}
     .catch(function(){ document.getElementById('alerts').innerHTML='<p class="empty">مش قادر أحمّل التنبيهات دلوقتي — <a href="season.html">افتح التقويم الموسمي</a>.</p>'; });
 })();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
 </body>
 </html>

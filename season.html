@@ -186,5 +186,6 @@ footer a{margin:0 6px}
   fetch('data/calendar.json?v=568').then(function(r){return r.json()}).then(function(d){ state.cal=d; ok++; if(ok===2) render(); renderPests(); renderPrev(); }).catch(function(){ document.getElementById('pests').innerHTML='<p class="empty">مش قادر أحمّل بيانات التقويم دلوقتي.</p>'; });
 })();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
 </body>
 </html>
