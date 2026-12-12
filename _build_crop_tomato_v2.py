@@ -138,10 +138,11 @@ a{color:var(--t-green)}
 .t-brand img{width:38px;height:38px;border-radius:10px;background:#fff;padding:2px}
 .t-brand b{font-size:15px;text-shadow:0 1px 6px rgba(0,0,0,.45)}
 .t-nav a{color:#ffe6d6;text-shadow:0 1px 6px rgba(0,0,0,.45);text-decoration:none;font-size:13.5px;font-weight:800;margin-inline-start:12px}
-@media(max-width:620px){.t-nav{display:none}.t-hero{padding-top:74px}}
+@media(max-width:620px){.t-nav a{font-size:12.5px;margin-inline-start:9px}.t-hero{padding-top:82px}}
 /* هيرو */
 .t-hero{position:relative;background:#5e1a12 url('images/heroes/tomato.jpg') 68% 42%/cover no-repeat;color:#fff6ee;padding:92px 0 0;overflow:hidden}
 .t-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(56,14,10,.82) 0%,rgba(120,32,22,.55) 40%,rgba(18,48,28,.34) 100%)}
+.t-hero .scrim{position:absolute;top:0;left:0;right:0;height:170px;background:linear-gradient(180deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 55%,rgba(0,0,0,0) 100%);z-index:1}
 .bc-bar{display:none!important}
 
 .t-hero .w{position:relative;z-index:2;padding-bottom:46px}
@@ -223,7 +224,7 @@ footer a{margin:0 6px}
   <nav class="t-nav"><a href="crops.html">كل المحاصيل</a><a href="products.html">دليل المستحضرات</a><a href="index.html">الرئيسية</a></nav>
 </div></header>
 
-<div class="t-hero"><div class="w">
+<div class="t-hero"><div class="scrim"></div><div class="w">
   <span class="t-kicker">ملف المحصول · محدَّث من بيانات الموقع</span>
   <h1>الطماطم</h1>
   <p>من العَرَض اللي على الورقة لحد آخر رشة: اعرف المشكلة، شوف إمتى بتحصل، واقرا المستحضر المسجّل بمعدله وفترة أمانه ورقم صفحة التوصية.</p>
