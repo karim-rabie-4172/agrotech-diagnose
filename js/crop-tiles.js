@@ -103,7 +103,7 @@
     var bar=document.getElementById('crop-chips');
     if(bar){
       var CIT=/citrus|orange|lemon|mandarin|tangerine|grapefruit|kumquat|برتقال|ليمون|يوسفي|موالح|نارنج|جريب/i;
-      var OPTS=[['all','القسم كله'],['veg','الخضر'],['fruit','الفاكهة'],['citrus','الموالح'],['field','المحاصيل الحقلية']];
+      var OPTS=[['all','كل المحاصيل'],['veg','الخضار'],['field','المحاصيل الحقلية'],['fruit','الفاكهة']];
       bar.innerHTML=OPTS.map(function(o,i){ return '<button type="button" data-f="'+o[0]+'" aria-pressed="'+(i===0?'true':'false')+'">'+o[1]+'</button>'; }).join('');
       function apply(k,btn){
         [].forEach.call(bar.querySelectorAll('button'),function(x){ x.setAttribute('aria-pressed', x===btn?'true':'false'); });
