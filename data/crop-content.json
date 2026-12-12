@@ -123099,25 +123099,22 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "images/disease-crops/avocado-anthracnose.jpg",
+    "img": "images/disease-crops/c8_avocado_rot_1563067.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "University of California Statewide IPM Program — Avocado Pest Management Guidelines: Anthracnose (ipm.ucanr.edu)",
-    "img_page": "D-AV-CGLO-FR.001",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 1563067 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1563067). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1563067",
     "symptoms_source": "",
     "differ": "الفرق عن العفن البني (مونيليا): الأنثراكنوز بقع غائرة داكنة بمراكز برتقالية وترتيب دائري على الثمرة، والعفن البني بقع بنية طرية بتطلع منها كتل رمادية وتظهر غالبًا على الثمار الناضجة.",
     "imgs": [
      {
-      "src": "images/disease-crops/avocado-anthracnose.jpg",
-      "source": "University of California Statewide IPM Program — Avocado Pest Management Guidelines: Anthracnose (ipm.ucanr.edu)",
-      "page": "D-AV-CGLO-FR.001",
-      "caption": "بقع الأنثراكنوز الداكنة على ثمرة أفوكادو",
-      "img_text_ar": "الكلام المطبوع على الصورة: سطر حقوق برنامج UC IPM — «UC Statewide IPM Project © Regents of the University of California» (حقوق جامعة كاليفورنيا)."
+      "src": "images/disease-crops/c8_avocado_rot_1563067.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 1563067 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1563067). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1563067",
+      "caption": "التبقع البني/الأنثراكنوز على ثمار الأفوكادو"
      }
     ],
     "actives_note": "المحصول مش مدرج في جدول المواد الفعالة بالموقع، ومفيش محصول قريب مناسب نرجع له؛ أي مستحضر لازم يتأكد تسجيله قبل الاستخدام.",
-    "hidden_low_res": true,
-    "hidden_reason": "أقصى عرض متاح للصورة 490 بكسل، والحد الأدنى المطلوب 800",
     "efficacy": {
      "title": "مواد فعالة بتكافح المرض ده",
      "actives": [
@@ -128369,11 +128366,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "",
+    "img": "images/disease-crops/c8_plum_rot_0177023.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 0177023 (https://www.ipmimages.org/browse/detail.cfm?imgnum=0177023). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0177023",
     "symptoms_source": "",
     "differ": "الفرق عن العفن البني (مونيليا): الأنثراكنوز بقع غائرة داكنة بمراكز برتقالية وترتيب دائري على الثمرة، والعفن البني بقع بنية طرية بتطلع منها كتل رمادية وتظهر غالبًا على الثمار الناضجة.",
     "registered_actives_on_crop": [
@@ -128564,7 +128561,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/c8_plum_rot_0177023.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 0177023 (https://www.ipmimages.org/browse/detail.cfm?imgnum=0177023). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=0177023",
+      "caption": "الأنثراكنوز على ثمار البرقوق"
+     }
+    ]
    },
    {
     "id": "جيوب-البرقوق",
@@ -195059,11 +195064,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/c8_date_palm_mealybug_1317079.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "Bugwood.org / IPM Images — صورة رقم 1317079 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1317079). اسم المصور والرخصة على صفحة الصورة.",
+    "img_page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1317079",
     "symptoms_source": "",
     "differ": "الفرق عن الحشرات القشرية: البق الدقيقي جسم رخو مغطى بشمع أبيض بيتحرك وبيفرز ندوة عسلية، والقشرية درع ملتصق بالسطح مش بيتحرك.",
     "registered_actives_on_crop": [
@@ -195172,7 +195177,15 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "imgs": [
+     {
+      "src": "images/disease-crops/c8_date_palm_mealybug_1317079.jpg",
+      "source": "Bugwood.org / IPM Images — صورة رقم 1317079 (https://www.ipmimages.org/browse/detail.cfm?imgnum=1317079). اسم المصور والرخصة على صفحة الصورة.",
+      "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1317079",
+      "caption": "البق الدقيقي على سعف النخيل"
+     }
+    ]
    },
    {
     "id": "تعفن-العناقيد",
