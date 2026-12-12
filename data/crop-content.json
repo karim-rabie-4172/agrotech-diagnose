@@ -2252,7 +2252,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/onion-rust.webp?v=601"
+    "img": "images/disease-crops/onion-rust.webp?v=601",
+    "imgs": [
+     {
+      "src": "images/book5/pg-035.jpg",
+      "source": "AHDB — Allium Crop Walkers’ Guide",
+      "page": "2.11",
+      "caption": "بثرات صدأ برتقالية على أوراق الثوميات"
+     }
+    ]
    },
    {
     "id": "العفن-الابيض",
@@ -2365,7 +2373,15 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/onion-bacterial-soft-rot.webp"
+    "img": "images/disease-crops/onion-bacterial-soft-rot.webp",
+    "imgs": [
+     {
+      "src": "images/book5/pg-033.jpg",
+      "source": "AHDB — Allium Crop Walkers’ Guide",
+      "page": "2.2",
+      "caption": "بصلات مقطوعة نصفين وفيها تعفن طري بكتيري"
+     }
+    ]
    },
    {
     "id": "القمه-البيضاء",
@@ -2485,7 +2501,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/onion-leaf-miner.webp"
+    "img": "images/disease-crops/onion-leaf-miner.webp",
+    "imgs": [
+     {
+      "src": "images/book5/pg-036.jpg",
+      "source": "AHDB — Allium Crop Walkers’ Guide",
+      "page": "1.1",
+      "caption": "أنفاق يرقات صانعة الأنفاق داخل ورقة ثوميات"
+     }
+    ]
    },
    {
     "id": "عثه-الكراث",
@@ -12466,7 +12490,15 @@
     ],
     "products": [],
     "products_note": "",
-    "img": "images/disease-crops/cucumber-phytotoxicity.webp"
+    "img": "images/disease-crops/cucumber-phytotoxicity.webp",
+    "imgs": [
+     {
+      "src": "images/book5/pg-032.jpg",
+      "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
+      "page": 32,
+      "caption": "حرق وتقصف في ورقة بعد رش مبيد (فيتوتوكسيسيتي)"
+     }
+    ]
    },
    {
     "id": "صانعات-الانفاق",
@@ -18240,6 +18272,12 @@
       "src": "images/disease-crops/tomato-zippering-2.webp",
       "source": "مكتبة صور الموقع (images/disease-crops)",
       "caption": "شقوق طولية على ثمار خضراء (زيبيرينج)"
+     },
+     {
+      "src": "images/book5/pg-029.jpg",
+      "source": "٥٠٠ مرض نباتي في الخضر — محمد داود",
+      "page": 29,
+      "caption": "ثمرة طماطم عليها شق طولي غامق (زيبيرينج)"
      }
     ]
    },
