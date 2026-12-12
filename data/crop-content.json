@@ -36542,7 +36542,15 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/sunflower-basal-rot-lesion.webp?v=613"
+    "img": "images/disease-crops/sunflower-basal-rot-lesion.webp?v=613",
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-basal-rot-lesion.webp?v=613",
+      "source": "",
+      "page": "",
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "البياض-الدقيقي",
@@ -36576,7 +36584,15 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/sunflower-powdery-mildew.webp?v=594"
+    "img": "images/disease-crops/sunflower-powdery-mildew.webp?v=594",
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-powdery-mildew.webp?v=594",
+      "source": "",
+      "page": "",
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "عفن-الرأس-البكتيري-في-عباد-الشمس",
@@ -36595,7 +36611,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-bacterial-head-rot.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 3
+    "img_page": 3,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-bacterial-head-rot-1.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 3,
+      "caption": "رأس مصاب بتعفن بكتيري رطب"
+     },
+     {
+      "src": "images/disease-crops/sunflower-bacterial-head-rot-2.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 3,
+      "caption": "تعفن رطب يغطي نسيج الرأس"
+     }
+    ]
    },
    {
     "id": "عفن-الرأس-بالريزوبس-في-عباد-الشمس",
@@ -36614,7 +36644,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-rhizopus-head-rot.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 5
+    "img_page": 5,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-rhizopus-head-1.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 5,
+      "caption": "رأس مغطى بنمو فطري مع سواد الجراثيم"
+     },
+     {
+      "src": "images/disease-crops/sunflower-rhizopus-head-2.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 5,
+      "caption": "تحلل نسيج الرأس"
+     }
+    ]
    },
    {
     "id": "عفن-الرأس-بالسكليروتينيا-في-عباد-الشمس",
@@ -36633,7 +36677,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-sclerotinia-head-rot.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 7
+    "img_page": 7,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-head-1.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 7,
+      "caption": "نمو أبيض قطني وسكليروتيا على الرأس"
+     },
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-apothecia.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 7,
+      "caption": "أجسام ثمرية على بقايا الرأس في التربة"
+     }
+    ]
    },
    {
     "id": "العفن-الفحمي-في-عباد-الشمس",
@@ -36652,7 +36710,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-charcoal-rot.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 11
+    "img_page": 11,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-charcoal-rot-stem.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 11,
+      "caption": "ساق مقطوعة بلون فضي وأسود"
+     },
+     {
+      "src": "images/disease-crops/sunflower-charcoal-rot-sclerotia.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 11,
+      "caption": "بقع سوداء دقيقة (سكليروتيا) على سطح الساق"
+     }
+    ]
    },
    {
     "id": "تبقع-الساق-الأسود-في-عباد-الشمس",
@@ -36671,7 +36743,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-phoma-black-stem.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 17
+    "img_page": 17,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-phoma-stem-1.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 17,
+      "caption": "تبقع أسود على الساق"
+     },
+     {
+      "src": "images/disease-crops/sunflower-phoma-pycnidia.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 17,
+      "caption": "بكنيديا سوداء على الساق"
+     }
+    ]
    },
    {
     "id": "سرطان-الساق-بالفوموبسيس-في-عباد-الشمس",
@@ -36690,7 +36776,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-phomopsis-stem-canker.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 19
+    "img_page": 19,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-phomopsis-lesion-1.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 19,
+      "caption": "قرحة على الساق"
+     },
+     {
+      "src": "images/disease-crops/sunflower-phomopsis-lesion-2.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 19,
+      "caption": "قرحة بنية على الساق"
+     }
+    ]
    },
    {
     "id": "لفحة-الألترناريا-في-عباد-الشمس",
@@ -36709,7 +36809,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-alternaria-leaf-blight.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 29
+    "img_page": 29,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-alternaria-leaf-blight.jpg",
+      "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
+      "page": 29,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "الصدأ-في-عباد-الشمس",
@@ -36728,7 +36836,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-rust.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 37
+    "img_page": 37,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-rust.jpg",
+      "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
+      "page": 37,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "لفحة-السبتوريا-في-عباد-الشمس",
@@ -36747,7 +36863,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على عباد الشمس للمرض ده.",
     "img": "images/disease-crops/sunflower-septoria-leaf-blight.jpg",
     "img_source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
-    "img_page": 39
+    "img_page": 39,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-septoria-leaf-blight.jpg",
+      "source": "NDSU Extension PP1727 — Sunflower Disease Diagnostic Series (2023)",
+      "page": 39,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "البياض-الزغبي-في-عباد-الشمس",
@@ -36765,7 +36889,21 @@
     "products_note": "مفيش مستحضر مسجّل على البياض الزغبي في عباد الشمس في جداول لجنة المبيدات ٢٠٢٦.",
     "img": "images/disease-crops/sunflower-downy-mildew.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 6
+    "img_page": 6,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-downy-mildew-upper.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 13,
+      "caption": "بقع صفراء على سطح الورقة العلوي"
+     },
+     {
+      "src": "images/disease-crops/sunflower-downy-mildew-lower.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 13,
+      "caption": "نمو زغبي على السطح السفلي"
+     }
+    ]
    },
    {
     "id": "الذبول-الفيرتيسيليومي-في-عباد-الشمس",
@@ -36783,7 +36921,15 @@
     "products_note": "مفيش مستحضر مسجّل على الذبول الفيرتيسيليومي في عباد الشمس في جداول ٢٠٢٦.",
     "img": "images/disease-crops/sunflower-verticillium-wilt.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 12
+    "img_page": 12,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-verticillium-stem.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 25,
+      "caption": "اسمرار الأوعية في الساق"
+     }
+    ]
    },
    {
     "id": "عفن-الساق-البكتيري-في-عباد-الشمس",
@@ -36801,7 +36947,21 @@
     "products_note": "مفيش مستحضر مسجّل على عفن الساق البكتيري في عباد الشمس في جداول لجنة المبيدات ٢٠٢٦.",
     "img": "images/disease-crops/sunflower-bacterial-stalk-rot.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 4
+    "img_page": 4,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-bacterial-stalk-rot-1.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 9,
+      "caption": "تعفن الساق"
+     },
+     {
+      "src": "images/disease-crops/sunflower-bacterial-stalk-rot-2.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 9,
+      "caption": "تعفن رطب في الساق"
+     }
+    ]
    },
    {
     "id": "ذبول-السكليروتينيا-وعفن-قاعدة-الساق-في-عباد-الشمس",
@@ -36819,7 +36979,21 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات عباد الشمس المسجّلة على السكليروتينيا؛ المدخل ده مصدره سلسلة NDSU.",
     "img": "images/disease-crops/sunflower-sclerotinia-wilt.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 11
+    "img_page": 11,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-wilt-plant.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 23,
+      "caption": "ذبول النبات"
+     },
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-wilt-base.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 23,
+      "caption": "قاعدة ساق مصابة"
+     }
+    ]
    },
    {
     "id": "الصدأ-الأبيض-في-عباد-الشمس",
@@ -36837,7 +37011,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات عباد الشمس؛ المدخل ده مصدره سلسلة NDSU.",
     "img": "images/disease-crops/sunflower-white-rust.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 13
+    "img_page": 13,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-white-rust.jpg",
+      "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
+      "page": 13,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "الاصفرار-القمي-في-عباد-الشمس",
@@ -36855,7 +37037,15 @@
     "products_note": "مفيش مستحضر مسجّل على الاصفرار القمي في عباد الشمس في جداول ٢٠٢٦.",
     "img": "images/disease-crops/sunflower-apical-chlorosis.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 15
+    "img_page": 15,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-apical-chlorosis.jpg",
+      "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
+      "page": 15,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "التبقع-البكتيري-في-عباد-الشمس",
@@ -36873,7 +37063,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات عباد الشمس؛ المدخل ده مصدره سلسلة NDSU.",
     "img": "images/disease-crops/sunflower-bacterial-leaf-spot.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 16
+    "img_page": 16,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-bacterial-leaf-spot.jpg",
+      "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
+      "page": 16,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "فيروسات-عباد-الشمس",
@@ -36891,7 +37089,15 @@
     "products_note": "مفيش مستحضر مسجّل على فيروسات عباد الشمس في جداول ٢٠٢٦.",
     "img": "images/disease-crops/sunflower-virus.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 20
+    "img_page": 20,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-virus.jpg",
+      "source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
+      "page": 20,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "عفن-الجذور-والساق-بالفيوزاريوم-في-عباد-الشمس",
@@ -36909,7 +37115,21 @@
     "products_note": "مفيش مستحضر مسجّل على عفن الجذور والساق في عباد الشمس في جداول ٢٠٢٦.",
     "img": "images/disease-crops/sunflower-fusarium-stem-rot.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 7
+    "img_page": 7,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-fusarium-stem-internal.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 15,
+      "caption": "اسمرار داخلي في الساق"
+     },
+     {
+      "src": "images/disease-crops/sunflower-fusarium-stem-lesion.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 15,
+      "caption": "قرحة بنية على الساق"
+     }
+    ]
    },
    {
     "id": "عفن-منتصف-الساق-بالسكليروتينيا-في-عباد-الشمس",
@@ -36927,7 +37147,21 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات عباد الشمس المسجّلة على السكليروتينيا.",
     "img": "images/disease-crops/sunflower-sclerotinia-midstem.jpg",
     "img_source": "NDSU Extension — Sunflower Disease Diagnostic Series (PP1727)",
-    "img_page": 10
+    "img_page": 10,
+    "imgs": [
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-midstem-mycelium.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 21,
+      "caption": "نمو أبيض داخل تجويف الساق"
+     },
+     {
+      "src": "images/disease-crops/sunflower-sclerotinia-midstem-sclerotia.jpg",
+      "source": "Sunflower Disease Diagnostic Series — NDSU Extension (PP1727, مراجعة 2023)",
+      "page": 21,
+      "caption": "ساق مجوفة مع سكليروتيا"
+     }
+    ]
    }
   ]
  },
