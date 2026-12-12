@@ -8,13 +8,11 @@
     "id": "alternaria-leaf-spot",
     "name_ar": "التبقع الألترناري",
     "name_en": "Alternaria leaf spot",
-    "scientific": "Alternaria spp.",
+    "scientific": "",
     "kind": "مرض فطري",
-    "symptoms": "بقع بنية دايرية على الأوراق القديمة الأول، بتكبر وبتبقى بحلقات متحدة المركز (شكل الهدف)، وحواليها هالة صفراء، والورقة الشديدة الإصابة بتصفر وتقع. على الثمار بقع غائرة بنية غامقة بتبدأ عند الطرف الزهري أو عند جرح.",
-    "timing": "الجو الدافيء الرطب والندى والري بالرش؛ الفطر بيعيش في بقايا المحصول والتقاوي، وبيتنقل بالرشاش والهوا والأدوات. الإجهاد والجروح بيزودوا الإصابة.",
-    "control": {
-     "cultural": "تقاوي سليمة، دورة زراعية، إزالة الأوراق والثمار المصابة، ري بالتنقيط وتقليل بلل الورق، والتخلص من بقايا المحصول."
-    },
+    "symptoms": "",
+    "timing": "",
+    "control": {},
     "control_extra": [],
     "products": [],
     "products_note": "",
@@ -33,20 +31,6 @@
      "biological": "لا يوجد علاج حيوي مثبت بعد حدوث الإصابة؛ بعض الدراسات المصرية اختبرت مستخلصات نباتية ضد Ralstonia في المعمل فقط.",
      "chemical": "لا يوجد مبيد كيميائي علاجي معتمد في مصر لهذا المرض؛ المرض خاضع لبرامج حجر زراعي لمنع انتشاره في تقاوى البطاطس."
     },
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": ""
-   },
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "نبات أوراقه مشوهة متجعدة الحواف ومصفرة، ممسوكة باليد.\nنبات أوراقه مشوهة متجعدة الحواف ومصفرة.",
-    "timing": "",
-    "control": {},
     "control_extra": [],
     "products": [],
     "products_note": "",
@@ -370,6 +354,15 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/eggplant-phytophthora-blight.webp"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "",
+    "caption": "نبات أوراقه مشوهة متجعدة الحواف ومصفرة، ممسوكة باليد.\nنبات أوراقه مشوهة متجعدة الحواف ومصفرة.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -1173,20 +1166,6 @@
   "section": "veg",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "قاعدة بصل متعفنة سوداء اللون عند عنق الأوراق مع انكماش السعف،\nومقطع في بصلة يبين تحلل القلب واسمراره.\nشتلات بصل مصفرة الأوراق ملتوية مع جفاف القمم،\nوجذور بنية متعفنة في الشتلات المقلوعة.\nساق كرات بنية متشققة عند سطح التربة.\nساق كرات بنية متشققة بين النباتات.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/onion-symptoms-book.webp?v=616"
-   },
    {
     "id": "products-no-pest",
     "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
@@ -2331,6 +2310,15 @@
     "products_note": "",
     "img": "images/disease-crops/onion-stemphylium.webp"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/onion-symptoms-book.webp?v=616",
+    "caption": "قاعدة بصل متعفنة سوداء اللون عند عنق الأوراق مع انكماش السعف،\nومقطع في بصلة يبين تحلل القلب واسمراره.\nشتلات بصل مصفرة الأوراق ملتوية مع جفاف القمم،\nوجذور بنية متعفنة في الشتلات المقلوعة.\nساق كرات بنية متشققة عند سطح التربة.\nساق كرات بنية متشققة بين النباتات.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "sweetpotato": {
@@ -3053,20 +3041,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/ralstonia-solanacearum.jpg"
-   },
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/potato-leaf-spots-mg.webp"
    },
    {
     "id": "colorado_potato_beetle",
@@ -7425,6 +7399,15 @@
     "products_note": "",
     "img": "images/gallery/potato-b97.webp?v=292"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/potato-leaf-spots-mg.webp",
+    "caption": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "garlic": {
@@ -7432,20 +7415,6 @@
   "section": "veg",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "شتلة بصل ملتوية الساق مع التفاف عند القمة.\nشتلة بصل ملتوية الساق مع التفاف عند القمة.\nساق نبات ملتوية في التربة.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/gallery/garlic-b17-6.webp?v=292"
-   },
    {
     "id": "citrus_rust_mite",
     "name_ar": "الحلم الدودي",
@@ -7904,6 +7873,15 @@
     "img": "images/gallery/garlic-p4.webp?v=292",
     "symptoms_source": "Plantix — صدأ الثوم/الكرات: https://plantix.net/ar/library/plant-diseases/100050/leek-rust/"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/gallery/garlic-b17-6.webp?v=292",
+    "caption": "شتلة بصل ملتوية الساق مع التفاف عند القمة.\nشتلة بصل ملتوية الساق مع التفاف عند القمة.\nساق نبات ملتوية في التربة.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "carrot": {
@@ -8130,20 +8108,6 @@
     "products_note": "",
     "img": "images/disease-crops/pepper-moth-adult.webp?v=625",
     "img2": "images/disease-crops/pepper-moth-fruit-damage.webp?v=625"
-   },
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "ثمرة خيار مشوهة منحنية مع تفاوت في السمك.\nورقة متجعدة أطرافها جافة،\nوكلمة «‏Phytotoxicity‏» مطبوعة على الصورة في الأصل.\nثمرة خيار بمناطق فاتحة جلدية على طرف الثمرة.\nورقة خيار عليها نقط بيضاء دقيقة منتشرة على سطح الورقة.\nورقة خيار بجفاف بني على الحافة مع اصفرار الأطراف.\nثمرة خيار بمناطق فاتحة مبقعة على القشرة مع حشرة صغيرة عليها.\nتكبير لسطح ثمرة خيار صغيرة يبين نتوءات وأشواك دقيقة على القشرة.\nورقة خيار بجفاف بني على الحافة مع اصفرار الأطراف.\nثمرة خيار بمناطق فاتحة جلدية على طرف الثمرة.\nثمرة خيار بجروح فلينية صغيرة بنية فاتحة على القشرة.\nتكبير لسطح ثمرة خيار صغيرة يبين نتوءات وأشواك دقيقة على القشرة.\nثمرة خيار بمناطق فاتحة مبقعة على القشرة مع حشرة صغيرة عليها.\nورقة خيار عليها نقط بيضاء دقيقة منتشرة على سطح الورقة.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/cucumber-scab-fruit.webp"
    },
    {
     "id": "citrus_rust_mite",
@@ -10815,6 +10779,15 @@
     "products_note": "مفيش مستحضر مسجّل على الخيار للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الخيار في البيانات لمجموعات تانية (بياض زغبي، بياض دقيقي، أعفان جذور، حشرات) ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/cucumber-bacterial-wilt.jpg"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/cucumber-scab-fruit.webp",
+    "caption": "ثمرة خيار مشوهة منحنية مع تفاوت في السمك.\nورقة متجعدة أطرافها جافة،\nوكلمة «‏Phytotoxicity‏» مطبوعة على الصورة في الأصل.\nثمرة خيار بمناطق فاتحة جلدية على طرف الثمرة.\nورقة خيار عليها نقط بيضاء دقيقة منتشرة على سطح الورقة.\nورقة خيار بجفاف بني على الحافة مع اصفرار الأطراف.\nثمرة خيار بمناطق فاتحة مبقعة على القشرة مع حشرة صغيرة عليها.\nتكبير لسطح ثمرة خيار صغيرة يبين نتوءات وأشواك دقيقة على القشرة.\nورقة خيار بجفاف بني على الحافة مع اصفرار الأطراف.\nثمرة خيار بمناطق فاتحة جلدية على طرف الثمرة.\nثمرة خيار بجروح فلينية صغيرة بنية فاتحة على القشرة.\nتكبير لسطح ثمرة خيار صغيرة يبين نتوءات وأشواك دقيقة على القشرة.\nثمرة خيار بمناطق فاتحة مبقعة على القشرة مع حشرة صغيرة عليها.\nورقة خيار عليها نقط بيضاء دقيقة منتشرة على سطح الورقة.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "spinach": {
@@ -10935,20 +10908,6 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/tomato-magnesium-deficiency.webp?v=571"
-   },
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "ثمرة طماطم بمنطقة سوداء متعفنة عند طرف الزهرة مع تبقع فاتح على القشرة.\nثمرة طماطم ناضجة بجرح أسود غائر عند طرف الزهرة مع تشققات في القشرة.\nنبات طماطم بأوراق ملتفة متجعدة مع اصفرار وتبرقش ونمو خضري ضعيف.\nساق طماطم عليها جرح بني غائر واسع بطول الساق.\nأوراق طماطم ببقع بنية داكنة مع اصفرار الأوراق وجفاف بعض الوريقات.\nورقة طماطم عليها بقع بنية داكنة دائرية بحلقات متداخلة تحيط بها هالة صفراء.\nتكبير لقاعدة ساق طماطم عند سطح التربة يبين انتفاخاً فلينياً خشناً.\nأوراق طماطم ببقع بنية جافة محاطة بهالة صفراء تمتد على حواف الوريقات.\nنبات طماطم في الحقل بأوراق ملتفة لأعلى ونمو ضعيف وثمار خضراء غير مكتملة.\nأعداد كبيرة من الحوريات البيضاء الصغيرة ملتصقة بساق طماطم.\nتكبير لساق طماطم يبين حشرات صغيرة فاتحة ملتصقة بالساق.\nنبات طماطم بأوراق ملتوية وثمار خضراء على النبات.\n[أعراض محتاجة تأكيد التشخيص]",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/tomato-gray-mold-canker.webp"
    },
    {
     "id": "citrus_rust_mite",
@@ -16817,6 +16776,15 @@
     "img_note": "الصورة من دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣)",
     "symptoms_source": "دليل ACIAR الميداني للطماطم والفلفل والفلفل الحار والباذنجان (٢٠١٣) — ص 208"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/tomato-gray-mold-canker.webp",
+    "caption": "ثمرة طماطم بمنطقة سوداء متعفنة عند طرف الزهرة مع تبقع فاتح على القشرة.\nثمرة طماطم ناضجة بجرح أسود غائر عند طرف الزهرة مع تشققات في القشرة.\nنبات طماطم بأوراق ملتفة متجعدة مع اصفرار وتبرقش ونمو خضري ضعيف.\nساق طماطم عليها جرح بني غائر واسع بطول الساق.\nأوراق طماطم ببقع بنية داكنة مع اصفرار الأوراق وجفاف بعض الوريقات.\nورقة طماطم عليها بقع بنية داكنة دائرية بحلقات متداخلة تحيط بها هالة صفراء.\nتكبير لقاعدة ساق طماطم عند سطح التربة يبين انتفاخاً فلينياً خشناً.\nأوراق طماطم ببقع بنية جافة محاطة بهالة صفراء تمتد على حواف الوريقات.\nنبات طماطم في الحقل بأوراق ملتفة لأعلى ونمو ضعيف وثمار خضراء غير مكتملة.\nأعداد كبيرة من الحوريات البيضاء الصغيرة ملتصقة بساق طماطم.\nتكبير لساق طماطم يبين حشرات صغيرة فاتحة ملتصقة بالساق.\nنبات طماطم بأوراق ملتوية وثمار خضراء على النبات.\n[أعراض محتاجة تأكيد التشخيص]",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "beans": {
@@ -17228,20 +17196,6 @@
     "products": [],
     "products_note": "",
     "img": "images/photos/species/ralstonia-solanacearum.jpg"
-   },
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/pepper-leaf-white-specks.webp"
    },
    {
     "id": "citrus_rust_mite",
@@ -17877,6 +17831,15 @@
     "products_note": "مفيش مستحضر مسجّل على الفلفل للمجموعة دي في جداول لجنة المبيدات ٢٠٢٦ (data/library.json). المستحضرات المسجّلة على الفلفل في البيانات لمجموعات تانية ومينفعش تتحسب على المرض ده.",
     "img": "images/disease-crops/pepper-alternaria-fruit-rot.jpg"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/pepper-leaf-white-specks.webp",
+    "caption": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "pumpkin": {
@@ -17937,20 +17900,6 @@
   "section": "veg",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "رأس قرنبيط مشوه بنمو بني مسودّ بين الأزهار.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/gallery/cauliflower-b186.webp?v=292"
-   },
    {
     "id": "الذبابه-البيضاء",
     "name_ar": "الذبابة البيضاء",
@@ -18163,6 +18112,15 @@
     "img2": "images/disease-crops/cabbage-downy-mildew-fuzz.jpg",
     "img3": "images/disease-crops/cabbage-downy-mildew-spots.jpg",
     "symptoms_source": "محتوى وصور من م. كريم ربيع (١٢ ديسمبر ٢٠٢٦)"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "images/gallery/cauliflower-b186.webp?v=292",
+    "caption": "رأس قرنبيط مشوه بنمو بني مسودّ بين الأزهار.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -19130,20 +19088,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "نبات كوسة بثمار صغيرة نائمة على الأرض.\nثمرة كوسة ممسوكة باليد عليها بقع باهتة.\nثمرة كوسة خضراء على النبات.\nثمار كوسة ملتوية على النبات.\nثمرة كوسة خضراء على النبات.\nثمار كوسة ملتوية على النبات.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": ""
-   },
-   {
     "id": "cmv",
     "name_ar": "فيروس موزايك الخيار",
     "name_en": "Cucumber mosaic virus",
@@ -19438,6 +19382,15 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/zucchini-root-knot-nematode.webp?v=600"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "",
+    "caption": "نبات كوسة بثمار صغيرة نائمة على الأرض.\nثمرة كوسة ممسوكة باليد عليها بقع باهتة.\nثمرة كوسة خضراء على النبات.\nثمار كوسة ملتوية على النبات.\nثمرة كوسة خضراء على النبات.\nثمار كوسة ملتوية على النبات.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -21058,20 +21011,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "كوز ذرة أوراقه مصفرة وعليها خطوط بنية.\nنصل ورقة ذرة مصفرّ من الحافة مع خط بني متطاول.\nنصل ورقة ذرة مصفرّ من الحافة مع خط بني متطاول.\nكوز ذرة بأوراق خضراء، صورة مقربة على النبات.\nورقة ذرة مصفرة الأطراف.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/maize-symptoms-book.webp?v=616"
-   },
-   {
     "id": "corn_stem_borer",
     "name_ar": "حفار ساق الذرة",
     "name_en": "Corn stem borers (pink stem borer)",
@@ -22482,6 +22421,15 @@
     "products_note": "",
     "img": "images/disease-crops/maize-silk-clipped.webp?v=571"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/maize-symptoms-book.webp?v=616",
+    "caption": "كوز ذرة أوراقه مصفرة وعليها خطوط بنية.\nنصل ورقة ذرة مصفرّ من الحافة مع خط بني متطاول.\nنصل ورقة ذرة مصفرّ من الحافة مع خط بني متطاول.\nكوز ذرة بأوراق خضراء، صورة مقربة على النبات.\nورقة ذرة مصفرة الأطراف.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "sesame": {
@@ -22830,20 +22778,6 @@
   "status": "مغطى",
   "entries": [
    {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "الصفحة صورة بدون أي نص.\nنباتات فول بأوراق علوية صفراء باهتة مقابل باقي الأوراق الخضراء،\nوالاصفرار ظاهر على قمم الفروع.\nنباتات فول بأوراق علوية صفراء باهتة مقابل باقي الأوراق الخضراء،\nوالاصفرار ظاهر على قمم الفروع.\nورقة على أرضية فاتحة عليها بقع بنية داكنة صغيرة.\nحقل خضروات من بعيد تظهر فيه بقع نباتات ذابلة ومصفرة.\nحقل خضروات من بعيد تظهر فيه بقع نباتات ذابلة.\nنبات ذابل مستلقٍ على الأرض.\nنبات صغير ذابل على الأرض.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/faba-symptoms-book.webp?v=616"
-   },
-   {
     "id": "اعفان-الجذور-وموت-البادرات",
     "name_ar": "أعفان الجذور وموت البادرات",
     "name_en": "",
@@ -23045,6 +22979,15 @@
     "products": [],
     "products_note": "",
     "img": "images/disease-crops/faba-rust.webp"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/faba-symptoms-book.webp?v=616",
+    "caption": "الصفحة صورة بدون أي نص.\nنباتات فول بأوراق علوية صفراء باهتة مقابل باقي الأوراق الخضراء،\nوالاصفرار ظاهر على قمم الفروع.\nنباتات فول بأوراق علوية صفراء باهتة مقابل باقي الأوراق الخضراء،\nوالاصفرار ظاهر على قمم الفروع.\nورقة على أرضية فاتحة عليها بقع بنية داكنة صغيرة.\nحقل خضروات من بعيد تظهر فيه بقع نباتات ذابلة ومصفرة.\nحقل خضروات من بعيد تظهر فيه بقع نباتات ذابلة.\nنبات ذابل مستلقٍ على الأرض.\nنبات صغير ذابل على الأرض.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -24903,20 +24846,6 @@
   "section": "field",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/wheat-symptoms-book.webp?v=616"
-   },
    {
     "id": "products-no-pest",
     "name_ar": "مستحضرات مسجّلة على المحصول (البيانات مش بتسمّي المرض)",
@@ -27180,6 +27109,15 @@
     "img": "images/gallery/wheat-b5.webp?v=291",
     "symptoms_source": "كتاب «٥٠٠ مرض نباتي في الخضر» — ص 333، بطاقة «الصدأ الأصفر»"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/wheat-symptoms-book.webp?v=616",
+    "caption": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "flax": {
@@ -29222,20 +29160,6 @@
   "status": "محدود",
   "entries": [
    {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "بقع صفراء صغيرة مستديرة منتشرة على سطح الورقة بين العروق.\nورقة فول صويا عليها بقع صفراء دائرية صغيرة متفرقة.\nورقة عليها بقع صفراء صغيرة منتشرة.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/photos/species/nezara-viridula.jpg"
-   },
-   {
     "id": "green_stink_bug",
     "name_ar": "البق الأخضر",
     "name_en": "Southern green stink bug",
@@ -29406,6 +29330,15 @@
     ],
     "products_note": "",
     "img": "images/disease-crops/soybean-spider-mite-field.webp?v=600"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "images/photos/species/nezara-viridula.jpg",
+    "caption": "بقع صفراء صغيرة مستديرة منتشرة على سطح الورقة بين العروق.\nورقة فول صويا عليها بقع صفراء دائرية صغيرة متفرقة.\nورقة عليها بقع صفراء صغيرة منتشرة.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -29727,20 +29660,14 @@
   "name_ar": "الباباظ",
   "section": "fruit",
   "status": "مغطى",
-  "entries": [
+  "entries": [],
+  "gallery": [
    {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "ثمرة بابايا برتقالية عليها خطوط بنية غائرة على القشرة، وبقع بنية صغيرة متفرقة،\nوالثمرة اللي جنبها عليها نفس العلامات.\nثمرة برتقالية عليها خطوط سوداء رفيعة منحنية على القشرة.\nثمرة بابايا صفراء عليها بقع بنية داكنة وخطوط.\nثمار مقطوعة يظهر تعفن أسود في قلب اللب.\nثمار مقطوعة يظهر تعفن أسود داخل اللب.\nثمرة بابايا صفراء عليها بقع بنية داكنة.\nثمار مقطوعة يظهر تعفن أسود داخل اللب.\nثمرة بابايا صفراء عليها بقع بنية داكنة وخطوط.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/papaya-leaf-symptoms.webp"
+    "src": "images/disease-crops/papaya-leaf-symptoms.webp",
+    "caption": "ثمرة بابايا برتقالية عليها خطوط بنية غائرة على القشرة، وبقع بنية صغيرة متفرقة،\nوالثمرة اللي جنبها عليها نفس العلامات.\nثمرة برتقالية عليها خطوط سوداء رفيعة منحنية على القشرة.\nثمرة بابايا صفراء عليها بقع بنية داكنة وخطوط.\nثمار مقطوعة يظهر تعفن أسود في قلب اللب.\nثمار مقطوعة يظهر تعفن أسود داخل اللب.\nثمرة بابايا صفراء عليها بقع بنية داكنة.\nثمار مقطوعة يظهر تعفن أسود داخل اللب.\nثمرة بابايا صفراء عليها بقع بنية داكنة وخطوط.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -29774,20 +29701,6 @@
   "section": "fruit",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/watermelon-anthracnose.webp"
-   },
    {
     "id": "الانثراكنوز-علي-البطيخ",
     "name_ar": "الأنثراكنوز على البطيخ",
@@ -30129,6 +30042,15 @@
     "products_note": "",
     "img": "images/disease-crops/seedmelon-gummy-stem-blight.webp?v=585"
    }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/watermelon-anthracnose.webp",
+    "caption": "المصدر فيه صور من غير أي وصف مكتوب — الصورة محتاجة تشخيص",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
+   }
   ]
  },
  "apple": {
@@ -30136,20 +30058,6 @@
   "section": "fruit",
   "status": "مغطى",
   "entries": [
-   {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "الأعراض اتنقلت لمدخل «التبقع المر (نقص الكالسيوم)» — الصور محتاجة تشخيص",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/apple-symptoms-book.webp?v=616"
-   },
    {
     "id": "bitter-pit",
     "name_ar": "التبقع المر (نقص الكالسيوم)",
@@ -31019,6 +30927,15 @@
     "products_note": "",
     "img": "images/gallery/apple-b246-1.webp?v=292",
     "symptoms_source": "Plantix — منّ التفاح الصوفي (Eriosoma lanigerum): https://plantix.net/ar/library/plant-diseases/600005/woolly-aphid/"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/apple-symptoms-book.webp?v=616",
+    "caption": "الأعراض اتنقلت لمدخل «التبقع المر (نقص الكالسيوم)» — الصور محتاجة تشخيص",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
@@ -34329,20 +34246,6 @@
     "img2": "images/disease-crops/mango-gummosis-stem.webp?v=571"
    },
    {
-    "id": "book500-symptoms",
-    "name_ar": "أعراض مصوّرة (من غير اسم مرض)",
-    "name_en": "",
-    "scientific": "",
-    "kind": "غير مصنّف",
-    "symptoms": "ثمرة مانجو عليها بقع بنية متقشرة على القشرة، مع مساحات فاتحة اللون، والثمرة نفسها متماسكة.\nثمرة مانجو عليها بقع بنية متقشرة على القشرة، مع مساحات فاتحة اللون، والثمرة نفسها متماسكة.\nثمار مانجو خضراء على الشجرة،\nوإحداها محاطة بخط بنفسجي في الأصل.\nثمرة مانجو عليها بقع بنية متقشرة على القشرة، مع مساحات فاتحة اللون، والثمرة نفسها متماسكة.",
-    "timing": "",
-    "control": {},
-    "control_extra": [],
-    "products": [],
-    "products_note": "",
-    "img": "images/disease-crops/mango-fruit-stem-end.webp"
-   },
-   {
     "id": "fig_stem_borer",
     "name_ar": "حفار ساق التين",
     "name_en": "Fig longhorn borer",
@@ -35024,6 +34927,15 @@
     "products_note": "",
     "img": "images/gallery/mango-b217.webp?v=292",
     "symptoms_source": "دليل المانجو على الموقع (pdf/mango-guide) — قسم الأمراض"
+   }
+  ],
+  "gallery": [
+   {
+    "src": "images/disease-crops/mango-fruit-stem-end.webp",
+    "caption": "ثمرة مانجو عليها بقع بنية متقشرة على القشرة، مع مساحات فاتحة اللون، والثمرة نفسها متماسكة.\nثمرة مانجو عليها بقع بنية متقشرة على القشرة، مع مساحات فاتحة اللون، والثمرة نفسها متماسكة.\nثمار مانجو خضراء على الشجرة،\nوإحداها محاطة بخط بنفسجي في الأصل.\nثمرة مانجو عليها بقع بنية متقشرة على القشرة، مع مساحات فاتحة اللون، والثمرة نفسها متماسكة.",
+    "source": "",
+    "page": null,
+    "from_id": "book500-symptoms"
    }
   ]
  },
