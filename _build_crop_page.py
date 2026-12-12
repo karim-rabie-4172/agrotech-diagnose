@@ -408,6 +408,13 @@ def template():
     t = t.replace('<span class="num">٥</span> قبل ما ترش', '<span class="num">@@num_check@@</span> قبل ما ترش')
     t = t.replace('— اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم', '@@title_tail@@')
     t = t.replace('id="check">', 'id="check">')
+    # لينك الفيديوهات في الهيدر والفوتر + نسخة crop-chips (عشان ميتشالش في أي إعادة بناء)
+    if 'videos.html' not in t:
+        t = t.replace('<a href="index.html">الرئيسية</a></nav>',
+                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a></nav>')
+        t = t.replace('<a href="sitemap.html">خريطة الموقع</a>',
+                      '<a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a>')
+    t = t.replace('crop-chips.js?v=570', 'crop-chips.js?v=572').replace('crop-chips.js?v=571', 'crop-chips.js?v=572')
     return t
 
 
