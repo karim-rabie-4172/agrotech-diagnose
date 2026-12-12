@@ -47206,6 +47206,35 @@
     "img_page": "",
     "symptoms_source": "",
     "differ": ""
+   },
+   {
+    "id": "الصدا",
+    "name_ar": "الصدأ",
+    "name_en": "Quince rust",
+    "scientific": "Gymnosporangium clavipes / G. clavariiforme",
+    "kind": "مرض فطري",
+    "symptoms": "تظهر بقع صفراء-برتقالية على الأوراق والأفرع والثمار في أواخر الربيع.\nبقع الأوراق تتحول إلى البني ثم تسقط فتترك ثقوبًا في الورقة.\nالثمار المصابة تتشوه وتفقد قيمتها التسويقية، والإصابة الشديدة تسبب تساقطًا مبكرًا للأوراق في الأصناف الأوروبية الحساسة.",
+    "timing": "العدوى تحدث في الربيع عند إطلاق الأبواغ البرتقالية من أورام العائل البديل (العرعر/الأرز). الوقاية تبدأ مع انتفاخ البراعم وتستمر حتى منتصف مايو. أبواغ السفرجل تُطلق في منتصف-آخر الصيف لتعيد إصابة العرعر.",
+    "control": {
+     "cultural": "فحص محيط البستان للتأكد من وجود عرعر أو أرز مصاب؛ إزالته إن لم يكن له قيمة، أو الفصل بين العائلين بمسافة كبيرة (يوصى بـ 0.5–2 ميل). تقليم الأورام على العائل البديل قبل الربيع وإزالة الإصابات الظاهرة قبل إطلاق الأبواغ في الصيف.",
+     "biological": "لا يوجد علاج حيوي موثق كافٍ لهذا المرض.",
+     "chemical": "برنامج وقائي على النمو الجديد أثناء موسم إطلاق أبواغ العائل البديل (منتصف مارس إلى منتصف مايو): مبيدات مجموعة 7 (SDHI) ومجموعة 11 (QoI) ومركبات النحاس (مجموعة M1)، مع الالتزام بفترة ما قبل الحصاد لكل مستحضر. راجع جدول المبيدات المسجلة على المحصول في الموقع للتوصيات المعتمدة."
+    },
+    "control_extra": [],
+    "products": [],
+    "products_note": "",
+    "img": "images/disease-crops/quince-rust-fruit.jpg",
+    "img_source": "University of Maine Cooperative Extension — Plant Disease Images: Quince – Rust (Gymnosporangium clavipes)",
+    "img_page": "quince-rust",
+    "symptoms_source": "Pacific Northwest Pest Management Handbooks — Quince (Cydonia oblonga): Rust",
+    "imgs": [
+     {
+      "src": "images/disease-crops/quince-rust-leaf.jpg",
+      "source": "University of Maine Cooperative Extension — Plant Disease Images: Quince – Rust",
+      "page": "quince-rust",
+      "caption": "بقع الصدأ البرتقالية على ورقة سفرجل"
+     }
+    ]
    }
   ]
  },
