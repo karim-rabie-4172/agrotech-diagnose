@@ -36496,7 +36496,15 @@
     "control_extra": [],
     "products": [],
     "products_note": "",
-    "img": "images/photos/species/nezara-viridula.jpg"
+    "img": "images/photos/species/nezara-viridula.jpg",
+    "imgs": [
+     {
+      "src": "images/photos/species/nezara-viridula.jpg",
+      "source": "",
+      "page": "",
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "العنكبوت-الاحمر",
@@ -36625,7 +36633,15 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/soybean-spider-mite-field.webp?v=600"
+    "img": "images/disease-crops/soybean-spider-mite-field.webp?v=600",
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-spider-mite-field.webp?v=600",
+      "source": "",
+      "page": "",
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "اللفحة-الهوائية-في-فول-الصويا",
@@ -36644,7 +36660,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-aerial-blight.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 61
+    "img_page": 61,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-aerial-blight-lesion.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 61,
+      "caption": "بقعة مائية دهنية على نصل الورقة"
+     },
+     {
+      "src": "images/disease-crops/soybean-aerial-blight-mycelium.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 61,
+      "caption": "نمو فطري أبيض قطني يلصق الوريقات"
+     }
+    ]
    },
    {
     "id": "التبقع-البكتيري-في-فول-الصويا",
@@ -36663,7 +36693,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-bacterial-pustule.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 62
+    "img_page": 62,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-bacterial-pustule-leaf.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 62,
+      "caption": "بثرات بكتيرية على نصل الورقة"
+     }
+    ]
    },
    {
     "id": "تبقع-الحبوب-الأرجواني-ولفحة-سيركوسبورا",
@@ -36682,7 +36720,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-purple-seed-stain.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 63
+    "img_page": 63,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-cercospora-petiole.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 63,
+      "caption": "قرحة على عنق الورقة"
+     },
+     {
+      "src": "images/disease-crops/soybean-purple-seed-stain-seeds.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 63,
+      "caption": "بذور مصابة بتبقع الحبوب الأرجواني"
+     }
+    ]
    },
    {
     "id": "البياض-الزغبي-في-فول-الصويا",
@@ -36701,7 +36753,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-downy-mildew.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 64
+    "img_page": 64,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-downy-mildew-underside.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 64,
+      "caption": "خيوط زغبية على السطح السفلي للورقة"
+     },
+     {
+      "src": "images/disease-crops/soybean-downy-mildew-yellow-spots.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 64,
+      "caption": "بقع صفراء على السطح العلوي"
+     }
+    ]
    },
    {
     "id": "تبقع-عين-الضفدع-في-فول-الصويا",
@@ -36720,7 +36786,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-frogeye-leaf-spot.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 65
+    "img_page": 65,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-frogeye-lesions.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 65,
+      "caption": "بقع عين الضفدع على الورقة"
+     }
+    ]
    },
    {
     "id": "صدأ-فول-الصويا",
@@ -36739,7 +36813,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-rust.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 66
+    "img_page": 66,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-rust-pustules.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 66,
+      "caption": "بثرات الصدأ على الورقة"
+     }
+    ]
    },
    {
     "id": "الأنثراكنوز-في-فول-الصويا",
@@ -36758,7 +36840,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-anthracnose.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 67
+    "img_page": 67,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-anthracnose-acervuli.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 67,
+      "caption": "أجسام ثمرية سوداء على القرون"
+     }
+    ]
    },
    {
     "id": "العفن-الفحمي-في-فول-الصويا",
@@ -36777,7 +36867,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-charcoal-rot.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 68
+    "img_page": 68,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-charcoal-rot-field.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 68,
+      "caption": "بقع جافة في الحقل بسبب العفن الفحمي"
+     },
+     {
+      "src": "images/disease-crops/soybean-charcoal-rot-stem.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 68,
+      "caption": "ساق وجذر بلون فضي مغطى بسكليروتيا سوداء"
+     }
+    ]
    },
    {
     "id": "عفن-الفيتوفثورا-في-فول-الصويا",
@@ -36796,7 +36900,21 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-phytophthora-rot.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 69
+    "img_page": 69,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-phytophthora-lesion.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 69,
+      "caption": "قرحة بنية عند قاعدة الساق"
+     },
+     {
+      "src": "images/disease-crops/soybean-phytophthora-wilt.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 69,
+      "caption": "ذبول النبات بفعل الفيتوفثورا"
+     }
+    ]
    },
    {
     "id": "لفحة-القرون-والساق-في-فول-الصويا",
@@ -36815,7 +36933,15 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-pod-stem-blight.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 70
+    "img_page": 70,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-pod-stem-blight-pycnidia.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 70,
+      "caption": "بكنيديا في صفوف طولية على الساق"
+     }
+    ]
    },
    {
     "id": "العفن-الأحمر-للتاج-في-فول-الصويا",
@@ -36834,7 +36960,27 @@
     "products_note": "جداول لجنة المبيدات ٢٠٢٦ (data/book2026.json) مافيها مجموعات مسجّلة على فول الصويا للمرض ده.",
     "img": "images/disease-crops/soybean-red-crown-rot.jpg",
     "img_source": "LSU AgCenter — Soybean Weed, Insect and Disease Field Guide (Pub. 3243)",
-    "img_page": 71
+    "img_page": 71,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-red-crown-rot-foliar.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 71,
+      "caption": "تبقعات بين العروق على الأوراق"
+     },
+     {
+      "src": "images/disease-crops/soybean-red-crown-rot-stem-base.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 71,
+      "caption": "تراكيب حمراء طوبية عند قاعدة الساق"
+     },
+     {
+      "src": "images/disease-crops/soybean-red-crown-rot-roots.jpg",
+      "source": "Soybean Weed, Insect and Disease Field Guide — LSU AgCenter",
+      "page": 71,
+      "caption": "مقارنة جذور سليمة (أعلى) ومصابة (أسفل)"
+     }
+    ]
    },
    {
     "id": "بق-القرون-ذو-الحواف-الحمراء-في-فول-الصويا",
@@ -36852,7 +36998,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا المسجّلة على البق؛ الجرعات هنا إرشادية من المصدر.",
     "img": "images/disease-crops/soybean-redbanded-stinkbug.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 49
+    "img_page": 49,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-redbanded-stinkbug.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 49,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "دودة-البرسيم-الخضراء-في-فول-الصويا",
@@ -36870,7 +37024,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا؛ التفاصيل من المصدر إرشادية.",
     "img": "images/disease-crops/soybean-green-cloverworm.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 54
+    "img_page": 54,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-green-cloverworm.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 54,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "دودة-فول-الصويا-المخملية",
@@ -36888,7 +37050,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا.",
     "img": "images/disease-crops/soybean-velvetbean-caterpillar.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 55
+    "img_page": 55,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-velvetbean-caterpillar.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 55,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "دودة-فول-الصويا-القافية",
@@ -36906,7 +37076,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا.",
     "img": "images/disease-crops/soybean-looper.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 56
+    "img_page": 56,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-looper.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 56,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "نطاط-البرسيم-ثلاثي-الزوايا-في-فول-الصويا",
@@ -36924,7 +37102,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا.",
     "img": "images/disease-crops/soybean-threecornered-hopper.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 57
+    "img_page": 57,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-threecornered-hopper.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 57,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "خنافس-فول-الصويا-في-فول-الصويا",
@@ -36942,7 +37128,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا.",
     "img": "images/disease-crops/soybean-bean-leaf-beetle.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 58
+    "img_page": 58,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-bean-leaf-beetle.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 58,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "أمراض-البادرات-في-فول-الصويا",
@@ -36960,7 +37154,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا المسجّلة لأمراض البادرات ومعاملة التقاوي.",
     "img": "images/disease-crops/soybean-seedling-diseases.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 60
+    "img_page": 60,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-seedling-diseases.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 60,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "البق-البني-في-فول-الصويا",
@@ -36978,7 +37180,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا المسجّلة على البق.",
     "img": "images/disease-crops/soybean-brown-stinkbug.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 50
+    "img_page": 50,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-brown-stinkbug.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 50,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "البق-الداسكي-في-فول-الصويا",
@@ -36996,7 +37206,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا.",
     "img": "images/disease-crops/soybean-dusky-stinkbug.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 51
+    "img_page": 51,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-dusky-stinkbug.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 51,
+      "caption": ""
+     }
+    ]
    },
    {
     "id": "البق-الأخضر-الجنوبي-في-فول-الصويا",
@@ -37014,7 +37232,15 @@
     "products_note": "راجع جدول لجنة المبيدات ٢٠٢٦ لمستحضرات فول الصويا.",
     "img": "images/disease-crops/soybean-southern-green-stinkbug.jpg",
     "img_source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
-    "img_page": 52
+    "img_page": 52,
+    "imgs": [
+     {
+      "src": "images/disease-crops/soybean-southern-green-stinkbug.jpg",
+      "source": "LSU AgCenter — Soybean Insect and Disease Field Guide",
+      "page": 52,
+      "caption": ""
+     }
+    ]
    }
   ]
  },
