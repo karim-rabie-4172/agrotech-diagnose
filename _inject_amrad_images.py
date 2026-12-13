@@ -23,7 +23,7 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
             name0 = card.get('name') or ''
             crop0 = card.get('crop') or ''
             for mm in re.finditer(r'<article class="[^"]*" data-name="%s"[^>]*>' % re.escape(name0), html):
-                if crop0 and ('data-crop="%s"' % crop0) not in mm.group(0):
+                if crop0 and 'data-crop=' in mm.group(0) and ('data-crop="%s"' % crop0) not in mm.group(0):
                     continue
                 se = html.find('</article>', mm.end())
                 seg = html[mm.end():se]
@@ -52,7 +52,7 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
         seg_start = m.end()
         seg_end = html.find('</article>', seg_start)
         seg = html[seg_start:seg_end]
-        if all(p in seg for p in imgs) and (not card.get('illus') or card['illus'] in seg):
+        if all(p in seg for p in imgs) and (card.get('img_src') or '') in seg and (not card.get('illus') or card['illus'] in seg):
             stats['already'] += 1
             continue
         media = ''.join(
@@ -62,6 +62,8 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
         if card.get('illus'):
             src += '<p class="am-illus">%s</p>' % card['illus']
         if media_cls in seg:
+            seg = re.sub(r'<p class="%s">.*?</p>' % re.escape(src_cls), '', seg)
+            seg = re.sub(r'<p class="am-illus">.*?</p>', '', seg)
             a = seg.find('<div class="%s">' % media_cls)
             b = seg.find('</div>', a) + len('</div>')
             rest = seg[b:]
