@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 408,
+ "total": 409,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5346,6 +5346,16 @@
    "license_status": "استخدام تعليمي مع نسبة المصدر",
    "note": "الأصل ٤٠٠٠×٣٠٠٠، اتصغر لـ١٨٠٠ بكسل من غير قص ولا تكبير؛ الصورة على الفول السوداني",
    "verify_url": "https://thebeatsheet.com.au/wp-content/uploads/2022/02/peanut_fusariumwilt_wiltingandnecrosis.jpg"
+  },
+  {
+   "crop": "peanut",
+   "entry": "اعفان-الثمار",
+   "file": "images/gallery/peanut-b56.webp",
+   "source": "لوحات مكتبة الموقع — pest-peanut-7.pdf صفحة ٥٦",
+   "page": "images/gallery/peanut-b56.webp",
+   "license_status": "مادة الموقع الداخلية (لوحات الكتاب)",
+   "note": "صورة داخلية من مكتبة الموقع — بتتعرض بعرضها الطبيعي ٦٤٠ بكسل من غير تكبير",
+   "verify_url": ""
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
