@@ -178,11 +178,19 @@ for sysname in ('HRAC', 'FRAC', 'IRAC'):
           "document.querySelectorAll('.fbtn').forEach(function(x){x.classList.remove('on')});b.classList.add('on');"
           "var f=b.getAttribute('data-f');document.querySelectorAll('.card').forEach(function(c){"
           "c.hidden=(f!=='all'&&c.getAttribute('data-reg')!==f)})}});</script>")
+    # زرار تحميل كتاب المرجع (لو الملف موجود في pdf/)
+    _refpdf = 'pdf/ref-%s-ar.pdf' % sysname.lower()
+    refbtn = ''
+    if os.path.exists(_refpdf):
+        refbtn = ('<div style="margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px">'
+                  '<a href="%s" download="ref-%s-ar.pdf" style="display:inline-block;background:#0b2e22;color:#f4e4b6;text-decoration:none;border-radius:12px;padding:11px 18px;font-weight:900">تحميل كتاب %s ٢٠٢٦ PDF</a>'
+                  '<a href="%s" target="_blank" rel="noopener" style="display:inline-block;background:#fff;color:#0b2e22;border:1.5px solid #0b2e22;text-decoration:none;border-radius:12px;padding:11px 18px;font-weight:900">عرض الكتاب</a></div>') % (
+            _refpdf, sysname.lower(), sysname, _refpdf)
     body = ('<main><div class="w"><h1>%s</h1><p class="sub">%s مجموعة · %s مسجّلة في التوصيات و%s ملهاش مستحضر مسجّل. '
-            'كل مجموعة بصفحة لوحدها.<br>المصدر: %s · المستحضرات: %s</p>%s<div class="grid">%s</div>%s</div></main>') % (
+            'كل مجموعة بصفحة لوحدها.<br>المصدر: %s · المستحضرات: %s</p>%s%s<div class="grid">%s</div>%s</div></main>') % (
         TITLE[sysname], ar(len(groups)), ar(nreg), ar(len(groups) - nreg),
         esc((d.get('source') or {}).get('name') or ''), esc((d.get('products_source') or {}).get('name') or ''),
-        filt, ''.join(cards), js)
+        refbtn, filt, ''.join(cards), js)
     fn = '%s.html' % sysname.lower()
     io.open(fn, 'w', encoding='utf-8').write(
         HEAD % (TITLE[sysname], TITLE[sysname] + ' — كل مجموعة بصفحتها', CSS) + body + FOOT)
