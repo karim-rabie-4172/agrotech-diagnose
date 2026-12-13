@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إزاي تستخدم الدليل — دليل المبيدات — اجرو تيك جروب</title>
+<meta name="description" content="الدليل ده إيه ومش إيه، خريطة القرار من العرض للرش في ٧ خطوات، شكل الصفحة، و٦ حاجات لازم تكون معاك قبل التشخيص.">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
+<link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f4ec;color:#0b2e22;font-family:Cairo,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.75}
+a{color:inherit}
+.w{max-width:900px;margin:0 auto;padding:0 14px}
+header{background:#0b2e22;color:#f4e4b6;padding:16px 0}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header b{font-size:17px;color:#fff}
+header a{color:#f4e4b6;font-weight:800;font-size:13px;text-decoration:none;border:1.5px solid #2c5a48;border-radius:999px;padding:7px 13px}
+.crumb{font-size:12.5px;color:#7a8a80;margin:14px 0 0}
+.crumb a{text-decoration:none;font-weight:800;color:#2c5a48}
+h1.t{font-size:22px;margin:6px 0 4px}
+.sub{margin:0 0 14px;color:#4d6156;font-size:13.5px}
+.cta{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.cta a{display:inline-block;background:#c8a24a;color:#1d1503;font-weight:900;font-size:13px;border-radius:999px;padding:8px 16px;text-decoration:none}
+.cta a.alt{background:#fff;border:1.5px solid #e3ddcc;color:#0b2e22}
+.sec{background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:14px 16px 16px;margin:0 0 14px}
+.sec h1{font-size:20px;line-height:1.35;margin:2px 0 8px}
+.sec h2{font-size:16.5px;margin:18px 0 6px;color:#0b2e22}
+.sec h3{font-size:14.5px;margin:14px 0 4px;color:#0b2e22}
+.sec p,.sec li{font-size:14px;line-height:1.8;color:#1d3329}
+.sec ul,.sec ol{margin:0 18px 8px 0;padding:0}
+.sec li{margin:0 0 5px}
+.lead{font-size:15px!important;color:#0b2e22!important;font-weight:700}
+.kick{display:inline-block;background:#c8a24a;color:#1d1503;font-weight:900;font-size:11px;border-radius:999px;padding:3px 11px;margin-bottom:6px}
+.box{background:#eef5f0;border-right:4px solid #0b2e22;border-radius:10px;padding:10px 12px;margin:10px 0}
+.box .t{font-weight:900;font-size:13.5px;color:#0b2e22;margin-bottom:4px}
+.box p,.box li{font-size:13.5px!important;margin:0 0 4px}
+.warn{background:#fdf3dc;border-right:4px solid #c8a24a;border-radius:10px;padding:10px 12px;margin:10px 0;font-size:13.5px}
+.field{background:#0b2e22;color:#fff;border-radius:10px;padding:11px 13px;margin:10px 0}
+.field .t{color:#e9c96b;font-weight:900;font-size:12px;margin-bottom:3px}
+.field p{color:#fff!important;font-size:14.5px!important;margin:0}
+.src{font-size:11.5px;color:#7a8a80;margin:6px 0 0}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:12.8px}
+th{background:#0b2e22;color:#fff;font-weight:800;padding:7px 6px;text-align:right;font-size:12.5px}
+td{padding:7px 6px;border-bottom:1px solid #e3ddcc;vertical-align:top;line-height:1.6}
+tr:nth-child(even) td{background:#f7f7f2}
+td.k{font-weight:900;color:#0b2e22;white-space:nowrap}
+.step{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid #e3ddcc;padding:8px 0}
+.step .n{flex:0 0 26px;height:26px;background:#0b2e22;color:#fff;font-weight:900;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px}
+.step .b{flex:1}
+.step .b b{display:block;font-size:14px}
+.step .b span{font-size:13px;color:#3d5a4c}
+.step .go{font-size:11px;background:#fbf2d9;color:#8a6d1c;border-radius:999px;padding:2px 9px;white-space:nowrap;font-weight:800}
+.pair{border:1.5px solid #e3ddcc;border-radius:12px;padding:10px 12px;margin:0 0 10px}
+.pair b{font-size:14px}
+.pair p{font-size:13.5px!important;margin:3px 0 0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+@media(min-width:680px){.grid{grid-template-columns:1fr 1fr}}
+.bk{display:flex;gap:11px;background:#fff;border:1.5px solid #e3ddcc;border-radius:16px;padding:11px}
+.bk.soon{opacity:.72}
+.ic{flex:0 0 44px;height:44px;border-radius:12px;background:#0b2e22;color:#f4e4b6;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:15px}
+.bd{min-width:0;flex:1}
+.bd b{display:block;font-size:14.5px;margin-bottom:2px}
+.bd p{margin:0 0 4px;font-size:12.8px;color:#4d6156}
+.meta{font-size:11.5px;color:#7a8a80;font-weight:700}
+.dl{display:inline-block;margin:4px 4px 0 0;background:#c8a24a;color:#1d1503;font-weight:900;font-size:12.5px;border-radius:999px;padding:6px 14px;text-decoration:none}
+.dl.alt{background:#fff;border:1.5px solid #e3ddcc;color:#0b2e22}
+.nav2{display:flex;justify-content:space-between;gap:10px;margin:6px 0 24px;font-size:13px}
+.nav2 a{text-decoration:none;font-weight:800;color:#2c5a48;background:#fff;border:1.5px solid #e3ddcc;border-radius:999px;padding:7px 14px}
+footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center;margin-top:26px}
+footer b{color:#fff}
+footer a{color:#f4e4b6;font-weight:800;text-decoration:none}
+@media(max-width:520px){table{font-size:12px}th,td{padding:6px 4px}}
+</style>
+</head>
+<body>
+<header><div class="w"><b>اجرو تيك جروب</b><div><a href="index.html">الرئيسية</a> <a href="videos.html">الفيديوهات</a> <a href="guide.html">دليل المبيدات</a></div></div></header>
+<main><div class="w">
+<div class="crumb"><a href="guide.html">دليل المبيدات</a> › القسم 1</div><h1 class="t">إزاي تستخدم الدليل</h1><p class="sub">صفحة 1-4 من الكتاب · 4 صفحات · م. كريم ربيع</p><div class="cta"><a href="downloads/guide-1.pdf" download>تحميل القسم PDF (A5)</a><a class="alt" href="guide.html">فهرس الدليل</a></div><section class="sec"><h1>إزاي تستخدم الدليل</h1>
+<p class="lead">الدليل ده مش كتاب تقراه من الأول للآخر. هو طريق شغل: تبدأ من اللي شايفه في الأرض، وتنتهي بقرار رش مكتوب ومحسوب.</p>
+<div class="box">
+<div class="t">الخلاصة في ٥ نقط</div>
+<ol>
+<li>الدليل مرتّب بترتيب الشغل في الحقل، مش ترتيب أبجدي.</li>
+<li>كل قسم بيجاوب على سؤال واحد بس.</li>
+<li>الأرقام والجداول والصور هي اللي بتحمل المعلومة، والكلام قصير جنبها.</li>
+<li>كل رقم له مصدر مكتوب في الهامش أو في الملاحق.</li>
+<li>أي تعديل بعد الطبع بيتحدّث في نسخة الموقع.</li>
+</ol>
+</div>
+<h2>الدليل ده إيه، ومش إيه</h2>
+<p><b>مش كتاب توصيات.</b> مش هتلاقي فيه جداول المستحضرات المسجّلة زي كتاب اللجنة. اللي هتلاقيه: إزاي تختار وتسأل وتقرر، والاسم التجاري والمعدل في مكانهم الصح جوه القرار.</p>
+<p><b>مش بديل عن البطاقة.</b> البطاقة على العبوة هي المرجع الأخير في المعدل وعدد الرشات وفترة الأمان. لو حصل خلاف، البطاقة هي اللي بتمشي.</p>
+<p><b>مفيش نقل.</b> مفيش صفحة منقولة من كتاب ولا جدول منسوخ. المصدر مكتوب، والصياغة صياغة الدليل.</p>
+<p><b>اللي مش متأكد منه مكتوب إنه مش متأكد.</b> ما ينفعش دليل يتكلم بثقة في حاجة لسه بتتغير.</p>
+<div class="warn">الدليل ده أداة قرار، مش رخصة. كل رشة مسؤوليتك إنت: المحصول، الجرعة، الطقس، وفترة الأمان قبل الحصاد.</div></section>
+<section class="sec"><h1>من العرض للرش في ٧ خطوات</h1>
+<p class="lead">امشي على الترتيب. كل خطوة ليها قسم، والقسم بياخدك للخطوة اللي بعدها.</p>
+<div class="step"><div class="n">١</div><div class="b"><b>إيه اللي شايفه؟</b><span>ورقة، ثمرة، ساق، جذر، أو النبات كله. عيّنة واضحة أحسن من وصف طويل.</span></div><div class="go">التشخيص</div></div>
+<div class="step"><div class="n">٢</div><div class="b"><b>إيه نوع المشكلة؟</b><span>فطري، بكتيري، فيروسي، حشري، أكاروس، نيماتودا، نقص عنصري، أو ضرر رش.</span></div><div class="go">التشخيص</div></div>
+<div class="step"><div class="n">٣</div><div class="b"><b>إيه مجموعة المبيد؟</b><span>FRAC للفطري، IRAC للحشري، HRAC للحشائش. الكود بيقولك المادة بتشتغل إزاي.</span></div><div class="go">المجاميع</div></div>
+<div class="step"><div class="n">٤</div><div class="b"><b>إيه المادة الفعالة والاسم التجاري؟</b><span>مادة فعالة مناسبة للمشكلة، واسم تجاري مسجّل، ومعدل، وفترة أمان على المحصول.</span></div><div class="go">اختيار المبيد</div></div>
+<div class="step"><div class="n">٥</div><div class="b"><b>إزاي تحضّر المحلول؟</b><span>ترتيب الخلط، توافق الخلطات، pH المية، وقت الرش، والرياح والحرارة.</span></div><div class="go">تانك الرش</div></div>
+<div class="step"><div class="n">٦</div><div class="b"><b>إزاي تتابع؟</b><span>إمتى تعيد الرش، وإمتى تغيّر المجموعة عشان المقاومة.</span></div><div class="go">خطة الموسم</div></div>
+<div class="step"><div class="n">٧</div><div class="b"><b>إزاي تسجّل؟</b><span>دفتر الرش، فترة الأمان قبل الحصاد، المتبقيات، والممنوعات.</span></div><div class="go">السلامة</div></div>
+<div class="warn"><b>لو انت عارف المشكلة أصلًا</b> ومش محتاج تشخيص، اقفز على طول للخطوة ٣. الدليل مش بيفرض عليك تمشي على كل خطوة في كل مرة.</div></section>
+<section class="sec"><h1>إزاي تقرا أي صفحة في الدليل</h1>
+<p class="lead">كل صفحة مبنية بنفس الترتيب. عينك هتتعود عليها من تاني صفحة.</p>
+<div class="box">
+<div class="t">١ — العنوان ونوع المشكلة</div>
+<p style="font-size:8.8pt;margin:0">العنوان الكبير بيقولك إنت في إيه. اللون جنبه بيقولك النوع: أخضر فطري، بني حشري، أزرق حشائش، أحمر تحذير.</p>
+</div>
+<div class="box">
+<div class="t">٢ — «الخلاصة في ٥ نقط»</div>
+<p style="font-size:8.8pt;margin:0">لو مستعجل أو واقف في الأرض، اقرا دي بس. الخمس نقط هي القرار، والباقي شرح.</p>
+</div>
+<div class="box">
+<div class="t">٣ — الشرح</div>
+<p style="font-size:8.8pt;margin:0">٢ لـ٣ صفحات بفصحى مبسطة. مفيش حشو، ومفيش جملة مش هتغيّر قرارك.</p>
+</div>
+<div class="box">
+<div class="t">٤ — «كلام من الحقل»</div>
+<p style="font-size:8.8pt;margin:0">صندوق أخضر بالعامية، فيه أوامر مباشرة من الشغل الحقيقي. ده الجزء اللي بيتحفظ.</p>
+</div>
+<div class="box">
+<div class="t">٥ — «شيت الحقل»</div>
+<p style="font-size:8.8pt;margin:0">صفحة في آخر القسم تتطبع لوحدها وتاخدها معاك في الأرض.</p>
+</div>
+<div class="src">سطر المصدر بيتكتب تحت كل جدول أو رقم: اسم المرجع وسنته. المصادر الكاملة في الملاحق.</div>
+<div class="field"><div class="t">كلام من الحقل</div><p>«لو مش فاضي تقرا، اقرا الخلاصة. لو مش فاضي تقرا الخلاصة كمان، بص على الشيت وامشي.»</p></div></section>
+<section class="sec"><h1>٦ حاجات لازم تكون معاك</h1>
+<p class="lead">التشخيص الصح بيبدأ من حاجة واحدة: إنك تكون شايف. الوصف بالتليفون بيضيّع نص المعلومة.</p>
+<div class="box"><div class="t">١ — صورة واضحة</div><p style="font-size:8.8pt;margin:0">موبايل، نور طبيعي، من قريب على العرض، ومن بعيد على النبات كله. ممنوع فلاش ومن غير كروب.</p></div>
+<div class="box"><div class="t">٢ — تاريخ آخر ٣ رشات</div><p style="font-size:8.8pt;margin:0">إيه، إمتى، وبكام. نص الأعراض اللي بتشوفها سببها رشة قبل كده.</p></div>
+<div class="box"><div class="t">٣ — التسميد والري</div><p style="font-size:8.8pt;margin:0">آخر أسبوعين: سماد إيه، وكمية المية، ونوع الري. الملوحة والعطش بيعملوا أعراض زي المرض.</p></div>
+<div class="box"><div class="t">٤ — الطقس</div><p style="font-size:8.8pt;margin:0">حرارة، رطوبة، رياح، وفيه ندوة الصبح ولا لأ. الفطري بيحب الرطوبة، والأكاروس بيحب الجفاف.</p></div>
+<div class="box"><div class="t">٥ — عيّنة في كيس ورقي</div><p style="font-size:8.8pt;margin:0">لو هتسأل مهندس أو معمل. الكيس البلاستيك بيعفّن العينة وبيغيّر النتيجة.</p></div>
+<div class="box"><div class="t">٦ — دفتر صغير</div><p style="font-size:8.8pt;margin:0">كل رشة: التاريخ، المحصول، المبيد، المعدل، المساحة. من غير الدفتر هتكرر نفس الغلط كل موسم.</p></div>
+<div class="warn"><b>لو مش معاك ١ و٢،</b> أي تشخيص هيفضل تخمين. اسأل الأول، وارش بعدين.</div></section><div class="nav2"><a href="guide.html">← كل الأقسام</a><a href="guide-2.html">القسم اللي بعده: من العرض للتشخيص →</a></div>
+</div></main>
+<footer><div class="w"><b>اجرو تيك جروب</b> — دليل المبيدات · <b>م. كريم ربيع</b> — مهندس مكافحة آفات<br><a href="guide.html">كل أقسام الدليل</a> · <a href="index.html">الموقع</a></div></footer>
+</body></html>
