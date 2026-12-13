@@ -47,8 +47,14 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
             % (' class="am-z"' if btn_cls else '', p, p, name) for p in imgs)
         src = '<p class="%s">%s</p>' % (src_cls, card.get('img_src') or '')
         if media_cls in seg:
-            i = seg.find('</div>')  # نهاية أول div (media)
-            newseg = seg[:i] + media + seg[i:]
+            # لو الكارت بقى ليه صور من المراجع، بنستبدل مربع الصور كله (عشان ميبقاش فيه صورة من محصول تاني)
+            if any('amrad-ref-' in p for p in imgs):
+                a = seg.find('<div class="%s">' % media_cls)
+                b = seg.find('</div>', a) + len('</div>')
+                newseg = seg[:a] + '<div class="%s">%s</div>' % (media_cls, media) + seg[b:]
+            else:
+                i = seg.find('</div>')  # نهاية أول div (media)
+                newseg = seg[:i] + media + seg[i:]
         else:
             newseg = seg.replace('<div class="%s">' % body_cls,
                                  '<div class="%s">%s</div>%s<div class="%s">' % (media_cls, media, src, body_cls), 1)
