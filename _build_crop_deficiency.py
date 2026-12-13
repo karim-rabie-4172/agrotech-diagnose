@@ -44,8 +44,13 @@ def strip_tags(s):
 
 
 def parse_deficiency():
-    """كل كارت عنصر في deficiency.html → العنصر + صوره على المحاصيل."""
+    """كل كارت عنصر في deficiency.html → العنصر + صوره على المحاصيل.
+
+    بلوكات «من المراجع» (<!-- book:X --> ... <!-- /book:X -->) مستثناة،
+    عشان لوحات الكتب بتتضاف من data/deficiency-book.json ومش تتكرر.
+    """
     s = read('deficiency.html')
+    s = re.sub(r'<!-- book:[A-Za-z]+ -->.*?<!-- /book:[A-Za-z]+ -->', '', s, flags=re.S)
     arts = re.findall(r'<article class="nut-card" id="([^"]+)">(.*?)</article>', s, re.S)
     out = []
     for eid, body in arts:
@@ -74,6 +79,38 @@ def parse_deficiency():
                              sym=sym, credit=credit))
         out.append(dict(el=eid, name=name, figs=figs))
     return out
+
+
+EL_AR = dict(N='النيتروجين', P='الفوسفور', K='البوتاسيوم', Mg='الماغنسيوم', S='الكبريت',
+             Mn='المنجنيز', Zn='الزنك', Fe='الحديد', Ca='الكالسيوم', B='البورون',
+             Cu='النحاس', Mo='الموليبدنم')
+
+
+def merge_book(data):
+    """يضيف لوحات الكتب (data/deficiency-book.json) على نفس المحصول."""
+    fn = P('data', 'deficiency-book.json')
+    if not os.path.exists(fn):
+        return 0
+    book = json.load(io.open(fn, encoding='utf-8'))
+    n = 0
+    for it in book.get('items', []):
+        key = it.get('crop')
+        node = data['crops'].get(key)
+        if not node:
+            c = next((x for x in json.load(io.open(P('data', 'crops.json'), encoding='utf-8')) if x['key'] == key), None)
+            if not c:
+                continue
+            node = data['crops'].setdefault(key, dict(name=c['name'], section=c['section'], items=[]))
+        page_ar = ''.join('٠١٢٣٤٥٦٧٨٩'[int(d)] for d in str(it['page']))
+        el_ar = EL_AR.get(it['el'], it['el'])
+        node['items'].append(dict(
+            el=it['el'], el_name=el_ar, crop=it.get('crop_ar', ''),
+            sym=it.get('sym', ''), img=it['img'],
+            alt='نقص %s على %s — من دليل BFS' % (el_ar, it.get('crop_ar', '')),
+            credit='المصدر: %s — صفحة %s' % (book['source']['short'], page_ar),
+            book=True))
+        n += 1
+    return n
 
 
 def find_crop(name, crops):
@@ -115,6 +152,8 @@ def main():
                                       sym=f['sym'], img=f['img'], alt=f['alt'],
                                       credit=f['credit']))
 
+    added = merge_book(data)
+
     # خريطة الأقسام: أسماء المحاصيل كلها كمان (لما صورة جديدة تتحط باسم المحصول الكامل)
     for c in crops:
         data['captions'].setdefault(bare(c['name']), c['section'])
@@ -127,6 +166,7 @@ def main():
     with io.open(P('js', 'deficiency-crops.js'), 'w', encoding='utf-8') as fh:
         fh.write('\n'.join(js) + '\n')
 
+    print('لوحات كتب اتضافت: %d' % added)
     print('محاصيل ليها نقص موثق: %d' % len(data['crops']))
     for k, v in data['crops'].items():
         els = []

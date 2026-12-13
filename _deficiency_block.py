@@ -16,9 +16,10 @@ MARK_OPEN = '<!-- def-block:crop-deficiency -->'
 MARK_CLOSE = '<!-- /def-block:crop-deficiency -->'
 
 CSS = (
-    '#deficiency .def-cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(142px,1fr));gap:9px}'
-    '#deficiency .def-cph{margin:0;background:#fff;border:1.5px solid #dcd7c6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}'
+    '#deficiency .def-cgrid{column-width:186px;column-gap:9px}'
+    '#deficiency .def-cph{margin:0 0 9px;break-inside:avoid;-webkit-column-break-inside:avoid;background:#fff;border:1.5px solid #dcd7c6;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}'
     '#deficiency .def-cph img{width:100%;height:132px;object-fit:cover;display:block;cursor:zoom-in;background:#efe9d8}'
+    '#deficiency .def-cph-bk img{height:auto;object-fit:contain;background:#efe9d8}'
     '#deficiency .def-cph figcaption{padding:7px 8px;font-size:11.5px;line-height:1.5;color:#0b2e22}'
     '#deficiency .def-cph figcaption b{display:block;font-size:12.5px;font-weight:900}'
     '#deficiency .def-cph figcaption span{display:block;color:#4b6b57}'
@@ -77,7 +78,7 @@ def crop_section(key, data=None):
         if sym == it.get('el_name'):
             sym = ''
         cards.append(
-            '<figure class="def-cph">'
+            '<figure class="def-cph%s">' % (' def-cph-bk' if it.get('book') else '') + 
             '<a href="%s" data-zoom="1" aria-label="تكبير صورة نقص %s على %s">'
             '<img src="%s" alt="%s" loading="lazy" decoding="async"></a>'
             '<figcaption><b>%s (%s)</b>%s<em>%s</em></figcaption>'
@@ -89,8 +90,9 @@ def crop_section(key, data=None):
                 esc(clean_credit(it.get('credit')))))
     head = 'نقص العناصر على %s — %s بصور' % (
         esc(node['name']), plural(len(els), 'عنصر واحد', 'عنصرين', 'عناصر', 'عنصر'))
-    lead = ('%s على %s، من صفحة <a href="deficiency.html" style="color:#2f6b3a;font-weight:900">نقص العناصر</a>. '
-            'كل صورة تحتها اسم العنصر والكريدت. الربط بين العنصر والمحصول من الصور المنشورة نفسها، '
+    lead = ('%s على %s: صور من صفحة <a href="deficiency.html" style="color:#2f6b3a;font-weight:900">نقص العناصر</a>'
+            ' ولوحات من دليل BFS. تحت كل صورة اسم العنصر والشرح والمصدر. '
+            'الربط بين العنصر والمحصول من صفحات الصور وأقسام الكتب نفسها، '
             'مفيش حاجة مضافة من عندنا.' % (
                 plural(len(items), 'صورة واحدة موثقة', 'صورتين موثقتين', 'صور موثقة', 'صورة موثقة'),
                 esc(node['name'])))
