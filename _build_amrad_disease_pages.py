@@ -115,11 +115,11 @@ def figure_block(card, page_crop):
     note = html.escape(card.get('illus') or '')
     alt = html.escape(card.get('name') or '')
     cells = ''.join(
-        '<a href="%s" target="_blank" rel="noopener" style="flex:1;min-width:0">'
+        '<a href="%s" target="_blank" rel="noopener" style="flex:0 1 420px;max-width:420px">'
         '<img src="%s" alt="%s" loading="lazy" style="display:block;width:100%%;height:230px;object-fit:contain;background:#fff;border:1.5px solid var(--line);border-radius:14px"></a>'
         % (html.escape(i), html.escape(i), alt) for i in imgs[:3])
     cap = ' · '.join([x for x in (src, note) if x])
-    return ('<section class="s"><h2>صورة المرض</h2><div style="display:flex;gap:8px;flex-wrap:wrap">%s</div>'
+    return ('<section class="s"><h2>صورة المرض</h2><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center">%s</div>'
             '%s</section>' % (cells, ('<p class="muted" style="margin-top:8px">%s</p>' % cap) if cap else ''))
 
 
