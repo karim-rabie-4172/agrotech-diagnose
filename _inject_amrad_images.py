@@ -19,6 +19,19 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
     for card in cards:
         imgs = [p for p in (card.get('images') or []) if p]
         if not imgs:
+            # كارت اتشالت صوره (مراجعة بصرية): بنشيل مربع الصور القديم عشان مايفضلش مسار 404
+            name0 = card.get('name') or ''
+            crop0 = card.get('crop') or ''
+            for mm in re.finditer(r'<article class="[^"]*" data-name="%s"[^>]*>' % re.escape(name0), html):
+                if crop0 and ('data-crop="%s"' % crop0) not in mm.group(0):
+                    continue
+                se = html.find('</article>', mm.end())
+                seg = html[mm.end():se]
+                seg2 = re.sub(r'<div class="%s">.*?</div>' % media_cls, '', seg, count=1, flags=re.S)
+                if seg2 != seg:
+                    html = html[:mm.end()] + seg2 + html[se:]
+                    stats['injected'] += 1
+                break
             continue
         name = card.get('name') or ''
         crop = card.get('crop') or ''

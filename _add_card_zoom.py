@@ -18,7 +18,11 @@ OLD_HANDLER = re.compile(
 def ensure_tag(s):
     if 'js/img-zoom.js' in s:
         return s
-    return s.replace('</body>', TAG + '\n</body>', 1)
+    if '</body>' in s:
+        return s.replace('</body>', TAG + '\n</body>', 1)
+    if '</html>' in s:
+        return s.replace('</html>', TAG + '\n</html>', 1)
+    return s + '\n' + TAG + '\n'
 
 
 def strip_anchor(s):

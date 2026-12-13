@@ -2,7 +2,7 @@
 <style>
 #amrad-crop-barley .am-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:0 0 16px}
 #amrad-crop-barley .am-card{background:#fff;border:1px solid #e3e0d3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-#amrad-crop-barley .am-media{display:flex;gap:3px;background:#eef0e8}
+#amrad-crop-barley .am-media{display:flex;gap:3px;background:#0b2e22}
 #amrad-crop-barley .am-media button{flex:1 1 0;min-width:0;height:190px;padding:0;border:0;background:#eef0e8;cursor:zoom-in;overflow:hidden}
 #amrad-crop-barley .am-media img{display:block;width:100%;height:190px;object-fit:contain}
 #amrad-crop-barley .am-noimg{width:100%;flex:1 1 100%;height:110px;display:flex;align-items:center;justify-content:center;background:#f2efe4;color:#7a4a12;font-weight:900;font-size:13px}
@@ -14,7 +14,11 @@
 #amrad-crop-barley .am-b.sh{background:#fbf3dd;color:#7a4a12;border:1px solid #e8d9b0}
 #amrad-crop-barley .am-body h4{font-size:12.5px;margin:10px 0 3px;color:#14503a}
 #amrad-crop-barley .am-body p{font-size:13.5px;line-height:1.7;margin:0;color:#1f2a24}
-#amrad-crop-barley .am-t{width:100%;border-collapse:collapse;font-size:12px;margin-top:2px}
+#amrad-crop-barley .am-t{width:100%;border-collapse:collapse;font-size:12px;margin-top:2px;table-layout:fixed}
+#amrad-crop-barley .am-t th:nth-child(1),#amrad-crop-barley .am-t td:nth-child(1){width:34%}
+#amrad-crop-barley .am-t th:nth-child(2),#amrad-crop-barley .am-t td:nth-child(2){width:44%}
+#amrad-crop-barley .am-t th:nth-child(3),#amrad-crop-barley .am-t td:nth-child(3){width:22%}
+#amrad-crop-barley .am-t td{word-break:break-word;overflow-wrap:anywhere}
 #amrad-crop-barley .am-t th,#amrad-crop-barley .am-t td{border:1px solid #e6e3d6;padding:4px 6px;text-align:right}
 #amrad-crop-barley .am-t th{background:#f6f4ea;font-weight:900;color:#14503a}
 #amrad-crop-barley .am-none{color:#7a4a12;font-weight:800;font-size:12.5px}
@@ -60,4 +64,5 @@
 })();
 </script>
 <!-- amrad-crop-barley:end -->
+
 <script src="js/img-zoom.js?v=1" defer></script>
