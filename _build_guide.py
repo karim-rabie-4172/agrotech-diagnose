@@ -174,9 +174,11 @@ def build():
     doc += '''<section class="sec"><p class="lead">دليل شغل، مش كتاب تقراه من الأول للآخر: تبدأ من اللي شايفه في الأرض، وتنتهي بقرار رش مكتوب ومحسوب.</p>
 <div class="box"><div class="t">الخلاصة في ٥ نقط</div><ol><li>مرتّب بترتيب الشغل في الحقل، مش ترتيب أبجدي.</li><li>كل قسم بيجاوب على سؤال واحد.</li><li>الأرقام والجداول والصور هي اللي بتحمل المعلومة.</li><li>كل رقم له مصدر مكتوب في الهامش أو في الملاحق.</li><li>أي تعديل بعد الطبع بيتحدّث في نسخة الموقع.</li></ol></div>
 <p><b>مش كتاب توصيات.</b> جداول المستحضرات المسجّلة مكانها كتاب لجنة المبيدات. اللي هنا: إزاي تختار وتسأل وتقرر، والاسم التجاري والمعدل في مكانهم الصح جوه القرار.</p>
-<p>كل قسم بيتنشر بنسختين: <b>PDF مقاس A5</b> يدخل شنطة الرش، و<b>قراءة على الموقع</b> من الموبايل.</p></section>'''
+<p>كل قسم بيتنشر بنسختين: <b>PDF مقاس A5</b> يدخل شنطة الرش، و<b>قراءة على الموقع</b> من الموبايل. والدليل كله موجود في ملف واحد كمان.</p>
+<div class="cta"><a href="downloads/guide-full.pdf" download>تحميل الدليل كامل — ١١ قسم · ٦٦ صفحة A5</a></div></section>'''
     doc += '<h2 style="font-size:17px;margin:20px 0 10px">أقسام الدليل</h2><div class="grid">' + ''.join(cards) + '</div>'
-    doc += '<h2 style="font-size:17px;margin:24px 0 10px">الأقسام الجاية</h2><div class="grid">' + ''.join(soon) + '</div>'
+    if soon:
+        doc += '<h2 style="font-size:17px;margin:24px 0 10px">الأقسام الجاية</h2><div class="grid">' + ''.join(soon) + '</div>'
     doc += FOOT
     doc = doc.replace('footer{background', 'footer{background')
     open(os.path.join(ROOT, 'guide.html'), 'w', encoding='utf-8').write(doc)
