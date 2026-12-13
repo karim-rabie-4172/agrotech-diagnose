@@ -854,6 +854,17 @@ def build(key):
                 if _bits:
                     _ac = ('<div style="margin-top:6px;font-size:11.5px;background:#eef3ea;border-radius:8px;padding:6px 9px">'
                            '<b style="display:block;margin-bottom:3px">%s</b>%s</div>' % (esc(_ef['title']), ''.join(_bits)))
+                elif str(_ef.get('text') or '').strip():
+                    _ac = ('<div style="margin-top:6px;font-size:11.5px;background:#eef3ea;border-radius:8px;padding:6px 9px">'
+                           '<b style="display:block;margin-bottom:3px">%s</b>%s</div>' % (
+                               esc(_ef['title']), esc(str(_ef['text']).strip()[:600])))
+            _nt = ''
+            if _ef and str(_ef.get('note') or '').strip():
+                _nt = ('<p style="margin:6px 0 0;font-size:11px;color:#4d3d36">%s</p>' % esc(str(_ef['note']).strip()))
+            _pn = ''
+            if str(e.get('products_note') or '').strip():
+                _pn = ('<p style="margin:6px 0 0;font-size:11.5px;background:#f7f4ec;border:1px solid #e6e0cf;'
+                       'border-radius:8px;padding:6px 9px">%s</p>' % esc(str(e['products_note']).strip()))
             _pd = ''
             _pb = []
             for x in (e.get('product_names') or []):
@@ -884,7 +895,7 @@ def build(key):
                              esc(e.get('name_ar') or ''),
                              ('<p style="margin:0 0 6px"><b>الأعراض:</b> %s</p>' % esc(_sy[:600])) if _sy else '',
                              ('<p style="margin:0 0 6px;background:#f7f4ec;border:1px solid #e6e0cf;border-radius:8px;padding:6px 9px"><b>العلاج الزراعي والحيوي:</b> %s</p>' % esc(_t)) if _t else '',
-                             _ac + _pd))
+                             _ac + _nt + _pn + _pd))
         sec_sym += ('<div class="w" style="margin-top:14px">'
                     '<details class="t-fold" id="noimg"><summary><span style="flex:1">أمراض من غير صورة</span>'
                     '<span class="num" style="background:#8a4b1e;color:#fff">%d</span></summary>'
