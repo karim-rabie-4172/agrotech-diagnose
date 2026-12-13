@@ -233,7 +233,7 @@ footer a{margin:0 6px}
 
 <header class="t-head"><div class="w">
   <a class="t-brand" href="index.html"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="38" height="38"><b>اجرو تيك جروب</b></a>
-  <nav class="t-nav"><a href="crops.html">كل المحاصيل</a><a href="products.html">دليل المستحضرات</a><a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a> <a href="guide.html">دليل المبيدات</a> <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a></nav>
+  <nav class="t-nav"><a href="crops.html">كل المحاصيل</a><a href="products.html">دليل المستحضرات</a><a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a> <a href="guide.html">دليل المبيدات</a> <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a> <a href="images.html?v=568">مكتبة الصور</a></nav>
 </div></header>
 
 <div class="t-hero"><div class="scrim"></div><div class="w">
@@ -300,7 +300,7 @@ footer a{margin:0 6px}
 </div></section>
 
 <footer><div class="w">
-  <a href="index.html">الرئيسية</a> · <a href="crops.html">فهرس المحاصيل</a> · <a href="products.html">دليل المستحضرات</a> · <a href="phi.html">فترة الأمان</a> · <a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a> · <a href="guide.html">دليل المبيدات</a> · <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a>
+  <a href="index.html">الرئيسية</a> · <a href="crops.html">فهرس المحاصيل</a> · <a href="products.html">دليل المستحضرات</a> · <a href="phi.html">فترة الأمان</a> · <a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a> · <a href="guide.html">دليل المبيدات</a> · <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a> · <a href="images.html?v=568">مكتبة الصور</a>
 </div></footer>
 
 <script src="js/pwa-install.js?v=567" defer></script>

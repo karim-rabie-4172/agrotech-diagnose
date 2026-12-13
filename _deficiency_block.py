@@ -116,19 +116,36 @@ def text_cards(key):
     return out
 
 
+def crop_meta(key):
+    """اسم المحصول وقسمه من data/crops.json."""
+    try:
+        crops = json.load(io.open(os.path.join(ROOT, 'data', 'crops.json'), encoding='utf-8'))
+        c = next((x for x in crops if x.get('key') == key), None)
+        return (c or {}).get('name', key), (c or {}).get('section', '')
+    except Exception:
+        return key, ''
+
+
 def crop_section(key, data=None):
-    """HTML السكشن لو المحصول ليه نقص موثق، وإلا سلسلة فاضية."""
+    """HTML السكشن: صور لو موجودة + كروت نصية للباقي. فاضي لو مفيش أي حاجة."""
     data = data if data is not None else load()
     node = (data.get('crops') or {}).get(key)
-    if not node or not node.get('items'):
+    if not node:
+        name, section = crop_meta(key)
+        node = dict(name=name, section=section, items=[])
+    items = node.get('items') or []
+    if not items and not text_cards(key):
         return ''
-    items = node['items']
     els = []
     for it in items:
         if it['el'] not in els:
             els.append(it['el'])
     items = sorted(items, key=lambda it: (ORDER.index(it['el']) if it['el'] in ORDER else 99))
-    first = items[0]['el']
+    if items:
+        first = items[0]['el']
+    else:
+        _tx = (load_text().get(key) or {}).get('items') or [{}]
+        first = _tx[0].get('el') or 'all'
     cards = []
     for it in items:
         sym = it.get('sym') or ''
@@ -157,21 +174,27 @@ def crop_section(key, data=None):
     cards.extend(text_cards(key))
     n_tx = len(cards) - len(items)
     n_ph = len(items)
+    _txs = plural(n_tx, 'كارت نصي واحد', 'كارتين نصيين', 'كروت نصية', 'كارت نصي')
+    _phs = plural(n_ph, 'صورة واحدة موثقة', 'صورتين موثقتين', 'صور موثقة', 'صورة موثقة')
     head = 'نقص العناصر على %s — %s' % (
-        esc(node['name']),
-        (plural(n_ph, 'صورة واحدة موثقة', 'صورتين موثقتين', 'صور موثقة', 'صورة موثقة')
-         + (' + %s' % plural(n_tx, 'كارت نصي واحد', 'كارتين نصيين', 'كروت نصية', 'كارت نصي'))
-         if n_tx else plural(n_ph, 'صورة واحدة موثقة', 'صورتين موثقتين', 'صور موثقة', 'صورة موثقة')))
+        esc(node['name']), (_phs + ' + ' + _txs) if (n_ph and n_tx) else (_phs if n_ph else _txs))
     total = len(items) + n_tx
-    if n_tx:
+    if not items:
+        parts = plural(n_tx, 'كارت نصي واحد', 'كارتين نصيين', 'كروت نصية', 'كارت نصي')
+    elif n_tx:
         parts = '%s بصور موثقة و%s' % (ar(len(items)), plural(n_tx, 'كارت نصي واحد', 'كارتين نصيين', 'كروت نصية', 'كارت نصي'))
     else:
         parts = '%s بصور موثقة' % ar(len(items))
-    lead = ('%s على %s: %s. صور من صفحة <a href="deficiency.html" style="color:#2f6b3a;font-weight:900">نقص العناصر</a>'
-            ' ولوحات من أدلة إرشادية، وتحت كل صورة أو كارت اسم العنصر والشرح والمصدر. '
-            'الربط بين العنصر والمحصول من صفحات الصور وأقسام الكتب نفسها، '
-            'مفيش حاجة مضافة من عندنا.' % (
-                plural(total, 'عنصر واحد', 'عنصرين', 'عناصر', 'عنصر'), esc(node['name']), parts))
+    link = '<a href="deficiency.html" style="color:#2f6b3a;font-weight:900">نقص العناصر</a>'
+    if not items:
+        lead = ('%s على %s: %s. مفيش صور موثقة لنقص العناصر على المحصول ده، فكل كارت فيه مفتاح '
+                'التشخيص والأعراض والعلاج من صفحة %s، والمصدر تحت كل كارت.' % (
+                    plural(total, 'عنصر واحد', 'عنصرين', 'عناصر', 'عنصر'), esc(node['name']), parts, link))
+    else:
+        lead = ('%s على %s: %s. صور من صفحة %s ولوحات من أدلة إرشادية، وتحت كل صورة أو كارت '
+                'اسم العنصر والشرح والمصدر. الربط بين العنصر والمحصول من صفحات الصور وأقسام '
+                'الكتب نفسها، مفيش حاجة مضافة من عندنا.' % (
+                    plural(total, 'عنصر واحد', 'عنصرين', 'عناصر', 'عنصر'), esc(node['name']), parts, link))
     return (
         '%s\n<section class="t-sec" id="deficiency"><div class="w">\n'
         '<details class="t-fold" open><summary><span class="num" style="background:#facc15;color:#0b2e22">عناصر</span> %s</summary>'

@@ -15,7 +15,12 @@ ROOT = os.path.dirname(os.path.abspath(__file__)) or '.'
 DEF = os.path.join(ROOT, 'deficiency.html')
 PHOTOS = os.path.join(ROOT, 'data', 'crop-deficiency.json')
 OUT = os.path.join(ROOT, 'data', 'crop-deficiency-text.json')
-CROPS = ['wheat', 'maize', 'sugarbeet', 'potato']
+def all_crops():
+    try:
+        data = json.load(io.open(os.path.join(ROOT, 'data', 'crops.json'), encoding='utf-8'))
+        return [c['key'] for c in data if c.get('key')]
+    except Exception:
+        return ['wheat', 'maize', 'sugarbeet', 'potato']
 ORDER = ['N', 'P', 'K', 'Mg', 'S', 'Ca', 'Fe', 'Mn', 'Zn', 'Cu', 'B', 'Mo']
 
 
@@ -62,10 +67,14 @@ def main():
         have[key] = {it['el'] for it in node.get('items', [])}
     out = dict(crops={})
     total = 0
-    for key in CROPS:
+    for key in all_crops():
         node = (data.get('crops') or {}).get(key)
-        name = node['name'] if node else key
-        section = node.get('section') if node else ''
+        if node:
+            name, section = node['name'], node.get('section', '')
+        else:
+            c = next((x for x in json.load(io.open(os.path.join(ROOT, 'data', 'crops.json'), encoding='utf-8'))
+                      if x.get('key') == key), None)
+            name, section = (c or {}).get('name', key), (c or {}).get('section', '')
         items = []
         for el in ORDER:
             if el in have.get(key, set()):

@@ -202,6 +202,9 @@ def main():
                                       credit=f['credit']))
 
     added = merge_book(data)
+    # كل محصول في الموقع لازم يكون له مدخل، حتى لو مفيش صور (كروت نصية بس)
+    for c in crops:
+        data['crops'].setdefault(c['key'], dict(name=c['name'], section=c['section'], items=[]))
     dedupe_items(data)
 
     # خريطة الأقسام: أسماء المحاصيل كلها كمان (لما صورة جديدة تتحط باسم المحصول الكامل)
