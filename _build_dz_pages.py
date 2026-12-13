@@ -14,7 +14,7 @@ HEAD = u'''<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <link rel="stylesheet" href="fonts/cairo.css"><link rel="stylesheet" href="dz.css">
 </head><body>
 <header><div class="wrap"><a href="index.html"><b>اجرو تيك</b> جروب</a>
-<nav><a href="index.html">الرئيسية</a> <a href="videos.html">الفيديوهات</a> <a href="guide.html">دليل المبيدات</a> <a href="deficiency.html?v=567">نقص العناصر</a> <a href="images.html?v=568">مكتبة الصور</a> <a href="diseases.html">أمراض من المراجع</a></nav></div></header>
+<nav><a href="index.html">الرئيسية</a> <a href="videos.html">الفيديوهات</a> <a href="guide.html">دليل المبيدات</a> <a href="deficiency.html?v=567">نقص العناصر</a> <a href="images.html?v=568">مكتبة الصور</a> <a href="diseases.html">أمراض من المراجع</a> <a href="amrad.html">أمراض المحاصيل</a></nav></div></header>
 <div class="hero"><div class="wrap"><h1>أمراض المحاصيل من المراجع</h1>
 <p>لوحات الأمراض زي ما هي مقصوصة من كتب المراجع العالمية (CIMMYT، ICAR، SDSU، OMAF، NMSU، Purdue، CABI)، وكل صورة تحت مصدرها ورقم صفحتها. اضغط أي صورة للتكبير.</p></div></div>
 <div class="wrap">

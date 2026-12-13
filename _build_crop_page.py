@@ -448,7 +448,7 @@ def template():
     # لينك الفيديوهات في الهيدر والفوتر + نسخة crop-chips (عشان ميتشالش في أي إعادة بناء)
     if 'videos.html' not in t:
         t = t.replace('<a href="index.html">الرئيسية</a></nav>',
-                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a><a href="guide.html">دليل المبيدات</a><a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a><a href="images.html?v=568">مكتبة الصور</a> <a href="diseases.html">أمراض من المراجع</a></nav>')
+                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a><a href="guide.html">دليل المبيدات</a><a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a><a href="images.html?v=568">مكتبة الصور</a> <a href="diseases.html">أمراض من المراجع</a><a href="amrad.html">أمراض المحاصيل</a></nav>')
         t = t.replace('<a href="sitemap.html">خريطة الموقع</a>',
                       '<a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a> · <a href="guide.html">دليل المبيدات</a> · <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a>')
     t = t.replace('crop-chips.js?v=570', 'crop-chips.js?v=572').replace('crop-chips.js?v=571', 'crop-chips.js?v=572')
@@ -1184,6 +1184,22 @@ def build(key):
         page = page.replace(_single, _full, 1)
     if 'ag-srch' not in page and '</header>' in page:
         page = page.replace('</header>', '<form class="ag-srch" action="search.html" method="get" role="search" style="margin:10px 0 0;display:flex;gap:6px;width:100%"><input name="q" type="search" placeholder="ابحث: مرض، عرض، حشرة، محصول" aria-label="بحث" style="flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:999px;padding:9px 14px;font:inherit;font-size:13.5px;background:#fff;color:#0b2e22"><button type="submit" style="border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>' + '</header>', 1)
+    # لينك «أمراض المحاصيل» في الهيدر (بيتطبق دايمًا، مش بس لما الهيدر يتبني)
+    if 'amrad.html' not in page:
+        page = page.replace('<a href="diseases.html">أمراض من المراجع</a>',
+                            '<a href="diseases.html">أمراض من المراجع</a><a href="amrad.html">أمراض المحاصيل</a>', 1)
+    # بلوك «أمراض المحاصيل» (حزمة amrad) — للطماطم بس، وبيتحط قبل بلوك نقص العناصر
+    if key == 'tomato' and 'amrad-crop' not in page:
+        _fr = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amrad-crop-tomato.html')
+        if os.path.exists(_fr):
+            _frag = io.open(_fr, encoding='utf-8').read()
+            _mk = '<!-- def-block:crop-deficiency -->'
+            if _mk in page:
+                page = page.replace(_mk, _frag + _mk, 1)
+            elif '<details class="t-fold" open>' in page:
+                page = page.replace('<details class="t-fold" open>', _frag + '<details class="t-fold" open>', 1)
+            if '<nav class="t-nav">' in page and 'href="#amrad-crop"' not in page:
+                page = page.replace('<nav class="t-nav">', '<nav class="t-nav"><a href="#amrad-crop" style="color:#0b2e22;font-weight:900">الأمراض</a>', 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
