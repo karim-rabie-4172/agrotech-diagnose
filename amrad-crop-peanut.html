@@ -3,8 +3,8 @@
 #amrad-crop-peanut .am-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;margin:0 0 16px}
 #amrad-crop-peanut .am-card{background:#fff;border:1px solid #e3e0d3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 #amrad-crop-peanut .am-media{display:flex;gap:3px;background:#0b2e22}
-#amrad-crop-peanut .am-media button{padding:0;border:0;background:none;cursor:zoom-in;flex:1}
-#amrad-crop-peanut .am-media img{display:block;width:100%;height:190px;object-fit:cover}
+#amrad-crop-peanut .am-media button{flex:1 1 0;min-width:0;height:190px;padding:0;border:0;background:#eef0e8;cursor:zoom-in;overflow:hidden}
+#amrad-crop-peanut .am-media img{display:block;width:100%;height:190px;object-fit:contain}
 #amrad-crop-peanut .am-noimg{width:100%;flex:1 1 100%;height:110px;display:flex;align-items:center;justify-content:center;background:#f2efe4;color:#7a4a12;font-weight:900;font-size:13px}
 #amrad-crop-peanut .am-body{padding:10px 12px 14px}
 #amrad-crop-peanut .am-body h3{font-size:16.5px;margin:0 0 5px;color:#0b2e22;line-height:1.35}
@@ -28,7 +28,7 @@
 .am-zoom-peanut[open]{display:flex}
 .am-zoom-peanut img{max-width:100%;max-height:92vh;border-radius:10px}
 .am-zoom-peanut button{position:absolute;top:14px;left:14px;border:0;background:#fff;color:#0b2e22;font:inherit;font-weight:900;border-radius:999px;padding:8px 16px;cursor:pointer}
-@media(max-width:520px){#amrad-crop-peanut .am-grid{grid-template-columns:1fr}#amrad-crop-peanut .am-media img{height:165px}}
+@media(max-width:520px){#amrad-crop-peanut .am-grid{grid-template-columns:1fr}#amrad-crop-peanut .am-media button,#amrad-crop-peanut .am-media img{height:160px}}
 </style>
 <details class="t-fold" open id="amrad-crop-peanut"><summary><span class="num" style="background:#0b2e22;color:#fff">أمراض</span> أمراض الفول السوداني — 22 مرض بصور وأعراض ومكافحة ومواد فعالة</summary><div class="t-fold-in">
 <p class="def-cnote">كل كارت: صورة المرض من كتب المراجع، الأعراض، خطوات المكافحة، والمواد الفعالة المسجّلة في توصيات لجنة المبيدات ٢٠٢٦ بالجرعة لكل فدان أو ١٠٠ لتر ماء. اضغط على الصورة تكبّرها. الصفحة الكاملة: <a href="amrad.html" style="color:#2f6b3a;font-weight:900">أمراض المحاصيل</a>.</p>
