@@ -650,8 +650,8 @@ def build(key):
         _k = canon_kind(_e.get('kind'))
         kcount[_k] = kcount.get(_k, 0) + 1
     kbar_items = [('', 'الكل', len(sym))] + [(k, k, n) for k, n in sorted(kcount.items(), key=lambda x: (-x[1], x[0]))]
-    kbar = ''.join('<button type="button" class="t-kf" data-k="%s">%s <b>%d</b></button>' % (
-        esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
+    kbar = ''.join('<button type="button" class="t-kf%s" data-k="%s">%s <b>%d</b></button>' % (
+        ' on' if k == '' else '', esc(k), esc(lbl), n) for i, (k, lbl, n) in enumerate(kbar_items))
     kbar_extra = ('<style>.t-kbar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}'
              '.t-kf{border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font-family:inherit;font-size:12.5px;'
              'font-weight:800;border-radius:999px;padding:7px 12px;cursor:pointer}'
@@ -750,7 +750,7 @@ def build(key):
             continue
         if not (e.get('control') or e.get('control_extra')):
             continue
-        sym_cards.append('<a class="t-card" data-k="%s" href="%s" hidden>%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s%s</div></a>' % (
+        sym_cards.append('<a class="t-card" data-k="%s" href="%s">%s%s<div class="t-cbody">%s<b>%s</b><p>%s</p>%s%s%s</div></a>' % (
             esc(kd), link,
             (img_tag(img, e['name_ar'])) if has_img else '<div class="t-noimg"><i>من غير صورة</i><span>%s</span></div>' % esc(e['name_ar']),
             _iline,
