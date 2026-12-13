@@ -58,12 +58,13 @@ def patch_gallery(root):
     return 1
 
 
-def patch_crop_page(root, frag_path):
-    f = os.path.join(root, 'crop-tomato.html')
+def patch_crop_page(root, frag_path, key):
+    fid = 'amrad-crop-' + key
+    f = os.path.join(root, 'crop-%s.html' % key)
     if not os.path.exists(f) or not os.path.exists(frag_path):
         return 0
     s = io.open(f, encoding='utf-8').read()
-    if 'amrad-crop' in s:
+    if fid in s:
         return 0
     frag = io.open(frag_path, encoding='utf-8').read()
     marker = '<!-- def-block:crop-deficiency -->'
@@ -76,8 +77,8 @@ def patch_crop_page(root, frag_path):
             return 0
         s = s[:i] + frag + s[i:]
     nav = '<nav class="t-nav">'
-    if nav in s and 'href="#amrad-crop"' not in s:
-        s = s.replace(nav, nav + '<a href="#amrad-crop" style="color:#0b2e22;font-weight:900">الأمراض</a>', 1)
+    if nav in s and 'href="#%s"' % fid not in s:
+        s = s.replace(nav, nav + '<a href="#%s" style="color:#0b2e22;font-weight:900">الأمراض</a>' % fid, 1)
     io.open(f, 'w', encoding='utf-8').write(s)
     return 1
 
@@ -102,7 +103,11 @@ if __name__ == '__main__':
     a = patch_headers(root)
     b = patch_gallery(root)
     c = patch_diseases(root)
-    frag = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amrad-crop-tomato.html')
-    d = patch_crop_page(root, frag)
-    print('هيدر: %d صفحة | المعرض: %s | diseases.html: %s | crop-tomato.html: %s' % (
-        a, 'تم' if b else 'متخطي', 'تم' if c else 'متخطي', 'تم' if d else 'متخطي'))
+    here = os.path.dirname(os.path.abspath(__file__))
+    done = []
+    for key, ar in (('tomato', 'الطماطم'), ('rice', 'الأرز')):
+        frag = os.path.join(here, 'amrad-crop-%s.html' % key)
+        if patch_crop_page(root, frag, key):
+            done.append(ar)
+    print('هيدر: %d صفحة | المعرض: %s | diseases.html: %s | صفحات المحاصيل: %s' % (
+        a, 'تم' if b else 'متخطي', 'تم' if c else 'متخطي', '، '.join(done) if done else 'متخطي'))
