@@ -1,0 +1,455 @@
+{
+ "generated": "2026-12-13",
+ "source": "deficiency.html",
+ "elements": [
+  {
+   "el": "Fe",
+   "name": "الحديد"
+  },
+  {
+   "el": "Zn",
+   "name": "الزنك"
+  },
+  {
+   "el": "B",
+   "name": "البورون"
+  },
+  {
+   "el": "Mg",
+   "name": "الماغنسيوم"
+  },
+  {
+   "el": "Ca",
+   "name": "الكالسيوم"
+  },
+  {
+   "el": "N",
+   "name": "النيتروجين"
+  },
+  {
+   "el": "P",
+   "name": "الفوسفور"
+  },
+  {
+   "el": "K",
+   "name": "البوتاسيوم"
+  },
+  {
+   "el": "S",
+   "name": "الكبريت"
+  },
+  {
+   "el": "Mn",
+   "name": "المنجنيز"
+  },
+  {
+   "el": "Cu",
+   "name": "النحاس"
+  },
+  {
+   "el": "Mo",
+   "name": "الموليبدنم"
+  },
+  {
+   "el": "Na",
+   "name": "الصوديوم"
+  },
+  {
+   "el": "Cl",
+   "name": "الكلور"
+  },
+  {
+   "el": "Si",
+   "name": "السيليكون"
+  },
+  {
+   "el": "Ni",
+   "name": "النيكل"
+  }
+ ],
+ "crops": {
+  "faba": {
+   "name": "الفول البلدي",
+   "section": "field",
+   "items": [
+    {
+     "el": "Fe",
+     "el_name": "الحديد",
+     "crop": "فول بلدي",
+     "sym": "الحديد",
+     "img": "images/photos/faba/k-4c6fe39a.webp",
+     "alt": "نقص الحديد على فول بلدي",
+     "credit": "م. كريم ربيع"
+    }
+   ]
+  },
+  "peach": {
+   "name": "الخوخ",
+   "section": "fruit",
+   "items": [
+    {
+     "el": "Fe",
+     "el_name": "الحديد",
+     "crop": "خوخ",
+     "sym": "أوراق حديثة مصفرة والعروق خضراء",
+     "img": "images/def/Fe_peach_0.jpg",
+     "alt": "نقص الحديد على خوخ",
+     "credit": "Alandmanson · CC0"
+    }
+   ]
+  },
+  "sugarcane": {
+   "name": "قصب السكر",
+   "section": "field",
+   "items": [
+    {
+     "el": "Fe",
+     "el_name": "الحديد",
+     "crop": "قصب",
+     "sym": "خطوط صفراء وخضراء متبادلة",
+     "img": "images/def/Fe_sugarcane_0.jpg",
+     "alt": "نقص الحديد على قصب",
+     "credit": "Amityadav8 ( talk ) ( Uploads ) · CC BY-SA 3.0"
+    }
+   ]
+  },
+  "citrus": {
+   "name": "الموالح",
+   "section": "fruit",
+   "items": [
+    {
+     "el": "Fe",
+     "el_name": "الحديد",
+     "crop": "موالح",
+     "sym": "اصفرار الأوراق الحديثة",
+     "img": "images/def/Fe_citrus_0.jpg",
+     "alt": "نقص الحديد على موالح",
+     "credit": "Eiku en exil · CC BY-SA 4.0"
+    }
+   ]
+  },
+  "maize": {
+   "name": "الذرة",
+   "section": "field",
+   "items": [
+    {
+     "el": "Zn",
+     "el_name": "الزنك",
+     "crop": "ذرة",
+     "sym": "شريط شاحب على الورقة الحديثة",
+     "img": "images/def/Zn_maize_0.jpg",
+     "alt": "نقص الزنك على ذرة",
+     "credit": "Agronom · CC BY-SA 3.0"
+    },
+    {
+     "el": "Zn",
+     "el_name": "الزنك",
+     "crop": "ذرة",
+     "sym": "بقع بنية مع شحوب",
+     "img": "images/def/Zn_maize_1.jpg",
+     "alt": "نقص الزنك على ذرة",
+     "credit": "Agronom · CC BY-SA 3.0"
+    },
+    {
+     "el": "Mg",
+     "el_name": "الماغنسيوم",
+     "crop": "ذرة",
+     "sym": "خطوط صفراء بين العروق",
+     "img": "images/def/Mg_maize_0.jpg",
+     "alt": "نقص الماغنسيوم على ذرة",
+     "credit": "Alandmanson · CC BY 4.0"
+    },
+    {
+     "el": "P",
+     "el_name": "الفوسفور",
+     "crop": "ذرة",
+     "sym": "شتلات بنفسجية",
+     "img": "images/def/P_maize_2.jpg",
+     "alt": "نقص الفوسفور على ذرة",
+     "credit": "عمرو بن كلثوم · CC BY-SA 2.5"
+    },
+    {
+     "el": "Mo",
+     "el_name": "الموليبدنم",
+     "crop": "ذرة",
+     "sym": "حبوب خضراء إنبات مبكر",
+     "img": "images/def/Mo_maize_1.jpg",
+     "alt": "نقص الموليبدنم على ذرة",
+     "credit": "Alandmanson · CC BY-SA 4.0"
+    }
+   ]
+  },
+  "sugarbeet": {
+   "name": "بنجر السكر",
+   "section": "field",
+   "items": [
+    {
+     "el": "B",
+     "el_name": "البورون",
+     "crop": "بنجر سكر",
+     "sym": "البورون",
+     "img": "images/photos/beet/beet-179.webp",
+     "alt": "نقص البورون على بنجر سكر",
+     "credit": "م. كريم ربيع"
+    },
+    {
+     "el": "B",
+     "el_name": "البورون",
+     "crop": "بنجر سكر",
+     "sym": "البورون",
+     "img": "images/photos/beet/beet-180.webp",
+     "alt": "نقص البورون على بنجر سكر",
+     "credit": "م. كريم ربيع"
+    },
+    {
+     "el": "B",
+     "el_name": "البورون",
+     "crop": "بنجر سكر",
+     "sym": "البورون",
+     "img": "images/photos/beet/beet-181.webp",
+     "alt": "نقص البورون على بنجر سكر",
+     "credit": "م. كريم ربيع"
+    }
+   ]
+  },
+  "banana": {
+   "name": "الموز",
+   "section": "fruit",
+   "items": [
+    {
+     "el": "B",
+     "el_name": "البورون",
+     "crop": "موز",
+     "sym": "تجعد وتكسر الورقة الحديثة",
+     "img": "images/def/B_banana_0.jpg",
+     "alt": "نقص البورون على موز",
+     "credit": "Forest and Kim Starr · CC BY 3.0 us"
+    }
+   ]
+  },
+  "tomato": {
+   "name": "الطماطم",
+   "section": "veg",
+   "items": [
+    {
+     "el": "B",
+     "el_name": "البورون",
+     "crop": "طماطم",
+     "sym": "أوراق حديثة مشوهة وحواف محترقة",
+     "img": "images/def/B_tomato_0.jpg",
+     "alt": "نقص البورون على طماطم",
+     "credit": "· CC BY-SA 3.0"
+    },
+    {
+     "el": "Ca",
+     "el_name": "الكالسيوم",
+     "crop": "طماطم",
+     "sym": "الكالسيوم",
+     "img": "images/photos/tomato/k-55a9657a.webp",
+     "alt": "نقص الكالسيوم على طماطم",
+     "credit": "م. كريم ربيع"
+    },
+    {
+     "el": "Ca",
+     "el_name": "الكالسيوم",
+     "crop": "طماطم",
+     "sym": "الكالسيوم",
+     "img": "images/photos/tomato/k-9121d7a8.webp",
+     "alt": "نقص الكالسيوم على طماطم",
+     "credit": "م. كريم ربيع"
+    },
+    {
+     "el": "Ca",
+     "el_name": "الكالسيوم",
+     "crop": "طماطم",
+     "sym": "عفن الطرف الزهري",
+     "img": "images/def/Ca_tomato_1.jpg",
+     "alt": "نقص الكالسيوم على طماطم",
+     "credit": "A13ean · CC BY-SA 3.0"
+    },
+    {
+     "el": "K",
+     "el_name": "البوتاسيوم",
+     "crop": "طماطم",
+     "sym": "اصفرار حول عنق الثمرة",
+     "img": "images/def/K_tomato_0.jpg",
+     "alt": "نقص البوتاسيوم على طماطم",
+     "credit": "· CC BY-SA 3.0"
+    }
+   ]
+  },
+  "potato": {
+   "name": "البطاطس",
+   "section": "veg",
+   "items": [
+    {
+     "el": "Mg",
+     "el_name": "الماغنسيوم",
+     "crop": "بطاطس",
+     "sym": "الماغنسيوم",
+     "img": "images/photos/potato/k-20c0be39.webp",
+     "alt": "نقص الماغنسيوم على بطاطس",
+     "credit": "م. كريم ربيع"
+    },
+    {
+     "el": "K",
+     "el_name": "البوتاسيوم",
+     "crop": "بطاطس",
+     "sym": "احتراق حواف الأوراق القديمة",
+     "img": "images/def/K_potato_0.jpg",
+     "alt": "نقص البوتاسيوم على بطاطس",
+     "credit": "Simranpreetsidhu · CC BY-SA 4.0"
+    }
+   ]
+  },
+  "mango": {
+   "name": "المانجو",
+   "section": "fruit",
+   "items": [
+    {
+     "el": "Ca",
+     "el_name": "الكالسيوم",
+     "crop": "مانجو",
+     "sym": "الكالسيوم",
+     "img": "images/disease-crops/mango-fruit-stem-end.webp",
+     "alt": "نقص الكالسيوم على مانجو",
+     "credit": "م. كريم ربيع"
+    }
+   ]
+  },
+  "cabbage": {
+   "name": "الكرنب",
+   "section": "veg",
+   "items": [
+    {
+     "el": "N",
+     "el_name": "النيتروجين",
+     "crop": "كرنب",
+     "sym": "نبات شاحب متقزم",
+     "img": "images/def/N_cabbage_1.jpg",
+     "alt": "نقص النيتروجين على كرنب",
+     "credit": "· CC BY-SA 3.0"
+    },
+    {
+     "el": "Cu",
+     "el_name": "النحاس",
+     "crop": "كرنب",
+     "sym": "بقع صغيرة فاتحة على الورقة",
+     "img": "images/def/Cu_cabbage_0.jpg",
+     "alt": "نقص النحاس على كرنب",
+     "credit": "Forest and Kim Starr · CC BY 3.0 us"
+    },
+    {
+     "el": "Mo",
+     "el_name": "الموليبدنم",
+     "crop": "كرنب",
+     "sym": "الساق السوطية وتشوه الورقة",
+     "img": "images/def/Mo_cabbage_0.jpg",
+     "alt": "نقص الموليبدنم على كرنب",
+     "credit": "aaa · CC BY-SA 4.0"
+    }
+   ]
+  },
+  "beans": {
+   "name": "الفاصوليا",
+   "section": "veg",
+   "items": [
+    {
+     "el": "N",
+     "el_name": "النيتروجين",
+     "crop": "فاصوليا",
+     "sym": "نبات شاحب النمو",
+     "img": "images/def/N_bean_0.jpg",
+     "alt": "نقص النيتروجين على فاصوليا",
+     "credit": "Rasbak · CC BY-SA 3.0"
+    }
+   ]
+  },
+  "soybean": {
+   "name": "فول الصويا",
+   "section": "field",
+   "items": [
+    {
+     "el": "K",
+     "el_name": "البوتاسيوم",
+     "crop": "فول صويا",
+     "sym": "اصفرار واحتراق الحواف",
+     "img": "images/def/K_soybean_1.jpg",
+     "alt": "نقص البوتاسيوم على فول صويا",
+     "credit": "Alandmanson · CC BY-SA 4.0"
+    }
+   ]
+  }
+ },
+ "captions": {
+  "فول بلدي": "field",
+  "خوخ": "fruit",
+  "قصب": "field",
+  "موالح": "fruit",
+  "ذرة": "field",
+  "بنجر سكر": "field",
+  "موز": "fruit",
+  "طماطم": "veg",
+  "بطاطس": "veg",
+  "مانجو": "fruit",
+  "كرنب": "veg",
+  "فاصوليا": "veg",
+  "فول صويا": "field",
+  "باذنجان": "veg",
+  "بامية": "veg",
+  "بروكلي": "veg",
+  "بسلة": "veg",
+  "بصل": "veg",
+  "بطاطا": "veg",
+  "ثوم": "veg",
+  "جزر": "veg",
+  "خرشوف": "veg",
+  "خس": "veg",
+  "خيار": "veg",
+  "سبانخ": "veg",
+  "فلفل": "veg",
+  "قرع عسلي": "veg",
+  "قرنبيط": "veg",
+  "كنتالوب": "fruit",
+  "كوسة": "veg",
+  "لفت": "veg",
+  "كوسة لب": "veg",
+  "أرز": "field",
+  "برسيم": "field",
+  "حمص": "field",
+  "سمسم": "field",
+  "شعير": "field",
+  "عدس": "field",
+  "فول سوداني": "field",
+  "قطن": "field",
+  "قمح": "field",
+  "كتان": "field",
+  "كركديه": "field",
+  "لوبيا": "field",
+  "بطيخ لب": "field",
+  "دوار شمس": "field",
+  "قصب سكر": "field",
+  "أفوكادو": "fruit",
+  "باباظ": "fruit",
+  "برقوق": "fruit",
+  "بطيخ والشمام": "fruit",
+  "تفاح": "fruit",
+  "تين": "fruit",
+  "تين شوكي": "fruit",
+  "جوافة": "fruit",
+  "رمان": "fruit",
+  "زيتون": "fruit",
+  "سفرجل": "fruit",
+  "عنب": "fruit",
+  "فراولة": "fruit",
+  "قشطة": "fruit",
+  "كاكا": "fruit",
+  "كمثرى": "fruit",
+  "كيوي": "fruit",
+  "لوز": "fruit",
+  "مشمش": "fruit",
+  "نخيل": "fruit",
+  "فاكهة محدودة انتشار": "fruit",
+  "نخيل سايكس": "fruit"
+ }
+}

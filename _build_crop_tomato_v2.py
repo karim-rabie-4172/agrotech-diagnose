@@ -311,6 +311,7 @@ footer a{margin:0 6px}
 <script src="js/actives-ar.js?v=567" defer></script>
 <script src="js/crop-chips.js?v=572"></script>
 <script src="js/wx-chip.js?v=567" defer></script>
+<script src="js/img-zoom.js?v=1" defer></script>
 </body>
 </html>
 '''

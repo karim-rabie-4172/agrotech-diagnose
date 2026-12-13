@@ -4,6 +4,11 @@
 مفيش رقم أو توصية من عندنا: كل حاجة من data/crop-content.json + data/library.json."""
 import json, io, os, re, html, sys
 
+try:
+    import _deficiency_block as DEFB
+except Exception:
+    DEFB = None
+
 CONTENT = json.load(io.open('data/crop-content.json', encoding='utf-8'))
 RATES = json.load(io.open('data/rates-parsed.json', encoding='utf-8'))
 LIBALL = json.load(io.open('data/library.json', encoding='utf-8'))
@@ -407,6 +412,10 @@ def template():
     t = t.replace('<a href="#check">٥ · قبل ما ترش</a>', '<a href="#check">@@num_check@@ · قبل ما ترش</a>')
     t = t.replace('<span class="num">٥</span> قبل ما ترش', '<span class="num">@@num_check@@</span> قبل ما ترش')
     t = t.replace('— اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم', '@@title_tail@@')
+    # بلوك نقص العناصر: بيتحط بعد سكشن الأعراض (فاضي لو المحصول مفيهوش نقص موثق)
+    t = t.replace('@@sec_sym@@', '@@sec_sym@@@@sec_defic@@', 1)
+    if 'js/img-zoom.js' not in t:
+        t = t.replace('</body>', '<script src="js/img-zoom.js?v=1" defer></script>\n</body>', 1)
     t = t.replace('id="check">', 'id="check">')
     # لينك الفيديوهات في الهيدر والفوتر + نسخة crop-chips (عشان ميتشالش في أي إعادة بناء)
     if 'videos.html' not in t:
@@ -992,6 +1001,7 @@ def build(key):
                      '، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')}))))
 
     page = template()
+    sec_defic = DEFB.crop_section(key) if DEFB else ''
     VALS = dict(crop=name, cropshort=name.split()[0] if name.split() else name, hero=hero,
                 color=color, dark=dark, rgb=hex2rgb(color), rgbd=hex2rgb(dark), key=key,
                 n_ent=len(ents), n_lib=len(lib), stat_d=stat_d, stat_p=stat_p,
@@ -1000,6 +1010,7 @@ def build(key):
                 mistakes_block=fold_sec(mistakes_block), nav_mistakes=nav_mistakes, num_check=num_check,
                 sec_sym=fold_sec(sec_sym), sec_cycle=fold_sec(sec_cycle), sec_prog=fold_sec(sec_prog),
                 sec_check=fold_sec(sec_check),
+                sec_defic=sec_defic,
                 nav_sym=nav_sym, nav_cycle=nav_cycle, nav_prog=nav_prog,
                 title_tail=title_tail,
                 checks=checks, pdfs=pdfs_html,
