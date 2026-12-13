@@ -52,7 +52,7 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
         seg_start = m.end()
         seg_end = html.find('</article>', seg_start)
         seg = html[seg_start:seg_end]
-        if any(p in seg for p in imgs):
+        if all(p in seg for p in imgs):
             stats['already'] += 1
             continue
         media = ''.join(
@@ -61,7 +61,7 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
         src = '<p class="%s">%s</p>' % (src_cls, card.get('img_src') or '')
         if media_cls in seg:
             # لو الكارت بقى ليه صور من المراجع، بنستبدل مربع الصور كله (عشان ميبقاش فيه صورة من محصول تاني)
-            if any('amrad-ref-' in p for p in imgs):
+            if True:
                 a = seg.find('<div class="%s">' % media_cls)
                 b = seg.find('</div>', a) + len('</div>')
                 newseg = seg[:a] + '<div class="%s">%s</div>' % (media_cls, media) + seg[b:]
@@ -87,7 +87,10 @@ def main():
     st2 = {'injected': 0, 'already': 0, 'missing': 0}
     for f in glob.glob(os.path.join(ROOT, 'amrad-crop-*.html')):
         s = io.open(f, encoding='utf-8').read()
-        s2 = inject(s, cards, 'am-media', True, 'am-src', 'am-body', st2)
+        cm = re.search(r'<span class="am-b"[^>]*>([^<]+)</span>', s)
+        page_crop = cm.group(1).strip() if cm else ''
+        page_cards = [c for c in cards if not page_crop or c.get('crop') == page_crop]
+        s2 = inject(s, page_cards, 'am-media', True, 'am-src', 'am-body', st2)
         if s2 != s:
             io.open(f, 'w', encoding='utf-8').write(s2)
     print('crop blocks injected:', st2['injected'], 'already:', st2['already'], 'missing:', st2['missing'])
