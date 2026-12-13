@@ -1193,6 +1193,9 @@ def build(key):
         _fr = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amrad-crop-%s.html' % key)
         if os.path.exists(_fr):
             _frag = io.open(_fr, encoding='utf-8').read()
+            # البلوك يفضل مقفول: الزرار (summary) هو اللي بيفتح الكروت
+            _frag = re.sub(r'(<details class="t-fold")\s+open(\s+id="amrad-crop-[^"]*")', r'\1\2', _frag, count=1)
+
             _mk = '<!-- def-block:crop-deficiency -->'
             if _mk in page:
                 page = page.replace(_mk, _frag + _mk, 1)
@@ -1201,6 +1204,8 @@ def build(key):
             _aid = 'amrad-crop-%s' % key
             if '<nav class="t-nav">' in page and ('href="#%s"' % _aid) not in page:
                 page = page.replace('<nav class="t-nav">', '<nav class="t-nav"><a href="#%s" style="color:#0b2e22;font-weight:900">الأمراض</a>' % _aid, 1)
+    if 'amrad-crop-' in page and 'amrad-open-hash' not in page:
+        page = page.replace('</body>', '<script id="amrad-open-hash">(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(e&&e.tagName==="DETAILS")e.setAttribute("open","")}addEventListener("hashchange",o);o();})();</script>\n</body>', 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
