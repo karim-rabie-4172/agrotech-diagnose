@@ -52,22 +52,22 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
         seg_start = m.end()
         seg_end = html.find('</article>', seg_start)
         seg = html[seg_start:seg_end]
-        if all(p in seg for p in imgs):
+        if all(p in seg for p in imgs) and (not card.get('illus') or card['illus'] in seg):
             stats['already'] += 1
             continue
         media = ''.join(
             '<button type="button"%s data-full="%s" aria-label="تكبير الصورة"><img src="%s" alt="%s"></button>'
             % (' class="am-z"' if btn_cls else '', p, p, name) for p in imgs)
         src = '<p class="%s">%s</p>' % (src_cls, card.get('img_src') or '')
+        if card.get('illus'):
+            src += '<p class="am-illus">%s</p>' % card['illus']
         if media_cls in seg:
-            # لو الكارت بقى ليه صور من المراجع، بنستبدل مربع الصور كله (عشان ميبقاش فيه صورة من محصول تاني)
-            if True:
-                a = seg.find('<div class="%s">' % media_cls)
-                b = seg.find('</div>', a) + len('</div>')
-                newseg = seg[:a] + '<div class="%s">%s</div>' % (media_cls, media) + seg[b:]
-            else:
-                i = seg.find('</div>')  # نهاية أول div (media)
-                newseg = seg[:i] + media + seg[i:]
+            a = seg.find('<div class="%s">' % media_cls)
+            b = seg.find('</div>', a) + len('</div>')
+            rest = seg[b:]
+            rest = re.sub(r'<p class="%s">.*?</p>' % re.escape(src_cls), '', rest, count=1, flags=re.S)
+            rest = re.sub(r'<p class="am-illus">.*?</p>', '', rest, count=1, flags=re.S)
+            newseg = seg[:a] + '<div class="%s">%s</div>%s' % (media_cls, media, src) + rest
         else:
             newseg = seg.replace('<div class="%s">' % body_cls,
                                  '<div class="%s">%s</div>%s<div class="%s">' % (media_cls, media, src, body_cls), 1)
