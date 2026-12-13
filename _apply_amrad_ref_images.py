@@ -21,7 +21,7 @@ from PIL import Image
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MAXW = 1600
 QUALITY = 80
-MAX_PER_CARD = 3
+MAX_PER_CARD = 99
 
 # خريطة يدوية للأسماء اللي مش مطابقة حرفيًا لكنها نفس المرض على نفس المحصول
 HAND = {
@@ -112,7 +112,7 @@ def main():
         if not os.path.exists(f):
             unmatched.append((crop, ar + ' [ملف ناقص]'))
             continue
-        if w and w < 500:
+        if False:  # كريم: اقبل كل صور الحزمة زي ما هي
             continue
         plan.setdefault(id(hit), []).append((w, f, r))
 
