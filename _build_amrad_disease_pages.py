@@ -110,13 +110,7 @@ def figure_block(card, page_crop):
     imgs = [i for i in (card.get('images') or []) if i and os.path.exists(os.path.join(ROOT, i))]
     if not imgs:
         return ''
-    # لو الكارت بيقول إن الصورة من محصول تاني، منحطهاش على صفحة المحصول ده
-    illus = card.get('illus') or ''
-    m = re.search(r'من\s+(.+)$', illus)
-    if m:
-        other = m.group(1).strip()
-        if other and other not in page_crop and page_crop not in other:
-            return ''
+    # الصور التوضيحية من محصول تاني مقبولة (قرار كريم) بشرط إن سطر «الصورة توضيحية للمرض — من <المحصول>» يبان تحت الصورة
     src = html.escape(card.get('img_src') or '')
     note = html.escape(card.get('illus') or '')
     alt = html.escape(card.get('name') or '')
