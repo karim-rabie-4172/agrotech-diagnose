@@ -4,6 +4,33 @@
 مفيش رقم أو توصية من عندنا: كل حاجة من data/crop-content.json + data/library.json."""
 import json, io, os, re, html, sys
 
+# --- مطابقة اسم المحصول مع تسمية اللوحات في data/dz.json (قمح / أرز / بطاطس ...) ---
+def _load_dz_labels():
+    try:
+        d = json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'dz.json'), encoding='utf-8'))
+        return set(d.get('crops') or [])
+    except Exception:
+        return set()
+
+
+DZ_LABELS = _load_dz_labels()
+
+
+def dz_label_for(name_ar):
+    """يرجّع تسمية اللوحات المطابقة لاسم المحصول، أو None لو مفيش لوحات ليه."""
+    if not DZ_LABELS:
+        return None
+    n = (name_ar or '').strip()
+    bare = n[2:] if n.startswith('\u0627\u0644') else n
+    cands = [n, bare]
+    for part in reversed(bare.split()):
+        cands.append(part[2:] if part.startswith('\u0627\u0644') else part)
+    for c in cands:
+        if c in DZ_LABELS:
+            return c
+    return None
+
+
 try:
     import _deficiency_block as DEFB
 except Exception:
@@ -1002,11 +1029,14 @@ def build(key):
 
     page = template()
     sec_defic = DEFB.crop_section(key) if DEFB else ''
-    _dzname = cc.get('name_ar') or name
-    sec_dz = ('<div class="w" style="margin-top:14px"><section class="dz-block" style="background:#fff;border:1.5px solid #e6e0cf;border-radius:18px;padding:14px 16px">'
-              '<h2 style="margin:0 0 6px;font-size:17px">أمراض المحصول من المراجع</h2>'
-              '<p style="margin:0 0 10px;font-size:13px;color:#6b7a70">لوحات مصورة من كتب المراجع لهذا المحصول.</p>'
-              '<a class="dl" style="display:inline-block;background:#0b2e22;color:#f4e4b6;text-decoration:none;border-radius:14px;padding:10px 16px;font-weight:900" href="diseases.html?crop=%s">شوف اللوحات</a></section></div>' % __import__('urllib.parse',fromlist=['quote']).quote(_dzname))
+    _dzname = dz_label_for(cc.get('name_ar') or name)
+    # بلوك «أمراض المحصول من المراجع» بيظهر بس للمحاصيل اللي ليها لوحات فعلًا في data/dz.json
+    sec_dz = ''
+    if _dzname:
+        sec_dz = ('<div class="w" style="margin-top:14px"><section class="dz-block" style="background:#fff;border:1.5px solid #e6e0cf;border-radius:18px;padding:14px 16px">'
+                  '<h2 style="margin:0 0 6px;font-size:17px">أمراض المحصول من المراجع</h2>'
+                  '<p style="margin:0 0 10px;font-size:13px;color:#6b7a70">لوحات مصورة من كتب المراجع لهذا المحصول.</p>'
+                  '<a class="dl" style="display:inline-block;background:#0b2e22;color:#f4e4b6;text-decoration:none;border-radius:14px;padding:10px 16px;font-weight:900" href="diseases.html?crop=%s">شوف اللوحات</a></section></div>' % __import__('urllib.parse',fromlist=['quote']).quote(_dzname))
     VALS = dict(crop=name, cropshort=name.split()[0] if name.split() else name, hero=hero,
                 color=color, dark=dark, rgb=hex2rgb(color), rgbd=hex2rgb(dark), key=key,
                 n_ent=len(ents), n_lib=len(lib), stat_d=stat_d, stat_p=stat_p,
