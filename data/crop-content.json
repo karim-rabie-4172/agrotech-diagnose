@@ -13517,9 +13517,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على البصل للفيروس نفسه في توصيات لجنة المبيدات؛ المكافحة على التربس الناقل.",
-    "img": "images/disease-crops/onion-iysv.jpg",
-    "img_source": "Washington State University — PNW Vegetable Extension Group photo gallery (mtvernon.wsu.edu)",
-    "img_page": "أعراض فيروس IYSV على البصل",
+    "img": "images/onion/فيروس-البقعة-الايريس-في-البصل.jpg",
+    "img_source": "Wikimedia Commons — Jochen Kreiselmaier, Pflanzenschutzberater beim Dienstleistu، CC BY-SA 4.0",
+    "img_page": "",
     "symptoms_source": "AHDB — Allium Crop Walkers’ Guide: Diseases ص ٣٩",
     "registered_actives_on_crop": [],
     "actives_note": "مفيش مواد فعالة من نفس نوع المشكلة مسجّلة على البصل في جداول اللجنة. راجع دليل المستحضرات وملصق العبوة، والاعتماد على المكافحة الزراعية والحيوية.",
@@ -13528,7 +13528,8 @@
      "actives": [],
      "text": "مفيش مادة فعّالة بتقتل الفيروس نفسه — المكافحة بتبقى على الحشرة الناقلة (من/ذبابة بيضاء/تربس) مع إزالة النباتات المصابة وزراعة شتلات نظيفة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_note": "الصورة عليها علامة مائية لاسم المصدر"
    }
   ]
  },
@@ -29726,9 +29727,9 @@
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على الجزر للمرض/الآفة دي في توصيات لجنة المبيدات.",
     "symptoms_source": "Diseases and Pests of Vegetable Crops in Canada — فصل الجزر (DPVCC ch.6) ص 20",
-    "img": "images/disease-crops/carrot-نيماتودا-تقرح-الجذور-الجزر.jpg",
-    "img_source": "PlantVillage (Penn State University) — صورة: Scot Nelson — ترخيص: Creative Commons Attribution-ShareAlike 2.0 Generic",
-    "img_page": "https://www.flickr.com/photos/scotnelson/5693314193/",
+    "img": "images/carrot/نيماتودا-تقرح-الجذور-الجزر.jpg",
+    "img_source": "Wikimedia Commons — USDA ARS، Public domain",
+    "img_page": "",
     "registered_actives_on_crop": [],
     "actives_note": "مفيش مواد فعالة من نفس نوع المشكلة مسجّلة على الجزر في جداول اللجنة. راجع دليل المستحضرات وملصق العبوة، والاعتماد على المكافحة الزراعية والحيوية.",
     "efficacy": {
@@ -29859,7 +29860,8 @@
      ],
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «نيماتودا تقرح الجذور»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img_note": "الصورة فيها بيانات ميكروسكوب مطبوعة على الصورة"
    },
    {
     "id": "ذبابة-صدأ-الجزر",
@@ -30555,9 +30557,9 @@
     "control_extra": [],
     "products": [],
     "products_note": "مفيش مستحضر مسجّل على المحصول في توصيات لجنة المبيدات.",
-    "img": "images/disease-crops/artichoke-aphids-ucipm.jpg",
-    "img_source": "UC IPM (University of California Statewide IPM Program)",
-    "img_page": "https://ipm.ucanr.edu/PMG/C/I-HO-CELA-CO.015.html",
+    "img": "images/artichoke/المن-الخرشوف.jpg",
+    "img_source": "Wikimedia Commons — USDAgov، Public domain",
+    "img_page": "",
     "imgs": [
      {
       "src": "images/disease-crops/artichoke-sooty-mold-ucipm.jpg",
@@ -109937,7 +109939,10 @@
      "text": "المواد دي مسجّلة في كتاب لجنة المبيدات على المحاصيل المكتوبة جنبها ضد أمراض/آفات من نفس مجموعة «تبقع الأوراق»، وهي المعروفة على المشكلة دي.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
     },
-    "product_names": []
+    "product_names": [],
+    "img": "images/hibiscus/تبقع-الاوراق-الكركديه.jpg",
+    "img_source": "Wikimedia Commons — Scot Nelson، CC0",
+    "img_page": ""
    },
    {
     "id": "البق-الدقيقي-الكركديه",
