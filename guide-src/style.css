@@ -41,3 +41,11 @@ td.k { font-family:'Noto Kufi Arabic'; font-weight:800; color:#0f3d2c; font-size
 
 .tight .box { padding:2.3mm 3.2mm; margin:2mm 0; }
 .tight .box p { font-size:8.6pt; }
+.dense .pair { padding:2mm 2.6mm; margin-bottom:1.8mm; }
+.dense .pair p { font-size:8.3pt; line-height:1.42; }
+.dense .warn { margin:2mm 0; font-size:8.6pt; }
+.dense p { font-size:9pt; }
+.dense .step { padding:1.05mm 0; }
+.dense .step .b b { font-size:9pt; }
+.dense .step .b span { font-size:8.1pt; line-height:1.36; }
+.dense .step .n { flex:0 0 6.2mm; height:6.2mm; font-size:9pt; }
