@@ -74,6 +74,8 @@ def patch_crop_page(root, frag_path, key):
     else:
         i = s.find('<details class="t-fold" open>')
         if i < 0:
+            i = s.find('<section class="t-sec" id="symptoms">')
+        if i < 0:
             return 0
         s = s[:i] + frag + s[i:]
     nav = '<nav class="t-nav">'
@@ -105,9 +107,9 @@ if __name__ == '__main__':
     c = patch_diseases(root)
     here = os.path.dirname(os.path.abspath(__file__))
     done = []
-    for key, ar in (('tomato', 'الطماطم'), ('rice', 'الأرز')):
-        frag = os.path.join(here, 'amrad-crop-%s.html' % key)
+    for frag in sorted(glob.glob(os.path.join(here, 'amrad-crop-*.html'))):
+        key = os.path.basename(frag)[len('amrad-crop-'):-len('.html')]
         if patch_crop_page(root, frag, key):
-            done.append(ar)
+            done.append(key)
     print('هيدر: %d صفحة | المعرض: %s | diseases.html: %s | صفحات المحاصيل: %s' % (
         a, 'تم' if b else 'متخطي', 'تم' if c else 'متخطي', '، '.join(done) if done else 'متخطي'))

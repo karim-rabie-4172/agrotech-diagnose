@@ -1189,8 +1189,8 @@ def build(key):
         page = page.replace('<a href="diseases.html">أمراض من المراجع</a>',
                             '<a href="diseases.html">أمراض من المراجع</a><a href="amrad.html">أمراض المحاصيل</a>', 1)
     # بلوك «أمراض المحاصيل» (حزمة amrad) — للطماطم بس، وبيتحط قبل بلوك نقص العناصر
-    if key == 'tomato' and 'amrad-crop' not in page:
-        _fr = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amrad-crop-tomato.html')
+    if 'amrad-crop' not in page:
+        _fr = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'amrad-crop-%s.html' % key)
         if os.path.exists(_fr):
             _frag = io.open(_fr, encoding='utf-8').read()
             _mk = '<!-- def-block:crop-deficiency -->'
@@ -1198,8 +1198,9 @@ def build(key):
                 page = page.replace(_mk, _frag + _mk, 1)
             elif '<details class="t-fold" open>' in page:
                 page = page.replace('<details class="t-fold" open>', _frag + '<details class="t-fold" open>', 1)
-            if '<nav class="t-nav">' in page and 'href="#amrad-crop"' not in page:
-                page = page.replace('<nav class="t-nav">', '<nav class="t-nav"><a href="#amrad-crop" style="color:#0b2e22;font-weight:900">الأمراض</a>', 1)
+            _aid = 'amrad-crop-%s' % key
+            if '<nav class="t-nav">' in page and ('href="#%s"' % _aid) not in page:
+                page = page.replace('<nav class="t-nav">', '<nav class="t-nav"><a href="#%s" style="color:#0b2e22;font-weight:900">الأمراض</a>' % _aid, 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
