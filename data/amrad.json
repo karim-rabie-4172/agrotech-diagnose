@@ -1331,8 +1331,8 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/amrad-ref-wheat-85-1.webp",
-      "images/amrad/amrad-ref-wheat-85-2.webp"
+      "images/amrad/amrad-ref-wheat-105-1.webp",
+      "images/amrad/amrad-ref-wheat-105-2.webp"
      ],
      "img_src": "المصدر: Wheat Disease Identification (MF2994) — Kansas State University Agricultural Experiment Station & Cooperative Extension Service —",
      "illus": ""
@@ -1350,7 +1350,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-wheat-89-1.webp"
+      "images/amrad/amrad-ref-wheat-109-1.webp"
      ],
      "img_src": "المصدر: Wheat Disease Identification (MF2994) — Kansas State University Agricultural Experiment Station & Cooperative Extension Service —",
      "illus": ""
@@ -1468,8 +1468,13 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-wheat-104-1.webp",
+      "images/amrad/amrad-ref-wheat-104-2.webp",
+      "images/amrad/amrad-ref-wheat-104-3.webp"
+     ],
+     "img_src": "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu) —",
+     "illus": ""
     },
     {
      "name": "الصدأ البني",
@@ -1516,7 +1521,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-wheat-88-1.webp"
+      "images/amrad/amrad-ref-wheat-108-1.webp"
      ],
      "img_src": "المصدر: Wheat Disease Identification (MF2994) — Kansas State University Agricultural Experiment Station & Cooperative Extension Service —",
      "illus": ""
@@ -1534,7 +1539,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-wheat-90-1.webp"
+      "images/amrad/amrad-ref-wheat-110-1.webp"
      ],
      "img_src": "المصدر: The Encyclopaedia of Cereal Diseases — Plant Health Centre Scotland 2018",
      "illus": ""
@@ -1552,7 +1557,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-wheat-86-1.webp"
+      "images/amrad/amrad-ref-wheat-106-1.webp"
      ],
      "img_src": "المصدر: The Encyclopaedia of Cereal Diseases — Plant Health Centre Scotland 2018",
      "illus": ""
@@ -1570,7 +1575,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-wheat-87-1.webp"
+      "images/amrad/amrad-ref-wheat-107-1.webp"
      ],
      "illus": "",
      "img_src": "المصدر: Wheat Disease Identification (MF2994) — Kansas State University Agricultural Experiment Station & Cooperative Extension Service —"
@@ -5543,10 +5548,11 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/amrad-maize-d3.webp"
+      "images/amrad/amrad-ref-onion-61-1.webp",
+      "images/amrad/amrad-ref-onion-61-2.webp"
      ],
-     "illus": "الصورة توضيحية للمرض — من الذرة",
-     "img_src": "المصدر: ويكيميديا كومنز"
+     "illus": "",
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —"
     },
     {
      "name": "التفحم",
@@ -5560,8 +5566,13 @@
      "control": "تقاوي وأرض مشتل نضيفة، دورة زراعية طويلة، تجنب الزراعة في أرض مصابة، وصرف كويس. كمان: تجنب تكرار زراعة نفس المحصول في نفس الأرض سنتين ورا بعض، وحرق أو دفن بقايا المحصول المصاب بعد الحصاد بدل تركها في الحقل، وتنظيف أدوات الخدمة بين الخطوط.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-64-1.webp",
+      "images/amrad/amrad-ref-onion-64-2.webp",
+      "images/amrad/amrad-ref-onion-64-3.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "الجذر القرنفلي",
@@ -5581,8 +5592,12 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-65-1.webp",
+      "images/amrad/amrad-ref-onion-65-2.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "الذبول الفيوزاريومي",
@@ -5611,8 +5626,13 @@
      "control": "إزالة بقايا المحصول المصاب وتدوير مع محصول غير عائل، وزراعة الأصناف المقاومة المتوفرة. تجنب زيادة النيتروجين والتكثيف، وتحسين التهوية بين النباتات. متابعة الحقل أسبوعياً من أول ظهور البثرات وقلع النباتات المصابة بشدة.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-66-1.webp",
+      "images/amrad/amrad-ref-onion-66-2.webp",
+      "images/amrad/amrad-ref-onion-66-3.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "العفن الأبيض",
@@ -5647,8 +5667,13 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-67-1.webp",
+      "images/amrad/amrad-ref-onion-67-2.webp",
+      "images/amrad/amrad-ref-onion-67-3.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "العفن الأسود (Black mold)",
@@ -5662,8 +5687,12 @@
      "control": "حصاد بدون جروح، تجفيف وتخزين في جو بارد جاف، تقاوي سليمة، وتطهير المخزن. ارتدِ قفازات عند التعامل مع أبصال مصابة. كمان: تجنب تكرار زراعة نفس المحصول في نفس الأرض سنتين ورا بعض، وحرق أو دفن بقايا المحصول المصاب بعد الحصاد بدل تركها في الحقل، وتنظيف أدوات الخدمة بين الخطوط.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-60-1.webp",
+      "images/amrad/amrad-ref-onion-60-2.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "العفن البكتيري الطري في البصل (Bacterial soft rot)",
@@ -5677,8 +5706,13 @@
      "control": "استخدام بذور وشتلات سليمة من مصدر موثوق، ومعاملة البذور بالماء الساخن أو المطهرات الموصى بها قبل الزراعة. إزالة النباتات المصابة بالجذر ونقلها خارج الحقل، وتجنب العزيق أو الرش وقت الندى عشان الجروح ما تنقلش البكتيريا. تعقيم أدوات القطع، وتدوير مع محصول غير عائل.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-59-1.webp",
+      "images/amrad/amrad-ref-onion-59-2.webp",
+      "images/amrad/amrad-ref-onion-59-3.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "القمة البيضاء",
@@ -5733,8 +5767,11 @@
      "control": "تجفيف الرقاب كفاية بعد الحصاد، حصاد في الجو الجاف، تخزين في جو بارد جاف ومهوي، إزالة الأبصال المصابة، دورة زراعية، وتقاوي سليمة. كمان: تجنب تكرار زراعة نفس المحصول في نفس الأرض سنتين ورا بعض، وحرق أو دفن بقايا المحصول المصاب بعد الحصاد بدل تركها في الحقل، وتنظيف أدوات الخدمة بين الخطوط.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-63-1.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "عفن القاعدة الفيوزاريومي (Fusarium basal rot)",
@@ -5748,8 +5785,13 @@
      "control": "متابعة الحقل أسبوعياً وتسجيل أي تغير في الأوراق أو النمو، وزراعة شتلات سليمة من مصدر موثوق. تدوير المحصول والتخلص من بقايا المحصول المصاب بعد الحصاد. ضبط الري والتسميد على احتياجات المحصول وتجنب الإجهاد.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-62-1.webp",
+      "images/amrad/amrad-ref-onion-62-2.webp",
+      "images/amrad/amrad-ref-onion-62-3.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "لفحة أوراق البصل (Leaf blight)",
@@ -6343,8 +6385,11 @@
      "control": "دورة زراعية مع محصول غير عائل، حرث وردم بقايا المحصول، تقليل الكثافة، وأصناف متحملة. أصناف مقاومة أو متحملة للمرض، ومسافات زراعة كافية تسمح بتهوية الحقل وتقليل الرطوبة على الأوراق. تسميد نيتروجيني متوازن (الزيادة بتزود الحساسية)، ومتابعة الحقل أسبوعياً من أول ظهور الأعراض.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-peanut-27-1.webp"
+     ],
+     "img_src": "المصدر: Diseases of Groundnut (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
+     "illus": ""
     },
     {
      "name": "الذبول الفيوزاريومي في الفول السوداني",
@@ -6433,8 +6478,11 @@
      "control": "دورة زراعية مع محصول غير عائل (حبوب)، حرث عميق وردم السكليروشيا، تقليل الكثافة، والتخلص من بقايا المحصول. تقاوي معتمدة سليمة من مصدر موثوق، وتجنب الزراعة في أرض سبق إصابتها. دورة زراعية ٣–٤ سنوات مع محاصيل غير عائلة للمسبب، وده أهم سلاح ضد أمراض التربة.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-peanut-29-1.webp"
+     ],
+     "img_src": "المصدر: Diseases of Groundnut (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
+     "illus": ""
     },
     {
      "name": "عفن الطوق في الفول السوداني (أسبرجيللس نايجر)",
@@ -6448,8 +6496,13 @@
      "control": "تقاوي سليمة، زراعة في تربة دافية جيدة الصرف، دورة زراعية، وعدم الزراعة العميقة. حرث عميق وردم مخلفات المحصول السابق، وصرف جيد ومنع تكدس المياه في الحوايش. دورة زراعية ٣–٤ سنوات مع محاصيل غير عائلة للمسبب، وده أهم سلاح ضد أمراض التربة.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-peanut-28-1.webp",
+      "images/amrad/amrad-ref-peanut-28-2.webp",
+      "images/amrad/amrad-ref-peanut-28-3.webp"
+     ],
+     "img_src": "المصدر: Diseases of Groundnut (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
+     "illus": ""
     },
     {
      "name": "لفحة السكليروتينيا في الفول السوداني",
@@ -6520,9 +6573,9 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/amrad-ref-sunflower-41-1.webp",
-      "images/amrad/amrad-ref-sunflower-41-2.webp",
-      "images/amrad/amrad-ref-sunflower-41-3.webp"
+      "images/amrad/amrad-ref-sunflower-44-1.webp",
+      "images/amrad/amrad-ref-sunflower-44-2.webp",
+      "images/amrad/amrad-ref-sunflower-44-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6540,9 +6593,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-30-1.webp",
-      "images/amrad/amrad-ref-sunflower-30-2.webp",
-      "images/amrad/amrad-ref-sunflower-30-3.webp"
+      "images/amrad/amrad-ref-sunflower-33-1.webp",
+      "images/amrad/amrad-ref-sunflower-33-2.webp",
+      "images/amrad/amrad-ref-sunflower-33-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6560,9 +6613,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-36-1.webp",
-      "images/amrad/amrad-ref-sunflower-36-2.webp",
-      "images/amrad/amrad-ref-sunflower-36-3.webp"
+      "images/amrad/amrad-ref-sunflower-39-1.webp",
+      "images/amrad/amrad-ref-sunflower-39-2.webp",
+      "images/amrad/amrad-ref-sunflower-39-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6580,9 +6633,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-37-1.webp",
-      "images/amrad/amrad-ref-sunflower-37-2.webp",
-      "images/amrad/amrad-ref-sunflower-37-3.webp"
+      "images/amrad/amrad-ref-sunflower-40-1.webp",
+      "images/amrad/amrad-ref-sunflower-40-2.webp",
+      "images/amrad/amrad-ref-sunflower-40-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6615,9 +6668,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-29-1.webp",
-      "images/amrad/amrad-ref-sunflower-29-2.webp",
-      "images/amrad/amrad-ref-sunflower-29-3.webp"
+      "images/amrad/amrad-ref-sunflower-32-1.webp",
+      "images/amrad/amrad-ref-sunflower-32-2.webp",
+      "images/amrad/amrad-ref-sunflower-32-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6635,8 +6688,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-32-1.webp",
-      "images/amrad/amrad-ref-sunflower-32-2.webp"
+      "images/amrad/amrad-ref-sunflower-35-1.webp",
+      "images/amrad/amrad-ref-sunflower-35-2.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6654,9 +6707,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-35-1.webp",
-      "images/amrad/amrad-ref-sunflower-35-2.webp",
-      "images/amrad/amrad-ref-sunflower-35-3.webp"
+      "images/amrad/amrad-ref-sunflower-38-1.webp",
+      "images/amrad/amrad-ref-sunflower-38-2.webp",
+      "images/amrad/amrad-ref-sunflower-38-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6674,8 +6727,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-33-1.webp",
-      "images/amrad/amrad-ref-sunflower-33-2.webp"
+      "images/amrad/amrad-ref-sunflower-36-1.webp",
+      "images/amrad/amrad-ref-sunflower-36-2.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6693,8 +6746,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-31-1.webp",
-      "images/amrad/amrad-ref-sunflower-31-2.webp"
+      "images/amrad/amrad-ref-sunflower-34-1.webp",
+      "images/amrad/amrad-ref-sunflower-34-2.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6712,9 +6765,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-27-1.webp",
-      "images/amrad/amrad-ref-sunflower-27-2.webp",
-      "images/amrad/amrad-ref-sunflower-27-3.webp"
+      "images/amrad/amrad-ref-sunflower-30-1.webp",
+      "images/amrad/amrad-ref-sunflower-30-2.webp",
+      "images/amrad/amrad-ref-sunflower-30-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6732,8 +6785,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-28-1.webp",
-      "images/amrad/amrad-ref-sunflower-28-2.webp"
+      "images/amrad/amrad-ref-sunflower-31-1.webp",
+      "images/amrad/amrad-ref-sunflower-31-2.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6751,8 +6804,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-34-1.webp",
-      "images/amrad/amrad-ref-sunflower-34-2.webp"
+      "images/amrad/amrad-ref-sunflower-37-1.webp",
+      "images/amrad/amrad-ref-sunflower-37-2.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6770,7 +6823,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-38-1.webp"
+      "images/amrad/amrad-ref-sunflower-41-1.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6788,7 +6841,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-42-1.webp"
+      "images/amrad/amrad-ref-sunflower-45-1.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -6826,8 +6879,11 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-cotton-55-1.webp"
+     ],
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —",
+     "illus": ""
     },
     {
      "name": "اعفان الجذور وموت البادرات",
@@ -6862,8 +6918,12 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-cotton-57-1.webp",
+      "images/amrad/amrad-ref-cotton-57-2.webp"
+     ],
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —",
+     "illus": ""
     },
     {
      "name": "الأنثراكنوز في القطن",
@@ -6896,9 +6956,11 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-44-1.webp"
+      "images/amrad/amrad-ref-cotton-47-1.webp",
+      "images/amrad/amrad-ref-cotton-47-2.webp",
+      "images/amrad/amrad-ref-cotton-47-3.webp"
      ],
-     "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011",
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —",
      "illus": ""
     },
     {
@@ -6914,10 +6976,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-45-1.webp",
-      "images/amrad/amrad-ref-cotton-45-2.webp"
+      "images/amrad/amrad-ref-cotton-48-1.webp"
      ],
-     "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011",
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —",
      "illus": ""
     },
     {
@@ -6933,7 +6994,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-46-1.webp"
+      "images/amrad/amrad-ref-cotton-49-1.webp"
      ],
      "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011",
      "illus": ""
@@ -6965,8 +7026,11 @@
      "control": "دورة زراعية مع محصول غير عائل، زراعة في تربة دافية، تجنب الزراعة المتأخرة، وتقليل الإجهاد على الشتلة. تجنب الجروح الميكانيكية للجذور والجذر وقت العزيق والري، وتعقيم المشتل أو التربة عند الشتل. تقاوي معتمدة سليمة من مصدر موثوق، وتجنب الزراعة في أرض سبق إصابتها.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-cotton-56-1.webp"
+     ],
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —",
+     "illus": ""
     },
     {
      "name": "ذبول الفرتيسيليوم",
@@ -6981,10 +7045,11 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-48-1.webp"
+      "images/amrad/amrad-ref-cotton-51-1.webp",
+      "images/amrad/amrad-ref-cotton-51-2.webp"
      ],
      "illus": "",
-     "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011"
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —"
     },
     {
      "name": "عفن الجذور التكساسي",
@@ -7070,9 +7135,9 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/amrad-ref-carrot-57-1.webp"
+      "images/amrad/amrad-ref-carrot-71-1.webp"
      ],
-     "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
      "illus": ""
     },
     {
@@ -7088,7 +7153,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-56-1.webp"
+      "images/amrad/amrad-ref-carrot-77-1.webp"
      ],
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
      "illus": ""
@@ -7106,11 +7171,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-60-1.webp",
-      "images/amrad/amrad-ref-carrot-60-2.webp",
-      "images/amrad/amrad-ref-carrot-60-3.webp"
+      "images/amrad/amrad-ref-carrot-74-1.webp"
      ],
-     "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
      "illus": ""
     },
     {
@@ -7126,10 +7189,11 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-54-1.webp",
-      "images/amrad/amrad-ref-carrot-54-2.webp"
+      "images/amrad/amrad-ref-carrot-69-1.webp",
+      "images/amrad/amrad-ref-carrot-69-2.webp",
+      "images/amrad/amrad-ref-carrot-69-3.webp"
      ],
-     "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
      "illus": ""
     },
     {
@@ -7144,8 +7208,12 @@
      "control": "دورة زراعية طويلة بمحاصيل غير عائلة، إزالة النباتات المصابة، وتجنب نقل التربة بين الحقول. كمان: تجنب تكرار زراعة نفس المحصول في نفس الأرض سنتين ورا بعض، وحرق أو دفن بقايا المحصول المصاب بعد الحصاد بدل تركها في الحقل، وتنظيف أدوات الخدمة بين الخطوط.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-carrot-73-1.webp",
+      "images/amrad/amrad-ref-carrot-73-2.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "العفن البني المطاطي",
@@ -7175,7 +7243,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-61-1.webp"
+      "images/amrad/amrad-ref-carrot-80-1.webp"
      ],
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
      "illus": ""
@@ -7193,7 +7261,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-58-1.webp"
+      "images/amrad/amrad-ref-carrot-78-1.webp"
      ],
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
      "illus": ""
@@ -7211,7 +7279,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-53-1.webp"
+      "images/amrad/amrad-ref-carrot-76-1.webp"
      ],
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
      "illus": ""
@@ -7229,10 +7297,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-55-1.webp",
-      "images/amrad/amrad-ref-carrot-55-2.webp"
+      "images/amrad/amrad-ref-carrot-70-1.webp",
+      "images/amrad/amrad-ref-carrot-70-2.webp"
      ],
-     "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
      "illus": ""
     },
     {
@@ -7419,8 +7487,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-76-1.webp",
-      "images/amrad/amrad-ref-lentil-76-2.webp"
+      "images/amrad/amrad-ref-lentil-95-1.webp",
+      "images/amrad/amrad-ref-lentil-95-2.webp"
      ],
      "illus": "",
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025"
@@ -7438,9 +7506,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-81-1.webp",
-      "images/amrad/amrad-ref-lentil-81-2.webp",
-      "images/amrad/amrad-ref-lentil-81-3.webp"
+      "images/amrad/amrad-ref-lentil-100-1.webp",
+      "images/amrad/amrad-ref-lentil-100-2.webp",
+      "images/amrad/amrad-ref-lentil-100-3.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7458,8 +7526,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-77-1.webp",
-      "images/amrad/amrad-ref-lentil-77-2.webp"
+      "images/amrad/amrad-ref-lentil-96-1.webp",
+      "images/amrad/amrad-ref-lentil-96-2.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7477,8 +7545,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-82-1.webp",
-      "images/amrad/amrad-ref-lentil-82-2.webp"
+      "images/amrad/amrad-ref-lentil-101-1.webp",
+      "images/amrad/amrad-ref-lentil-101-2.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7496,7 +7564,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-78-1.webp"
+      "images/amrad/amrad-ref-lentil-97-1.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7544,9 +7612,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-72-1.webp",
-      "images/amrad/amrad-ref-lentil-72-2.webp",
-      "images/amrad/amrad-ref-lentil-72-3.webp"
+      "images/amrad/amrad-ref-lentil-91-1.webp",
+      "images/amrad/amrad-ref-lentil-91-2.webp",
+      "images/amrad/amrad-ref-lentil-91-3.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7564,8 +7632,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-74-1.webp",
-      "images/amrad/amrad-ref-lentil-74-2.webp"
+      "images/amrad/amrad-ref-lentil-93-1.webp",
+      "images/amrad/amrad-ref-lentil-93-2.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7583,8 +7651,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-75-1.webp",
-      "images/amrad/amrad-ref-lentil-75-2.webp"
+      "images/amrad/amrad-ref-lentil-94-1.webp",
+      "images/amrad/amrad-ref-lentil-94-2.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7602,9 +7670,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-73-1.webp",
-      "images/amrad/amrad-ref-lentil-73-2.webp",
-      "images/amrad/amrad-ref-lentil-73-3.webp"
+      "images/amrad/amrad-ref-lentil-92-1.webp",
+      "images/amrad/amrad-ref-lentil-92-2.webp",
+      "images/amrad/amrad-ref-lentil-92-3.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -7622,8 +7690,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-79-1.webp",
-      "images/amrad/amrad-ref-lentil-79-2.webp"
+      "images/amrad/amrad-ref-lentil-98-1.webp",
+      "images/amrad/amrad-ref-lentil-98-2.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -8921,7 +8989,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-71-1.webp"
+      "images/amrad/amrad-ref-sugarcane-90-1.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -8939,9 +9007,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-64-1.webp",
-      "images/amrad/amrad-ref-sugarcane-64-2.webp",
-      "images/amrad/amrad-ref-sugarcane-64-3.webp"
+      "images/amrad/amrad-ref-sugarcane-83-1.webp",
+      "images/amrad/amrad-ref-sugarcane-83-2.webp",
+      "images/amrad/amrad-ref-sugarcane-83-3.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -8959,8 +9027,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-66-1.webp",
-      "images/amrad/amrad-ref-sugarcane-66-2.webp"
+      "images/amrad/amrad-ref-sugarcane-85-1.webp",
+      "images/amrad/amrad-ref-sugarcane-85-2.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -8978,9 +9046,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-63-1.webp",
-      "images/amrad/amrad-ref-sugarcane-63-2.webp",
-      "images/amrad/amrad-ref-sugarcane-63-3.webp"
+      "images/amrad/amrad-ref-sugarcane-82-1.webp",
+      "images/amrad/amrad-ref-sugarcane-82-2.webp",
+      "images/amrad/amrad-ref-sugarcane-82-3.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -8998,7 +9066,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-65-1.webp"
+      "images/amrad/amrad-ref-sugarcane-84-1.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -14449,9 +14517,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-39-1.webp",
-      "images/amrad/amrad-ref-sunflower-39-2.webp",
-      "images/amrad/amrad-ref-sunflower-39-3.webp"
+      "images/amrad/amrad-ref-sunflower-42-1.webp",
+      "images/amrad/amrad-ref-sunflower-42-2.webp",
+      "images/amrad/amrad-ref-sunflower-42-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -14469,9 +14537,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-40-1.webp",
-      "images/amrad/amrad-ref-sunflower-40-2.webp",
-      "images/amrad/amrad-ref-sunflower-40-3.webp"
+      "images/amrad/amrad-ref-sunflower-43-1.webp",
+      "images/amrad/amrad-ref-sunflower-43-2.webp",
+      "images/amrad/amrad-ref-sunflower-43-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -14519,10 +14587,12 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-tomato-27-1.webp"
+      "images/amrad/amrad-ref-cotton-54-1.webp",
+      "images/amrad/amrad-ref-cotton-54-2.webp",
+      "images/amrad/amrad-ref-cotton-54-3.webp"
      ],
-     "illus": "الصورة توضيحية للمرض — من الطماطم",
-     "img_src": "المصدر: دليل جامعة ولاية مسيسيبي"
+     "illus": "",
+     "img_src": "المصدر: Cotton Disease Photos — Texas A&M AgriLife Extension (cotton.tamu.edu) —"
     },
     {
      "name": "الجرب",
@@ -14537,8 +14607,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-59-1.webp",
-      "images/amrad/amrad-ref-carrot-59-2.webp"
+      "images/amrad/amrad-ref-carrot-79-1.webp",
+      "images/amrad/amrad-ref-carrot-79-2.webp"
      ],
      "illus": "",
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —"
@@ -14556,10 +14626,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-52-1.webp",
-      "images/amrad/amrad-ref-carrot-52-2.webp"
+      "images/amrad/amrad-ref-carrot-68-1.webp"
      ],
-     "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
      "illus": ""
     },
     {
@@ -14575,7 +14644,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-51-1.webp"
+      "images/amrad/amrad-ref-carrot-75-1.webp"
      ],
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
      "illus": ""
@@ -14626,8 +14695,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-80-1.webp",
-      "images/amrad/amrad-ref-lentil-80-2.webp"
+      "images/amrad/amrad-ref-lentil-99-1.webp",
+      "images/amrad/amrad-ref-lentil-99-2.webp"
      ],
      "illus": "",
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025"
@@ -14756,7 +14825,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-67-1.webp"
+      "images/amrad/amrad-ref-sugarcane-86-1.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -14774,8 +14843,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-68-1.webp",
-      "images/amrad/amrad-ref-sugarcane-68-2.webp"
+      "images/amrad/amrad-ref-sugarcane-87-1.webp",
+      "images/amrad/amrad-ref-sugarcane-87-2.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -15814,8 +15883,12 @@
      "control": "تقاوي وشتلات سليمة، مكافحة التربس بفحص دوري ومصائد لاصقة، إزالة النباتات المصابة، وتجنب الزراعة جنب حقول مصابة. كمان: إزالة النباتات المصابة بالجذر أول ما تظهر، ومكافحة الحشرات الناقلة بالمصائد الصفراء، وزراعة حواف عازلة من محصول غير عائل حوالين الحقل.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-onion-58-1.webp",
+      "images/amrad/amrad-ref-onion-58-2.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Onion/Allium — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "فيروس البقعة الإيريس (IYSV)",
@@ -15980,9 +16053,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sunflower-43-1.webp",
-      "images/amrad/amrad-ref-sunflower-43-2.webp",
-      "images/amrad/amrad-ref-sunflower-43-3.webp"
+      "images/amrad/amrad-ref-sunflower-46-1.webp",
+      "images/amrad/amrad-ref-sunflower-46-2.webp",
+      "images/amrad/amrad-ref-sunflower-46-3.webp"
      ],
      "img_src": "المصدر: Sunflower Disease Diagnostic Series (PP1727) — NDSU Extension 2023",
      "illus": ""
@@ -16015,7 +16088,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-50-1.webp"
+      "images/amrad/amrad-ref-cotton-53-1.webp"
      ],
      "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011",
      "illus": ""
@@ -16033,7 +16106,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-49-1.webp"
+      "images/amrad/amrad-ref-cotton-52-1.webp"
      ],
      "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011",
      "illus": ""
@@ -16051,7 +16124,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-cotton-47-1.webp"
+      "images/amrad/amrad-ref-cotton-50-1.webp"
      ],
      "img_src": "المصدر: Cotton Symptoms Guide — CottonInfo / Cotton Research and Development Corporation (Australia) 2011",
      "illus": ""
@@ -16069,7 +16142,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-carrot-62-1.webp"
+      "images/amrad/amrad-ref-carrot-81-1.webp"
      ],
      "img_src": "المصدر: Carrot & Parsnip crop walkers' guide (Section 2: Diseases on Carrots) — AHDB (UK) —",
      "illus": ""
@@ -16102,8 +16175,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-84-1.webp",
-      "images/amrad/amrad-ref-lentil-84-2.webp"
+      "images/amrad/amrad-ref-lentil-103-1.webp",
+      "images/amrad/amrad-ref-lentil-103-2.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -16121,9 +16194,9 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-lentil-83-1.webp",
-      "images/amrad/amrad-ref-lentil-83-2.webp",
-      "images/amrad/amrad-ref-lentil-83-3.webp"
+      "images/amrad/amrad-ref-lentil-102-1.webp",
+      "images/amrad/amrad-ref-lentil-102-2.webp",
+      "images/amrad/amrad-ref-lentil-102-3.webp"
      ],
      "img_src": "المصدر: Lentil Disease Diagnostic Series (PP1913) — NDSU Extension 2025",
      "illus": ""
@@ -16246,8 +16319,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-69-1.webp",
-      "images/amrad/amrad-ref-sugarcane-69-2.webp"
+      "images/amrad/amrad-ref-sugarcane-88-1.webp",
+      "images/amrad/amrad-ref-sugarcane-88-2.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -16265,8 +16338,8 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-70-1.webp",
-      "images/amrad/amrad-ref-sugarcane-70-2.webp"
+      "images/amrad/amrad-ref-sugarcane-89-1.webp",
+      "images/amrad/amrad-ref-sugarcane-89-2.webp"
      ],
      "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —",
      "illus": ""
@@ -16905,8 +16978,11 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-ref-carrot-72-1.webp"
+     ],
+     "img_src": "المصدر: Photo gallery of vegetable problems — Carrot — Mount Vernon NWREC —",
+     "illus": ""
     },
     {
      "name": "نيماتودا تقرح الجذور",
