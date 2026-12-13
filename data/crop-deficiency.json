@@ -79,7 +79,8 @@
      "sym": "الحديد",
      "img": "images/photos/faba/k-4c6fe39a.webp",
      "alt": "نقص الحديد على فول بلدي",
-     "credit": "م. كريم ربيع"
+     "credit": "م. كريم ربيع",
+     "extra": []
     }
    ]
   },
@@ -94,7 +95,8 @@
      "sym": "أوراق حديثة مصفرة والعروق خضراء",
      "img": "images/def/Fe_peach_0.jpg",
      "alt": "نقص الحديد على خوخ",
-     "credit": "Alandmanson · CC0"
+     "credit": "Alandmanson · CC0",
+     "extra": []
     }
    ]
   },
@@ -109,7 +111,8 @@
      "sym": "خطوط صفراء وخضراء متبادلة",
      "img": "images/def/Fe_sugarcane_0.jpg",
      "alt": "نقص الحديد على قصب",
-     "credit": "Amityadav8 · CC BY-SA 3.0"
+     "credit": "Amityadav8 · CC BY-SA 3.0",
+     "extra": []
     }
    ]
   },
@@ -124,7 +127,8 @@
      "sym": "اصفرار الأوراق الحديثة",
      "img": "images/def/Fe_citrus_0.jpg",
      "alt": "نقص الحديد على موالح",
-     "credit": "Eiku en exil · CC BY-SA 4.0"
+     "credit": "Eiku en exil · CC BY-SA 4.0",
+     "extra": []
     }
    ]
   },
@@ -139,16 +143,19 @@
      "sym": "شريط شاحب على الورقة الحديثة",
      "img": "images/def/Zn_maize_0.jpg",
      "alt": "نقص الزنك على ذرة",
-     "credit": "Agronom · CC BY-SA 3.0"
-    },
-    {
-     "el": "Zn",
-     "el_name": "الزنك",
-     "crop": "ذرة",
-     "sym": "بقع بنية مع شحوب",
-     "img": "images/def/Zn_maize_1.jpg",
-     "alt": "نقص الزنك على ذرة",
-     "credit": "Agronom · CC BY-SA 3.0"
+     "credit": "Agronom · CC BY-SA 3.0",
+     "extra": [
+      {
+       "img": "images/def/Zn_maize_1.jpg",
+       "credit": "Agronom · CC BY-SA 3.0",
+       "alt": "نقص الزنك على ذرة"
+      },
+      {
+       "img": "images/def-book/zn_maize_p78.jpg",
+       "credit": "المصدر: BFS — صفحة ٧٨",
+       "alt": "نقص الزنك على الذرة — من دليل BFS"
+      }
+     ]
     },
     {
      "el": "Mg",
@@ -157,7 +164,14 @@
      "sym": "خطوط صفراء بين العروق",
      "img": "images/def/Mg_maize_0.jpg",
      "alt": "نقص الماغنسيوم على ذرة",
-     "credit": "Alandmanson · CC BY 4.0"
+     "credit": "Alandmanson · CC BY 4.0",
+     "extra": [
+      {
+       "img": "images/def-book/mg_maize_p76.jpg",
+       "credit": "المصدر: BFS — صفحة ٧٦",
+       "alt": "نقص الماغنسيوم على الذرة — من دليل BFS"
+      }
+     ]
     },
     {
      "el": "P",
@@ -166,7 +180,14 @@
      "sym": "شتلات بنفسجية",
      "img": "images/def/P_maize_2.jpg",
      "alt": "نقص الفوسفور على ذرة",
-     "credit": "عمرو بن كلثوم · CC BY-SA 2.5"
+     "credit": "عمرو بن كلثوم · CC BY-SA 2.5",
+     "extra": [
+      {
+       "img": "images/def-book/p_maize_p72.jpg",
+       "credit": "المصدر: BFS — صفحة ٧٢",
+       "alt": "نقص الفوسفور على الذرة — من دليل BFS"
+      }
+     ]
     },
     {
      "el": "Mo",
@@ -175,17 +196,8 @@
      "sym": "حبوب خضراء إنبات مبكر",
      "img": "images/def/Mo_maize_1.jpg",
      "alt": "نقص الموليبدنم على ذرة",
-     "credit": "Alandmanson · CC BY-SA 4.0"
-    },
-    {
-     "el": "P",
-     "el_name": "الفوسفور",
-     "crop": "الذرة",
-     "sym": "نمو بطيء وتقزم من البداية، والساق وأطراف الأوراق عليها لون بنفسجي أو أحمر، وبعدها جذور سطحية ونضج متأخر.",
-     "img": "images/def-book/p_maize_p72.jpg",
-     "alt": "نقص الفوسفور على الذرة — من دليل BFS",
-     "credit": "المصدر: BFS — صفحة ٧٢",
-     "book": true
+     "credit": "Alandmanson · CC BY-SA 4.0",
+     "extra": []
     },
     {
      "el": "K",
@@ -195,27 +207,74 @@
      "img": "images/def-book/k_maize_p74.jpg",
      "alt": "نقص البوتاسيوم على الذرة — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٧٤",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
-     "el": "Mg",
-     "el_name": "الماغنسيوم",
+     "el": "Ca",
+     "el_name": "الكالسيوم",
      "crop": "الذرة",
-     "sym": "خطوط بيضاء أو مصفرة بين عروق الورقة، غالبًا في الأوراق السفلية؛ وبعدها الورقة بتلتوي وموت شديد من الأطراف.",
-     "img": "images/def-book/mg_maize_p76.jpg",
-     "alt": "نقص الماغنسيوم على الذرة — من دليل BFS",
-     "credit": "المصدر: BFS — صفحة ٧٦",
-     "book": true
+     "sym": "أوراق الذرة الصغيرة بتفشل تتفتح وبتفضل ملفوفة، وأطراف الأوراق ونقاط النمو بتبقى بنية وتموت؛ الكالسيوم مش متحرك في النبات فالأعراض على النمو الجديد.",
+     "img": "images/def-extra/ca_maize_hi_p6.jpg",
+     "alt": "نقص الكالسيوم على الذرة — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٣٦",
+     "book": true,
+     "extra": []
     },
     {
-     "el": "Zn",
-     "el_name": "الزنك",
+     "el": "Fe",
+     "el_name": "الحديد",
      "crop": "الذرة",
-     "sym": "خطوط صفراء أو بيضاء رفيعة على الأوراق العليا بين العروق؛ ممكن تتصل وتعمل منطقة مبيضة بين العرق الوسط والحواف اللي تفضل خضراء، وفي الحالات الشديدة النبات بيتقزم لقصر السلاميات.",
-     "img": "images/def-book/zn_maize_p78.jpg",
-     "alt": "نقص الزنك على الذرة — من دليل BFS",
-     "credit": "المصدر: BFS — صفحة ٧٨",
-     "book": true
+     "sym": "اصفرار بين عروق الأوراق الصغيرة العليا والعروق فاضلة خضراء، وفي النقص الشديد الورقة تبقى شبه بيضاء؛ شائع في الأراضي الجيرية والقلوية.",
+     "img": "images/def-extra/fe_maize_hi_p12.jpg",
+     "alt": "نقص الحديد على الذرة — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٤٢",
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "Cu",
+     "el_name": "النحاس",
+     "crop": "الذرة",
+     "sym": "أطراف أوراق الذرة الصغيرة بتلتوي وتتدلدل، ونمو الأوراق بيتشوه.",
+     "img": "images/def-extra/cu_maize_hi_p10.jpg",
+     "alt": "نقص النحاس على الذرة — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٤٠",
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "Mn",
+     "el_name": "المنجنيز",
+     "crop": "الذرة",
+     "sym": "الأوراق الصغيرة بتطلع أخضر زيتوني وعليها خطوط خفيفة، وفي الشدة بتطول وتطلع خطوط بيضاء بتتحول بني في نصها.",
+     "img": "images/def-extra/mn_maize_hi_p13.jpg",
+     "alt": "نقص المنجنيز على الذرة — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٤٣",
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "N",
+     "el_name": "النيتروجين",
+     "crop": "الذرة",
+     "sym": "اصفرار على شكل حرف V من طرف الورقة ناحية العرق الوسط في الأوراق السفلية القديمة، والنبات شاحب ورفيع؛ النيتروجين متحرك فبيبدأ من تحت.",
+     "img": "images/def-extra/n_maize_ks_p2_2.jpg",
+     "alt": "نقص النيتروجين على الذرة — من دليل BFS",
+     "credit": "المصدر: Kansas State MF٣٠٢٨ — صفحة ٢",
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "S",
+     "el_name": "الكبريت",
+     "crop": "الذرة",
+     "sym": "اصفرار عام للورقة، وأوضح على الأوراق العليا الجديدة أكتر من النيتروجين، مع تقزم وتأخر نضج.",
+     "img": "images/def-extra/s_maize_ks_p5_1.jpg",
+     "alt": "نقص الكبريت على الذرة — من دليل BFS",
+     "credit": "المصدر: Kansas State MF٣٠٢٨ — صفحة ٥",
+     "book": true,
+     "extra": []
     }
    ]
   },
@@ -230,25 +289,19 @@
      "sym": "البورون",
      "img": "images/photos/beet/beet-179.webp",
      "alt": "نقص البورون على بنجر سكر",
-     "credit": "م. كريم ربيع"
-    },
-    {
-     "el": "B",
-     "el_name": "البورون",
-     "crop": "بنجر سكر",
-     "sym": "البورون",
-     "img": "images/photos/beet/beet-180.webp",
-     "alt": "نقص البورون على بنجر سكر",
-     "credit": "م. كريم ربيع"
-    },
-    {
-     "el": "B",
-     "el_name": "البورون",
-     "crop": "بنجر سكر",
-     "sym": "البورون",
-     "img": "images/photos/beet/beet-181.webp",
-     "alt": "نقص البورون على بنجر سكر",
-     "credit": "م. كريم ربيع"
+     "credit": "م. كريم ربيع",
+     "extra": [
+      {
+       "img": "images/photos/beet/beet-180.webp",
+       "credit": "م. كريم ربيع",
+       "alt": "نقص البورون على بنجر سكر"
+      },
+      {
+       "img": "images/def-book/b_sugarbeet_p66.jpg",
+       "credit": "المصدر: BFS — صفحة ٦٦",
+       "alt": "نقص البورون على بنجر السكر — من دليل BFS"
+      }
+     ]
     },
     {
      "el": "N",
@@ -258,7 +311,8 @@
      "img": "images/def-book/n_sugarbeet_p56.jpg",
      "alt": "نقص النيتروجين على بنجر السكر — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٥٦",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "P",
@@ -268,7 +322,8 @@
      "img": "images/def-book/p_sugarbeet_p58.jpg",
      "alt": "نقص الفوسفور على بنجر السكر — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٥٨",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "K",
@@ -278,7 +333,8 @@
      "img": "images/def-book/k_sugarbeet_p60.jpg",
      "alt": "نقص البوتاسيوم على بنجر السكر — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٦٠",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "Mg",
@@ -288,7 +344,8 @@
      "img": "images/def-book/mg_sugarbeet_p62.jpg",
      "alt": "نقص الماغنسيوم على بنجر السكر — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٦٢",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "Mn",
@@ -298,17 +355,19 @@
      "img": "images/def-book/mn_sugarbeet_p64.jpg",
      "alt": "نقص المنجنيز على بنجر السكر — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٦٤",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
-     "el": "B",
-     "el_name": "البورون",
+     "el": "Mo",
+     "el_name": "الموليبدنم",
      "crop": "بنجر السكر",
-     "sym": "موت نقاط النمو في قلب النبات، مع بقع بنية ليفية على أعناق الأوراق؛ اصفرار منتشر وشديد وغالبًا غير منتظم في الحقل، والجذور بتبقى بنية أو سودا من فوق مع نمو فليني.",
-     "img": "images/def-book/b_sugarbeet_p66.jpg",
-     "alt": "نقص البورون على بنجر السكر — من دليل BFS",
-     "credit": "المصدر: BFS — صفحة ٦٦",
-     "book": true
+     "sym": "الورقة عليها تعريق خفيف وتنقيط موت واضح (نيكروزس)؛ الأعراض بتشبه نقص النيتروجين لأن الموليبدنم مسؤول عن تمثيل النيتروجين.",
+     "img": "images/def-extra/mo_sugarbeet_hi_p14.jpg",
+     "alt": "نقص الموليبدنم على بنجر السكر — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٤٤",
+     "book": true,
+     "extra": []
     }
    ]
   },
@@ -323,7 +382,8 @@
      "sym": "تجعد وتكسر الورقة الحديثة",
      "img": "images/def/B_banana_0.jpg",
      "alt": "نقص البورون على موز",
-     "credit": "Forest and Kim Starr · CC BY 3.0 us"
+     "credit": "Forest and Kim Starr · CC BY 3.0 us",
+     "extra": []
     }
    ]
   },
@@ -338,25 +398,8 @@
      "sym": "أوراق حديثة مشوهة وحواف محترقة",
      "img": "images/def/B_tomato_0.jpg",
      "alt": "نقص البورون على طماطم",
-     "credit": "Goldlocki · CC BY-SA 3.0"
-    },
-    {
-     "el": "Ca",
-     "el_name": "الكالسيوم",
-     "crop": "طماطم",
-     "sym": "الكالسيوم",
-     "img": "images/photos/tomato/k-55a9657a.webp",
-     "alt": "نقص الكالسيوم على طماطم",
-     "credit": "م. كريم ربيع"
-    },
-    {
-     "el": "Ca",
-     "el_name": "الكالسيوم",
-     "crop": "طماطم",
-     "sym": "الكالسيوم",
-     "img": "images/photos/tomato/k-9121d7a8.webp",
-     "alt": "نقص الكالسيوم على طماطم",
-     "credit": "م. كريم ربيع"
+     "credit": "Goldlocki · CC BY-SA 3.0",
+     "extra": []
     },
     {
      "el": "Ca",
@@ -365,7 +408,19 @@
      "sym": "عفن الطرف الزهري",
      "img": "images/def/Ca_tomato_1.jpg",
      "alt": "نقص الكالسيوم على طماطم",
-     "credit": "A13ean · CC BY-SA 3.0"
+     "credit": "A13ean · CC BY-SA 3.0",
+     "extra": [
+      {
+       "img": "images/photos/tomato/k-55a9657a.webp",
+       "credit": "م. كريم ربيع",
+       "alt": "نقص الكالسيوم على طماطم"
+      },
+      {
+       "img": "images/photos/tomato/k-9121d7a8.webp",
+       "credit": "م. كريم ربيع",
+       "alt": "نقص الكالسيوم على طماطم"
+      }
+     ]
     },
     {
      "el": "K",
@@ -374,7 +429,8 @@
      "sym": "اصفرار حول عنق الثمرة",
      "img": "images/def/K_tomato_0.jpg",
      "alt": "نقص البوتاسيوم على طماطم",
-     "credit": "Goldlocki · CC BY-SA 3.0"
+     "credit": "Goldlocki · CC BY-SA 3.0",
+     "extra": []
     }
    ]
   },
@@ -385,11 +441,19 @@
     {
      "el": "Mg",
      "el_name": "الماغنسيوم",
-     "crop": "بطاطس",
-     "sym": "الماغنسيوم",
-     "img": "images/photos/potato/k-20c0be39.webp",
-     "alt": "نقص الماغنسيوم على بطاطس",
-     "credit": "م. كريم ربيع"
+     "crop": "البطاطس",
+     "sym": "اصفرار بين العروق في الأوراق القديمة السفلية مع بقاء العروق خضراء (شكل رخامي)، وبعدها درجات أحمر وبنفسجي وموت الأنسجة.",
+     "img": "images/def-book/mg_potato_p52.jpg",
+     "alt": "نقص الماغنسيوم على البطاطس — من دليل BFS",
+     "credit": "المصدر: BFS — صفحة ٥٢",
+     "book": true,
+     "extra": [
+      {
+       "img": "images/photos/potato/k-20c0be39.webp",
+       "credit": "م. كريم ربيع",
+       "alt": "نقص الماغنسيوم على بطاطس"
+      }
+     ]
     },
     {
      "el": "K",
@@ -398,27 +462,14 @@
      "sym": "احتراق حواف الأوراق القديمة",
      "img": "images/def/K_potato_0.jpg",
      "alt": "نقص البوتاسيوم على بطاطس",
-     "credit": "Simranpreetsidhu · CC BY-SA 4.0"
-    },
-    {
-     "el": "K",
-     "el_name": "البوتاسيوم",
-     "crop": "البطاطس",
-     "sym": "لون برونزي على الأوراق مع موت على الحواف والأطراف؛ نبات متقزم كثيف بأوراق صغيرة وبيخلص بدري قبل ما الدرنات تكبر، وبيزيد اسوداد الدرنات.",
-     "img": "images/def-book/k_potato_p50.jpg",
-     "alt": "نقص البوتاسيوم على البطاطس — من دليل BFS",
-     "credit": "المصدر: BFS — صفحة ٥٠",
-     "book": true
-    },
-    {
-     "el": "Mg",
-     "el_name": "الماغنسيوم",
-     "crop": "البطاطس",
-     "sym": "اصفرار بين العروق في الأوراق القديمة السفلية مع بقاء العروق خضراء (شكل رخامي)، وبعدها درجات أحمر وبنفسجي وموت الأنسجة.",
-     "img": "images/def-book/mg_potato_p52.jpg",
-     "alt": "نقص الماغنسيوم على البطاطس — من دليل BFS",
-     "credit": "المصدر: BFS — صفحة ٥٢",
-     "book": true
+     "credit": "Simranpreetsidhu · CC BY-SA 4.0",
+     "extra": [
+      {
+       "img": "images/def-book/k_potato_p50.jpg",
+       "credit": "المصدر: BFS — صفحة ٥٠",
+       "alt": "نقص البوتاسيوم على البطاطس — من دليل BFS"
+      }
+     ]
     },
     {
      "el": "Mn",
@@ -428,7 +479,41 @@
      "img": "images/def-book/mn_potato_p54.jpg",
      "alt": "نقص المنجنيز على البطاطس — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٥٤",
-     "book": true
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "N",
+     "el_name": "النيتروجين",
+     "crop": "البطاطس",
+     "sym": "النبات كله شاحب مصفر (كلوروز) والبداية من الأوراق القديمة السفلية، والنمو بيقصر.",
+     "img": "images/def-extra/n_potato_hi_p3.jpg",
+     "alt": "نقص النيتروجين على البطاطس — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٣٣",
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "P",
+     "el_name": "الفوسفور",
+     "crop": "البطاطس",
+     "sym": "نبات متقزم بأوراق غامقة، ومسحة بنفسجية على تعريق السطح السفلي للورقة.",
+     "img": "images/def-extra/p_potato_hi_p4.jpg",
+     "alt": "نقص الفوسفور على البطاطس — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٣٤",
+     "book": true,
+     "extra": []
+    },
+    {
+     "el": "B",
+     "el_name": "البورون",
+     "crop": "البطاطس",
+     "sym": "حواف الأوراق بنية فاتحة، وتجعد في وسط الورقة بيخليها متكوبة لفوق، ونقطة النمو بتموت.",
+     "img": "images/def-extra/b_potato_hi_p9.jpg",
+     "alt": "نقص البورون على البطاطس — من دليل BFS",
+     "credit": "المصدر: Hawaii CTAHR — Plant Nutrient Management — صفحة ٣٩",
+     "book": true,
+     "extra": []
     }
    ]
   },
@@ -443,7 +528,8 @@
      "sym": "الكالسيوم",
      "img": "images/disease-crops/mango-fruit-stem-end.webp",
      "alt": "نقص الكالسيوم على مانجو",
-     "credit": "م. كريم ربيع"
+     "credit": "م. كريم ربيع",
+     "extra": []
     }
    ]
   },
@@ -458,7 +544,8 @@
      "sym": "نبات شاحب متقزم",
      "img": "images/def/N_cabbage_1.jpg",
      "alt": "نقص النيتروجين على كرنب",
-     "credit": "Rasbak · CC BY-SA 3.0"
+     "credit": "Rasbak · CC BY-SA 3.0",
+     "extra": []
     },
     {
      "el": "Cu",
@@ -467,7 +554,8 @@
      "sym": "بقع صغيرة فاتحة على الورقة",
      "img": "images/def/Cu_cabbage_0.jpg",
      "alt": "نقص النحاس على كرنب",
-     "credit": "Forest and Kim Starr · CC BY 3.0 us"
+     "credit": "Forest and Kim Starr · CC BY 3.0 us",
+     "extra": []
     },
     {
      "el": "Mo",
@@ -476,7 +564,8 @@
      "sym": "الساق السوطية وتشوه الورقة",
      "img": "images/def/Mo_cabbage_0.jpg",
      "alt": "نقص الموليبدنم على كرنب",
-     "credit": "aaa · CC BY-SA 4.0"
+     "credit": "aaa · CC BY-SA 4.0",
+     "extra": []
     }
    ]
   },
@@ -491,7 +580,8 @@
      "sym": "نبات شاحب النمو",
      "img": "images/def/N_bean_0.jpg",
      "alt": "نقص النيتروجين على فاصوليا",
-     "credit": "Rasbak · CC BY-SA 3.0"
+     "credit": "Rasbak · CC BY-SA 3.0",
+     "extra": []
     }
    ]
   },
@@ -506,7 +596,8 @@
      "sym": "اصفرار واحتراق الحواف",
      "img": "images/def/K_soybean_1.jpg",
      "alt": "نقص البوتاسيوم على فول صويا",
-     "credit": "Alandmanson · CC BY-SA 4.0"
+     "credit": "Alandmanson · CC BY-SA 4.0",
+     "extra": []
     }
    ]
   },
@@ -522,7 +613,8 @@
      "img": "images/def-book/n_wheat_p22.jpg",
      "alt": "نقص النيتروجين على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٢٢",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "P",
@@ -532,7 +624,8 @@
      "img": "images/def-book/p_wheat_p24.jpg",
      "alt": "نقص الفوسفور على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٢٤",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "K",
@@ -542,7 +635,8 @@
      "img": "images/def-book/k_wheat_p26.jpg",
      "alt": "نقص البوتاسيوم على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٢٦",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "Mg",
@@ -552,7 +646,8 @@
      "img": "images/def-book/mg_wheat_p28.jpg",
      "alt": "نقص الماغنسيوم على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٢٨",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "S",
@@ -562,7 +657,8 @@
      "img": "images/def-book/s_wheat_p30.jpg",
      "alt": "نقص الكبريت على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٣٠",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "Mn",
@@ -572,7 +668,8 @@
      "img": "images/def-book/mn_wheat_p32.jpg",
      "alt": "نقص المنجنيز على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٣٢",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "Zn",
@@ -582,7 +679,8 @@
      "img": "images/def-book/zn_wheat_p34.jpg",
      "alt": "نقص الزنك على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٣٤",
-     "book": true
+     "book": true,
+     "extra": []
     },
     {
      "el": "Cu",
@@ -592,7 +690,8 @@
      "img": "images/def-book/cu_wheat_p36.jpg",
      "alt": "نقص النحاس على القمح — من دليل BFS",
      "credit": "المصدر: BFS — صفحة ٣٦",
-     "book": true
+     "book": true,
+     "extra": []
     }
    ]
   }

@@ -101,16 +101,65 @@ def merge_book(data):
             if not c:
                 continue
             node = data['crops'].setdefault(key, dict(name=c['name'], section=c['section'], items=[]))
-        page_ar = ''.join('٠١٢٣٤٥٦٧٨٩'[int(d)] for d in str(it['page']))
+        src_ar = ''.join('٠١٢٣٤٥٦٧٨٩'[int(d)] if d.isdigit() else d for d in str(it.get('src') or ''))
         el_ar = EL_AR.get(it['el'], it['el'])
         node['items'].append(dict(
             el=it['el'], el_name=el_ar, crop=it.get('crop_ar', ''),
             sym=it.get('sym', ''), img=it['img'],
             alt='نقص %s على %s — من دليل BFS' % (el_ar, it.get('crop_ar', '')),
-            credit='المصدر: %s — صفحة %s' % (book['source']['short'], page_ar),
+            credit='المصدر: %s' % src_ar,
             book=True))
         n += 1
     return n
+
+
+
+# كارت واحد لكل عنصر في كل محصول: صورة أساسية واحدة + الباقي صور إضافية جوّه نفس الكارت.
+# الاختيار بالعين: أوضح صورة للأعراض، وبعدها الأعلى دقة.
+MAIN_PICK = {
+    ('maize', 'Zn'): 'images/def/Zn_maize_0.jpg',
+    ('maize', 'Mg'): 'images/def/Mg_maize_0.jpg',
+    ('maize', 'P'): 'images/def/P_maize_2.jpg',
+    ('potato', 'K'): 'images/def/K_potato_0.jpg',
+    ('potato', 'Mg'): 'images/def-book/mg_potato_p52.jpg',
+    ('sugarbeet', 'B'): 'images/photos/beet/beet-179.webp',
+}
+DROP_IMG = {'images/photos/beet/beet-181.webp'}  # ملف الصورة تالف (شرائط)
+
+
+def img_area(rel):
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, rel)) as im:
+            return im.size[0] * im.size[1]
+    except Exception:
+        return 0
+
+
+def dedupe_items(data):
+    """كارت واحد لكل عنصر: الأساسية من MAIN_PICK أو الأكبر مساحة، والباقي في extra."""
+    for key, node in (data.get('crops') or {}).items():
+        items = [it for it in node.get('items', []) if it['img'] not in DROP_IMG]
+        groups = {}
+        order = []
+        for it in items:
+            if it['el'] not in groups:
+                groups[it['el']] = []
+                order.append(it['el'])
+            groups[it['el']].append(it)
+        new_items = []
+        for el in order:
+            lst = groups[el]
+            want = MAIN_PICK.get((key, el))
+            main = next((x for x in lst if x['img'] == want), None)
+            if main is None:
+                main = max(lst, key=lambda x: img_area(x['img']))
+            rest = [x for x in lst if x is not main]
+            main = dict(main)
+            main['extra'] = [dict(img=x['img'], credit=x.get('credit', ''), alt=x.get('alt', ''))
+                             for x in rest]
+            new_items.append(main)
+        node['items'] = new_items
 
 
 def find_crop(name, crops):
@@ -153,6 +202,7 @@ def main():
                                       credit=f['credit']))
 
     added = merge_book(data)
+    dedupe_items(data)
 
     # خريطة الأقسام: أسماء المحاصيل كلها كمان (لما صورة جديدة تتحط باسم المحصول الكامل)
     for c in crops:

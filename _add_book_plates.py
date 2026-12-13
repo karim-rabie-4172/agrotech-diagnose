@@ -53,7 +53,7 @@ def block_for(items):
             '<figcaption><b>%s</b> — %s<br><span class="cr">%s</span></figcaption></figure>' % (
                 esc(it['img']), esc('نقص %s على %s' % (el_ar, it.get('crop_ar', ''))), dims(it['img']),
                 esc(it.get('crop_ar', '')), esc(it.get('sym', '')),
-                esc('المصدر: %s — صفحة %s' % (it.get('src', '').split(' — ')[0], ar(it.get('page', ''))))))
+                esc('المصدر: %s' % ''.join(ar(ch) if ch.isdigit() else ch for ch in str(it.get('src') or '')))))
     return ('<h4>من المراجع</h4>\n'
             '<div class="nut-grid def-book">%s</div>' % ''.join(figs))
 
