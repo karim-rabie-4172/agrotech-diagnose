@@ -8,7 +8,8 @@ import json, io, os, re, html, sys
 def _load_dz_labels():
     try:
         d = json.load(io.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'dz.json'), encoding='utf-8'))
-        return set(d.get('crops') or [])
+        # التسميات اللي ليها لوحات فعلًا (مش كل المحاصيل المذكورة في الداتا)
+        return set(c.get('crop') for c in d.get('cards') or [] if c.get('crop'))
     except Exception:
         return set()
 
