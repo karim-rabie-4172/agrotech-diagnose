@@ -106,10 +106,17 @@ def paras(text):
     return ''.join('<p>%s</p>' % html.escape(p) for p in parts)
 
 
-def figure_block(card):
+def figure_block(card, page_crop):
     imgs = [i for i in (card.get('images') or []) if i and os.path.exists(os.path.join(ROOT, i))]
     if not imgs:
         return ''
+    # لو الكارت بيقول إن الصورة من محصول تاني، منحطهاش على صفحة المحصول ده
+    illus = card.get('illus') or ''
+    m = re.search(r'من\s+(.+)$', illus)
+    if m:
+        other = m.group(1).strip()
+        if other and other not in page_crop and page_crop not in other:
+            return ''
     src = html.escape(card.get('img_src') or '')
     note = html.escape(card.get('illus') or '')
     alt = html.escape(card.get('name') or '')
@@ -152,14 +159,16 @@ def build_one(fname, card):
         if new and (broken or len(new) > len(old) + 80):
             s = section_re(h2).sub(lambda m: m.group(1) + paras(new) + m.group(3), s, count=1)
 
-    # 2) صورة + سطر مصدر
+    # 2) صورة + سطر مصدر — بس لو الصورة للمحصول نفسه (قاعدة كريم: صور الأعراض متتشاركش بين المحاصيل)
     if '<h2>صورة المرض</h2>' not in s:
-        fig = figure_block(card)
+        fig = figure_block(card, CROP_AR[fname.split('-')[1]])
         if fig:
             s = s.replace('<section class="s"><h2>الأعراض اللي تشوفها</h2>', fig + '<section class="s"><h2>الأعراض اللي تشوفها</h2>', 1)
 
     # 3) جدول المواد الفعالة — بيتضاف كسكشن زيادة، ومبيمسحش كلام «المستحضرات المسجّلة» اللي في الصفحة
-    if '<h2>المواد الفعالة المسجّلة بالمعدل</h2>' not in s:
+    # لو الصفحة نفسها بتقول مفيش مستحضر مسجّل على المرض ده، مبنضيفش جدول من كارت ممكن يكون لمشكلة تانية
+    says_none = 'مفيش مستحضر مسجّل' in s
+    if '<h2>المواد الفعالة المسجّلة بالمعدل</h2>' not in s and not says_none:
         acts = actives_block(card)
         if acts:
             s = s.replace('<section class="s"><h2>قبل ما ترش</h2>', acts + '<section class="s"><h2>قبل ما ترش</h2>', 1)
