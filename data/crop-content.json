@@ -136088,13 +136088,13 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "images/disease-crops/apple-powdery-mildew.webp?v=587",
+    "img": "images/disease-crops/apple-powdery-mildew.webp",
     "imgs": [
      {
-      "src": "images/disease-crops/apple-powdery-mildew.webp?v=587",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "البياض الدقيقى"
+      "src": "images/disease-crops/apple-powdery-mildew.webp",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/apple-powdery-mildew-podosphaera-leucotricha",
+      "caption": "بياض دقيقي على نموات التفاح (طبقة بيضاء على الأوراق والقمم)"
      }
     ],
     "efficacy": {
@@ -136259,7 +136259,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن البياض الزغبي: الدقيقي مسحوق أبيض جاف على السطح العلوي للورقة وبينتشر بالهوا، والزغبي بقع صفراء على العلوي وخيوط بيضاء على السفلي وبيحتاج رطوبة عالية وندى.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "https://cals.cornell.edu/integrated-pest-management/outreach-education/fact-sheets/apple-powdery-mildew-podosphaera-leucotricha"
    },
    {
     "id": "الجرب",
@@ -136490,14 +136491,14 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/disease-crops/zeuzera-pyrina-adult-commons.jpg",
+    "img": "images/disease-crops/apple-stem-borer.webp",
     "img2": "",
     "imgs": [
      {
-      "src": "images/disease-crops/zeuzera-pyrina-adult-commons.jpg",
-      "source": "Wikimedia Commons — Leopard Moth (Zeuzera pyrina) (8338472652).jpg — صورة: Bernard DUPONT from FRANCE — الرخصة: CC BY-SA 2.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Leopard_Moth_(Zeuzera_pyrina)_(8338472652).jpg",
-      "caption": "صورة الآفة نفسها — حفار ساق التفاح (Zeuzera pyrina)، الفراشة الكاملة"
+      "src": "images/disease-crops/apple-stem-borer.webp",
+      "source": "صورة من المهندس كريم ربيع (أرشيف الموقع)",
+      "page": "",
+      "caption": "حفار ساق التفاح (Zeuzera pyrina): الفراشة واليرقة داخل الساق"
      }
     ],
     "efficacy": {
@@ -136560,8 +136561,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن ديدان الثمار: حفار الساق بيدخل من قاعدة الساق أو الأفرع وبيعمل نشارة وذبول مفاجئ للفرع، وديدان الثمار بتصيب الثمرة نفسها.",
-    "img_source": "Wikimedia Commons — Leopard Moth (Zeuzera pyrina) (8338472652).jpg — صورة: Bernard DUPONT from FRANCE — الرخصة: CC BY-SA 2.0",
-    "img_page": "https://commons.wikimedia.org/wiki/File:Leopard_Moth_(Zeuzera_pyrina)_(8338472652).jpg"
+    "img_source": "صورة من المهندس كريم ربيع (أرشيف الموقع)",
+    "img_page": ""
    },
    {
     "id": "ذباب-الفاكهه",
@@ -144765,7 +144766,7 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "images/disease-crops/ceratitis-capitata-adult.jpg",
+    "img": "images/disease-crops/guava-fruit-fly.webp",
     "img2": "",
     "registered_actives_on_crop": [
      {
@@ -144789,10 +144790,10 @@
     "registered_actives_on_crop_kind": [],
     "imgs": [
      {
-      "src": "images/disease-crops/ceratitis-capitata-adult.jpg",
-      "source": "Wikimedia Commons — Ceratitis capitata - adult.jpg — صورة: Daniel Feliciano — الرخصة: CC BY-SA 4.0",
-      "page": "https://commons.wikimedia.org/wiki/File:Ceratitis_capitata_-_adult.jpg",
-      "caption": "صورة الآفة نفسها — ذبابة الفاكهة (Ceratitis capitata)"
+      "src": "images/disease-crops/guava-fruit-fly.webp",
+      "source": "صورة من المهندس كريم ربيع (أرشيف الموقع)",
+      "page": "",
+      "caption": "إصابة ذبابة الفاكهة على ثمار الجوافة"
      }
     ],
     "efficacy": {
@@ -144897,8 +144898,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن عثة الثمار: ذباب الفاكهة بيرقة داخل الثمرة من غير خيوط حريرية والثمرة بتطري وتسقط، والعثة بتفتح مدخل بصمغ وخيوط حريرية.",
-    "img_source": "Wikimedia Commons — Ceratitis capitata - adult.jpg — صورة: Daniel Feliciano — الرخصة: CC BY-SA 4.0",
-    "img_page": "https://commons.wikimedia.org/wiki/File:Ceratitis_capitata_-_adult.jpg"
+    "img_source": "صورة من المهندس كريم ربيع (أرشيف الموقع)",
+    "img_page": ""
    },
    {
     "id": "الحشره-القشريه-الرخوه",
@@ -145747,13 +145748,13 @@
      }
     ],
     "products_note": "",
-    "img": "images/disease-crops/guava-mite-leaf-injury.webp?v=617",
+    "img": "images/disease-crops/guava-mite-leaf-injury.webp",
     "imgs": [
      {
-      "src": "images/disease-crops/guava-mite-leaf-injury.webp?v=617",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "حلم صدأ أوراق الجوافة"
+      "src": "images/disease-crops/guava-mite-leaf-injury.webp",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "https://gms.ctahr.hawaii.edu/diseasespests.aspx?moid=49882",
+      "caption": "أضرار حلم صدأ أوراق الجوافة على النموات الحديثة"
      }
     ],
     "efficacy": {
@@ -145905,7 +145906,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن التبقع الفطري: الصدأ بثرات برتقالية أو صفراء بارزة بتنفض بودرة على اللمس، والتبقع بقع ميتة غائرة من غير بودرة.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "https://gms.ctahr.hawaii.edu/diseasespests.aspx?moid=49882"
    },
    {
     "id": "الانثراكنوز",
@@ -165446,13 +165448,13 @@
      }
     ],
     "products_note": "المستحضرات دي من بيانات لجنة مبيدات الآفات الزراعية 2026 (المعدل وفترة الأمان زي ما هي مطبوعة). راجع الملصق المسجل قبل الاستخدام والتزم بفترة الأمان قبل الحصاد.",
-    "img": "images/disease-crops/grape-root-knot-nematode.webp?v=604",
+    "img": "images/disease-crops/grape-root-knot-nematode.webp",
     "imgs": [
      {
-      "src": "images/disease-crops/grape-root-knot-nematode.webp?v=604",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "نيماتودا تعقد الجذور"
+      "src": "images/disease-crops/grape-root-knot-nematode.webp",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "https://www.ars.usda.gov/oc/images/photos/apr06/d466-1/",
+      "caption": "تعقد الجذور (Meloidogyne) على جذور العنب"
      }
     ],
     "efficacy": {
@@ -165612,7 +165614,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن نقص الماء: نيماتودا تعقد الجذور بتعمل عقد ظاهرة على الجذور نفسها، والجفاف بيسبب ذبول بدون أي عقد في الجذور.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "https://www.ars.usda.gov/oc/images/photos/apr06/d466-1/"
    },
    {
     "id": "الانثراكنوز",
@@ -177758,13 +177761,13 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "images/disease-crops/pear-scab.webp?v=571",
+    "img": "images/disease-crops/pear-scab.webp",
     "imgs": [
      {
-      "src": "images/disease-crops/pear-scab.webp?v=571",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "الجرب"
+      "src": "images/disease-crops/pear-scab.webp",
+      "source": "أرشيف صور الموقع — استخدام تعليمي — المصدر: GardenersPath",
+      "page": "https://gardenerspath.com/",
+      "caption": "جرب الكمثرى (Venturia pirina): بقع داكنة خشنة على الثمار"
      }
     ],
     "efficacy": {
@@ -177871,7 +177874,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن التبقع البكتيري: الجرب قشور فلينية بارزة بخشونة على السطح وبلا هالة مائية، والتبقع البكتيري بقع مائية غامقة بحواف صفراء بتهلّل بالضوء.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي — المصدر: GardenersPath",
+    "img_page": "https://gardenerspath.com/"
    },
    {
     "id": "الحشرات-القشريه",
@@ -186458,7 +186462,14 @@
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
     "img2": "",
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/mango-gummosis-bark.webp",
+      "source": "أرشيف صور الموقع — استخدام تعليمي — المصدر: Pak Agri Farming",
+      "page": "https://pakagrifarming.blogspot.com/",
+      "caption": "تقرح وصمغ (Lasiodiplodia theobromae) على قلف المانجو"
+     }
+    ],
     "registered_actives_on_crop": [
      {
       "active": "Azoxystrobin",
@@ -186723,7 +186734,10 @@
       ],
       "registered_on": "الثوم"
      }
-    ]
+    ],
+    "img": "images/disease-crops/mango-gummosis-bark.webp",
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي — المصدر: Pak Agri Farming",
+    "img_page": "https://pakagrifarming.blogspot.com/"
    },
    {
     "id": "fig_stem_borer",
@@ -188021,8 +188035,8 @@
     "imgs": [
      {
       "src": "images/disease-crops/mango-pruning-flush.webp?v=616",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "https://karim-rabie-4172.github.io/agrotech-diagnose/gallery-book5.html",
       "caption": "تقصيف تزهير خاطئ على برج ضعيف (خطأ تربية وليس مرضاً)"
      }
     ],
@@ -188033,7 +188047,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن المرض: ده خطأ في التربية/التقليم مش ممرض، وبيتعالج بتصحيح التقليم وترك براعم سليمة.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "https://karim-rabie-4172.github.io/agrotech-diagnose/gallery-book5.html"
    },
    {
     "id": "تقليم-خاطئ-علي-عين-واحده-خطا-تربيه-وليس-مرضا",
@@ -188062,8 +188077,8 @@
     "imgs": [
      {
       "src": "images/disease-crops/mango-pruning-one-bud.webp?v=616",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "https://karim-rabie-4172.github.io/agrotech-diagnose/gallery-book5.html",
       "caption": "تقليم خاطئ على عين واحدة (خطأ تربية وليس مرضاً)"
      }
     ],
@@ -188074,7 +188089,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن المرض: ده خطأ في التربية/التقليم مش ممرض، وبيتعالج بتصحيح التقليم وترك براعم سليمة.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "https://karim-rabie-4172.github.io/agrotech-diagnose/gallery-book5.html"
    },
    {
     "id": "تقليم-فوق-العقله-علي-برج-واحد-خطا-تربيه-وليس-مرضا",
@@ -188103,8 +188119,8 @@
     "imgs": [
      {
       "src": "images/disease-crops/mango-pruning-above-node.webp?v=616",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "https://karim-rabie-4172.github.io/agrotech-diagnose/gallery-book5.html",
       "caption": "تقليم فوق العقلة على برج واحد (خطأ تربية وليس مرضاً)"
      }
     ],
@@ -188115,7 +188131,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن المرض: ده خطأ في التربية/التقليم مش ممرض، وبيتعالج بتصحيح التقليم وترك براعم سليمة.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "https://karim-rabie-4172.github.io/agrotech-diagnose/gallery-book5.html"
    },
    {
     "id": "لفحه-الازهار-الانثراكنوز",
@@ -189827,13 +189844,13 @@
      }
     ],
     "products_note": "مبيدات فطرية مسجلة على المحصول نفسه في كتاب التوصيات (لجنة المبيدات 2026)، والعمود pest_registered بيوضح المرض المسجلة عليه. لو المرض في المدخل مش مذكور بالاسم، فهي أقرب مبيد فطري مسجل على المحصول ويحتاج تأكيد على المرض، مع الالتزام بالمعدل وفترة الأمان زي ما هي مطبوعة.",
-    "img": "images/disease-crops/apricot-powdery-mildew-fruit.webp?v=612",
+    "img": "images/disease-crops/apricot-powdery-mildew-fruit.webp",
     "imgs": [
      {
-      "src": "images/disease-crops/apricot-powdery-mildew-fruit.webp?v=612",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
-      "caption": "البياض الدقيقي"
+      "src": "images/disease-crops/apricot-powdery-mildew-fruit.webp",
+      "source": "أرشيف صور الموقع — استخدام تعليمي",
+      "page": "http://nmsuplantclinic.blogspot.com/2015/06/apricot-fruit-with-powdery-mildew-photo.html",
+      "caption": "بياض دقيقي على ثمار المشمش (بقع شاحبة بيضاء على الجلد)"
      }
     ],
     "efficacy": {
@@ -190003,7 +190020,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن البياض الزغبي: الدقيقي مسحوق أبيض جاف على السطح العلوي للورقة وبينتشر بالهوا، والزغبي بقع صفراء على العلوي وخيوط بيضاء على السفلي وبيحتاج رطوبة عالية وندى.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "أرشيف صور الموقع — استخدام تعليمي",
+    "img_page": "http://nmsuplantclinic.blogspot.com/2015/06/apricot-fruit-with-powdery-mildew-photo.html"
    },
    {
     "id": "تجعد-اوراق",
@@ -201289,8 +201307,8 @@
     "imgs": [
      {
       "src": "images/disease-crops/datepalm-ephestia.webp",
-      "source": "مصدر غير مسجل — يحتاج توثيق أو استبدال",
-      "page": "",
+      "source": "iNaturalist — صورة: Sunčana Bradley, some rights reserved (CC BY) — الرخصة: CC-BY",
+      "page": "https://www.inaturalist.org/observations/41088710",
       "caption": "الإفستيا"
      }
     ],
@@ -201394,7 +201412,8 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن ذباب الفاكهة: عثة الثمار بتفتح مدخل واضح بصمغ وخيوط حريرية ويرقتها بتحفر داخل الثمرة، والذبابة بتحط البيض تحت القشرة من غير خيوط.",
-    "img_source": "مصدر غير مسجل — يحتاج توثيق أو استبدال"
+    "img_source": "iNaturalist — صورة: Sunčana Bradley, some rights reserved (CC BY) — الرخصة: CC-BY",
+    "img_page": "https://www.inaturalist.org/observations/41088710"
    },
    {
     "id": "سوسه-النخيل-الحمراء",
