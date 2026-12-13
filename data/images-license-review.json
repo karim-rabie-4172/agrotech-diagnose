@@ -10,7 +10,7 @@
   "internal-guide": 1,
   "upscaled": 1
  },
- "total": 407,
+ "total": 408,
  "policy": "كل صورة لازم تحتها سطر كريدت كامل: المصدر + المصور/الجامعة + الرابط. الصور المسجلة clear هي رخصة مفتوحة (CC) أو تصوير الموقع نفسه. الباقي مطلوب استبداله ببديل مفتوح لو الموقع بقى تجاري.",
  "no_source_files": [
   "images/weeds/bermudagrass.jpg?v=291",
@@ -5336,6 +5336,16 @@
    "license_status": "Bugwood — استخدام تعليمي مع نسبة المصدر",
    "note": "1536×1024 أصلية، من غير قص ولا تكبير؛ الصورة على القطن",
    "verify_url": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1436001"
+  },
+  {
+   "crop": "peanut",
+   "entry": "الذبول-الفيوزاريومي-في-الفول-السوداني",
+   "file": "images/disease-crops/peanut-fusarium-wilt-field.jpg",
+   "source": "The Beatsheet — Peanut diseases (Fusarium wilt)",
+   "page": "https://thebeatsheet.com.au/disease/disease-by-crop/peanut-diseases/",
+   "license_status": "استخدام تعليمي مع نسبة المصدر",
+   "note": "الأصل ٤٠٠٠×٣٠٠٠، اتصغر لـ١٨٠٠ بكسل من غير قص ولا تكبير؛ الصورة على الفول السوداني",
+   "verify_url": "https://thebeatsheet.com.au/wp-content/uploads/2022/02/peanut_fusariumwilt_wiltingandnecrosis.jpg"
   }
  ],
  "upscaling_policy": "الصور الأصغر من 400 بكسل عرض بتتكبر لعرض 600 بكسل بـ Lanczos + شارب خفيف، والملف الأصلي محفوظ في /downloads/originals، وكل صورة مكبّرة مسجل معاها عرضها الأصلي في الحقل original_width.",
