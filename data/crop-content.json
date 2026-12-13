@@ -128663,7 +128663,14 @@
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "imgs": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/papaya-crown-rot-guide.jpg",
+      "source": "دليل Papaw information kit (2000) reprint — من ملف papaw_qld.pdf — صفحة 17",
+      "page": "17",
+      "caption": "تاج شجرة باباظ يموت ويتآكل عند مستوى سطح التربة (عفن التاج والجذور)"
+     }
+    ],
     "hidden_low_res": true,
     "hidden_reason": "الصورة كانت على محصول مختلف ومش صورة الآفة نفسها",
     "product_names": [
@@ -128736,7 +128743,10 @@
       ],
       "registered_on": "الطماطم"
      }
-    ]
+    ],
+    "img": "images/disease-crops/papaya-crown-rot-guide.jpg",
+    "img_source": "دليل Papaw information kit (2000) reprint — من ملف papaw_qld.pdf — صفحة 17",
+    "img_page": "17"
    },
    {
     "id": "البق-الدقيقي",
@@ -181125,11 +181135,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/kiwi-sunburn-guide.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "دليل Growing Kiwifruit: A Guide to Kiwiberries and Fuzzy Kiwifruit for Pacific Northwest Producers — من ملف kiwi_osu.pdf — صفحة 29",
+    "img_page": "29",
     "symptoms_source": "",
     "differ": "الفرق عن العفن الفطري: لسعة الشمس مساحة محروقة جافة لونها بني فاتح وبتحددها جهة الشمس وبتبقى جافة، والعفن بقع بتكبر وتتعمق وبتطلع عليها إفرازات أو بودرة.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -181139,7 +181149,15 @@
      "text": "مفيش رش يعالج العرض الفسيولوجي ده. الحل إدارة: تظليل أو ري منتظم أو تغذية متوازنة أو حماية من الصقيع حسب الحالة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "product_names": []
+    "product_names": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/kiwi-sunburn-guide.jpg",
+      "source": "دليل Growing Kiwifruit: A Guide to Kiwiberries and Fuzzy Kiwifruit for Pacific Northwest Producers — من ملف kiwi_osu.pdf — صفحة 29",
+      "page": "29",
+      "caption": "لسعة شمس على ثمار الكيوي (بقع جلدية داكنة غائرة على الثمرة)"
+     }
+    ]
    },
    {
     "id": "تبقع-الاوراق",
@@ -182592,11 +182610,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "المحصول مش مدرج في بيانات لجنة مبيدات الآفات الزراعية 2026، فالمكافحة زراعية وحيوية أولا، وأي مستحضر لازم يتأكد تسجيله على المحصول والآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/kiwi-frost-guide.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "دليل Growing Kiwifruit: A Guide to Kiwiberries and Fuzzy Kiwifruit for Pacific Northwest Producers — من ملف kiwi_osu.pdf — صفحة 30",
+    "img_page": "30",
     "symptoms_source": "",
     "differ": "الفرق عن لسعة الشمس: الصقيع بيضرب الأوراق والأفرع من أعلى لأسفل بعد ليلة صقيع ويسوّد الأنسجة بالكامل، واللسعة على الأجزاء المعرّضة للشمس فقط.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -182606,7 +182624,15 @@
      "text": "مفيش رش يعالج العرض الفسيولوجي ده. الحل إدارة: تظليل أو ري منتظم أو تغذية متوازنة أو حماية من الصقيع حسب الحالة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "product_names": []
+    "product_names": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/kiwi-frost-guide.jpg",
+      "source": "دليل Growing Kiwifruit: A Guide to Kiwiberries and Fuzzy Kiwifruit for Pacific Northwest Producers — من ملف kiwi_osu.pdf — صفحة 30",
+      "page": "30",
+      "caption": "أضرار الصقيع على الكيوي: أوراق ونموات ميتة بعد ليلة صقيع"
+     }
+    ]
    },
    {
     "id": "تدهور-الكرمة",
@@ -190896,11 +190922,11 @@
     "control_extra": [],
     "products": [],
     "products_note": "لا يوجد في بيانات لجنة مبيدات الآفات الزراعية 2026 مستحضر مسجل على المحصول لهذه الآفة تحديدا. المكافحة زراعية وحيوية أولا، وأي مستحضر من المواد الفعالة المسجلة على المحصول يحتاج تأكيد التسجيل على الآفة قبل الاستخدام.",
-    "img": "",
+    "img": "images/disease-crops/apricot-bacterial-spot-guide.jpg",
     "img2": "",
     "img3": "",
-    "img_source": "",
-    "img_page": "",
+    "img_source": "دليل Low chill stonefruit information kit - 1998 reprint — من ملف stonefruit_qld.pdf — صفحة 6",
+    "img_page": "6",
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "actives_note": "الآفة دي مش من نوع بيستخدم معاه قائمة مواد فعالة كيميائية (نقص عنصري/فيروس/بكتيريا/اضطراب فيسيولوجي)، فالمكافحة زراعية وحيوية وتصحيح الظروف أولا، وأي معالجة كيميائية تحتاج تأكيد تسجيلها على الآفة دي.",
@@ -190910,7 +190936,15 @@
      "text": "كتاب اللجنة 2026 مافيهوش مواد بكتيرية مسجلة على المحصول ده. المكافحة وقائية: تقليم الأجزاء المصابة وتعقيم الأدوات ومنع الجروح، وأي مركب نحاس لازم يكون مسجل على المحصول ويتأكد من الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
-    "product_names": []
+    "product_names": [],
+    "imgs": [
+     {
+      "src": "images/disease-crops/apricot-bacterial-spot-guide.jpg",
+      "source": "دليل Low chill stonefruit information kit - 1998 reprint — من ملف stonefruit_qld.pdf — صفحة 6",
+      "page": "6",
+      "caption": "تبقع بكتيري على أوراق المشمش: بقع داكنة تتوسع وتتساقط أنسجتها"
+     }
+    ]
    },
    {
     "id": "انثراكنوز-الثمار",
