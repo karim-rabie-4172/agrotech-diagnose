@@ -413,14 +413,14 @@ def template():
     t = t.replace('<span class="num">٥</span> قبل ما ترش', '<span class="num">@@num_check@@</span> قبل ما ترش')
     t = t.replace('— اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم', '@@title_tail@@')
     # بلوك نقص العناصر: بيتحط بعد سكشن الأعراض (فاضي لو المحصول مفيهوش نقص موثق)
-    t = t.replace('@@sec_sym@@', '@@sec_sym@@@@sec_defic@@', 1)
+    t = t.replace('@@sec_sym@@', '@@sec_sym@@@@sec_defic@@@@sec_dz@@', 1)
     if 'js/img-zoom.js' not in t:
         t = t.replace('</body>', '<script src="js/img-zoom.js?v=1" defer></script>\n</body>', 1)
     t = t.replace('id="check">', 'id="check">')
     # لينك الفيديوهات في الهيدر والفوتر + نسخة crop-chips (عشان ميتشالش في أي إعادة بناء)
     if 'videos.html' not in t:
         t = t.replace('<a href="index.html">الرئيسية</a></nav>',
-                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a><a href="guide.html">دليل المبيدات</a><a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a><a href="images.html?v=568">مكتبة الصور</a></nav>')
+                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a><a href="guide.html">دليل المبيدات</a><a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a><a href="images.html?v=568">مكتبة الصور</a> <a href="diseases.html">أمراض من المراجع</a></nav>')
         t = t.replace('<a href="sitemap.html">خريطة الموقع</a>',
                       '<a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a> · <a href="guide.html">دليل المبيدات</a> · <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a>')
     t = t.replace('crop-chips.js?v=570', 'crop-chips.js?v=572').replace('crop-chips.js?v=571', 'crop-chips.js?v=572')
@@ -1002,6 +1002,11 @@ def build(key):
 
     page = template()
     sec_defic = DEFB.crop_section(key) if DEFB else ''
+    _dzname = cc.get('name_ar') or name
+    sec_dz = ('<div class="w" style="margin-top:14px"><section class="dz-block" style="background:#fff;border:1.5px solid #e6e0cf;border-radius:18px;padding:14px 16px">'
+              '<h2 style="margin:0 0 6px;font-size:17px">أمراض المحصول من المراجع</h2>'
+              '<p style="margin:0 0 10px;font-size:13px;color:#6b7a70">لوحات مصورة من كتب المراجع لهذا المحصول.</p>'
+              '<a class="dl" style="display:inline-block;background:#0b2e22;color:#f4e4b6;text-decoration:none;border-radius:14px;padding:10px 16px;font-weight:900" href="diseases.html?crop=%s">شوف اللوحات</a></section></div>' % __import__('urllib.parse',fromlist=['quote']).quote(_dzname))
     VALS = dict(crop=name, cropshort=name.split()[0] if name.split() else name, hero=hero,
                 color=color, dark=dark, rgb=hex2rgb(color), rgbd=hex2rgb(dark), key=key,
                 n_ent=len(ents), n_lib=len(lib), stat_d=stat_d, stat_p=stat_p,
@@ -1011,6 +1016,7 @@ def build(key):
                 sec_sym=fold_sec(sec_sym), sec_cycle=fold_sec(sec_cycle), sec_prog=fold_sec(sec_prog),
                 sec_check=fold_sec(sec_check),
                 sec_defic=sec_defic,
+                sec_dz=sec_dz,
                 nav_sym=nav_sym, nav_cycle=nav_cycle, nav_prog=nav_prog,
                 title_tail=title_tail,
                 checks=checks, pdfs=pdfs_html,
