@@ -411,9 +411,9 @@ def template():
     # لينك الفيديوهات في الهيدر والفوتر + نسخة crop-chips (عشان ميتشالش في أي إعادة بناء)
     if 'videos.html' not in t:
         t = t.replace('<a href="index.html">الرئيسية</a></nav>',
-                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a><a href="guide.html">دليل المبيدات</a></nav>')
+                      '<a href="index.html">الرئيسية</a><a href="videos.html">الفيديوهات</a><a href="guide.html">دليل المبيدات</a><a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a></nav>')
         t = t.replace('<a href="sitemap.html">خريطة الموقع</a>',
-                      '<a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a> · <a href="guide.html">دليل المبيدات</a>')
+                      '<a href="sitemap.html">خريطة الموقع</a> · <a href="videos.html">الفيديوهات</a> · <a href="guide.html">دليل المبيدات</a> · <a href="deficiency.html?v=567" style="color:#facc15">نقص العناصر</a>')
     t = t.replace('crop-chips.js?v=570', 'crop-chips.js?v=572').replace('crop-chips.js?v=571', 'crop-chips.js?v=572')
     return t
 
