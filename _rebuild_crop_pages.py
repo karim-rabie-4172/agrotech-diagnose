@@ -34,10 +34,10 @@ def actives_html(c):
     acts = [a for a in (c.get('actives') or []) if isinstance(a, dict)]
     if not acts:
         return '<h4>المواد الفعالة</h4><p class="am-none">مفيش مستحضر مسجّل في الأدلة.</p>'
-    rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>'
-                   % (esc(a.get('trade') or '—'), esc(a.get('actives')), esc(a.get('phi') or '—')) for a in acts)
-    return ('<h4>المواد الفعالة</h4><table class="am-t"><thead><tr><th>المستحضر</th><th>المادة الفعالة</th>'
-            '<th>فترة الأمان</th></tr></thead><tbody>%s</tbody></table>' % rows)
+    rows = ''.join('<tr><td class="am-act-col">%s</td><td>%s</td><td>%s</td></tr>'
+                   % (esc(a.get('actives')), esc(a.get('rate') or '—'), esc(a.get('phi') or '—')) for a in acts)
+    return ('<h4>المواد الفعالة</h4><table class="am-t am-t2"><thead><tr><th>المادة الفعالة</th>'
+            '<th>المعدل</th><th>فترة الأمان</th></tr></thead><tbody>%s</tbody></table>' % rows)
 
 
 def article(c, color):
