@@ -5,7 +5,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
-    ('/tmp/mz1/manifest.csv', ''),
+    ('/tmp/mz1/package_fun_3/manifest.csv', ''),
     ('/tmp/ses2/manifest.csv', ''),
     ('/tmp/sun2/manifest.csv', ''),
     ('/tmp/soy2/manifest.csv', ''),
@@ -68,7 +68,7 @@ idxN = {(_norm(c['crop']), _norm(c['name'])): c for s in d['sections'] for c in 
 
 SKIP_FILES = {'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
 
-BY_FILE = {'corn-common-smut': ('الذرة', 'التفحم الشائع في الذرة'), 'corn-gibberella-ear-rot': ('الذرة', 'عفن الحبوب الفيوزاريومي والجيبيريلا'), 'corn-aspergillus-ear-rot': ('الذرة', 'عفن الحبوب بالأسبرجيللس (أفلوتوكسين)'), 'corn-charcoal-stalk-rot': ('الذرة', 'عفن الساق الفحمي في الذرة'), 'sesame_charcoal_rot': ('السمسم', 'العفن الفحمى'), 'sesame_powdery_mildew': ('السمسم', 'البياض الدقيقي في السمسم'), 'sesame_cercospora_white_spot': ('السمسم', 'التبقع الأبيض في السمسم (سيركوسبورا)'), 'sesame_alternaria_blight': ('السمسم', 'لفحة الألترناريا في السمسم'), 'sesame_bacterial_leaf_spot': ('السمسم', 'التبقع البكتيري في السمسم'), 'sesame_phyllody': ('السمسم', 'الفيلودي في السمسم (تحول الأزهار لأوراق)')}
+BY_FILE = {'corn-common-smut': ('الذرة', 'التفحم الشائع في الذرة'), 'corn-gibberella-ear-rot': ('الذرة', 'عفن الحبوب الفيوزاريومي والجيبيريلا'), 'corn-aspergillus-ear-rot': ('الذرة', 'عفن الحبوب بالأسبرجيللس (أفلاتوكسين)'), 'corn-charcoal-stalk-rot': ('الذرة', 'عفن الساق الفحمي في الذرة'), 'sesame_charcoal_rot': ('السمسم', 'العفن الفحمى'), 'sesame_powdery_mildew': ('السمسم', 'البياض الدقيقي في السمسم'), 'sesame_cercospora_white_spot': ('السمسم', 'التبقع الأبيض في السمسم (سيركوسبورا)'), 'sesame_alternaria_blight': ('السمسم', 'لفحة الألترناريا في السمسم'), 'sesame_bacterial_leaf_spot': ('السمسم', 'التبقع البكتيري في السمسم'), 'sesame_phyllody': ('السمسم', 'الفيلودي في السمسم (تحول الأزهار لأوراق)')}
 
 EXCLUDE = {('الشعير', 'البياض الدقيقي'), ('الشعير', 'الصدأ الأصفر'), ('الشعير', 'التبقع البني (تان سبوت)')}
 
