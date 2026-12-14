@@ -5,6 +5,8 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/fb/manifest.csv', ''),
+    ('/tmp/sb/manifest.csv', ''),
     ('/tmp/rb/manifest.csv', ''),
     ('/tmp/b_agrobatch4book70010fec/manifest.csv', 'الخض'),
     ('/tmp/b_group_fruit_1f8db6619/package_fruit_1/manifest.csv', 'الفاكهة'),
@@ -34,6 +36,8 @@ BUNDLES = [
 
 d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
 idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
+
+SKIP_FILES = {'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2'}
 
 EXCLUDE = {('الشعير', 'البياض الدقيقي'), ('الشعير', 'الصدأ الأصفر'), ('الشعير', 'التبقع البني (تان سبوت)')}
 
@@ -73,6 +77,18 @@ ALIAS.update({
     ('الذرة', 'عفن الساق البكتيري'): ('الذرة', 'عفن الساق البكتيري في الذرة'),
 })
 
+ALIAS.update({
+    ('العدس', 'الأنثراكنوز'): ('العدس', 'الأنثراكنوز في العدس'),
+    ('العدس', 'لفحة الأسكوكيتا'): ('العدس', 'التبقع الأسكوكيتا في العدس'),
+    ('العدس', 'العفن الرمادي (البوتريتس)'): ('العدس', 'العفن الرمادي في العدس'),
+    ('العدس', 'لفحة الستيمفيليوم'): ('العدس', 'لفحة الستيمفيليوم في العدس'),
+    ('العدس', 'التبقع البكتيري'): ('العدس', 'التبقع البكتيري في العدس'),
+    ('العدس', 'البياض الدقيقي'): ('العدس', 'البياض الدقيقي في العدس'),
+    ('العدس', 'العفن الأبيض (سكليروتينيا)'): ('العدس', 'العفن الأبيض في العدس'),
+    ('الحمص', 'لفحة الأسكوكيتا'): ('الحمص', 'لفحة الأسكوكيتا في الحمص'),
+    ('عباد الشمس', 'الصدأ في عباد الشمس'): ('دوار الشمس', 'الصدأ في عباد الشمس'),
+})
+
 added = 0
 for man, book in BUNDLES:
     base = os.path.dirname(man)
@@ -83,6 +99,8 @@ for man, book in BUNDLES:
             p = os.path.join(base, 'images', os.path.basename(f))
         crop = r['crop_ar'].strip()
         dis = r['disease_ar'].strip()
+        if os.path.splitext(os.path.basename(f))[0] in SKIP_FILES:
+            print('SKIP-FILE', crop, dis, os.path.basename(f)); continue
         if (crop, dis) in EXCLUDE:
             print('SKIP', crop, dis); continue
         card = idx.get(ALIAS.get((crop, dis), (crop, dis)))
