@@ -94,7 +94,7 @@ def _norm(x):
 idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
 idxN = {(_norm(c['crop']), _norm(c['name'])): c for s in d['sections'] for c in s['cards']}
 
-SKIP_FILES = {'faba-chocolate-spot', 'amrad-wheat-03-sooty-head-molds-1', 'amrad-g2-cabbage-18', 'amrad-ref-cotton-70-1', 'amrad-ref-cotton-70-2', 'amrad-ref-cotton-alt1', 'amrad-ref-cotton-alt2', 'amrad-ref-cotton-rh14', 'amrad-ref-cotton-rr18', 'amrad-ref-cotton-sl6', 'amrad-ref-cotton-sl7', 'watermelon-anthracnose', 'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
+SKIP_FILES = {'amrad-ref-sugarcane-103-1', 'amrad-ref-sugarcane-105-2', 'amrad-ref-sugarcane-106-1', 'amrad-ref-sugarcane-99-3', 'faba-chocolate-spot', 'amrad-wheat-03-sooty-head-molds-1', 'amrad-g2-cabbage-18', 'amrad-ref-cotton-70-1', 'amrad-ref-cotton-70-2', 'amrad-ref-cotton-alt1', 'amrad-ref-cotton-alt2', 'amrad-ref-cotton-rh14', 'amrad-ref-cotton-rr18', 'amrad-ref-cotton-sl6', 'amrad-ref-cotton-sl7', 'watermelon-anthracnose', 'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
 
 BY_FILE = {
     'corn-common-smut': ('الذرة', 'التفحم الشائع في الذرة'),
