@@ -52,7 +52,8 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
         seg_start = m.end()
         seg_end = html.find('</article>', seg_start)
         seg = html[seg_start:seg_end]
-        if all(p in seg for p in imgs) and (card.get('img_src') or '') in seg and (not card.get('illus') or card['illus'] in seg):
+        cur = re.findall(r'data-full="([^"]+)"', seg) or re.findall(r'<img[^>]+src="(images/[^"]+)"', seg)
+        if cur == imgs and (card.get('img_src') or '') in seg and (not card.get('illus') or card['illus'] in seg):
             stats['already'] += 1
             continue
         media = ''.join(
