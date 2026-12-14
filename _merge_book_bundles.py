@@ -1,0 +1,58 @@
+# -*- coding: utf-8 -*-
+"""دمج باكدجات الكتاب (خض/فاكهة) + باكدج ٥ (سمسم/أرز) في data/amrad.json."""
+import io, json, os, re, csv
+from PIL import Image
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+BUNDLES = [
+    ('/tmp/b_agrobatch4book70010fec/manifest.csv', 'الخض'),
+    ('/tmp/b_group_fruit_1f8db6619/package_fruit_1/manifest.csv', 'الفاكهة'),
+    ('/tmp/b_group_fruit_2fb2f075b/package_fruit_2/manifest.csv', 'الفاكهة'),
+    ('/tmp/b_group_fruit_33652a541/package_fruit_3/manifest.csv', 'الفاكهة'),
+    ('/tmp/b_fruit4/package_fruit_4/manifest.csv', 'الفاكهة'),
+    ('/tmp/b_fruit5/package_fruit_5/manifest.csv', 'الفاكهة'),
+    ('/tmp/b_batch5/manifest.csv', ''),
+]
+
+d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
+idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
+
+added = 0
+for man, book in BUNDLES:
+    base = os.path.dirname(man)
+    for r in csv.DictReader(io.open(man, encoding='utf-8-sig')):
+        f = (r.get('file') or r.get('filename') or '').strip()
+        p = f if os.path.isabs(f) else os.path.join(base, f)
+        if not os.path.exists(p):
+            p = os.path.join(base, 'images', os.path.basename(f))
+        crop = r['crop_ar'].strip()
+        dis = r['disease_ar'].strip()
+        card = idx.get((crop, dis))
+        if not card:
+            print('NO CARD', crop, dis); continue
+        if book:
+            m = re.search(r'صفحة\s*(\d+)', r.get('credit', '') + ' ' + r.get('source_page', ''))
+            page = m.group(1) if m else '?'
+            src = 'المصدر: أمراض النبات · %s — ص%s' % (book, page)
+        else:
+            cr = r.get('credit', '').strip()
+            if cr.startswith('صورة: '):
+                cr = cr[len('صورة: '):]
+            src = 'المصدر: ' + cr
+        name = os.path.splitext(os.path.basename(f))[0].lower().replace(' ', '-')
+        out = 'images/amrad/%s.webp' % name
+        im = Image.open(p).convert('RGB')
+        if im.width > 800:
+            im = im.resize((800, int(im.height * 800 / im.width)), Image.LANCZOS)
+        im.save(os.path.join(ROOT, out), 'WEBP', quality=75, method=4)
+        imgs = card.setdefault('images', [])
+        if out not in imgs:
+            imgs.append(out)
+            added += 1
+        cur = (card.get('img_src') or '').strip()
+        if src not in cur:
+            card['img_src'] = (cur + ' + ' + src) if cur else src
+
+json.dump(d, io.open(os.path.join(ROOT, 'data', 'amrad.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+cs = [c for s in d['sections'] for c in s['cards']]
+print('added', added, '| cards with images', sum(1 for c in cs if c.get('images')), '/', len(cs))
