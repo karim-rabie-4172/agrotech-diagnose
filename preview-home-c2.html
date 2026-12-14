@@ -211,6 +211,31 @@ footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8
  .sheet-in{border-radius:18px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
  .sheet-in .sec{padding:24px 14px}
 }
+
+/* compact glass cards inside the sheet */
+.kbg{gap:10px}
+.kbc{padding:12px 12px 12px;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(10,40,29,.12));border:1px solid rgba(233,201,106,.26);-webkit-backdrop-filter:blur(14px) saturate(130%);backdrop-filter:blur(14px) saturate(130%);box-shadow:0 18px 34px -28px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.18)}
+.kbc .kbh{aspect-ratio:16/4;margin:-12px -12px 10px}
+.kbc .icb{width:34px;height:34px;border-radius:10px;margin:0 0 8px}
+.kbc .icb svg{width:17px;height:17px}
+.kbc h3{font-size:16px;margin:0 0 4px}
+.kbc p{font-size:11.5px;line-height:1.6;min-height:0;margin:0 0 8px}
+.kbc .num{font-size:22px}
+.kbc .num small{font-size:11px}
+.kbc .tags{gap:4px;margin:8px 0 0}
+.kbc .tags span{font-size:10px;padding:2px 7px}
+.kbc .go{margin-top:10px;padding:6px 13px;font-size:11.5px}
+.kbc.compact{padding:8px 12px;gap:12px}
+.kbc.compact .kbh{flex:0 0 24%;width:24%;aspect-ratio:16/5;margin:0;border-radius:10px}
+.kbc.compact .icb{width:32px;height:32px}
+.kbc.compact h3{font-size:15px}
+.kbc.compact .num{font-size:17px}
+.kbc.compact .go{padding:5px 12px;font-size:11px}
+@media(max-width:900px){
+ .kbc .kbh{aspect-ratio:16/5}
+ .kbc.compact .kbh{flex:1 1 100%;width:100%;aspect-ratio:16/5}
+ .kbc.compact{flex-wrap:wrap}
+}
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
 
