@@ -51,6 +51,19 @@
     if (c.fruit) h += '<h3>على الثمرة</h3><p>' + esc(c.fruit) + '</p>';
     if (c.diff) h += '<h3>الفرق عن الشبيه</h3><p>' + esc(c.diff) + '</p>';
     if (c.control) h += '<h3>المكافحة</h3><p>' + esc(c.control) + '</p>';
+    var acts = c.actives || [];
+    h += '<h3>المواد الفعالة</h3>';
+    if (acts.length) {
+      h += '<table class="fg-table am-t5"><thead><tr><th>المادة الفعالة</th>' +
+           '<th>المعدل</th><th>فترة الأمان</th></tr></thead><tbody>';
+      acts.forEach(function (r) {
+        h += '<tr><td>' + esc(r.actives) + '</td>' +
+             '<td>' + esc(r.rate || '—') + '</td><td>' + esc(r.phi || 'حسب المستحضر') + '</td></tr>';
+      });
+      h += '</tbody></table>';
+    } else {
+      h += '<p class="fg-note">مفيش مستحضر مسجّل في الأدلة.</p>';
+    }
     var mats = (c.materials || []).filter(function (m) { return m && typeof m === 'object'; });
     if (mats.length) {
       h += '<h3>المواد المضافة</h3><table class="fg-table"><thead><tr><th>الاسم</th><th>المحتوى</th><th>الاستخدام</th></tr></thead><tbody>' +
