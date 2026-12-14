@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""يبني index-v2.html — أقسام الرئيسية تحت الهيدر الحالي (مرجع كريم ٢٠٢٦).
-الهيدر + الشريط العلوي يُنسخان حرفيًا من index.html بتاع shop-ref.
+"""يبني index-v2.html — نسخة عربية مطابقة لريفنس كريم (الرئيسية).
+قرار كريم: «عايزها كده متلعبش ومتغيرش» + «ترجمها فقط» + «حط كل حاجة في مكانها الصح».
+الهيدر + الشريط العلوي يُنسخان حرفيًا من index.html (مجمّدين بأمره).
 كل النصوص عربي في مكان واحد (هذا الملف) عشان التعديل يبقى في دقيقة.
 """
-import re, pathlib
+import pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent
 src = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -25,65 +26,76 @@ def header_for(active_href):
         nav2 = nav2.replace('<a href="%s">' % active_href, '<a class="on" href="%s">' % active_href, 1)
     return HEADER[:i] + nav2 + HEADER[j:]
 
+# كل نص هنا ترجمة أمينة لنص الريفنس، بنفس الترتيب ونفس الأماكن.
 T = {
-    "title": "اجرو تيك جروب | AgroTech Group — إرشاد زراعي ومكافحة آفات",
-    "desc": "اجرو تيك جروب: ٦٩ محصول، ١٧٤ مرض، ٢٠٥٩ بطاقة تشخيص، ٢٤٤٩ مستحضر مسجّل، و٢٣٣ مادة فعالة — إرشاد زراعي من م. كريم ربيع.",
-    "badge": "إرشاد زراعي ومكافحة آفات — م. كريم ربيع",
-    "h1a": "شخّص الإصابة.",
-    "h1b": "اعرف العلاج.",
-    "lede": "دليل أجروتك بيجمع أمراض المحاصيل وآفاتها والمستحضرات المسجّلة وفترات الأمان في مكان واحد — من غير تخمين.",
-    "btn1": "افتح دليل الأمراض",
-    "btn2": "شخّص من صورة",
+    "title": "اجرو تيك جروب | AgroTech Group — أمراض النبات ومكافحة الآفات",
+    "desc": "اجرو تيك جروب: مرجعك في أمراض النباتات وإدارة الآفات ومستحضرات المبيدات ومكافحة الآفات الحديثة — للمزارعين والمهندسين الزراعيين.",
+    "badge": "أمراض النبات ومكافحة الآفات",
+    "h1a": "احمِ محاصيلك.",
+    "h1b": "وزرع بمعرفة.",
+    "lede": "مرجعك الموثوق في أمراض النباتات وإدارة الآفات ومستحضرات المبيدات ومكافحة الآفات الحديثة — لكل مزارع ومهندس زراعي ومنتج.",
+    "btn1": "اكتشف أمراض النباتات",
+    "btn2": "اكتشف مكافحة الآفات",
     "stats": [
-        ("٦٩", "محصول"),
-        ("١٧٤", "مرض"),
-        ("٢٤٤٩", "مستحضر"),
-        ("٢٣٣", "مادة فعالة"),
+        ("+٥٠٠", "أمراض وآفات"),
+        ("+١٠٠٠", "معلومة ميدانية"),
+        ("خبير", "معلومة معتمدة"),
+        ("للمزارعين", "والمهندسين الزراعيين"),
     ],
-    "glass_b": "معًا نحو زراعة أفضل",
-    "glass_s": "إنتاج أقوى ومستقبل أخضر",
+    "glass_b": "محاصيل أصح",
+    "glass_s": "زراعة مستدامة",
     "feats": [
-        ("book", "مصدر البيانات", "توصيات لجنة المبيدات ٢٠٢٥"),
-        ("clock", "فترة أمان", "لكل مستحضر ومحصول"),
-        ("cam", "تشخيص بالصور", "٢٠٥٩ صورة إصابة"),
-        ("chat", "دعم مباشر", "واتساب ٠١١٠١٨٧١١٨٥"),
+        ("shield", "حلول علمية", "معلومة موثوقة ومحدثة"),
+        ("leaf", "حماية المحاصيل", "إدارة متكاملة للآفات"),
+        ("globe", "دعم المزارعين", "في مصر والشرق الأوسط"),
+        ("chart", "محصول أفضل", "حصاد أصح"),
     ],
     "f_kick": "تعرّف على المؤسس",
-    "f_h2": "مهندس مكافحة آفات — إرشاد من الأرض",
-    "f_p": "بشخّص أمراض وآفات المحاصيل في الأرض، وببني برنامج الرش على التشخيص مش على التخمين. مهندس زراعي، الثاني على دفعة الإنتاج النباتي بكلية الزراعة جامعة الإسكندرية ٢٠٢٣.",
+    "f_h2": "مهندس دعم فني زراعي",
+    "f_p": "شغوف بحماية النبات والزراعة المستدامة، أسّست اجرو تيك جروب عشان معرفة حماية المحاصيل العلمية توصل لكل مزارع ومهندس زراعي. ومع بعض نقدر نشخّص المشاكل بدري ونحمي محاصيلنا لمستقبل أفضل.",
     "f_li": [
-        "خبرة في الإدارة المتكاملة للآفات IPM وكيمياء المبيدات",
-        "تشخيص ميداني وخطة مكافحة وتسميد لكل محصول",
+        "إرشاد متخصص في أمراض النبات ومكافحة الآفات",
+        "حلول عملية لمشاكل الحقل الحقيقية",
     ],
-    "f_sign": "م. كريم ربيع",
-    "f_role": "المؤسس — اجرو تيك جروب",
+    "f_sign": "المؤسس، اجرو تيك جروب",
+    "f_note": "كل اللي محتاجه لحماية فعّالة للمحاصيل — مرتّب ومرئي وسهل الاستخدام.",
     "photo": "images/brand/kareem-advice-2026.jpg",
+    "plate_b": "م. كريم ربيع",
+    "plate_s": "المؤسس — اجرو تيك جروب",
     "cards": [
-        ("مكتبة أمراض المحاصيل", "١٧٤ مرض · ٢٠٥٩ بطاقة تشخيص", "amrad.html", "images/home/sec-amrad.webp", "book"),
-        ("مكافحة الآفات الحشرية", "تشخيص الأعراض وخطة المكافحة", "enemies.html", "images/home/sec-insects.webp", "bug"),
-        ("المستحضرات والتوصيات", "٢٤٤٩ مستحضر · ٢٣٣ مادة فعالة", "actives.html", "images/home/sec-products.webp", "flask"),
-        ("نقص العناصر", "تشخيص الأعراض بالصور", "deficiency.html", "images/home/sec-deficiency.webp", "leaf"),
-        ("دليل المحاصيل", "٦٩ محصول — أمراض وآفات وبرامج رش", "crops.html", "images/heroes/potato.jpg", "crop"),
-        ("المكتبة والمقالات", "٨٥ مقالة في المبيدات والأمراض", "articles.html", "images/heroes/cucumber.jpg", "news"),
+        ("مكتبة أمراض النبات", "دليل شامل لأمراض المحاصيل بالأعراض والأسباب وخيارات المكافحة.",
+         "amrad.html", "images/home/sec-amrad.webp", "book"),
+        ("مكافحة الآفات", "دليل شامل للحشرات وغيرها — الاستخدام والتوافق وإرشادات التطبيق الآمن.",
+         "enemies.html", "images/home/sec-insects.webp", "bug"),
+        ("مستحضرات المبيدات", "اعرف EC وSC وWG وWP وغيرها — الاستخدام والتوافق وإرشادات التطبيق الآمن.",
+         "formulations.html", "images/home/sec-products.webp", "flask"),
+        ("إدارة المقاومة IRAC", "افهم طرق التأثير ومخاطر المقاومة وبدّل المبيدات بذكاء حسب إرشادات IRAC.",
+         "irac.html", "images/heroes/cotton.jpg", "shield"),
+        ("دليل المحاصيل", "لكل محصول: مراحل النمو والمشاكل الشائعة والتغذية وبرامج الحماية.",
+         "crops.html", "images/heroes/potato.jpg", "crop"),
+        ("مقالات", "أحدث التحديثات الميدانية والنصائح والأخبار في حماية النبات والتقنيات الزراعية.",
+         "articles.html", "images/heroes/cucumber.jpg", "news"),
     ],
-    "card_go": "افتح القسم ←",
-    "cta_b": "مش عارف الإصابة إيه؟",
-    "cta_s": "ابعت صورة الورقة أو الثمرة على واتساب، وابدأ من الاحتمالات.",
-    "cta_btn": "اسأل مهندس",
+    "card_go": "اكتشف الآن ←",
+    "cta_b": "اسأل خبير",
+    "cta_s": "عندك مشكلة في حقلك؟ خد استشارة من فريق الدعم الفني.",
+    "cta_btn": "اسأل الآن ←",
     "cta_img": "images/hero-home.webp",
-    "ft_slogan": "معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.",
-    "ft_owner": "م. كريم ربيع — مهندس مكافحة آفات",
-    "ft_c1": "أقسام الموقع",
-    "ft_c1_links": [("المحاصيل", "crops.html"), ("الأمراض", "amrad.html"), ("الحشائش", "weeds.html"),
-                    ("المستحضرات", "actives.html"), ("نقص العناصر", "deficiency.html"), ("المكتبة", "articles.html")],
-    "ft_c2": "تواصل",
-    "ft_c2_links": [("واتساب ٠١١٠١٨٧١١٨٥", "https://wa.me/201101871185"), ("اتصال مباشر", "tel:+201101871185"),
-                    ("عن أجروتك", "about.html"), ("خطوات التشخيص", "diagnose.html")],
-    "ft_c3": "ابدأ من هنا",
-    "ft_c3_links": [("شخّص من صورة", "camera.html"), ("إمتى ترش؟", "when.html"),
-                    ("دليل المستحضرات", "actives.html"), ("الحشائش — جديد", "weeds.html")],
-    "copy": "© ٢٠٢٦ اجرو تيك جروب — جميع الحقوق محفوظة",
-    "tags": ["زراعة أفضل", "إنتاج أقوى", "مستقبل أخضر"],
+    "ft_slogan": "نمكّن المزارعين بمعرفة علمية لمحاصيل أصح وزراعة مستدامة.",
+    "ft_c1": "روابط سريعة",
+    "ft_c1_links": [("الرئيسية", "index.html"), ("أمراض النبات", "amrad.html"),
+                    ("مكافحة الآفات", "enemies.html"), ("دليل المحاصيل", "crops.html"),
+                    ("مقالات", "articles.html")],
+    "ft_c2": "أقسام الموقع",
+    "ft_c2_links": [("مستحضرات المبيدات", "formulations.html"), ("إدارة المقاومة IRAC", "irac.html"),
+                    ("اسأل خبير", "https://wa.me/201101871185"), ("من نحن", "about.html"),
+                    ("تواصل", "https://wa.me/201101871185")],
+    "ft_c3": "خليك على اطلاع",
+    "ft_c3_p": "أحدث المقالات ونصائح الحقل على بريدك.",
+    "ft_nl_ph": "بريدك الإلكتروني",
+    "ft_nl_btn": "اشترك",
+    "copy": "© ٢٠٢٦ اجرو تيك جروب — جميع الحقوق محفوظة.",
+    "tags": ["احمِ المحاصيل", "انشر المعرفة", "غذّي المستقبل"],
 }
 
 ICONS = {
@@ -99,6 +111,9 @@ ICONS = {
     "shield": '<path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
     "check": '<path d="M5 12l4 4 9-9"/>',
     "head": '<path d="M4 13a8 8 0 0 1 16 0"/><rect x="2.5" y="13" width="4.5" height="7" rx="2"/><rect x="17" y="13" width="4.5" height="7" rx="2"/>',
+    "users": '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 5.6a3 3 0 0 1 0 5.8"/><path d="M17.5 14.2c2 .6 3.5 2.4 3.5 4.6"/>',
+    "globe": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.6 2.4 14.4 0 17M12 3.5c-2.4 2.6-2.4 14.4 0 17"/>',
+    "chart": '<path d="M4 20V10M10 20V5M16 20v-7M22 20H2"/>',
 }
 
 
@@ -108,7 +123,7 @@ def svg(name, size=18, sw=1.9):
 
 
 stats = "".join(
-    f'<div>{svg(["leaf","bug","flask","crop"][i],20,1.7)}<div><b>{n}</b><span>{l}</span></div></div>'
+    f'<div>{svg(["bug","chart","shield","users"][i],20,1.7)}<b>{n}</b><span>{l}</span></div>'
     for i, (n, l) in enumerate(T["stats"]))
 
 feats = "".join(
@@ -116,9 +131,8 @@ feats = "".join(
     for k, b, s in T["feats"])
 
 cards = ""
-for i, (name, desc, href, img, ic) in enumerate(T["cards"]):
-    cls = "v2-card"
-    cards += (f'<a class="{cls}" href="{href}"><div class="th"><img src="{img}" alt="{name}" loading="lazy"></div>'
+for name, desc, href, img, ic in T["cards"]:
+    cards += (f'<a class="v2-card" href="{href}"><div class="th"><img src="{img}" alt="{name}" loading="lazy"></div>'
               f'<div class="bd"><span class="ic">{svg(ic,14,2)}</span><b>{name}</b>'
               f'<span class="d">{desc}</span><span class="go">{T["card_go"]}</span></div></a>')
 cards += (f'<a class="v2-cta" href="https://wa.me/201101871185"><img src="{T["cta_img"]}" alt="" loading="lazy">'
@@ -143,7 +157,7 @@ HTML = f"""<!DOCTYPE html>
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <link rel="stylesheet" href="fonts/serif.css?v=1">
 <link rel="stylesheet" href="shop.css?v=3">
-<link rel="stylesheet" href="home-v2.css?v=1">
+<link rel="stylesheet" href="home-v2.css?v=3">
 </head>
 <body class="sr">
 
@@ -179,7 +193,7 @@ HTML = f"""<!DOCTYPE html>
           <a class="v2-btn-o" href="amrad.html">{T["btn1"]}
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
           </a>
-          <a class="v2-btn-w" href="camera.html"><span class="pl">{svg("cam",13,2)}</span>{T["btn2"]}</a>
+          <a class="v2-btn-w" href="enemies.html"><span class="pl">{svg("leaf",13,2)}</span>{T["btn2"]}</a>
         </div>
         <div class="v2-stats">{stats}</div>
       </div>
@@ -187,25 +201,27 @@ HTML = f"""<!DOCTYPE html>
   </div>
 </section>
 
-<!-- ===== features ===== -->
+<!-- ===== شريط الثقة ===== -->
 <div class="v2-wrap" style="position:relative;z-index:5">
   <div class="v2-feats">{feats}</div>
 </div>
 
-<!-- ===== founder + cards ===== -->
+<!-- ===== المؤسس + الكروت ===== -->
 <section class="v2-founder">
   <div class="v2-wrap">
     <div class="v2-fgrid">
       <div class="v2-founder-side">
         <div class="v2-photo">
           <img src="{T["photo"]}" alt="م. كريم ربيع — مؤسس اجرو تيك جروب">
-          <div class="plate"><b>{T["f_sign"]}</b><span>{T["f_role"]}</span></div>
+          <div class="plate"><b>{T["plate_b"]}</b><span>{T["plate_s"]}</span></div>
         </div>
         <div class="v2-ftxt">
           <span class="kick">{T["f_kick"]}</span>
           <h2>{T["f_h2"]}</h2>
           <p>{T["f_p"]}</p>
           <ul>{lis}</ul>
+          <div class="v2-sign"><b>{T["f_sign"]}</b></div>
+          <p class="v2-note">{T["f_note"]}</p>
         </div>
       </div>
       <div class="v2-cards">{cards}</div>
@@ -215,7 +231,7 @@ HTML = f"""<!DOCTYPE html>
 
 </main>
 
-<!-- ===== footer ===== -->
+<!-- ===== الفوتر ===== -->
 <footer class="v2-ft">
   <div class="v2-wrap">
     <div class="v2-ft-grid">
@@ -225,11 +241,17 @@ HTML = f"""<!DOCTYPE html>
           <div><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></div>
         </div>
         <p class="slogan">{T["ft_slogan"]}</p>
-        <p class="slogan" style="margin-top:8px;color:#9DBB86">{T["ft_owner"]}</p>
       </div>
       <div><h3>{T["ft_c1"]}</h3>{links(T["ft_c1_links"])}</div>
       <div><h3>{T["ft_c2"]}</h3>{links(T["ft_c2_links"])}</div>
-      <div><h3>{T["ft_c3"]}</h3>{links(T["ft_c3_links"])}</div>
+      <div>
+        <h3>{T["ft_c3"]}</h3>
+        <p class="nl-p">{T["ft_c3_p"]}</p>
+        <form class="nl" onsubmit="return false">
+          <input type="email" placeholder="{T["ft_nl_ph"]}" aria-label="{T["ft_nl_ph"]}">
+          <button type="button">{T["ft_nl_btn"]}</button>
+        </form>
+      </div>
     </div>
     <div class="bottom">
       <span>{T["copy"]}</span>
