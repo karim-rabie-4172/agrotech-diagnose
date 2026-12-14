@@ -5,6 +5,16 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/b43_sesame/manifest.csv', ''),
+    ('/tmp/b42_maize_msv/manifest.csv', ''),
+    ('/tmp/b41_banana_olive/manifest.csv', ''),
+    ('/tmp/b40_banana_cmv/manifest.csv', ''),
+    ('/tmp/b39_banana_papaya/manifest.csv', ''),
+    ('/tmp/b38_papaya/manifest.csv', ''),
+    ('/tmp/b37_mango/manifest.csv', ''),
+    ('/tmp/b36_cycas/manifest.csv', ''),
+    ('/tmp/b35_cactus/manifest.csv', ''),
+    ('/tmp/b34_faba_zucchini/manifest.csv', ''),
     ('/tmp/b55_squash_cucumber/manifest.csv', ''),
     ('/tmp/b54_melon_tomato/manifest.csv', ''),
     ('/tmp/b53_spinach/manifest.csv', ''),
@@ -104,7 +114,7 @@ def _norm(x):
 idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
 idxN = {(_norm(c['crop']), _norm(c['name'])): c for s in d['sections'] for c in s['cards']}
 
-SKIP_FILES = {'pumpkin_plectosporium_blight', 'pumpkin_virus', 'watermelon_downy_mildew', 'soy_rust', 'sugarcane_leaf_scald', 'wheat_loose_smut', 'roselle_leaf_spot1', 'chickpea_proliferation', 'banana_mosaic', 'tomato_alfalfa_mosaic', 'tomato_pvy', 'amrad-sugarcane-01-rust-1', 'amrad-sugarcane-01-rust-2', 'amrad-sugarcane-02-gumming-3', 'amrad-sugarcane-03-grassy-shoot-1', 'amrad-sugarcane-03-grassy-shoot-2', 'amrad-sugarcane-04-leaf-spots-1', 'amrad-sugarcane-04-leaf-spots-3', 'amrad-sugarcane-04-leaf-spots-5', 'guava_root_knot', 'amrad-ref-sugarcane-103-1', 'amrad-ref-sugarcane-105-2', 'amrad-ref-sugarcane-106-1', 'amrad-ref-sugarcane-99-3', 'faba-chocolate-spot', 'amrad-wheat-03-sooty-head-molds-1', 'amrad-g2-cabbage-18', 'amrad-ref-cotton-70-1', 'amrad-ref-cotton-70-2', 'amrad-ref-cotton-alt1', 'amrad-ref-cotton-alt2', 'amrad-ref-cotton-rh14', 'amrad-ref-cotton-rr18', 'amrad-ref-cotton-sl6', 'amrad-ref-cotton-sl7', 'watermelon-anthracnose', 'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
+SKIP_FILES = {'faba_bymv', 'sesame_bacterial_leaf_spot', 'pumpkin_plectosporium_blight', 'pumpkin_virus', 'watermelon_downy_mildew', 'soy_rust', 'sugarcane_leaf_scald', 'wheat_loose_smut', 'roselle_leaf_spot1', 'chickpea_proliferation', 'banana_mosaic', 'tomato_alfalfa_mosaic', 'tomato_pvy', 'amrad-sugarcane-01-rust-1', 'amrad-sugarcane-01-rust-2', 'amrad-sugarcane-02-gumming-3', 'amrad-sugarcane-03-grassy-shoot-1', 'amrad-sugarcane-03-grassy-shoot-2', 'amrad-sugarcane-04-leaf-spots-1', 'amrad-sugarcane-04-leaf-spots-3', 'amrad-sugarcane-04-leaf-spots-5', 'guava_root_knot', 'amrad-ref-sugarcane-103-1', 'amrad-ref-sugarcane-105-2', 'amrad-ref-sugarcane-106-1', 'amrad-ref-sugarcane-99-3', 'faba-chocolate-spot', 'amrad-wheat-03-sooty-head-molds-1', 'amrad-g2-cabbage-18', 'amrad-ref-cotton-70-1', 'amrad-ref-cotton-70-2', 'amrad-ref-cotton-alt1', 'amrad-ref-cotton-alt2', 'amrad-ref-cotton-rh14', 'amrad-ref-cotton-rr18', 'amrad-ref-cotton-sl6', 'amrad-ref-cotton-sl7', 'watermelon-anthracnose', 'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
 
 BY_FILE = {
     'corn-common-smut': ('الذرة', 'التفحم الشائع في الذرة'),
