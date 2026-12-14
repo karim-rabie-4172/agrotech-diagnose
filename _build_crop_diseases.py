@@ -62,6 +62,14 @@ SEV = {  # من الريفنس نفسه (بادجات الخطورة على ال
 }
 
 CARDS = {
+ 'potato': [
+  (9,  'شديد',  'Phytophthora infestans', 'فطري'),
+  (7,  'متوسط', 'Rhizoctonia solani', 'فطري'),
+  (11, 'شديد',  'Verticillium dahliae / Fusarium spp.', 'فطري'),
+  (8,  'متوسط', 'Alternaria solani', 'فطري'),
+  (1,  'متوسط', 'Streptomyces scabiei', 'بكتيري'),
+  (13, 'شديد',  'Pectobacterium atrosepticum', 'بكتيري'),
+ ],
  'tomato': [
   # idx في data/amrad/tomato.json , الخطورة من الريفنس , الاسم العلمي من الريبو
   (7,  'شديد',  'Alternaria solani', 'فطري'),
@@ -76,6 +84,23 @@ CARDS = {
 }
 
 CROPS = {
+ 'potato': dict(
+   out='potato-diseases.html', data='data/amrad/potato.json', hero='images/heroes/leaf-potato.jpg',
+   hero_credit='صورة الخلفية: Potato leaves — Namskar — CC BY 3.0 (Wikimedia Commons)',
+   title='أمراض البطاطس',
+   badge='مكتبة أمراض النبات · محاصيل حقلية',
+   lead='اتعرّف على أشهر أمراض البطاطس: الأعراض، المسبب، وخطوات المكافحة المتكاملة لحماية الدرنات والمحصول.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','المحاصيل'),(None,'أمراض البطاطس')],
+   crop_card=dict(crop_icon='images/heroes/leaf-potato.jpg', crop_name='البطاطس', crop_name_latin='Solanum tuberosum',
+                  crop_family='الباذنجانية', crop_family_latin='Solanaceae'),
+   stats=[('٣٤','مدخل مرض وآفة في مكتبة البطاطس','M9 12l2 2 4-4'),
+          ('٦','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة البطاطس',
+   full_index=('crop-potato.html','الفهرس الكامل لأمراض البطاطس — ٣٤ مدخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
  'tomato': dict(
    out='tomato-diseases.html', data='data/amrad/tomato.json', hero='images/heroes/leaf-tomato.jpg',
    hero_credit='صورة الخلفية: Tomato Plant Leaves 02 — Sabina Bajracharya — CC BY-SA 4.0 (Wikimedia Commons)',
@@ -173,7 +198,7 @@ def build(slug):
 <div class="shell-top">
 <div class="bar">
   <div class="wrap">
-    <div class="r">🌿 دليل ٢٠٢٥: ٢٤٤٩ مستحضر مسجّل — كل البيانات من توصيات لجنة المبيدات</div>
+    <div class="r">🌿 دليل ٢٠٢٦: ٢٤١٤ مستحضر مسجّل — كل البيانات من توصيات لجنة المبيدات</div>
     <div class="l">
       <a href="when.html">إمتى ترش؟</a>
       <a href="actives.html">دليل المستحضرات</a>

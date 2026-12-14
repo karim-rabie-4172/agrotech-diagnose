@@ -6,7 +6,7 @@
   function moveOut(){
     // بعض الصفحات القديمة بتحقن أدوات جوه الهيدر — ننقلها لتدفق الصفحة تحت الهيدر
     [].slice.call(el.children).forEach(function(c){
-      if(!c.classList || !c.classList.contains('hd')){ el.parentNode.insertBefore(c, el.nextSibling); }
+      if(!c.classList || !(c.classList.contains('hd') || c.classList.contains('bar'))){ el.parentNode.insertBefore(c, el.nextSibling); }
     });
   }
   moveOut();
