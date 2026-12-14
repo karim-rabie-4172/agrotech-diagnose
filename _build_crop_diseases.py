@@ -77,7 +77,8 @@ CARDS = {
 
 CROPS = {
  'tomato': dict(
-   out='tomato-diseases.html', data='data/amrad/tomato.json', hero='images/heroes/tomato.jpg',
+   out='tomato-diseases.html', data='data/amrad/tomato.json', hero='images/heroes/leaf-tomato.jpg',
+   hero_credit='صورة الخلفية: Tomato Plant Leaves 02 — Sabina Bajracharya — CC BY-SA 4.0 (Wikimedia Commons)',
    title='أمراض الطماطم',
    badge='مكتبة أمراض النبات · الخضروات',
    lead='اتعرّف على أشهر أمراض الطماطم في الحقل والصوبة: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي المحصول وتزوّد الإنتاجية.',
@@ -212,7 +213,7 @@ def build(slug):
 </div>
 
 <main>
-<section class="cd-hero">
+<section class="cd-hero" style="--hero-bg:url({esc(C['hero'])})">
   <div class="cd-wrap">
     <nav class="cd-crumb">{crumb}</nav>
     <div class="cd-hero-in">
@@ -272,7 +273,7 @@ def build(slug):
     </div>
 
     <p class="cd-note">{esc(C['notes'])}</p>
-    <p class="cd-credits"><b>مصادر الصور:</b> {credits}</p>
+    <p class="cd-credits"><b>مصادر الصور:</b> {credits} · {esc(C.get("hero_credit",""))}</p>
   </div>
 </section>
 </main>

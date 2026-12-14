@@ -118,7 +118,7 @@ def build():
 </div>
 
 <main>
-<section class="cd-hero">
+<section class="cd-hero" style="--hero-bg:url(images/hero-home.webp)">
   <div class="cd-wrap">
     <nav class="cd-crumb"><a href="index.html">الرئيسية</a><span class="sp">‹</span><a href="amrad.html">مكتبة أمراض النبات</a><span class="sp">‹</span><span class="cur">فهرس المحاصيل</span></nav>
     <div class="cd-hero-in">
