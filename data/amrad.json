@@ -14851,8 +14851,11 @@
      "control": "تقاوي سليمة، دورة زراعية، إزالة الأوراق والبقايا المصابة، ومسافات زراعة وتهوية. كمان: تجنب تكرار زراعة نفس المحصول في نفس الأرض سنتين ورا بعض، وحرق أو دفن بقايا المحصول المصاب بعد الحصاد بدل تركها في الحقل، وتنظيف أدوات الخدمة بين الخطوط.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/roselle_leaf_spot1.webp",
+      "images/amrad/roselle_leaf_spot2.webp"
+     ],
+     "img_src": "المصدر: Fungal Pathogens Associated with Roselle (Hibiscus sabdariffa) in Penang and Controls – MSc thesis, Universiti Sains Malaysia (Figure 2.2) — ص38"
     },
     {
      "name": "ذبول الفيوزاريوم",
@@ -15889,6 +15892,58 @@
       "images/amrad/watermelon_cysdv_field.webp"
      ],
      "img_src": "المصدر: Cucurbits Disease Guide (Santamaria Seeds) — ص77"
+    },
+    {
+     "name": "تعفن الجذور في الكركديه",
+     "crop": "الكركديه",
+     "sec": "fungal",
+     "kind": "مرض فطري",
+     "en": "Root rot of roselle",
+     "symptoms": "الجذور بتتحول بني غامق وبتلين، والقشرة بتتقشر، وساعات يظهر نمو فطري أبيض على سطح التربة حوالين الساق. النبات بيدبل تدريجياً، والنمو بيقف، والأوراق السفلية بتصفر. بيشتد في الأراضي الثقيلة اللي بتتجمع فيها المياه.",
+     "control": "صرف الحقل وتجنب الري الزائد، دورة زراعية، تقاوي وشتلات سليمة، وإزالة النباتات المصابة بجذورها من الحقل.",
+     "actives": [],
+     "note": "مفيش مستضر مسجّل بالاسم — راجع الملصق ورقم التسجيل قبل الرش.",
+     "src": "المصدر: Fungal Pathogens Associated with Roselle (Hibiscus sabdariffa) in Penang and Controls – MSc thesis, Universiti Sains Malaysia (Figure 2.2) — ص38",
+     "shared": "",
+     "reason": "",
+     "images": [],
+     "img_src": ""
+    },
+    {
+     "name": "تعفن واسمرار الساق في الكركديه",
+     "crop": "الكركديه",
+     "sec": "fungal",
+     "kind": "مرض فطري",
+     "en": "Stem rot of roselle",
+     "symptoms": "منطقة بنية-حمرا في الساق بتكبر لأعلى، والنسيج الداخلي بيسود وبيتحلل وبيبان مجوّف، وساعات بتظهر خطوط بنية في الحزم الوعائية. النبات المصاب بيدبل من فوق والساق ممكن تتكسر عند منطقة التعفن.",
+     "control": "زراعة في تربة جيدة الصرف وتجنب الجروح أثناء الخدمة، دورة زراعية، وإزالة النباتات المصابة وحرق البقايا.",
+     "actives": [],
+     "note": "مفيش مستضر مسجّل بالاسم — راجع الملصق ورقم التسجيل قبل الرش.",
+     "src": "المصدر: Fungal Pathogens Associated with Roselle (Hibiscus sabdariffa) in Penang and Controls – MSc thesis, Universiti Sains Malaysia (Figure 2.2) — ص38",
+     "shared": "",
+     "reason": "",
+     "images": [
+      "images/amrad/roselle_stem_rot.webp"
+     ],
+     "img_src": "المصدر: Fungal Pathogens Associated with Roselle (Hibiscus sabdariffa) in Penang and Controls – MSc thesis, Universiti Sains Malaysia (Figure 2.2) — ص38"
+    },
+    {
+     "name": "ذبول وتجعد الأوراق في الكركديه",
+     "crop": "الكركديه",
+     "sec": "fungal",
+     "kind": "مرض فطري",
+     "en": "Wilt and leaf curling of roselle",
+     "symptoms": "الأوراق بتدبل وبتتجعد من الحواف وبتاخد شكل ملتوٍ، والنبات بيدبل في عز النهار ويرجع شوية بالليل في أول الإصابة، وبعدها بيفضل ذابل. الحزم الوعائية في الساق بتبان بنية لو اتقطعت.",
+     "control": "تقاوي وشتلات سليمة، دورة زراعية مع محصول غير عائل، صرف كويس وتجنب الإجهاد المائي، وإزالة النباتات المصابة بدري.",
+     "actives": [],
+     "note": "مفيش مستضر مسجّل بالاسم — راجع الملصق ورقم التسجيل قبل الرش.",
+     "src": "المصدر: Fungal Pathogens Associated with Roselle (Hibiscus sabdariffa) in Penang and Controls – MSc thesis, Universiti Sains Malaysia (Figure 2.2) — ص38",
+     "shared": "",
+     "reason": "",
+     "images": [
+      "images/amrad/roselle_wilt.webp"
+     ],
+     "img_src": "المصدر: Fungal Pathogens Associated with Roselle (Hibiscus sabdariffa) in Penang and Controls – MSc thesis, Universiti Sains Malaysia (Figure 2.2) — ص38"
     }
    ]
   },

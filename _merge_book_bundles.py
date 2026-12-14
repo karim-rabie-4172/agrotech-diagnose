@@ -5,6 +5,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/ros/manifest.csv', ''),
     ('/tmp/nem1/package_nem_1/manifest.csv', ''),
     ('/tmp/b6c/manifest.csv', ''),
     ('/tmp/b7w/manifest.csv', ''),
@@ -140,6 +141,13 @@ ALIAS.update({
     ('بطيخ اللب', 'اصفرار فيروسي في الحقل (CYSDV)'): ('بطيخ اللب', 'الاصفرار والتقزم الفيروسي في بطيخ اللب (CYSDV)'),
 })
 
+ALIAS.update({
+    ('الكركديه', 'تبقع الأوراق (بقعة بحلقات متداخلة)'): ('الكركديه', 'تبقع الأوراق'),
+    ('الكركديه', 'تعفن الجذور'): ('الكركديه', 'تعفن الجذور في الكركديه'),
+    ('الكركديه', 'تعفن واسمرار الساق (داخل الساق)'): ('الكركديه', 'تعفن واسمرار الساق في الكركديه'),
+    ('الكركديه', 'ذبول وتجعد الأوراق'): ('الكركديه', 'ذبول وتجعد الأوراق في الكركديه'),
+})
+
 added = 0
 for man, book in BUNDLES:
     base = os.path.dirname(man)
@@ -169,7 +177,10 @@ for man, book in BUNDLES:
             src = 'المصدر: ' + cr
         name = os.path.splitext(os.path.basename(f))[0].lower().replace(' ', '-')
         out = 'images/amrad/%s.webp' % name
-        im = Image.open(p).convert('RGB')
+        try:
+            im = Image.open(p).convert('RGB')
+        except Exception as e:
+            print('SKIP-MISSING', p); continue
         if im.width > 800:
             im = im.resize((800, int(im.height * 800 / im.width)), Image.LANCZOS)
         im.save(os.path.join(ROOT, out), 'WEBP', quality=75, method=4)
