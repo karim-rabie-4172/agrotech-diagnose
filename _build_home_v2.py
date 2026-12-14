@@ -157,7 +157,7 @@ HTML = f"""<!DOCTYPE html>
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <link rel="stylesheet" href="fonts/serif.css?v=1">
 <link rel="stylesheet" href="shop.css?v=3">
-<link rel="stylesheet" href="home-v2.css?v=3">
+<link rel="stylesheet" href="home-v2.css?v=6">
 </head>
 <body class="sr">
 
