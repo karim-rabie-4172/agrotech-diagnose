@@ -151,6 +151,46 @@ footer b{color:#e9c96a}
 .kbc .kbh .kbb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;border-radius:0;margin:0}
 .kbc .kbh .kbg{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to bottom,rgba(14,53,39,.10) 0%,rgba(14,53,39,.38) 42%,rgba(14,53,39,.82) 78%,#0e3527 100%)}
 @media(max-width:900px){.kbc .kbh{aspect-ratio:16/7}}
+
+/* ================= GLASS THEME (c2) ================= */
+body{background:#061b14;color:#eaf3ed}
+body::before{content:"";position:fixed;inset:0;z-index:-2;background:
+ radial-gradient(1100px 560px at 82% -8%, #16543c 0%, rgba(22,84,60,0) 62%),
+ radial-gradient(900px 520px at 8% 18%, #0f4630 0%, rgba(15,70,48,0) 58%),
+ linear-gradient(180deg,#08281d 0%,#061c15 55%,#04130e 100%)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:url('images/hero-home2.webp') center/cover no-repeat;opacity:.075;filter:saturate(92%)}
+.sec.cream,.sec.white{background:transparent}
+h2.st,.sec h2{color:#f4faf6;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+p.sd{color:#cfe2d7;text-shadow:0 1px 2px rgba(0,0,0,.30)}
+.lbl{color:#f2d98f;background:rgba(233,201,106,.12);border-color:rgba(233,201,106,.38)}
+.kbc,.tool,.crow,.follow a,.reply,form.cf,.founder>div,.quick a{
+ background:linear-gradient(160deg,rgba(255,255,255,.11),rgba(255,255,255,.04));
+ border:1px solid rgba(233,201,106,.22);
+ -webkit-backdrop-filter:blur(12px) saturate(125%);backdrop-filter:blur(12px) saturate(125%);
+ box-shadow:0 24px 48px -34px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.14)}
+.kbc .kbg{background:linear-gradient(to bottom,rgba(10,38,28,.10) 0%,rgba(10,38,28,.38) 42%,rgba(10,38,28,.80) 78%,rgba(10,38,28,.96) 100%)}
+.kbc.compact .kbg{background:linear-gradient(to left,rgba(10,38,28,.10) 0%,rgba(10,38,28,.55) 62%,rgba(10,38,28,.94) 100%)}
+.kbc.compact .kbh{flex:0 0 34%;width:34%;aspect-ratio:16/6;margin:0;border-radius:14px}
+.kbc h3{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.kbc p{color:#d3e5da}
+.kbc .num small{color:#bcd3c5}
+.tool h3,.crow b,.follow a,.founder h3{color:#fff}
+.tool p,.crow span,.founder p{color:#cfe2d7}
+.tool .icb{background:rgba(233,201,106,.14);border-color:rgba(233,201,106,.32);color:#e9c96a}
+.tool .go{background:#e9c96a;color:#0b2e22}
+.follow a svg{color:#e9c96a}
+.crow .ic{color:#e9c96a;border-color:rgba(233,201,106,.35);background:rgba(233,201,106,.14)}
+.founder .role{color:#e9c96a}
+.quick a{color:#eaf3ed;-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.07)}
+.reply b,.reply span{color:#fff}
+.reply span{color:#cfe2d7}
+footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+@media(max-width:900px){
+ .kbc,.tool,.crow,.follow a,.reply,form.cf,.founder>div,.quick a{-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px)}
+ body::after{opacity:.07}
+ .kbc.compact .kbh{flex:1 1 100%;width:100%;aspect-ratio:16/6}
+ .kbc.compact{flex-wrap:wrap}
+}
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
 
@@ -201,7 +241,7 @@ footer b{color:#e9c96a}
     <a class="kbc" href="amrad.html"><span class="kbh"><img class="kbb" src="images/home/sec-amrad.webp" alt="أعراض مرض على ورقة" width="800" decoding="sync"><i class="kbg"></i></span><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20c-4 0-6-2.6-6-6 0-5 4-9 11-9 0 7-3.4 11-8 11z"/><path d="M7.5 20c1.5-4 4-7 8-9"/></svg></span><h3>أمراض المحاصيل</h3><p>أعراض بالصور وعلاج لكل محصول، من المراجع المسجّلة.</p><div class="num">١٦٣١<small>كارت</small></div><div class="tags"><span>فطرية</span><span>بكتيرية</span><span>فيروسية</span></div><div class="go">استكشف ←</div></a>
     <a class="kbc" href="amrad.html?sec=insects"><span class="kbh"><img class="kbb" src="images/home/sec-insects.webp" alt="إصابة حشرية على ورقة" width="800" decoding="sync"><i class="kbg"></i></span><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8a4 4 0 0 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M4 10h3M17 10h3M4 15h3M17 15h3M9 6 7.5 4M15 6l1.5-2"/></svg></span><h3>الحشرات والآفات</h3><p>الآفة ووصفها وأعراضها على النبات والعلاج.</p><div class="num">٣١<small>كارت</small></div><div class="tags"><span>حشرات</span><span>أكاروسات</span></div><div class="go">استكشف ←</div></a>
     <a class="kbc" href="products.html"><span class="kbh"><img class="kbb" src="images/home/sec-products.webp" alt="حقل طماطم" width="800" decoding="sync"><i class="kbg"></i></span><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5L5.4 17A3 3 0 0 0 8 21.5h8A3 3 0 0 0 18.6 17L14 8V3"/><path d="M7.5 15h9"/></svg></span><h3>المبيدات الزراعية</h3><p>المستحضرات المسجّلة والمواد الفعالة والجرعات.</p><div class="num">٢٤٤٩<small>مستحضر</small></div><div class="tags"><span>لجنة المبيدات</span><span>مواد فعالة</span></div><div class="go">استكشف ←</div></a>
-    <a class="kbc" href="deficiency.html"><span class="kbh"><img class="kbb" src="images/home/sec-deficiency.webp" alt="نقص حديد على ورقة" width="800" decoding="sync"><i class="kbg"></i></span><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/></svg></span><h3>نقص العناصر</h3><div class="num">٦٩٠<small>حالة</small></div><div class="go">استكشف ←</div></a>
+    <a class="kbc compact" href="deficiency.html"><span class="kbh"><img class="kbb" src="images/home/sec-deficiency.webp" alt="نقص حديد على ورقة" width="800" decoding="sync"><i class="kbg"></i></span><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/></svg></span><h3>نقص العناصر</h3><div class="num">٦٩٠<small>حالة</small></div><div class="go">استكشف ←</div></a>
   </div>
 </div></section>
 
