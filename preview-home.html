@@ -91,7 +91,6 @@ header .nav-quick{display:none!important}
 header .ag-srch{max-width:230px;margin:0 0 0 auto!important}
 header .ag-srch input{padding:7px 12px!important;font-size:12.5px!important}
 header .ag-srch button{padding:0 11px!important;font-size:12.5px!important}
-.hp-kb{margin-top:70px}
 @media(max-width:900px){header .ag-srch{display:none!important}.hp-kb{margin-top:0}}
 
 .ats-wrap,.qd-bar{display:none!important}
@@ -121,6 +120,38 @@ header form.ag-srch{display:none!important}
  .hp3{padding-bottom:0;background:#06261a}
  .hp3-stats{margin:0;padding:14px 18px 30px;background:#06261a;border-radius:0}
  .hp3-srch{max-width:none;margin-top:16px}
+}
+@media(max-width:700px){.kbc.compact{grid-column:auto;flex-direction:row}.kbc.compact img{width:72px;height:58px}}
+@media(max-width:900px){.kbg{grid-template-columns:1fr}.kbc.compact{flex-wrap:wrap}}
+
+.hp-kb{background:#f7f3e6;padding:34px 16px 44px;margin-top:64px}
+.hp-kb .kbin{max-width:1080px;margin:0 auto}
+.hp-kb .kblbl{display:inline-block;color:#8a6d1f;background:rgba(200,162,74,.14);border:1px solid rgba(200,162,74,.4);border-radius:999px;padding:5px 14px;font-size:12px;font-weight:900;margin:0 0 12px}
+.hp-kb h2{font-size:30px;line-height:1.45;color:#0b2e22;font-weight:900;margin:0 0 8px}
+.hp-kb .kbsub{color:#3d5c4c;font-size:14.5px;line-height:1.9;margin:0 0 22px;max-width:620px}
+.kbg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:stretch}
+.kbc{display:flex;flex-direction:column;padding:18px 16px 16px;border-radius:18px;background:linear-gradient(160deg,#0e3527,#0a2b1f);border:1px solid rgba(11,46,34,.22);text-decoration:none;color:#fff;box-shadow:0 16px 30px -26px rgba(11,46,34,.9)}
+.kbc .icb{width:44px;height:44px;border-radius:13px;background:rgba(233,201,106,.14);border:1px solid rgba(233,201,106,.36);display:flex;align-items:center;justify-content:center;color:#e9c96a;margin:0 0 12px}
+.kbc .icb svg{width:22px;height:22px}
+.kbc h3{font-size:18px;margin:0 0 6px;color:#fff;font-weight:900}
+.kbc p{font-size:12.5px;line-height:1.75;color:#c7dccf;margin:0 0 12px;min-height:44px}
+.kbc .num{font-size:27px;font-weight:900;color:#e9c96a;direction:rtl;line-height:1.2}
+.kbc .num small{font-size:12px;font-weight:800;color:#a9c3b3;margin-inline-start:5px}
+.kbc .tags{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0}
+.kbc .tags span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:3px 9px;font-size:11px;font-weight:800;color:#dcebe1}
+.kbc .go{margin-top:14px;align-self:flex-start;background:#e9c96a;color:#0b2e22;border-radius:999px;padding:8px 16px;font-size:12.5px;font-weight:900}
+.kbc.compact{grid-column:1 / -1;flex-direction:row;align-items:center;gap:16px;padding:12px 16px}
+.kbc.compact .icb{margin:0;flex:0 0 auto;width:38px;height:38px}
+.kbc.compact h3{margin:0;font-size:16px;flex:0 0 auto}
+.kbc.compact p{display:none}
+.kbc.compact .num{font-size:19px;margin:0;flex:0 0 auto}
+.kbc.compact .tags{display:none}
+.kbc.compact .go{margin:0;padding:7px 14px;flex:0 0 auto}
+@media(max-width:900px){
+ .hp-kb{margin-top:0;padding:26px 16px 34px}
+ .hp-kb h2{font-size:23px}
+ .kbg{grid-template-columns:1fr}
+ .kbc.compact{flex-wrap:wrap;gap:10px}
 }
 </style>
 </head>
@@ -397,10 +428,10 @@ html,body{max-width:100%;overflow-x:hidden}
     <a href="crops.html"><span class="t"><b>٦٩</b><i>محصول</i></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14C12 9 8 7 4 7c0 5 3.4 7 8 7z"/><path d="M12 14c0-4 3.2-6 7-6 0 4-3 6-7 6z"/></svg></span></a>
     <a href="actives.html"><span class="t"><b>٢٣٠</b><i>مادة فعالة</i></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5L5.4 17A3 3 0 0 0 8 21.5h8A3 3 0 0 0 18.6 17L14 8V3"/><path d="M7.5 15h9"/></svg></span></a>
     <a href="products.html"><span class="t"><b>٢٤٤٩</b><i>مستحضر مسجّل</i></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9 10h6M9 14h6M9 18h3"/></svg></span></a>
-    <a href="deficiency.html"><span class="t"><b>٦٩٠</b><i>حالة نقص عناصر</i></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/></svg></span></a>
+    <a href="camera.html?v=567"><span class="t"><b>٢٤/٧</b><i>مساعد ذكي</i></span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-8.5 8.3 9 9 0 0 1-3.9-.9L4 20l1.2-3.6A8 8 0 0 1 4 11.5 8.4 8.4 0 0 1 12.5 3.2 8.4 8.4 0 0 1 21 11.5z"/></svg></span></a>
   </div>
 
-<section class="hp-kb"><div class="kbin"><span class="kblbl">قاعدة المعرفة</span><h2>اكتشف قاعدة بياناتنا</h2><p class="kbsub">كل حاجة عن أمراض المحاصيل والنقص والمواد الفعالة المسجّلة، في مكان واحد وبتدور فيها بالعربي.</p><div class="kbg"><a class="kbc" href="amrad.html"><img src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="أمراض المحاصيل" width="800" height="600" loading="lazy" decoding="async"><div class="ov"></div><div class="in"><h3>أمراض المحاصيل</h3><p>أعراض بالصور وعلاج لكل محصول، من المراجع المسجّلة.</p><div class="num">١٦٣١<small>كارت</small></div><div class="tags"><span>فطرية</span><span>بكتيرية</span><span>فيروسية</span><span>فسيولوجية</span></div><div class="go">استكشف ←</div></div></a><a class="kbc" href="deficiency.html"><img src="images/cards/carrot--disease-carrot-powdery-mildew.jpg" alt="نقص العناصر" width="800" height="600" loading="lazy" decoding="async"><div class="ov"></div><div class="in"><h3>نقص العناصر</h3><p>اعرف النقص من شكل الورقة، والعلاج بالجرعة.</p><div class="num">٦٩٠<small>كارت</small></div><div class="tags"><span>عناصر كبرى</span><span>عناصر صغرى</span></div><div class="go">استكشف ←</div></div></a><a class="kbc" href="actives.html"><img src="images/heroes/cucumber.jpg" alt="المواد الفعالة" width="800" height="600" loading="lazy" decoding="async"><div class="ov"></div><div class="in"><h3>المواد الفعالة</h3><p>كل مادة فعالة ومجموعتها ومستحضراتها المسجّلة.</p><div class="num">٢٣٠<small>مادة</small></div><div class="tags"><span>مبيدات حشرية</span><span>فطرية</span><span>حشائش</span></div><div class="go">استكشف ←</div></div></a><a class="kbc" href="products.html"><img src="images/heroes/tomato.jpg" alt="المستحضرات المسجّلة" width="800" height="600" loading="lazy" decoding="async"><div class="ov"></div><div class="in"><h3>المستحضرات المسجّلة</h3><p>بيانات المستحضر وتركيزه وجهة التسجيل.</p><div class="num">٢٤٤٩<small>مستحضر</small></div><div class="tags"><span>لجنة المبيدات</span><span>معتمد</span></div><div class="go">استكشف ←</div></div></a></div></div></div></section>
+<section class="hp-kb"><div class="kbin"><span class="kblbl">قاعدة المعرفة</span><h2>اكتشف قاعدة بياناتنا</h2><p class="kbsub">كل حاجة عن أمراض المحاصيل والنقص والمواد الفعالة المسجّلة، في مكان واحد وبتدور فيها بالعربي.</p><div class="kbg"><a class="kbc" href="amrad.html"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20c-4 0-6-2.6-6-6 0-5 4-9 11-9 0 7-3.4 11-8 11z"/><path d="M7.5 20c1.5-4 4-7 8-9"/></svg></span><div class="in"><h3>أمراض المحاصيل</h3><p>أعراض بالصور وعلاج لكل محصول، من المراجع المسجّلة.</p><div class="num">١٦٣١<small>كارت</small></div><div class="tags"><span>فطرية</span><span>بكتيرية</span><span>فيروسية</span></div><div class="go">استكشف ←</div></div></a><a class="kbc" href="amrad.html?sec=insects"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8a4 4 0 0 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M4 10h3M17 10h3M4 15h3M17 15h3M9 6 7.5 4M15 6l1.5-2"/></svg></span><div class="in"><h3>الحشرات والآفات</h3><p>الآفة ووصفها وأعراضها على النبات والعلاج.</p><div class="num">٣١<small>كارت</small></div><div class="tags"><span>حشرات</span><span>أكاروسات</span></div><div class="go">استكشف ←</div></div></a><a class="kbc" href="products.html"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5L5.4 17A3 3 0 0 0 8 21.5h8A3 3 0 0 0 18.6 17L14 8V3"/><path d="M7.5 15h9"/></svg></span><div class="in"><h3>المبيدات الزراعية</h3><p>المستحضرات المسجّلة والمواد الفعالة والجرعات.</p><div class="num">٢٤٤٩<small>مستحضر</small></div><div class="tags"><span>لجنة المبيدات</span><span>مواد فعالة</span></div><div class="go">استكشف ←</div></div></a><a class="kbc compact" href="deficiency.html"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/></svg></span><div class="in"><h3>نقص العناصر</h3><p>اعرف النقص من شكل الورقة والعلاج بالجرعة.</p><div class="num">٦٩٠<small>حالة</small></div><div class="tags"><span>عناصر كبرى</span><span>عناصر صغرى</span></div><div class="go">استكشف ←</div></div></a></div></div></section>
 
 <section class="hp-sec" id="hp-about" style="background:#f7f5ee;padding:24px 16px 6px"><a id="about"></a>
     <h2 class="hp-h2">اجرو تيك جروب</h2>
