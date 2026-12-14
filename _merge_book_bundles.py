@@ -12,6 +12,8 @@ BUNDLES = [
     ('/tmp/b_fruit4/package_fruit_4/manifest.csv', 'الفاكهة'),
     ('/tmp/b_fruit5/package_fruit_5/manifest.csv', 'الفاكهة'),
     ('/tmp/b_batch5/manifest.csv', ''),
+    ('/tmp/b_veg7/package_veg_7/manifest.csv', 'الخض'),
+
     ('/tmp/b_veg6/package_veg_6/manifest.csv', 'الخض'),
 
     ('/tmp/b_veg5/package_veg_5/manifest.csv', 'الخض'),
