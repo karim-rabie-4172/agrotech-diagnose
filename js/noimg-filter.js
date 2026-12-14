@@ -98,7 +98,6 @@
       note.hidden = !n;
     }
     paint();
-    if (/[?&]noimg=1/.test(location.search)) btn.click();
     btn.addEventListener('click', function () {
       var on = btn.getAttribute('aria-pressed') !== 'true';
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
@@ -106,6 +105,8 @@
       applyFilter(on);
       if (on) btn.scrollIntoView({ block: 'start', behavior: 'smooth' });
     });
+    if (/[?&]noimg=1/.test(location.search)) btn.click();
+
   }
 
   function start() {
