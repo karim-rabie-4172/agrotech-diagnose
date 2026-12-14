@@ -6720,8 +6720,10 @@
      "control": "أصناف مقاومة، تقليل الكثافة، ودورة زراعية. تسميد نيتروجيني متوازن (الزيادة بتزود الحساسية)، ومتابعة الحقل أسبوعياً من أول ظهور الأعراض. ري في الصباح الباكر وتجنب الرش العلوي، وتقليل فترات بلل الأوراق.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": "المصدر: جامعة ولاية بنسلفانيا"
+     "images": [
+      "images/amrad/chickpea_powdery_mildew.webp"
+     ],
+     "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Nene et al., 2012) — ص25"
     },
     {
      "name": "الذبول الفيرتيسيليومي في الحمص",
@@ -6904,9 +6906,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/chickpea-sclerotinia-collar-rot.webp"
+      "images/amrad/chickpea-sclerotinia-collar-rot.webp",
+      "images/amrad/chickpea_sclerotinia_stem_rot.webp"
      ],
-     "img_src": "المصدر: NDSU Extension — Chickpea Disease Diagnostic Series · <a href=\"https://www.ndsu.edu/agriculture/extension/publications/chickpea-disease-diagnostic-series\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
+     "img_src": "المصدر: NDSU Extension — Chickpea Disease Diagnostic Series · <a href=\"https://www.ndsu.edu/agriculture/extension/publications/chickpea-disease-diagnostic-series\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Nene et al., 2012) — ص27"
     },
     {
      "name": "عفن القدم في الحمص",
@@ -6998,8 +7001,10 @@
      "control": "تقاوي سليمة، دورة زراعية، التخلص من البقايا المصابة، وتقليل الرطوبة حول النبات. أصناف مقاومة أو متحملة للمرض، ومسافات زراعة كافية تسمح بتهوية الحقل وتقليل الرطوبة على الأوراق. إزالة الأوراق والنباتات المصابة وتدميرها بعيداً عن الحقل، ودفن مخلفات المحصول بعد الحصاد.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/chickpea_fusarium_wilt.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Nene et al., 2012) — ص30"
     },
     {
      "name": "لفحة الكوليتوتريكوم في الحمص",
@@ -7013,8 +7018,10 @@
      "control": "الزراعة في الميعاد المناسب (تجنب الزراعة المبكرة في الحرارة العالية)، تقاوي سليمة، دورة زراعية، والتخلص من البقايا.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/chickpea_colletotrichum_blight.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Nene et al., 2012) — ص21"
     },
     {
      "name": "أعفان الثمار",
@@ -7029,9 +7036,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut-stem-pod-rot.webp"
+      "images/amrad/peanut-stem-pod-rot.webp",
+      "images/amrad/groundnut_pod_rot.webp"
      ],
-     "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
+     "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص57"
     },
     {
      "name": "اعفان الجذور وموت البادرات",
@@ -7072,9 +7080,10 @@
      "note": "",
      "images": [
       "images/amrad/peanut-seedling-rot.webp",
-      "images/amrad/peanut_seedling_disease.webp"
+      "images/amrad/peanut_seedling_disease.webp",
+      "images/amrad/groundnut_crown_rot.webp"
      ],
-     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص37 + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
+     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص37 + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص39"
     },
     {
      "name": "الأنثراكنوز في الفول السوداني",
@@ -7089,9 +7098,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut_anthracnose.webp"
+      "images/amrad/peanut_anthracnose.webp",
+      "images/amrad/groundnut_anthracnose.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص31"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص31 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص31"
     },
     {
      "name": "التبقع الشبكي في الفول السوداني",
@@ -7106,9 +7116,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut-web-blotch.webp"
+      "images/amrad/peanut-web-blotch.webp",
+      "images/amrad/groundnut_web_blotch.webp"
      ],
-     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
+     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص17"
     },
     {
      "name": "التبقع المتأخر في الفول السوداني",
@@ -7285,9 +7296,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut-early-leaf-spot.webp"
+      "images/amrad/peanut-early-leaf-spot.webp",
+      "images/amrad/groundnut_cercospora_leaf_spot.webp"
      ],
-     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
+     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص11"
     },
     {
      "name": "أعفان الجذور وموت البادرات",
@@ -9931,8 +9943,10 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/sugarcane_rhizome_root_rot.webp"
+     ],
+     "img_src": "المصدر: TNAU — Diseases of Field Crops and Their Management (Tamil Nadu Agricultural University) — ص85 (Rhizome rot, Pythium)"
     },
     {
      "name": "الأنثراكنوز (تساقط الثمار)",
@@ -13623,8 +13637,10 @@
      "control": "إزالة الأوراق المصابة والمتساقطة، وتقليم لتحسين التهوية، وتجنب الري العلوي. زراعيًا: تقليم لفتح قلب الشجرة وتحسين التهوية ودخول الشمس، وضبط الري بالتنقيط بدون رش علوي، وإزالة الأوراق والثمار المصابة من البستان، وتسميد متوازن بدون إفراط نيتروجين، وزراعة بمسافات كافية.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/pomegranate_anthracnose_leaf_spot.webp"
+     ],
+     "img_src": "المصدر: UF/IFAS — Pomegranate Diseases (PP349), University of Florida — ص2 (Figure 3)"
     },
     {
      "name": "البياض الدقيقي",
@@ -13804,8 +13820,7 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/amrad-pea-p48.webp",
-      "images/amrad/pea-powdery-mildew.webp"
+      "images/amrad/amrad-pea-p48.webp"
      ],
      "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: أمراض النبات · الخض — ص48 + المصدر: NDSU Extension (North Dakota State University) · <a href=\"https://www.ndsu.edu/agriculture/sites/default/files/2025-06/rgb_p08-1_powdery_mildew.jpg\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: NDSU Extension (North Dakota State University) · <a href=\"https://www.ndsu.edu/agriculture/extension/publications/pea-disease-diagnostic-series\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
@@ -13858,8 +13873,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-pea-p50.webp",
-      "images/amrad/pea-white-mold.webp"
+      "images/amrad/amrad-pea-p50.webp"
      ],
      "img_src": "المصدر: أمراض النبات · الخض — ص50 + المصدر: NDSU Extension (North Dakota State University) · <a href=\"https://www.ndsu.edu/agriculture/sites/default/files/2025-06/rgb_p11-2_white_mold.jpg\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: NDSU Extension (North Dakota State University) · <a href=\"https://www.ndsu.edu/agriculture/extension/publications/pea-disease-diagnostic-series\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
@@ -17016,8 +17030,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-strawberry-p159.webp",
-      "images/amrad/bacterial-spot-strawberry.webp"
+      "images/amrad/amrad-strawberry-p159.webp"
      ],
      "img_src": "المصدر: دليل جامعة ولاية مسيسيبي + المصدر: أمراض النبات · الفاكهة — ص159 + المصدر: Cornell Berry Tool (Cornell University) · <a href=\"https://blogs.cornell.edu/berrytool/files/2016/12/strals12a-opt-1xjpu9w.jpg\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: Cornell Berry Tool (Cornell University) · <a href=\"https://blogs.cornell.edu/berrytool/strawberries/strawberries-angular-leaf-spot/\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
@@ -17139,7 +17152,7 @@
      "images": [
       "images/amrad/chickpea_bacterial_blight.webp"
      ],
-     "img_src": "المصدر: دليل جامعة ولاية مسيسيبي + المصدر: ICRISAT — Chickpea Diseases (Information Bulletin 28) — ص42"
+     "img_src": "المصدر: دليل جامعة ولاية مسيسيبي + المصدر: ICRISAT — Chickpea Diseases (Information Bulletin 28) — ص42 + المصدر: ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Nene et al., 2012) — ص42"
     },
     {
      "name": "الذبول البكتيري في الفول السوداني",
@@ -17154,9 +17167,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut_bacterial_wilt.webp"
+      "images/amrad/peanut_bacterial_wilt.webp",
+      "images/amrad/groundnut_bacterial_wilt.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص59"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص59 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص59"
     },
     {
      "name": "الاصفرار القمي في عباد الشمس",
@@ -18309,9 +18323,10 @@
      "shared": "",
      "reason": "",
      "images": [
-      "images/amrad/tomato_bacterial_spot.webp"
+      "images/amrad/tomato_bacterial_spot.webp",
+      "images/amrad/tomato_bacterial_leaf_spot.webp"
      ],
-     "img_src": "المصدر: Purdue University — Vegetable Crops Disease Photos (ag.purdue.edu) — bacterial-spot-of-tomato"
+     "img_src": "المصدر: Purdue University — Vegetable Crops Disease Photos (ag.purdue.edu) — bacterial-spot-of-tomato + المصدر: Queensland DPI / Hort Innovation — Guide to understanding and managing bacterial diseases affecting Australian vegetable crops (2022) — ص17 (Bacterial leaf spot in Solanaceae)"
     }
    ]
   },
@@ -18418,8 +18433,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-citrus-p240.webp",
-      "images/amrad/virus-tristeza-citrus.webp"
+      "images/amrad/amrad-citrus-p240.webp"
      ],
      "img_src": "المصدر: أمراض النبات · الفاكهة — ص240 + المصدر: UC IPM (UC ANR) · <a href=\"https://ipm.ucanr.edu/PMG/IMAGES/T/D-CI-TRIV-MO.002.jpg\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: UC IPM (UC ANR) · <a href=\"https://ipm.ucanr.edu/PMG/T/D-CI-TRIV-MO.002.html\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
@@ -18625,8 +18639,10 @@
      "control": "مفيش مستحضر يقتل الفيروس نفسه — اللي بيتكافح هو الناقل: المنّ والذبابة البيضاء والتربس، من أول الشتلة وبانتظام. ومعاه: أصناف مقاومة أو متحملة؛ إزالة النباتات المصابة فوراً وحرقها؛",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/tomato_amv_leaf.webp"
+     ],
+     "img_src": "المصدر: UC IPM — Alfalfa Mosaic / Tomato (ipm.ucanr.edu/agriculture/tomato/alfalfa-mosaic) — صورة D-TO-AFMV-FO.011"
     },
     {
      "name": "فيروس موزايك الخيار",
@@ -18798,9 +18814,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/chickpea_lnyv.webp"
+      "images/amrad/chickpea_lnyv.webp",
+      "images/amrad/chickpea_necrotic_yellows.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Chickpea Diseases (Information Bulletin 28) — ص49"
+     "img_src": "المصدر: ICRISAT — Chickpea Diseases (Information Bulletin 28) — ص49 + المصدر: ICRISAT — Field Diagnosis of Chickpea Diseases and their Control (Nene et al., 2012) — ص49"
     },
     {
      "name": "الورقة الرفيعة (Narrow leaf) الفيروسية في الحمص",
@@ -18851,9 +18868,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut_clump.webp"
+      "images/amrad/peanut_clump.webp",
+      "images/amrad/groundnut_clump.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص65"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص65 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص65"
     },
     {
      "name": "فيروس الموزاييك (Peanut mottle) في الفول السوداني",
@@ -18868,9 +18886,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut_mottle_virus.webp"
+      "images/amrad/peanut_mottle_virus.webp",
+      "images/amrad/groundnut_mottle.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص62"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص62 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص63"
     },
     {
      "name": "فيروس تقزم وموت البراعم (Peanut bud necrosis) في الفول السوداني",
@@ -18902,9 +18921,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut_witches_broom.webp"
+      "images/amrad/peanut_witches_broom.webp",
+      "images/amrad/groundnut_witches_broom.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص77"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص77 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص77"
     },
     {
      "name": "فيروسات عباد الشمس (موزاييك/تبرقش)",
@@ -19336,8 +19356,7 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-banana-p249.webp",
-      "images/amrad/virus-bunchy-top-banana.webp"
+      "images/amrad/amrad-banana-p249.webp"
      ],
      "img_src": "المصدر: أمراض النبات · الفاكهة — ص249 + المصدر: University of Hawaii CTAHR (S. Nelson) · <a href=\"https://www3.ctahr.hawaii.edu/nelsons/glossary/images/Bunchy_top/bbtv600.jpg\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: University of Hawaii CTAHR (S. Nelson) · <a href=\"https://www3.ctahr.hawaii.edu/nelsons/glossary/Bunchy_top.htm\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
@@ -19698,9 +19717,10 @@
      "actives": [],
      "note": "لا مواد فعالة (فيروس).",
      "images": [
-      "images/amrad/peanut_rosette.webp"
+      "images/amrad/peanut_rosette.webp",
+      "images/amrad/groundnut_rosette.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص70"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص70 + المصدر: TNAU — Diseases of Field Crops and Their Management (Tamil Nadu Agricultural University) — ص109 (Groundnut rosette)"
     },
     {
      "name": "نخر الساق",
@@ -20039,8 +20059,10 @@
      "control": "دورة زراعية طويلة، تجنب تكرار الفول السوداني في نفس الأرض، حرث وتشميس التربة، وتقليل الإجهاد المائي. متابعة التغذية الورقية والتوازن بين العناصر لتفادي الاضطرابات الفسيولوجية. ضبط مواعيد الزراعة والري والتسميد، وتجنب الإجهاد المائي والحراري وقت التزهير والعقد.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/groundnut_chlorosis.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص83"
     },
     {
      "name": "نيماتودا تعقد الجذور",
@@ -20056,9 +20078,10 @@
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
       "images/amrad/peanut-root-knot.webp",
-      "images/amrad/peanut_root_knot.webp"
+      "images/amrad/peanut_root_knot.webp",
+      "images/amrad/groundnut_root_knot.webp"
      ],
-     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص79"
+     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص79 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص79"
     },
     {
      "name": "نيماتودا تقرح الجذور في الفول السوداني",
@@ -20073,9 +20096,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut_root_lesion.webp"
+      "images/amrad/peanut_root_lesion.webp",
+      "images/amrad/groundnut_root_lesion.webp"
      ],
-     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص81"
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص81 + المصدر: ICRISAT — Groundnut Diseases (Field Diagnosis / compendium, ICRISAT) — ص81"
     },
     {
      "name": "نيماتودا تعقد الجذور",
