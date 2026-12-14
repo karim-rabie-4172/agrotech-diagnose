@@ -55,7 +55,7 @@ CARDS = [
 
 cards = ""
 for code, name, desc, pts, tags, cnt in CARDS:
-    cards += (f'<article class="fg-card"><div class="hd"><span>{code}</span></div><div class="bd">'
+    cards += (f'<article class="fg-card"><div class="hd"><img src="images/form/{code.lower()}.webp" alt="{code} — {desc}" width="900" height="405" loading="lazy" decoding="async"></div><div class="bd">'
               f'<span class="code">{code}</span><b class="nm">{name}</b>'
               f'<span class="d">{desc}</span><ul>{"".join(f"<li>{p}</li>" for p in pts)}</ul>'
               f'<div class="tags">{"".join(f"<i>{t}</i>" for t in tags)}</div>'
@@ -106,7 +106,7 @@ HTML = f"""<!DOCTYPE html>
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <link rel="stylesheet" href="shop.css?v=3">
 <link rel="stylesheet" href="fonts/serif.css?v=1">
-<link rel="stylesheet" href="formulations.css?v=2">
+<link rel="stylesheet" href="formulations.css?v=3">
 </head>
 <body class="sr">
 

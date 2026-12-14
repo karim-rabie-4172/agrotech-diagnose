@@ -160,3 +160,8 @@
 .fg-ban .btn{background:linear-gradient(180deg,#E5C263,#C9A227);color:var(--fg-gold-ink);box-shadow:0 8px 18px -10px rgba(201,162,39,.85)}
 .fg-table th{background:#FBF7EA}
 .fg-table td.k{color:#8A6D12}
+
+/* ---- 2026-12-15: صور المستحضرات على الكروت (مقطوعة من الريفنس) ---- */
+.fg-card .hd{aspect-ratio:2.2/1;height:auto;background:#0B2E1A}
+.fg-card .hd img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
+.fg-card .hd::after{background:linear-gradient(180deg,rgba(11,46,26,.16),transparent 42%,rgba(11,46,26,.10))}
