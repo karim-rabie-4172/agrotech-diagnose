@@ -145,6 +145,11 @@ footer b{color:#e9c96a}
  .glass{padding:18px;border-radius:18px}
  .glass-stats .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+.kbc .kbb{display:block;width:100%;height:auto;aspect-ratio:16/6;object-fit:cover;border-radius:12px;margin:0 0 12px;background:#0a2b1f}
+.kbc.compact .kbb{flex:0 0 36%;width:36%;aspect-ratio:16/7;margin:0}
+@media(max-width:900px){.kbc.compact{flex-wrap:wrap}.kbc.compact .kbb{flex:1 1 100%;width:100%;aspect-ratio:16/6}}
+@media(max-width:900px){.kbc .kbb{aspect-ratio:16/7}}
 </style>
 </head><body>
 
@@ -192,10 +197,10 @@ footer b{color:#e9c96a}
   <h2 class="st">اكتشف قاعدة بياناتنا</h2>
   <p class="sd">كل حاجة عن أمراض المحاصيل والحشرات والمبيدات المسجّلة، في مكان واحد وبتدور فيها بالعربي.</p>
   <div class="kbg">
-    <a class="kbc" href="amrad.html"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20c-4 0-6-2.6-6-6 0-5 4-9 11-9 0 7-3.4 11-8 11z"/><path d="M7.5 20c1.5-4 4-7 8-9"/></svg></span><h3>أمراض المحاصيل</h3><p>أعراض بالصور وعلاج لكل محصول، من المراجع المسجّلة.</p><div class="num">١٦٣١<small>كارت</small></div><div class="tags"><span>فطرية</span><span>بكتيرية</span><span>فيروسية</span></div><div class="go">استكشف ←</div></a>
-    <a class="kbc" href="amrad.html?sec=insects"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8a4 4 0 0 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M4 10h3M17 10h3M4 15h3M17 15h3M9 6 7.5 4M15 6l1.5-2"/></svg></span><h3>الحشرات والآفات</h3><p>الآفة ووصفها وأعراضها على النبات والعلاج.</p><div class="num">٣١<small>كارت</small></div><div class="tags"><span>حشرات</span><span>أكاروسات</span></div><div class="go">استكشف ←</div></a>
-    <a class="kbc" href="products.html"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5L5.4 17A3 3 0 0 0 8 21.5h8A3 3 0 0 0 18.6 17L14 8V3"/><path d="M7.5 15h9"/></svg></span><h3>المبيدات الزراعية</h3><p>المستحضرات المسجّلة والمواد الفعالة والجرعات.</p><div class="num">٢٤٤٩<small>مستحضر</small></div><div class="tags"><span>لجنة المبيدات</span><span>مواد فعالة</span></div><div class="go">استكشف ←</div></a>
-    <a class="kbc compact" href="deficiency.html"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/></svg></span><h3>نقص العناصر</h3><div class="num">٦٩٠<small>حالة</small></div><div class="go">استكشف ←</div></a>
+    <a class="kbc" href="amrad.html"><img class="kbb" src="images/home/sec-amrad.webp" alt="أعراض مرض على ورقة" width="800" decoding="async"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20c-4 0-6-2.6-6-6 0-5 4-9 11-9 0 7-3.4 11-8 11z"/><path d="M7.5 20c1.5-4 4-7 8-9"/></svg></span><h3>أمراض المحاصيل</h3><p>أعراض بالصور وعلاج لكل محصول، من المراجع المسجّلة.</p><div class="num">١٦٣١<small>كارت</small></div><div class="tags"><span>فطرية</span><span>بكتيرية</span><span>فيروسية</span></div><div class="go">استكشف ←</div></a>
+    <a class="kbc" href="amrad.html?sec=insects"><img class="kbb" src="images/home/sec-insects.webp" alt="إصابة حشرية على ورقة" width="800" decoding="async"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8a4 4 0 0 1 8 0v6a4 4 0 0 1-8 0z"/><path d="M4 10h3M17 10h3M4 15h3M17 15h3M9 6 7.5 4M15 6l1.5-2"/></svg></span><h3>الحشرات والآفات</h3><p>الآفة ووصفها وأعراضها على النبات والعلاج.</p><div class="num">٣١<small>كارت</small></div><div class="tags"><span>حشرات</span><span>أكاروسات</span></div><div class="go">استكشف ←</div></a>
+    <a class="kbc" href="products.html"><img class="kbb" src="images/home/sec-products.webp" alt="حقل طماطم" width="800" decoding="async"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5L5.4 17A3 3 0 0 0 8 21.5h8A3 3 0 0 0 18.6 17L14 8V3"/><path d="M7.5 15h9"/></svg></span><h3>المبيدات الزراعية</h3><p>المستحضرات المسجّلة والمواد الفعالة والجرعات.</p><div class="num">٢٤٤٩<small>مستحضر</small></div><div class="tags"><span>لجنة المبيدات</span><span>مواد فعالة</span></div><div class="go">استكشف ←</div></a>
+    <a class="kbc compact" href="deficiency.html"><img class="kbb" src="images/home/sec-deficiency.webp" alt="نقص حديد على ورقة" width="800" decoding="async"><span class="icb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.2 6 10.2A6 6 0 0 1 6 13.2C6 9.2 12 3 12 3z"/></svg></span><h3>نقص العناصر</h3><div class="num">٦٩٠<small>حالة</small></div><div class="go">استكشف ←</div></a>
   </div>
 </div></section>
 
