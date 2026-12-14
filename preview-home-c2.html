@@ -130,7 +130,7 @@ footer b{color:#e9c96a}
 
 .heroC{position:relative;display:flex;align-items:center;min-height:min(80vh,690px);padding:56px 0;overflow:hidden;background:#0b2e22}
 .heroC-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.heroC-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,26,.35),rgba(6,38,26,.72))}
+.heroC-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,38,26,.08) 0%,rgba(6,38,26,.30) 34%,rgba(6,38,26,.78) 100%)}
 .heroC-in{position:relative;z-index:2;color:#fff;text-align:right}
 .glass{background:rgba(8,40,29,.62);border:1px solid rgba(255,255,255,.22);border-radius:24px;padding:26px;max-width:720px;-webkit-backdrop-filter:blur(14px) saturate(130%);backdrop-filter:blur(14px) saturate(130%);box-shadow:0 30px 60px -40px rgba(0,0,0,.9)}
 .glass .hero-d{color:#e8f1ea}
@@ -193,7 +193,7 @@ footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8
 }
 
 /* header + menu become green glass (no beige left) */
-.hd{background:rgba(9,36,26,.62);-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%);border-bottom:1px solid rgba(233,201,106,.22)}
+.hd{background:rgba(9,38,27,.14);-webkit-backdrop-filter:blur(10px) saturate(150%);backdrop-filter:blur(10px) saturate(150%);border-bottom:0;box-shadow:none}
 .brand b{color:#fff}
 .brand span{color:#b9d2c4}
 .hd nav a{color:#d9e8df}
@@ -325,7 +325,15 @@ a.crow:active,.follow a:active{transform:none;background:rgba(233,201,106,.24)}
 }
 
 /* header full-bleed, flush to page edges like the sheet */
-.hd{border-radius:0;margin:0;border-left:0;border-right:0}
+.hd{border-radius:0;margin:0;border:0;box-shadow:none}
+.hd nav a,.hd .brand b,.hd .brand span{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.65)}
+.hd nav a:hover{color:#ffe9a8}
+/* header overlaps the hero so the photo shows through the glass */
+.hd{position:fixed;top:0;right:0;left:0;width:100%;margin:0}
+.heroC{padding-top:122px}
+@media(max-width:900px){
+ .heroC{padding-top:78px}
+}
 .hd .wrap.hd-in{max-width:none;margin:0;padding:10px 16px;gap:14px}
 @media(max-width:900px){
  .hd .wrap.hd-in{padding:8px 10px;gap:8px}
