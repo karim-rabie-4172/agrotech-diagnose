@@ -184,7 +184,6 @@ HTML = f"""<!DOCTYPE html>
           <h2>{T["f_h2"]}</h2>
           <p>{T["f_p"]}</p>
           <ul>{lis}</ul>
-          <div class="v2-sign"><b>{T["f_sign"]}</b><span>{T["f_role"]}</span></div>
         </div>
       </div>
       <div class="v2-cards">{cards}</div>
