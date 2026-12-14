@@ -1,6 +1,6 @@
 {
  "note": "صور الحشائش من ويكيميديا كومنز بترخيص مذكور لكل صورة. بيانات المكافحة من جداول بيانات الموقع (حشائش كل محصول).",
- "count": 25,
+ "count": 26,
  "species": [
   {
    "id": "barnyardgrass",
@@ -8376,6 +8376,27 @@
       }
      ],
      "total": 14
+    }
+   ]
+  },
+  {
+   "id": "rice-flatsedge",
+   "ar": "العجيرة",
+   "en": "Smallflower umbrella sedge",
+   "latin": "Cyperus difformis",
+   "cat": "سعدية",
+   "img": "images/weeds/rice-cyperus-difformis-plant.jpg",
+   "credit": "أرشيف صور الموقع",
+   "license": "",
+   "licurl": "",
+   "source": "",
+   "crops": [
+    {
+     "crop": "الأرز",
+     "category": "حشائش الأرز",
+     "specific": true,
+     "products": [],
+     "total": 0
     }
    ]
   }

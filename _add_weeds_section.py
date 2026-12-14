@@ -174,6 +174,12 @@ CONTENT['Echinochloa colona'] = dict(
  cultural='تسوية الأرض وضبط الري لتقليل الأماكن الغرقانة، ومرقد نظيف، ودورة زراعية.',
  manual='نقاوة البؤر الأولى قبل التزهير.',
  mechanical='عزق بين السطور وتنظيف المساقي وآلات الحرث بين الحقول.')
+CONTENT['Cyperus difformis'] = dict(
+ cycle='حولية',
+ desc='سعدية حولية بتطلع من بذور في التربة الغرقانة، ساقها مثلثة وأوراقها رفيعة، وبتعمل نورة خضرا مدورة على شكل مظلة صغيرة. من أشهر حشائش الأرز في الحقل والمشتل، وبتزحم الشتلات في أول الموسم وبتقلل التفريع.',
+ cultural='تقاوي أرز نظيفة، وتجهيز مرقد مستوي وضبط منسوب الماء، ودورة زراعية، وتقليل نقل الطين والمعدات بين الحقول.',
+ manual='نقاوة يدوية في المشتل وفي البؤر الأولى قبل التزهير.',
+ mechanical='تنظيف المساقي والجسور، وغربلة التقاوي، وتنظيف المعدات بين الحقول.')
 CONTENT['Sorghum halepense'] = dict(
  cycle='معمرة',
  desc='نجيلة معمرة قوية بريزومات (سوق أرضية) بتمتد تحت التربة، وسنبلتها مفتوحة كبيرة، وبتطلع أطول من كتير من المحاصيل. الحرث بيقطع الريزومات وكل قطعة بتطلّع نبات جديد، فبتزيد بدل ما تقل.',
@@ -219,6 +225,46 @@ COMP = {
  's metolachlor': ('إس-ميتولاكور', 'soil'),
  'rimsulfuron': ('ريمسلفورون', 'bl_post'),
 }
+
+
+# مواد فعالة إضافية (محاصيل تانية: أرز، بنجر، ذرة، فول صويا، بطاطا…)
+MORE = {
+ 'glyphosate isopropylammonium': ('جليفوسات', 'nonselect'), 'glyphosate ammonium': ('جليفوسات', 'nonselect'),
+ 'glyphosate potassium': ('جليفوسات', 'nonselect'), 'glyphosate monopotassium salt': ('جليفوسات', 'nonselect'),
+ 'glyphosate potassium salt': ('جليفوسات', 'nonselect'),
+ 'glufosinate ammonium': ('جلوفوسينات أمونيوم', 'nonselect'),
+ 'diquat dibromide': ('دايكوات داي بروميد', 'nonselect'),
+ 'bentazone': ('بنتازون', 'bl_post'), 'oxyfluorfen': ('أوكسيفلورفين', 'soil'),
+ 'thiobencarb': ('ثيوبينكارب', 'soil'), 'nicosulfuron': ('نيكوسلفورون', 'grass_post'),
+ 'bispyribac sodium': ('بيسيبيراك صوديوم', 'grass_post'),
+ 'desmedipham': ('ديسميديفام', 'bl_post'), 'ethofumesate': ('إيثوفوميسيت', 'soil_early'),
+ 'phenmedipham': ('فينمديفام', 'bl_post'), 'imazapic': ('إيمازابيك', 'bl_post'),
+ 'penoxsulam': ('بينوكسولام', 'grass_post'), 'penoxulam': ('بينوكسولام', 'grass_post'),
+ 'cyhalofop butyl': ('سيهالوفوب-بيوتيل', 'grass_post'),
+ 'pyraflufen ethyl': ('بيرافلوفين إيثيل', 'bl_post'), 'butralin': ('بوترالين', 'soil'),
+ 'halosulfuron methyl': ('هالوسلفورون ميثيل', 'bl_post'),
+ 'pyrazosulfuron ethyl': ('بيرازوسلفورون إيثيل', 'bl_post'),
+ 'fluroxypyr': ('فلوروكسيبير', 'bl_post'), 'fluroxypyr meptyl': ('فلوروكسيبير-ميبتيل', 'bl_post'),
+ 'fluoxypyr': ('فلوروكسيبير', 'bl_post'), 'fluoxypyr meptyl': ('فلوروكسيبير-ميبتيل', 'bl_post'),
+ 'quinclorac': ('كينكلوراك', 'grass_post'), 'metamitron': ('ميتاميترون', 'soil_early'),
+ 'clomazone': ('كلومازون', 'soil'), 'quizalofop p tefuryl': ('كويزالوفوب-بي-تيفوريل', 'grass_post'),
+ 'imazethapyr': ('إيمازيثابير', 'bl_post'), 's metolachlor': ('إس-ميتولاكور', 'soil'),
+ 'terbuthylazine': ('تيربوثيلازين', 'soil_early'), 'fomesafen': ('فوميسافين', 'bl_post'),
+ 'mesotrione': ('ميزوتريون', 'bl_post'), 'mesotrine': ('ميزوتريون', 'bl_post'),
+ 'bensulfuron methyl': ('بنسلفورون ميثيل', 'bl_post'), 'fenoxasulfone': ('فينوكساسلفون', 'grass_post'),
+ 'lenacil': ('ليناسيل', 'soil_early'), 'propyzamide': ('بروبيزاميد', 'soil'),
+ 'indaziflam': ('إندازيفلام', 'soil'), 'isoxaflutole': ('إيزوكسافلوتول', 'soil'),
+ 'thiencarbazone methyl': ('ثينكاربازون ميثيل', 'soil'), 'cyprosulfamide saferer': ('سايبروسلفاميد (مادة آمنة)', 'other'),
+ 'foramsulfuron': ('فورامسلفورون', 'grass_post'), 'clopyralid': ('كلوبيراليد', 'bl_post'),
+ 'thifensulfuron methyl': ('ثيفينسلفورون ميثيل', 'bl_post'), 'imazamox': ('إيمازاموكس', 'bl_post'),
+ 'florpyrauxifen benzyl': ('فلوربيراوكسيفين بنزيل', 'bl_post'),
+ 'triclopyr butotyl': ('ترايكلوبير بيوتوتيل', 'bl_post'), 'triclopyr': ('ترايكلوبير', 'bl_post'),
+ 'propanil': ('بروبانيل', 'grass_post'), 'pretilachlor': ('بريتيلاكور', 'soil'),
+ 'chlorimuron methyl': ('كلوريمورون ميثيل', 'bl_post'), 'cycloxydim': ('سيكلوكسيديم', 'grass_post'),
+ 'amicarbazone': ('أميكاربازون', 'soil_early'), 'clodinafop butyl': ('كلودينافوب-بيوتيل', 'grass_post'),
+ 'flumetsulom': ('فلوميتسولام', 'bl_post'), 'pyroxysulfone': ('بيروكساسلفون', 'soil'),
+}
+COMP.update(MORE)
 
 # توقيت الرش من كتاب اللجنة (2017، نفس اللجنة) للأسماء اللي وردت فيه
 STAGE_WHEAT = {
@@ -371,7 +417,13 @@ def build_section(crop):
         for w in want:
             if w in catrows:
                 return w
-        return None
+        keys = {'عريضة الأوراق': ['عريضة'], 'نجيلية': ['نجيلية', 'دنينة', 'دنبية', 'ركبة', 'زمير', 'صامة'],
+                'سعدية': ['السعد', 'سعد'], 'متطفلة': []}.get(cat, [])
+        best, bn = None, 0
+        for name, rows in catrows.items():
+            if any(k in name for k in keys) and len(rows) > bn:
+                best, bn = name, len(rows)
+        return best
     MIXED = ['الحشائش الحولية عريضة الأوراق والنجيلية', 'الحشائش النجيلية الحولية والمعمرة']
 
     cards = []
