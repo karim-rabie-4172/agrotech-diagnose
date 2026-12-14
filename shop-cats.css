@@ -1,0 +1,50 @@
+/* ==========================================================================
+   AgroTech — categories template (shop by category)
+   ========================================================================== */
+.ct-hero{display:flex; align-items:flex-start; justify-content:space-between; gap:20px; flex-wrap:wrap; padding:8px 0 18px}
+.ct-hero h1{font-size:clamp(26px,3.6vw,44px); font-weight:900; margin:0 0 8px; color:var(--g); line-height:1.15}
+.ct-hero h1 em{font-style:normal; color:var(--or)}
+.ct-hero p{margin:0; font-size:13.5px; color:var(--muted); font-weight:600; max-width:62ch}
+.ct-badges{display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end}
+.ct-badges span{display:inline-flex; align-items:center; gap:6px; background:#fff; border:1px solid var(--line); border-radius:999px; padding:7px 13px; font-size:11.5px; font-weight:900; color:#2B4433}
+.ct-badges span i{font-style:normal; color:var(--g)}
+
+.ct-bar{display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:16px}
+.ct-chips{display:flex; gap:8px; flex-wrap:wrap; flex:1 1 auto}
+.ct-chips a{font-size:12.5px; font-weight:800; padding:7px 15px; border-radius:999px; background:#fff; border:1px solid var(--line); color:#2B4433}
+.ct-chips a.on{background:var(--g); border-color:var(--g); color:#fff}
+.ct-sort{font-size:12px; font-weight:800; color:var(--muted); display:flex; align-items:center; gap:6px}
+.ct-sort select{font:inherit; font-size:12.5px; font-weight:800; color:var(--ink); border:1px solid var(--line); border-radius:9px; padding:7px 9px; background:#fff}
+
+.ct-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:16px}
+@media (max-width:980px){.ct-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.ct-grid{grid-template-columns:1fr}}
+
+.ct-card{background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column}
+.ct-card:hover{box-shadow:var(--sh)}
+.ct-card .ph{position:relative}
+.ct-card .ph img{width:100%; aspect-ratio:2.15/1; object-fit:cover}
+.ct-card .cnt{position:absolute; top:11px; inset-inline-start:11px; background:var(--or); color:#fff; font-size:11px; font-weight:900; padding:4px 11px; border-radius:999px}
+.ct-card .bd{padding:12px 14px 14px; display:flex; flex-direction:column; gap:8px; flex:1 1 auto}
+.ct-card .top{display:flex; align-items:center; gap:10px}
+.ct-card .ic{flex:0 0 34px; width:34px; height:34px; border-radius:10px; background:var(--band); color:var(--g); display:grid; place-items:center}
+.ct-card .top>div{flex:1 1 auto; min-width:0}
+.ct-card b{display:block; font-size:15px; font-weight:900; color:var(--ink); line-height:1.3}
+.ct-card .sub{display:block; font-size:11.5px; color:var(--muted); font-weight:700}
+.ct-card .arw{flex:0 0 30px; width:30px; height:30px; border-radius:50%; border:1.5px solid #CFDCC2; color:var(--g); display:grid; place-items:center}
+.ct-card .tags{display:flex; gap:6px; flex-wrap:wrap}
+.ct-card .tags span{font-size:10.5px; font-weight:800; color:#3A5344; background:#F4F7EC; border-radius:7px; padding:3px 8px}
+.ct-card .note{display:flex; align-items:center; gap:6px; font-size:11px; color:var(--muted); font-weight:700}
+.ct-card .note:before{content:"✓"; color:var(--g); font-weight:900}
+
+.ct-subs{margin-top:26px}
+.ct-subs .head{display:flex; align-items:center; justify-content:space-between; margin-bottom:12px}
+.ct-subs h2{font-size:19px; font-weight:900; color:var(--g); margin:0}
+.ct-subs .head a{font-size:12.5px; font-weight:900; color:var(--g)}
+.ct-subs .row{display:flex; gap:12px; overflow-x:auto; padding-bottom:6px; scrollbar-width:thin}
+.sub-card{flex:0 0 168px; background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px; display:flex; align-items:center; gap:10px}
+.sub-card:hover{box-shadow:var(--sh)}
+.sub-card img{width:44px; height:44px; border-radius:50%; object-fit:cover; flex:0 0 44px}
+.sub-card b{display:block; font-size:12.5px; font-weight:900; color:var(--ink); line-height:1.3}
+.sub-card span{display:block; font-size:10.5px; color:var(--muted); font-weight:700}
+.sub-card .a{margin-inline-start:auto; color:var(--g); font-weight:900}
