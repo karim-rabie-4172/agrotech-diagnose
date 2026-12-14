@@ -165,3 +165,6 @@
 .fg-card .hd{aspect-ratio:2.2/1;height:auto;background:#0B2E1A}
 .fg-card .hd img{width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 .fg-card .hd::after{background:linear-gradient(180deg,rgba(11,46,26,.16),transparent 42%,rgba(11,46,26,.10))}
+
+/* 3×2 بدل ٦×١ على أي عرض أقل من ١٢٨٠ */
+@media(max-width:1280px){.fg-cards{grid-template-columns:repeat(3,1fr)}}
