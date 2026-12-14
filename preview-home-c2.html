@@ -311,6 +311,7 @@ a.crow:active,.follow a:active{transform:none;background:rgba(233,201,106,.24)}
 @media(max-width:420px){.wx{padding:6px 8px;gap:4px}.wx b{font-size:12px}}
 
 /* mobile menu (hamburger must lead somewhere) */
+.mnav-x{display:none}
 .mnav-scrim{position:fixed;inset:0;background:rgba(3,15,10,.66);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);z-index:85;opacity:0;pointer-events:none;transition:opacity .2s ease}
 .mnav-scrim.on{opacity:1;pointer-events:auto}
 @media(max-width:900px){
@@ -321,6 +322,18 @@ a.crow:active,.follow a:active{transform:none;background:rgba(233,201,106,.24)}
  .hd.menu-open nav a:hover,.hd.menu-open nav a:active{background:rgba(233,201,106,.18);color:#ffe9a8}
  .mnav-x{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:2px 0 4px;padding:12px;border-radius:11px;border:1px solid rgba(233,201,106,.4);background:rgba(233,201,106,.14);color:#f4e6b8;font-size:13.5px;font-weight:900;cursor:pointer}
  .menu[aria-expanded="true"]{background:rgba(233,201,106,.24);border-color:rgba(233,201,106,.65)}
+}
+
+/* header full-bleed, flush to page edges like the sheet */
+.hd{border-radius:0;margin:0;border-left:0;border-right:0}
+.hd .wrap.hd-in{max-width:none;margin:0;padding:10px 16px;gap:14px}
+@media(max-width:900px){
+ .hd .wrap.hd-in{padding:8px 10px;gap:8px}
+ .hd .brand{gap:7px}
+ .hd .brand img{width:36px;height:36px;border-radius:9px}
+ .hd .brand b{font-size:14px}
+ .hd .brand span{font-size:9px}
+ .hd .btn-gold{padding:8px 12px;font-size:12px}
 }
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
