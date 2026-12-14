@@ -78,3 +78,4 @@
 }
 .shell-top .hd .hd-nav a{padding:0 9px !important;font-size:13px !important}
 @media(max-width:1400px){.shell-top .hd .hd-search{flex:0 1 210px !important;min-width:150px !important}}
+body .shell-top.no-hero{background:rgba(6,26,14,.92) !important;z-index:9999 !important}
