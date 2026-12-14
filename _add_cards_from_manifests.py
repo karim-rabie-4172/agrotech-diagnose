@@ -13,6 +13,14 @@ def norm(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
+def basenorm(n):
+    n = re.sub(r'\([^)]*\)', '', n or '')
+    n = norm(n)
+    for w in ('ال', ' في '):
+        n = n.replace(w, ' ')
+    return re.sub(r'\s+', ' ', n).strip()
+
+
 def guess_sec(name):
     n = name or ''
     if any(w in n for w in ('فيروس', 'موزايك', 'تبرقش', 'تجعد', 'فيروسات')):
@@ -44,9 +52,11 @@ def main():
     d = json.load(io.open(AM, encoding='utf-8'))
     secs = {s['key']: s for s in d['sections']}
     idx = {}
+    baseidx = set()
     for s in d['sections']:
         for c in s.get('cards', []):
             idx[(norm(c.get('crop')), norm(c.get('name')))] = c
+            baseidx.add((norm(c.get('crop')), basenorm(c.get('name'))))
 
     dirs = sorted({os.path.dirname(p) for p in glob.glob('/tmp/*/manifest.csv')})
     created = 0
@@ -67,6 +77,8 @@ def main():
             key = (norm(crop), norm(name))
             alt = (norm(crop), norm(name + ' في ' + crop))
             if key in idx or alt in idx:
+                continue
+            if (norm(crop), basenorm(name)) in baseidx:
                 continue
             f = (r.get('filename') or '').strip()
             src = os.path.join(base, f) if f else ''
@@ -101,6 +113,7 @@ def main():
                     print('IMGFAIL', f, e)
             secs[sec]['cards'].append(card)
             idx[key] = card
+            baseidx.add((norm(crop), basenorm(name)))
             created += 1
             print('NEW', crop, '|', name, '|', sec)
     json.dump(d, io.open(AM, 'w', encoding='utf-8'), ensure_ascii=False)
