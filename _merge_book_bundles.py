@@ -5,6 +5,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/s10f/manifest.csv', ''),
     ('/tmp/s10b8/manifest.csv', ''),
     ('/tmp/pk11/manifest.csv', ''),
     ('/tmp/pk10/manifest.csv', ''),
@@ -218,6 +219,10 @@ BUNDLES = [
     ('/tmp/b_veg1/package_veg_1/manifest.csv', 'الخض'),
 
 ]
+import os as _os
+if _os.environ.get('BONLY'):
+    BUNDLES = [(_os.environ['BONLY'] + '/manifest.csv', '')]
+
 
 d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
 def _norm(x):
