@@ -9806,7 +9806,7 @@
       "images/amrad/amrad-ref-sugarcane-99-3.webp",
       "images/amrad/sugarcane_smut_whip.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص73"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص73 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص32"
     },
     {
      "name": "الذبول (سرطان الساق) في قصب السكر",
@@ -9825,7 +9825,7 @@
       "images/amrad/amrad-ref-sugarcane-101-2.webp",
       "images/amrad/sugarcane_wilt.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص77"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص77 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص60"
     },
     {
      "name": "العفن الأحمر في قصب السكر",
@@ -9844,9 +9844,14 @@
       "images/amrad/amrad-ref-sugarcane-98-2.webp",
       "images/amrad/amrad-ref-sugarcane-98-3.webp",
       "images/amrad/amrad-ref-sugarcane-98-4.webp",
-      "images/amrad/sugarcane_red_rot_stalk.webp"
+      "images/amrad/sugarcane_red_rot_stalk.webp",
+      "images/amrad/sugarcane_red_rot_yellowing.webp",
+      "images/amrad/sugarcane_red_rot_internal.webp",
+      "images/amrad/sugarcane_red_rot_white_spots.webp",
+      "images/amrad/sugarcane_red_rot_field.webp",
+      "images/amrad/sugarcane_red_rot_dried.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص70"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص70 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص5 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص8 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص9 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص12 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص14"
     },
     {
      "name": "بوكا بونج في قصب السكر",
@@ -9861,9 +9866,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-ref-sugarcane-100-1.webp"
+      "images/amrad/amrad-ref-sugarcane-100-1.webp",
+      "images/amrad/sugarcane_pokkah_boeng.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص75"
     },
     {
      "name": "عفن الجذور فى قصب السكر",
@@ -15590,9 +15596,11 @@
      "images": [
       "images/amrad/amrad-sugarcane-01-rust-1.webp",
       "images/amrad/amrad-sugarcane-01-rust-2.webp",
-      "images/amrad/amrad-sugarcane-01-rust-3.webp"
+      "images/amrad/amrad-sugarcane-01-rust-3.webp",
+      "images/amrad/sugarcane_rust1.webp",
+      "images/amrad/sugarcane_rust2.webp"
      ],
-     "img_src": "المصدر: A guide to sugarcane diseases — CIRAD/ISSCT (Comstock, Saumtally, Rott et al., 2000) — ص89، ص125"
+     "img_src": "المصدر: A guide to sugarcane diseases — CIRAD/ISSCT (Comstock, Saumtally, Rott et al., 2000) — ص89، ص125 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص68"
     },
     {
      "name": "تبقعات الأوراق (بني، أصفر، حلقي، عيني)",
@@ -16298,6 +16306,24 @@
       "images/amrad/soy_septoria_brown_spot.webp"
      ],
      "img_src": "المصدر: NDSU Extension — Soybean Disease Diagnostic Series (PP1867) — ص45"
+    },
+    {
+     "name": "عفن العقل (مرض الأناناس) في قصب السكر",
+     "crop": "قصب السكر",
+     "sec": "fungal",
+     "kind": "مرض فطري",
+     "en": "Pineapple disease of sugarcane (Ceratocystis paradoxa)",
+     "symptoms": "العقل المزروعة بتتعفن من الطرف، والنسيج الداخلي بيبقى بني-أسود وساعات يبان عليه خطوط سودا طولية، وريحة sweet/أناناس مميزة. البراعم مش بتطلع أو بتموت، وفي الحقل بتبان بقع نباتات قصيرة.",
+     "control": "تقاوي (عقل) سليمة من مصدر موثوق، معاملة العقل بمبيد فطري مسجّل قبل الزراعة، زراعة في تربة جيدة الصرف وتجنب الزراعة في الجو البارد، ودورة زراعية.",
+     "actives": [],
+     "note": "مفيش مستحضر مسجّل بالاسم — راجع الملصق ورقم التسجيل قبل معاملة العقل.",
+     "src": "المصدر: Diseases of Field Crops and Their Management (TNAU) — ص74",
+     "shared": "",
+     "reason": "",
+     "images": [
+      "images/amrad/sugarcane_sett_rot.webp"
+     ],
+     "img_src": "المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص45"
     }
    ]
   },
@@ -17016,9 +17042,10 @@
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
       "images/amrad/amrad-ref-sugarcane-103-1.webp",
-      "images/amrad/amrad-ref-sugarcane-103-2.webp"
+      "images/amrad/amrad-ref-sugarcane-103-2.webp",
+      "images/amrad/sugarcane_leaf_scald.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص82"
     },
     {
      "name": "مرض التقزم الكلبي (RSD) في قصب السكر",
@@ -18608,9 +18635,10 @@
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
       "images/amrad/amrad-ref-sugarcane-104-1.webp",
-      "images/amrad/amrad-ref-sugarcane-104-2.webp"
+      "images/amrad/amrad-ref-sugarcane-104-2.webp",
+      "images/amrad/sugarcane_white_leaf.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) —"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص99"
     },
     {
      "name": "موزاييك قصب السكر",
@@ -18629,7 +18657,7 @@
       "images/amrad/amrad-ref-sugarcane-105-2.webp",
       "images/amrad/sugarcane_mosaic.webp"
      ],
-     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص80"
+     "img_src": "المصدر: Diseases of Sugarcane (محاضرات مصورة) — College of Agricultural Technology, Theni (الهند) — + المصدر: Diseases of Field Crops and Their Management (TNAU) — ص80 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص106"
     },
     {
      "name": "فيروسات القرعيات",
@@ -19062,9 +19090,10 @@
      "actives": [],
      "note": "لا مواد فعالة (مرض فيروسي).",
      "images": [
-      "images/amrad/amrad-sugarcane-05-yellow-leaf-1.webp"
+      "images/amrad/amrad-sugarcane-05-yellow-leaf-1.webp",
+      "images/amrad/sugarcane_yellow_leaf.webp"
      ],
-     "img_src": "المصدر: A guide to sugarcane diseases — CIRAD/ISSCT (Comstock, Saumtally, Rott et al., 2000) — ص295"
+     "img_src": "المصدر: A guide to sugarcane diseases — CIRAD/ISSCT (Comstock, Saumtally, Rott et al., 2000) — ص295 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص116"
     },
     {
      "name": "فيروس تجعد وتضخم البقلة (PEMV)",
@@ -20741,9 +20770,10 @@
      "note": "لا مواد فعالة (مرض فيتوبلازما)؛ الوسيلة حرارية.",
      "images": [
       "images/amrad/amrad-sugarcane-03-grassy-shoot-1.webp",
-      "images/amrad/amrad-sugarcane-03-grassy-shoot-2.webp"
+      "images/amrad/amrad-sugarcane-03-grassy-shoot-2.webp",
+      "images/amrad/sugarcane_grassy_shoot.webp"
      ],
-     "img_src": "المصدر: A guide to sugarcane diseases — CIRAD/ISSCT (Comstock, Saumtally, Rott et al., 2000) — ص219"
+     "img_src": "المصدر: A guide to sugarcane diseases — CIRAD/ISSCT (Comstock, Saumtally, Rott et al., 2000) — ص219 + المصدر: Dr. S. Parthasarathy — Diseases of Sugarcane (cattheni.edu.in) — ص97"
     }
    ]
   },
