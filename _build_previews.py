@@ -47,7 +47,7 @@ h1.hero-t em{font-style:normal;display:block;color:#e9c96a}
 .stats .ic{flex:0 0 auto;width:36px;height:36px;border-radius:11px;background:rgba(233,201,106,.13);border:1px solid rgba(233,201,106,.34);display:flex;align-items:center;justify-content:center;color:#e9c96a}
 .stats .ic svg{width:18px;height:18px}
 /* section shell */
-.sec{padding:56px 20px}
+.sec{padding:42px 20px}
 .sec.cream{background:#f7f3e6}
 .sec.white{background:#fff}
 .sec.dark{background:#0b2e22;color:#fff}
@@ -123,7 +123,7 @@ footer b{color:#e9c96a}
  .kbg,.tools,.follow{grid-template-columns:1fr}
  .contact-grid,.founder{grid-template-columns:1fr}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
- .sec{padding:34px 16px}
+ .sec{padding:28px 16px}
  .kbc.compact{flex-wrap:wrap;gap:10px}
 }
 """
@@ -343,10 +343,46 @@ VAR_CSS = {
  .glass{padding:18px;border-radius:18px}
  .glass-stats .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+""", 'd': """
+.heroD{background:linear-gradient(180deg,#f7f3e6,#fdfcf7);padding:44px 0 34px}
+.heroD-in{display:grid;grid-template-columns:1.02fr .98fr;gap:30px;align-items:center}
+.heroD-txt{text-align:right}
+.badge.lt{background:rgba(200,162,74,.14);border-color:rgba(200,162,74,.45);color:#8a6d1f}
+.hero-t.dk{color:#0b2e22}
+.hero-d.dk{color:#3d5c4c}
+.b2.dk{border-color:rgba(11,46,34,.3);color:#0b2e22;background:#fff}
+.search.dk{background:#fff;border-color:rgba(11,46,34,.16);box-shadow:0 12px 26px -22px rgba(11,46,34,.8)}
+.search.dk input{color:#0b2e22}
+.search.dk input::placeholder{color:#7d9186}
+.heroD-img{border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -40px rgba(11,46,34,.9);border:1px solid rgba(11,46,34,.12)}
+.heroD-img img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.dkrow .stats{margin-top:26px}
+@media(max-width:900px){
+ .heroD{padding:26px 0 20px}
+ .heroD-in{grid-template-columns:1fr;gap:18px}
+ .heroD-img{order:-1;border-radius:16px}
+ .dkrow .stats{margin-top:16px}
+}
 """,
 }
 
-HEROES = {'a': HERO_A, 'b': HERO_B, 'c': HERO_C}
+
+HERO_D = """
+<section class="heroD"><div class="wrap heroD-in">
+  <div class="heroD-txt">
+    <span class="badge lt">تشخيص ذكي مدعوم بالمراجع</span>
+    <h1 class="hero-t dk">شخّص مرض نباتك من صورة،<em>قبل ما تشتري أي مبيد.</em></h1>
+    <p class="hero-d dk">صوّر الورقة المصابة، والموقع يوريك الأعراض والاحتمالات والمواد الفعالة المسجّلة بالجرعة.</p>
+    <div class="hero-btns"><a class="b1" href="camera.html">شخّص نباتك الآن</a><a class="b2 dk" href="#kb">استكشف قاعدة المعرفة</a></div>
+    <form class="search dk" action="library.html"><input name="q" type="search" placeholder="اسم محصول أو مرض أو حشرة"><button type="submit">ابحث</button></form>
+  </div>
+  <div class="heroD-img"><img src="images/hero-home2.webp" alt="بستان موالح" width="1200" height="675"></div>
+</div>
+<div class="wrap dkrow">%s</div>
+</section>
+""" % STATS
+
+HEROES = {'a': HERO_A, 'b': HERO_B, 'c': HERO_C, 'd': HERO_D}
 
 def build(v):
     html = """<!doctype html>
@@ -368,5 +404,8 @@ def build(v):
     io.open(out, 'w', encoding='utf-8').write(html)
     return out, len(html)
 
-for v in ('a','b','c'):
+for v in ('a','b','c','d'):
     print(build(v))
+# المعاينة القديمة تبقى نفس النسخة A المصلَّحة
+io.open('preview-home.html','w',encoding='utf-8').write(io.open('preview-home-a.html',encoding='utf-8').read())
+print('preview-home.html = A')
