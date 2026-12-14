@@ -343,6 +343,20 @@ a.crow:active,.follow a:active{transform:none;background:rgba(233,201,106,.24)}
  .hd .brand span{font-size:9px}
  .hd .btn-gold{padding:8px 12px;font-size:12px}
 }
+
+/* sheet flush to the screen edges and down to the last pixel, footer inside */
+html{background:#07231a}
+body{background:#07231a}
+.sheet{max-width:none;width:100%;margin:0;padding:0;border-radius:0}
+.sheet-in{border-radius:0;border-left:0;border-right:0;border-bottom:0}
+.sheet-in footer{background:rgba(4,22,15,.55);border-top:1px solid rgba(233,201,106,.22);padding:26px 16px;margin:0}
+@media(max-width:900px){.sheet-in footer{padding:22px 12px}}
+
+/* inner boxes line up with the card grid, nothing floating narrow */
+.sheet-in .glass{max-width:none;width:100%}
+.sheet-in .sec > .wrap,.sheet-in .sec .wrap{max-width:none;padding:0}
+.heroC .wrap{max-width:none;padding:0 16px}
+@media(max-width:900px){.heroC .wrap{padding:0 12px}}
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
 
@@ -460,8 +474,8 @@ a.crow:active,.follow a:active{transform:none;background:rgba(233,201,106,.24)}
     </div>
   </div>
 </div></section>
-</div></div>
 <footer>اجرو تيك جروب — <b>AgroTech Group</b> · معاينة تصميم، مش الصفحة الرسمية</footer>
+</div></div>
 
 <script>
 (function(){var el=document.getElementById('wxT');if(!el)return;var K='wx_alx_v1',TTL=30*60*1000;
