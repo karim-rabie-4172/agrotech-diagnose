@@ -236,6 +236,39 @@ footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8
  .kbc.compact .kbh{flex:1 1 100%;width:100%;aspect-ratio:16/5}
  .kbc.compact{flex-wrap:wrap}
 }
+
+/* horizontal compact cards with small thumbnail */
+.kbg{gap:8px}
+.kbc,.kbc.compact{display:grid;grid-template-columns:78px minmax(0,1fr) auto;
+ grid-template-areas:"thumb title go" "thumb sub go" "thumb meta go";
+ align-items:center;gap:2px 10px;padding:9px 10px;border-radius:14px}
+.kbc .kbh,.kbc.compact .kbh{grid-area:thumb;width:78px;height:78px;flex:none;aspect-ratio:auto;margin:0;border-radius:10px}
+.kbc .kbh .kbg,.kbc.compact .kbg{background:linear-gradient(to bottom,rgba(10,38,28,.02),rgba(10,38,28,.30))}
+.kbc .icb,.kbc.compact .icb{display:none}
+.kbc h3,.kbc.compact h3{grid-area:title;font-size:14.5px;margin:0;line-height:1.35}
+.kbc p,.kbc.compact p{grid-area:sub;font-size:11px;margin:0;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:0}
+.kbc .num,.kbc.compact .num{grid-area:meta;font-size:14px;line-height:1.2;align-self:center}
+.kbc .num small,.kbc.compact .num small{font-size:10px}
+.kbc .tags,.kbc.compact .tags{display:none}
+.kbc .go,.kbc.compact .go{grid-area:go;align-self:center;margin:0;padding:6px 11px;font-size:11px}
+@media(max-width:900px){
+ .kbc,.kbc.compact{grid-template-columns:64px minmax(0,1fr) auto;padding:8px 9px}
+ .kbc .kbh,.kbc.compact .kbh{width:64px;height:64px}
+ .kbc h3,.kbc.compact h3{font-size:13.5px}
+ .kbc p,.kbc.compact p{font-size:10.5px}
+ .kbc .num,.kbc.compact .num{font-size:13px}
+ .kbc .go,.kbc.compact .go{padding:5px 10px;font-size:10.5px}
+}
+
+/* cards fill the sheet edge to edge */
+.sheet-in .wrap{max-width:none;padding:0}
+.sheet-in .sec{padding:16px 14px}
+.kbg{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.kbc.compact{grid-column:auto}
+@media(max-width:900px){
+ .sheet-in .sec{padding:14px 10px}
+ .kbg{grid-template-columns:1fr}
+}
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
 
