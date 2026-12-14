@@ -72,6 +72,9 @@ def article(c, color, idx=0):
     if c.get('control'):
         parts.append('<h4>المكافحة</h4><p>%s</p>' % esc(c['control']).replace('\n', '<br>'))
     parts.append(actives_html(c))
+    _nt = (c.get('note') or '').strip()
+    if _nt and not _nt.startswith('مفيش مستحضر'):
+        parts.append('<p class="am-note">%s</p>' % esc(_nt).replace('\n', '<br>'))
     parts.append('</div></article>')
     return ''.join(parts)
 
