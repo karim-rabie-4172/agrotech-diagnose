@@ -53446,6 +53446,68 @@
      "images": []
     },
     {
+     "name": "فيروس شوكة (جدري) البرقوق",
+     "crop": "المشمش",
+     "sec": "viral",
+     "kind": "فيروس",
+     "shared": "",
+     "reason": "",
+     "en": "Plum pox virus (PPV) on apricot",
+     "symptoms": "بقع حلقية باهتة على الأوراق في الربيع، والأهم على الثمار: حلقات بنية غائرة وشقوق وتجعد في سطح الثمرة، ونضج غير منتظم. الثمار المصابة بتصغر وتتشوه وطعمها بيقل، واللب بيبقى متلون بقع بني، والنمو بيتقزم سنة ورا سنة.",
+     "control": "مفيش علاج للفيروس: شتلات وأقلام تطعيم معتمدة وخالية من الفيروس (أهم إجراء)، وإزالة الأشجار المصابة وحرقها، ومكافحة المن الناقل على القمم الغضة في الربيع، وتعقيم أدوات التطعيم والتقليم، وعدم إدخال أقلام من مصادر مجهولة. متابعة أعراض الثمار من بداية التلوين (يونيو–يوليو) أسهل من أعراض الورق.",
+     "actives": [
+      {
+       "trade": "موسبيالن",
+       "actives": "أسيتامبريد 20 SP",
+       "rate": "25 جم/100 لتر ماء (مسجل على الطماطم)",
+       "phi": "1 يوم",
+       "reg_on": "الطماطم — المن"
+      },
+      {
+       "trade": "اكتارا",
+       "actives": "ثياميثوكسام 25 WG",
+       "rate": "20 جم/100 لتر ماء (صوب) (مسجل على الطماطم)",
+       "phi": "7 يوم",
+       "reg_on": "الطماطم — المن"
+      },
+      {
+       "trade": "أفينيو",
+       "actives": "إيميداكلوبريد 70 WG",
+       "rate": "120 جم/فدان (صوب) (مسجل على الطماطم)",
+       "phi": "7 يوم",
+       "reg_on": "الطماطم — المن"
+      },
+      {
+       "trade": "كلوزر",
+       "actives": "سلفوكسافلور 24 SC",
+       "rate": "100 سم3/فدان (مسجل على الطماطم)",
+       "phi": "7 يوم",
+       "reg_on": "الطماطم — الذبابة البيضاء"
+      },
+      {
+       "trade": "سيفانتو برامي",
+       "actives": "فلوبيراديفيورون 20 SL",
+       "rate": "240 سم3/فدان (مسجل على الطماطم)",
+       "phi": "7 يوم",
+       "reg_on": "الطماطم — التربس"
+      }
+     ],
+     "note": "الفحص: ابص على الثمار عند بداية التلوين — الحلقات الغائرة على سطح الثمرة أوضح أعراض الفيروس. أعراض الورق ربيعية وبتختفي في الصيف. مفيش مستحضر بيقتل الفيروس — اللي بيتكافح هو الناقل والشجرة المصابة نفسها.",
+     "images": [
+      "images/amrad/virus-apricot-plumpox.webp",
+      "images/amrad/virus-apricot-plumpox-tree.webp"
+     ],
+     "img_src": "صورة: Ministry of Agriculture and Regional Development (Hungary), Bugwood.org — CC BY-NC 3.0 — https://www.ipmimages.org/browse/image/0656095 + صورة: Biologische Bundesanstalt für Land- und Forstwirtschaft, Bugwood.org — CC BY-NC 3.0 — https://www.ipmimages.org/browse/image/0177024",
+     "img_srcs": [
+      "صورة: Ministry of Agriculture and Regional Development (Hungary), Bugwood.org — CC BY-NC 3.0",
+      "صورة: Biologische Bundesanstalt für Land- und Forstwirtschaft, Bugwood.org — CC BY-NC 3.0"
+     ],
+     "img_licenses": [
+      "CC BY-NC 3.0",
+      "CC BY-NC 3.0"
+     ]
+    },
+    {
      "name": "فيروس موزايك فول الصويا",
      "crop": "فول الصويا",
      "sec": "viral",
@@ -53680,8 +53742,19 @@
       }
      ],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/amrad-rice-rice-ufra-1.webp",
+      "images/amrad/amrad-rice-rice-ufra-2.webp"
+     ],
+     "img_src": "",
+     "img_srcs": [
+      "المصدر: CERIS/Purdue datasheet — صورة Bridge and Star (2007)",
+      "المصدر: CERIS/Purdue datasheet — صورة Bridge and Star (2007)"
+     ],
+     "img_licenses": [
+      "All rights reserved (educational use, credit required)",
+      "All rights reserved (educational use, credit required)"
+     ]
     },
     {
      "name": "القمة البيضاء (نيماتودا الأوراق) في الأرز",
