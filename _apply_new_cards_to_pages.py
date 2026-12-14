@@ -8,7 +8,8 @@ APPLY = '--apply' in sys.argv
 SEC_TITLE = {'fungal': 'الأمراض الفطرية', 'bacterial': 'الأمراض البكتيرية',
              'viral': 'الأمراض الفيروسية', 'nematode': 'النيماتودا', 'other': 'أخرى'}
 CROP2KEY = {'البصل': 'onion', 'الجزر': 'carrot', 'القمح': 'wheat', 'قصب السكر': 'sugarcane',
-            'الحمص': 'chickpea', 'الفول السوداني': 'peanut', 'فول الصويا': 'soybean', 'الطماطم': 'tomato', 'القطن': 'cotton'}
+            'الحمص': 'chickpea', 'الفول السوداني': 'peanut', 'فول الصويا': 'soybean', 'الطماطم': 'tomato', 'القطن': 'cotton', 'الذرة': 'maize',
+            'القرع العسلي': 'pumpkin', 'بطيخ اللب': 'seedmelon', 'الفراولة': 'strawberry', 'الفول السوداني': 'peanut'}
 
 
 def esc(s):
