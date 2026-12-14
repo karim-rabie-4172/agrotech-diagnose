@@ -67,8 +67,8 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
             a = seg.find('<div class="%s">' % media_cls)
             b = seg.find('</div>', a) + len('</div>')
             rest = seg[b:]
-            rest = re.sub(r'<p class="%s">.*?</p>' % re.escape(src_cls), '', rest, count=1, flags=re.S)
-            rest = re.sub(r'<p class="am-illus">.*?</p>', '', rest, count=1, flags=re.S)
+            rest = re.sub(r'<p class="%s">.*?</p>' % re.escape(src_cls), '', rest, flags=re.S)
+            rest = re.sub(r'<p class="am-illus">.*?</p>', '', rest, flags=re.S)
             newseg = seg[:a] + '<div class="%s">%s</div>%s' % (media_cls, media, src) + rest
         else:
             newseg = seg.replace('<div class="%s">' % body_cls,
