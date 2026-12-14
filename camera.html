@@ -49,7 +49,7 @@
 <header>
   <div class="wrap nav">
     <div class="brand">
-      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
+      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async" loading="lazy" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
     </div>
     <nav>
       <ul>
@@ -97,7 +97,7 @@
           <b>صوّر أو ارفع صورة</b>
           <span>يفضل صورة قريبة وواضحة للأعراض</span>
         </label>
-        <img id="preview" alt="الصورة المختارة" hidden>
+        <img id="preview" alt="الصورة المختارة" hidden loading="lazy" decoding="async">
       </div>
 
       <div class="diag-form">
@@ -438,7 +438,7 @@
       if(!hits.length){ box.innerHTML='<p class="diag-status">مفيش تطابق في المكتبة. جرّب كلمة أبسط (مثال: بياض، صدأ، عفن) أو اختار المحصول.</p>'; return; }
       box.innerHTML='<div class="group-head"><h3>احتمالات من المكتبة</h3><span class="group-count">'+hits.length+'</span></div>'
         +'<div class="prod-grid">'+hits.map(function(h){
-          var nm=h.d.disease, img=h.d.img?'<img class="prod-img" src="'+h.d.img+'" alt="'+nm+'" loading="lazy">':'';
+          var nm=h.d.disease, img=h.d.img?'<img class="prod-img" src="'+h.d.img+'" alt="'+nm+'" loading="lazy" decoding="async">':'';
           return '<div class="prod prod-nut">'+img
             +'<div class="prod-top"><b>'+nm+'</b><span class="prod-use">'+(h.cnt?h.cnt+' مستحضر':'من المكتبة')+'</span></div>'
             +'<span class="prod-src"><a href="diseases.html?q='+encodeURIComponent(nm)+'&v=393">المستحضرات والمعدلات ←</a></span>'

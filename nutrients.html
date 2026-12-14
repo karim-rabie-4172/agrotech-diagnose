@@ -48,7 +48,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="index.html?v=567">
-      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
+      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async" loading="lazy" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
     </a>
     <div class="nav-right">
       <a class="nav-cam" href="camera.html?v=567"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
@@ -99,7 +99,7 @@
     document.getElementById('nut-index').innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
     document.getElementById('nut-list').innerHTML=list.map(function(n){
       var imgs=(n.images||[]).map(function(im){
-        return '<figure class="nut-fig"><img src="'+esc(im.src)+'" alt="'+esc(im.alt||('أعراض نقص '+n.name))+'" loading="lazy">'
+        return '<figure class="nut-fig"><img src="'+esc(im.src)+'" alt="'+esc(im.alt||('أعراض نقص '+n.name))+'" loading="lazy" decoding="async">'
           +'<figcaption>'+esc(im.caption||'')+(im.source?'<span class="nut-src">'+esc(im.source)+(im.source_url?' — <a href="'+esc(im.source_url)+'" target="_blank" rel="noopener">صفحة الصورة</a>':'')+'</span>':'')+'</figcaption></figure>';
       }).join('');
       if(!imgs && n.image_pending) imgs='<p class="nut-pending">'+esc(n.image_pending)+'</p>';

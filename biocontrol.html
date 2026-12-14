@@ -46,7 +46,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="index.html?v=567">
-      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
+      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async" loading="lazy" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
     </a>
     <div class="nav-right">
       <a class="nav-cam" href="camera.html?v=567"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
@@ -158,7 +158,7 @@
       var prey=e.pest? esc(e.pest) : '<span style="color:#a15c00">غير متوفر — مفيش مصدر مقروء بيحدد الآفة</span>';
       var src=e.srcUrl? '<a href="'+esc(e.srcUrl)+'" target="_blank" rel="noopener" style="color:#155f45;font-weight:900;font-size:12px">'+esc(e.srcName||'المصدر')+' ←</a>' : '<span style="font-size:12px;font-weight:800;color:#7a8a80">'+esc(e.srcName||'مفيش مصدر خارجي')+'</span>';
       return '<div style="border:1.5px solid rgba(11,46,34,.14);border-radius:16px;background:#fffdf6;overflow:hidden">'
-        +(e.img? '<img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" style="width:100%;height:150px;object-fit:cover;display:block">':'')
+        +(e.img? '<img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" style="width:100%;height:150px;object-fit:cover;display:block" decoding="async">':'')
         +'<div style="padding:11px 13px">'
         +'<b style="display:block;font-size:16px;font-weight:900;color:#0b2e22;line-height:1.5">'+esc(e.name)+'</b>'
         +(e.latin?'<span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;direction:ltr;text-align:right">'+esc(e.latin)+'</span>':'')

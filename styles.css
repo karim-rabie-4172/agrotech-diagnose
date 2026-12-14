@@ -1682,3 +1682,8 @@ footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !impor
 .cd-p em{font-size:11.5px;font-style:normal;color:#5b6b62;font-weight:700}
 .cd-more{margin:6px 0 0;font-size:11.5px;color:#8a6413;font-weight:800}
 .cd-none{margin:4px 0 0;font-size:11.5px;color:#8a8f7f;font-weight:700}
+
+/* أداء: الكروت بره الشاشة مش بتترسم (content-visibility) */
+.fg-card,.am-card{content-visibility:auto;contain-intrinsic-size:auto 430px}
+.am-pager{margin:18px auto;display:block;padding:14px 22px;border:0;border-radius:14px;background:#0b2e22;color:#f4e4b6;font:800 15px/1.2 inherit;cursor:pointer}
+.am-pager[hidden]{display:none}

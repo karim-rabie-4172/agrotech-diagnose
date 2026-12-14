@@ -40,7 +40,7 @@
 <header>
   <div class="wrap nav">
     <a class="brand" href="index.html?v=567">
-      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
+      <img class="brand-logo" src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="88" height="88" decoding="async" loading="lazy" decoding="async"><span class="brand-name"><b>اجرو تيك</b> جروب</span>
     </a>
     <div class="nav-right">
       <a class="nav-cam" href="camera.html?v=567"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.6-2.2h6.8L17 8h3v11H4z"/><circle cx="12" cy="13" r="3.4"/></svg><span>شخّص بالكاميرا</span></a>
@@ -331,7 +331,7 @@
   function card(e){
     var crops=(e.cropList||[]).map(function(c){ return strip(c.name); }).slice(0,3).join(' · ');
     return '<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(e.name)+'" style="display:block;text-decoration:none;color:inherit">'
-      + (e.img?'<img class="prod-img" src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy">':'')
+      + (e.img?'<img class="prod-img" src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" decoding="async">':'')
       + '<div class="prod-top"><b>'+esc(e.name)+'</b><span class="prod-use">'+(e.extra&&!e.n?'بدون مبيد معتمد':(e.n+' مبيد'))+'</span></div>'
       + '<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+e.cropCount+' محصول</div>'
       + '<div class="prod-active">'+esc(crops)+'</div>'
@@ -339,7 +339,7 @@
   }
   function nutrientCard(n){
     return '<a class="prod prod-nut" href="nutrients.html#n-'+esc(n.key)+'" style="display:block;text-decoration:none;color:inherit">'
-      + ((n.images&&n.images[0]&&n.images[0].src)?'<img class="prod-img" src="'+esc(n.images[0].src)+'" alt="'+esc(n.name)+'" loading="lazy">':'')
+      + ((n.images&&n.images[0]&&n.images[0].src)?'<img class="prod-img" src="'+esc(n.images[0].src)+'" alt="'+esc(n.name)+'" loading="lazy" decoding="async">':'')
       + '<div class="prod-top"><b>نقص '+esc(n.name)+'</b><span class="prod-use">'+esc(n.symbol||'')+'</span></div>'
       + '<div class="prod-active">'+esc((n.symptoms||[]).slice(0,2).join(' · '))+'</div>'
       + '<span class="prod-src">الأعراض والعلاج ←</span></a>';
