@@ -1167,19 +1167,6 @@ def build(key):
                '<a href="#check">٧ · قبل ما ترش</a>'
                '</div>')
     page = re.sub(r'<div class="t-menu-grid">.*?</div>', nav_new, page, count=1, flags=re.S)
-    # قسم «حشائش» + شرائح أقسام المحصول (للمحاصيل اللي عندها ملفات حشائش)
-    _root = os.path.dirname(os.path.abspath(__file__))
-    _wfr = os.path.join(_root, 'weeds-crop-%s.html' % key)
-    if os.path.exists(_wfr) and ('weeds-crop-%s' % key) not in page:
-        _wfrag = io.open(_wfr, encoding='utf-8').read()
-        _cyc = '<section class="t-sec" id="cycle">'
-        if _cyc in page:
-            page = page.replace(_cyc, _wfrag + '\n' + _cyc, 1)
-        else:
-            page = page.replace('</body>', _wfrag + '\n</body>', 1)
-        _cfr = os.path.join(_root, 'weeds-chips-%s.html' % key)
-        if os.path.exists(_cfr) and 'crop-cats-row' not in page:
-            page = page.replace(nav_new, nav_new + io.open(_cfr, encoding='utf-8').read(), 1)
 
     def _renum(mm):
         _renum.i += 1
@@ -1219,6 +1206,20 @@ def build(key):
                 page = page.replace('<nav class="t-nav">', '<nav class="t-nav"><a href="#%s" style="color:#0b2e22;font-weight:900">الأمراض</a>' % _aid, 1)
     if 'amrad-crop-' in page and 'amrad-open-hash' not in page:
         page = page.replace('</body>', '<script id="amrad-open-hash">(function(){function o(){var h=location.hash.slice(1);if(!h)return;var e=document.getElementById(h);if(e&&e.tagName==="DETAILS")e.setAttribute("open","")}addEventListener("hashchange",o);o();})();</script>\n</body>', 1)
+    # قسم «حشائش» + شرائح أقسام المحصول (للمحاصيل اللي عندها ملفات حشائش)
+    _root = os.path.dirname(os.path.abspath(__file__))
+    _wfr = os.path.join(_root, 'weeds-crop-%s.html' % key)
+    if os.path.exists(_wfr) and ('weeds-crop-%s' % key) not in page:
+        _wfrag = io.open(_wfr, encoding='utf-8').read()
+        _cyc = '<section class="t-sec" id="cycle">'
+        if _cyc in page:
+            page = page.replace(_cyc, _wfrag + '\n' + _cyc, 1)
+        else:
+            page = page.replace('</body>', _wfrag + '\n</body>', 1)
+        _cfr = os.path.join(_root, 'weeds-chips-%s.html' % key)
+        if os.path.exists(_cfr) and 'id="crop-cats-row"' not in page:
+            page = page.replace(nav_new, nav_new + io.open(_cfr, encoding='utf-8').read(), 1)
+
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
