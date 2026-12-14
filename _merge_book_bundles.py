@@ -12,12 +12,37 @@ BUNDLES = [
     ('/tmp/b_fruit4/package_fruit_4/manifest.csv', 'الفاكهة'),
     ('/tmp/b_fruit5/package_fruit_5/manifest.csv', 'الفاكهة'),
     ('/tmp/b_batch5/manifest.csv', ''),
+    ('/tmp/b_veg5/package_veg_5/manifest.csv', 'الخض'),
+
+    ('/tmp/b_veg4/package_veg_4/manifest.csv', 'الخض'),
+
+    ('/tmp/b_wb2/manifest.csv', ''),
+    ('/tmp/b_batch6/manifest.csv', ''),
+    ('/tmp/b_veg3/package_veg_3/manifest.csv', 'الخض'),
+
+    ('/tmp/b_group_veg_2add69dcb/package_veg_2/manifest.csv', 'الخض'),
+    ('/tmp/b_agrotech_cards_01_wheat_barley59cbb778/manifest.csv', ''),
+
     ('/tmp/b_veg1/package_veg_1/manifest.csv', 'الخض'),
 
 ]
 
 d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
 idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
+
+EXCLUDE = {('الشعير', 'البياض الدقيقي'), ('الشعير', 'الصدأ الأصفر'), ('الشعير', 'التبقع البني (تان سبوت)')}
+
+ALIAS = {('الشعير', 'تبقع الأوراق (الرينكوسبوريوم)'): ('الشعير', 'تبقع الرينكوسبوريوم (لفحة الأوراق) في الشعير'),
+         ('الشعير', 'الرامولاريا'): ('الشعير', 'تبقع الرامولاريا في الشعير')}
+
+ALIAS.update({
+    ('القمح', 'صدأ الساق الأسود'): ('القمح', 'الصدأ الأسود (صدأ الساق)'),
+    ('القمح', 'صدأ الورقة (الصدأ البني)'): ('القمح', 'الصدأ البني'),
+    ('القمح', 'التفحم السائب'): ('القمح', 'التفحم السائب في القمح'),
+    ('القمح', 'البياض الدقيقي'): ('القمح', 'البياض الدقيقى'),
+    ('القمح', 'لفحة الرأس الفيوزارمية'): ('القمح', 'لفحة السنبلة الفيوزاريومية (FHB)'),
+    ('الشعير', 'التبقع الشبكي'): ('الشعير', 'التبقع الشبكي في الشعير'),
+})
 
 added = 0
 for man, book in BUNDLES:
@@ -29,7 +54,9 @@ for man, book in BUNDLES:
             p = os.path.join(base, 'images', os.path.basename(f))
         crop = r['crop_ar'].strip()
         dis = r['disease_ar'].strip()
-        card = idx.get((crop, dis))
+        if (crop, dis) in EXCLUDE:
+            print('SKIP', crop, dis); continue
+        card = idx.get(ALIAS.get((crop, dis), (crop, dis)))
         if not card:
             print('NO CARD', crop, dis); continue
         if book:
