@@ -16199,9 +16199,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-strawberry-p159.webp"
+      "images/amrad/amrad-strawberry-p159.webp",
+      "images/amrad/bacterial-spot-strawberry.webp"
      ],
-     "img_src": "المصدر: دليل جامعة ولاية مسيسيبي + المصدر: أمراض النبات · الفاكهة — ص159"
+     "img_src": "المصدر: دليل جامعة ولاية مسيسيبي + المصدر: أمراض النبات · الفاكهة — ص159 + المصدر: Cornell Berry Tool (Cornell University)"
     },
     {
      "name": "التبقع البكتيري",
@@ -16267,8 +16268,10 @@
      "control": "استخدام بذور وشتلات سليمة من مصدر موثوق، ومعاملة البذور بالماء الساخن أو المطهرات الموصى بها قبل الزراعة. إزالة النباتات المصابة بالجذر ونقلها خارج الحقل، وتجنب العزيق أو الرش وقت الندى عشان الجروح ما تنقلش البكتيريا. تعقيم أدوات القطع، وتدوير مع محصول غير عائل.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/bacterial-soft-rot-tomato.webp"
+     ],
+     "img_src": "المصدر: SDSU Extension"
     },
     {
      "name": "الانزلاق القشري",
@@ -16386,8 +16389,10 @@
      "control": "مكافحة الحشرات اللي بتجرح الرأس، حماية الرأس من الطيور، وزراعة في ميعاد يقلل تعرض الرأس للبرد، والتخلص من بقايا المحصول.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/bacterial-head-rot-sunflower.webp"
+     ],
+     "img_src": "المصدر: NDSU Extension"
     },
     {
      "name": "عفن الساق البكتيري في عباد الشمس",
@@ -16891,9 +16896,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-peach-p106.webp"
+      "images/amrad/amrad-peach-p106.webp",
+      "images/amrad/bacterial-spot-peach.webp"
      ],
-     "img_src": "المصدر: دليل مركز أبحاث الأرز الهندي + المصدر: أمراض النبات · الفاكهة — ص106"
+     "img_src": "المصدر: دليل مركز أبحاث الأرز الهندي + المصدر: أمراض النبات · الفاكهة — ص106 + المصدر: Ohio State University Extension (Ohioline PLPATH-FRU-38 fig.1)"
     },
     {
      "name": "تقرح الأفرع البكتيري",
@@ -17511,9 +17517,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-citrus-p240.webp"
+      "images/amrad/amrad-citrus-p240.webp",
+      "images/amrad/virus-tristeza-citrus.webp"
      ],
-     "img_src": "المصدر: أمراض النبات · الفاكهة — ص240"
+     "img_src": "المصدر: أمراض النبات · الفاكهة — ص240 + المصدر: UC IPM (UC ANR)"
     },
     {
      "name": "فيروس الورقة المروحية (الفانليف)",
@@ -17527,8 +17534,10 @@
      "control": "استخدام أقلام وشتلات موثقة خالية من الفيروس، وإزالة الأشجار المصابة بشدة مع جذورها، وفحص التربة للنيماتودا قبل الغرس، وعدم أخذ أقلام من كروم مصابة.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/virus-fanleaf-grape.webp"
+     ],
+     "img_src": "المصدر: UC IPM (UC ANR)"
     },
     {
      "name": "فيروس موزايك الخيار",
@@ -18399,9 +18408,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/amrad-banana-p249.webp"
+      "images/amrad/amrad-banana-p249.webp",
+      "images/amrad/virus-bunchy-top-banana.webp"
      ],
-     "img_src": "المصدر: أمراض النبات · الفاكهة — ص249"
+     "img_src": "المصدر: أمراض النبات · الفاكهة — ص249 + المصدر: University of Hawaii CTAHR (S. Nelson)"
     },
     {
      "name": "فيروس موزايك الموز (التبرقش)",
@@ -18595,8 +18605,10 @@
      "control": "تقاوي سليمة، مكافحة المن بفحص دوري، إزالة النباتات المصابة مبكراً، وتجنب الزراعة الكثيفة. كمان: إزالة النباتات المصابة بالجذر أول ما تظهر، ومكافحة الحشرات الناقلة بالمصائد الصفراء، وزراعة حواف عازلة من محصول غير عائل حوالين الحقل.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/virus-cowpea-mosaic.webp"
+     ],
+     "img_src": "المصدر: Infonet-Biovision — Cowpea mosaic diseases — infonet-biovision.org"
     },
     {
      "name": "التحلل الداخلي للجذر",

@@ -5,6 +5,9 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/bac2/package_bac_2/manifest.csv', ''),
+    ('/tmp/vir1/package_vir_1/manifest.csv', ''),
+    ('/tmp/vir2/package_vir_2/manifest.csv', ''),
     ('/tmp/cp2/manifest.csv', ''),
     ('/tmp/sb2/manifest.csv', ''),
     ('/tmp/bac1/package_bac_1/manifest.csv', ''),
@@ -46,7 +49,14 @@ BUNDLES = [
 ]
 
 d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
+def _norm(x):
+    import re as _re
+    x = (x or '').replace('\u0640','')
+    x = _re.sub(r'[\u064B-\u0652]','',x)
+    return x.replace('\u0623','\u0627').replace('\u0625','\u0627').replace('\u0622','\u0627').replace('\u0649','\u064A').replace('\u0629','\u0647').strip()
+
 idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
+idxN = {(_norm(c['crop']), _norm(c['name'])): c for s in d['sections'] for c in s['cards']}
 
 SKIP_FILES = {'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2'}
 
@@ -166,6 +176,10 @@ ALIAS.update({
     ('بنجر السكر', 'تعفن الجذور (إصابة متقدمة)'): ('بنجر السكر', 'تعفن الجذور في بنجر السكر'),
 })
 
+ALIAS.update({
+    ('عباد الشمس', 'عفن الرأس البكتيري في عباد الشمس'): ('دوار الشمس', 'عفن الرأس البكتيري في عباد الشمس'),
+})
+
 added = 0
 for man, book in BUNDLES:
     base = os.path.dirname(man)
@@ -180,7 +194,8 @@ for man, book in BUNDLES:
             print('SKIP-FILE', crop, dis, os.path.basename(f)); continue
         if (crop, dis) in EXCLUDE:
             print('SKIP', crop, dis); continue
-        card = idx.get(ALIAS.get((crop, dis), (crop, dis)))
+        key = ALIAS.get((crop, dis), (crop, dis))
+        card = idx.get(key) or idxN.get((_norm(key[0]), _norm(key[1])))
         if not card:
             print('NO CARD', crop, dis); continue
         if book:
