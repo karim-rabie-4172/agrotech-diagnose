@@ -5,6 +5,11 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/pk8/manifest.csv', ''),
+    ('/tmp/g1p4/manifest.csv', ''),
+    ('/tmp/g2p9/manifest.csv', ''),
+    ('/tmp/pk82/manifest.csv', ''),
+    ('/tmp/pk9/manifest.csv', ''),
     ('/tmp/pk7/manifest.csv', ''),
     ('/tmp/s7p6/manifest.csv', ''),
     ('/tmp/pk81/manifest.csv', ''),
