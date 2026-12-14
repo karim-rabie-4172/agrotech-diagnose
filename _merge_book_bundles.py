@@ -545,6 +545,11 @@ for man, book in BUNDLES:
         key = BY_FILE.get(os.path.splitext(os.path.basename(f))[0]) or ALIAS.get((crop, dis), (crop, dis))
         card = idx.get(key) or idxN.get((_norm(key[0]), _norm(key[1])))
         if not card:
+            # fallback: كروت نقص العناصر مسمّاة «نقص X في <المحصول>»
+            alt = idxN.get((_norm(crop), _norm(dis + ' في ' + crop)))
+            if alt:
+                card = alt
+        if not card:
             print('NO CARD', crop, dis); continue
         if book:
             m = re.search(r'صفحة\s*(\d+)', r.get('credit', '') + ' ' + r.get('source_page', ''))
