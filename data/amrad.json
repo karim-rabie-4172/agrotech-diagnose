@@ -17076,8 +17076,10 @@
      "control": "دورة زراعية بمحاصيل غير عائلة (تجنب الطماطم والبطاطس والباذنجان)، تقاوي سليمة، تحسين الصرف، وتعقيم المعدات. إزالة النباتات المصابة وتدميرها فوراً، وعدم ترك المخلفات المصابة في الحقل. منع الري العلوي وتقليل بلل الأوراق، وري بالخطوط أو بالتنقيط قدر الإمكان.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/peanut_bacterial_wilt.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص59"
     },
     {
      "name": "الاصفرار القمي في عباد الشمس",
@@ -18184,6 +18186,24 @@
       "images/amrad/maize_holcus_spot.webp"
      ],
      "img_src": "المصدر: LSU AgCenter — Feed Grains: Corn and Sorghum Weed, Insect and Disease Field Guide — ص60"
+    },
+    {
+     "name": "التبقع البكتيري في الفول السوداني",
+     "crop": "الفول السوداني",
+     "sec": "bacterial",
+     "kind": "مرض بكتيري",
+     "en": "Bacterial leaf spot of groundnut (Xanthomonas spp.)",
+     "symptoms": "بقع بنية داكنة مائية على الأوراق بتبدأ صغيرة وبتكبر، وبتاخد شكل غير منتظم وبتبقى بحافة صفراء رفيعة. البقع بتتجمع وبتعمل مساحات جافة بنية على حدود الورقة، وفى الرطوبة العالية ممكن يبان عليها إفراز لامع أو قشري. الإصابة الشديدة بتخلى الورقة تجف وتسقط بدري.",
+     "control": "تقاوى سليمة من مصدر موثوق، دورة زراعية مع تقليب البقايا، تجنب الرى بالرش العلوى وتقليل الرطوبة على المجموع الخضرى، وتنظيف المعدات بين الحقول لأن البكتيريا بتتنقل بالميكنة والرطوبة.",
+     "actives": [],
+     "note": "مفيش مستحضر بكتيرى مسجّل للفول السوداني في الأدلة — الوقاية بالتقاوى السليمة وتقليل الرطوبة.",
+     "src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص61",
+     "shared": "",
+     "reason": "",
+     "images": [
+      "images/amrad/peanut_bacterial_leaf_spot.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص61"
     }
    ]
   },
@@ -18718,8 +18738,10 @@
      "control": "دورة زراعية طويلة، تجنب زراعة الفول السوداني في الأراضي الموبوءة، وتقاوي سليمة. أصناف مقاومة أو متحملة، وإزالة النباتات المصابة أول ما تظهر وتدميرها خارج الحقل. زراعة في مواعيد الهجرة الأقل للحشرة الناقلة، وبعيد عن حقول مصابة أو عوائل بديلة.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/peanut_clump.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص65"
     },
     {
      "name": "فيروس الموزاييك (Peanut mottle) في الفول السوداني",
@@ -18765,8 +18787,10 @@
      "control": "قلع النباتات المصابة وإعدامها أول ما تظهر، مكافحة النطاطات الناقلة، ومكافحة الحشائش والعوائل. زراعة في مواعيد الهجرة الأقل للحشرة الناقلة، وبعيد عن حقول مصابة أو عوائل بديلة. أصناف مقاومة أو متحملة، وإزالة النباتات المصابة أول ما تظهر وتدميرها خارج الحقل.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/peanut_witches_broom.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص77"
     },
     {
      "name": "فيروسات عباد الشمس (موزاييك/تبرقش)",
@@ -19902,9 +19926,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/peanut-root-knot.webp"
+      "images/amrad/peanut-root-knot.webp",
+      "images/amrad/peanut_root_knot.webp"
      ],
-     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
+     "img_src": "المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos + المصدر: NC State Extension (Barbara Shew) — Peanut Disease Photos · <a href=\"https://peanut.ces.ncsu.edu/documents/337189/Peanut-disease-photos-revised-January-2015.pdf\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a> + المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص79"
     },
     {
      "name": "نيماتودا تقرح الجذور في الفول السوداني",
@@ -19918,8 +19943,10 @@
      "control": "دورة زراعية بمحاصيل غير عائلة، حرث وتشميس التربة، تقاوي وقرون سليمة، وتنظيف المعدات. دورة زراعية وزراعة أصناف مقاومة أو متحملة، وإزالة بقايا المحصول بعد الحصاد. مصائد ضوئية أو فرمونية لمراقبة ظهور الفراشات وتوقيت التدخل، وتقليل كثافة الزراعة المتزاحمة.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/peanut_root_lesion.webp"
+     ],
+     "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص81"
     },
     {
      "name": "نيماتودا تعقد الجذور",
