@@ -12,15 +12,33 @@ def esc(s):
     return (s or '').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 
 
+def img_w(rel):
+    try:
+        from PIL import Image
+        with Image.open(os.path.join(ROOT, rel)) as im:
+            return int(im.size[0])
+    except Exception:
+        return 0
+
+
 def media(c):
     imgs = [i for i in (c.get('images') or []) if i]
     if not imgs:
         return ''
     credits = c.get('img_srcs') or []
     cred = lambda i: (credits[i] if i < len(credits) and credits[i] else (c.get('img_src') or ''))
-    main = ('<div class="am-media"><button type="button" class="am-z" data-full="%s" aria-label="تكبير الصورة">'
-            '<img class="am-main" src="%s" alt="%s" loading="lazy" decoding="async"></button></div>'
-            % (esc(imgs[0]), esc(imgs[0]), esc(c['name'])))
+    w = img_w(imgs[0])
+    if w > 0 and 0 in (c.get('img_native') or []):
+        # صورة صغيرة: تتعرض بحجمها الطبيعي تقريبًا في نص الكارت بدل ما تتكبر لعرضه
+        bw = min(max(w, 120), 300)
+        dstyle = ' style="max-width:%dpx;margin:0 auto;border-radius:12px;overflow:hidden;background:#f4f1e6"' % bw
+        bstyle = ' style="height:auto"'
+        istyle = ' style="width:100%;height:auto"'
+    else:
+        dstyle = bstyle = istyle = ''
+    main = ('<div class="am-media"%s><button type="button" class="am-z" data-full="%s" aria-label="تكبير الصورة"%s>'
+            '<img class="am-main" src="%s" alt="%s" loading="lazy" decoding="async"%s></button></div>'
+            % (dstyle, esc(imgs[0]), bstyle, esc(imgs[0]), esc(c['name']), istyle))
     if len(imgs) == 1:
         return main
     thumbs = ''.join('<button type="button" class="am-th" data-src="%s" data-full="%s" data-credit="%s" aria-pressed="%s">'
@@ -40,10 +58,10 @@ def actives_html(c):
             '<th>المعدل</th><th>فترة الأمان</th></tr></thead><tbody>%s</tbody></table>' % rows)
 
 
-def article(c, color):
+def article(c, color, idx=0):
     _cred = (c.get('img_srcs') or [None])[0] or c.get('img_src')
     src = '<p class="am-src">%s</p>' % esc(_cred) if _cred else ''
-    parts = ['<article class="am-card" data-name="%s">' % esc(c['name']), media(c), src,
+    parts = ['<article class="am-card" id="c-%s-%d" data-name="%s">' % (esc(c.get('sec') or 'x'), idx, esc(c['name'])), media(c), src,
              '<div class="am-body"><h3>%s</h3>' % esc(c['name']),
              '<div class="am-meta"><span class="am-b" style="background:%s;color:#fff">%s</span>'
              '<span class="am-b k">%s</span></div>' % (color, esc(c.get('crop')), esc(c.get('kind')))]
@@ -90,13 +108,21 @@ def main():
         # keep everything up to the first section heading (search box + intro), rebuild the grids
         k = block.find('<h3 class="am-sec-h">')
         head = block if k < 0 else block[:k]
+        if 'id="am-hash-open"' not in head:
+            head += ('<script id="am-hash-open">(function(){function go(){var m=(location.hash||"").replace("#","");'
+                     'if(!m)return;var el=document.getElementById(m);if(!el)return;'
+                     'var d=document.getElementById("amrad-crop-%s");if(d)d.open=true;'
+                     'el.scrollIntoView({block:"start"});el.classList.add("am-hit");'
+                     'document.querySelectorAll(".am-card.am-hit").forEach(function(c){if(c!==el)c.classList.remove("am-hit")});}'
+                     'window.addEventListener("load",function(){setTimeout(go,120)});window.addEventListener("hashchange",go);})();</script>'
+                     '<style>.am-card.am-hit{outline:3px solid #2f6b3a;outline-offset:3px}</style>') % key
         secs = []
         for sec in SEC_ORDER:
             group = [c for c in cards if c.get('sec') == sec]
             if not group:
                 continue
             secs.append('<h3 class="am-sec-h">%s <span>(%d)</span></h3><div class="am-grid">%s</div>'
-                        % (SEC_TITLE[sec], len(group), ''.join(article(c, color) for c in group)))
+                        % (SEC_TITLE[sec], len(group), ''.join(article(c, color, i) for i, c in enumerate(group))))
         new_block = head + ''.join(secs) + '\n'
         h2 = h[:i] + new_block + h[j:]
         if h2 != h:

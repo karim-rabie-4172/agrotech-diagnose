@@ -73,6 +73,28 @@
 })();
 </script>
 
+<style id="am-nav-css">
+#am-nav{margin:14px 0 26px;font-family:inherit}
+#am-nav .nv-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 12px;font-size:13px;font-weight:800;color:#4a5b53}
+#am-nav .nv-crumbs button{border:0;background:#eef3ee;color:#14503a;font:inherit;font-weight:900;border-radius:999px;padding:5px 12px;cursor:pointer}
+#am-nav .nv-crumbs span.sep{color:#9aa8a1}
+#am-nav .nv-back{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font:inherit;font-weight:900;border-radius:12px;padding:8px 14px;cursor:pointer;margin:0 0 12px}
+#am-nav .nv-title{font-size:16px;font-weight:900;color:#0b2e22;margin:0 0 10px;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+#am-nav .nv-grid{display:grid;gap:10px}
+#am-nav .nv-grid.g1{grid-template-columns:repeat(2,minmax(0,1fr))}
+#am-nav .nv-grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+#am-nav .nv-grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#am-nav .nv-grid.g4{grid-template-columns:1fr}
+#am-nav .nv-b{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;border:1.5px solid #dcd7c6;background:#fff;border-radius:14px;padding:10px 12px;font:inherit;font-size:14px;font-weight:900;color:#0b2e22;cursor:pointer;text-align:right;box-shadow:0 1px 2px rgba(11,46,34,.06)}
+#am-nav .nv-b:active{transform:scale(.99)}
+#am-nav .nv-b .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#am-nav .nv-b .ct{font-size:12px;font-weight:800;color:#4a5b53;background:#f2f4ee;border-radius:999px;padding:2px 8px;flex:0 0 auto}
+#am-nav .nv-b.big{flex-direction:column;align-items:flex-start;justify-content:center;min-height:88px;font-size:16px}
+#am-nav .nv-b.big .ct{align-self:flex-end}
+#am-nav .nv-b.dz{justify-content:flex-start}
+#am-nav .nv-note{font-size:12.5px;color:#6b7a72;font-weight:800;margin:10px 0 0}
+@media(max-width:400px){#am-nav .nv-grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
 </head>
 <body data-share="1">
 <header>
@@ -100,10 +122,7 @@
 </div>
 
 <div class="am-wrap">
-  <div id="am-pick">
-    <p class="am-count" id="am-total">اختار المحصول — 68 محصول، 1631 كارت مرض</p>
-    <div class="am-pick-grid"><button class="am-pick" type="button" data-crop="البطاطس" data-key="potato"><i class="dot" style="background:#9a6d47"></i><span class="nm">البطاطس</span><span class="ct">16</span></button><button class="am-pick" type="button" data-crop="القمح" data-key="wheat"><i class="dot" style="background:#946f10"></i><span class="nm">القمح</span><span class="ct">32</span></button><button class="am-pick" type="button" data-crop="الأرز" data-key="rice"><i class="dot" style="background:#59802f"></i><span class="nm">الأرز</span><span class="ct">17</span></button><button class="am-pick" type="button" data-crop="الذرة" data-key="maize"><i class="dot" style="background:#8c7000"></i><span class="nm">الذرة</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="الموالح" data-key="citrus"><i class="dot" style="background:#b55b00"></i><span class="nm">الموالح</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="المانجو" data-key="mango"><i class="dot" style="background:#936e00"></i><span class="nm">المانجو</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="العنب" data-key="grape"><i class="dot" style="background:#7b1fa2"></i><span class="nm">العنب</span><span class="ct">7</span></button><button class="am-pick" type="button" data-crop="الفلفل" data-key="pepper"><i class="dot" style="background:#b71c1c"></i><span class="nm">الفلفل</span><span class="ct">13</span></button><button class="am-pick" type="button" data-crop="الباذنجان" data-key="eggplant"><i class="dot" style="background:#4a148c"></i><span class="nm">الباذنجان</span><span class="ct">14</span></button><button class="am-pick" type="button" data-crop="الخيار" data-key="cucumber"><i class="dot" style="background:#2e7d32"></i><span class="nm">الخيار</span><span class="ct">19</span></button><button class="am-pick" type="button" data-crop="الفراولة" data-key="strawberry"><i class="dot" style="background:#e41d61"></i><span class="nm">الفراولة</span><span class="ct">10</span></button><button class="am-pick" type="button" data-crop="الطماطم" data-key="tomato"><i class="dot" style="background:#d32f2f"></i><span class="nm">الطماطم</span><span class="ct">35</span></button><button class="am-pick" type="button" data-crop="البصل" data-key="onion"><i class="dot" style="background:#8d6e63"></i><span class="nm">البصل</span><span class="ct">22</span></button><button class="am-pick" type="button" data-crop="الثوم" data-key="garlic"><i class="dot" style="background:#7b7a1c"></i><span class="nm">الثوم</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="الحمص" data-key="chickpea"><i class="dot" style="background:#8c7032"></i><span class="nm">الحمص</span><span class="ct">27</span></button><button class="am-pick" type="button" data-crop="الفول السوداني" data-key="peanut"><i class="dot" style="background:#8e244d"></i><span class="nm">الفول السوداني</span><span class="ct">25</span></button><button class="am-pick" type="button" data-crop="دوار الشمس" data-key="sunflower"><i class="dot" style="background:#ad1457"></i><span class="nm">دوار الشمس</span><span class="ct">21</span></button><button class="am-pick" type="button" data-crop="القطن" data-key="cotton"><i class="dot" style="background:#767676"></i><span class="nm">القطن</span><span class="ct">20</span></button><button class="am-pick" type="button" data-crop="الجزر" data-key="carrot"><i class="dot" style="background:#0d47a1"></i><span class="nm">الجزر</span><span class="ct">24</span></button><button class="am-pick" type="button" data-crop="الخس" data-key="lettuce"><i class="dot" style="background:#607f1f"></i><span class="nm">الخس</span><span class="ct">15</span></button><button class="am-pick" type="button" data-crop="العدس" data-key="lentil"><i class="dot" style="background:#7d6b3f"></i><span class="nm">العدس</span><span class="ct">16</span></button><button class="am-pick" type="button" data-crop="البروكلي" data-key="broccoli"><i class="dot" style="background:#8e244d"></i><span class="nm">البروكلي</span><span class="ct">14</span></button><button class="am-pick" type="button" data-crop="القرنبيط" data-key="cauliflower"><i class="dot" style="background:#2e7d32"></i><span class="nm">القرنبيط</span><span class="ct">13</span></button><button class="am-pick" type="button" data-crop="البرسيم" data-key="berseem"><i class="dot" style="background:#8e244d"></i><span class="nm">البرسيم</span><span class="ct">14</span></button><button class="am-pick" type="button" data-crop="الشعير" data-key="barley"><i class="dot" style="background:#00695c"></i><span class="nm">الشعير</span><span class="ct">14</span></button><button class="am-pick" type="button" data-crop="القرع العسلي" data-key="pumpkin"><i class="dot" style="background:#37474f"></i><span class="nm">القرع العسلي</span><span class="ct">13</span></button><button class="am-pick" type="button" data-crop="الكوسة" data-key="zucchini"><i class="dot" style="background:#0d47a1"></i><span class="nm">الكوسة</span><span class="ct">13</span></button><button class="am-pick" type="button" data-crop="السمسم" data-key="sesame"><i class="dot" style="background:#87726a"></i><span class="nm">السمسم</span><span class="ct">13</span></button><button class="am-pick" type="button" data-crop="قصب السكر" data-key="sugarcane"><i class="dot" style="background:#c62828"></i><span class="nm">قصب السكر</span><span class="ct">18</span></button><button class="am-pick" type="button" data-crop="الجوافة" data-key="guava"><i class="dot" style="background:#c2185b"></i><span class="nm">الجوافة</span><span class="ct">15</span></button><button class="am-pick" type="button" data-crop="فول الصويا" data-key="soybean"><i class="dot" style="background:#4527a0"></i><span class="nm">فول الصويا</span><span class="ct">12</span></button><button class="am-pick" type="button" data-crop="البرقوق" data-key="plum"><i class="dot" style="background:#37474f"></i><span class="nm">البرقوق</span><span class="ct">12</span></button><button class="am-pick" type="button" data-crop="السفرجل" data-key="quince"><i class="dot" style="background:#2e7d32"></i><span class="nm">السفرجل</span><span class="ct">12</span></button><button class="am-pick" type="button" data-crop="الكرنب" data-key="cabbage"><i class="dot" style="background:#5c7a1e"></i><span class="nm">الكرنب</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="الكنتالوب" data-key="cantaloupe"><i class="dot" style="background:#4f822c"></i><span class="nm">الكنتالوب</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="اللفت" data-key="turnip"><i class="dot" style="background:#ad5b1f"></i><span class="nm">اللفت</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="كوسة اللب" data-key="kousa-lub"><i class="dot" style="background:#8e244d"></i><span class="nm">كوسة اللب</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="البطيخ والشمام" data-key="melon-watermelon"><i class="dot" style="background:#c62828"></i><span class="nm">البطيخ والشمام</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="الخوخ" data-key="peach"><i class="dot" style="background:#b25c5c"></i><span class="nm">الخوخ</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="القشطة" data-key="cherimoya"><i class="dot" style="background:#bf360c"></i><span class="nm">القشطة</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="فاكهة محدودة الانتشار" data-key="minor-fruits"><i class="dot" style="background:#4e7c33"></i><span class="nm">فاكهة محدودة الانتشار</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="الباباظ" data-key="papaya"><i class="dot" style="background:#ad5b1f"></i><span class="nm">الباباظ</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="التين" data-key="fig"><i class="dot" style="background:#c62828"></i><span class="nm">التين</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="الزيتون" data-key="olive"><i class="dot" style="background:#556b2f"></i><span class="nm">الزيتون</span><span class="ct">11</span></button><button class="am-pick" type="button" data-crop="اللوز" data-key="almond"><i class="dot" style="background:#4527a0"></i><span class="nm">اللوز</span><span class="ct">10</span></button><button class="am-pick" type="button" data-crop="المشمش" data-key="apricot"><i class="dot" style="background:#ad5b1f"></i><span class="nm">المشمش</span><span class="ct">10</span></button><button class="am-pick" type="button" data-crop="الموز" data-key="banana"><i class="dot" style="background:#8c711b"></i><span class="nm">الموز</span><span class="ct">12</span></button><button class="am-pick" type="button" data-crop="السبانخ" data-key="spinach"><i class="dot" style="background:#4e7c33"></i><span class="nm">السبانخ</span><span class="ct">9</span></button><button class="am-pick" type="button" data-crop="بطيخ اللب" data-key="seedmelon"><i class="dot" style="background:#4527a0"></i><span class="nm">بطيخ اللب</span><span class="ct">9</span></button><button class="am-pick" type="button" data-crop="التفاح" data-key="apple"><i class="dot" style="background:#ba5761"></i><span class="nm">التفاح</span><span class="ct">9</span></button><button class="am-pick" type="button" data-crop="الرمان" data-key="pomegranate"><i class="dot" style="background:#9b1b30"></i><span class="nm">الرمان</span><span class="ct">9</span></button><button class="am-pick" type="button" data-crop="البامية" data-key="okra"><i class="dot" style="background:#4e7c33"></i><span class="nm">البامية</span><span class="ct">6</span></button><button class="am-pick" type="button" data-crop="البسلة" data-key="pea"><i class="dot" style="background:#ad5b1f"></i><span class="nm">البسلة</span><span class="ct">8</span></button><button class="am-pick" type="button" data-crop="الخرشوف" data-key="artichoke"><i class="dot" style="background:#1565c0"></i><span class="nm">الخرشوف</span><span class="ct">7</span></button><button class="am-pick" type="button" data-crop="الفاصوليا" data-key="beans"><i class="dot" style="background:#35786c"></i><span class="nm">الفاصوليا</span><span class="ct">8</span></button><button class="am-pick" type="button" data-crop="الفول البلدي" data-key="faba"><i class="dot" style="background:#1b5e20"></i><span class="nm">الفول البلدي</span><span class="ct">8</span></button><button class="am-pick" type="button" data-crop="الأفوكادو" data-key="avocado"><i class="dot" style="background:#827717"></i><span class="nm">الأفوكادو</span><span class="ct">8</span></button><button class="am-pick" type="button" data-crop="الكاكا" data-key="persimmon"><i class="dot" style="background:#4527a0"></i><span class="nm">الكاكا</span><span class="ct">8</span></button><button class="am-pick" type="button" data-crop="الكمثرى" data-key="pear"><i class="dot" style="background:#8f7329"></i><span class="nm">الكمثرى</span><span class="ct">9</span></button><button class="am-pick" type="button" data-crop="الكيوي" data-key="kiwi"><i class="dot" style="background:#1565c0"></i><span class="nm">الكيوي</span><span class="ct">9</span></button><button class="am-pick" type="button" data-crop="الكتان" data-key="flax"><i class="dot" style="background:#ad1457"></i><span class="nm">الكتان</span><span class="ct">7</span></button><button class="am-pick" type="button" data-crop="بنجر السكر" data-key="sugarbeet"><i class="dot" style="background:#6a1b9a"></i><span class="nm">بنجر السكر</span><span class="ct">7</span></button><button class="am-pick" type="button" data-crop="الكركديه" data-key="hibiscus"><i class="dot" style="background:#ad5b1f"></i><span class="nm">الكركديه</span><span class="ct">6</span></button><button class="am-pick" type="button" data-crop="اللوبيا" data-key="cowpea"><i class="dot" style="background:#00695c"></i><span class="nm">اللوبيا</span><span class="ct">6</span></button><button class="am-pick" type="button" data-crop="التين الشوكي" data-key="pricklypear"><i class="dot" style="background:#00695c"></i><span class="nm">التين الشوكي</span><span class="ct">7</span></button><button class="am-pick" type="button" data-crop="نخيل السايكس" data-key="cycadpalm"><i class="dot" style="background:#ad1457"></i><span class="nm">نخيل السايكس</span><span class="ct">7</span></button><button class="am-pick" type="button" data-crop="البطاطا" data-key="sweetpotato"><i class="dot" style="background:#1b5e20"></i><span class="nm">البطاطا</span><span class="ct">5</span></button><button class="am-pick" type="button" data-crop="النخيل" data-key="datepalm"><i class="dot" style="background:#7a5c2e"></i><span class="nm">النخيل</span><span class="ct">6</span></button></div>
-  </div>
+  <div id="am-nav"></div>
 
   <div id="am-view" hidden>
     <button class="am-back" type="button" id="am-back">→ رجوع لكل المحاصيل</button>
@@ -201,4 +220,68 @@
 <script src="js/amrad-render.js" defer></script>
 <script src="js/img-zoom.js?v=1" defer></script>
 <script src="js/am-gal.js?v=1" defer></script>
+<script id="am-nav-js">
+(function(){
+  var box=document.getElementById('am-nav'); if(!box) return;
+  var state={g:null,c:null,t:null};
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.innerHTML=x;return e;}
+  function render(){
+    box.innerHTML='';
+    var g=state.g?DATA.groups.filter(function(x){return x.key===state.g})[0]:null;
+    var c=g&&state.c?g.crops.filter(function(x){return x.key===state.c})[0]:null;
+    var t=c&&state.t?c.types.filter(function(x){return x.sec===state.t})[0]:null;
+    var crumbs=el('div','nv-crumbs');
+    function crumb(label,fn,active){
+      if(active){crumbs.appendChild(el('b',null,label));}
+      else{var b=el('button',null,label);b.onclick=fn;crumbs.appendChild(b);}
+    }
+    crumb('كل المحاصيل',function(){state.g=state.c=state.t=null;render();},!g);
+    if(g){crumbs.appendChild(el('span','sep','‹'));crumb(g.title,function(){state.c=state.t=null;render();},!c);}
+    if(c){crumbs.appendChild(el('span','sep','‹'));crumb(c.ar,function(){state.t=null;render();},!t);}
+    if(t){crumbs.appendChild(el('span','sep','‹'));crumb(t.title,function(){render();},true);}
+    box.appendChild(crumbs);
+    if(g){
+      var back=el('button','nv-back','→ رجوع');
+      back.onclick=function(){ if(t){state.t=null;} else if(c){state.c=null;} else {state.g=null;} render(); };
+      box.appendChild(back);
+    }
+    var h=el('h3','nv-title');
+    h.textContent = !g ? 'اختار القسم' : !c ? 'اختار المحصول — ' + g.title : !t ? 'اختار نوع المشكلة — ' + c.ar : 'اختار المرض — ' + t.title;
+    box.appendChild(h);
+    var grid=el('div','nv-grid');
+    if(!g){
+      grid.className='nv-grid g1';
+      DATA.groups.forEach(function(gr){
+        var n=gr.crops.length, m=gr.crops.reduce(function(a,x){return a+x.n;},0);
+        var b=el('button','nv-b big','<span class="nm">'+gr.title+'</span><span class="ct">'+n+' محصول</span><span class="ct">'+m+' كارت</span>');
+        b.onclick=function(){state.g=gr.key;render();};grid.appendChild(b);
+      });
+    } else if(!c){
+      grid.className='nv-grid g2';
+      g.crops.forEach(function(cr){
+        var b=el('button','nv-b','<span class="nm">'+cr.ar+'</span><span class="ct">'+cr.n+'</span>');
+        b.onclick=function(){state.c=cr.key;render();};grid.appendChild(b);
+      });
+    } else if(!t){
+      grid.className='nv-grid g3';
+      c.types.forEach(function(ty){
+        var b=el('button','nv-b','<span class="nm">'+ty.title+'</span><span class="ct">'+ty.items.length+'</span>');
+        b.onclick=function(){state.t=ty.sec;render();};grid.appendChild(b);
+      });
+    } else {
+      grid.className='nv-grid g4';
+      t.items.forEach(function(it){
+        var b=el('button','nv-b dz','<span class="nm">'+it.n+'</span>');
+        b.onclick=function(){location.href='crop-'+c.key+'.html#'+it.a;};
+        grid.appendChild(b);
+      });
+    }
+    box.appendChild(grid);
+    if(!g) box.appendChild(el('p','nv-note','المستوى الأول: القسم. بعد كده المحصول، نوع المشكلة، اسم المرض، والكارت.'));
+  }
+  var DATA=null;
+  fetch('data/amrad-nav.json?v=1').then(function(r){return r.json();}).then(function(d){DATA=d;render();})
+    .catch(function(){box.innerHTML='<p class="nv-note">تعذّر تحميل بيانات التنقّل.</p>';});
+})();
+</script>
 </body></html>
