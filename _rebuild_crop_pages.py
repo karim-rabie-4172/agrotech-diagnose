@@ -33,7 +33,7 @@ def media(c):
 def actives_html(c):
     acts = [a for a in (c.get('actives') or []) if isinstance(a, dict)]
     if not acts:
-        return '<h4>المواد الفعالة</h4><p class="am-none">مفيش مستحضر مسجّل في الأدلة.</p>'
+        return '<h4>المواد الفعالة</h4><p class="am-none">%s</p>' % esc(c.get('actives_none') or 'مفيش مستحضر مسجّل في الأدلة.')
     rows = ''.join('<tr><td class="am-act-col">%s</td><td>%s</td><td>%s</td></tr>'
                    % (esc(a.get('actives')), esc(a.get('rate') or '—'), esc(a.get('phi') or '—')) for a in acts)
     return ('<h4>المواد الفعالة</h4><table class="am-t am-t2"><thead><tr><th>المادة الفعالة</th>'
