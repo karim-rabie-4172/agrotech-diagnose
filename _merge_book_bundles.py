@@ -5,6 +5,10 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/cp3/manifest.csv', ''),
+    ('/tmp/pom1/manifest.csv', ''),
+    ('/tmp/ses3/package_sesame_1/manifest_clean.csv', ''),
+    ('/tmp/lg1/package_legume_1/manifest.csv', ''),
     ('/tmp/pn2/manifest.csv', ''),
     ('/tmp/pn1/package_peanut_1/manifest.csv', ''),
     ('/tmp/cuc2/package_cuc_2/manifest.csv', ''),
@@ -75,7 +79,7 @@ def _norm(x):
 idx = {(c['crop'], c['name']): c for s in d['sections'] for c in s['cards']}
 idxN = {(_norm(c['crop']), _norm(c['name'])): c for s in d['sections'] for c in s['cards']}
 
-SKIP_FILES = {'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
+SKIP_FILES = {'watermelon-anthracnose', 'amrad-olive-p125', 'amrad-onion-06-purple-blotch-2', 'amrad-pepper-x53', 'amrad-persimmon-p174', 'amrad-persimmon-p177', 'amrad-persimmon-p178', 'amrad-plum-p36', 'amrad-plum-p37', 'amrad-plum-p38', 'amrad-potato-d3'}
 
 BY_FILE = {
     'corn-common-smut': ('الذرة', 'التفحم الشائع في الذرة'),
@@ -362,6 +366,20 @@ ALIAS.update({
     ('الفول السوداني', 'العفن الأصفر'): ('الفول السوداني', 'العفن الأصفر في الفول السوداني (أفلاتوكسين)'),
     ('الفول السوداني', 'عفن التاج بالديبلوديا'): ('الفول السوداني', 'عفن التاج بالديبلوديا في الفول السوداني'),
     ('الفول السوداني', 'عفن الساق بالسكليروتيوم'): ('الفول السوداني', 'عفن الساق في الفول السوداني (سكليروشيوم)'),
+})
+
+ALIAS.update({
+    ('الرمان', 'اللفحة البكتيرية (إصابة الثمرة)'): ('الرمان', 'التبقع البكتيري'),
+    ('الرمان', 'اللفحة البكتيرية (أعراض الأوراق)'): ('الرمان', 'التبقع البكتيري'),
+})
+
+ALIAS.update({
+    ('الحمص', 'الورقة الرفيعة الفيروسية'): ('الحمص', 'الورقة الرفيعة (Narrow leaf) الفيروسية في الحمص'),
+    ('الحمص', 'لفحة الستيمفيليوم (أوراق)'): ('الحمص', 'لفحة الستيمفيليوم في الحمص'),
+    ('الحمص', 'لفحة الستيمفيليوم (قرون)'): ('الحمص', 'لفحة الستيمفيليوم في الحمص'),
+    ('الحمص', 'التقزم الفيروسي (ستنت)'): ('الحمص', 'التقزم الفيروسي (STUNT) في الحمص'),
+    ('الحمص', 'عفن الساق بالسكليروتينيا'): ('الحمص', 'عفن الساق بالسكليروتينيا في الحمص'),
+    ('الحمص', 'اللفحة البكتيرية'): ('الحمص', 'التبقع البكتيري في الحمص'),
 })
 
 added = 0
