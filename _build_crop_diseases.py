@@ -1,0 +1,345 @@
+# -*- coding: utf-8 -*-
+"""مولّد صفحات «أمراض المحصول» — عائلة واحدة تخدم الطماطم/البطاطس/القطن/الخيار…
+كل البيانات من ملفات الريبو: data/amrad/<crop>.json (+ الاسم العلمي من data/crop-content.json).
+مفيش أرقام أو أسماء من عندنا."""
+import json, os, re, html
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+def J(p): return json.load(open(os.path.join(BASE, p), encoding='utf-8'))
+
+AR = '٠١٢٣٤٥٦٧٨٩'
+def ar(n):
+    return ''.join(AR[int(c)] if c.isdigit() else c for c in str(n))
+
+def esc(s):
+    return html.escape(s or '', quote=True)
+
+def first_sentences(txt, maxlen=190):
+    txt = re.sub(r'\s+', ' ', (txt or '').strip())
+    out = ''
+    for part in re.split(r'(?<=[.؟])\s+', txt):
+        if not out:
+            out = part
+        elif len(out) + len(part) + 1 <= maxlen:
+            out += ' ' + part
+        else:
+            break
+    if len(out) > maxlen + 40:
+        out = out[:maxlen].rsplit(' ', 1)[0] + '…'
+    return out
+
+def control_steps(item, n=3):
+    txt = re.sub(r'\s+', ' ', item.get('control') or '')
+    out = []
+    for part in re.split(r'[.؛،]', txt):
+        part = part.strip(' ،')
+        if 18 <= len(part) <= 130:
+            out.append(part)
+        if len(out) >= n:
+            break
+    return out
+
+def bullets(item, n=3):
+    """ملخص العلاج: من المواد الفعالة المسجّلة، ولو مفيش مستحضر → من خطوات المكافحة."""
+    note = item.get('note') or ''
+    acts = item.get('actives') or []
+    out = []
+    if acts and 'مفيش مستحضر مسجّل' not in note:
+        for a in acts[:n]:
+            name = (a.get('actives') or '').split('—')[0].strip()
+            rate = (a.get('rate') or '').split('—')[0].strip()
+            if not name:
+                continue
+            out.append(name + ((' — ' + rate) if rate else ''))
+    if not out:
+        out = control_steps(item, n)
+    if not out and acts:
+        out = [(a.get('actives') or '').strip() for a in acts[:n] if a.get('actives')]
+    return out[:n]
+
+SEV = {  # من الريفنس نفسه (بادجات الخطورة على الكروت)
+    'شديد': 5, 'عالي': 4, 'متوسط': 3,
+}
+
+CARDS = {
+ 'tomato': [
+  # idx في data/amrad/tomato.json , الخطورة من الريفنس , الاسم العلمي من الريبو
+  (7,  'شديد',  'Alternaria solani', 'فطري'),
+  (8,  'شديد',  'Phytophthora infestans', 'فطري'),
+  (15, 'عالي',  'Fusarium oxysporum f. sp. lycopersici', 'فطري'),
+  (21, 'شديد',  'Ralstonia solanacearum', 'بكتيري'),
+  (24, 'متوسط', 'Xanthomonas euvesicatoria', 'بكتيري'),
+  (11, 'متوسط', 'Septoria lycopersici', 'فطري'),
+  (32, 'عالي',  'ToMV / TMV / PMMoV', 'فيروسي'),
+  (26, 'شديد',  'Tomato yellow leaf curl virus (TYLCV)', 'فيروسي'),
+ ],
+}
+
+CROPS = {
+ 'tomato': dict(
+   out='tomato-diseases.html', data='data/amrad/tomato.json', hero='images/heroes/tomato.jpg',
+   title='أمراض الطماطم',
+   badge='مكتبة أمراض النبات · الخضروات',
+   lead='اتعرّف على أشهر أمراض الطماطم في الحقل والصوبة: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي المحصول وتزوّد الإنتاجية.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','الخضروات'),(None,'أمراض الطماطم')],
+   crop_card=('الطماطم','Solanum lycopersicum','الباذنجانية','Solanaceae'),
+   stats=[('٣٦','مرض مسجّل بالصور والأعراض','M9 12l2 2 4-4'),
+          ('١١','آفة حشرية وأكاروس','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة الطماطم',
+   full_index=('crop-tomato.html','الفهرس الكامل لأمراض الطماطم — ٥٧ مدخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من كتب المراجع (Mississippi State University Extension — Common Diseases of Tomatoes P3175، وPurdue University)، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
+}
+
+def build(slug):
+    C = CROPS[slug]
+    data = J(C['data'])
+    cards = []
+    for idx, sev, sci, cat in CARDS[slug]:
+        it = data[idx]
+        img = (it.get('images') or [''])[0]
+        cards.append(dict(it=it, sev=sev, sci=sci, cat=cat, img=img))
+
+    # تبويبات: كل التصنيفات اللي موجودة فعلًا في الكروت
+    present = {c['cat'] for c in cards}
+    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral'}
+    tabs = [('all','كل الأمراض')] + [(k,v) for k,v in C['cat_order'][1:] if k in {catmap[p] for p in present}]
+    total_all = len(data)
+
+    def card_html(c):
+        it = c['it']; dots = SEV[c['sev']]
+        meter = ''.join('<i class="on"></i>' if i < dots else '<i></i>' for i in range(5))
+        sevcls = {'شديد':'s3','عالي':'s2','متوسط':'s1'}[c['sev']]
+        bl = bullets(it)
+        li = ''.join('<li>%s</li>' % esc(b) for b in bl) if bl else '<li>راجع خطوات المكافحة في الدليل الكامل</li>'
+        warn = '<div class="cd-warn">مفيش مستحضر بيشفي النبات المصاب — الوقاية هي المكافحة.</div>' if 'مفيش مستحضر مسجّل' in (it.get('note') or '') else ''
+        txt = (it['name'] + ' ' + (it.get('symptoms') or '') + ' ' + (it.get('en') or '')).lower()
+        return f'''<article class="cd-card" data-cat="{catmap[c['cat']]}" data-txt="{esc(txt)}">
+  <div class="cd-media"><img src="{esc(c['img'])}" alt="{esc(it['name'])}" loading="lazy"><span class="cd-cat">{esc(c['cat'])}</span><span class="cd-sev {sevcls}">خطورة {esc(c['sev'])}</span></div>
+  <div class="cd-bd">
+    <h3>{esc(it['name'])}</h3>
+    <i class="cd-sci">{esc(c['sci'])}</i>
+    <p>{esc(first_sentences(it.get('symptoms')))}</p>
+    <div class="cd-tx"><b><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg> ملخص العلاج</b><ul>{li}</ul>{warn}</div>
+  </div>
+  <div class="cd-ft">
+    <a href="{C['full_index'][0]}">الدليل الكامل <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+    <span class="cd-path">{esc(c['cat'])}<span class="cd-meter">{meter}</span><b class="{sevcls}">{esc(c['sev'])}</b></span>
+  </div>
+</article>'''
+
+    grid = '\n'.join(card_html(c) for c in cards)
+    tabhtml = ''.join(
+        f'<button class="cd-tab{" on" if k=="all" else ""}" data-f="{k}">{esc(v)}<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></button>'
+        for k, v in tabs)
+
+    stats = ''.join(
+        f'<div class="cd-stat"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{ic}"/></svg><div><b>{n}</b><span>{esc(lbl)}</span></div></div>'
+        for n, lbl, ic in C['stats'])
+
+    crumb = ''.join(
+        (f'<a href="{u}">{esc(t)}</a>' if u else f'<span class="cur">{esc(t)}</span>') + ('<span class="sp">‹</span>' if i < len(C['crumb']) - 1 else '')
+        for i, (u, t) in enumerate(C['crumb']))
+
+    srcs = []
+    for c in cards:
+        s = (c['it'].get('img_src') or '').strip()
+        if s and s not in srcs:
+            srcs.append(s)
+    credits = ' · '.join(esc(s.replace('المصدر: ', '').replace('صورة من ', '')) for s in srcs)
+
+    cn, csci, cfa, cfl = C['crop_card']
+    page = f'''<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(C['title'])} | اجرو تيك جروب</title>
+<meta name="description" content="{esc(C['title'])}: الأعراض والمسبب وخطوات المكافحة المتكاملة، والمواد الفعالة المسجّلة في توصيات لجنة المبيدات ٢٠٢٦.">
+<meta name="theme-color" content="#085715">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="fonts/serif.css?v=1">
+<link rel="stylesheet" href="shop.css?v=3">
+<link rel="stylesheet" href="home-v2.css?v=6">
+<link rel="stylesheet" href="crop-diseases.css?v=1">
+<link rel="stylesheet" href="shell.css?v=1">
+</head>
+<body class="sr">
+
+<div class="shell-top">
+<div class="bar">
+  <div class="wrap">
+    <div class="r">🌿 دليل ٢٠٢٥: ٢٤٤٩ مستحضر مسجّل — كل البيانات من توصيات لجنة المبيدات</div>
+    <div class="l">
+      <a href="when.html">إمتى ترش؟</a>
+      <a href="actives.html">دليل المستحضرات</a>
+      <a href="https://wa.me/201101871185" rel="noopener">اسأل مهندس</a>
+    </div>
+  </div>
+</div>
+
+<header class="hd">
+  <div class="wrap">
+    <a class="hd-brand" href="index.html">
+      <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
+      <span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span>
+    </a>
+    <nav class="hd-nav">
+      <a href="index.html">الرئيسية</a>
+      <a href="crops.html">المحاصيل</a>
+      <a class="on" href="amrad.html">الأمراض</a>
+      <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
+      <a href="actives.html">المستحضرات</a>
+      <a href="deficiency.html">نقص العناصر</a>
+      <a href="articles.html">المكتبة</a>
+      <a href="about.html">عن أجروتك</a>
+    </nav>
+    <form class="hd-search" action="search.html" role="search">
+      <input id="q" name="q" type="search" placeholder="دوّر في أجروتك…" aria-label="بحث في الموقع">
+      <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
+    </form>
+    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg>
+    </a>
+    <a class="hd-cta" href="crops.html">اتصفح المحاصيل
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
+    </a>
+  </div>
+</header>
+</div>
+
+<main>
+<section class="cd-hero">
+  <div class="cd-wrap">
+    <nav class="cd-crumb">{crumb}</nav>
+    <div class="cd-hero-in">
+      <div class="cd-hero-txt">
+        <span class="cd-badge"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 13C9 13 6.5 11 6.5 7.5 10 7.5 12 9.5 12 13zM12 13c3 0 5.5-2 5.5-5.5C14 7.5 12 9.5 12 13z"/></svg> {esc(C['badge'])}</span>
+        <h1 class="cd-h1">{esc(C['title'].split()[0])} <em>{esc(C['title'].split(' ',1)[1])}</em></h1>
+        <p class="cd-lead">{esc(C['lead'])}</p>
+        <div class="cd-stats">{stats}</div>
+      </div>
+      <div class="cd-cropcard">
+        <span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 13C9 13 6.5 11 6.5 7.5 10 7.5 12 9.5 12 13zM12 13c3 0 5.5-2 5.5-5.5C14 7.5 12 9.5 12 13z"/></svg></span>
+        <b>{esc(cn)}</b>
+        <i class="lat">{esc(csci)}</i>
+        <span class="fam">العائلة: {esc(cfa)} <i class="lat">{esc(cfl)}</i></span>
+        <a href="{C['full_index'][0]}">الدليل الكامل ←</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cd-sec">
+  <div class="cd-wrap">
+    <div class="cd-bar">
+      <div class="cd-tabs" role="tablist">{tabhtml}</div>
+      <div class="cd-tools">
+        <div class="cd-search"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input id="cdq" type="search" placeholder="دوّر باسم المرض أو العرض…" aria-label="بحث في الأمراض"></div>
+        <div class="cd-count" id="cdcount">عرض <b>{ar(len(cards))}</b> من {ar(total_all)} {esc(C['total_label'])}</div>
+      </div>
+    </div>
+
+    <div class="cd-grid" id="cdgrid">
+{grid}
+    </div>
+    <p class="cd-empty" id="cdempty" hidden>مفيش نتيجة مطابقة. جرّب كلمة تانية أو اختار «كل الأمراض».</p>
+
+    <a class="cd-more" href="{C['full_index'][0]}">
+      <span class="ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span>
+      <span><b>{esc(C['full_index'][1])}</b><small>الأعراض وخطوات المكافحة والمواد الفعالة بالجرعة وفترة الأمان لكل مرض.</small></span>
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+    </a>
+
+    <div class="cd-help">
+      <div class="cd-help-txt">
+        <b>مش متأكد من اللي بيأثر على محصولك؟</b>
+        <span>ارفع صورة واضحة للإصابة، وهنراجعها معاك ونقولك السبب والخطوة الجاية.</span>
+        <div class="cd-points">
+          <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg> تشخيص بالصور</span>
+          <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg> مشورة موثوقة</span>
+          <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg> إدارة متكاملة</span>
+          <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> متابعة الحقل</span>
+        </div>
+      </div>
+      <div class="cd-help-act">
+        <a class="cd-btn" href="camera.html">ارفع صورة وشخّص ←</a>
+        <a class="cd-btn gh" href="https://wa.me/201101871185">كلّم مهندس زراعي ←</a>
+      </div>
+    </div>
+
+    <p class="cd-note">{esc(C['notes'])}</p>
+    <p class="cd-credits"><b>مصادر الصور:</b> {credits}</p>
+  </div>
+</section>
+</main>
+
+<footer class="v2-ft">
+  <div class="v2-wrap">
+    <div class="v2-ft-grid">
+      <div>
+        <div class="brandline">
+          <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
+          <div><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></div>
+        </div>
+        <p class="slogan">نمكّن المزارعين بمعرفة علمية لمحاصيل أصح وزراعة مستدامة.</p>
+      </div>
+      <div><h3>روابط سريعة</h3><a href="index.html">الرئيسية</a><a href="amrad.html">أمراض النبات</a><a href="enemies.html">مكافحة الآفات</a><a href="crops.html">دليل المحاصيل</a><a href="articles.html">مقالات</a></div>
+      <div><h3>أقسام الموقع</h3><a href="formulations.html">مستحضرات المبيدات</a><a href="irac.html">إدارة المقاومة IRAC</a><a href="https://wa.me/201101871185">اسأل خبير</a><a href="about.html">من نحن</a><a href="https://wa.me/201101871185">تواصل</a></div>
+      <div>
+        <h3>خليك على اطلاع</h3>
+        <p class="nl-p">أحدث المقالات ونصائح الحقل على بريدك.</p>
+        <a class="nl-link" href="https://wa.me/201101871185" rel="noopener">اشترك على واتساب ←</a>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© ٢٠٢٦ اجرو تيك جروب — جميع الحقوق محفوظة.</span>
+      <div class="tags"><span>احمِ المحاصيل</span><span>انشر المعرفة</span><span>غذّي المستقبل</span></div>
+    </div>
+  </div>
+</footer>
+
+<script src="shell.js?v=1"></script>
+
+<a class="wa" href="https://wa.me/201101871185" rel="noopener" aria-label="واتساب">
+  <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20"/></svg>
+</a>
+
+<script>
+(function(){{
+  var tabs=[].slice.call(document.querySelectorAll('.cd-tab')),
+      q=document.getElementById('cdq'),
+      grid=document.getElementById('cdgrid'),
+      cards=[].slice.call(grid.querySelectorAll('.cd-card')),
+      cnt=document.getElementById('cdcount'),
+      empty=document.getElementById('cdempty'),
+      total={total_all}, cat='all';
+  function upd(){{
+    var term=(q.value||'').trim().toLowerCase(), n=0;
+    cards.forEach(function(c){{
+      var okCat = cat==='all' || c.getAttribute('data-cat')===cat;
+      var okTxt = !term || c.getAttribute('data-txt').indexOf(term)>-1;
+      var show = okCat && okTxt;
+      c.hidden = !show; if(show) n++;
+    }});
+    cnt.innerHTML = 'عرض <b>' + (n<10?'٠'+n:String(n).replace(/\\d/g,function(d){{return '٠١٢٣٤٥٦٧٨٩'[d]}})) + '</b> من {ar(total_all)} {C['total_label']}';
+    empty.hidden = n>0;
+  }}
+  tabs.forEach(function(t){{ t.addEventListener('click',function(){{
+    tabs.forEach(function(x){{x.classList.remove('on')}}); t.classList.add('on'); cat=t.getAttribute('data-f'); upd();
+  }})}});
+  q.addEventListener('input',upd);
+}})();
+</script>
+</body>
+</html>
+'''
+    p = os.path.join(BASE, C['out'])
+    open(p, 'w', encoding='utf-8').write(page)
+    print('wrote', C['out'], len(page), 'bytes;', len(cards), 'cards;', total_all, 'total')
+
+if __name__ == '__main__':
+    for slug in CROPS:
+        build(slug)

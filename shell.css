@@ -1,0 +1,49 @@
+/* ===== الهيدر الموحّد (shell) — زجاجي شفاف فوق الهيرو، وبيزيد عتامة مع النزول ===== */
+:root{--shellH:120px}
+
+.shell-top{
+  position:fixed;top:0;inset-inline:0;z-index:90;
+  background:rgba(6,26,14,.35);
+  -webkit-backdrop-filter:blur(12px) saturate(1.15);
+  backdrop-filter:blur(12px) saturate(1.15);
+  border-bottom:1px solid rgba(255,255,255,.14);
+  transition:background .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.shell-top.is-stuck{
+  background:rgba(6,26,14,.72);
+  border-bottom-color:rgba(255,255,255,.10);
+  box-shadow:0 12px 32px -20px rgba(0,0,0,.85);
+}
+
+/* الشريط العلوي: مفيش برتقالي مصمت */
+.shell-top .bar{background:transparent;color:#EAF2E1;border:0}
+.shell-top .bar .l a{border-inline-start-color:rgba(255,255,255,.26)}
+.shell-top .bar .l a:hover{color:#fff}
+
+/* الهيدر نفسه: شفاف جوه الزجاج */
+.shell-top .hd{background:transparent;border:0;position:static;box-shadow:none}
+.shell-top .hd-brand img{background:#fff;border-radius:50%;padding:1px}
+.shell-top .hd-brand b{color:#fff}
+.shell-top .hd-brand i{color:#C6D8B6}
+.shell-top .hd-nav a{color:#EAF2E1}
+.shell-top .hd-nav a:hover{background:rgba(255,255,255,.12);color:#fff}
+.shell-top .hd-nav a.on{color:#fff}
+.shell-top .hd-nav a.on:after{background:#FD6301}
+.shell-top .hd-nav a .hot{background:#FD6301;color:#fff}
+.shell-top .hd-search{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.26)}
+.shell-top .hd-search input{color:#fff}
+.shell-top .hd-search input::placeholder{color:#C6D8B6}
+.shell-top .hd-search button{background:#FD6301;color:#fff}
+.shell-top .hd-ic{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.26);color:#fff}
+.shell-top .hd-ic:hover{background:rgba(255,255,255,.2);color:#fff}
+.shell-top .hd-cta{background:#FD6301;color:#fff;box-shadow:0 8px 18px -12px rgba(253,99,1,.9)}
+.shell-top .hd-cta:hover{background:#E85A00}
+
+/* الهيرو بيمتد تحت الهيدر */
+.v2-hero,.ir-hero,.cd-hero{padding-top:var(--shellH)}
+@media(max-width:860px){
+  .shell-top .hd .wrap{padding-top:8px;padding-bottom:10px}
+  .shell-top .hd-nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .shell-top .hd-nav::-webkit-scrollbar{display:none}
+  .shell-top .hd-nav a{flex:0 0 auto}
+}

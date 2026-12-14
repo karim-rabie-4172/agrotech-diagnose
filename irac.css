@@ -184,3 +184,7 @@ table.ir-t tr:hover td{background:#FBFCF7}
   .ir-links .ir-btn{flex:1;justify-content:center}
   .ir-h2{font-size:21px}
 }
+.ir-nl-btn{display:inline-block;border-radius:9px;background:linear-gradient(180deg,#E5C263,#C9A227);color:#241D06;font-weight:900;font-size:12.5px;padding:11px 18px;text-decoration:none;white-space:nowrap}
+.ir-hero .ir-crumb{color:#C6D8B6;padding:8px 0 0}
+.ir-hero .ir-crumb a{color:#DCE9CF}
+.ir-hero .ir-crumb span{color:rgba(255,255,255,.45)}
