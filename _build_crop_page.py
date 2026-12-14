@@ -1216,10 +1216,11 @@ def build(key):
             page = page.replace(_cyc, _wfrag + '\n' + _cyc, 1)
         else:
             page = page.replace('</body>', _wfrag + '\n</body>', 1)
-        _cfr = os.path.join(_root, 'weeds-chips-%s.html' % key)
-        if os.path.exists(_cfr) and 'id="crop-cats-row"' not in page:
-            page = page.replace(nav_new, nav_new + io.open(_cfr, encoding='utf-8').read(), 1)
 
+    # شرائح أقسام المحصول على كل صفحة محصول
+    _cfr = os.path.join(_root, 'weeds-chips-%s.html' % key)
+    if os.path.exists(_cfr) and 'id="crop-cats-row"' not in page:
+        page = page.replace(nav_new, nav_new + io.open(_cfr, encoding='utf-8').read(), 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
