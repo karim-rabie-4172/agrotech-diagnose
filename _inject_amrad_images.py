@@ -78,6 +78,16 @@ def inject(html, cards, media_cls, btn_cls, src_cls, body_cls, stats):
     return html
 
 
+BADGE_FIX = {"مرض الفطرية": "مرض فطري", "مرض البكتيرية": "مرض بكتيري",
+             "مرض الفيروسية": "مرض فيروسي", "النيماتودا": "نيماتودا", "أخرى": "غير مصنّف"}
+
+
+def fix_badges(s):
+    for bad, good in BADGE_FIX.items():
+        s = s.replace('class="am-b k">%s<' % bad, 'class="am-b k">%s<' % good)
+    return s
+
+
 def main():
     cards = load()
     st = {'injected': 0, 'already': 0, 'missing': 0}
