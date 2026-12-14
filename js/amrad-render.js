@@ -168,6 +168,14 @@
         var ct = b.querySelector('.ct');
         if (n && ct) ct.textContent = n;
       });
+      var qs = new URLSearchParams(location.search);
+      var wantCrop = qs.get('crop');
+      if (wantCrop) {
+        var pb = [].slice.call(picker.querySelectorAll('.am-pick')).filter(function (b) {
+          return b.getAttribute('data-key') === wantCrop;
+        })[0];
+        if (pb) { open(pb.getAttribute('data-crop'), wantCrop); if (qs.get('noimg') === '1') { state.noimg = true; render(); } }
+      }
       var line = document.getElementById('am-total');
       if (line) line.textContent = 'اختار المحصول — ' + (idx.crops ? idx.crops.length : '') + ' محصول — ' + total + ' كارت مرض';
     }).catch(function () {});

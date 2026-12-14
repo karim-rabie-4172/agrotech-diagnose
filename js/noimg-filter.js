@@ -98,6 +98,7 @@
       note.hidden = !n;
     }
     paint();
+    if (/[?&]noimg=1/.test(location.search)) btn.click();
     btn.addEventListener('click', function () {
       var on = btn.getAttribute('aria-pressed') !== 'true';
       btn.setAttribute('aria-pressed', on ? 'true' : 'false');
