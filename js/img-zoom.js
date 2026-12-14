@@ -62,6 +62,10 @@
     list = [].slice.call(document.querySelectorAll('img')).filter(eligible);
   }
 
+  function arNum(n) {
+    return String(n).replace(/\d/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
+  }
+
   function capHTML(im) {
     var fig = im.closest('figure');
     var fc = fig && fig.querySelector('figcaption');
@@ -184,7 +188,7 @@
     imgEl.style.height = 'auto';
     imgEl.setAttribute('alt', im.getAttribute('alt') || '');
     capEl.innerHTML = capHTML(im);
-    cntEl.textContent = (idx + 1) + ' / ' + list.length;
+    cntEl.textContent = arNum(idx + 1) + ' من ' + arNum(list.length);
     imgEl.src = im.currentSrc || im.src;
     /* تحميل الصور اللي جنبها */
     [-1, 1].forEach(function (d) {
