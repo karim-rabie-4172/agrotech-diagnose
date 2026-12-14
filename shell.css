@@ -3,15 +3,18 @@
 
 .shell-top{
   position:fixed;top:0;inset-inline:0;z-index:90;
-  background:rgba(6,26,14,.35);
-  -webkit-backdrop-filter:blur(12px) saturate(1.15);
-  backdrop-filter:blur(12px) saturate(1.15);
-  border-bottom:1px solid rgba(255,255,255,.14);
+  background:transparent;
+  -webkit-backdrop-filter:none;
+  backdrop-filter:none;
+  border-bottom:0;
+  box-shadow:none;
   transition:background .25s ease,box-shadow .25s ease,border-color .25s ease;
 }
 .shell-top.is-stuck{
   background:rgba(6,26,14,.72);
-  border-bottom-color:rgba(255,255,255,.10);
+  -webkit-backdrop-filter:blur(12px) saturate(1.15);
+  backdrop-filter:blur(12px) saturate(1.15);
+  border-bottom:1px solid rgba(255,255,255,.10);
   box-shadow:0 12px 32px -20px rgba(0,0,0,.85);
 }
 
@@ -47,3 +50,31 @@
   .shell-top .hd-nav::-webkit-scrollbar{display:none}
   .shell-top .hd-nav a{flex:0 0 auto}
 }
+
+/* ===== فوق الصفحات القديمة: زجاج غامق دايمًا + مساحة تحت الهيدر ===== */
+.shell-top.no-hero{background:rgba(6,26,14,.86)}
+.shell-top .hd a,.shell-top .hd a:visited{color:#EAF2E1 !important;text-decoration:none !important}
+.shell-top .hd .hd-brand b{color:#fff !important}
+.shell-top .hd .hd-brand i{color:#C6D8B6 !important}
+.shell-top .hd .hd-nav a{color:#EAF2E1 !important;background:none !important;border:0 !important;box-shadow:none !important}
+.shell-top .hd .hd-nav a:hover{background:rgba(255,255,255,.12) !important;color:#fff !important}
+.shell-top .hd .hd-nav a.on{color:#fff !important;border-bottom:3px solid #FD6301 !important}
+.shell-top .hd .hd-search{background:rgba(255,255,255,.12) !important;border:1px solid rgba(255,255,255,.26) !important}
+.shell-top .hd .hd-search input{color:#fff !important;background:transparent !important;border:0 !important}
+.shell-top .hd .hd-search input::placeholder{color:#C6D8B6 !important}
+.shell-top .hd .hd-search button{background:#FD6301 !important;color:#fff !important;border:0 !important}
+.shell-top .hd .hd-ic{background:rgba(255,255,255,.10) !important;border:1px solid rgba(255,255,255,.26) !important;color:#fff !important}
+.shell-top .hd .hd-cta,.shell-top .hd .hd-cta:visited{background:#FD6301 !important;color:#fff !important}
+.shell-top .hd .hot{background:#FD6301 !important;color:#fff !important}
+
+/* ===== حماية تخطيط الهيدر الموحّد من ستايلات الصفحات القديمة ===== */
+.shell-top .hd .wrap{display:flex !important;align-items:center !important;gap:16px !important;min-height:78px !important;flex-wrap:nowrap !important;max-width:1240px !important;margin:0 auto !important;padding:0 22px !important;width:100% !important}
+.shell-top .hd .hd-nav{display:flex !important;align-items:center !important;gap:0 !important;flex:1 1 auto !important;min-width:0 !important;overflow:hidden !important;border:0 !important;padding:0 !important;margin:0 !important;background:none !important;float:none !important;position:static !important}
+.shell-top .hd .hd-brand{display:flex !important;align-items:center !important;gap:10px !important;flex:0 0 auto !important}
+.shell-top .hd .hd-search{flex:0 1 250px !important;min-width:170px !important}
+@media(max-width:860px){
+  .shell-top .hd .wrap{flex-wrap:wrap !important;row-gap:8px !important;padding:8px 16px 10px !important;min-height:0 !important}
+  .shell-top .hd .hd-nav{order:3 !important;flex:1 1 100% !important;overflow-x:auto !important}
+}
+.shell-top .hd .hd-nav a{padding:0 9px !important;font-size:13px !important}
+@media(max-width:1400px){.shell-top .hd .hd-search{flex:0 1 210px !important;min-width:150px !important}}

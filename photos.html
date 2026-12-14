@@ -60,8 +60,38 @@
 .pg-lb .pg-x{background:rgba(244,241,230,.95);color:#0b2e22;border:0;border-radius:999px;min-width:38px;height:38px;padding:0 12px;font-size:20px;font-weight:700;cursor:pointer}
 .pg-lb .pg-back{font-size:14px;font-weight:900;padding:0 16px}
 </style>
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="shell-fix.css">
+<link rel="stylesheet" href="shell.css?v=1">
 </head>
 <body>
+<div class="shell-top">
+<header class="hd">
+  <div class="wrap">
+    <a class="hd-brand" href="index.html">
+      <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
+      <span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span>
+    </a>
+    <nav class="hd-nav">
+      <a href="index.html">الرئيسية</a>
+      <a class="on" href="crops.html">المحاصيل</a>
+      <a href="amrad.html">الأمراض</a>
+      <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
+      <a href="actives.html">المستحضرات</a>
+      <a href="deficiency.html">نقص العناصر</a>
+      <a href="articles.html">المكتبة</a>
+      <a href="about.html">عن أجروتك</a>
+    </nav>
+    <form class="hd-search" action="search.html" role="search">
+      <input id="q" name="q" type="search" placeholder="دوّر في أجروتك…" aria-label="بحث في الموقع">
+      <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
+    </form>
+    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+    <a class="hd-cta" href="crops.html">اتصفح المحاصيل <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></a>
+  </div>
+</header>
+</div>
+
 <form class="ag-srch" action="search.html" method="get" role="search" style="margin:10px 0 0;display:flex;gap:6px;width:100%"><input name="q" type="search" placeholder="ابحث: مرض، عرض، حشرة، محصول" aria-label="بحث" style="flex:1;min-width:0;border:1.5px solid #dcd7c6;border-radius:999px;padding:9px 14px;font:inherit;font-size:13.5px;background:#fff;color:#0b2e22"><button type="submit" style="border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;font:inherit;font-weight:900;padding:0 14px;cursor:pointer">بحث</button></form>
 <div class="pg-wrap"><p class="pg-lead"><a href="index.html">الرئيسية</a> · صور الأمراض</p><h1 style="font-size:21px;margin:0 0 4px">صور الأمراض</h1><p class="pg-lead">اختار القسم، بعدها المحصول، بعدها المرض. اضغط على أي صورة تفتح بالحجم الكامل ومعاها الأعراض ومقترحات المكافحة.</p><div class="pg-grid"><button type="button" class="pg-btn pg-group" data-g="veg">خضر</button><button type="button" class="pg-btn pg-group" data-g="fruit">فاكهة</button><button type="button" class="pg-btn pg-group" data-g="field">حقلية</button></div><div class="pg-crops" data-g="veg"><button type="button" class="pg-btn pg-crop" data-crop="tomato">الطماطم<span>88 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="potato">البطاطس<span>44 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cucumber">الخيار<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="pepper">الفلفل<span>6 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="eggplant">الباذنجان<span>5 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="okra">البامية<span>4 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="zucchini">الكوسة<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="onion">البصل<span>6 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="garlic">الثوم<span>5 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="beans">الفاصوليا<span>7 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="pea">البسلة<span>7 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="strawberry">الفراولة<span>5 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="melon-watermelon">البطيخ والشمام<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cantaloupe">الكنتالوب<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cabbage">الكرنب<span>5 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cauliflower">القرنبيط<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="carrot">الجزر<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="broccoli">البروكلي<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="kousa-lub">كوسة اللب<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="pumpkin">القرع العسلي<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="sweetpotato">البطاطا<span>1 صورة</span></button></div><div class="pg-crops" data-g="fruit"><button type="button" class="pg-btn pg-crop" data-crop="citrus">الموالح<span>22 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="mango">المانجو<span>7 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="grape">العنب<span>13 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="banana">الموز<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="datepalm">النخيل<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="fig">التين<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="guava">الجوافة<span>3 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="pomegranate">الرمان<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="apple">التفاح<span>3 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="pear">الكمثرى<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="peach">الخوخ<span>4 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="plum">البرقوق<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="apricot">المشمش<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="olive">الزيتون<span>5 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="persimmon">الكاكا<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="kiwi">الكيوي<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="pricklypear">التين الشوكي<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="quince">السفرجل<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cherimoya">القشطة<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="almond">اللوز<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="minor-fruits">فاكهة محدودة الانتشار<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="seedmelon">بطيخ اللب<span>1 صورة</span></button></div><div class="pg-crops" data-g="field"><button type="button" class="pg-btn pg-crop" data-crop="maize">الذرة<span>9 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="wheat">القمح<span>13 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="rice">الأرز<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="faba">الفول البلدي<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cotton">القطن<span>11 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="sesame">السمسم<span>3 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="barley">الشعير<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="lentil">العدس<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="chickpea">الحمص<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="berseem">البرسيم<span>6 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="soybean">فول الصويا<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="sugarcane">قصب السكر<span>6 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="peanut">الفول السوداني<span>5 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="hibiscus">الكركديه<span>1 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="cowpea">اللوبيا<span>2 صورة</span></button><button type="button" class="pg-btn pg-crop" data-crop="sugarbeet">بنجر السكر<span>17 صورة</span></button></div><div class="pg-secs"><section class="pg-sec" id="c-tomato">
 <div class="pg-sectop"><h2>الطماطم</h2><span class="pg-cnt">88 صورة</span></div>
@@ -3318,9 +3348,19 @@ arachidicola‏ ويظهر بعد شهر من الزراعة،
 })();
 </script>
 <script src="js/all-sections.js?v=573" defer></script>
-<footer><div class="w"><a href="videos.html">الفيديوهات</a> <a href="guide.html">دليل المبيدات</a> · <a href="index.html">الرئيسية</a> · <a href="sitemap.html">خريطة الموقع</a></div><div class="wrap" data-lib-cta style="margin:18px auto 24px;max-width:1000px;padding:0 14px"><a href="images.html" style="display:block;background:#0b2e22;color:#f4e4b6;text-decoration:none;border-radius:16px;padding:15px 18px;font-weight:900;font-size:14.5px;line-height:1.8">مكتبة الصور — كل لوحات المراجع في مكان واحد<span style="display:block;color:#c9d8cb;font-weight:600;font-size:12px;margin-top:3px">فلتر بالمحصول والنوع، وكل صورة بمصدرها ورقم صفحتها</span></a></div>
+<footer class="ft">
+  <div class="wrap">
+    <div class="brandcol">
+      <div class="brandline"><img src="images/brand/logo-2026-group.jpg" alt=""><div><b>اجرو تيك جروب</b><div style="font-size:11px; letter-spacing:.14em; opacity:.8">AGROTECH GROUP</div></div></div>
+      <p class="slogan">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
+    </div>
+    <div><h3>أقسام الموقع</h3><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="weeds.html">الحشائش</a><a href="actives.html">المستحضرات</a><a href="articles.html">المكتبة</a></div>
+    <div><h3>تواصل</h3><a href="https://wa.me/201101871185" rel="noopener">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="about.html">م. كريم ربيع</a><a href="diagnose.html">خطوات التشخيص</a></div>
+  </div>
+  <div class="wrap"><div class="copy">اجرو تيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٥ المنشورة في مكتبة الموقع.</div></div>
 </footer>
 <div style="max-width:960px;margin:18px auto;padding:0 16px;font-family:Cairo,Tahoma,sans-serif"><a href="rodents.html" style="display:block;background:#0b2e22;color:#f4e4b6;border-radius:14px;padding:12px 16px;font-weight:900;text-decoration:none">🐀 صفحة القوارض (الفئران والجرذان) — الأنواع وعلامات الإصابة والطعوم المعتمدة بالمعدلات وأرقام التسجيل</a></div>
 <script src="js/img-zoom.js?v=1" defer></script>
+<script src="shell.js?v=1"></script>
 </body>
 </html>

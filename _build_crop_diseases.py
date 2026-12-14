@@ -82,7 +82,8 @@ CROPS = {
    badge='مكتبة أمراض النبات · الخضروات',
    lead='اتعرّف على أشهر أمراض الطماطم في الحقل والصوبة: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي المحصول وتزوّد الإنتاجية.',
    crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','الخضروات'),(None,'أمراض الطماطم')],
-   crop_card=('الطماطم','Solanum lycopersicum','الباذنجانية','Solanaceae'),
+   crop_card=dict(crop_icon='images/heroes/tomato.jpg', crop_name='الطماطم', crop_name_latin='Solanum lycopersicum',
+                  crop_family='الباذنجانية', crop_family_latin='Solanaceae'),
    stats=[('٣٦','مرض مسجّل بالصور والأعراض','M9 12l2 2 4-4'),
           ('١١','آفة حشرية وأكاروس','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
           ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
@@ -150,7 +151,7 @@ def build(slug):
             srcs.append(s)
     credits = ' · '.join(esc(s.replace('المصدر: ', '').replace('صورة من ', '')) for s in srcs)
 
-    cn, csci, cfa, cfl = C['crop_card']
+    cc = C['crop_card']; cn, csci, cfa, cfl, ci = cc['crop_name'], cc['crop_name_latin'], cc['crop_family'], cc['crop_family_latin'], cc['crop_icon']
     page = f'''<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -222,7 +223,7 @@ def build(slug):
         <div class="cd-stats">{stats}</div>
       </div>
       <div class="cd-cropcard">
-        <span class="ic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V11"/><path d="M12 13C9 13 6.5 11 6.5 7.5 10 7.5 12 9.5 12 13zM12 13c3 0 5.5-2 5.5-5.5C14 7.5 12 9.5 12 13z"/></svg></span>
+        <span class="ic"><img src="{esc(ci)}" alt="{esc(cn)}" loading="lazy"></span>
         <b>{esc(cn)}</b>
         <i class="lat">{esc(csci)}</i>
         <span class="fam">العائلة: {esc(cfa)} <i class="lat">{esc(cfl)}</i></span>

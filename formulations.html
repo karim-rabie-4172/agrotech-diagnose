@@ -8,6 +8,7 @@
 <meta name="theme-color" content="#085715">
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <link rel="stylesheet" href="shop.css?v=3">
+<link rel="stylesheet" href="shell-fix.css">
 <link rel="stylesheet" href="fonts/serif.css?v=1">
 <link rel="stylesheet" href="formulations.css?v=4">
 </head>
@@ -26,6 +27,7 @@
 </div>
 
 <!-- ===== header ===== -->
+<div class="shell-top">
 <header class="hd">
   <div class="wrap">
     <a class="hd-brand" href="index.html">
@@ -34,10 +36,10 @@
     </a>
     <nav class="hd-nav">
       <a href="index.html">الرئيسية</a>
-      <a href="crops.html">المحاصيل</a>
+      <a class="on" href="crops.html">المحاصيل</a>
       <a href="amrad.html">الأمراض</a>
       <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
-      <a class="on" href="actives.html">المستحضرات</a>
+      <a href="actives.html">المستحضرات</a>
       <a href="deficiency.html">نقص العناصر</a>
       <a href="articles.html">المكتبة</a>
       <a href="about.html">عن أجروتك</a>
@@ -46,14 +48,12 @@
       <input id="q" name="q" type="search" placeholder="دوّر في أجروتك…" aria-label="بحث في الموقع">
       <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
     </form>
-    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg>
-    </a>
-    <a class="hd-cta" href="crops.html">اتصفح المحاصيل
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
-    </a>
+    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+    <a class="hd-cta" href="crops.html">اتصفح المحاصيل <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></a>
   </div>
 </header>
+</div>
+
 
 <!-- breadcrumb -->
 <div class="fg-crumb"><div class="fg-wrap">
@@ -153,5 +153,6 @@
   <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2m0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20"/></svg>
 </a>
 
+<script src="shell.js?v=1"></script>
 </body>
 </html>
