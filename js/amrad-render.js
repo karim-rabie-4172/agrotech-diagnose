@@ -126,6 +126,18 @@
     });
     if (back) back.addEventListener('click', function () { view.hidden = true; picker.hidden = false; window.scrollTo({ top: 0, behavior: 'smooth' }); });
     if (q) q.addEventListener('input', function () { state.q = q.value; state.shown = PAGE; render(); });
+    fetch('data/amrad/index.json', { cache: 'force-cache' }).then(function (r) { return r.json(); }).then(function (idx) {
+      var map = {}, total = 0;
+      (idx.crops || []).forEach(function (c) { map[c.ar] = c.n; total += c.n; });
+      [].slice.call(picker.querySelectorAll('.am-pick')).forEach(function (b) {
+        var n = map[b.getAttribute('data-crop')];
+        var ct = b.querySelector('.ct');
+        if (n && ct) ct.textContent = n;
+      });
+      var line = document.getElementById('am-total');
+      if (line) line.textContent = 'اختار المحصول — ' + (idx.crops ? idx.crops.length : '') + ' محصول — ' + total + ' كارت مرض';
+    }).catch(function () {});
+
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
 })();
