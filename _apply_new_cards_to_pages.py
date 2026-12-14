@@ -5,7 +5,7 @@ import io, json, re, sys
 
 ROOT = '/tmp/agro'
 APPLY = '--apply' in sys.argv
-SEC_TITLE = {'fungal': 'الأمراض الفطرية', 'bacterial': 'الأمراض البكتيرية',
+SEC_TITLE = {'deficiency': 'نقص العناصر', 'fungal': 'الأمراض الفطرية', 'bacterial': 'الأمراض البكتيرية',
              'viral': 'الأمراض الفيروسية', 'nematode': 'النيماتودا', 'other': 'أخرى'}
 CROP2KEY = {'البصل': 'onion', 'الجزر': 'carrot', 'القمح': 'wheat', 'قصب السكر': 'sugarcane',
             'الحمص': 'chickpea', 'الفول السوداني': 'peanut', 'فول الصويا': 'soybean', 'الطماطم': 'tomato', 'القطن': 'cotton', 'الذرة': 'maize',
