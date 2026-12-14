@@ -3,7 +3,21 @@
 البيانات: data/weeds-species.json (أنواع + صور + كريدت + مبيدات لكل محصول)
          data/crop-weeds.json (جداول توصيات لجنة المبيدات لكل محصول)
 """
-import io, json, re, html, sys
+import io, json, os, re, html, sys
+
+def _crop_names():
+    out = {}
+    try:
+        cc = json.load(open('data/crop-content.json', encoding='utf-8'))
+        for k, v in cc.items():
+            if isinstance(v, dict) and v.get('name_ar'):
+                out[k] = v['name_ar']
+    except Exception:
+        pass
+    return out
+
+
+CROP_AR = _crop_names()
 
 CROPS = {
     'wheat': {'key': 'wheat', 'ar': 'القمح', 'badge': '#946f10'},
@@ -153,6 +167,20 @@ CONTENT = {
  mechanical='عزق بين السطور وتنظيف مسافات الري.'),
 }
 
+
+CONTENT['Echinochloa colona'] = dict(
+ cycle='حولية',
+ desc='نجيلة حولية قريبة من الدنيبة، ساقها مفلطحة وسنبلتها مركبة على فروع، وبتطلع في الأراضي الرطبة وعلى حواف المساقي والأراضي المروية بالغمر. سريعة النمو وبتزحم المحصول في أول الموسم وبتاخد الماء والغذاء.',
+ cultural='تسوية الأرض وضبط الري لتقليل الأماكن الغرقانة، ومرقد نظيف، ودورة زراعية.',
+ manual='نقاوة البؤر الأولى قبل التزهير.',
+ mechanical='عزق بين السطور وتنظيف المساقي وآلات الحرث بين الحقول.')
+CONTENT['Sorghum halepense'] = dict(
+ cycle='معمرة',
+ desc='نجيلة معمرة قوية بريزومات (سوق أرضية) بتمتد تحت التربة، وسنبلتها مفتوحة كبيرة، وبتطلع أطول من كتير من المحاصيل. الحرث بيقطع الريزومات وكل قطعة بتطلّع نبات جديد، فبتزيد بدل ما تقل.',
+ cultural='دورة زراعية بمحصول حولي مع حرث متكرر يقطع الريزومات، وتعريض التربة للشمس في الصيف، وتجنب الحرث العميق في الأرض الموبوءة.',
+ manual='قلع الريزومات من البؤر الصغيرة وإخراجها من الحقل.',
+ mechanical='حرث سطحي متكرر في الصيف مع تعريض الريزومات للشمس، وتنظيف المعدات بين الحقول.')
+
 # ------------------------------------------------------- أسماء المواد الفعالة
 COMP = {
  'pinoxaden': ('بينوكسادين', 'grass_post'),
@@ -298,7 +326,8 @@ def card_html(sp, crop, groups_html):
     credit = sp.get('credit') or ''
     lic = sp.get('license') or ''
     src = 'المصدر: Wikimedia Commons — %s%s' % (credit, (' — ' + lic) if lic else '')
-    meta = ['<span class="am-b" style="background:%s;color:#fff">%s</span>' % (CROPS[crop]['badge'], CROPS[crop]['ar']),
+    _ar = CROP_AR.get(crop) or (CROPS.get(crop, {}) or {}).get('ar') or crop
+    meta = ['<span class="am-b" style="background:#946f10;color:#fff">%s</span>' % esc(_ar),
             '<span class="am-b k">حشيشة</span>',
             '<span class="am-b">%s</span>' % esc(sp['cat'])]
     if c['cycle']:
@@ -331,34 +360,33 @@ def build_section(crop):
     for g in cw['groups']:
         for c in g['cats']:
             catrows.setdefault(c['cat'], []).extend(c['rows'])
-    ar_crop = CROPS[crop]['ar']
+    ar_crop = CROP_AR.get(crop) or (CROPS.get(crop, {}) or {}).get('ar') or crop
 
-    PRIMARY = {
-        'wheat': {'عريضة الأوراق': 'الحشائش الحولية عريضة الأوراق',
-                  'نجيلية': 'الحشائش الحولية النجيلية'},
-        'tomato': {'عريضة الأوراق': 'الحشائش الحولية عريضة الأوراق',
-                   'نجيلية': 'الحشائش الحولية النجيلية',
-                   'سعدية': 'السعد',
-                   'متطفلة': None},
-    }[crop]
-    EXTRA = {
-        'wheat': ['الحشائش الحولية عريضة الأوراق والنجيلية'],
-        'tomato': ['الحشائش النجيلية الحولية والمعمرة', 'الحشائش الحولية عريضة الأوراق والنجيلية'],
-    }[crop]
+    def pick(cat):
+        want = {'عريضة الأوراق': ['الحشائش الحولية عريضة الأوراق', 'الحشائش الحولية عريضة الأوراق والنجيلية'],
+                'نجيلية': ['الحشائش الحولية النجيلية', 'الحشائش النجيلية الحولية والمعمرة',
+                           'الحشائش الحولية عريضة الأوراق والنجيلية'],
+                'سعدية': ['السعد', 'الحشائش الحولية عريضة الأوراق والنجيلية'],
+                'متطفلة': []}.get(cat, [])
+        for w in want:
+            if w in catrows:
+                return w
+        return None
+    MIXED = ['الحشائش الحولية عريضة الأوراق والنجيلية', 'الحشائش النجيلية الحولية والمعمرة']
 
     cards = []
     for s in cw['species']:
         sp = species.get(s['ar'])
         if not sp:
             continue
-        prim = PRIMARY.get(s['cat'])
+        prim = pick(s['cat'])
         gh = ''
         if prim and prim in catrows:
             gh += build_group_table(catrows[prim], crop, 'مسجّلة على «%s» في %s' % (prim, ar_crop))
         else:
             gh += ('<p class="am-none">كتاب اللجنة مش بيسجّل مستحضرات مخصوصة للحشيشة دي في %s. '
                    'المكافحة زراعية ويدوية أساساً، وأي مبيد لازم يتأكد تسجيله على المحصول من الملصق.</p>' % ar_crop)
-        extras = EXTRA if s['cat'] in ('عريضة الأوراق', 'نجيلية') else []
+        extras = [g for g in MIXED if g in catrows and g != prim] if s['cat'] in ('عريضة الأوراق', 'نجيلية', 'سعدية') else []
         for ex in extras:
             if ex in catrows:
                 inner = build_group_table(catrows[ex], crop, 'مسجّلة على «%s» في %s' % (ex, ar_crop))
@@ -494,11 +522,17 @@ CHIPS_JS = """<script id="crop-cats-js">(function(){
 })();</script>"""
 
 def main():
-    """يكتب بلوك «حشائش» + شرائح الأقسام كملفات fragment للمحصولين."""
-    for crop in ('wheat', 'tomato'):
-        section, n = build_section(crop)
-        frag = (CSS.replace('{c}', crop) + '\n' + section + '\n' + CHIPS_JS % {'crop': crop} + '\n')
-        io.open('weeds-crop-%s.html' % crop, 'w', encoding='utf-8').write(frag)
+    """يكتب بلوك «حشائش» + شرائح الأقسام لكل محصول عنده بيانات."""
+    weeds = json.load(open('data/crop-weeds.json', encoding='utf-8'))
+    keys = list(json.load(open('data/crop-content.json', encoding='utf-8')))
+    for crop in sorted(set(keys) | set(weeds)):
+        if not os.path.exists('crop-%s.html' % crop):
+            continue
+        n = 0
+        if crop in weeds and weeds[crop].get('species'):
+            section, n = build_section(crop)
+            frag = (CSS.replace('{c}', crop) + '\n' + section + '\n' + CHIPS_JS % {'crop': crop} + '\n')
+            io.open('weeds-crop-%s.html' % crop, 'w', encoding='utf-8').write(frag)
         cnt = {}
         page = ''
         try:
@@ -509,7 +543,7 @@ def main():
             cnt[w] = len(re.findall(r'<span class="am-b k">[^<]*%s[^<]*</span>' % w, page))
         cnt['حشيش'] = n
         io.open('weeds-chips-%s.html' % crop, 'w', encoding='utf-8').write(chips_html(crop, cnt))
-        print('%s: %d نوع | شرائح: %s' % (crop, n, cnt))
+        print('%-12s %2d نوع' % (crop, n))
 
 
 def chips_html(crop, counts):

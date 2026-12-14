@@ -1,0 +1,15 @@
+<style id="crop-cats-css">
+.t-cats{margin:14px 3px 2px;border-top:1.5px dashed var(--t-line);padding-top:12px}
+.t-cats-head{margin:0 0 9px}
+.t-cats-head b{font-size:15px;color:var(--t-dark);font-weight:900}
+.t-cats-head span{display:block;font-size:12px;color:var(--t-muted);font-weight:700;margin-top:3px}
+.t-cats-row{display:flex;gap:8px;flex-wrap:wrap}
+.t-cats-row button{display:inline-flex;align-items:center;gap:7px;min-height:46px;padding:9px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--t-line);color:var(--t-dark);font:inherit;font-size:14px;font-weight:900;cursor:pointer;line-height:1.3}
+.t-cats-row button i{font-style:normal;font-size:12px;font-weight:900;background:#eef3ee;color:#14503a;border-radius:999px;padding:2px 8px;min-width:24px;text-align:center}
+.t-cats-row button[aria-pressed="true"]{background:var(--t-dark);border-color:var(--t-dark);color:#fff5ee}
+.t-cats-row button[aria-pressed="true"] i{background:#f7f3e6;color:#0b2e22}
+.t-cats-row button:disabled{opacity:.45;cursor:default}
+.t-cats-row button:active{transform:scale(.985)}
+.t-cats-status{font-size:12.5px;font-weight:800;color:var(--t-muted);margin:10px 0 0;display:none}
+.t-cats-status.on{display:block}
+</style><div class="t-cats"><div class="t-cats-head"><b>أقسام المحصول</b><span>اضغط القسم تشوف اللي فيه</span></div><div class="t-cats-row" id="crop-cats-row"><button type="button" data-k="all" aria-pressed="true">الكل</button><button type="button" data-k="fungal" aria-pressed="false">فطري<i>8</i></button><button type="button" data-k="insect" aria-pressed="false">حشري<i>2</i></button><button type="button" data-k="acarose" aria-pressed="false">أكاروسي<i>2</i></button><button type="button" data-k="nematode" aria-pressed="false">نيماتودي<i>1</i></button><button type="button" data-k="viral" aria-pressed="false">فيروسي<i>1</i></button><button type="button" data-k="bacterial" aria-pressed="false">بكتيري<i>1</i></button><button type="button" data-k="weed" aria-pressed="false" disabled>حشائش<i>0</i></button></div><p class="t-cats-status" id="crop-cats-status"></p></div>
