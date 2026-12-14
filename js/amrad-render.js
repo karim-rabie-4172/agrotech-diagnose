@@ -5,7 +5,9 @@
   var SECT = { fungal: 'الأمراض الفطرية', bacterial: 'الأمراض البكتيرية', viral: 'الأمراض الفيروسية',
                nematode: 'النيماتودا', other: 'أخرى', insects: 'الحشرات والآفات', deficiency: 'نقص العناصر' };
   var cache = {};
-  var state = { crop: '', kind: 'all', shown: PAGE, q: '', data: null, key: '' };
+  var state = { crop: '', kind: 'all', shown: PAGE, q: '', data: null, key: '', noimg: false };
+  var WHY = {};
+  var noBtn = null;
   var host, tabs, q, cnt, empty, titleEl, picker, view, back;
 
   function esc(s) {
@@ -17,6 +19,12 @@
     return (s || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[\u0623\u0625\u0622]/g, '\u0627')
       .replace(/\u0649/g, '\u064A').replace(/\u0629/g, '\u0647').replace(/\s+/g, ' ').trim();
   }
+  function whyOf(name) {
+    return WHY[norm(name)] === 'notfound'
+      ? '<span class="am-noimg-why notfound">مفيش صورة مطابقة</span>'
+      : '<span class="am-noimg-why searching">تحت البحث</span>';
+  }
+
   function cardHTML(c) {
     var h = '<article class="fg-card" data-name="' + esc(c.name) + '" data-crop="' + esc(c.crop) + '">';
     var ims = c.images || [];
@@ -30,6 +38,7 @@
     h += '<div class="fg-body"><h2>' + esc(c.name) + '</h2><div class="fg-meta">' +
       '<span class="fg-badge crop">' + esc(c.crop) + '</span>' +
       '<span class="fg-badge kind">' + esc(c.kind) + '</span></div>';
+    if (!ims.length) h += whyOf(c.name);
     if (c.en) h += '<p class="fg-en" style="font-size:12px;color:#5a6b62;margin:2px 0 6px">' + esc(c.en) + '</p>';
     if (c.symptoms) h += '<h3>الأعراض</h3><p>' + esc(c.symptoms) + '</p>';
     if (c.fruit) h += '<h3>على الثمرة</h3><p>' + esc(c.fruit) + '</p>';
@@ -51,6 +60,7 @@
     (state.data || []).forEach(function (c) {
       if (state.kind !== 'all' && c.sec !== state.kind) return;
       if (t && norm(c.name).indexOf(t) < 0) return;
+      if (state.noimg && (c.images || []).length) return;
       out.push(c);
     });
     return out;
@@ -69,6 +79,18 @@
     if (rest > 0) b.textContent = 'شوف المزيد (' + rest + ')';
     if (cnt) cnt.textContent = list.length + (state.kind === 'insects' ? ' آفة' : (state.kind === 'deficiency' ? ' نقص' : ' مرض'));
     if (empty) empty.hidden = list.length > 0;
+    if (noBtn) {
+      var ni = (state.data || []).filter(function (c) {
+        if (state.kind !== 'all' && c.sec !== state.kind) return false;
+        if (t && norm(c.name).indexOf(t) < 0) return false;
+        return !(c.images || []).length;
+      }).length;
+      noBtn.querySelector('b').textContent = ni;
+      noBtn.style.display = ni ? '' : 'none';
+      noBtn.querySelector('span').textContent = state.noimg ? 'عرض كل الأمراض' : 'أمراض من غير صورة';
+      noBtn.setAttribute('aria-pressed', state.noimg ? 'true' : 'false');
+      noBtn.hidden = false;
+    }
   }
 
   function load(key) {
@@ -78,7 +100,7 @@
   }
 
   function open(crop, key) {
-    state.crop = crop; state.key = key; state.kind = 'all'; state.shown = PAGE; state.q = '';
+    state.crop = crop; state.key = key; state.kind = 'all'; state.shown = PAGE; state.q = ''; state.noimg = false;
     if (q) q.value = '';
     picker.hidden = true; view.hidden = false;
     if (titleEl) titleEl.textContent = 'أمراض ' + crop;
@@ -113,6 +135,18 @@
     pager.type = 'button'; pager.className = 'am-pager'; pager.id = 'am-pager'; pager.hidden = true;
     pager.addEventListener('click', function () { state.shown += PAGE; render(); });
     host.parentNode.insertBefore(pager, host.nextSibling);
+
+    noBtn = document.createElement('button');
+    noBtn.type = 'button'; noBtn.className = 'am-noimg-btn';
+    noBtn.setAttribute('aria-pressed', 'false');
+    noBtn.innerHTML = '<span>أمراض من غير صورة</span> <b>0</b>';
+    noBtn.addEventListener('click', function () { state.noimg = !state.noimg; state.shown = PAGE; render(); });
+    var anch = q || host;
+    anch.parentNode.insertBefore(noBtn, anch.nextSibling);
+
+    fetch('data/amrad-noimg-status.json', { cache: 'force-cache' }).then(function (r) { return r.json(); })
+      .then(function (d) { (d.notfound || []).forEach(function (n) { WHY[norm(n)] = 'notfound'; }); render(); })
+      .catch(function () {});
 
     [].slice.call(picker.querySelectorAll('.am-pick')).forEach(function (b) {
       b.addEventListener('click', function () { open(b.getAttribute('data-crop'), b.getAttribute('data-key')); });
