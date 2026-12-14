@@ -50,24 +50,12 @@ def media(c):
 
 def actives_html(c):
     acts = [a for a in (c.get('actives') or []) if isinstance(a, dict)]
-    others = [a for a in (c.get('actives_other') or []) if isinstance(a, dict)]
-    out = ['<h4>المواد الفعالة المسجلة على المحصول ده</h4>']
     if not acts:
-        out.append('<p class="am-none">%s</p>' % esc(c.get('actives_none') or 'مفيش مستحضر مسجّل في الأدلة.'))
-    else:
-        rows = ''.join('<tr><td class="am-act-col">%s</td><td>%s</td><td>%s</td></tr>'
-                       % (esc(a.get('actives')), esc(a.get('rate') or '—'), esc(a.get('phi') or '—')) for a in acts)
-        out.append('<table class="am-t am-t2"><thead><tr><th>المادة الفعالة</th>'
-                   '<th>المعدل</th><th>فترة الأمان</th></tr></thead><tbody>%s</tbody></table>' % rows)
-    if others:
-        rows = ''.join('<tr><td class="am-act-col">%s</td><td>%s</td><td>%s</td><td>%s</td></tr>'
-                       % (esc(a.get('actives')), esc(a.get('rate') or '—'), esc(a.get('phi') or '—'),
-                          esc(a.get('reg_on') or '—')) for a in others)
-        out.append('<h4 class="am-other-h">مواد فعالة مسجلة على محاصيل أخرى لنفس المرض</h4>'
-                   '<table class="am-t am-t2 am-t-other"><thead><tr><th>المادة الفعالة</th><th>المعدل</th>'
-                   '<th>فترة الأمان</th><th>مسجلة على</th></tr></thead><tbody>%s</tbody></table>' % rows)
-        out.append('<p class="am-note am-other-n">التسجيل في مصر بيكون للمحصول + المرض، فراجع ملصق المستحضر قبل الاستخدام على محصولك.</p>')
-    return ''.join(out)
+        return '<h4>المواد الفعالة</h4><p class="am-none">%s</p>' % esc(c.get('actives_none') or 'مفيش مستحضر مسجّل في الأدلة.')
+    rows = ''.join('<tr><td class="am-act-col">%s</td><td>%s</td><td>%s</td></tr>'
+                   % (esc(a.get('actives')), esc(a.get('rate') or '—'), esc(a.get('phi') or '—')) for a in acts)
+    return ('<h4>المواد الفعالة</h4><table class="am-t am-t2"><thead><tr><th>المادة الفعالة</th>'
+            '<th>المعدل</th><th>فترة الأمان</th></tr></thead><tbody>%s</tbody></table>' % rows)
 
 
 def article(c, color, idx=0):
