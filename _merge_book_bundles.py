@@ -5,6 +5,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/b76/manifest.csv', ''),
     ('/tmp/74_grape_avocado/manifest.csv', ''),
     ('/tmp/73_stone_fruits/manifest.csv', ''),
     ('/tmp/72_zucchini_tomato_carrot/manifest.csv', ''),
@@ -217,6 +218,7 @@ ALIAS = {('الشعير', 'تبقع الأوراق (الرينكوسبوريوم
          ('الشعير', 'الرامولاريا'): ('الشعير', 'تبقع الرامولاريا في الشعير')}
 
 ALIAS.update({
+    ('الذرة', 'الذبول المتأخر والحزمة السوداء'): ('الذرة', 'الذبول المتأخر والحزمة السوداء في الذرة'),
     ('السبانخ', 'فيروس موزايك الخيار'): ('السبانخ', 'فيروس موزاييك الخيار'),
 })
 ALIAS.update({
