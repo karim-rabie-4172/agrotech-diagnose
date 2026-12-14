@@ -14787,8 +14787,10 @@
      "control": "أصناف متحملة، والتخلص من عوائل الفطر (البنجر البري والسلق) حوالين الحقل. تسميد نيتروجيني متوازن (الزيادة بتزود الحساسية)، ومتابعة الحقل أسبوعياً من أول ظهور الأعراض. أصناف مقاومة أو متحملة للمرض، ومسافات زراعة كافية تسمح بتهوية الحقل وتقليل الرطوبة على الأوراق.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": "المصدر: جامعة ولاية بنسلفانيا"
+     "images": [
+      "images/amrad/beet-powdery-mildew.webp"
+     ],
+     "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: Pacific Northwest Pest Management Handbooks (PNW)"
     },
     {
      "name": "الصدأ على بنجر السكر",
@@ -14846,9 +14848,10 @@
       "images/amrad/sugarbeet-cercospora.webp",
       "images/amrad/sugarbeet_cercospora_leaf_spot.webp",
       "images/amrad/sugarbeet_cercospora_leaf_spot2.webp",
-      "images/amrad/sugarbeet_cercospora_early.webp"
+      "images/amrad/sugarbeet_cercospora_early.webp",
+      "images/amrad/beet-cercospora-leaf-spot.webp"
      ],
-     "img_src": "المصدر: Utah State University Extension + المصدر: زراعة وإنتاج بنجر السكر – وزارة الزراعة واستصلاح الأراضي، مركز البحوث الزراعية (2021) — ص18 + المصدر: Important Foliar & Viral Diseases in Sugarbeet – Montana State University Extension (MT201710AG) — ص1"
+     "img_src": "المصدر: Utah State University Extension + المصدر: زراعة وإنتاج بنجر السكر – وزارة الزراعة واستصلاح الأراضي، مركز البحوث الزراعية (2021) — ص18 + المصدر: Important Foliar & Viral Diseases in Sugarbeet – Montana State University Extension (MT201710AG) — ص1 + المصدر: Pacific Northwest Pest Management Handbooks (PNW)"
     },
     {
      "name": "ريزوكتونيا — تعفن التاج",
@@ -14862,8 +14865,10 @@
      "control": "دورة زراعية مع الذرة أو الحبوب، حرث وري وتسميد كويس لتحسين الصرف، وتجنب ردم التراب في تاج النبات وقت العزيق. دورة زراعية ٣–٤ سنوات مع محاصيل غير عائلة للمسبب، وده أهم سلاح ضد أمراض التربة. حرث عميق وردم مخلفات المحصول السابق، وصرف جيد ومنع تكدس المياه في الحوايش.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/beet-rhizoctonia-crown-rot.webp"
+     ],
+     "img_src": "المصدر: Pacific Northwest Pest Management Handbooks (PNW)"
     },
     {
      "name": "أعفان الجذور وموت البادرات",
@@ -20212,9 +20217,10 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/sugarbeet-root-knot.webp"
+      "images/amrad/sugarbeet-root-knot.webp",
+      "images/amrad/beet-root-knot-nematode.webp"
      ],
-     "img_src": "المصدر: UC IPM — University of California"
+     "img_src": "المصدر: UC IPM — University of California + المصدر: Pacific Northwest Pest Management Handbooks (PNW)"
     },
     {
      "name": "نيماتودا تعقد الجذور",
