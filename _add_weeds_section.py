@@ -3,7 +3,7 @@
 البيانات: data/weeds-species.json (أنواع + صور + كريدت + مبيدات لكل محصول)
          data/crop-weeds.json (جداول توصيات لجنة المبيدات لكل محصول)
 """
-import json, re, html, sys
+import io, json, re, html, sys
 
 CROPS = {
     'wheat': {'key': 'wheat', 'ar': 'القمح', 'badge': '#946f10'},
@@ -494,41 +494,35 @@ CHIPS_JS = """<script id="crop-cats-js">(function(){
 })();</script>"""
 
 def main():
+    """يكتب بلوك «حشائش» + شرائح الأقسام كملفات fragment للمحصولين."""
     for crop in ('wheat', 'tomato'):
-        f = 'crop-%s.html' % crop
-        s = open(f, encoding='utf-8').read()
-        if 'weeds-crop-%s' % crop in s:
-            print('already has weeds:', f); continue
         section, n = build_section(crop)
-        # موضع الإدخال: قبل سكشن دورة الإصابة (بعد بلوك الأمراض ولوحات المراجع)
-        end = s.find('<section class="t-sec" id="cycle">')
-        assert end > 0, 'cycle section not found in ' + f
-        s = s[:end] + section + '\n\n' + s[end:]
-        # CSS + الشرائح + JS قبل </body>
-        s = s.replace('</body>', CSS.replace('{c}', crop) + CATS_CSS + CHIPS_JS % {'crop': crop} + '</body>', 1)
-        # شرائح الأقسام جوه «ملف المحصول»
-        chips = build_chips(crop)
-        m2 = re.search(r'(<div class="t-menu-grid">.*?</div>)', s, re.S)
-        assert m2, 't-menu-grid not found'
-        s = s[:m2.end()] + chips + s[m2.end():]
-        open(f, 'w', encoding='utf-8').write(s)
-        print('done', f, 'weeds:', n)
+        frag = (CSS.replace('{c}', crop) + '\n' + section + '\n' + CHIPS_JS % {'crop': crop} + '\n')
+        io.open('weeds-crop-%s.html' % crop, 'w', encoding='utf-8').write(frag)
+        cnt = {}
+        page = ''
+        try:
+            page = io.open('crop-%s.html' % crop, encoding='utf-8').read()
+        except Exception:
+            pass
+        for w in ('فطر', 'حشرة', 'أكاروس', 'نيماتودا', 'فيروس', 'بكتير'):
+            cnt[w] = len(re.findall(r'<span class="am-b k">[^<]*%s[^<]*</span>' % w, page))
+        cnt['حشيش'] = n
+        io.open('weeds-chips-%s.html' % crop, 'w', encoding='utf-8').write(chips_html(crop, cnt))
+        print('%s: %d نوع | شرائح: %s' % (crop, n, cnt))
 
-def build_chips(crop):
-    s = open('crop-%s.html' % crop, encoding='utf-8').read()
-    seg = s[s.find('id="amrad-crop-%s"' % crop):]
-    def count(word):
-        return len(re.findall(r'<span class="am-b k">[^<]*%s[^<]*</span>' % word, seg))
+
+def chips_html(crop, counts):
     items = [('all', 'الكل', None),
-             ('fungal', 'فطري', count('فطر')),
-             ('insect', 'حشري', count('حشرة')),
-             ('acarose', 'أكاروسي', count('أكاروس')),
-             ('nematode', 'نيماتودي', count('نيماتودا')),
-             ('viral', 'فيروسي', count('فيروس')),
-             ('bacterial', 'بكتيري', count('بكتير'))]
-    nw = len(json.load(open('data/crop-weeds.json', encoding='utf-8'))[crop]['species'])
-    items.append(('weed', 'حشائش', nw))
-    out = ['<div class="t-cats"><div class="t-cats-head"><b>أقسام المحصول</b>'
+             ('fungal', 'فطري', counts.get('فطر')),
+             ('insect', 'حشري', counts.get('حشرة')),
+             ('acarose', 'أكاروسي', counts.get('أكاروس')),
+             ('nematode', 'نيماتودي', counts.get('نيماتودا')),
+             ('viral', 'فيروسي', counts.get('فيروس')),
+             ('bacterial', 'بكتيري', counts.get('بكتير')),
+             ('weed', 'حشائش', counts.get('حشيش'))]
+    out = [CATS_CSS,
+           '<div class="t-cats"><div class="t-cats-head"><b>أقسام المحصول</b>'
            '<span>اضغط القسم تشوف اللي فيه</span></div><div class="t-cats-row" id="crop-cats-row">']
     for k, label, c in items:
         dis = ' disabled' if (c == 0) else ''
@@ -537,6 +531,7 @@ def build_chips(crop):
         out.append('<button type="button" data-k="%s"%s%s>%s%s</button>' % (k, pressed, dis, label, badge))
     out.append('</div><p class="t-cats-status" id="crop-cats-status"></p></div>')
     return ''.join(out)
+
 
 if __name__ == '__main__':
     main()
