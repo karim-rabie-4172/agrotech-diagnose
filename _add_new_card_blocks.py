@@ -30,13 +30,23 @@ def block(c, color):
         media = '<div class="fg-media">%s</div>' % btns
     src = (c.get('img_src') or c.get('src') or '').strip()
     srch = '<p class="fg-src">%s</p>' % esc(src) if src else ''
+    extra = ''
+    if c.get('fruit'):
+        extra += '<h3>على الثمرة</h3><p>%s</p>' % esc(c['fruit'])
+    if c.get('diff'):
+        extra += '<h3>الفرق عن الشبيه</h3><p>%s</p>' % esc(c['diff'])
+    mats = [m for m in (c.get('materials') or []) if isinstance(m, dict)]
+    if mats:
+        rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>'
+                       % (esc(m.get('name', '')), esc(m.get('content', '')), esc(m.get('use', ''))) for m in mats)
+        extra += ('<h3>المواد المضافة</h3><table class="fg-table"><thead><tr><th>الاسم</th><th>المحتوى</th>'
+                  '<th>الاستخدام</th></tr></thead><tbody>%s</tbody></table>' % rows)
     return ('<article class="fg-card" data-name="%s" data-crop="%s">%s%s<div class="fg-body"><h2>%s</h2>'
             '<div class="fg-meta"><span class="fg-badge crop" style="background:%s">%s</span>'
-            '<span class="fg-badge kind">%s</span></div><h3>الأعراض</h3><p>%s</p>'
-            '<h3>المكافحة</h3><p>%s</p><h3>المواد الفعالة</h3>'
-            '<p class="fg-none">مفيش مستحضر مسجّل في الأدلة.</p><p class="fg-note">%s</p></div></article>'
+            '<span class="fg-badge kind">%s</span></div><h3>الأعراض</h3><p>%s</p>%s'
+            '<h3>المكافحة</h3><p>%s</p><p class="fg-note">%s</p></div></article>'
             % (esc(c['name']), esc(c['crop']), media, srch, esc(c['name']), color, esc(c['crop']),
-               esc(c['kind']), esc(c['symptoms']), esc(c['control']), esc(c.get('note') or '')))
+               esc(c['kind']), esc(c['symptoms']), extra, esc(c['control']), esc(c.get('note') or '')))
 
 
 added = 0

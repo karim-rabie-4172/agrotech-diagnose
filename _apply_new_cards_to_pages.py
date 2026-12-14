@@ -24,12 +24,23 @@ def art(card, color):
         act_html = '<p class="am-none">مفيش مستحضر مسجّل في الأدلة.</p><p class="am-note">%s</p>' % esc(act)
     else:
         act_html = '<p class="am-none">مفيش مستحضر مسجّل في الأدلة.</p>'
+    extra = ''
+    if card.get('fruit'):
+        extra += '<h4>على الثمرة</h4><p>%s</p>' % esc(card['fruit'])
+    if card.get('diff'):
+        extra += '<h4>الفرق عن الشبيه</h4><p>%s</p>' % esc(card['diff'])
+    mats = [m for m in (card.get('materials') or []) if isinstance(m, dict)]
+    if mats:
+        rows = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td></tr>'
+                       % (esc(m.get('name', '')), esc(m.get('content', '')), esc(m.get('use', ''))) for m in mats)
+        extra += ('<h4>المواد المضافة</h4><table class="am-t"><thead><tr><th>الاسم</th><th>المحتوى</th>'
+                  '<th>الاستخدام</th></tr></thead><tbody>%s</tbody></table>' % rows)
     return ('<article class="am-card" data-name="%s"><div class="am-body"><h3>%s</h3>'
             '<div class="am-meta"><span class="am-b" style="background:%s;color:#fff">%s</span>'
-            '<span class="am-b k">%s</span></div><h4>الأعراض</h4><p>%s</p>'
+            '<span class="am-b k">%s</span></div><h4>الأعراض</h4><p>%s</p>%s'
             '<h4>المكافحة</h4><p>%s</p>%s</div></article>'
             % (esc(card['name']), esc(card['name']), color, esc(card['crop']), esc(card['kind']),
-               esc(card['symptoms']), esc(card['control']), act_html))
+               esc(card['symptoms']), extra, esc(card['control']), act_html))
 
 
 cards = json.load(io.open('/tmp/newcards.json', encoding='utf-8'))
