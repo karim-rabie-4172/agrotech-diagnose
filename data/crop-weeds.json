@@ -5869,5 +5869,2346 @@
   ],
   "name": "القمح",
   "rows": 84
+ },
+ "okra": {
+  "name": "البامية",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   },
+   {
+    "ar": "الكروان",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/crabgrass.jpg",
+    "latin": "Digitaria sanguinalis"
+   },
+   {
+    "ar": "السعد",
+    "cat": "سعدية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/nutsedge.jpg",
+    "latin": "Cyperus rotundus"
+   }
+  ],
+  "rows": 0
+ },
+ "broccoli": {
+  "name": "البروكلي",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الكروان",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/crabgrass.jpg",
+    "latin": "Digitaria sanguinalis"
+   }
+  ],
+  "rows": 0
+ },
+ "artichoke": {
+  "name": "الخرشوف",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "الخرطال",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/wild-oat.jpg",
+    "latin": "Avena fatua"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   }
+  ],
+  "rows": 0
+ },
+ "lettuce": {
+  "name": "الخس",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   }
+  ],
+  "rows": 0
+ },
+ "cucumber": {
+  "name": "الخيار",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   }
+  ],
+  "rows": 0
+ },
+ "spinach": {
+  "name": "السبانخ",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   }
+  ],
+  "rows": 0
+ },
+ "pepper": {
+  "name": "الفلفل",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "السعد",
+    "cat": "سعدية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/nutsedge.jpg",
+    "latin": "Cyperus rotundus"
+   }
+  ],
+  "rows": 0
+ },
+ "pumpkin": {
+  "name": "القرع العسلي",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   }
+  ],
+  "rows": 0
+ },
+ "cauliflower": {
+  "name": "القرنبيط",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الكروان",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/crabgrass.jpg",
+    "latin": "Digitaria sanguinalis"
+   }
+  ],
+  "rows": 0
+ },
+ "cantaloupe": {
+  "name": "الكنتالوب",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   }
+  ],
+  "rows": 0
+ },
+ "zucchini": {
+  "name": "الكوسة",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   }
+  ],
+  "rows": 0
+ },
+ "turnip": {
+  "name": "اللفت",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   }
+  ],
+  "rows": 0
+ },
+ "kousa-lub": {
+  "name": "كوسة اللب",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   }
+  ],
+  "rows": 0
+ },
+ "sesame": {
+  "name": "السمسم",
+  "groups": [],
+  "species": [
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   },
+   {
+    "ar": "السعد",
+    "cat": "سعدية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/nutsedge.jpg",
+    "latin": "Cyperus rotundus"
+   }
+  ],
+  "rows": 0
+ },
+ "lentil": {
+  "name": "العدس",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الحندقوق",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sweetclover.jpg",
+    "latin": "Melilotus indicus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   },
+   {
+    "ar": "الزوان",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/darnel.jpg",
+    "latin": "Lolium temulentum"
+   },
+   {
+    "ar": "الخرطال",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/wild-oat.jpg",
+    "latin": "Avena fatua"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   }
+  ],
+  "rows": 0
+ },
+ "hibiscus": {
+  "name": "الكركديه",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   }
+  ],
+  "rows": 0
+ },
+ "melon-watermelon": {
+  "name": "البطيخ والشمام",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   },
+   {
+    "ar": "الدنيبة",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/barnyardgrass.jpg",
+    "latin": "Echinochloa crus-galli"
+   },
+   {
+    "ar": "السعد",
+    "cat": "سعدية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/nutsedge.jpg",
+    "latin": "Cyperus rotundus"
+   }
+  ],
+  "rows": 0
+ },
+ "strawberry": {
+  "name": "الفراولة",
+  "groups": [],
+  "species": [
+   {
+    "ar": "الرجلة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/purslane.jpg",
+    "latin": "Portulaca oleracea"
+   },
+   {
+    "ar": "عرف الديك",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/pigweed.jpg",
+    "latin": "Amaranthus retroflexus"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "أبو ذيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/green-foxtail.jpg",
+    "latin": "Setaria viridis"
+   }
+  ],
+  "rows": 0
+ },
+ "avocado": {
+  "name": "الأفوكادو",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "papaya": {
+  "name": "الباباظ",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "plum": {
+  "name": "البرقوق",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "apple": {
+  "name": "التفاح",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "fig": {
+  "name": "التين",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "pricklypear": {
+  "name": "التين الشوكي",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "guava": {
+  "name": "الجوافة",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "peach": {
+  "name": "الخوخ",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "pomegranate": {
+  "name": "الرمان",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "olive": {
+  "name": "الزيتون",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "quince": {
+  "name": "السفرجل",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "cherimoya": {
+  "name": "القشطة",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "persimmon": {
+  "name": "الكاكا",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "pear": {
+  "name": "الكمثرى",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "kiwi": {
+  "name": "الكيوي",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "almond": {
+  "name": "اللوز",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "mango": {
+  "name": "المانجو",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "apricot": {
+  "name": "المشمش",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "banana": {
+  "name": "الموز",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "datepalm": {
+  "name": "النخيل",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "minor-fruits": {
+  "name": "فاكهة محدودة الانتشار",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
+ },
+ "cycadpalm": {
+  "name": "نخيل السايكس",
+  "groups": [],
+  "species": [
+   {
+    "ar": "النجيل",
+    "cat": "نجيلية",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/bermudagrass.jpg",
+    "latin": "Cynodon dactylon"
+   },
+   {
+    "ar": "الخبيزة",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/mallow.jpg",
+    "latin": "Malva parviflora"
+   },
+   {
+    "ar": "الرمرام",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/lambsquarters.jpg",
+    "latin": "Chenopodium album"
+   },
+   {
+    "ar": "الجعضيض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/sowthistle.jpg",
+    "latin": "Sonchus oleraceus"
+   },
+   {
+    "ar": "عصا الراعي",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/knotweed.jpg",
+    "latin": "Polygonum aviculare"
+   },
+   {
+    "ar": "الحماض",
+    "cat": "عريضة الأوراق",
+    "cat_book": "",
+    "specific": true,
+    "n": 0,
+    "img": "images/weeds/dock.jpg",
+    "latin": "Rumex dentatus"
+   }
+  ],
+  "rows": 0
  }
 }

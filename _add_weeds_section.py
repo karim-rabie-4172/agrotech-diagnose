@@ -389,13 +389,13 @@ def card_html(sp, crop, groups_html):
         '<h4>الوصف والضرر</h4><p>%s</p>'
         '<h4>المكافحة</h4><ul class="am-ctl">'
         '<li><b>زراعية</b>%s</li><li><b>يدوية</b>%s</li><li><b>ميكانيكية</b>%s</li></ul>'
-        '<h4>المبيدات المسجّلة</h4>%s'
+        '%s'
         '</div></article>'
     ) % (sp['id'], esc(sp['ar']), esc(sp['latin']), esc(sp['en']),
          sp['img'], sp['img'], esc(sp['ar']), esc(src),
          esc(sp['ar']), esc(sp['latin']), esc(sp['en']), ''.join(meta),
          esc(c['desc']), esc(c['cultural']), esc(c['manual']), esc(c['mechanical']),
-         groups_html)
+         ('<h4>المبيدات المسجّلة</h4>' + groups_html) if groups_html else '')
 
 # ---------------------------------------------------------------- بناء القسم
 def build_section(crop):
@@ -433,7 +433,9 @@ def build_section(crop):
             continue
         prim = pick(s['cat'])
         gh = ''
-        if prim and prim in catrows:
+        if not catrows:
+            gh = ''
+        elif prim and prim in catrows:
             gh += build_group_table(catrows[prim], crop, 'مسجّلة على «%s» في %s' % (prim, ar_crop))
         else:
             gh += ('<p class="am-none">كتاب اللجنة مش بيسجّل مستحضرات مخصوصة للحشيشة دي في %s. '
@@ -466,7 +468,10 @@ def build_section(crop):
         ' حشائش %s — %d نوع بصور وأعراض ومكافحة ومبيدات مسجّلة</summary><div class="t-fold-in">'
         '<p class="def-cnote">كل كارت: صورة الحشيشة، الاسم العربي والإنجليزي والعلمي، نوعها ودورة حياتها، ضررها في المحصول، '
         'المكافحة الزراعية واليدوية والميكانيكية، والمستحضرات المسجّلة في توصيات لجنة المبيدات ٢٠٢٦ بمعدلاتها وطريقة استخدامها. '
-        'اضغط على الصورة تكبّرها.</p>'
+        'اضغط على الصورة تكبّرها.'
+        + ('' if catrows else ' <b>كتاب اللجنة ٢٠٢٦ مش بيسجّل مبيدات حشائش على المحصول ده</b>، '
+           'فالمكافحة هنا زراعية ويدوية وميكانيكية، وأي مستحضر لازم يتأكد تسجيله على المحصول من الملصق.')
+        + '</p>'
     ) % (crop, crop, ar_crop, n)
     return head + ''.join(blocks) + '</div></details></div></section>', n
 
