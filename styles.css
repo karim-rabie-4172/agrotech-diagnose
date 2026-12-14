@@ -1687,3 +1687,24 @@ footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !impor
 .fg-card,.am-card{content-visibility:auto;contain-intrinsic-size:auto 430px}
 .am-pager{margin:18px auto;display:block;padding:14px 22px;border:0;border-radius:14px;background:#0b2e22;color:#f4e4b6;font:800 15px/1.2 inherit;cursor:pointer}
 .am-pager[hidden]{display:none}
+
+/* ==== vertical rhythm (mobile) — مسافات موحدة 12–16px ومنع الفراغات ==== */
+@media (max-width:560px){
+  html body{padding-bottom:0!important}
+  html body section{padding-top:14px!important;padding-bottom:14px!important}
+  html body section:empty,html body div:empty:not([class]):not([id]){display:none!important}
+  html body footer,html body footer.site-foot,html body .site-foot{padding-top:14px!important;padding-bottom:44px!important}
+  html body .contact-box{padding-top:14px!important;padding-bottom:14px!important}
+  html body #contact,html body .contact{padding-bottom:0!important}
+  html body .t-hero{padding-top:16px!important;padding-bottom:8px!important;margin-bottom:0!important}
+  html body .t-hero>*:last-child{margin-bottom:0!important}
+  html body .page-hero{padding-top:12px!important;padding-bottom:10px!important}
+  html body .t-sign{padding-top:14px!important;padding-bottom:14px!important;margin-top:10px!important;margin-bottom:10px!important}
+  html body .step{margin-top:10px!important;padding-top:14px!important;padding-bottom:14px!important}
+  html body .group-head{margin-top:14px!important;margin-bottom:8px!important}
+  html body .am-wrap>*+*{margin-top:12px}
+  html body .foot{gap:8px!important;padding-top:10px!important;padding-bottom:10px!important}
+  html body main>*+*{margin-top:12px}
+  html body h1,html body h2,html body h3,html body h4{margin-top:0}
+  html body .hero-inner{padding-top:40px!important;padding-bottom:40px!important}
+}
