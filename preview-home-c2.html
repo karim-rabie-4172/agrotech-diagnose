@@ -200,6 +200,17 @@ footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8
 .hd nav a:hover{color:#e9c96a}
 .menu{background:rgba(255,255,255,.08);border-color:rgba(233,201,106,.30);color:#e9c96a}
 .menu svg{stroke:#e9c96a}
+
+/* one continuous glass sheet for everything under the hero */
+.sheet{max-width:1180px;margin:0 auto;padding:0 16px}
+.sheet-in{background:linear-gradient(160deg,rgba(18,62,44,.30),rgba(8,34,24,.22));border:1px solid rgba(233,201,106,.30);border-radius:26px;-webkit-backdrop-filter:blur(16px) saturate(135%);backdrop-filter:blur(16px) saturate(135%);box-shadow:0 30px 60px -40px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.20);overflow:hidden}
+.sheet-in .sec{padding:34px 24px;background:transparent}
+.sheet-in .sec + .sec{border-top:1px solid rgba(255,255,255,.10)}
+@media(max-width:900px){
+ .sheet{padding:0 8px}
+ .sheet-in{border-radius:18px;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+ .sheet-in .sec{padding:24px 14px}
+}
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
 
@@ -240,6 +251,7 @@ footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8
     <form class="search" action="library.html"><input name="q" type="search" placeholder="اسم محصول أو مرض أو حشرة"><button type="submit">ابحث</button></form>
   </div>
 </section>
+<div class="sheet"><div class="sheet-in">
 
 
 <section class="sec cream" id="kb"><div class="wrap">
@@ -314,6 +326,7 @@ footer{background:rgba(5,24,17,.78);color:#c7dccf;-webkit-backdrop-filter:blur(8
     </div>
   </div>
 </div></section>
+</div></div>
 <footer>اجرو تيك جروب — <b>AgroTech Group</b> · معاينة تصميم، مش الصفحة الرسمية</footer>
 
 </body></html>
