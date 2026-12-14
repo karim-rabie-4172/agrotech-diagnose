@@ -5,7 +5,8 @@ import io, json, os, re
 ROOT = os.path.dirname(os.path.abspath(__file__))
 NAMES = ['التان سبوت (Pyrenophora tritici-repentis)', 'الأرگوت (Claviceps purpurea)',
          'اللفحة الورقية (تيرسيكم) في الذرة', 'التاج المجنون في الذرة',
-         'عفن الساق البكتيري في الذرة']
+         'عفن الساق البكتيري في الذرة',
+         'الذبول الفيوزاريومي في فول الصويا', 'موزاييك فول الصويا (فيروس)']
 
 d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
 cards = {c['name']: c for s in d['sections'] for c in s['cards']}
