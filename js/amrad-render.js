@@ -28,13 +28,20 @@
   function cardHTML(c) {
     var h = '<article class="fg-card" data-name="' + esc(c.name) + '" data-crop="' + esc(c.crop) + '">';
     var ims = c.images || [];
+    var creds = c.img_srcs || [];
+    var cred = function (n) { return creds[n] || c.img_src || ''; };
     if (ims.length) {
-      h += '<div class="fg-media">' + ims.map(function (i) {
-        return '<button type="button" data-full="' + esc(i) + '" aria-label="تكبير الصورة"><img src="' + esc(i) +
-          '" alt="' + esc(c.name) + '" loading="lazy" decoding="async"></button>';
-      }).join('') + '</div>';
+      h += '<div class="fg-media"><button type="button" data-full="' + esc(ims[0]) + '" aria-label="تكبير الصورة"><img class="am-main" src="' + esc(ims[0]) +
+        '" alt="' + esc(c.name) + '" loading="lazy" decoding="async"></button></div>';
+      if (ims.length > 1) {
+        h += '<div class="am-thumbs">' + ims.map(function (i, n) {
+          return '<button type="button" class="am-th" data-src="' + esc(i) + '" data-full="' + esc(i) + '" data-credit="' + esc(cred(n)) +
+            '" aria-pressed="' + (n === 0 ? 'true' : 'false') + '"><img src="' + esc(i) + '" alt="' + esc(c.name) + '" loading="lazy"></button>';
+        }).join('') + '</div>';
+      }
     }
-    if (c.img_src) h += '<p class="fg-src">' + esc(c.img_src) + '</p>';
+    var _c0 = cred(0);
+    if (_c0) h += '<p class="fg-src am-src">' + esc(_c0) + '</p>';
     h += '<div class="fg-body"><h2>' + esc(c.name) + '</h2><div class="fg-meta">' +
       '<span class="fg-badge crop">' + esc(c.crop) + '</span>' +
       '<span class="fg-badge kind">' + esc(c.kind) + '</span></div>';
