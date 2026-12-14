@@ -1,0 +1,75 @@
+{
+ "hibiscus": {
+  "note": "أمراض ذكرها المصدر بالاسم والمسبب بس من غير وصف أعراض ولا مكافحة — مسجّلة هنا للأمانة، ومتنشرش ككارت تشخيص لحد ما يتوفر مصدر بيوصفها.",
+  "items": [
+   {
+    "name_en": "Sclerotium rolfsii",
+    "type": "فطري",
+    "effect": "عفن البذور والساق",
+    "source_id": "USM-MY",
+    "pages": "25، 37، 41"
+   },
+   {
+    "name_en": "Botrytis cinerea (Botrytis blight)",
+    "type": "فطري",
+    "effect": "عفن الجذور ولفحة على السوق وحوامل الأزهار، خطير في الجو البارد الرطب",
+    "source_id": "USM-MY",
+    "pages": "37، 40"
+   },
+   {
+    "name_en": "Pythium ultimum وPythium perniciosum",
+    "type": "فطري",
+    "effect": "عفن الجذور (عيّنات مصرية)",
+    "source_id": "MDPI-EG",
+    "pages": "8"
+   },
+   {
+    "name_en": "Coniella musaiaensis",
+    "type": "فطري",
+    "effect": "تبقع الأوراق وتقرح الساق (ترينيداد وتوباجو)",
+    "source_id": "USM-MY",
+    "pages": "39-40"
+   },
+   {
+    "name_en": "Puccinia sp.",
+    "type": "فطري",
+    "effect": "صدأ",
+    "source_id": "ADEES-NI",
+    "pages": "16"
+   },
+   {
+    "name_en": "Alternaria macrospora وCorynespora cassiicola وCylindrocladium scoparium وDiplodia hibiscina وGuignardia hibisci-sabdariffae وPhymatotrichum omnivorum وSclerotinia sclerotiorum وAecidium spp. وPhytophthora terrestris",
+    "type": "فطري",
+    "effect": "مسجّلة في قائمة فطريات الكركديه",
+    "source_id": "USM-MY",
+    "pages": "41"
+   },
+   {
+    "name_en": "Bacillus solanacearum (مرض بكتيري على الساق)",
+    "type": "بكتيري",
+    "effect": "مرض بكتيري مسجّل على الكركديه",
+    "source_id": "USM-MY",
+    "pages": "37-38"
+   }
+  ]
+ },
+ "artichoke": {
+  "note": "أمراض ذكرها المصدر بالاسم والمسبب بس من غير وصف أعراض ولا مكافحة — مسجّلة هنا للأمانة، ومتنشرش ككارت تشخيص لحد ما يتوفر مصدر بيوصفها.",
+  "items": [
+   {
+    "name_en": "Crown rot (Rhizoctonia spp., Phytophthora spp.)",
+    "type": "فطري",
+    "effect": "عفن التاج — أولوية منخفضة في تقييم SARP الأسترالي 2026",
+    "source_id": "AU-SARP",
+    "pages": "12"
+   },
+   {
+    "name_en": "Downy mildew (Pseudoperonospora spp.)",
+    "type": "فطري",
+    "effect": "بياض زغبي — أولوية منخفضة في تقييم SARP الأسترالي 2026",
+    "source_id": "AU-SARP",
+    "pages": "12"
+   }
+  ]
+ }
+}
