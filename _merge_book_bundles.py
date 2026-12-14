@@ -5,6 +5,7 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/rice2/manifest.csv', ''),
     ('/tmp/beet1/package_beet_1/manifest.csv', ''),
     ('/tmp/fld1/package_field_1/manifest.csv', ''),
     ('/tmp/sc2/manifest.csv', ''),
@@ -94,6 +95,23 @@ BY_FILE = {
     'beet-cercospora-leaf-spot': ('بنجر السكر', 'تبقع الأوراق (سركسبورا)'),
     'beet-rhizoctonia-crown-rot': ('بنجر السكر', 'ريزوكتونيا — تعفن التاج'),
     'beet-root-knot-nematode': ('بنجر السكر', 'نيماتودا تعقد الجذور'),
+    'rice_seedling_blight': ('الأرز', 'لفحة البادرات'),
+    'rice_crown_rot': ('الأرز', 'عفن التاج في الأرز'),
+    'rice_root_rot': ('الأرز', 'عفن الجذور في الأرز'),
+    'rice_root_knot': ('الأرز', 'نيماتودا تعقد الجذور في الأرز'),
+    'rice_brown_spot': ('الأرز', 'التبقع البني في الأرز'),
+    'rice_narrow_brown_leaf_spot': ('الأرز', 'التبقع البني الضيق في الأرز'),
+    'rice_sheath_blight': ('الأرز', 'لفحة الغمد في الأرز'),
+    'rice_leaf_smut': ('الأرز', 'تفحم الأوراق في الأرز'),
+    'rice_stackburn': ('الأرز', 'ستاكبرن (تبقع الألترناريا) في الأرز'),
+    'rice_white_tip': ('الأرز', 'القمة البيضاء (نيماتودا الأوراق) في الأرز'),
+    'rice_bacterial_leaf_blight': ('الأرز', 'اللفحة البكتيرية في الأرز'),
+    'rice_stem_rot': ('الأرز', 'عفن الساق في الأرز'),
+    'rice_cercospora_net_blotch': ('الأرز', 'التبقع الشبكي السيركوسبوري في الأرز'),
+    'rice_node_blast': ('الأرز', 'لفحة العقدة في الأرز'),
+    'rice_sheath_blotch': ('الأرز', 'تبقع الغمد في الأرز'),
+    'rice_aggregate_sheath_spot': ('الأرز', 'التبقع الغمدي المتجمع في الأرز'),
+    'rice_downy_mildew': ('الأرز', 'البياض الزغبي في الأرز'),
 }
 
 EXCLUDE = {('الشعير', 'البياض الدقيقي'), ('الشعير', 'التبقع البني (تان سبوت)')}
