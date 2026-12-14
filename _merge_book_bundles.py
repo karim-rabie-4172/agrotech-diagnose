@@ -12,6 +12,8 @@ BUNDLES = [
     ('/tmp/b_fruit4/package_fruit_4/manifest.csv', 'الفاكهة'),
     ('/tmp/b_fruit5/package_fruit_5/manifest.csv', 'الفاكهة'),
     ('/tmp/b_batch5/manifest.csv', ''),
+    ('/tmp/b_veg1/package_veg_1/manifest.csv', 'الخض'),
+
 ]
 
 d = json.load(io.open(os.path.join(ROOT, 'data', 'amrad.json'), encoding='utf-8'))
