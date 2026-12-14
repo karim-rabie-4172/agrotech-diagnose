@@ -5,6 +5,8 @@ from PIL import Image
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUNDLES = [
+    ('/tmp/fun8/package_fun_8/manifest.csv', ''),
+    ('/tmp/fun7/package_fun_7/manifest.csv', ''),
     ('/tmp/fun6/package_fun_6/manifest.csv', ''),
     ('/tmp/fun5/package_fun_5/manifest.csv', ''),
     ('/tmp/fun4/package_fun_4/manifest.csv', ''),
@@ -415,6 +417,10 @@ ALIAS.update({
     ('الخيار', 'الخيار - لفحة الساق الصمغية (العفن الأسود)'): ('الخيار', 'العفن الأسود (لفحة الساق الصمغية)'),
     ('الفول السوداني', 'فيروس الموزاييك (Peanut mottle)'): ('الفول السوداني', 'فيروس الموزاييك (Peanut mottle) في الفول السوداني'),
     ('الفول السوداني', 'فيروس الوردة (روزيت)'): ('الفول السوداني', 'فيروس الوردة (روزيت)'),
+})
+
+ALIAS.update({
+    ('الجوافة', 'التبقع الطحلبي على الأوراق والثمار'): ('الجوافة', 'التبقع الطحلبي في الجوافة'),
 })
 
 added = 0

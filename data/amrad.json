@@ -11369,9 +11369,10 @@
      ],
      "note": "",
      "images": [
-      "images/amrad/melon_powdery_mildew.webp"
+      "images/amrad/melon_powdery_mildew.webp",
+      "images/amrad/watermelon-powdery-mildew.webp"
      ],
-     "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: Purdue University — Vegetable Crops Disease Photos (ag.purdue.edu) — cantaloupe-diseases"
+     "img_src": "المصدر: جامعة ولاية بنسلفانيا + المصدر: Purdue University — Vegetable Crops Disease Photos (ag.purdue.edu) — cantaloupe-diseases + المصدر: David B. Langston, University of Georgia, Bugwood.org / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/watermelon/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
     {
      "name": "البياض الزغبي",
@@ -11474,9 +11475,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/melon_fusarium_wilt.webp"
+      "images/amrad/melon_fusarium_wilt.webp",
+      "images/amrad/watermelon-fusarium-wilt.webp"
      ],
-     "img_src": "المصدر: Purdue University — Vegetable Crops Disease Photos (ag.purdue.edu) — fusarium-wilt"
+     "img_src": "المصدر: Purdue University — Vegetable Crops Disease Photos (ag.purdue.edu) — fusarium-wilt + المصدر: Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/watermelon/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
     {
      "name": "لفحة البليكتوسبوريوم",
@@ -11841,8 +11843,10 @@
       }
      ],
      "note": "",
-     "images": [],
-     "img_src": "المصدر: ويكيميديا كومنز"
+     "images": [
+      "images/amrad/peach-scab-fruit.webp"
+     ],
+     "img_src": "المصدر: ويكيميديا كومنز + المصدر: Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/peach/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
     {
      "name": "صدأ الخوخ",
@@ -12164,9 +12168,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/papaya_anthracnose_fruit.webp"
+      "images/amrad/papaya_anthracnose_fruit.webp",
+      "images/amrad/papaya-fruit-anthracnose.webp"
      ],
-     "img_src": "المصدر: ويكيميديا كومنز + المصدر: University of Florida IFAS — Some Common Diseases of Papaya in Florida (PP35) — ص2"
+     "img_src": "المصدر: ويكيميديا كومنز + المصدر: University of Florida IFAS — Some Common Diseases of Papaya in Florida (PP35) — ص2 + المصدر: Scot Nelson / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/papaya-pawpaw/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
     {
      "name": "البياض الدقيقي",
@@ -14268,8 +14273,10 @@
      "control": "إزالة الأوراق المتساقطة، وتقليم لتحسين التهوية، وتجنب الري العلوي. زراعيًا: تقليم لفتح قلب الشجرة وتحسين التهوية ودخول الشمس، وضبط الري بالتنقيط بدون رش علوي، وإزالة الأوراق والثمار المصابة من البستان، وتسميد متوازن بدون إفراط نيتروجين، وزراعة بمسافات كافية.",
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
-     "images": [],
-     "img_src": ""
+     "images": [
+      "images/amrad/avocado-algal-leaf-spot.webp"
+     ],
+     "img_src": "المصدر: Scot Nelson / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/avocado/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
     {
      "name": "جرب الأفوكادو",
@@ -16751,6 +16758,24 @@
       "images/amrad/peanut_diplodia_collar_rot.webp"
      ],
      "img_src": "المصدر: ICRISAT — Field Diagnosis of Groundnut Diseases (Information Bulletin) — ص43"
+    },
+    {
+     "name": "التبقع الطحلبي في الجوافة",
+     "crop": "الجوافة",
+     "sec": "fungal",
+     "kind": "مرض فطري",
+     "en": "Algal leaf spot of guava (Cephaleuros virescens)",
+     "symptoms": "بقع مسطحة رمادية مخضرة أو برتقالية على السطح العلوى للورقة، سطحها مخملى وبتشبه الطحالب، وبتبقى مستديرة أو غير منتظمة وبحدود غير واضحة. مع الوقت بتبقى بنية محمرة، وعلى الثمار بتبان بقع مسطحة بنية فاتحة. الإصابة بتزيد فى الرطوبة العالية والظل وسوء التهوية.",
+     "control": "تقليم لتحسين التهوية وتقليل الرطوبة، إزالة الحشائش والظل الزائد، تقليل الرش العلوى، وتغذية متوازنة لأن نقص العناصر بيزود الحساسية. النحاسيات بتستخدم فى الإصابات الشديدة.",
+     "actives": [],
+     "note": "الوقاية بالتهوية وتقليل الرطوبة أهم من الرش.",
+     "src": "المصدر: PlantVillage – Penn State (Scot Nelson) — CC BY 4.0",
+     "shared": "",
+     "reason": "",
+     "images": [
+      "images/amrad/guava-algal-leaf-spot.webp"
+     ],
+     "img_src": "المصدر: PlantVillage – Penn State (Scot Nelson) — CC BY 4.0 + المصدر: by Scot Nelson / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/guava/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     }
    ]
   },
@@ -19256,9 +19281,10 @@
      "actives": [],
      "note": "مفيش مستحضر مسجّل في الأدلة",
      "images": [
-      "images/amrad/papaya_mosaic_leaf.webp"
+      "images/amrad/papaya_mosaic_leaf.webp",
+      "images/amrad/papaya-ringspot-mosaic.webp"
      ],
-     "img_src": "المصدر: University of Florida IFAS — Some Common Diseases of Papaya in Florida (PP35) — ص1"
+     "img_src": "المصدر: University of Florida IFAS — Some Common Diseases of Papaya in Florida (PP35) — ص1 + المصدر: Scot Nelson / PlantVillage – Penn State · <a href=\"https://plantvillage.psu.edu/topics/papaya-pawpaw/infos\" target=\"_blank\" rel=\"noopener\">صفحة المصدر</a>"
     },
     {
      "name": "فيروس موزايك التين",
