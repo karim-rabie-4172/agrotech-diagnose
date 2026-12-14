@@ -311,19 +311,24 @@ a.crow:active,.follow a:active{transform:none;background:rgba(233,201,106,.24)}
 @media(max-width:420px){.wx{padding:6px 8px;gap:4px}.wx b{font-size:12px}}
 
 /* mobile menu (hamburger must lead somewhere) */
+.mnav-scrim{position:fixed;inset:0;background:rgba(3,15,10,.66);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);z-index:85;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.mnav-scrim.on{opacity:1;pointer-events:auto}
 @media(max-width:900px){
- .hd.menu-open nav{display:block;position:absolute;top:100%;right:8px;left:8px;background:rgba(8,32,23,.985);border:1px solid rgba(233,201,106,.38);border-radius:16px;padding:8px;box-shadow:0 24px 40px -20px rgba(0,0,0,.8);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
- .hd.menu-open nav ul{display:flex;flex-direction:column;gap:2px;justify-content:stretch}
- .hd.menu-open nav a{display:block;padding:13px 14px;border-radius:11px;font-size:14px}
- .hd.menu-open nav a:active{background:rgba(233,201,106,.16)}
- .menu[aria-expanded="true"]{background:rgba(233,201,106,.22);border-color:rgba(233,201,106,.6)}
+ .hd.menu-open nav{display:block;position:absolute;top:calc(100% + 6px);right:8px;left:8px;background:#0a2b1f;border:1px solid rgba(233,201,106,.45);border-radius:16px;padding:6px 6px 10px;box-shadow:0 26px 50px -18px rgba(0,0,0,.9);z-index:95}
+ .hd.menu-open nav ul{display:flex;flex-direction:column;gap:0;justify-content:stretch;margin:0}
+ .hd.menu-open nav li + li{border-top:1px solid rgba(255,255,255,.10)}
+ .hd.menu-open nav a{display:block;padding:15px 14px;border-radius:10px;font-size:15px;font-weight:800;color:#eef5ef}
+ .hd.menu-open nav a:hover,.hd.menu-open nav a:active{background:rgba(233,201,106,.18);color:#ffe9a8}
+ .mnav-x{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:2px 0 4px;padding:12px;border-radius:11px;border:1px solid rgba(233,201,106,.4);background:rgba(233,201,106,.14);color:#f4e6b8;font-size:13.5px;font-weight:900;cursor:pointer}
+ .menu[aria-expanded="true"]{background:rgba(233,201,106,.24);border-color:rgba(233,201,106,.65)}
 }
 </style>
 <link rel="preload" as="image" href="images/home/sec-amrad.webp"><link rel="preload" as="image" href="images/home/sec-insects.webp"><link rel="preload" as="image" href="images/home/sec-products.webp"><link rel="preload" as="image" href="images/home/sec-deficiency.webp"></head><body>
 
+<div class="mnav-scrim" id="mnavScrim"></div>
 <header class="hd"><div class="wrap hd-in">
   <div class="brand"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="46" height="46"><span><b>اجرو تيك جروب</b><span>AgroTech Group</span></span></div>
-  <nav><ul>
+  <nav><button class="mnav-x" type="button" id="mnavX" aria-label="قفل القائمة">✕ قفل القائمة</button><ul>
     <li><a href="amrad.html">أمراض المحاصيل</a></li>
     <li><a href="crops.html">المحاصيل</a></li>
     <li><a href="products.html">المستحضرات</a></li>
@@ -445,8 +450,12 @@ if(!navigator.onLine){set('الطقس');return;}
 fetch('https://api.open-meteo.com/v1/forecast?latitude=31.20&longitude=29.92&current=temperature_2m&timezone=Africa%2FCairo').then(function(r){return r.json();}).then(function(d){var v=d&&d.current&&d.current.temperature_2m;if(typeof v!=='number'){set('الطقس');return;}set(Math.round(v)+'°');try{localStorage.setItem(K,JSON.stringify({t:Date.now(),v:v}));}catch(e){}}).catch(function(){set('الطقس');});
 })();
 </script><script>
-(function(){var b=document.querySelector('.hd .menu'),hd=document.querySelector('.hd');if(!b||!hd)return;
-b.addEventListener('click',function(){var o=hd.classList.toggle('menu-open');b.setAttribute('aria-expanded',o?'true':'false');});
-hd.addEventListener('click',function(e){if(e.target.closest('nav a')){hd.classList.remove('menu-open');b.setAttribute('aria-expanded','false');}});
+(function(){var b=document.querySelector('.hd .menu'),hd=document.querySelector('.hd'),sc=document.getElementById('mnavScrim'),x=document.getElementById('mnavX');if(!b||!hd)return;
+function set(o){hd.classList.toggle('menu-open',o);if(sc)sc.classList.toggle('on',o);b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':'';}
+b.addEventListener('click',function(){set(!hd.classList.contains('menu-open'));});
+if(sc)sc.addEventListener('click',function(){set(false);});
+if(x)x.addEventListener('click',function(){set(false);});
+hd.addEventListener('click',function(e){if(e.target.closest('nav a'))set(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});
 })();
 </script></body></html>
