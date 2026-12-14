@@ -9,6 +9,14 @@ ROOT = pathlib.Path(__file__).resolve().parent
 src = (ROOT / "index.html").read_text(encoding="utf-8")
 HEADER = src[src.index("<!-- ===== orange top bar ===== -->"):src.index("</header>") + len("</header>")]
 
+def header_for(active_href):
+    """الهيدر منسوخ حرفيًا، بس العنصر النشط بيتحول للصفحة الحالية."""
+    i = HEADER.index('<nav class="hd-nav">'); j = HEADER.index('</nav>', i)
+    nav = HEADER[i:j].replace('<a class="on" href="index.html">', '<a href="index.html">')
+    if active_href:
+        nav = nav.replace('<a href="%s">' % active_href, '<a class="on" href="%s">' % active_href, 1)
+    return HEADER[:i] + nav + HEADER[j:]
+
 I = {
  "book": '<path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h7M8 13h5"/>',
  "leaf": '<path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l7-7"/>',
@@ -101,7 +109,7 @@ HTML = f"""<!DOCTYPE html>
 </head>
 <body class="sr">
 
-{HEADER}
+{header_for("actives.html")}
 
 <!-- breadcrumb -->
 <div class="fg-crumb"><div class="fg-wrap">

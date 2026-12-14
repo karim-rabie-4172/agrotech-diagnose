@@ -14,6 +14,17 @@ start = src.index("<!-- ===== orange top bar ===== -->")
 end = src.index("</header>") + len("</header>")
 HEADER = src[start:end]
 
+
+def header_for(active_href):
+    """الهيدر منسوخ حرفيًا، بس العنصر النشط بيتحول للصفحة الحالية."""
+    i = HEADER.index('<nav class="hd-nav">')
+    j = HEADER.index('</nav>', i)
+    nav = HEADER[i:j]
+    nav2 = nav.replace('<a class="on" href="index.html">', '<a href="index.html">')
+    if active_href:
+        nav2 = nav2.replace('<a href="%s">' % active_href, '<a class="on" href="%s">' % active_href, 1)
+    return HEADER[:i] + nav2 + HEADER[j:]
+
 T = {
     "title": "اجرو تيك جروب | AgroTech Group — إرشاد زراعي ومكافحة آفات",
     "desc": "اجرو تيك جروب: ٦٩ محصول، ١٧٤ مرض، ٢٠٥٩ بطاقة تشخيص، ٢٤٤٩ مستحضر مسجّل، و٢٣٣ مادة فعالة — إرشاد زراعي من م. كريم ربيع.",
@@ -134,7 +145,7 @@ HTML = f"""<!DOCTYPE html>
 </head>
 <body class="sr">
 
-{HEADER}
+{header_for("index.html")}
 
 <main>
 
@@ -142,10 +153,19 @@ HTML = f"""<!DOCTYPE html>
 <section class="v2-hero">
   <div class="v2-hero-media">
     <img src="images/hero-home.webp" alt="حقل أخضر — صورة من مكتبة أجروتك">
-    <div class="v2-glass">
+  </div>
+  <svg class="v2-arc" viewBox="0 0 200 400" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="arcg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2D48A"/><stop offset=".5" stop-color="#C9A227"/><stop offset="1" stop-color="#F2D48A"/>
+    </linearGradient></defs>
+    <path d="M184 -12 C 26 92, 26 308, 184 412" fill="none" stroke="url(#arcg)" stroke-width="3.2" opacity=".95"/>
+    <path d="M199 -12 C 44 92, 44 308, 199 412" fill="none" stroke="url(#arcg)" stroke-width="1.3" opacity=".5"/>
+  </svg>
+  <div class="v2-dots"></div>
+  <svg class="v2-leaf" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 20c0-9 7-16 16-16 0 9-7 16-16 16z"/><path d="M4 20L13 11" stroke="#0B2E1A" stroke-width=".7" fill="none"/></svg>
+  <div class="v2-glass">
       <span class="sh">{svg("shield",19,1.9)}</span>
       <div><b>{T["glass_b"]}</b><span>{T["glass_s"]}</span></div>
-    </div>
   </div>
   <div class="v2-wrap">
     <div class="v2-hero-in">
