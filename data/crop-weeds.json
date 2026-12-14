@@ -6993,7 +6993,193 @@
  },
  "plum": {
   "name": "البرقوق",
-  "groups": [],
+  "groups": [
+   {
+    "table": "حشائش حدائق الفاكهة",
+    "cats": [
+     {
+      "cat": "حدائق الفاكهة — الحلويات وذوات النواة الحجرية",
+      "rows": [
+       {
+        "trade": "لوكر",
+        "active": "Glufosinate ammonium + Oxyfluorfen",
+        "rate": "2 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "أرت سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "أوراجان فور",
+        "active": "Glyphosate diammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "إستنجر",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "التورى",
+        "active": "Oxyfluorfen + MCPA",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "بوم إيفكت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 356
+       },
+       {
+        "trade": "بيوجن ستار",
+        "active": "Oxyfluorfen",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "تاتش داون هاى تك",
+        "active": "Glyphosate monopotassium salt + Glyphosate ammonium + MCPA-sodium",
+        "rate": "1.8 لتر/فدان",
+        "phi": 10,
+        "page": 358
+       },
+       {
+        "trade": "جالينيز",
+        "active": "Glufosinate ammonium",
+        "rate": "500سم3/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "جراوند آب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "جليكل",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "ديثوالند",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "راوندأب ستار",
+        "active": "Glyphosate potassium salt",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "فيلد اب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "فيناش باور",
+        "active": "Glyphosate ammonium",
+        "rate": "1.2 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كالسيك سوبر اكس",
+        "active": "Glufosinate ammonium + Dicamba",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كالش",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كولشيسرت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كينزو",
+        "active": "Glufosinate ammonium + MCPA",
+        "rate": "2 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ليزر بلس",
+        "active": "Glyphosate isopropylammonium + Oxyfluorfen",
+        "rate": "1.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "ميزوكى",
+        "active": "Pyraflufen-ethyl",
+        "rate": "650سم3/فدان",
+        "phi": 30,
+        "page": 359
+       },
+       {
+        "trade": "نصرهريب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "هانتوكس",
+        "active": "Glyphosate ammonium",
+        "rate": "1 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "هونك سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ويرب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "1.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "species": [
    {
     "ar": "النجيل",
@@ -7050,11 +7236,197 @@
     "latin": "Rumex dentatus"
    }
   ],
-  "rows": 0
+  "rows": 25
  },
  "apple": {
   "name": "التفاح",
-  "groups": [],
+  "groups": [
+   {
+    "table": "حشائش حدائق الفاكهة",
+    "cats": [
+     {
+      "cat": "حدائق الفاكهة — الحلويات وذوات النواة الحجرية",
+      "rows": [
+       {
+        "trade": "لوكر",
+        "active": "Glufosinate ammonium + Oxyfluorfen",
+        "rate": "2 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "أرت سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "أوراجان فور",
+        "active": "Glyphosate diammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "إستنجر",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "التورى",
+        "active": "Oxyfluorfen + MCPA",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "بوم إيفكت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 356
+       },
+       {
+        "trade": "بيوجن ستار",
+        "active": "Oxyfluorfen",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "تاتش داون هاى تك",
+        "active": "Glyphosate monopotassium salt + Glyphosate ammonium + MCPA-sodium",
+        "rate": "1.8 لتر/فدان",
+        "phi": 10,
+        "page": 358
+       },
+       {
+        "trade": "جالينيز",
+        "active": "Glufosinate ammonium",
+        "rate": "500سم3/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "جراوند آب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "جليكل",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "ديثوالند",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "راوندأب ستار",
+        "active": "Glyphosate potassium salt",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "فيلد اب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "فيناش باور",
+        "active": "Glyphosate ammonium",
+        "rate": "1.2 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كالسيك سوبر اكس",
+        "active": "Glufosinate ammonium + Dicamba",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كالش",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كولشيسرت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كينزو",
+        "active": "Glufosinate ammonium + MCPA",
+        "rate": "2 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ليزر بلس",
+        "active": "Glyphosate isopropylammonium + Oxyfluorfen",
+        "rate": "1.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "ميزوكى",
+        "active": "Pyraflufen-ethyl",
+        "rate": "650سم3/فدان",
+        "phi": 30,
+        "page": 359
+       },
+       {
+        "trade": "نصرهريب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "هانتوكس",
+        "active": "Glyphosate ammonium",
+        "rate": "1 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "هونك سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ويرب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "1.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "species": [
    {
     "ar": "النجيل",
@@ -7111,7 +7483,7 @@
     "latin": "Rumex dentatus"
    }
   ],
-  "rows": 0
+  "rows": 25
  },
  "fig": {
   "name": "التين",
@@ -7298,7 +7670,193 @@
  },
  "peach": {
   "name": "الخوخ",
-  "groups": [],
+  "groups": [
+   {
+    "table": "حشائش حدائق الفاكهة",
+    "cats": [
+     {
+      "cat": "حدائق الفاكهة — الحلويات وذوات النواة الحجرية",
+      "rows": [
+       {
+        "trade": "لوكر",
+        "active": "Glufosinate ammonium + Oxyfluorfen",
+        "rate": "2 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "أرت سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "أوراجان فور",
+        "active": "Glyphosate diammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "إستنجر",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "التورى",
+        "active": "Oxyfluorfen + MCPA",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "بوم إيفكت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 356
+       },
+       {
+        "trade": "بيوجن ستار",
+        "active": "Oxyfluorfen",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "تاتش داون هاى تك",
+        "active": "Glyphosate monopotassium salt + Glyphosate ammonium + MCPA-sodium",
+        "rate": "1.8 لتر/فدان",
+        "phi": 10,
+        "page": 358
+       },
+       {
+        "trade": "جالينيز",
+        "active": "Glufosinate ammonium",
+        "rate": "500سم3/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "جراوند آب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "جليكل",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "ديثوالند",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "راوندأب ستار",
+        "active": "Glyphosate potassium salt",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "فيلد اب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "فيناش باور",
+        "active": "Glyphosate ammonium",
+        "rate": "1.2 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كالسيك سوبر اكس",
+        "active": "Glufosinate ammonium + Dicamba",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كالش",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كولشيسرت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كينزو",
+        "active": "Glufosinate ammonium + MCPA",
+        "rate": "2 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ليزر بلس",
+        "active": "Glyphosate isopropylammonium + Oxyfluorfen",
+        "rate": "1.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "ميزوكى",
+        "active": "Pyraflufen-ethyl",
+        "rate": "650سم3/فدان",
+        "phi": 30,
+        "page": 359
+       },
+       {
+        "trade": "نصرهريب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "هانتوكس",
+        "active": "Glyphosate ammonium",
+        "rate": "1 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "هونك سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ويرب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "1.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "species": [
    {
     "ar": "النجيل",
@@ -7355,7 +7913,7 @@
     "latin": "Rumex dentatus"
    }
   ],
-  "rows": 0
+  "rows": 25
  },
  "pomegranate": {
   "name": "الرمان",
@@ -7481,7 +8039,193 @@
  },
  "quince": {
   "name": "السفرجل",
-  "groups": [],
+  "groups": [
+   {
+    "table": "حشائش حدائق الفاكهة",
+    "cats": [
+     {
+      "cat": "حدائق الفاكهة — الحلويات وذوات النواة الحجرية",
+      "rows": [
+       {
+        "trade": "لوكر",
+        "active": "Glufosinate ammonium + Oxyfluorfen",
+        "rate": "2 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "أرت سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "أوراجان فور",
+        "active": "Glyphosate diammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "إستنجر",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "التورى",
+        "active": "Oxyfluorfen + MCPA",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "بوم إيفكت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 356
+       },
+       {
+        "trade": "بيوجن ستار",
+        "active": "Oxyfluorfen",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "تاتش داون هاى تك",
+        "active": "Glyphosate monopotassium salt + Glyphosate ammonium + MCPA-sodium",
+        "rate": "1.8 لتر/فدان",
+        "phi": 10,
+        "page": 358
+       },
+       {
+        "trade": "جالينيز",
+        "active": "Glufosinate ammonium",
+        "rate": "500سم3/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "جراوند آب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "جليكل",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "ديثوالند",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "راوندأب ستار",
+        "active": "Glyphosate potassium salt",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "فيلد اب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "فيناش باور",
+        "active": "Glyphosate ammonium",
+        "rate": "1.2 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كالسيك سوبر اكس",
+        "active": "Glufosinate ammonium + Dicamba",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كالش",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كولشيسرت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كينزو",
+        "active": "Glufosinate ammonium + MCPA",
+        "rate": "2 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ليزر بلس",
+        "active": "Glyphosate isopropylammonium + Oxyfluorfen",
+        "rate": "1.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "ميزوكى",
+        "active": "Pyraflufen-ethyl",
+        "rate": "650سم3/فدان",
+        "phi": 30,
+        "page": 359
+       },
+       {
+        "trade": "نصرهريب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "هانتوكس",
+        "active": "Glyphosate ammonium",
+        "rate": "1 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "هونك سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ويرب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "1.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "species": [
    {
     "ar": "النجيل",
@@ -7538,7 +8282,7 @@
     "latin": "Rumex dentatus"
    }
   ],
-  "rows": 0
+  "rows": 25
  },
  "cherimoya": {
   "name": "القشطة",
@@ -7664,7 +8408,193 @@
  },
  "pear": {
   "name": "الكمثرى",
-  "groups": [],
+  "groups": [
+   {
+    "table": "حشائش حدائق الفاكهة",
+    "cats": [
+     {
+      "cat": "حدائق الفاكهة — الحلويات وذوات النواة الحجرية",
+      "rows": [
+       {
+        "trade": "لوكر",
+        "active": "Glufosinate ammonium + Oxyfluorfen",
+        "rate": "2 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "أرت سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "أوراجان فور",
+        "active": "Glyphosate diammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "إستنجر",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "التورى",
+        "active": "Oxyfluorfen + MCPA",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "بوم إيفكت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 356
+       },
+       {
+        "trade": "بيوجن ستار",
+        "active": "Oxyfluorfen",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "تاتش داون هاى تك",
+        "active": "Glyphosate monopotassium salt + Glyphosate ammonium + MCPA-sodium",
+        "rate": "1.8 لتر/فدان",
+        "phi": 10,
+        "page": 358
+       },
+       {
+        "trade": "جالينيز",
+        "active": "Glufosinate ammonium",
+        "rate": "500سم3/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "جراوند آب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "جليكل",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "ديثوالند",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "راوندأب ستار",
+        "active": "Glyphosate potassium salt",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "فيلد اب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "فيناش باور",
+        "active": "Glyphosate ammonium",
+        "rate": "1.2 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كالسيك سوبر اكس",
+        "active": "Glufosinate ammonium + Dicamba",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كالش",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كولشيسرت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كينزو",
+        "active": "Glufosinate ammonium + MCPA",
+        "rate": "2 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ليزر بلس",
+        "active": "Glyphosate isopropylammonium + Oxyfluorfen",
+        "rate": "1.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "ميزوكى",
+        "active": "Pyraflufen-ethyl",
+        "rate": "650سم3/فدان",
+        "phi": 30,
+        "page": 359
+       },
+       {
+        "trade": "نصرهريب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "هانتوكس",
+        "active": "Glyphosate ammonium",
+        "rate": "1 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "هونك سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ويرب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "1.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "species": [
    {
     "ar": "النجيل",
@@ -7721,7 +8651,7 @@
     "latin": "Rumex dentatus"
    }
   ],
-  "rows": 0
+  "rows": 25
  },
  "kiwi": {
   "name": "الكيوي",
@@ -7908,7 +8838,193 @@
  },
  "apricot": {
   "name": "المشمش",
-  "groups": [],
+  "groups": [
+   {
+    "table": "حشائش حدائق الفاكهة",
+    "cats": [
+     {
+      "cat": "حدائق الفاكهة — الحلويات وذوات النواة الحجرية",
+      "rows": [
+       {
+        "trade": "لوكر",
+        "active": "Glufosinate ammonium + Oxyfluorfen",
+        "rate": "2 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "أرت سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "أوراجان فور",
+        "active": "Glyphosate diammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "إستنجر",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "التورى",
+        "active": "Oxyfluorfen + MCPA",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "بوم إيفكت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 356
+       },
+       {
+        "trade": "بيوجن ستار",
+        "active": "Oxyfluorfen",
+        "rate": "1 لتر/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "تاتش داون هاى تك",
+        "active": "Glyphosate monopotassium salt + Glyphosate ammonium + MCPA-sodium",
+        "rate": "1.8 لتر/فدان",
+        "phi": 10,
+        "page": 358
+       },
+       {
+        "trade": "جالينيز",
+        "active": "Glufosinate ammonium",
+        "rate": "500سم3/فدان",
+        "phi": 30,
+        "page": 358
+       },
+       {
+        "trade": "جراوند آب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "جليكل",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "ديثوالند",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "راوندأب ستار",
+        "active": "Glyphosate potassium salt",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 356
+       },
+       {
+        "trade": "فيلد اب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "فيناش باور",
+        "active": "Glyphosate ammonium",
+        "rate": "1.2 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كالسيك سوبر اكس",
+        "active": "Glufosinate ammonium + Dicamba",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كالش",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "كولشيسرت",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "كينزو",
+        "active": "Glufosinate ammonium + MCPA",
+        "rate": "2 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ليزر بلس",
+        "active": "Glyphosate isopropylammonium + Oxyfluorfen",
+        "rate": "1.5 لتر/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "ميزوكى",
+        "active": "Pyraflufen-ethyl",
+        "rate": "650سم3/فدان",
+        "phi": 30,
+        "page": 359
+       },
+       {
+        "trade": "نصرهريب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 7,
+        "page": 357
+       },
+       {
+        "trade": "هانتوكس",
+        "active": "Glyphosate ammonium",
+        "rate": "1 كجم/فدان",
+        "phi": 10,
+        "page": 357
+       },
+       {
+        "trade": "هونك سات",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "2.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       },
+       {
+        "trade": "ويرب",
+        "active": "Glyphosate isopropylammonium",
+        "rate": "1.5 لتر/فدان",
+        "phi": 30,
+        "page": 357
+       }
+      ]
+     }
+    ]
+   }
+  ],
   "species": [
    {
     "ar": "النجيل",
@@ -7965,7 +9081,7 @@
     "latin": "Rumex dentatus"
    }
   ],
-  "rows": 0
+  "rows": 25
  },
  "banana": {
   "name": "الموز",

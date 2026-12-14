@@ -232,6 +232,7 @@ MORE = {
  'glyphosate isopropylammonium': ('جليفوسات', 'nonselect'), 'glyphosate ammonium': ('جليفوسات', 'nonselect'),
  'glyphosate potassium': ('جليفوسات', 'nonselect'), 'glyphosate monopotassium salt': ('جليفوسات', 'nonselect'),
  'glyphosate potassium salt': ('جليفوسات', 'nonselect'),
+ 'glyphosate diammonium': ('جليفوسات', 'nonselect'),
  'glufosinate ammonium': ('جلوفوسينات أمونيوم', 'nonselect'),
  'diquat dibromide': ('دايكوات داي بروميد', 'nonselect'),
  'bentazone': ('بنتازون', 'bl_post'), 'oxyfluorfen': ('أوكسيفلورفين', 'soil'),
@@ -309,6 +310,8 @@ def method_for(active, crop):
     has_bl = 'bl_post' in kinds
     if has_grass or has_bl:
         m = 'رش ورقي بعد الإنبات'
+    elif 'nonselect' in kinds:
+        m = 'رش ورقي غير انتقائي على الحشائش — حسب ملصق المستحضر'
     elif 'soil_early' in kinds:
         m = 'قبل الإنبات أو رش مبكر بعده'
     elif 'soil' in kinds:
@@ -324,7 +327,10 @@ def method_for(active, crop):
 
 def active_ar(active):
     comps = split_active(active)
-    names = [c[1] for c in comps if c[2] != 'other']
+    names = []
+    for c in comps:
+        if c[2] != 'other' and c[1] not in names:
+            names.append(c[1])
     if not names:
         return active
     return ' + '.join(names)
@@ -423,6 +429,10 @@ def build_section(crop):
         for name, rows in catrows.items():
             if any(k in name for k in keys) and len(rows) > bn:
                 best, bn = name, len(rows)
+        if best is None:
+            for name, rows in catrows.items():
+                if len(rows) > bn:
+                    best, bn = name, len(rows)
         return best
     MIXED = ['الحشائش الحولية عريضة الأوراق والنجيلية', 'الحشائش النجيلية الحولية والمعمرة']
 
