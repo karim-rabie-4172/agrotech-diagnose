@@ -33,6 +33,7 @@ jobs:
           python3 _build_groups.py
           python3 _sitemap_groups.py
           python3 _build_search.py
+          python3 _build_missing_images.py
           KEYS=$(python3 -c "import json,io;d=json.load(io.open('data/crop-content.json',encoding='utf-8'));print(' '.join(k for k in d if isinstance(d[k],dict)))")
           python3 _build_crop_page.py $KEYS
           python3 -c "import io,sys;ok=all(len(io.open(f,encoding='utf-8').read())>2000 for f in ('library-diseases.html','search.html','crop-eggplant.html'));sys.exit(0 if ok else 'build looks broken')"
