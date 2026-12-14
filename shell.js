@@ -3,6 +3,13 @@
   var el=document.querySelector('.shell-top');
   if(!el) return;
   var root=document.documentElement;
+  function moveOut(){
+    // بعض الصفحات القديمة بتحقن أدوات جوه الهيدر — ننقلها لتدفق الصفحة تحت الهيدر
+    [].slice.call(el.children).forEach(function(c){
+      if(!c.classList || !c.classList.contains('hd')){ el.parentNode.insertBefore(c, el.nextSibling); }
+    });
+  }
+  moveOut();
   function measure(){
     if(!document.querySelector('.v2-hero,.ir-hero,.cd-hero')){ document.body.style.paddingTop = el.offsetHeight+'px'; }
     root.style.setProperty('--shellH', el.offsetHeight+'px');
@@ -14,8 +21,8 @@
     el.classList.add('no-hero');
     document.body.style.paddingTop = el.offsetHeight + 'px';
   }
-  measure(); stuck();
+  moveOut(); measure(); stuck();
   window.addEventListener('resize', measure);
-  window.addEventListener('load', measure);
+  window.addEventListener('load', function(){ moveOut(); measure(); });
   window.addEventListener('scroll', function(){ if(!el.classList.contains('no-hero')) stuck(); }, {passive:true});
 })();
