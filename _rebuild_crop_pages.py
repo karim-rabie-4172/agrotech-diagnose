@@ -16,10 +16,18 @@ def media(c):
     imgs = [i for i in (c.get('images') or []) if i]
     if not imgs:
         return ''
-    btns = ''.join('<button type="button" class="am-z" data-full="%s" aria-label="تكبير الصورة">'
-                   '<img src="%s" alt="%s" loading="lazy" decoding="async"></button>' % (esc(i), esc(i), esc(c['name']))
-                   for i in imgs)
-    return '<div class="am-media">%s</div>' % btns
+    credits = c.get('img_srcs') or []
+    cred = lambda i: (credits[i] if i < len(credits) and credits[i] else (c.get('img_src') or ''))
+    main = ('<div class="am-media"><button type="button" class="am-z" data-full="%s" aria-label="تكبير الصورة">'
+            '<img class="am-main" src="%s" alt="%s" loading="lazy" decoding="async"></button></div>'
+            % (esc(imgs[0]), esc(imgs[0]), esc(c['name'])))
+    if len(imgs) == 1:
+        return main
+    thumbs = ''.join('<button type="button" class="am-th" data-src="%s" data-full="%s" data-credit="%s" aria-pressed="%s">'
+                     '<img src="%s" alt="%s" loading="lazy"></button>'
+                     % (esc(i), esc(i), esc(cred(n)), 'true' if n == 0 else 'false', esc(i), esc(c['name']))
+                     for n, i in enumerate(imgs))
+    return main + '<div class="am-thumbs">%s</div>' % thumbs
 
 
 def actives_html(c):
@@ -33,7 +41,8 @@ def actives_html(c):
 
 
 def article(c, color):
-    src = '<p class="am-src">%s</p>' % esc(c.get('img_src')) if c.get('img_src') else ''
+    _cred = (c.get('img_srcs') or [None])[0] or c.get('img_src')
+    src = '<p class="am-src">%s</p>' % esc(_cred) if _cred else ''
     parts = ['<article class="am-card" data-name="%s">' % esc(c['name']), media(c), src,
              '<div class="am-body"><h3>%s</h3>' % esc(c['name']),
              '<div class="am-meta"><span class="am-b" style="background:%s;color:#fff">%s</span>'
