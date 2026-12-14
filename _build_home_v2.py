@@ -98,6 +98,7 @@ ICONS = {
     "news": '<path d="M4 5h13v14H4z"/><path d="M17 9h3v8a2 2 0 0 1-3 2"/><path d="M7 9h7M7 13h7"/>',
     "shield": '<path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
     "check": '<path d="M5 12l4 4 9-9"/>',
+    "head": '<path d="M4 13a8 8 0 0 1 16 0"/><rect x="2.5" y="13" width="4.5" height="7" rx="2"/><rect x="17" y="13" width="4.5" height="7" rx="2"/>',
 }
 
 
@@ -121,7 +122,7 @@ for i, (name, desc, href, img, ic) in enumerate(T["cards"]):
               f'<div class="bd"><span class="ic">{svg(ic,14,2)}</span><b>{name}</b>'
               f'<span class="d">{desc}</span><span class="go">{T["card_go"]}</span></div></a>')
 cards += (f'<a class="v2-cta" href="https://wa.me/201101871185"><img src="{T["cta_img"]}" alt="" loading="lazy">'
-          f'<div class="in"><b>{T["cta_b"]}</b><span>{T["cta_s"]}</span>'
+          f'<div class="in"><b>{svg("head",16)} {T["cta_b"]}</b><span>{T["cta_s"]}</span>'
           f'<span class="btn">{T["cta_btn"]}</span></div></a>')
 
 lis = "".join(f'<li><span class="b">{svg("check",11,2.6)}</span><span>{t}</span></li>' for t in T["f_li"])
@@ -140,6 +141,7 @@ HTML = f"""<!DOCTYPE html>
 <meta name="description" content="{T["desc"]}">
 <meta name="theme-color" content="#085715">
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="fonts/serif.css?v=1">
 <link rel="stylesheet" href="shop.css?v=3">
 <link rel="stylesheet" href="home-v2.css?v=1">
 </head>

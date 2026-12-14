@@ -105,7 +105,8 @@ HTML = f"""<!DOCTYPE html>
 <meta name="theme-color" content="#085715">
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <link rel="stylesheet" href="shop.css?v=3">
-<link rel="stylesheet" href="formulations.css?v=1">
+<link rel="stylesheet" href="fonts/serif.css?v=1">
+<link rel="stylesheet" href="formulations.css?v=2">
 </head>
 <body class="sr">
 

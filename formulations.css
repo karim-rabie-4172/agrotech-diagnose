@@ -137,3 +137,26 @@
   .fg-4{grid-template-columns:1fr}
   .fg-table{display:block;overflow-x:auto;white-space:nowrap}
 }
+
+/* ===== gold + serif layer — قرار كريم: زي الريفنس بالحرف ===== */
+:root{--fg-gold:#C9A227;--fg-gold-l:#E8C56A;--fg-gold-ink:#241D06;--fg-orange:#C9A227;
+  --fg-serif:"Playfair Display","Amiri","Cairo",serif}
+.fg-hero h1{font-family:var(--fg-serif);font-weight:700;letter-spacing:0}
+.fg-hero h1 em{color:#E8C56A}
+.fg-sec-h h2,.fg-what h3,.fg-choose h4,.fg-check h4,.fg-ban b{font-family:var(--fg-serif);font-weight:700;letter-spacing:0}
+.fg-card b.nm{font-family:var(--fg-serif);font-weight:700;font-size:14.5px}
+.fg-sec-h .kick{color:var(--fg-gold)}
+.fg-card li::before{color:var(--fg-gold)}
+.fg-card .go{color:var(--fg-gold)}
+.fg-card .code{background:#FCF7E6;color:#8A6D12;border:1px solid #EADFBB}
+.fg-dl{border-color:#EADFBB}
+.fg-dl:hover{border-color:var(--fg-gold);color:#8A6D12}
+.fg-feats .ic{background:rgba(201,162,39,.16);border:1px solid rgba(201,162,39,.45);color:var(--fg-gold-l)}
+.fg-side{border-color:rgba(201,162,39,.35)}
+.fg-side .t{color:var(--fg-gold-l)}
+.fg-side .codes b{background:rgba(201,162,39,.16);border-color:rgba(201,162,39,.4)}
+.fg-4 .i .ic,.fg-choose li .c,.fg-check li .c{background:#FCF7E6;color:var(--fg-gold)}
+.fg-tip .ic{color:var(--fg-gold-l)}
+.fg-ban .btn{background:linear-gradient(180deg,#E5C263,#C9A227);color:var(--fg-gold-ink);box-shadow:0 8px 18px -10px rgba(201,162,39,.85)}
+.fg-table th{background:#FBF7EA}
+.fg-table td.k{color:#8A6D12}
