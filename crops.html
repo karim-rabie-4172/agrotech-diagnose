@@ -58,6 +58,18 @@
 .ph-hero h1{color:#fff;font-size:clamp(26px,4vw,44px);line-height:1.25;margin:0;font-weight:900;text-shadow:0 2px 10px rgba(0,0,0,.35)}
 .ph-hero .ph-kick{display:inline-block;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:700;margin:0 0 10px}
 @media(max-width:600px){.ph-hero{--ph-h:220px}.ph-hero .pw{padding:18px 14px 20px}.ph-hero h1{font-size:26px}}
+
+/* منتقي المحاصيل: زر واحد + بانل بأسماء المحاصيل */
+.cpick{max-width:1180px;margin:0 auto;padding:12px 16px 2px;position:relative;display:flex;justify-content:flex-start}
+.cpick-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid #E3E9DC;border-radius:999px;background:#fff;color:#2A5C2C;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s}
+.cpick-btn:hover{background:#F4F9EE;border-color:#C9D8BE}
+.cpick-btn svg{width:14px;height:14px;transition:transform .18s}
+.cpick-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
+.cpick-panel{position:absolute;z-index:60;top:calc(100% + 6px);right:16px;width:min(520px,calc(100% - 32px));background:#fff;border:1px solid #E3E9DC;border-radius:14px;box-shadow:0 12px 30px rgba(20,40,20,.14);padding:8px}
+.cpick-scroll{max-height:min(52vh,340px);overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:2px}
+.cpick-item{text-align:right;padding:8px 10px;border-radius:9px;border:0;background:transparent;color:#1B231D;font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.cpick-item:hover,.cpick-item:focus-visible{background:#F4F9EE;color:#1E4620;outline:none}
+@media(max-width:600px){.cpick{padding:10px 12px 0}.cpick-panel{right:12px;width:calc(100% - 24px)}.cpick-scroll{grid-template-columns:repeat(2,1fr);max-height:56vh}}
 </style>
 </head>
 <body>
@@ -83,6 +95,16 @@
   </nav>
   <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
 </div></div></header>
+
+<div class="cpick">
+  <button type="button" class="cpick-btn" id="cpick-btn" aria-expanded="false" aria-controls="cpick-panel">اختار محصول
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <div class="cpick-panel" id="cpick-panel" hidden>
+    <div class="cpick-scroll" id="cpick-list"></div>
+  </div>
+</div>
+
 
 <section class="ph-hero"><div class="wrap">
   <div class="bc">الرئيسية <span>/</span> دليل المحاصيل</div>
@@ -602,6 +624,38 @@
   render();
 })();
 </script>
+
+<script>
+(function(){
+  var grid=document.getElementById('cgrid'),q=document.getElementById('cq'),
+      btn=document.getElementById('cpick-btn'),panel=document.getElementById('cpick-panel'),
+      list=document.getElementById('cpick-list');
+  if(!grid||!q||!btn||!panel||!list)return;
+  var cards=[].slice.call(grid.children),names=[];
+  cards.forEach(function(c){var h=c.querySelector('h3');var n=h?h.textContent.trim():'';if(n&&names.indexOf(n)<0)names.push(n);});
+  names.sort(function(a,b){return a.localeCompare(b,'ar');});
+  names.forEach(function(n){
+    var b=document.createElement('button');b.type='button';b.className='cpick-item';b.textContent=n;
+    b.addEventListener('click',function(){
+      var all=document.querySelector('#pills .pl[data-f="all"]');if(all)all.click();
+      q.value=n;q.dispatchEvent(new Event('input',{bubbles:true}));
+      close();
+      setTimeout(function(){
+        var shown=cards.filter(function(c){return c.style.display!=='none';})[0];
+        (shown||grid).scrollIntoView({behavior:'smooth',block:'center'});
+      },80);
+    });
+    list.appendChild(b);
+  });
+  function open(){panel.hidden=false;btn.setAttribute('aria-expanded','true');}
+  function close(){panel.hidden=true;btn.setAttribute('aria-expanded','false');}
+  btn.addEventListener('click',function(e){e.stopPropagation();panel.hidden?open():close();});
+  document.addEventListener('click',function(e){if(!panel.hidden&&!e.target.closest('.cpick'))close();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  if(location.hash==='#cpick')open();
+})();
+</script>
+
 </body>
 </html>
 

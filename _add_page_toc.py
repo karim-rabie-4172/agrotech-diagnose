@@ -168,6 +168,8 @@ def main():
                 continue
             if fn in SKIP_NAMES or fn.startswith(SKIP_PREFIX):
                 continue
+            if fn == 'crops.html':
+                continue  # ليها منتقي محاصيل خاص بدل صف الأزرار
             total += 1
             r = process(os.path.join(dirpath, fn))
             if r:
