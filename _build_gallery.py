@@ -105,9 +105,8 @@ a.gcrop:hover{color:var(--o);border-color:var(--o)}
 @media (max-width:900px){.ggrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){
   .ggrid{grid-template-columns:repeat(2,1fr);gap:10px}
-  .pills{flex-wrap:nowrap;overflow-x:auto;gap:6px;width:100%;padding-bottom:2px;scrollbar-width:none}
-  .pills::-webkit-scrollbar{display:none}
-  .pl{height:32px;padding:0 11px;font-size:11.5px}
+  .pills{flex-wrap:wrap;gap:6px;width:100%}
+  .pl{height:31px;padding:0 10px;font-size:11px}
   .csearch{width:100%;margin-inline-start:0}
   .gmeta{padding:7px 9px 9px}
   .gmeta b{font-size:11.5px}
