@@ -57,7 +57,7 @@
 }
 </style>
 <body>
-<header class="hd"><div class="wrap"><div class="row row-q">
+<header class="hd"><div class="wrap"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button><div class="row row-q">
   <a class="brand" href="../index.html"><img src="../images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
   <form class="hsearch" action="search.html" role="search">
     <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
@@ -260,6 +260,17 @@
 })();
 </script>
 
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.agback'); if(!b) return;
+    e.preventDefault();
+    if(history.length>1){history.back();}
+    else{location.href='index.html';}
+  });
+})();
+</script>
 </body>
 </html>
 

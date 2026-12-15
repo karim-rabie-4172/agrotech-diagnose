@@ -28,9 +28,15 @@
   .pcard{align-self:start}
 }
 </style>
-</head>
+<style>
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+.agback svg{width:13px;height:13px}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
+@media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
+</style></head>
 <body>
-<header class="hd"><div class="wrap"><div class="row row-q">
+<header class="hd"><div class="wrap"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button><div class="row row-q">
   <a class="brand" href="index.html"><img src="../images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
   <form class="hsearch" action="search.html" role="search">
     <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
@@ -148,5 +154,16 @@
 })();
 </script>
 
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.agback'); if(!b) return;
+    e.preventDefault();
+    if(history.length>1){history.back();}
+    else{location.href='index.html';}
+  });
+})();
+</script>
 </body>
 </html>
