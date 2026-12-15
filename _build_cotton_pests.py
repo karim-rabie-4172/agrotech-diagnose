@@ -43,7 +43,7 @@ def build():
             if not items: return ''
             li = ''.join(f'<li>{esc(i)}</li>' for i in items[:2])
             return f'<div class="pt-row"><span class="ic">{icon}</span><div><b>{label}</b><ul>{li}</ul>{extra}</div></div>'
-        rows = (row('<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>', 'الفحص والمراقبة', cult)
+        rows = (row('<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>', 'الفحص والعمليات الزراعية', cult)
                 + row('<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21V11"/><path d="M12 13C9 13 6.5 11 6.5 7.5 10 7.5 12 9.5 12 13z"/></svg>', 'المكافحة الحيوية والزراعية', bio)
                 + row('<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 3h6l-1 5h4l-9 13 2-8H7z"/></svg>', 'المبيدات (عند الحاجة)', chem,
                       f'<div class="pt-act">{ar(nact)} مادة فعالة مسجّلة — <a href="crop-cotton.html">شوف الجرعات</a></div>' if nact else ''))
