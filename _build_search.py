@@ -93,6 +93,7 @@ for key, crop in CONTENT.items():
             'id': (e.get('id') or '').strip(),
             'sy': re.sub(r'\s+', ' ', (e.get('symptoms') or '')).strip()[:400],
             'co': re.sub(r'\s+', ' ', flat(e.get('control')))[:180],
+            'im': _img,
         })
 
 data_json = json.dumps(rows, ensure_ascii=False, separators=(',', ':'))
@@ -141,7 +142,13 @@ mark{background:#f6e7b8;color:#0b2e22;border-radius:4px;padding:0 2px}
 footer{background:#0b2e22;color:#f4e4b6;padding:18px 0;font-size:12.5px;text-align:center}
 footer b{color:#fff}
 </style>
-</head>
+<style>
+.res{display:flex;gap:11px;align-items:flex-start}
+.rthumb{flex:0 0 68px;width:68px;height:68px;border-radius:11px;overflow:hidden;background:#EEF3E8;display:block}
+.rthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.rbody{min-width:0;flex:1 1 auto}
+@media(max-width:600px){.rthumb{flex:0 0 58px;width:58px;height:58px}}
+</style></head>
 <body>
 <header><div class="w">
   <div class="brand"><i></i> اجرو تيك جروب</div>
@@ -224,11 +231,13 @@ function run(){
     var url = 'crop.html?c=' + encodeURIComponent(d.ck) + '&d=' + encodeURIComponent(d.id);
     var sym = d.sy || d.co || '';
     if (sym.length > 130) sym = sym.slice(0,130) + '…';
-    html += '<a class="res" href="' + url + '"><h2>' + esc(d.n) + '</h2>'
+    html += '<a class="res" href="' + url + '">'
+       + (d.im ? '<span class="rthumb"><img src="' + d.im + '" alt="" loading="lazy" decoding="async"></span>' : '')
+       + '<span class="rbody"><h2>' + esc(d.n) + '</h2>'
          +  '<div class="meta"><span>' + esc(d.c) + '</span>'
          +  (d.k ? '<span>' + esc(d.k) + '</span>' : '')
          +  (d.sc ? '<span>' + esc(d.sc) + '</span>' : '') + '</div>'
-         +  '<p>' + esc(sym) + '</p></a>';
+         +  '<p>' + esc(sym) + '</p></span></a>';
   }
   out.innerHTML = html || '<div class="empty">مفيش نتيجة للكلمة دي. جرّب كلمة أقصر، أو اسم المحصول، أو عرض زي «تبقع» أو «ذبول».</div>';
   cnt.textContent = total ? ('لقيت ' + total + ' نتيجة' + (total > 60 ? ' — أول ٦٠ ظاهرين' : '') + '.') : 'مفيش نتائج.';
