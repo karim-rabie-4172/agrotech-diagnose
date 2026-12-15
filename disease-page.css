@@ -1,0 +1,32 @@
+/* ===== صفحة مرض واحدة ===== */
+.dp-grid{display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:start}
+.dp-main{display:flex;flex-direction:column;gap:16px;min-width:0}
+.dp-panel{background:#fff;border:1px solid #E4E7DA;border-radius:16px;padding:16px 18px}
+.dp-text{font-size:14px;line-height:2;color:#28382E;margin:12px 0 0}
+.dp-shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin-top:12px}
+.dp-shot{margin:0;border-radius:12px;overflow:hidden;background:#EEF3E2;border:1px solid #E4E7DA}
+.dp-shot img{width:100%;height:220px;object-fit:cover;display:block}
+.dp-steps{display:flex;flex-direction:column;gap:9px;margin-top:12px}
+.dp-step{display:flex;gap:10px;align-items:flex-start;background:#F7F9F1;border:1px solid #E7EBD9;border-radius:11px;padding:9px 11px}
+.dp-step .n{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:#0B2E1A;color:#E8C56A;font-size:12px;font-weight:900;display:grid;place-items:center}
+.dp-step p{margin:0;font-size:13px;line-height:1.85;color:#28382E}
+.dp-tablewrap{margin-top:12px;overflow-x:auto;border:1px solid #E4E7DA;border-radius:12px}
+.dp-table{width:100%;border-collapse:collapse;font-size:12.5px;min-width:560px}
+.dp-table th{background:#0B2E1A;color:#fff;font-weight:900;padding:9px 10px;text-align:right;white-space:nowrap}
+.dp-table td{padding:8px 10px;border-top:1px solid #EDEEE5;color:#28382E;line-height:1.6;vertical-align:top}
+.dp-table tr:nth-child(even) td{background:#FBFCF6}
+.dp-table td.tr{font-weight:900;color:#0B2E1A;white-space:nowrap}
+.dp-table td.ltr{direction:ltr;unicode-bidi:isolate;text-align:right;white-space:nowrap}
+.dp-side{display:flex;flex-direction:column;gap:12px;position:sticky;top:calc(var(--shellH,120px) + 12px)}
+.dp-card{background:#fff;border:1px solid #E4E7DA;border-radius:14px;padding:14px}
+.dp-card h3{margin:0 0 8px;font-family:var(--serif);font-size:15px;color:#0B2E1A}
+.dp-card ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.dp-card li{font-size:12.5px;color:#28382E;line-height:1.7;border-bottom:1px dashed #EDEEE5;padding-bottom:6px}
+.dp-card li:last-child{border:0;padding-bottom:0}
+.dp-card li b{color:#085715}
+.dp-card.gold{background:#0B2E1A;color:#fff}
+.dp-card.gold h3{color:#fff}
+.dp-card.gold p{font-size:12.5px;line-height:1.8;color:#D3E2C6;margin:0 0 10px}
+.dp-card.gold .cd-btn{display:block;text-align:center;margin-bottom:7px}
+.dp-card.gold .cd-btn.gh{border:1px solid rgba(255,255,255,.4);color:#fff}
+@media(max-width:980px){.dp-grid{grid-template-columns:1fr}.dp-side{position:static}}
