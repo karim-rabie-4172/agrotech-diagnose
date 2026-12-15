@@ -172,6 +172,27 @@ img{display:block;max-width:100%}
  .cta-bar{padding:16px;flex-direction:column;align-items:flex-start}
 }
 </style>
+<style>
+/* tidy pass: header links, cards, footer columns */
+.def h2{margin-bottom:8px}
+@media (min-width:761px){
+  .def{align-items:start}
+  .pcard{display:flex;flex-direction:column;justify-content:center}
+  .mv .box{align-items:flex-start}
+}
+@media (max-width:760px){
+  .nv{grid-template-columns:repeat(4,1fr);gap:6px;padding:0 0 10px}
+  .nv a{justify-content:center;text-align:center;background:#F4F8EE;border:1px solid #E6EEDD;border-radius:9px;padding:8px 3px;font-size:12px;white-space:nowrap}
+  .nv a.on{background:#FDF0E4;border-color:#F6D3B0;color:#B4550A}
+  .def{padding:16px;gap:14px}
+  .pcard{padding:14px}
+  .pcard img{width:112px;height:82px;margin-bottom:8px}
+  .mv{gap:10px}
+  .mv .box{padding:12px}
+  .ft .cols{grid-template-columns:1fr 1fr;gap:18px}
+  .ft .cols>div:first-child{grid-column:1/-1}
+}
+</style>
 </head>
 <body>
 
