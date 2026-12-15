@@ -39,3 +39,6 @@ body.hd-clear .shell-top,body.hd-clear .shell-top .bar{background:transparent !i
 /* الصفحات اللي عندها صورة هيرو: الهيرو يبدأ من أول الصفحة والهيدر عايم فوقه */
 body.hd-clear.hd-hero{padding-top:0 !important}
 body.hd-clear.hd-hero .shell-top{position:fixed !important;top:0 !important}
+
+/* بادج «جديد» مكانه جوه اللينك بدل ما يتقص من فوق */
+body.hd-clear .hd.hd-v3 .hd-nav a .hot{position:static !important; top:auto !important; margin-inline-start:5px !important; vertical-align:middle}
