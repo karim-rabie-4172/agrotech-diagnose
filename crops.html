@@ -106,6 +106,15 @@ header.hd{background:#0E2A1B;position:sticky;top:0;z-index:120}
 .aglinks a{flex:0 0 auto;padding:7px 13px;border-radius:999px;font-size:12.5px;font-weight:800;color:#EAF3E4;text-decoration:none;border:1px solid rgba(255,255,255,.18)}
 .aglinks a.on{background:#E8710A;border-color:#E8710A;color:#fff}
 header.hd ~ .hmenu,.hd ~ .hmenu,body > .hmenu{display:none!important}
+
+.aglinks{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px;overflow:visible!important;white-space:normal!important;border-top:1px solid rgba(255,255,255,.14)}
+.aglinks a{display:block;text-align:center;padding:7px 4px;font-size:11.5px;font-weight:700;color:#EAF3E4;text-decoration:none;border-radius:999px;background:rgba(255,255,255,.07);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aglinks a.on{background:#E8710A;color:#fff}
+@media(min-width:760px){.aglinks{grid-template-columns:repeat(8,minmax(0,1fr))}.aglinks a{font-size:13px}}
+/* attribution block sits inside the footer look, not after it */
+.hero-credits{background:#0E2A1B!important;color:#A9C4AF!important;margin:0!important;padding:10px 14px 18px!important;font-size:11px!important;line-height:1.9!important;text-align:center;border-top:1px solid rgba(255,255,255,.12)}
+.hero-credits a{color:#EAF3E4!important;text-decoration:underline}
+div.wrap:has(> .hero-credits){background:#0E2A1B!important;max-width:none!important;padding:0!important}
 </style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
@@ -134,7 +143,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b></b>°م</span>
   <button class="hmenu" id="hmenu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</div></div></header><nav class="aglinks" aria-label="أقسام الموقع" style="display:flex!important;flex-wrap:wrap;justify-content:center;gap:6px;padding:8px 12px;position:sticky;top:0;z-index:119;background:#0E2A1B;overflow:visible"><a href="index.html">الرئيسية</a><a href="crops.html" class="on">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="deficiency.html">نقص العناصر</a><a href="actives.html">المستحضرات</a><a href="weeds.html">الحشائش</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a></nav>
+</div></div></header><nav class="aglinks" aria-label="أقسام الموقع" style="position:sticky;top:0;z-index:119;background:#0E2A1B"><a href="index.html">الرئيسية</a><a href="crops.html" class="on">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="deficiency.html">نقص العناصر</a><a href="actives.html">المستحضرات</a><a href="weeds.html">الحشائش</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a></nav>
 
 
 
