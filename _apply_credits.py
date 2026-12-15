@@ -13,7 +13,7 @@ CREDIT = ('<div class="wrap"><p class="hero-credits"><b>مصادر صور اله
           '(<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) '
           '— عبر ويكيميديا كومنز.</p></div>')
 
-SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows', 'about.html', 'sections.html')
+SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows')
 
 
 def main():

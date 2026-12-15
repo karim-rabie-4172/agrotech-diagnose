@@ -3,7 +3,7 @@
 آمن: بيتخطى الصفحات اللي فيها هيرو أصلًا، والـfragments، وملفات المعاينة."""
 import glob, io, re, sys
 
-SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows', 'ghersa-preview', 'about.html', 'sections.html')
+SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows', 'ghersa-preview')
 HERO_RE = re.compile(r'class="[^"]*(page-hero|\bhero\b|ph-hero|phero-band)')
 BAND = ('<section class="phero-band"><div class="pw">%s</div></section>\n')
 # صفحات بتتبني من سكربت ومفيهاش h1: بنحط لها عنوان ثابت

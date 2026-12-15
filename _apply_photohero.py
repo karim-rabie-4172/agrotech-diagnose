@@ -12,7 +12,7 @@ import glob, hashlib, io, json, os, re
 
 SKIP_PREFIX = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows',
                'crop-', 'ghersa-preview')
-SKIP_EXACT = ('index.html', 'offline.html', 'amrad-detail.html', 'about.html', 'sections.html')
+SKIP_EXACT = ('index.html', 'offline.html', 'amrad-detail.html')
 MAP_PATH = 'data/hero-images.json'
 
 DEFAULTS = {
