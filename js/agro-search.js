@@ -785,7 +785,7 @@
     ['البطاطس','بطاطس','potato'],
     ['البطاطا','بطاطا','sweet potato','sweetpotato'],
     ['ذبابة الفاكهة','ذباب الفاكهة','fruit fly','ceratitis'],
-    ['الندوة المبكرة','البدرية','الندوه المبكره','early blight']
+    ['اللفحة المبكرة','البدرية','الندوه المبكره','early blight']
   ];
   function variants(term){
     var t=norm(term), out=[t];
