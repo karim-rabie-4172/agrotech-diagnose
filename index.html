@@ -51,6 +51,7 @@ h1.ht em{font-style:normal;color:var(--or);display:block}
 .btn.p{background:var(--grd);color:#fff;box-shadow:0 12px 24px -16px rgba(11,61,30,.9)}
 .btn.o{border:1.5px solid #CBD8C8;color:#22352A;background:#fff}
 .checks{display:flex;gap:20px;flex-wrap:wrap;font-size:12.5px;color:#3E5147;font-weight:700}
+.checks span+span:before{content:"·";margin-inline-end:10px;color:#A9B6AE;font-weight:400}
 .checks span{display:inline-flex;align-items:center;gap:7px}
 .checks svg{color:var(--gr)}
 .shot{position:relative}
@@ -175,91 +176,46 @@ section.blk{padding:34px 0}
 
 <section class="hero"><div class="wrap">
   <div class="txt">
-    <span class="badge"><i></i>مجاني · من غير تسجيل</span>
     <h1 class="ht">اعرف مرض محصولك.<em>واختار العلاج الصح.</em></h1>
-    <p class="lead">تشخيص بالصور لأمراض النبات والآفات ونقص العناصر، وجداول المبيدات المعتمدة من لجنة المبيدات ٢٠٢٦ — كل رقم وكل صورة بمصدرها.</p>
+    <p class="lead">تشخيص بالصور لأمراض النبات والآفات ونقص العناصر — بيانات لجنة المبيدات ٢٠٢٦.</p>
     <div class="btns">
       <a class="btn p" href="amrad.html">ابدأ التشخيص
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></a>
-      <a class="btn o" href="products.html">جداول المستحضرات</a>
     </div>
-    <div class="checks">
-      <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>٦٨ محصول بصفحة مستقلة</span>
-      <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>٢٠٥٩ بطاقة مرض وآفة</span>
-      <span><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 12.5l5 5L20 6.5"/></svg>٢٣٣ مادة فعالة</span>
-    </div>
+    <div class="checks"><span>٦٨ محصول</span><span>٢٠٥٩ بطاقة مرض</span><span>٢٣٣ مادة فعالة</span><span>٢٧٢٠ صف مستحضر</span></div>
   </div>
   <div class="shot">
     <img class="ph" src="images/heroes-sec/products.webp" alt="رشّ محصول في الحقل">
-    <div class="fcard b"><span class="ic2"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3"/></svg></span><span>تشخيص من صورة<small>ارفع صورة الإصابة</small></span></div>
-    <div class="brush">توصيات ٢٠٢٦</div>
-    <div class="fcard a"><span class="ic2"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span>بيانات بمصدرها<small>لجنة المبيدات ٢٠٢٦</small></span></div>
-  </div>
+        <div class="brush">توصيات ٢٠٢٦</div>
+    </div>
 </div></section>
 
 <section class="blk"><div class="wrap">
-  <div class="shead"><div><h2>أقسام <em>الموقع</em></h2><p>ابدأ من اللي محتاجه دلوقتي — كل قسم بأرقامه الحقيقية.</p></div><a class="more" href="crops.html">كل الأقسام
+  <div class="shead"><div><h2>أقسام <em>الموقع</em></h2></div><a class="more" href="crops.html">كل الأقسام
     <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></a></div>
   <div class="cats">
     <a class="cat" href="crops.html"><div class="im"><img src="images/heroes/cucumber.jpg" alt="الخيار"><span class="pill">٦٨ محصول</span></div>
-      <div class="bd"><h3>المحاصيل</h3><div class="n">صفحة لكل محصول: أمراضه وآفاته وخطوات المكافحة</div>
-        <div class="tags"><span class="tag">خضروات</span><span class="tag">حقلية</span><span class="tag">فاكهة</span></div>
-        <div class="go"><span class="more">افتح القسم</span><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
+      <div class="bd"><h3>المحاصيل</h3><div class="n">لكل محصول صفحة بأمراضه وآفاته ومكافحته</div>
+        <div class="go"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
     <a class="cat" href="amrad.html"><div class="im"><img src="images/amrad/amrad-g1-potato01.webp" alt="أعفان الجذور"><span class="pill">٢٠٥٩ بطاقة</span></div>
-      <div class="bd"><h3>الأمراض والآفات</h3><div class="n">تشخيص بالصور: فطري وبكتيري وفيروسي وحشرات</div>
-        <div class="tags"><span class="tag">فطري ٧٤٠</span><span class="tag">حشرات ٢٨٣</span></div>
-        <div class="go"><span class="more">افتح القسم</span><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
+      <div class="bd"><h3>الأمراض والآفات</h3><div class="n">تشخيص بالصور لكل مرض وآفة</div>
+        <div class="go"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
     <a class="cat" href="products.html"><div class="im"><img src="images/home/sec-products.webp" alt="المستحضرات"><span class="pill">٢٣٣ مادة فعالة</span></div>
-      <div class="bd"><h3>المستحضرات</h3><div class="n">من المادة الفعالة للاسم التجاري والمعدل وفترة الأمان</div>
-        <div class="tags"><span class="tag">٢٦٧٣ سطر توصية</span></div>
-        <div class="go"><span class="more">افتح القسم</span><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
+      <div class="bd"><h3>المستحضرات</h3><div class="n">المادة الفعالة والمعدل وفترة الأمان</div>
+        <div class="go"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
     <a class="cat" href="library.html"><div class="im"><img src="images/heroes-sec/search.webp" alt="المكتبة"><span class="pill">٨٥ مقال</span></div>
-      <div class="bd"><h3>المكتبة</h3><div class="n">مقالات وأدلة وكتب وكروت رش جاهزة للتحميل</div>
-        <div class="tags"><span class="tag">مقالات</span><span class="tag">ملفات PDF</span></div>
-        <div class="go"><span class="more">افتح القسم</span><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
+      <div class="bd"><h3>المكتبة</h3><div class="n">مقالات وأدلة وكروت رش للتحميل</div>
+        <div class="go"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
     <a class="cat" href="weeds.html"><div class="im"><img src="images/weeds/bindweed.jpg" alt="الحشائش"><span class="pill">٢٦ نوع</span></div>
-      <div class="bd"><h3>الحشائش</h3><div class="n">دليل الحشائش ومبيداتها المسجّلة على المحصول</div>
-        <div class="tags"><span class="tag">٣٢ مجموعة</span></div>
-        <div class="go"><span class="more">افتح القسم</span><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
+      <div class="bd"><h3>الحشائش</h3><div class="n">دليل الحشائش ومبيداتها المسجّلة</div>
+        <div class="go"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
     <a class="cat" href="deficiency.html"><div class="im"><img src="images/home/sec-deficiency.webp" alt="نقص العناصر"><span class="pill">٦٩٠ بطاقة</span></div>
-      <div class="bd"><h3>نقص العناصر</h3><div class="n">العنصر الناقص والفرق بين المتشابهات في الأعراض</div>
-        <div class="tags"><span class="tag">تشخيص بصري</span></div>
-        <div class="go"><span class="more">افتح القسم</span><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
+      <div class="bd"><h3>نقص العناصر</h3><div class="n">العنصر الناقص والفرق بين المتشابهات</div>
+        <div class="go"><i><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></i></div></div></a>
   </div>
 </div></section>
 
-<section class="blk" style="padding-top:0"><div class="wrap bans">
-  <div class="ban g"><span class="d"></span><div><h3>دليل المستحضرات ٢٠٢٦</h3><p>٢٧٢٠ صف مستحضر — المادة الفعالة والمعدل وفترة الأمان ورقم التسجيل</p></div><a href="book2026.html">افتح الفهرس</a></div>
-  <div class="ban o"><span class="d"></span><div><h3>مكتبة الأمراض بالصور</h3><p>٢٠٥٩ بطاقة تشخيص — الأعراض وخطوات المكافحة والمواد المسجّلة</p></div><a href="amrad.html">ابدأ التشخيص</a></div>
-</div></section>
 
-<section class="blk" style="background:#FBFCFA"><div class="wrap">
-  <div class="shead"><div><h2>أمراض <em>شائعة</em></h2><p>بطاقات من مكتبة الأمراض — اضغط على أي بطاقة تشوف الأعراض والمكافحة.</p></div><a class="more" href="amrad.html">كل الأمراض
-    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></a></div>
-  <div class="grid4">
-    <a class="card" href="crop-potato.html"><div class="im"><img src="images/amrad/amrad-g1-potato01.webp" alt="اعفان الجذور وموت البادرات"></div><div class="bd"><span class="kind f">مرض فطري</span><b>اعفان الجذور وموت البادرات</b><div class="sm">البطاطس · يشارك البامية والبروكلي</div></div></a>
-    <a class="card" href="crop-potato.html"><div class="im"><img src="images/amrad/amrad-potato-s777-2.webp" alt="الجرب المسحوقي"></div><div class="bd"><span class="kind f">مرض فطري</span><b>الجرب المسحوقي</b><div class="sm">البطاطس · تقرحات على سطح الدرنة</div></div></a>
-    <a class="card" href="crop-potato.html"><div class="im"><img src="images/amrad/amrad-g1-potato02.webp" alt="الرايزوكتونيا"></div><div class="bd"><span class="kind f">مرض فطري</span><b>الرايزوكتونيا</b><div class="sm">البطاطس · تقرح بني على سطح الدرنة</div></div></a>
-    <a class="card" href="crop-potato.html"><div class="im"><img src="images/amrad/amrad-g1-potato03.webp" alt="العفن الأبيض الإسكلروتيني"></div><div class="bd"><span class="kind f">مرض فطري</span><b>العفن الأبيض الإسكلروتيني</b><div class="sm">البطاطس · نمو أبيض قطني على الساق</div></div></a>
-  </div>
-</div></section>
-
-<section class="blk"><div class="wrap">
-  <div class="shead"><div><h2>أحدث <em>المقالات</em></h2><p>٨٥ مقال مبني على توصيات اللجنة وبيانات الموقع.</p></div><a class="more" href="articles.html">كل المقالات
-    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></a></div>
-  <div class="grid3">
-    <a class="card" href="article-potato-lateblight.html"><div class="im" style="height:150px"><img src="images/heroes/potato.jpg" alt="اللفحة في البطاطس"></div><div class="bd"><span class="kind a">أمراض</span><b>اللفحة في البطاطس: الفرق بين اللفحة المبكرة والمتأخرة</b><div class="sm">تشخيص · خطوات مكافحة · جرعات مكتوبة بالأرقام</div></div></a>
-    <a class="card" href="article-cucumber-leafminer.html"><div class="im" style="height:150px"><img src="images/heroes/cucumber.jpg" alt="صانعات الأنفاق في الخيار"></div><div class="bd"><span class="kind b">آفات</span><b>صانعات الأنفاق في الخيار: الخطوط البيضاء على الورقة</b><div class="sm">الأعراض · المواد الفعالة المسجّلة</div></div></a>
-    <a class="card" href="article-deficiency-diagnosis.html"><div class="im" style="height:150px"><img src="images/home/sec-deficiency.webp" alt="أعراض نقص العناصر"></div><div class="bd"><span class="kind v">نقص عناصر</span><b>ليه أعراض النقص بتظهر وعنصر موجود في التربة؟</b><div class="sm">تشخيص · الفرق بين المتشابهات</div></div></a>
-  </div>
-</div></section>
-
-<div class="trust"><div class="wrap">
-  <div><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v8H3z"/><path d="M14 10h4l3 3v2h-7z"/><circle cx="7" cy="17" r="1.8"/><circle cx="17" cy="17" r="1.8"/></svg>مجاني بالكامل — من غير تسجيل</div>
-  <div><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>كل رقم بمصدره من اللجنة</div>
-  <div><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>٢٠٥٩ بطاقة تشخيص</div>
-  <div><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>تحديث مستمر مع كل إصدار</div>
-</div></div>
 
 <footer class="ft"><div class="wrap">
   <div class="cols">
