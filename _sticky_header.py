@@ -7,6 +7,8 @@ SKIP_PREFIX = ('_', 'index_prev_design', 'crop-preview', 'gallery-old')
 SKIP_NAMES = {'offline.html', '404.html'}
 
 CSS = """
+/* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
+form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
 /* هيدر ثابت في كل الصفحات */
 header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 .hd .wrap,.hd-top,.hd-nav,.row{position:relative}
