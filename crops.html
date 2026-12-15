@@ -10,15 +10,15 @@
 
 <style>.pg{padding:26px 0 34px}
 .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
-.pills{display:flex;gap:8px;flex-wrap:wrap}
-.pl{height:36px;padding:0 16px;border-radius:8px;border:1px solid var(--ln);background:#fff;color:#22331F;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.pills{display:flex;gap:8px;flex-wrap:wrap;min-width:0}
+.pl{height:36px;padding:0 16px;border-radius:8px;border:1px solid var(--ln);background:#fff;color:#22331F;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;flex:0 0 auto}
 .pl.on{background:var(--g);border-color:var(--g);color:#fff}
 .csearch{margin-inline-start:auto;display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--ln);border-radius:999px;padding:3px 6px 3px 3px;width:280px}
 .csearch input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:600;padding:0 8px;outline:none}
 .csearch button{width:30px;height:30px;border-radius:50%;border:0;background:var(--o);display:flex;align-items:center;justify-content:center;cursor:pointer}
 .csearch svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.2}
-.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.cc{border:1px solid var(--ln);border-radius:12px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
+.cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
+.cc{border:1px solid var(--ln);border-radius:12px;background:#fff;overflow:hidden;display:flex;flex-direction:column;height:100%}
 .cc .top{position:relative;height:132px;background:#EEF3E8}
 .cc .top img{width:100%;height:100%;object-fit:cover}
 .cc .noimg{display:block;width:100%;height:100%;background:linear-gradient(135deg,#EAF1E2,#DCE8CF)}
@@ -42,6 +42,10 @@
 @media (max-width:1000px){.cgrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){
   .cgrid{grid-template-columns:1fr;gap:11px}
+  .tools{flex-wrap:wrap}
+  .pills{flex-wrap:nowrap;overflow-x:auto;gap:6px;width:100%;padding-bottom:2px;scrollbar-width:none}
+  .pills::-webkit-scrollbar{display:none}
+  .pl{height:32px;padding:0 11px;font-size:11px;white-space:nowrap}
   .tools{gap:8px}
   .csearch{width:100%;margin-inline-start:0;order:3}
   .pl{height:33px;padding:0 12px;font-size:11.5px}
@@ -57,7 +61,7 @@
   </form>
   <a class="hcam" href="camera.html" aria-label="شخّص من صورة"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
   <a class="hgo" href="crops.html">اصفح المحاصيل <svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
-  <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b>--</b>°م</span>
+  <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b></b>°م</span>
   <button class="hmenu" id="hmenu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   
   <nav class="nv">
