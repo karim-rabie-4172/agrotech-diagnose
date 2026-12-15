@@ -105,6 +105,7 @@ header.hd{background:#0E2A1B;position:sticky;top:0;z-index:120}
 .aglinks::-webkit-scrollbar{display:none}
 .aglinks a{flex:0 0 auto;padding:7px 13px;border-radius:999px;font-size:12.5px;font-weight:800;color:#EAF3E4;text-decoration:none;border:1px solid rgba(255,255,255,.18)}
 .aglinks a.on{background:#E8710A;border-color:#E8710A;color:#fff}
+header.hd ~ .hmenu,.hd ~ .hmenu,body > .hmenu{display:none!important}
 </style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
@@ -143,7 +144,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     <a href="#contact">اتصل بنا</a>
   </nav>
   <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</div></div></header><nav class="aglinks" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="crops.html" class="on">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="deficiency.html">نقص العناصر</a><a href="actives.html">المستحضرات</a><a href="weeds.html">الحشائش</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a></nav>
+</div></div></header><nav class="aglinks" aria-label="أقسام الموقع" style="display:flex!important;position:sticky;top:0;z-index:119;background:#0E2A1B"><a href="index.html">الرئيسية</a><a href="crops.html" class="on">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="deficiency.html">نقص العناصر</a><a href="actives.html">المستحضرات</a><a href="weeds.html">الحشائش</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a></nav>
 
 
 
@@ -155,12 +156,6 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 
 <section class="pg"><div class="wrap">
   <div class="tools">
-    <div class="pills" id="pills">
-      <button class="pl on" type="button" data-f="all">كل المحاصيل</button>
-      <button class="pl" type="button" data-f="veg">خضروات</button>
-      <button class="pl" type="button" data-f="fruit">فواكه</button>
-      <button class="pl" type="button" data-f="field">محاصيل حقلية</button>
-    </div>
     <form class="csearch" role="search" onsubmit="return false">
       <input type="search" id="cq" placeholder="ابحث عن محصول…" aria-label="ابحث عن محصول">
       <button type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
