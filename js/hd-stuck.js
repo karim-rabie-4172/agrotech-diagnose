@@ -7,7 +7,7 @@
   }
   function upd(){ if(window.scrollY>40) top.classList.add('is-stuck'); else top.classList.remove('is-stuck'); }
   /* صفحات الهيرو الفاتح (page-hero) من غير صورة: الهيدر يبقى على شريط غامق */
-  if(document.querySelector('.page-hero') && !document.querySelector('.t-hero')) document.body.classList.add('hd-dark');
+  if(document.querySelector('.page-hero') && !document.querySelector('.ph-hero') && !document.querySelector('.t-hero')) document.body.classList.add('hd-dark');
   measure(); upd();
   window.addEventListener('scroll',upd,{passive:true});
   window.addEventListener('resize',measure);

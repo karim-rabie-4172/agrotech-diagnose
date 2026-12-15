@@ -64,7 +64,7 @@
   back.addEventListener('click',close);
   document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
   function mount(){
-    var h=document.querySelector('header');
+    var h=document.querySelector('.ph-hero')||document.querySelector('.page-hero')||document.querySelector('header');
     if(h && h.parentNode){ h.parentNode.insertBefore(bar,h.nextSibling); } else { document.body.insertBefore(bar, document.body.firstChild); }
     document.body.appendChild(back); document.body.appendChild(panel);
   }

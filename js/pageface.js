@@ -141,10 +141,16 @@
     st.textContent='.bc-bar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:8px 11px;background:#f1ece0;border-bottom:1px solid rgba(11,46,34,.10);font-size:12.5px;line-height:1.5}'
       +'.bc-bar a{color:#12513a;text-decoration:none;font-weight:800}'
       +'.bc-bar i{font-style:normal;color:#8a9a91}'
-      +'.bc-bar b{color:#0b2e22;font-weight:900}';
+      +'.bc-bar b{color:#0b2e22;font-weight:900}'
+      +'.bc-bar.in-hero{background:transparent;border:0;padding:0 0 10px;color:#dbe9df}'
+      +'.bc-bar.in-hero a{color:#fff}'
+      +'.bc-bar.in-hero i{color:rgba(255,255,255,.65)}'
+      +'.bc-bar.in-hero b{color:#F4E6B8}';
     document.head.appendChild(st);
     var hd=document.querySelector('header');
-    if(hd&&hd.parentNode) hd.parentNode.insertBefore(bar,hd.nextSibling);
+    var ph=document.querySelector('.ph-hero');
+    if(ph){ var pw=ph.querySelector('.pw')||ph; bar.className='bc-bar in-hero'; pw.insertBefore(bar,pw.firstChild); }
+    else if(hd&&hd.parentNode) hd.parentNode.insertBefore(bar,hd.nextSibling);
     else document.body.insertBefore(bar,document.body.firstChild);
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init); else init();
