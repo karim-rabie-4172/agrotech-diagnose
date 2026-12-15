@@ -9,6 +9,7 @@ for f in ('index.html','ref-shell.css'):
 
 crops=json.load(io.open('data/crops.json'))
 counts=json.load(io.open('data/crop-counts.json'))
+SEASON = json.load(io.open('data/crop-season.json', encoding='utf-8'))
 SEC={'veg':'خضروات','fruit':'فواكه','field':'محاصيل حقلية'}
 CLS={'veg':'g','fruit':'o','field':'d'}
 
@@ -36,7 +37,17 @@ for c in crops:
         rows.append('<li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">%d</b> بطاقة تشخيص</span></li>'%n)
     if g:
         rows.append('<li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>%s</span></li>'%g['title'])
-    if desc:
+    sd=SEASON.get(k)
+    IC={'season':'<path d="M12 21V8"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/>',
+        'water':'<path d="M12 3c3 4 6 6.6 6 10a6 6 0 0 1-12 0c0-3.4 3-6 6-10Z"/>',
+        'tips':'<path d="M12 3a6 6 0 0 0-3 11v3h6v-3a6 6 0 0 0-3-11Z"/><path d="M10 20h4"/>'}
+    if sd:
+        for fld,label in (('season','الموسم'),('water','الاحتياج المائي'),('tips','أهم النصائح')):
+            v=sd.get(fld)
+            if not v: continue
+            if isinstance(v,list): v=' • '.join(v)
+            rows.append('<li class="ds %s"><span class="mi"><svg viewBox="0 0 24 24">%s</svg></span><span><b>%s:</b> %s</span></li>'%(fld,IC[fld],label,v))
+    elif desc:
         rows.append('<li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>%s</span></li>'%desc)
     top = ('<img src="%s" alt="%s">'%(img,name)) if has_img else '<span class="noimg"></span>'
     cards.append('''<article class="cc" data-sec="%s" data-name="%s %s">
