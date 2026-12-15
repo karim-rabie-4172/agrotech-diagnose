@@ -18,6 +18,22 @@ svg{display:block}
 .tb .l{display:flex;align-items:center;gap:12px;font-weight:700;color:#fff}
 .tb .l .sep{width:1px;height:12px;background:rgba(255,255,255,.28)}
 
+.tb-bot{background:#18381A;border-bottom:1px solid rgba(255,255,255,.12)}
+
+/* ---------- header search group ---------- */
+.hsearch{display:flex;align-items:center;gap:6px;background:#F4F6F2;border:1px solid var(--ln);border-radius:999px;padding:3px 3px 3px 5px;width:250px;flex:0 1 auto}
+.hsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:var(--ink);outline:none;padding:0 8px}
+.hsearch input::placeholder{color:#8B9884;font-weight:600}
+.hsb{width:30px;height:30px;border-radius:50%;border:0;background:var(--o);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
+.hsb:hover{background:#D9650A}
+.hsb svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.4}
+.hcam{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hcam:hover{background:#F2F6EE}
+.hcam svg{width:17px;height:17px;stroke:#3F6B2C;fill:none;stroke-width:1.9}
+.hgo{height:36px;padding:0 14px;border-radius:999px;background:var(--o);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex:0 0 auto}
+.hgo:hover{background:#D9650A}
+.hgo svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.4}
+
 /* ---------- header ---------- */
 .hd{background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:50}
 .hd .row{display:flex;align-items:center;gap:16px;padding:11px 0}
@@ -216,3 +232,11 @@ svg{display:block}
 .gs span{display:block;font-size:10.5px;color:#C9DCC2}
 @media (max-width:1080px){.about{grid-template-columns:1fr;gap:20px}.gstats{grid-template-columns:repeat(3,1fr);gap:14px}}
 @media (max-width:760px){.ph-hero h1{font-size:27px}.ph-hero{padding:18px 0 16px}.vals{grid-template-columns:1fr}.about{padding:20px 0 6px}.pcard .im{height:240px}.gstats{grid-template-columns:1fr 1fr;gap:12px}.gs{justify-content:flex-start}}
+@media (max-width:760px){
+  .hgo{order:2;height:32px;padding:0 10px;font-size:11px}
+  .hcam{order:3;width:32px;height:32px}
+  .hcam svg{width:15px;height:15px}
+  .hsearch{order:4;width:100%;margin-top:4px}
+  .cta{order:5}
+  .nv{order:6}
+}
