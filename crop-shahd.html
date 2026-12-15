@@ -32,16 +32,23 @@
 <link rel="stylesheet" href="shop.css">
 <link rel="stylesheet" href="shell-fix.css">
 <link rel="stylesheet" href="shell.css?v=1">
+<link rel="stylesheet" href="home-header-v3.css?v=3">
 </head>
-<body data-share="1">
+<body data-share="1" class="hd-legacy">
 
 <div class="shell-top">
-<header class="hd">
+<header class="hd hd-v3">
   <div class="wrap">
-    <a class="hd-brand" href="index.html">
-      <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
-      <span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span>
-    </a>
+    <div class="hd-top">
+      <a class="hd-brand" href="index.html">
+        <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
+        <span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span>
+      </a>
+      <a class="hd-wx" id="wx-chip" href="today.html" title="طقس الإسكندرية وقرار الرش">
+        <svg id="wx-chip-i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <b id="wx-chip-t">—</b><span class="c" id="wx-chip-c"></span>
+      </a>
+    </div>
     <nav class="hd-nav">
       <a href="index.html">الرئيسية</a>
       <a class="on" href="crops.html">المحاصيل</a>
@@ -56,11 +63,47 @@
       <input id="q" name="q" type="search" placeholder="دوّر في أجروتك…" aria-label="بحث في الموقع">
       <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
     </form>
-    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
-    <a class="hd-cta" href="crops.html">اتصفح المحاصيل <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></a>
+    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+    <a class="hd-cta" href="crops.html">اتصفح المحاصيل
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
+    </a>
+  </div>
+  <div class="wrap hd-under-wrap">
+    <div class="hd-under">
+      <a class="hd-spray" id="spray-link" href="today.html" data-k="" title="قرار الرش النهاردة">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h8M3.5 11h5"/><path d="M16 3.5s3.4 3.9 3.4 6.1a3.4 3.4 0 0 1-6.8 0c0-2.2 3.4-6.1 3.4-6.1z"/></svg><b id="spray-t">—</b>
+      </a>
+      <details class="hd-grp">
+        <summary><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.2" cy="6.2" r="2.1"/><circle cx="17.8" cy="6.2" r="2.1"/><circle cx="12" cy="17.6" r="2.1"/><path d="M7.4 7.8l3.2 7.7M16.6 7.8l-3.2 7.7M8.3 6.2h7.4"/></svg><span>مجموعة كيميائية</span></summary>
+        <div class="hd-grp-menu">
+          <a href="frac.html">مجاميع FRAC — الفطريات</a>
+          <a href="irac-groups.html">مجاميع IRAC — الحشرات والأكاروس</a>
+          <a href="hrac.html">مجاميع HRAC — الحشائش</a>
+        </div>
+      </details>
+      <nav class="hd-chips" aria-label="أقسام الموقع">
+        <a href="deficiency.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 10.2A6 6 0 0 1 6 13.2C6 9.4 12 3 12 3z"/></svg><span>نقص العناصر</span></a>
+        <a href="actives.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3h5M10.5 3v5.2L5.6 17a2 2 0 0 0 1.8 3h9.2a2 2 0 0 0 1.8-3l-4.9-8.8V3"/></svg><span>المستحضرات</span></a>
+        <a href="weeds.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V9M12 9c0-3 2-5 5-5 0 3-2 5-5 5zM12 13c0-3-2-5-5-5 0 3 2 5 5 5z"/></svg><span>الحشائش</span></a>
+        <a href="articles.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 5.5v15"/></svg><span>المكتبة</span></a>
+        <a href="about.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg><span>عن أجروتك</span></a>
+      </nav>
+    </div>
   </div>
 </header>
 </div>
+<details class="hd-dayblk" id="dayblk">
+  <summary>
+    <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
+    <span class="tx"><i>مرض النهارده</i><b id="dotd-name">—</b></span>
+    <span class="more">الأعراض والمكافحة<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
+  </summary>
+  <div class="bd" id="dotd-body">
+    <p class="ld">بنجهّز أعراض المرض…</p>
+    <a id="dotd-link" class="go" href="amrad.html">افتح صفحة المرض كاملة</a>
+  </div>
+</details>
+
 
 
 <div class="page-hero"><div class="wrap"><p class="kicker"></p><h1>الشهد — دليل الزراعة والأمراض والمبيدات</h1><p>دليل الشهد: 1 مرض مسجل و11 مستحضر في بيانات الموقع بالمعدل وفترة الأمان، مع بطاقات PDF وبرنامج الرش الموسمي وحاسبات الخلط.</p></div></div><section><div class="wrap"><p style="margin:16px 0 0"><a class="btn btn-gold" href="pdf/card-shahd.pdf" download="اجرو-تيك-بطاقة-الرش-shahd.pdf">بطاقة الرش للطباعة</a><span style="display:block;margin:6px 0 0;color:#4a6156;font-size:12.5px">صفحة واحدة فيها أهم الآفات والمستحضرات والمعدلات وفترة الأمان.</span><span style="display:block;margin:4px 0 0;color:#4a6156;font-size:12.5px">اطبعها وعلّقها، وبعد كل رشة احسب باقي فترة الأمان من <a href="phi.html?v=567">عدّاد فترة الأمان</a>.</span></p></div></section><section class="library-page"><div class="wrap"><p class="crop-facts" style="font-size:13.5px;line-height:1.9;margin:0 0 4px;color:#0b2e22"><b>11 مستحضر مسجّل</b> في المكتبة على المحصول.</p><p class="crop-book" style="font-size:12.5px;color:#5b6b62;margin:0 0 12px">بيانات الموقع: 12 سطر على المحصول.</p><div class="crop-index"><a href="#diseases?v=567">أمراض الشهد</a><a href="program.html?v=567">برنامج الرش</a><a href="spray.html?v=567">حاسبة الرش</a><a href="tank.html?v=567">حاسبة المحلول</a><a href="weeds.html?v=567">الحشائش</a><a href="when.html?v=567">مواعيد المكافحة</a><a href="library.html?v=567">المكتبة</a><a href="crops.html?v=567">فهرس المحاصيل</a></div><h2 id="diseases">أمراض الشهد المسجلة (1)</h2><div class="sl-rows"><div class="sl-row"><span class="sl-thumb"><img src="images/gallery/shahd-b162.webp?v=292" alt="البياض الزغبي" decoding="async" width="58" height="58" loading="lazy" decoding="async"></span><div class="sl-main"><b><a href="crop.html?c=shahd">البياض الزغبي</a></b><span class="sl-meta"></span></div></div></div><h2>أشهر مستحضرات الشهد المسجلة</h2><div class="refs-wrap"><table class="refs-table"><thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان (يوم)</th><th>صفحة التفاصيل</th></tr></thead><tbody><tr><td data-l="الاسم التجاري">اباكين SC %10</td><td data-l="المادة الفعالة">Abamectin</td><td data-l="المعدل">10 سم3/100 لتر ماء</td><td data-l="فترة الأمان">10</td><td data-l="صفحة التفاصيل">161</td></tr><tr><td data-l="الاسم التجاري">بروفورم SC %10</td><td data-l="المادة الفعالة">Abamectin</td><td data-l="المعدل">10 سم3/100 لتر ماء</td><td data-l="فترة الأمان">5</td><td data-l="صفحة التفاصيل">161</td></tr><tr><td data-l="الاسم التجاري">بايتون WG %80</td><td data-l="المادة الفعالة">Sulfur</td><td data-l="المعدل">250 جم/100 لتر ماء</td><td data-l="فترة الأمان">5</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">سيرنتى WG %80</td><td data-l="المادة الفعالة">Sulfur</td><td data-l="المعدل">250 جم/100 لتر ماء</td><td data-l="فترة الأمان">5</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">بيربوسكا WG %40</td><td data-l="المادة الفعالة">Boscalid 26.7% + Pyraclostrobin 13.3%</td><td data-l="المعدل">50 جم/100 لتر ماء</td><td data-l="فترة الأمان">10</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">راميريز WG %40</td><td data-l="المادة الفعالة">Boscalid 26.7% + Pyraclostrobin 13.3%</td><td data-l="المعدل">50 جم/100 لتر ماء</td><td data-l="فترة الأمان">5</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">ريفرليز WG %40</td><td data-l="المادة الفعالة">Boscalid 26.7% + Pyraclostrobin 13.3%</td><td data-l="المعدل">50 جم/100 لتر ماء</td><td data-l="فترة الأمان">7</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">برابليس WG %38</td><td data-l="المادة الفعالة">Boscalid 25.2% + Pyraclostrobin 12.8%</td><td data-l="المعدل">50 جم/100 لتر ماء</td><td data-l="فترة الأمان">7</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">أروكورت WG %38</td><td data-l="المادة الفعالة">Boscalid 25.2% + Pyraclostrobin 12.8%</td><td data-l="المعدل">50 جم/100 لتر ماء</td><td data-l="فترة الأمان">9</td><td data-l="صفحة التفاصيل">162</td></tr><tr><td data-l="الاسم التجاري">برج توب WG %38</td><td data-l="المادة الفعالة">Boscalid 25.2% + Pyraclostrobin 12.8%</td><td data-l="المعدل">50 جم/100 لتر ماء</td><td data-l="فترة الأمان">7</td><td data-l="صفحة التفاصيل">162</td></tr></tbody></table></div><h2>بطاقات PDF عن الشهد</h2><div class="sl-rows"><div class="sl-row"><div class="sl-main"><b><a href="pdf/pest-shahd-4.pdf?v=567">جدول المبيدات المعتمدة — الشهد — البياض الدقيقي · البياض الزغبي</a></b><span class="sl-meta">11 سطر توصية على 3 آفة/مرض · 5 مادة فعالة — من بيانات الموقع. · 11 صف</span></div></div><div class="sl-row"><div class="sl-main"><b><a href="book2026.html?crop=الشهد&v=393">فهرس الشهد</a></b><span class="sl-meta">12 سطر توصية من  (المعدلات كما هي مسجلة). · 12 سطر</span></div></div></div><h2>محاصيل تانية في قسم الخضر</h2><div class="crop-grid"><a class="crop-chip" href="crop-eggplant.html?v=567">الباذنجان</a><a class="crop-chip" href="crop-okra.html?v=567">البامية</a><a class="crop-chip" href="crop-broccoli.html?v=567">البروكلي</a><a class="crop-chip" href="crop-pea.html?v=567">البسلة</a><a class="crop-chip" href="crop-onion.html?v=567">البصل</a><a class="crop-chip" href="crop-sweetpotato.html?v=567">البطاطا</a></div><p class="calc-disclaimer">كل الأرقام من ملفات بيانات الموقع نفسها (بيانات الموقع). الخانة الفاضية معناها إن القيمة مش موجودة في البيانات، مش صفر. راجع ملصق العبوة ورقم التسجيل قبل أي استخدام.</p></div></section><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "الشهد — الأمراض والمبيدات وبرنامج الرش | اجرو تيك جروب", "description": "دليل الشهد: 1 مرض مسجل و11 مستحضر في بيانات الموقع بالمعدل وفترة الأمان، مع بطاقات PDF وبرنامج الرش الموسمي وحاسبات الخلط.", "url": "https://karim-rabie-4172.github.io/agrotech-diagnose/crop-shahd.html", "inLanguage": "ar", "isPartOf": {"@type": "WebSite", "name": "اجرو تيك جروب", "url": "https://karim-rabie-4172.github.io/agrotech-diagnose/"}, "about": {"@type": "Thing", "name": "الشهد — الأمراض والمبيدات وبرنامج الرش | اجرو تيك جروب"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://karim-rabie-4172.github.io/agrotech-diagnose/"}, {"@type": "ListItem", "position": 2, "name": "المحاصيل", "item": "https://karim-rabie-4172.github.io/agrotech-diagnose/crops.html"}, {"@type": "ListItem", "position": 3, "name": "الشهد", "item": "https://karim-rabie-4172.github.io/agrotech-diagnose/crop-shahd.html"}]}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://karim-rabie-4172.github.io/agrotech-diagnose/"}, {"@type": "ListItem", "position": 2, "name": "المحاصيل", "item": "https://karim-rabie-4172.github.io/agrotech-diagnose/crops.html"}, {"@type": "ListItem", "position": 3, "name": "الشهد", "item": "https://karim-rabie-4172.github.io/agrotech-diagnose/crop-shahd.html"}]}</script><footer class="ft">
@@ -96,5 +139,7 @@
 <script src="js/all-sections.js?v=573" defer></script>
 <script src="js/img-zoom.js?v=1" defer></script>
 <script src="shell.js?v=1"></script>
+<script src="js/hd-wx.js?v=3" defer></script>
+<script src="js/hd-day.js?v=3" defer></script>
 </body>
 </html>
