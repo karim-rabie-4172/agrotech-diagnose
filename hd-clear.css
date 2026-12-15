@@ -145,3 +145,55 @@ body.hd-clear.hd-hero header.hd{padding-top:12px !important}
 /* روابط الفوتر كلها display:block فكانت كل كلمة في سطر لوحدها */
 .hero-credits *{display:inline !important}
 .hero-credits b{display:inline !important}
+
+/* ===== هيرو جرافيك موحّد (مرجع IMG_5255) — قالب واحد لكل صفحات الأقسام والفهارس ===== */
+body.hd-clear.hd-hero > .ph-hero.gh-hero{margin-top:-40px !important;padding:calc(var(--hd-h,130px) + 30px) 0 30px !important;
+  min-height:430px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;
+  background:radial-gradient(920px 430px at 86% 6%,rgba(232,196,106,.17),transparent 62%),linear-gradient(100deg,#052714 0%,#08381d 55%,#0d5730 100%) !important}
+.gh-hero .gh-wrap{width:min(830px,92vw);margin-inline:auto;position:relative;z-index:3}
+.gh-hero .gh-glow{position:absolute;inset:auto -90px -180px auto;width:520px;height:520px;border-radius:50%;z-index:1;
+  background:radial-gradient(circle,rgba(34,140,74,.42),transparent 66%)}
+.gh-hero .gh-arc{position:absolute;border:1px solid rgba(232,196,106,.34);border-radius:50%;z-index:1;pointer-events:none}
+.gh-hero .gh-arc.a1{width:560px;height:560px;right:-150px;top:-200px}
+.gh-hero .gh-arc.a2{width:372px;height:372px;right:-64px;top:-104px;border-color:rgba(232,196,106,.2)}
+.gh-hero .gh-dots{position:absolute;left:24px;top:calc(var(--hd-h,130px) + 22px);width:150px;height:96px;z-index:1;opacity:.45;pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,.38) 1px,transparent 1px);background-size:13px 13px}
+.gh-hero .gh-chip{margin:0 auto 14px;width:80px;height:80px;position:relative;border-radius:18px;overflow:hidden;z-index:2;
+  border:1px solid rgba(232,196,106,.45);box-shadow:0 10px 26px rgba(0,0,0,.32)}
+.gh-hero .gh-chip img{width:100%;height:100%;object-fit:cover;display:block}
+.gh-hero .gh-badge{display:inline-flex;align-items:center;gap:8px;margin:0 auto 12px;padding:6px 14px;border-radius:999px;
+  background:rgba(255,255,255,.07);border:1px solid rgba(232,196,106,.45);color:#F2E7C8;font-size:12.5px;font-weight:800}
+.gh-hero .gh-badge i{width:7px;height:7px;border-radius:50%;background:#E8C46A;display:inline-block}
+.gh-hero h1.gh-title{margin:0 0 12px;font-size:clamp(27px,3.3vw,45px);line-height:1.3;font-weight:900;text-shadow:0 2px 14px rgba(0,0,0,.3)}
+.gh-hero h1.gh-title span{display:block}
+.gh-hero h1.gh-title .w{color:#ffffff !important}
+.gh-hero h1.gh-title .g{color:#E8C46A !important}
+.gh-hero .gh-lead{color:#D8E8DD !important;font-size:15px;line-height:1.95;margin:0 auto 18px;max-width:640px;text-shadow:none !important}
+.gh-hero .gh-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 0 20px}
+.gh-hero .gh-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 22px;border-radius:999px;
+  font-size:14px;font-weight:900;text-decoration:none;transition:transform .15s ease}
+.gh-hero .gh-btn:hover{transform:translateY(-1px)}
+.gh-hero .gh-btn.gold{background:linear-gradient(180deg,#F2D57F,#D9AE4A);color:#3A2A00;box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.gh-hero .gh-btn.ghost{border:1px solid rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.04)}
+.gh-hero .gh-stats{display:flex;justify-content:center;flex-wrap:wrap}
+.gh-hero .gh-st{display:flex;flex-direction:column;gap:3px;padding:0 20px;border-inline-start:1px solid rgba(255,255,255,.18)}
+.gh-hero .gh-st:first-child{border-inline-start:0}
+.gh-hero .gh-st b{color:#fff;font-size:19px;font-weight:900;line-height:1.1}
+.gh-hero .gh-st i{color:#B7D2C1;font-size:11.5px;font-style:normal}
+@media(min-width:900px){
+  .gh-hero .gh-wrap{width:min(720px,80vw)}
+  .gh-hero .gh-chip{position:absolute;right:-34px;top:60%;transform:translateY(-50%);width:172px;height:250px;
+    border-radius:26px 0 0 26px;margin:0;border-inline-end:0}
+}
+@media(max-width:620px){
+  body.hd-clear.hd-hero > .ph-hero.gh-hero{padding:calc(var(--hd-h,120px) + 16px) 0 22px !important;min-height:0;flex-direction:column}
+  .gh-hero .gh-st{padding:0 12px}
+  .gh-hero .gh-st b{font-size:16px}
+  .gh-hero .gh-st i{font-size:10.5px}
+  .gh-hero .gh-lead{font-size:13.5px;line-height:1.85;margin-bottom:14px}
+  .gh-hero .gh-btns{gap:9px;margin-bottom:16px}
+  .gh-hero .gh-btn{height:40px;padding:0 16px;font-size:12.5px}
+  .gh-hero .gh-dots{display:none}
+  .gh-hero .gh-arc.a1{width:380px;height:380px;right:-170px;top:-150px}
+  .gh-hero .gh-arc.a2{width:250px;height:250px;right:-90px;top:-80px}
+}

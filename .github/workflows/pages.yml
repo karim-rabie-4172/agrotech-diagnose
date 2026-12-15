@@ -43,6 +43,7 @@ jobs:
           python3 _apply_phero.py
           python3 _apply_hd_clear.py
           python3 _apply_photohero.py
+          python3 _apply_ghero.py
           python3 _apply_credits.py
           python3 -c "import io,sys;ok=all(len(io.open(f,encoding='utf-8').read())>2000 for f in ('library-diseases.html','search.html','crop-eggplant.html'));sys.exit(0 if ok else 'build looks broken')"
           echo "build ok"

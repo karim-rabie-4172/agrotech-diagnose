@@ -96,6 +96,9 @@ def apply_hero(f, s, img=None, height=None):
     """يركّب هيرو صورة على نص الصفحة ويرجّع (النص الجديد, الحالة)."""
     if '<html' not in s.lower():
         return s, 'fragment'
+    if 'class="ph-hero gh-hero"' in s or 'class="gh-hero"' in s:
+        # هيرو جرافيك موحّد (data/ghero.json) — بنسيبه زي ما هو
+        return s, 'graphic'
     if 'class="ph-hero"' in s:
         return refresh_hero(f, s, img=img, height=height)
     m = re.search(r'</header>\s*</div>', s)
