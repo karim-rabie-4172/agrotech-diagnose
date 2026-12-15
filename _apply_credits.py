@@ -19,7 +19,7 @@ SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows')
 def main():
     stat = {'added': 0, 'already': 0, 'no-hero': 0, 'no-footer': 0}
     for f in sorted(glob.glob('*.html')):
-        if f.startswith(SKIP):
+        if f.startswith(SKIP) or f == 'index.html':
             continue
         s = io.open(f, encoding='utf-8').read()
         if 'class="ph-hero"' not in s:

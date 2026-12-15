@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """يضيف بلوك «مرض النهارده» تحت الهيدر (بره .shell-top) في كل صفحة فيها هيدر v3."""
 import io,re,glob,os
-src=io.open('index.html',encoding='utf-8').read()
+src=io.open('_hd_src.txt',encoding='utf-8').read() if os.path.exists('_hd_src.txt') else io.open('index.html',encoding='utf-8').read()
 i=src.find('<details class="hd-dayblk"'); j=src.find('</details>',i)
 BLK=src[i:j+10]
 SKIP=('preview-','index-v2','voicetest','prev-','prev.')

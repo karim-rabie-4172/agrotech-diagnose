@@ -2,7 +2,7 @@
 """يوحّد هيدر كل صفحات الموقع على نسخة الرئيسية (hd-v3) + body.hd-legacy + ملفات الستايل/الجافاسكربت."""
 import io,re,sys,glob,os
 
-src=io.open('index.html',encoding='utf-8').read()
+src=io.open('_hd_src.txt',encoding='utf-8').read() if os.path.exists('_hd_src.txt') else io.open('index.html',encoding='utf-8').read()
 i=src.find('<header class="hd hd-v3">'); j=src.find('</header>',i)
 TPL=src[i:j+9]
 TPL_NOMARK=TPL.replace('<a class="on" href="index.html">الرئيسية</a>','<a href="index.html">الرئيسية</a>')
