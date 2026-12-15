@@ -11,7 +11,7 @@
   var day=Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/86400000);
   var it=LIST[((day%LIST.length)+LIST.length)%LIST.length];
   if(a){ a.setAttribute('href',it.u); a.setAttribute('title','مرض النهارده: '+it.n); }
-  if(blk) blk.setAttribute('title','مرض النهارده: '+it.n+' — من مكتبة أجروتك');
+  if(blk){ blk.setAttribute('title','مرض النهارده: '+it.n+' — من مكتبة أجروتك'); blk.classList.add('rdy'); }
   if(nm) nm.textContent=it.n;
   if(im&&it.i){ im.setAttribute('src',it.i); im.setAttribute('alt',it.n); }
   /* الأعراض بتتحمّل من صفحة المرض نفسها أول مرة المستخدم يفتح البلوك */

@@ -196,7 +196,8 @@ body.hd-legacy .hd.hd-v3 .hd-cta svg{color:#fff !important}
 }
 
 /* ===== بلوك «مرض النهارده» — مستقل تحت شريط الأقسام، مطوي، بلون مميّز ===== */
-.hd-dayblk{max-width:1380px; margin:10px auto 0; padding:0 18px; display:block}
+.hd-dayblk{max-width:1380px; margin:10px auto 0; padding:0 18px; display:none}
+.hd-dayblk.rdy{display:block}
 .hd-dayblk > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px;
   padding:7px 12px 7px 8px; border-radius:16px; border:1px solid #F3D9AE;
   background:linear-gradient(90deg,#FFF4E1,#FFFBF2); box-shadow:0 6px 16px -12px rgba(253,99,1,.55)}
