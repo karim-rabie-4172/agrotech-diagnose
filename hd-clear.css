@@ -89,3 +89,8 @@ body.hd-clear .hd.hd-v3 .hd-grp summary{background:rgba(6,26,14,.42) !important;
 /* صفحات جاية من البيلد ولسه شايلة hd-legacy: الهيرو لازم يبدأ من أول الصفحة زي باقي الموقع */
 body.hd-clear.hd-hero.hd-legacy{padding-top:0 !important}
 body.hd-clear.hd-dark.hd-legacy{padding-top:var(--hd-h,130px) !important}
+
+/* أي صفحة مش هيرو صورة: شريط الهيدر الغامق + أي هيرو داخلي بلون القسم */
+body.hd-clear.hd-dark .hero{padding-top:0 !important;background:#0A3F26 !important;color:#fff !important}
+body.hd-clear.hd-dark .hero h1,body.hd-clear.hd-dark .hero p,body.hd-clear.hd-dark .hero .kicker{color:#fff !important}
+body.hd-clear.hd-dark .hero a{color:#F4E6B8 !important}

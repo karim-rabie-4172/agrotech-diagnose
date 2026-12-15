@@ -45,7 +45,7 @@ def move_dayblk(s):
         return s
     blk = m.group(0)
     rest = s[:m.start()] + s[m.end():]
-    for pat in HERO_PHOTO:
+    for pat in HERO_PHOTO + ('class="page-hero', 'class="hero"', 'class="ph-hero'):
         k = rest.find(pat)
         if k < 0:
             continue
@@ -85,10 +85,8 @@ def patch(f):
     s = wrap_shell(s)
     if any(c in s for c in HERO_PHOTO):
         cls = 'hd-clear hd-hero'
-    elif 'class="page-hero' in s:
-        cls = 'hd-clear hd-dark'
     else:
-        return 'no-hero'
+        cls = 'hd-clear hd-dark'
     s = add_class(s, cls)
     if 'hd-clear.css' not in s:
         s = s.replace('</head>', CSS_LINK + '</head>', 1)
