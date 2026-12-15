@@ -81,6 +81,12 @@ CARDS = {
   (32, 'عالي',  'ToMV / TMV / PMMoV', 'فيروسي'),
   (26, 'شديد',  'Tomato yellow leaf curl virus (TYLCV)', 'فيروسي'),
  ],
+ 'mango': [
+  (6,  'شديد',  'Colletotrichum gloeosporioides', 'فطري'),
+  (1,  'متوسط', 'Oidium erysiphoides', 'فطري'),
+  (2,  'عالي',  'Fusarium mangiferae', 'فطري'),
+  (7,  'شديد',  'Lasiodiplodia theobromae', 'بعد الحصاد'),
+ ],
 }
 
 CROPS = {
@@ -118,6 +124,23 @@ CROPS = {
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من كتب المراجع (Mississippi State University Extension — Common Diseases of Tomatoes P3175، وPurdue University)، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
+ 'mango': dict(
+   out='mango-diseases.html', data='data/amrad/mango.json', hero='images/heroes/leaf-mango.jpg',
+   hero_credit='صورة الخلفية: Lush Mango Foliage — Mohammad Anees Qamar — CC BY 4.0 (Wikimedia Commons)',
+   title='أمراض المانجو',
+   badge='مكتبة أمراض النبات · الفاكهة',
+   lead='اتعرّف على أهم أمراض المانجو في البستان وما بعد الحصاد: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي الشجرة والثمار.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','الفاكهة'),(None,'أمراض المانجو')],
+   crop_card=dict(crop_icon='images/heroes/mango.jpg', crop_name='المانجو', crop_name_latin='Mangifera indica',
+                  crop_family='البطمية', crop_family_latin='Anacardiaceae'),
+   stats=[('٢٩','مدخل مرض وآفة في مكتبة المانجو','M9 12l2 2 4-4'),
+          ('٤','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة المانجو',
+   full_index=('crop-mango.html','الفهرس الكامل لأمراض المانجو — ٢٩ مدخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('fungal','فطري'),('post','بعد الحصاد')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
 }
 
 def build(slug):
@@ -131,7 +154,7 @@ def build(slug):
 
     # تبويبات: كل التصنيفات اللي موجودة فعلًا في الكروت
     present = {c['cat'] for c in cards}
-    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral'}
+    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral','بعد الحصاد':'post','فسيولوجي':'physio'}
     tabs = [('all','كل الأمراض')] + [(k,v) for k,v in C['cat_order'][1:] if k in {catmap[p] for p in present}]
     total_all = len(data)
 

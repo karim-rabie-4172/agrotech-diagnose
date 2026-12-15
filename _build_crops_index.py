@@ -22,7 +22,7 @@ GROUPS = {
 
 # المحاصيل اللي بنعمل لها صفحات جديدة بالتصميم الجديد — الأولوية والتمييز
 PRIO = ['tomato','potato','cotton','mango','citrus','wheat','grape','cucumber']
-NEW = {'tomato': 'tomato-diseases.html', 'potato': 'potato-diseases.html', 'cotton': 'cotton-pests.html'}   # الصفحات اللي خلصت فعلاً
+NEW = {'tomato': 'tomato-diseases.html', 'potato': 'potato-diseases.html', 'cotton': 'cotton-pests.html', 'mango': 'mango-diseases.html'}   # الصفحات اللي خلصت فعلاً
 
 def build():
     data = [c for c in json.load(open(os.path.join(BASE, 'data/amrad/index.json'), encoding='utf-8'))['crops'] if c['key'] != 'x00']
