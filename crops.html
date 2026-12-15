@@ -71,6 +71,14 @@
 .cpick-item::before{content:"";width:5px;height:5px;border-radius:50%;background:#E8710A;opacity:.55;margin-inline-end:6px;flex:0 0 auto}
 .cpick-item:hover,.cpick-item:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
 @media(max-width:600px){.cpick{padding:10px 12px 0}.cpick-panel{right:12px;width:calc(100% - 24px)}.cpick-scroll{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:56vh}.cpick-item{font-size:12px;padding:7px 8px}}
+
+/* كروت المحاصيل: النص الطويل يتقصّ بنقط والزرار يفضل تحت المحتوى */
+.cc{min-height:0}
+.cc .meta{flex:1 1 auto;min-height:0;padding-bottom:8px}
+.cc .meta li{min-width:0}
+.cc .meta li>span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc .go{flex:0 0 auto;margin:10px 13px 14px}
+@media(max-width:600px){.cc .meta{padding-bottom:6px}.cc .go{margin:10px 13px 12px}}
 </style>
 </head>
 <body>
