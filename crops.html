@@ -77,6 +77,19 @@
 
 .cgh{grid-column:1/-1;margin:10px 2px 0;font-size:15px;font-weight:900;color:#1E4620}
 @media(max-width:600px){.cgh{font-size:14px;margin:8px 2px 0}}
+
+/* أقسام المحاصيل: ٣ زراير بتفتح وتقفل */
+.cgrid{display:block}
+.cacc{border:1px solid #E3E9DC;border-radius:14px;background:#fff;margin-bottom:10px;overflow:hidden}
+.cacc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:13px 16px;font-size:14px;font-weight:900;color:#1E4620}
+.cacc summary::-webkit-details-marker{display:none}
+.cacc summary b{font-size:11.5px;font-weight:800;color:#2A5C2C;background:#F4F9EE;border:1px solid #E3E9DC;border-radius:999px;padding:2px 8px}
+.cacc summary svg{width:16px;height:16px;margin-inline-start:auto;color:#2A5C2C;transition:transform .18s}
+.cacc[open] summary svg{transform:rotate(180deg)}
+.cacc[open] summary{border-bottom:1px solid #EEF3E8;background:#FBFDF8}
+.cacc-body{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;padding:12px}
+@media(max-width:600px){.cacc-body{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}}
+header .hsearch{display:none}
 </style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
@@ -84,6 +97,11 @@
 .agback svg{width:13px;height:13px}
 .hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
 @media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
+</style><style>
+/* هيدر ثابت في كل الصفحات */
+header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
+.hd .wrap,.hd-top,.hd-nav,.row{position:relative}
+@media(max-width:600px){header.hd,header.hd-v3,.hd{position:sticky;top:0}}
 </style></head>
 <body>
 <header class="hd"><div class="wrap"><div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
@@ -130,9 +148,7 @@
       <button type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
     </form>
   </div>
-  <div class="cgrid" id="cgrid">
-<h2 class="cgh" data-g="veg">خضروات</h2>
-<a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
+  <div class="cgrid" id="cgrid"><details class="cacc" data-g="veg"><summary><span>الخضروات</span><b>22</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
 <a class="cchip" data-sec="veg" data-name="البامية okra" href="crop-okra.html">البامية</a>
 <a class="cchip" data-sec="veg" data-name="البروكلي broccoli" href="crop-broccoli.html">البروكلي</a>
 <a class="cchip" data-sec="veg" data-name="البسلة pea" href="crop-pea.html">البسلة</a>
@@ -153,9 +169,8 @@
 <a class="cchip" data-sec="veg" data-name="الكرنب cabbage" href="crop-cabbage.html">الكرنب</a>
 <a class="cchip" data-sec="veg" data-name="الكوسة zucchini" href="crop-zucchini.html">الكوسة</a>
 <a class="cchip" data-sec="veg" data-name="اللفت turnip" href="crop-turnip.html">اللفت</a>
-<a class="cchip" data-sec="veg" data-name="كوسة اللب kousa-lub" href="crop-kousa-lub.html">كوسة اللب</a>
-<h2 class="cgh" data-g="fruit">فواكه</h2>
-<a class="cchip" data-sec="fruit" data-name="الكنتالوب cantaloupe" href="crop-cantaloupe.html">الكنتالوب</a>
+<a class="cchip" data-sec="veg" data-name="كوسة اللب kousa-lub" href="crop-kousa-lub.html">كوسة اللب</a></div></details>
+<details class="cacc" data-g="fruit"><summary><span>فواكه</span><b>27</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="fruit" data-name="الكنتالوب cantaloupe" href="crop-cantaloupe.html">الكنتالوب</a>
 <a class="cchip" data-sec="fruit" data-name="الأفوكادو avocado" href="crop-avocado.html">الأفوكادو</a>
 <a class="cchip" data-sec="fruit" data-name="الباباظ papaya" href="crop-papaya.html">الباباظ</a>
 <a class="cchip" data-sec="fruit" data-name="البرقوق plum" href="crop-plum.html">البرقوق</a>
@@ -181,9 +196,8 @@
 <a class="cchip" data-sec="fruit" data-name="الموز banana" href="crop-banana.html">الموز</a>
 <a class="cchip" data-sec="fruit" data-name="النخيل datepalm" href="crop-datepalm.html">النخيل</a>
 <a class="cchip" data-sec="fruit" data-name="فاكهة محدودة الانتشار minor-fruits" href="crop-minor-fruits.html">فاكهة محدودة الانتشار</a>
-<a class="cchip" data-sec="fruit" data-name="نخيل السايكس cycadpalm" href="crop-cycadpalm.html">نخيل السايكس</a>
-<h2 class="cgh" data-g="field">محاصيل حقلية</h2>
-<a class="cchip" data-sec="field" data-name="الأرز rice" href="crop-rice.html">الأرز</a>
+<a class="cchip" data-sec="fruit" data-name="نخيل السايكس cycadpalm" href="crop-cycadpalm.html">نخيل السايكس</a></div></details>
+<details class="cacc" data-g="field"><summary><span>المحاصيل الحقلية</span><b>19</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="field" data-name="الأرز rice" href="crop-rice.html">الأرز</a>
 <a class="cchip" data-sec="field" data-name="البرسيم berseem" href="crop-berseem.html">البرسيم</a>
 <a class="cchip" data-sec="field" data-name="الحمص chickpea" href="crop-chickpea.html">الحمص</a>
 <a class="cchip" data-sec="field" data-name="الذرة maize" href="crop-maize.html">الذرة</a>
@@ -201,9 +215,8 @@
 <a class="cchip" data-sec="field" data-name="بنجر السكر sugarbeet" href="crop-sugarbeet.html">بنجر السكر</a>
 <a class="cchip" data-sec="field" data-name="دوار الشمس sunflower" href="crop-sunflower.html">دوار الشمس</a>
 <a class="cchip" data-sec="field" data-name="فول الصويا soybean" href="crop-soybean.html">فول الصويا</a>
-<a class="cchip" data-sec="field" data-name="قصب السكر sugarcane" href="crop-sugarcane.html">قصب السكر</a>
-</div>
-  <div class="empty" id="empty">مفيش محصول بالاسم ده. جرّب اسم تاني أو اختار قسم مختلف.</div>
+<a class="cchip" data-sec="field" data-name="قصب السكر sugarcane" href="crop-sugarcane.html">قصب السكر</a></div></details></div>
+<div class="empty" id="empty">مفيش محصول بالاسم ده. جرّب اسم تاني أو اختار قسم مختلف.</div>
   <div class="pager" id="pager"></div>
 </div></section>
 
@@ -275,11 +288,12 @@
     if(page>pages)page=pages;
     cards.forEach(function(c){c.style.display='none';});
     list.slice((page-1)*PER,page*PER).forEach(function(c){c.style.display='';});
-    [].slice.call(grid.querySelectorAll('.cgh')).forEach(function(h){
-      var g=h.getAttribute('data-g');
-      var any=list.slice((page-1)*PER,page*PER).some(function(c){
-        return g==='other' ? !/^(veg|fruit|field)$/.test(c.dataset.sec) : c.dataset.sec===g;});
-      h.style.display=any?'':'none';});
+    var filtering = (sec!=='all') || !!q.value.trim();
+    [].slice.call(grid.querySelectorAll('.cacc')).forEach(function(d){
+      var shown = [].slice.call(d.querySelectorAll('.cchip')).some(function(c){return c.style.display!=='none';});
+      d.style.display = shown ? '' : 'none';
+      if(filtering){ d.open = shown; }
+    });
     empty.style.display=list.length?'none':'block';
     pager.innerHTML='';
     if(pages>1){
