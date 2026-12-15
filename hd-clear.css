@@ -48,3 +48,40 @@ body.hd-clear.hd-hero .t-hero{padding-top:var(--hd-h,120px) !important}
 /* صفحات الهيرو الفاتح: الهيدر على شريط غامق مقروء */
 body.hd-clear.hd-dark .shell-top{background:#0A3F26 !important}
 body.hd-clear.hd-dark .shell-top.is-stuck{background:rgba(6,26,14,.9) !important}
+
+/* البحث اللاصق في الصفحات (sticky) يتحرك مع ارتفاع الهيدر الفعلي بدل 64px ثابت */
+body.hd-clear{--hdr-h:var(--hd-h,130px)}
+
+/* شرائح الهيدر على الموبايل: خلفية غامقة واضحة بدل الشفاف الضعيف فوق الصورة */
+@media(max-width:760px){
+  body.hd-clear .hd.hd-v3 .hd-wx,
+  body.hd-clear .hd.hd-v3 .hd-spray,
+  body.hd-clear .hd.hd-v3 .hd-grp summary{background:rgba(6,26,14,.62) !important;
+    -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+    border-color:rgba(255,255,255,.34) !important; color:#fff !important}
+  body.hd-clear .hd.hd-v3 .hd-spray svg{opacity:.85}
+}
+
+/* الشريط اللي فوق الهيدر: غامق زي الهيدر عشان الصفحة تبقى قطعة واحدة */
+body.hd-clear .shell-top .bar{background:rgba(6,26,14,.92) !important;color:#fff !important;border:0 !important}
+body.hd-clear .shell-top .bar .l a{color:#EAF2E1 !important}
+body.hd-clear .shell-top .bar .l a:hover{color:#fff !important}
+
+/* صفحات page-hero: الهيدر غامق ثابت فوق المحتوى، والمحتوى كله (البحث + المسار + الهيرو) يبدأ تحته */
+body.hd-clear.hd-dark{padding-top:var(--hd-h,130px) !important}
+body.hd-clear.hd-dark .page-hero{padding-top:0 !important}
+body.hd-clear.hd-dark .shell-top{background:#0A3F26 !important;position:fixed !important;top:0 !important;left:0;right:0}
+body.hd-clear.hd-dark .page-hero .kicker,body.hd-clear.hd-dark .page-hero h1,body.hd-clear.hd-dark .page-hero p{color:#fff !important}
+body.hd-clear.hd-dark .page-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,26,14,.80),rgba(6,26,14,.58));pointer-events:none}
+body.hd-clear.hd-dark .page-hero{position:relative;isolation:isolate}
+body.hd-clear.hd-dark .page-hero>*{position:relative;z-index:1}
+
+/* الموبايل: شرائح الهيدر الإضافية كانت بتتقص على الحافة — تتشال عشان الشكل يبقى نضيف */
+@media(max-width:760px){
+  body.hd-clear .hd.hd-v3 .hd-chips{display:none !important}
+  body.hd-clear .hd.hd-v3 .hd-under{overflow:hidden}
+}
+
+/* شرائح الهيدر فوق الصور: خلفية غامقة خفيفة عشان التباين يبقى واضح على الديسكتوب كمان */
+body.hd-clear .hd.hd-v3 .hd-spray,
+body.hd-clear .hd.hd-v3 .hd-grp summary{background:rgba(6,26,14,.42) !important;border-color:rgba(255,255,255,.30) !important;color:#fff !important}
