@@ -37,6 +37,7 @@ jobs:
           KEYS=$(python3 -c "import json,io;d=json.load(io.open('data/crop-content.json',encoding='utf-8'));print(' '.join(k for k in d if isinstance(d[k],dict)))")
           python3 _build_crop_page.py $KEYS
           python3 _add_appendix_section.py
+          python3 _add_cropdata.py
           python3 _apply_hd_v4.py '*.html'
           python3 _apply_dayblk.py
           python3 _apply_hd_clear.py
