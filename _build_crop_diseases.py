@@ -81,6 +81,14 @@ CARDS = {
   (32, 'عالي',  'ToMV / TMV / PMMoV', 'فيروسي'),
   (26, 'شديد',  'Tomato yellow leaf curl virus (TYLCV)', 'فيروسي'),
  ],
+ 'wheat': [
+  (9,  'شديد',  'Puccinia triticina', 'مرض ورقي', 'images/disease-crops/wheat-brown-rust.webp'),
+  (2,  'متوسط', 'Blumeria graminis f. sp. tritici', 'مرض ورقي'),
+  (15, 'شديد',  'Tilletia caries / T. foetida', 'مرض سنبلة', 'images/amrad/amrad-wheat-b1-w16-common-bunt-1.webp'),
+  (4,  'متوسط', 'Zymoseptoria tritici', 'مرض ورقي', 'images/disease-crops/wheat-septoria-blotch.webp'),
+  (12, 'شديد',  'Fusarium graminearum', 'مرض سنبلة'),
+  (24, 'متوسط', 'Pyrenophora tritici-repentis', 'مرض ورقي', 'images/amrad/amrad-wheat-b2-w25-tan-spot-2.webp'),
+ ],
  'citrus': [
   (8,  'شديد',  'Xanthomonas citri subsp. citri', 'بكتيري'),
   (4,  'شديد',  'Phytophthora citrophthora', 'فطري'),
@@ -99,6 +107,7 @@ CARDS = {
 
 CROPS = {
  'potato': dict(
+   cols=3,
    out='potato-diseases.html', data='data/amrad/potato.json', hero='images/heroes/leaf-potato.jpg',
    hero_credit='صورة الخلفية: Potato leaves — Namskar — CC BY 3.0 (Wikimedia Commons)',
    title='أمراض البطاطس',
@@ -116,6 +125,7 @@ CROPS = {
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
  'tomato': dict(
+   cols=4,
    out='tomato-diseases.html', data='data/amrad/tomato.json', hero='images/heroes/leaf-tomato.jpg',
    hero_credit='صورة الخلفية: Tomato Plant Leaves 02 — Sabina Bajracharya — CC BY-SA 4.0 (Wikimedia Commons)',
    title='أمراض الطماطم',
@@ -132,7 +142,26 @@ CROPS = {
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من كتب المراجع (Mississippi State University Extension — Common Diseases of Tomatoes P3175، وPurdue University)، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
+ 'wheat': dict(
+   cols=3,
+   out='wheat-diseases.html', data='data/amrad/wheat.json', hero='images/heroes/leaf-wheat.jpg',
+   hero_credit='صورة الخلفية: Wheat field — من أرشيف الموقع',
+   title='أمراض القمح',
+   badge='مكتبة أمراض النبات · محاصيل حقلية',
+   lead='اتعرّف على أشهر أمراض القمح: الأعراض، المسبب، وخطوات المكافحة المتكاملة من الزراعة لحد امتلاء الحبوب.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','محاصيل حقلية'),(None,'أمراض القمح')],
+   crop_card=dict(crop_icon='images/heroes/wheat.jpg', crop_name='القمح', crop_name_latin='Triticum aestivum',
+                  crop_family='النجيلية', crop_family_latin='Poaceae'),
+   stats=[('٥٣','مدخل مرض وآفة في مكتبة القمح','M9 12l2 2 4-4'),
+          ('٦','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة القمح',
+   full_index=('crop-wheat.html','الفهرس الكامل لأمراض القمح — كل المداخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('leaf','أمراض ورقية'),('head','أمراض السنابل')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
  'citrus': dict(
+   cols=3,
    out='citrus-diseases.html', data='data/amrad/citrus.json', hero='images/heroes/leaf-citrus.jpg',
    hero_credit='صورة الخلفية: Contre-jour image of sweet orange tree leaves — Jules Verne Times Two — CC BY-SA 4.0 (Wikimedia Commons)',
    title='أمراض الموالح',
@@ -150,6 +179,7 @@ CROPS = {
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
  'mango': dict(
+   cols=4,
    out='mango-diseases.html', data='data/amrad/mango.json', hero='images/heroes/leaf-mango.jpg',
    hero_credit='صورة الخلفية: Lush Mango Foliage — Mohammad Anees Qamar — CC BY 4.0 (Wikimedia Commons)',
    title='أمراض المانجو',
@@ -172,14 +202,15 @@ def build(slug):
     C = CROPS[slug]
     data = J(C['data'])
     cards = []
-    for idx, sev, sci, cat in CARDS[slug]:
+    for row in CARDS[slug]:
+        idx, sev, sci, cat = row[0], row[1], row[2], row[3]
         it = data[idx]
-        img = (it.get('images') or [''])[0]
+        img = row[4] if len(row) > 4 else (it.get('images') or [''])[0]
         cards.append(dict(it=it, sev=sev, sci=sci, cat=cat, img=img))
 
     # تبويبات: كل التصنيفات اللي موجودة فعلًا في الكروت
     present = {c['cat'] for c in cards}
-    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral','بعد الحصاد':'post','فسيولوجي':'physio','حشرة':'pest','أكاروس':'pest'}
+    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral','بعد الحصاد':'post','فسيولوجي':'physio','حشرة':'pest','أكاروس':'pest','مرض ورقي':'leaf','مرض سنبلة':'head'}
     tabs = [('all','كل الأمراض')] + [(k,v) for k,v in C['cat_order'][1:] if k in {catmap[p] for p in present}]
     total_all = len(data)
 
@@ -191,10 +222,12 @@ def build(slug):
         li = ''.join('<li>%s</li>' % esc(b) for b in bl) if bl else '<li>راجع خطوات المكافحة في الدليل الكامل</li>'
         warn = '<div class="cd-warn">مفيش مستحضر بيشفي النبات المصاب — الوقاية هي المكافحة.</div>' if 'مفيش مستحضر مسجّل' in (it.get('note') or '') else ''
         txt = (it['name'] + ' ' + (it.get('symptoms') or '') + ' ' + (it.get('en') or '')).lower()
+        # الأسماء العلمية اللاتينية جوه العنوان تفضل متصلة ومقروءة من الشمال لليمين
+        name_html = re.sub(r'([A-Za-z][A-Za-z0-9 .\-×/]*)', lambda m: '<span class="lat" dir="ltr">' + m.group(1).strip() + '</span>', esc(it['name']))
         return f'''<article class="cd-card" data-cat="{catmap[c['cat']]}" data-txt="{esc(txt)}">
   <div class="cd-media"><img src="{esc(c['img'])}" alt="{esc(it['name'])}" loading="lazy"><span class="cd-cat">{esc(c['cat'])}</span><span class="cd-sev {sevcls}">خطورة {esc(c['sev'])}</span></div>
   <div class="cd-bd">
-    <h3>{esc(it['name'])}</h3>
+    <h3>{name_html}</h3>
     <i class="cd-sci">{esc(c['sci'])}</i>
     <p>{esc(first_sentences(it.get('symptoms')))}</p>
     <div class="cd-tx"><b><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg> ملخص العلاج</b><ul>{li}</ul>{warn}</div>
@@ -238,7 +271,7 @@ def build(slug):
 <link rel="stylesheet" href="fonts/serif.css?v=1">
 <link rel="stylesheet" href="shop.css?v=3">
 <link rel="stylesheet" href="home-v2.css?v=6">
-<link rel="stylesheet" href="crop-diseases.css?v=1">
+<link rel="stylesheet" href="crop-diseases.css?v=4">
 <link rel="stylesheet" href="shell.css?v=1">
 </head>
 <body class="sr">
@@ -317,7 +350,7 @@ def build(slug):
       </div>
     </div>
 
-    <div class="cd-grid" id="cdgrid">
+    <div class="cd-grid{' c4' if C.get('cols')==4 else ''}" id="cdgrid">
 {grid}
     </div>
     <p class="cd-empty" id="cdempty" hidden>مفيش نتيجة مطابقة. جرّب كلمة تانية أو اختار «كل الأمراض».</p>

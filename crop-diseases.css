@@ -46,7 +46,7 @@
 
 /* ---------- cards ---------- */
 .cd-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(min-width:1280px){.cd-grid{grid-template-columns:repeat(4,1fr)}}
+.cd-grid.c4{grid-template-columns:repeat(4,1fr)}
 
 .cd-card{background:#fff;border:1px solid #E4E7DA;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:.18s}
 .cd-card:hover{box-shadow:0 18px 36px -24px rgba(8,87,21,.55);border-color:#CFDCC0}
@@ -61,6 +61,7 @@
 .cd-sev.s0{background:#4C7A34}
 .cd-bd{padding:12px 14px 10px;display:flex;flex-direction:column;flex:1}
 .cd-bd h3{margin:0;font-family:var(--serif);font-size:16.5px;line-height:1.4;color:#0B2E1A}
+.cd-bd h3 .lat{unicode-bidi:isolate;direction:ltr;font-family:inherit}
 .cd-sci{display:block;font-size:11px;color:#5A6B55;font-style:italic;direction:ltr;text-align:right;unicode-bidi:isolate;margin-top:2px}
 .cd-bd p{font-size:12.5px;line-height:1.85;color:#28382E;margin:8px 0 0}
 .cd-tx{margin-top:10px;background:#F6F8EF;border:1px solid #E6EBD8;border-radius:11px;padding:9px 10px}
@@ -105,7 +106,7 @@
 
 /* ---------- responsive ---------- */
 @media(max-width:1080px){
-  .cd-grid{grid-template-columns:repeat(2,1fr)}
+  .cd-grid,.cd-grid.c4{grid-template-columns:repeat(2,1fr)}
   .cd-hero-in{grid-template-columns:1fr 260px;gap:18px}
 }
 @media(max-width:860px){
@@ -121,7 +122,7 @@
   .cd-lead{font-size:14px}
   .cd-stats{gap:14px}
   .cd-stat{max-width:none}
-  .cd-grid{grid-template-columns:1fr}
+  .cd-grid,.cd-grid.c4{grid-template-columns:1fr}
   .cd-bar{flex-direction:column;align-items:stretch}
   .cd-tools{justify-content:space-between}
   .cd-search{flex:1}
