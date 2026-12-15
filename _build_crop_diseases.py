@@ -64,38 +64,38 @@ SEV = {  # من الريفنس نفسه (بادجات الخطورة على ال
 CARDS = {
  'potato': [
   (9,  'شديد',  'Phytophthora infestans', 'فطري'),
-  (7,  'متوسط', 'Rhizoctonia solani', 'فطري'),
-  (11, 'شديد',  'Verticillium dahliae / Fusarium spp.', 'فطري'),
   (8,  'متوسط', 'Alternaria solani', 'فطري'),
-  (1,  'متوسط', 'Streptomyces scabiei', 'بكتيري'),
+  (7,  'متوسط', 'Rhizoctonia solani', 'فطري'),
   (13, 'شديد',  'Pectobacterium atrosepticum', 'بكتيري'),
+  (11, 'شديد',  'Verticillium dahliae / Fusarium spp.', 'فطري'),
+  (1,  'متوسط', 'Streptomyces scabiei', 'بكتيري'),
  ],
  'tomato': [
   # idx في data/amrad/tomato.json , الخطورة من الريفنس , الاسم العلمي من الريبو
-  (7,  'شديد',  'Alternaria solani', 'فطري'),
   (8,  'شديد',  'Phytophthora infestans', 'فطري'),
+  (7,  'شديد',  'Alternaria solani', 'فطري'),
+  (26, 'شديد',  'Tomato yellow leaf curl virus (TYLCV)', 'فيروسي'),
   (15, 'عالي',  'Fusarium oxysporum f. sp. lycopersici', 'فطري'),
   (21, 'شديد',  'Ralstonia solanacearum', 'بكتيري'),
-  (24, 'متوسط', 'Xanthomonas euvesicatoria', 'بكتيري'),
   (11, 'متوسط', 'Septoria lycopersici', 'فطري'),
+  (24, 'متوسط', 'Xanthomonas euvesicatoria', 'بكتيري'),
   (32, 'عالي',  'ToMV / TMV / PMMoV', 'فيروسي'),
-  (26, 'شديد',  'Tomato yellow leaf curl virus (TYLCV)', 'فيروسي'),
  ],
  'wheat': [
   (9,  'شديد',  'Puccinia triticina', 'مرض ورقي', 'images/disease-crops/wheat-brown-rust.webp'),
-  (2,  'متوسط', 'Blumeria graminis f. sp. tritici', 'مرض ورقي'),
-  (15, 'شديد',  'Tilletia caries / T. foetida', 'مرض سنبلة', 'images/amrad/amrad-wheat-b1-w16-common-bunt-1.webp'),
   (4,  'متوسط', 'Zymoseptoria tritici', 'مرض ورقي', 'images/disease-crops/wheat-septoria-blotch.webp'),
+  (2,  'متوسط', 'Blumeria graminis f. sp. tritici', 'مرض ورقي'),
   (12, 'شديد',  'Fusarium graminearum', 'مرض سنبلة'),
+  (15, 'شديد',  'Tilletia caries / T. foetida', 'مرض سنبلة', 'images/amrad/amrad-wheat-b1-w16-common-bunt-1.webp'),
   (24, 'متوسط', 'Pyrenophora tritici-repentis', 'مرض ورقي', 'images/amrad/amrad-wheat-b2-w25-tan-spot-2.webp'),
  ],
  'citrus': [
   (8,  'شديد',  'Xanthomonas citri subsp. citri', 'بكتيري'),
   (4,  'شديد',  'Phytophthora citrophthora', 'فطري'),
   (21, 'متوسط', 'Phyllocnistis citrella', 'حشرة'),
-  (11, 'شديد',  'Candidatus Liberibacter asiaticus', 'بكتيري'),
-  (1,  'متوسط', 'Colletotrichum gloeosporioides', 'فطري'),
   (6,  'منخفض', 'Capnodium spp.', 'فطري'),
+  (1,  'متوسط', 'Colletotrichum gloeosporioides', 'فطري'),
+  (11, 'شديد',  'Candidatus Liberibacter asiaticus', 'بكتيري'),
  ],
  'mango': [
   (6,  'شديد',  'Colletotrichum gloeosporioides', 'فطري'),
@@ -350,9 +350,9 @@ def build(slug):
       <a href="index.html">الرئيسية</a>
       <a href="crops.html">المحاصيل</a>
       <a class="on" href="amrad.html">الأمراض</a>
-      <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
-      <a href="actives.html">المستحضرات</a>
       <a href="deficiency.html">نقص العناصر</a>
+      <a href="actives.html">المستحضرات</a>
+      <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
       <a href="articles.html">المكتبة</a>
       <a href="about.html">عن أجروتك</a>
     </nav>

@@ -20,6 +20,19 @@ GROUPS = {
  'other':('أخرى', ['cycadpalm']),
 }
 
+# ترتيب الأهمية للسوق المصري: الأكثر زراعة واستهلاكًا وبحثًا الأول
+ORD = {
+ 'veg':  ['tomato','potato','cucumber','pepper','eggplant','onion','faba','zucchini','okra','garlic','cabbage',
+          'cantaloupe','lettuce','carrot','pumpkin','broccoli','cauliflower','beans','pea','spinach','sweetpotato',
+          'cowpea','artichoke','turnip','kousa-lub'],
+ 'field':['wheat','rice','maize','cotton','berseem','sugarbeet','peanut','sesame','barley','sunflower','soybean',
+          'lentil','chickpea','flax','sugarcane','hibiscus','seedmelon'],
+ 'fruit':['citrus','mango','grape','strawberry','datepalm','olive','fig','pomegranate','banana','guava','peach',
+          'plum','apricot','pear','apple','melon-watermelon','papaya','avocado','persimmon','kiwi','pricklypear',
+          'cherimoya','almond','quince','minor-fruits'],
+ 'other':['cycadpalm'],
+}
+
 # المحاصيل اللي بنعمل لها صفحات جديدة بالتصميم الجديد — الأولوية والتمييز
 PRIO = ['tomato','potato','cotton','mango','citrus','wheat','grape','cucumber']
 NEW = {'tomato': 'tomato-diseases.html', 'potato': 'potato-diseases.html', 'cotton': 'cotton-pests.html', 'mango': 'mango-diseases.html', 'citrus': 'citrus-diseases.html', 'wheat': 'wheat-diseases.html', 'grape': 'grape-diseases.html', 'cucumber': 'cucumber-diseases.html'}   # الصفحات اللي خلصت فعلاً
@@ -33,7 +46,8 @@ def build():
     order = []
     for gk, (glabel, keys) in GROUPS.items():
         keys = [k for k in keys if k in by]
-        keys.sort(key=lambda k: (0 if k in PRIO else 1, PRIO.index(k) if k in PRIO else 0, by[k]['ar']))
+        seq = ORD.get(gk, [])
+        keys.sort(key=lambda k: (seq.index(k) if k in seq else 999, by[k]['ar']))
         order.append((gk, glabel, keys))
     missing = [k for k in by if k not in sum((v[1] for v in GROUPS.values()), [])]
     assert not missing, missing
@@ -97,9 +111,9 @@ def build():
       <a href="index.html">الرئيسية</a>
       <a class="on" href="crops.html">المحاصيل</a>
       <a href="amrad.html">الأمراض</a>
-      <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
-      <a href="actives.html">المستحضرات</a>
       <a href="deficiency.html">نقص العناصر</a>
+      <a href="actives.html">المستحضرات</a>
+      <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
       <a href="articles.html">المكتبة</a>
       <a href="about.html">عن أجروتك</a>
     </nav>
