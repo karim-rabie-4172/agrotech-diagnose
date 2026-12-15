@@ -36,7 +36,7 @@
 .gp-card .note{font-size:10.5px; color:var(--g); font-weight:800}
 /* about */
 .ab-hero-img{overflow:hidden; border-radius:16px; border:3px solid rgba(255,255,255,.25)}
-.ab-hero-img img{width:100%; aspect-ratio:1/1; object-fit:cover; object-position:50% 22%; border-radius:0; border:0; transform:scale(1.22); display:block}
+.ab-hero-img img{width:100%; aspect-ratio:1/1; object-fit:cover; object-position:50% 50%; border-radius:0; border:0; transform:scale(1.1) translateX(3%); display:block}
 .ab-tag{background:#fff; border-radius:12px; padding:9px 13px; margin-top:-30px; position:relative; box-shadow:0 6px 18px rgba(0,0,0,.12)}
 .ab-tag b{display:block; font-size:13px; color:var(--ink); font-weight:900}
 .ab-tag span{font-size:11.5px; color:#3A4A40; font-weight:700}
