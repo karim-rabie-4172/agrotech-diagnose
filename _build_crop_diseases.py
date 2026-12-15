@@ -58,7 +58,7 @@ def bullets(item, n=3):
     return out[:n]
 
 SEV = {  # من الريفنس نفسه (بادجات الخطورة على الكروت)
-    'شديد': 5, 'عالي': 4, 'متوسط': 3,
+    'شديد': 5, 'عالي': 4, 'متوسط': 3, 'منخفض': 2,
 }
 
 CARDS = {
@@ -80,6 +80,14 @@ CARDS = {
   (11, 'متوسط', 'Septoria lycopersici', 'فطري'),
   (32, 'عالي',  'ToMV / TMV / PMMoV', 'فيروسي'),
   (26, 'شديد',  'Tomato yellow leaf curl virus (TYLCV)', 'فيروسي'),
+ ],
+ 'citrus': [
+  (8,  'شديد',  'Xanthomonas citri subsp. citri', 'بكتيري'),
+  (4,  'شديد',  'Phytophthora citrophthora', 'فطري'),
+  (21, 'متوسط', 'Phyllocnistis citrella', 'حشرة'),
+  (11, 'شديد',  'Candidatus Liberibacter asiaticus', 'بكتيري'),
+  (1,  'متوسط', 'Colletotrichum gloeosporioides', 'فطري'),
+  (6,  'منخفض', 'Capnodium spp.', 'فطري'),
  ],
  'mango': [
   (6,  'شديد',  'Colletotrichum gloeosporioides', 'فطري'),
@@ -103,7 +111,7 @@ CROPS = {
           ('٦','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
           ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
    total_label='مدخل في مكتبة البطاطس',
-   full_index=('crop-potato.html','الفهرس الكامل لأمراض البطاطس — ٣٤ مدخل بالصور والمواد الفعالة'),
+   full_index=('crop-potato.html','الفهرس الكامل لأمراض البطاطس — كل المداخل بالصور والمواد الفعالة'),
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
@@ -120,9 +128,26 @@ CROPS = {
           ('١١','آفة حشرية وأكاروس','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
           ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
    total_label='مدخل في مكتبة الطماطم',
-   full_index=('crop-tomato.html','الفهرس الكامل لأمراض الطماطم — ٥٧ مدخل بالصور والمواد الفعالة'),
+   full_index=('crop-tomato.html','الفهرس الكامل لأمراض الطماطم — كل المداخل بالصور والمواد الفعالة'),
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من كتب المراجع (Mississippi State University Extension — Common Diseases of Tomatoes P3175، وPurdue University)، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
+ 'citrus': dict(
+   out='citrus-diseases.html', data='data/amrad/citrus.json', hero='images/heroes/leaf-citrus.jpg',
+   hero_credit='صورة الخلفية: Contre-jour image of sweet orange tree leaves — Jules Verne Times Two — CC BY-SA 4.0 (Wikimedia Commons)',
+   title='أمراض الموالح',
+   badge='مكتبة أمراض النبات · الفاكهة',
+   lead='اتعرّف على أهم أمراض الموالح وآفاتها: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي الشجرة والثمار.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','الفاكهة'),(None,'أمراض الموالح')],
+   crop_card=dict(crop_icon='images/heroes/citrus.jpg', crop_name='الموالح', crop_name_latin='Citrus spp.',
+                  crop_family='السذبية', crop_family_latin='Rutaceae'),
+   stats=[('٣٤','مدخل مرض وآفة في مكتبة الموالح','M9 12l2 2 4-4'),
+          ('٦','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة الموالح',
+   full_index=('crop-citrus.html','الفهرس الكامل لأمراض الموالح — كل المداخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('pest','آفات حشرية')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
  'mango': dict(
    out='mango-diseases.html', data='data/amrad/mango.json', hero='images/heroes/leaf-mango.jpg',
@@ -137,7 +162,7 @@ CROPS = {
           ('٤','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
           ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
    total_label='مدخل في مكتبة المانجو',
-   full_index=('crop-mango.html','الفهرس الكامل لأمراض المانجو — ٢٩ مدخل بالصور والمواد الفعالة'),
+   full_index=('crop-mango.html','الفهرس الكامل لأمراض المانجو — كل المداخل بالصور والمواد الفعالة'),
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('post','بعد الحصاد')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
@@ -154,14 +179,14 @@ def build(slug):
 
     # تبويبات: كل التصنيفات اللي موجودة فعلًا في الكروت
     present = {c['cat'] for c in cards}
-    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral','بعد الحصاد':'post','فسيولوجي':'physio'}
+    catmap = {'فطري':'fungal','بكتيري':'bacterial','فيروسي':'viral','بعد الحصاد':'post','فسيولوجي':'physio','حشرة':'pest','أكاروس':'pest'}
     tabs = [('all','كل الأمراض')] + [(k,v) for k,v in C['cat_order'][1:] if k in {catmap[p] for p in present}]
     total_all = len(data)
 
     def card_html(c):
         it = c['it']; dots = SEV[c['sev']]
         meter = ''.join('<i class="on"></i>' if i < dots else '<i></i>' for i in range(5))
-        sevcls = {'شديد':'s3','عالي':'s2','متوسط':'s1'}[c['sev']]
+        sevcls = {'شديد':'s3','عالي':'s2','متوسط':'s1','منخفض':'s0'}[c['sev']]
         bl = bullets(it)
         li = ''.join('<li>%s</li>' % esc(b) for b in bl) if bl else '<li>راجع خطوات المكافحة في الدليل الكامل</li>'
         warn = '<div class="cd-warn">مفيش مستحضر بيشفي النبات المصاب — الوقاية هي المكافحة.</div>' if 'مفيش مستحضر مسجّل' in (it.get('note') or '') else ''
