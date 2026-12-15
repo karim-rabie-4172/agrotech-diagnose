@@ -85,3 +85,7 @@ body.hd-clear.hd-dark .page-hero>*{position:relative;z-index:1}
 /* شرائح الهيدر فوق الصور: خلفية غامقة خفيفة عشان التباين يبقى واضح على الديسكتوب كمان */
 body.hd-clear .hd.hd-v3 .hd-spray,
 body.hd-clear .hd.hd-v3 .hd-grp summary{background:rgba(6,26,14,.42) !important;border-color:rgba(255,255,255,.30) !important;color:#fff !important}
+
+/* صفحات جاية من البيلد ولسه شايلة hd-legacy: الهيرو لازم يبدأ من أول الصفحة زي باقي الموقع */
+body.hd-clear.hd-hero.hd-legacy{padding-top:0 !important}
+body.hd-clear.hd-dark.hd-legacy{padding-top:var(--hd-h,130px) !important}

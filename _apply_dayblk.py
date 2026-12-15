@@ -3,7 +3,7 @@
 import io,re,glob,os
 src=io.open('index.html',encoding='utf-8').read()
 i=src.find('<details class="hd-dayblk"'); j=src.find('</details>',i)
-BLK=src[i:j+9]
+BLK=src[i:j+10]
 SKIP=('preview-','index-v2','voicetest','prev-','prev.')
 
 def after_shelltop(s):

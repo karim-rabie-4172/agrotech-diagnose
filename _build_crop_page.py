@@ -1221,6 +1221,13 @@ def build(key):
     _cfr = os.path.join(_root, 'weeds-chips-%s.html' % key)
     if os.path.exists(_cfr) and 'id="crop-cats-row"' not in page:
         page = page.replace(nav_new, nav_new + io.open(_cfr, encoding='utf-8').read(), 1)
+    # ===== هيدر شفاف فوق هيرو المحصول (لازم هنا عشان البيلد بيعيد توليد الصفحات) =====
+    if 'hd-clear' not in page:
+        page = page.replace('<body>', '<body class="hd-clear hd-hero">', 1)
+        if 'hd-clear.css' not in page:
+            page = page.replace('</head>', '<link rel="stylesheet" href="hd-clear.css?v=1">\n</head>', 1)
+        if 'hd-stuck.js' not in page:
+            page = page.replace('</body>', '<script src="js/hd-stuck.js?v=1" defer></script>\n</body>', 1)
     out = 'crop-%s.html' % key
     if os.environ.get('DRY'):
         print('DRY %-22s ents %2d lib %3d pests %2d pdf %d hero %s' % (key, len(ents), len(lib), len(pests), len(pdfs), os.path.basename(hero) or '—'))
