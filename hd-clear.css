@@ -1,0 +1,29 @@
+/* ===== الهيدر الشفاف فوق الهيرو — نفس موديل صفحة الطماطم القديم ===== */
+.t-hero,.page-hero,.hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero{padding-top:var(--shellH,120px)}
+
+/* الهيدر جوه .shell-top: شفاف، كلام أبيض، شريط البحث زجاجي */
+body.hd-clear .hd.hd-v3{background:transparent !important; border:0 !important; box-shadow:none !important}
+body.hd-clear .hd.hd-v3 .hd-brand b,
+body.hd-clear .hd.hd-v3 .hd-brand i,
+body.hd-clear .hd.hd-v3 .hd-nav a{color:#fff !important}
+body.hd-clear .hd.hd-v3 .hd-nav a:hover{background:rgba(255,255,255,.14) !important; color:#fff !important}
+body.hd-clear .hd.hd-v3 .hd-nav a.on{color:#fff !important}
+body.hd-clear .hd.hd-v3 .hd-search{background:rgba(255,255,255,.14) !important; border-color:rgba(255,255,255,.28) !important}
+body.hd-clear .hd.hd-v3 .hd-search input{color:#fff !important}
+body.hd-clear .hd.hd-v3 .hd-search input::placeholder{color:#C6D8B6 !important}
+body.hd-clear .hd.hd-v3 .hd-wx,
+body.hd-clear .hd.hd-v3 .hd-spray,
+body.hd-clear .hd.hd-v3 .hd-grp summary,
+body.hd-clear .hd.hd-v3 .hd-chips a{background:rgba(255,255,255,.12) !important; border-color:rgba(255,255,255,.26) !important; color:#fff !important}
+body.hd-clear .hd.hd-v3 .hd-wx b{color:#fff !important}
+body.hd-clear .hd.hd-v3 .hd-wx .c{color:#C6D8B6 !important}
+body.hd-clear .hd.hd-v3 .hd-ic{background:rgba(255,255,255,.12) !important; border-color:rgba(255,255,255,.26) !important; color:#fff !important}
+
+/* لما الهيدر يثبت مع الاسكرول: خلفية غامقة + بلور */
+body.hd-clear .shell-top.is-stuck{background:rgba(6,26,14,.78) !important;
+  -webkit-backdrop-filter:blur(12px) saturate(1.1) !important; backdrop-filter:blur(12px) saturate(1.1) !important;
+  border-bottom:1px solid rgba(255,255,255,.10) !important; box-shadow:0 12px 32px -22px rgba(0,0,0,.85) !important}
+
+/* الصفحات اللي ملهاش صورة هيرو: سكريم غامق بلون القسم عشان الكلام الأبيض يبان */
+body.hd-clear.hd-scrim .shell-top{background:linear-gradient(180deg,#0A3F26 0%,#0A3F26 78%,rgba(10,63,38,0) 100%) !important}
+body.hd-clear.hd-scrim .shell-top.is-stuck{background:rgba(6,26,14,.86) !important}
