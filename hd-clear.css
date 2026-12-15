@@ -1,5 +1,6 @@
 /* ===== الهيدر الشفاف فوق الهيرو — نفس موديل صفحة الطماطم القديم ===== */
-.t-hero,.page-hero,.hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero{padding-top:var(--shellH,120px)}
+.page-hero,.hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero{padding-top:var(--shellH,120px)}
+.t-hero{padding-top:120px !important}
 
 /* الهيدر جوه .shell-top: شفاف، كلام أبيض، شريط البحث زجاجي */
 body.hd-clear .hd.hd-v3{background:transparent !important; border:0 !important; box-shadow:none !important}
