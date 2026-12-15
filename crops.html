@@ -59,18 +59,6 @@
 .ph-hero .ph-kick{display:inline-block;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:700;margin:0 0 10px}
 @media(max-width:600px){.ph-hero{--ph-h:220px}.ph-hero .pw{padding:18px 14px 20px}.ph-hero h1{font-size:26px}}
 
-/* منتقي المحاصيل: زر واحد + بانل بأسماء المحاصيل */
-.cpick{max-width:1180px;margin:0 auto;padding:12px 16px 2px;position:relative;display:flex;justify-content:flex-start}
-.cpick-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border:1px solid #E3E9DC;border-radius:999px;background:#fff;color:#2A5C2C;font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:background .18s,border-color .18s}
-.cpick-btn:hover{background:#F4F9EE;border-color:#C9D8BE}
-.cpick-btn svg{width:14px;height:14px;transition:transform .18s}
-.cpick-btn[aria-expanded="true"] svg{transform:rotate(180deg)}
-.cpick-panel{position:absolute;z-index:60;top:calc(100% + 6px);right:16px;width:min(520px,calc(100% - 32px));background:#fff;border:1px solid #E3E9DC;border-radius:14px;box-shadow:0 12px 30px rgba(20,40,20,.14);padding:8px}
-.cpick-scroll{max-height:min(52vh,340px);overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:7px;padding:6px}
-.cpick-item{display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:7px 10px;border-radius:999px;border:1px solid #E3E9DC;background:#fff;color:#2A5C2C;font:inherit;font-size:12.5px;font-weight:700;line-height:1.35;cursor:pointer;transition:background .16s,border-color .16s,color .16s}
-.cpick-item::before{content:"";width:5px;height:5px;border-radius:50%;background:#E8710A;opacity:.55;margin-inline-end:6px;flex:0 0 auto}
-.cpick-item:hover,.cpick-item:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
-@media(max-width:600px){.cpick{padding:10px 12px 0}.cpick-panel{right:12px;width:calc(100% - 24px)}.cpick-scroll{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;max-height:56vh}.cpick-item{font-size:12px;padding:7px 8px}}
 
 /* كروت المحاصيل: النص الطويل يتقصّ بنقط والزرار يفضل تحت المحتوى */
 .cc{min-height:0}
@@ -79,6 +67,13 @@
 .cc .meta li>span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cc .go{flex:0 0 auto;margin:10px 13px 14px}
 @media(max-width:600px){.cc .meta{padding-bottom:6px}.cc .go{margin:10px 13px 12px}}
+
+/* دليل المحاصيل: أزرار محاصيل خفيفة بدل الكروت الكبيرة */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
+.cchip{display:flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #E3E9DC;border-radius:999px;background:#fff;color:#2A5C2C;font-size:13.5px;font-weight:700;line-height:1.4;text-decoration:none;transition:background .16s,border-color .16s,color .16s}
+.cchip::before{content:"";width:6px;height:6px;border-radius:50%;background:#E8710A;opacity:.55;flex:0 0 auto}
+.cchip:hover,.cchip:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+@media(max-width:600px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cchip{padding:10px 12px;font-size:12.5px}}
 </style>
 </head>
 <body>
@@ -105,14 +100,6 @@
   <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
 </div></div></header>
 
-<div class="cpick">
-  <button type="button" class="cpick-btn" id="cpick-btn" aria-expanded="false" aria-controls="cpick-panel">اختار محصول
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg>
-  </button>
-  <div class="cpick-panel" id="cpick-panel" hidden>
-    <div class="cpick-scroll" id="cpick-list"></div>
-  </div>
-</div>
 
 
 <section class="ph-hero"><div class="wrap">
@@ -135,414 +122,74 @@
     </form>
   </div>
   <div class="cgrid" id="cgrid">
-<article class="cc" data-sec="veg" data-name="الباذنجان eggplant">
-  <div class="top"><img src="images/heroes/eggplant.jpg" alt="الباذنجان"><span class="chip g">خضروات</span></div>
-  <h3>الباذنجان</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">8</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الباذنجان</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: العروات والمواعيد، التغذية والري، وأخطر أعدائه في مصر: حفار الساق، العنكبوت الأحمر…</span></li></ul>
-  <a class="go" href="crop-eggplant.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="البامية okra">
-  <div class="top"><img src="images/heroes/okra.jpg" alt="البامية"><span class="chip g">خضروات</span></div>
-  <h3>البامية</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">12</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-okra.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="البروكلي broccoli">
-  <div class="top"><img src="images/heroes/broccoli.jpg" alt="البروكلي"><span class="chip g">خضروات</span></div>
-  <h3>البروكلي</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li></ul>
-  <a class="go" href="crop-broccoli.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="البسلة pea">
-  <div class="top"><img src="images/heroes/pea.jpg" alt="البسلة"><span class="chip g">خضروات</span></div>
-  <h3>البسلة</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">17</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-pea.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="البصل onion">
-  <div class="top"><img src="images/heroes/onion.jpg" alt="البصل"><span class="chip g">خضروات</span></div>
-  <h3>البصل</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">44</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة البصل</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: التقاوي المعتمدة، العروات والمواعيد، التجفيف بعد الحصاد، وأخطر أعدائه: التربس الناقل…</span></li></ul>
-  <a class="go" href="crop-onion.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="البطاطا sweetpotato">
-  <div class="top"><img src="images/heroes/sweetpotato.jpg" alt="البطاطا"><span class="chip g">خضروات</span></div>
-  <h3>البطاطا</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">30</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-sweetpotato.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="البطاطس potato">
-  <div class="top"><img src="images/heroes/potato.jpg" alt="البطاطس"><span class="chip g">خضروات</span></div>
-  <h3>البطاطس</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">72</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة البطاطس</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: العروات ومواعيد الزراعة في مصر، اختيار التقاوي، التغذية والري، وبرنامج المكافحة.</span></li></ul>
-  <a class="go" href="crop-potato.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الثوم garlic">
-  <div class="top"><img src="images/heroes/garlic.jpg" alt="الثوم"><span class="chip g">خضروات</span></div>
-  <h3>الثوم</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">13</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الثوم</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: فصوص تقاوي سليمة، الزراعة في الميعاد، التجفيف الكامل قبل التخزين، وأهم أمراضه: الصدأ…</span></li></ul>
-  <a class="go" href="crop-garlic.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الجزر carrot">
-  <div class="top"><img src="images/heroes/carrot.jpg" alt="الجزر"><span class="chip g">خضروات</span></div>
-  <h3>الجزر</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">8</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الجزر</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول شتوي بيتزرع معظم السنة وأفضل جودة في الشتاء. نجاحه بيعتمد على أرض خفيفة مفككة…</span></li></ul>
-  <a class="go" href="crop-carrot.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الخرشوف artichoke">
-  <div class="top"><img src="images/heroes/artichoke.jpg" alt="الخرشوف"><span class="chip g">خضروات</span></div>
-  <h3>الخرشوف</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">1</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-artichoke.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الخس lettuce">
-  <div class="top"><img src="images/heroes/lettuce.jpg" alt="الخس"><span class="chip g">خضروات</span></div>
-  <h3>الخس</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">3</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الخس</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول سريع وقيمته في السوق كويسة، وموسمه الأساسي في مصر الشتاء (أكتوبر–مارس). أهم ما…</span></li></ul>
-  <a class="go" href="crop-lettuce.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الخيار cucumber">
-  <div class="top"><img src="images/heroes/cucumber.jpg" alt="الخيار"><span class="chip g">خضروات</span></div>
-  <h3>الخيار</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">37</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الخيار</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: العروات والمواعيد في مصر، تجهيز الأرض والشتل، التغذية والري، وبرنامج المكافحة.</span></li></ul>
-  <a class="go" href="crop-cucumber.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="السبانخ spinach">
-  <div class="top"><img src="images/heroes/spinach.jpg" alt="السبانخ"><span class="chip g">خضروات</span></div>
-  <h3>السبانخ</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">2</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-spinach.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الطماطم tomato">
-  <div class="top"><img src="images/heroes/tomato.jpg" alt="الطماطم"><span class="chip g">خضروات</span></div>
-  <h3>الطماطم</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">135</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الطماطم</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج ومكافحة: نظرة سريعة، العروات ومواعيد المشتل والشتل والحصاد في مصر، التغذية، وبرنامج ا…</span></li></ul>
-  <a class="go" href="crop-tomato.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الفاصوليا beans">
-  <div class="top"><img src="images/heroes/beans.jpg" alt="الفاصوليا"><span class="chip g">خضروات</span></div>
-  <h3>الفاصوليا</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">15</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الفاصوليا</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: العروات والمواعيد، التغذية والري، وأهم مشاكله في مصر: ذبابة الفاصوليا في الشتلة الصغ…</span></li></ul>
-  <a class="go" href="crop-beans.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الفلفل pepper">
-  <div class="top"><img src="images/heroes/pepper.jpg" alt="الفلفل"><span class="chip g">خضروات</span></div>
-  <h3>الفلفل</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">31</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الفلفل</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: العروات والمواعيد، تنظيم الري والتغذية، وأهم أمراضه في مصر: الأنثراكنوز، أعفان الجذو…</span></li></ul>
-  <a class="go" href="crop-pepper.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="القرع العسلي pumpkin">
-  <div class="top"><img src="images/heroes/pumpkin.jpg" alt="القرع العسلي"><span class="chip g">خضروات</span></div>
-  <h3>القرع العسلي</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li></ul>
-  <a class="go" href="crop-pumpkin.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="القرنبيط cauliflower">
-  <div class="top"><img src="images/heroes/cauliflower.jpg" alt="القرنبيط"><span class="chip g">خضروات</span></div>
-  <h3>القرنبيط</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">9</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة القرنبيط</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول شتوي مهم في مصر، وأهم اللي بيميزه إن القرص لازم يتغطى عشان يفضل أبيض ناصع، وأي…</span></li></ul>
-  <a class="go" href="crop-cauliflower.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الكرنب cabbage">
-  <div class="top"><img src="images/heroes/cabbage.jpg" alt="الكرنب"><span class="chip g">خضروات</span></div>
-  <h3>الكرنب</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">27</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الكرنب</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أهم خضروات الشتاء في مصر (أكتوبر–مارس) وبيتحمل البرودة أكتر من معظم الخضروات، وسع…</span></li></ul>
-  <a class="go" href="crop-cabbage.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الكنتالوب cantaloupe">
-  <div class="top"><img src="images/heroes/cantaloupe.jpg" alt="الكنتالوب"><span class="chip o">فواكه</span></div>
-  <h3>الكنتالوب</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">33</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-cantaloupe.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="الكوسة zucchini">
-  <div class="top"><img src="images/heroes/zucchini.jpg" alt="الكوسة"><span class="chip g">خضروات</span></div>
-  <h3>الكوسة</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">8</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الكوسة</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: العروات والمواعيد، التغذية والري، وأخطر ما يهدد الموسم: الإهمال في أول شهر والإصابات…</span></li></ul>
-  <a class="go" href="crop-zucchini.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="اللفت turnip">
-  <div class="top"><img src="images/heroes/turnip.jpg" alt="اللفت"><span class="chip g">خضروات</span></div>
-  <h3>اللفت</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">2</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-turnip.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="veg" data-name="كوسة اللب kousa-lub">
-  <div class="top"><img src="images/heroes/kousa-lub.jpg" alt="كوسة اللب"><span class="chip g">خضروات</span></div>
-  <h3>كوسة اللب</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: خضروات</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">1</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-kousa-lub.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الأرز rice">
-  <div class="top"><img src="images/heroes/rice.jpg" alt="الأرز"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الأرز</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">15</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الأرز</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: المشتل القوي، الشتل في الميعاد، وإدارة المياه، وأهم أمراضه: لفحة الأرز، التبقع البني…</span></li></ul>
-  <a class="go" href="crop-rice.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="البرسيم berseem">
-  <div class="top"><img src="images/heroes/berseem.jpg" alt="البرسيم"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>البرسيم</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">1</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة البرسيم</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: أهم محصول علف أخضر في مصر، تثبيت الآزوت وتحسين الأرض، وأهم مشاكله: المن في الحشة الأ…</span></li></ul>
-  <a class="go" href="crop-berseem.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الحمص chickpea">
-  <div class="top"><img src="images/heroes/chickpea.jpg" alt="الحمص"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الحمص</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الحمص</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول شتوي بقولي عالي القيمة، وأهم مشاكله: لفحة الحمص (Ascochyta) في الجو الرطب، وال…</span></li></ul>
-  <a class="go" href="crop-chickpea.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الذرة maize">
-  <div class="top"><img src="images/heroes/maize.jpg" alt="الذرة"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الذرة</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الذرة</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول الصيف الأول في مصر، مراقبة دودة الحشد الخريفية أسبوعياً من أول ورقة، وأهم أمرا…</span></li></ul>
-  <a class="go" href="crop-maize.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="السمسم sesame">
-  <div class="top"><img src="images/heroes/sesame.jpg" alt="السمسم"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>السمسم</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">2</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة السمسم</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول زيتي صيفي عالي القيمة التصديرية، حساس للتفريط لو اتأخر الحصاد، وأهم آفاته المن…</span></li></ul>
-  <a class="go" href="crop-sesame.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الشعير barley">
-  <div class="top"><img src="images/heroes/barley.jpg" alt="الشعير"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الشعير</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li></ul>
-  <a class="go" href="crop-barley.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="العدس lentil">
-  <div class="top"><img src="images/heroes/lentil.jpg" alt="العدس"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>العدس</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة العدس</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول شتوي بقولي قصير العمر يثبت الآزوت، وأهم مشاكله: المن في أول الموسم، والصدأ وال…</span></li></ul>
-  <a class="go" href="crop-lentil.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الفول البلدي faba">
-  <div class="top"><img src="images/heroes/faba.jpg" alt="الفول البلدي"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الفول البلدي</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الفول البلدي</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول الشتاء الأول في مصر، تثبيت الآزوت وتثريته للأرض، وأهم مشاكله: الهالوك، والمن ا…</span></li></ul>
-  <a class="go" href="crop-faba.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الفول السوداني peanut">
-  <div class="top"><img src="images/heroes/peanut.jpg" alt="الفول السوداني"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الفول السوداني</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li></ul>
-  <a class="go" href="crop-peanut.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="القطن cotton">
-  <div class="top"><img src="images/heroes/cotton.jpg" alt="القطن"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>القطن</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">65</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة القطن</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول استراتيجي طويل الموسم، تقاوي معتمدة والزراعة في الميعاد، مكافحة ديدان اللوز بد…</span></li></ul>
-  <a class="go" href="crop-cotton.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="القمح wheat">
-  <div class="top"><img src="images/heroes/wheat.jpg" alt="القمح"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>القمح</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">39</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة القمح</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: الميعاد، معدل التقاوي والكثافة، ومكافحة الحشائش بدري، وأخطر أمراضه: الصدأ الأصفر وصد…</span></li></ul>
-  <a class="go" href="crop-wheat.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الكتان flax">
-  <div class="top"><img src="images/heroes/flax.jpg" alt="الكتان"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الكتان</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li></ul>
-  <a class="go" href="crop-flax.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="الكركديه hibiscus">
-  <div class="top"><img src="images/heroes/hibiscus.jpg" alt="الكركديه"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>الكركديه</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">1</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-hibiscus.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="اللوبيا cowpea">
-  <div class="top"><img src="images/heroes/cowpea.jpg" alt="اللوبيا"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>اللوبيا</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">7</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-cowpea.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="بطيخ اللب seedmelon">
-  <div class="top"><img src="images/heroes/seedmelon.jpg" alt="بطيخ اللب"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>بطيخ اللب</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">10</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-seedmelon.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="بنجر السكر sugarbeet">
-  <div class="top"><img src="images/heroes/sugarbeet.jpg" alt="بنجر السكر"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>بنجر السكر</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">128</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة بنجر السكر</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول شتوي استراتيجي وبديل رئيسي لقصب السكر، الميعاد والكثافة النباتية، ومكافحة السي…</span></li></ul>
-  <a class="go" href="crop-sugarbeet.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="دوار الشمس sunflower">
-  <div class="top"><img src="images/heroes/sunflower.jpg" alt="دوار الشمس"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>دوار الشمس</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">3</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-sunflower.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="فول الصويا soybean">
-  <div class="top"><img src="images/heroes/soybean.jpg" alt="فول الصويا"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>فول الصويا</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">12</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-soybean.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="field" data-name="قصب السكر sugarcane">
-  <div class="top"><img src="images/heroes/sugarcane.jpg" alt="قصب السكر"><span class="chip d">محاصيل حقلية</span></div>
-  <h3>قصب السكر</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: محاصيل حقلية</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">11</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-sugarcane.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الأفوكادو avocado">
-  <div class="top"><img src="images/heroes/avocado.jpg" alt="الأفوكادو"><span class="chip o">فواكه</span></div>
-  <h3>الأفوكادو</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الأفوكادو</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول تصديري واعد في النوبارية والساحل والأراضي الجديدة، وسعره في السوق المحلي عالي…</span></li></ul>
-  <a class="go" href="crop-avocado.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الباباظ papaya">
-  <div class="top"><img src="images/heroes/papaya.jpg" alt="الباباظ"><span class="chip o">فواكه</span></div>
-  <h3>الباباظ</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الباباظ</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: شجرة سريعة جدًا بتبدأ إنتاج في أول سنة، وبتفضل منتجة كام سنة بس، فبتتعامل معاملة الم…</span></li></ul>
-  <a class="go" href="crop-papaya.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="البرقوق plum">
-  <div class="top"><img src="images/heroes/plum.jpg" alt="البرقوق"><span class="chip o">فواكه</span></div>
-  <h3>البرقوق</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة البرقوق</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: في الدلتا والأراضي الجديدة، وليه نوعين مختلفين تمامًا: البرقوق الياباني (سانتا روزا…</span></li></ul>
-  <a class="go" href="crop-plum.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="البطيخ والشمام melon-watermelon">
-  <div class="top"><img src="images/heroes/melon-watermelon.jpg" alt="البطيخ والشمام"><span class="chip o">فواكه</span></div>
-  <h3>البطيخ والشمام</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة البطيخ والشمام</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أهم محاصيل الصيف في مصر. أهم مشاكل البطيخ: الذبول الفيوزاريومي في الأراضي المصابة…</span></li></ul>
-  <a class="go" href="crop-melon-watermelon.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="التفاح apple">
-  <div class="top"><img src="images/heroes/apple.jpg" alt="التفاح"><span class="chip o">فواكه</span></div>
-  <h3>التفاح</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">81</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة التفاح</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول أشجار معتدل المناخ في المناطق المرتفعة، ونجاحه بساعات البرودة في الشتاء، ومكاف…</span></li></ul>
-  <a class="go" href="crop-apple.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="التين fig">
-  <div class="top"><img src="images/heroes/fig.jpg" alt="التين"><span class="chip o">فواكه</span></div>
-  <h3>التين</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة التين</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أقدم محاصيل الفاكهة في مصر، في الساحل الشمالي والدلتا والأراضي الجديدة. الشجرة قو…</span></li></ul>
-  <a class="go" href="crop-fig.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="التين الشوكي pricklypear">
-  <div class="top"><img src="images/heroes/pricklypear.jpg" alt="التين الشوكي"><span class="chip o">فواكه</span></div>
-  <h3>التين الشوكي</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة التين الشوكي</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول مصري أصيل في الساحل الشمالي وسيناء والمناطق الجافة، وبيتحمل الجفاف والملوحة وا…</span></li></ul>
-  <a class="go" href="crop-pricklypear.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الجوافة guava">
-  <div class="top"><img src="images/heroes/guava.jpg" alt="الجوافة"><span class="chip o">فواكه</span></div>
-  <h3>الجوافة</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">18</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الجوافة</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أسرع أشجار الفاكهة نموًا وإنتاجًا في مصر، في الدلتا والأراضي الجديدة والساحل، وبت…</span></li></ul>
-  <a class="go" href="crop-guava.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الخوخ peach">
-  <div class="top"><img src="images/heroes/peach.jpg" alt="الخوخ"><span class="chip o">فواكه</span></div>
-  <h3>الخوخ</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">29</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الخوخ</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أنجح أشجار الفاكهة متساقطة الأوراق في مصر، وبيحتاج برودة شتوية أقل من التفاح. أهم…</span></li></ul>
-  <a class="go" href="crop-peach.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الرمان pomegranate">
-  <div class="top"><img src="images/heroes/pomegranate.jpg" alt="الرمان"><span class="chip o">فواكه</span></div>
-  <h3>الرمان</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">9</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الرمان</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أنجح محاصيل الفاكهة في مصر وأعلاها تصديرًا في أسيوط وسوهاج والمنيا والبحيرة والنو…</span></li></ul>
-  <a class="go" href="crop-pomegranate.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الزيتون olive">
-  <div class="top"><img src="images/heroes/olive.jpg" alt="الزيتون"><span class="chip o">فواكه</span></div>
-  <h3>الزيتون</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">3</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الزيتون</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول بيتحمل الجفاف والقلوية في الساحل الشمالي وسيناء والواحات، وأهم مشاكله: ذبابة ا…</span></li></ul>
-  <a class="go" href="crop-olive.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="السفرجل quince">
-  <div class="top"><img src="images/heroes/quince.jpg" alt="السفرجل"><span class="chip o">فواكه</span></div>
-  <h3>السفرجل</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة السفرجل</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول محدود الانتشار في مصر لكنه مفيد: ثمرة صلبة حامضة بتستخدم في المربى والمخللات…</span></li></ul>
-  <a class="go" href="crop-quince.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="العنب grape">
-  <div class="top"><img src="images/heroes/grape.jpg" alt="العنب"><span class="chip o">فواكه</span></div>
-  <h3>العنب</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">333</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة العنب</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول بستاني عالي القيمة ومحصول تصديري، التقليم الشتوي وإدارة العقد، وبرنامج وقاية م…</span></li></ul>
-  <a class="go" href="crop-grape.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الفراولة strawberry">
-  <div class="top"><img src="images/heroes/strawberry.jpg" alt="الفراولة"><span class="chip o">فواكه</span></div>
-  <h3>الفراولة</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">86</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الفراولة</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول سريع العائد وعالي القيمة، بيتغرس في الخريف وبيتجمع من الشتاء للربيع. أهم مشاكل…</span></li></ul>
-  <a class="go" href="crop-strawberry.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="القشطة cherimoya">
-  <div class="top"><img src="images/heroes/cherimoya.jpg" alt="القشطة"><span class="chip o">فواكه</span></div>
-  <h3>القشطة</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة القشطة</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: القشطة (الشيريمويا) شجرة صغيرة بتزرع في الإسكندرية والبحيرة والساحل، وموسمها في الخر…</span></li></ul>
-  <a class="go" href="crop-cherimoya.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الكاكا persimmon">
-  <div class="top"><img src="images/heroes/persimmon.jpg" alt="الكاكا"><span class="chip o">فواكه</span></div>
-  <h3>الكاكا</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الكاكا</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: شجرة صاعدة في مصر، بتزرع في الدلتا والأراضي الجديدة والساحل، وثمرتها بتتباع بسعر كوي…</span></li></ul>
-  <a class="go" href="crop-persimmon.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الكمثرى pear">
-  <div class="top"><img src="images/heroes/pear.jpg" alt="الكمثرى"><span class="chip o">فواكه</span></div>
-  <h3>الكمثرى</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">6</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الكمثرى</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: بتزرع في الدلتا والساحل الشمالي والأراضي الجديدة، ومحتاجة برودة شتوية فبتنجح فيها ال…</span></li></ul>
-  <a class="go" href="crop-pear.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الكيوي kiwi">
-  <div class="top"><img src="images/heroes/kiwi.jpg" alt="الكيوي"><span class="chip o">فواكه</span></div>
-  <h3>الكيوي</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الكيوي</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول واعد في الأراضي الجديدة (النوبارية والساحل والبحيرة) وبيتباع بسعر عالي، لكنه م…</span></li></ul>
-  <a class="go" href="crop-kiwi.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="اللوز almond">
-  <div class="top"><img src="images/heroes/almond.jpg" alt="اللوز"><span class="chip o">فواكه</span></div>
-  <h3>اللوز</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة اللوز</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول محدود في مصر (بيزرع في المناطق الساحلية والأراضي الجديدة) لكنه مربح: اللوز بيت…</span></li></ul>
-  <a class="go" href="crop-almond.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="المانجو mango">
-  <div class="top"><img src="images/heroes/mango.jpg" alt="المانجو"><span class="chip o">فواكه</span></div>
-  <h3>المانجو</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">81</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة المانجو</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول فاكهة تصديري في الإسماعيلية والشرقية والبحيرة، وأهم مشاكله: الأنثراكنوز اللي ب…</span></li></ul>
-  <a class="go" href="crop-mango.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="المشمش apricot">
-  <div class="top"><img src="images/heroes/apricot.jpg" alt="المشمش"><span class="chip o">فواكه</span></div>
-  <h3>المشمش</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">4</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة المشمش</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: من أوائل فاكهة الصيف في مصر (مايو–يونيو) وسعره بيرتفع في أول الموسم. مشكلته الأساسية…</span></li></ul>
-  <a class="go" href="crop-apricot.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الموالح citrus">
-  <div class="top"><img src="images/heroes/citrus.jpg" alt="الموالح"><span class="chip o">فواكه</span></div>
-  <h3>الموالح</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">206</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الموالح</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: أشجار معمرة (برتقال، ليمون، يوسفي)، التأسيس والتقاوي، وأخطر مشاكل مصر: التصمغ والفيو…</span></li></ul>
-  <a class="go" href="crop-citrus.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="الموز banana">
-  <div class="top"><img src="images/heroes/banana.jpg" alt="الموز"><span class="chip o">فواكه</span></div>
-  <h3>الموز</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">18</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة الموز</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول استوائي عالي الإنتاجية في الوجه القبلي، وأهم مشاكله: الري والتغذية، والتبقع ال…</span></li></ul>
-  <a class="go" href="crop-banana.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="النخيل datepalm">
-  <div class="top"><img src="images/heroes/datepalm.jpg" alt="النخيل"><span class="chip o">فواكه</span></div>
-  <h3>النخيل</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">4</b> بطاقة تشخيص</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>دليل زراعة النخيل</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل زراعة وإنتاج: محصول صحراوي بيتحمل الملوحة والحرارة، وأهم مشاكله: سوسة النخيل الحمراء، وحلم الغبار…</span></li></ul>
-  <a class="go" href="crop-datepalm.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="فاكهة محدودة الانتشار minor-fruits">
-  <div class="top"><img src="images/heroes/minor-fruits.jpg" alt="فاكهة محدودة الانتشار"><span class="chip o">فواكه</span></div>
-  <h3>فاكهة محدودة الانتشار</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M8 9h8M8 13h5"/></svg></span><span>فاكهة محدودة الانتشار</span></li><li class="ds"><span class="mi"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span>دليل مختصر لخمس فواكه بتتزرع في مصر بكميات محدودة لكنها موجودة فعلاً في الأسواق والمشاتل: الكرز، التوت…</span></li></ul>
-  <a class="go" href="crop-minor-fruits.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
-<article class="cc" data-sec="fruit" data-name="نخيل السايكس cycadpalm">
-  <div class="top"><img src="images/heroes/cycadpalm.jpg" alt="نخيل السايكس"><span class="chip o">فواكه</span></div>
-  <h3>نخيل السايكس</h3>
-  <ul class="meta"><li><span class="mi"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span>القسم: فواكه</span></li><li><span class="mi"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><span><b class="n">2</b> بطاقة تشخيص</span></li></ul>
-  <a class="go" href="crop-cycadpalm.html">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-</article>
+<a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
+<a class="cchip" data-sec="veg" data-name="البامية okra" href="crop-okra.html">البامية</a>
+<a class="cchip" data-sec="veg" data-name="البروكلي broccoli" href="crop-broccoli.html">البروكلي</a>
+<a class="cchip" data-sec="veg" data-name="البسلة pea" href="crop-pea.html">البسلة</a>
+<a class="cchip" data-sec="veg" data-name="البصل onion" href="crop-onion.html">البصل</a>
+<a class="cchip" data-sec="veg" data-name="البطاطا sweetpotato" href="crop-sweetpotato.html">البطاطا</a>
+<a class="cchip" data-sec="veg" data-name="البطاطس potato" href="crop-potato.html">البطاطس</a>
+<a class="cchip" data-sec="veg" data-name="الثوم garlic" href="crop-garlic.html">الثوم</a>
+<a class="cchip" data-sec="veg" data-name="الجزر carrot" href="crop-carrot.html">الجزر</a>
+<a class="cchip" data-sec="veg" data-name="الخرشوف artichoke" href="crop-artichoke.html">الخرشوف</a>
+<a class="cchip" data-sec="veg" data-name="الخس lettuce" href="crop-lettuce.html">الخس</a>
+<a class="cchip" data-sec="veg" data-name="الخيار cucumber" href="crop-cucumber.html">الخيار</a>
+<a class="cchip" data-sec="veg" data-name="السبانخ spinach" href="crop-spinach.html">السبانخ</a>
+<a class="cchip" data-sec="veg" data-name="الطماطم tomato" href="crop-tomato.html">الطماطم</a>
+<a class="cchip" data-sec="veg" data-name="الفاصوليا beans" href="crop-beans.html">الفاصوليا</a>
+<a class="cchip" data-sec="veg" data-name="الفلفل pepper" href="crop-pepper.html">الفلفل</a>
+<a class="cchip" data-sec="veg" data-name="القرع العسلي pumpkin" href="crop-pumpkin.html">القرع العسلي</a>
+<a class="cchip" data-sec="veg" data-name="القرنبيط cauliflower" href="crop-cauliflower.html">القرنبيط</a>
+<a class="cchip" data-sec="veg" data-name="الكرنب cabbage" href="crop-cabbage.html">الكرنب</a>
+<a class="cchip" data-sec="fruit" data-name="الكنتالوب cantaloupe" href="crop-cantaloupe.html">الكنتالوب</a>
+<a class="cchip" data-sec="veg" data-name="الكوسة zucchini" href="crop-zucchini.html">الكوسة</a>
+<a class="cchip" data-sec="veg" data-name="اللفت turnip" href="crop-turnip.html">اللفت</a>
+<a class="cchip" data-sec="veg" data-name="كوسة اللب kousa-lub" href="crop-kousa-lub.html">كوسة اللب</a>
+<a class="cchip" data-sec="field" data-name="الأرز rice" href="crop-rice.html">الأرز</a>
+<a class="cchip" data-sec="field" data-name="البرسيم berseem" href="crop-berseem.html">البرسيم</a>
+<a class="cchip" data-sec="field" data-name="الحمص chickpea" href="crop-chickpea.html">الحمص</a>
+<a class="cchip" data-sec="field" data-name="الذرة maize" href="crop-maize.html">الذرة</a>
+<a class="cchip" data-sec="field" data-name="السمسم sesame" href="crop-sesame.html">السمسم</a>
+<a class="cchip" data-sec="field" data-name="الشعير barley" href="crop-barley.html">الشعير</a>
+<a class="cchip" data-sec="field" data-name="العدس lentil" href="crop-lentil.html">العدس</a>
+<a class="cchip" data-sec="field" data-name="الفول البلدي faba" href="crop-faba.html">الفول البلدي</a>
+<a class="cchip" data-sec="field" data-name="الفول السوداني peanut" href="crop-peanut.html">الفول السوداني</a>
+<a class="cchip" data-sec="field" data-name="القطن cotton" href="crop-cotton.html">القطن</a>
+<a class="cchip" data-sec="field" data-name="القمح wheat" href="crop-wheat.html">القمح</a>
+<a class="cchip" data-sec="field" data-name="الكتان flax" href="crop-flax.html">الكتان</a>
+<a class="cchip" data-sec="field" data-name="الكركديه hibiscus" href="crop-hibiscus.html">الكركديه</a>
+<a class="cchip" data-sec="field" data-name="اللوبيا cowpea" href="crop-cowpea.html">اللوبيا</a>
+<a class="cchip" data-sec="field" data-name="بطيخ اللب seedmelon" href="crop-seedmelon.html">بطيخ اللب</a>
+<a class="cchip" data-sec="field" data-name="بنجر السكر sugarbeet" href="crop-sugarbeet.html">بنجر السكر</a>
+<a class="cchip" data-sec="field" data-name="دوار الشمس sunflower" href="crop-sunflower.html">دوار الشمس</a>
+<a class="cchip" data-sec="field" data-name="فول الصويا soybean" href="crop-soybean.html">فول الصويا</a>
+<a class="cchip" data-sec="field" data-name="قصب السكر sugarcane" href="crop-sugarcane.html">قصب السكر</a>
+<a class="cchip" data-sec="fruit" data-name="الأفوكادو avocado" href="crop-avocado.html">الأفوكادو</a>
+<a class="cchip" data-sec="fruit" data-name="الباباظ papaya" href="crop-papaya.html">الباباظ</a>
+<a class="cchip" data-sec="fruit" data-name="البرقوق plum" href="crop-plum.html">البرقوق</a>
+<a class="cchip" data-sec="fruit" data-name="البطيخ والشمام melon-watermelon" href="crop-melon-watermelon.html">البطيخ والشمام</a>
+<a class="cchip" data-sec="fruit" data-name="التفاح apple" href="crop-apple.html">التفاح</a>
+<a class="cchip" data-sec="fruit" data-name="التين fig" href="crop-fig.html">التين</a>
+<a class="cchip" data-sec="fruit" data-name="التين الشوكي pricklypear" href="crop-pricklypear.html">التين الشوكي</a>
+<a class="cchip" data-sec="fruit" data-name="الجوافة guava" href="crop-guava.html">الجوافة</a>
+<a class="cchip" data-sec="fruit" data-name="الخوخ peach" href="crop-peach.html">الخوخ</a>
+<a class="cchip" data-sec="fruit" data-name="الرمان pomegranate" href="crop-pomegranate.html">الرمان</a>
+<a class="cchip" data-sec="fruit" data-name="الزيتون olive" href="crop-olive.html">الزيتون</a>
+<a class="cchip" data-sec="fruit" data-name="السفرجل quince" href="crop-quince.html">السفرجل</a>
+<a class="cchip" data-sec="fruit" data-name="العنب grape" href="crop-grape.html">العنب</a>
+<a class="cchip" data-sec="fruit" data-name="الفراولة strawberry" href="crop-strawberry.html">الفراولة</a>
+<a class="cchip" data-sec="fruit" data-name="القشطة cherimoya" href="crop-cherimoya.html">القشطة</a>
+<a class="cchip" data-sec="fruit" data-name="الكاكا persimmon" href="crop-persimmon.html">الكاكا</a>
+<a class="cchip" data-sec="fruit" data-name="الكمثرى pear" href="crop-pear.html">الكمثرى</a>
+<a class="cchip" data-sec="fruit" data-name="الكيوي kiwi" href="crop-kiwi.html">الكيوي</a>
+<a class="cchip" data-sec="fruit" data-name="اللوز almond" href="crop-almond.html">اللوز</a>
+<a class="cchip" data-sec="fruit" data-name="المانجو mango" href="crop-mango.html">المانجو</a>
+<a class="cchip" data-sec="fruit" data-name="المشمش apricot" href="crop-apricot.html">المشمش</a>
+<a class="cchip" data-sec="fruit" data-name="الموالح citrus" href="crop-citrus.html">الموالح</a>
+<a class="cchip" data-sec="fruit" data-name="الموز banana" href="crop-banana.html">الموز</a>
+<a class="cchip" data-sec="fruit" data-name="النخيل datepalm" href="crop-datepalm.html">النخيل</a>
+<a class="cchip" data-sec="fruit" data-name="فاكهة محدودة الانتشار minor-fruits" href="crop-minor-fruits.html">فاكهة محدودة الانتشار</a>
+<a class="cchip" data-sec="fruit" data-name="نخيل السايكس cycadpalm" href="crop-cycadpalm.html">نخيل السايكس</a>
   </div>
   <div class="empty" id="empty">مفيش محصول بالاسم ده. جرّب اسم تاني أو اختار قسم مختلف.</div>
   <div class="pager" id="pager"></div>
@@ -604,7 +251,7 @@
 
 <script>
 (function(){
-  var PER=12,grid=document.getElementById('cgrid'),cards=[].slice.call(grid.children),
+  var PER=24,grid=document.getElementById('cgrid'),cards=[].slice.call(grid.children),
       pager=document.getElementById('pager'),empty=document.getElementById('empty'),
       q=document.getElementById('cq'),pills=document.getElementById('pills'),
       sec='all',page=1;
@@ -634,36 +281,6 @@
 })();
 </script>
 
-<script>
-(function(){
-  var grid=document.getElementById('cgrid'),q=document.getElementById('cq'),
-      btn=document.getElementById('cpick-btn'),panel=document.getElementById('cpick-panel'),
-      list=document.getElementById('cpick-list');
-  if(!grid||!q||!btn||!panel||!list)return;
-  var cards=[].slice.call(grid.children),names=[];
-  cards.forEach(function(c){var h=c.querySelector('h3');var n=h?h.textContent.trim():'';if(n&&names.indexOf(n)<0)names.push(n);});
-  names.sort(function(a,b){return a.localeCompare(b,'ar');});
-  names.forEach(function(n){
-    var b=document.createElement('button');b.type='button';b.className='cpick-item';b.textContent=n;
-    b.addEventListener('click',function(){
-      var all=document.querySelector('#pills .pl[data-f="all"]');if(all)all.click();
-      q.value=n;q.dispatchEvent(new Event('input',{bubbles:true}));
-      close();
-      setTimeout(function(){
-        var shown=cards.filter(function(c){return c.style.display!=='none';})[0];
-        (shown||grid).scrollIntoView({behavior:'smooth',block:'center'});
-      },80);
-    });
-    list.appendChild(b);
-  });
-  function open(){panel.hidden=false;btn.setAttribute('aria-expanded','true');}
-  function close(){panel.hidden=true;btn.setAttribute('aria-expanded','false');}
-  btn.addEventListener('click',function(e){e.stopPropagation();panel.hidden?open():close();});
-  document.addEventListener('click',function(e){if(!panel.hidden&&!e.target.closest('.cpick'))close();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
-  if(location.hash==='#cpick')open();
-})();
-</script>
 
 </body>
 </html>
