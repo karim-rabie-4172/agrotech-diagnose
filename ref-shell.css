@@ -269,3 +269,20 @@ svg{display:block}
 }
 
 @media (max-width:1559px){ .nv{display:none} }
+.hero-ph{background:#E9EFE2 url(images/hero-home.webp) center 55%/cover no-repeat}
+
+@media (max-width:600px){
+  .hd .row{flex-wrap:wrap;gap:6px 8px;padding:6px 0}
+  .brand b{font-size:13px}
+  .brand img{width:32px;height:32px}
+  .hgo{display:none}
+  .cta{display:none}
+  .hcam{order:2;width:30px;height:30px}
+  .hcam svg{width:14px;height:14px}
+  .hwx{order:3;height:28px;padding:0 8px;font-size:11px;gap:4px;margin-inline-start:auto}
+  .hwx svg{width:13px;height:13px}
+  .hmenu{order:4;width:32px;height:32px}
+  .hsearch{order:5;width:100%;margin-top:2px;height:34px;padding:2px}
+  .hsearch input{font-size:11.5px}
+  .hsearch button{width:28px;height:28px}
+}
