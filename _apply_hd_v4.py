@@ -29,6 +29,8 @@ def guess(f):
 def patch(f):
     s=io.open(f,encoding='utf-8').read()
     if 'hd-v3' in s: return 'already'
+    # الصفحات اللي مبنية على ref-shell.css ليها هيدرها الخاص — منلمسهاش
+    if os.path.basename(f) == 'crops.html' and 'ref-shell.css' in s: return 'skip-own-header'
     m=re.search(r'<header\b[^>]*class="[^"]*hd[^"]*"[^>]*>.*?</header>',s,re.S)
     if not m:
         m=re.search(r'<header\b[^>]*>.*?</header>',s,re.S)
