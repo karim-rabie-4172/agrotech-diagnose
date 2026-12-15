@@ -32,7 +32,7 @@ DEFAULTS = {
     "products": {"label": "المستحضرات", "height": 340, "pos": "72% 50%",
                  "images": ["images/heroes-sec/products.webp"]},
     "library": {"label": "المكتبة", "height": 340, "pos": "50% 50%",
-                "images": ["images/heroes-sec/library.webp"]},
+                "images": ["images/heroes-sec/articles.webp"]},
     "search": {"label": "البحث", "height": 330, "pos": "50% 50%",
                "images": ["images/heroes-sec/search.webp"]},
     "articles": {"label": "المقالات", "height": 330, "pos": "68% 50%",
