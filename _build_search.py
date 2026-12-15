@@ -236,7 +236,7 @@ function run(){
 var params = new URLSearchParams(location.search);
 if (params.get('q')) q.value = params.get('q');
 q.addEventListener('input', run);
-document.getElementById('sf').addEventListener('submit', function(ev){ ev.preventDefault(); run(); });
+var sfEl=document.getElementById('sf')||document.querySelector('form.hd-search');if(sfEl){sfEl.addEventListener('submit', function(ev){ ev.preventDefault(); run(); });}
 run();
 </script>
 </body>
