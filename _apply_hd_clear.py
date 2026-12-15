@@ -45,7 +45,7 @@ def move_dayblk(s):
         return s
     blk = m.group(0)
     rest = s[:m.start()] + s[m.end():]
-    for pat in HERO_PHOTO + ('class="page-hero', 'class="hero"', 'class="ph-hero'):
+    for pat in HERO_PHOTO + ('class="page-hero', 'class="hero"', 'class="ph-hero', 'class="phero-band'):
         k = rest.find(pat)
         if k < 0:
             continue
