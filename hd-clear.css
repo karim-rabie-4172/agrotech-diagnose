@@ -1,5 +1,5 @@
 /* ===== الهيدر الشفاف فوق الهيرو — نفس موديل صفحة الطماطم القديم ===== */
-.page-hero,.hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero{padding-top:var(--shellH,120px)}
+.page-hero,.hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero{padding-top:var(--hd-h,130px)}
 .t-hero{padding-top:120px !important}
 
 /* الهيدر جوه .shell-top: شفاف، كلام أبيض، شريط البحث زجاجي */
@@ -42,3 +42,9 @@ body.hd-clear.hd-hero .shell-top{position:fixed !important;top:0 !important}
 
 /* بادج «جديد» مكانه جوه اللينك بدل ما يتقص من فوق */
 body.hd-clear .hd.hd-v3 .hd-nav a .hot{position:static !important; top:auto !important; margin-inline-start:5px !important; vertical-align:middle}
+
+/* ارتفاع الهيدر الفعلي (بيتقاس بالجافاسكربت) */
+body.hd-clear.hd-hero .t-hero{padding-top:var(--hd-h,120px) !important}
+/* صفحات الهيرو الفاتح: الهيدر على شريط غامق مقروء */
+body.hd-clear.hd-dark .shell-top{background:#0A3F26 !important}
+body.hd-clear.hd-dark .shell-top.is-stuck{background:rgba(6,26,14,.9) !important}
