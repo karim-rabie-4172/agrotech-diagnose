@@ -90,32 +90,124 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 </style><style>
 /* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
-</style></head>
+</style><style id="aguni">
+.hsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:var(--ink);outline:none;padding:0 8px}
+.hsearch input::placeholder{color:#8B9884;font-weight:600}
+.hsb{width:30px;height:30px;border-radius:50%;border:0;background:var(--o);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
+.hsb:hover{background:#D9650A}
+.hsb svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.4}
+.hcam{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hcam:hover{background:#F2F6EE}
+.hcam svg{width:17px;height:17px;stroke:#3F6B2C;fill:none;stroke-width:1.9}
+.hgo{height:36px;padding:0 14px;border-radius:999px;background:var(--o);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex:0 0 auto}
+.hgo:hover{background:#D9650A}
+.hgo svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.4}
+.hwx b{font-weight:800}
+.hwx svg{width:16px;height:16px;stroke:#E8710A;fill:none;stroke-width:2}
+.hmenu{width:38px;height:38px;border-radius:10px;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
+.hmenu:hover{background:#F2F6EE}
+.hmenu svg{width:19px;height:19px;stroke:#1E4620;fill:none;stroke-width:2.2;stroke-linecap:round}
+.hd .row{display:flex;align-items:center;gap:16px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;min-width:0}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.brand b{display:block;font-size:16px;line-height:1.15;color:var(--g);font-weight:800}
+.brand i{display:block;font-style:normal;font-size:9px;letter-spacing:1.5px;color:#93A98C;font-weight:700;margin-top:2px}
+.nv{display:flex;align-items:center;gap:20px;font-size:13.5px;font-weight:700;color:#33403A;margin-inline-start:auto}
+.nv a{padding:9px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.nv a:hover{color:var(--g)}
+.nv a.on{color:var(--g);border-bottom-color:var(--o)}
+.cta{height:42px;padding:0 20px;border-radius:999px;background:var(--o);color:#fff;display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:800;white-space:nowrap;flex:0 0 auto;box-shadow:0 6px 16px rgba(232,113,10,.22)}
+.cta:hover{background:#D9650A}
+.cta svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.2}
+@media (max-width:1080px){
+  .nv{gap:14px;font-size:12.5px}
+}
+@media (max-width:760px){
+  .hd .row{flex-wrap:wrap;gap:8px 10px;padding:9px 0}
+  .brand b{font-size:14px}
+  .brand img{width:38px;height:38px}
+  .nv{order:6;width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:2px 6px;font-size:12px;margin:0;padding:2px 0 4px;text-align:center;overflow:visible}
+  .nv a{white-space:nowrap;padding:6px 0;border-bottom:0;justify-content:center}
+  .nv a.on{color:var(--g);font-weight:800}
+  .hgo{order:2;height:32px;padding:0 10px;font-size:11px}
+  .hcam{order:3;width:32px;height:32px}
+  .hcam svg{width:15px;height:15px}
+  .hsearch{order:4;width:100%;margin-top:4px}
+  .cta{order:5}
+  .nv{order:6}
+  .cta{height:36px;padding:0 13px;font-size:11.5px;margin-inline-start:0}
+  .cta svg{width:13px;height:13px}
+}
+@media (max-width:760px){
+  .nv{display:none}
+  .hwx{height:32px;padding:0 10px;font-size:11.5px;order:5}
+  .hmenu{order:6}
+}
+@media (max-width:1559px){
+  .nv{display:none}
+}
+@media (max-width:600px){
+  .hd .row{flex-wrap:wrap;gap:6px 8px;padding:6px 0}
+  .brand b{font-size:13px}
+  .brand img{width:32px;height:32px}
+  .hgo{display:none}
+  .cta{display:none}
+  .hcam{order:2;width:30px;height:30px}
+  .hcam svg{width:14px;height:14px}
+  .hwx{order:3;height:28px;padding:0 8px;font-size:11px;gap:4px;margin-inline-start:auto}
+  .hwx svg{width:13px;height:13px}
+  .hmenu{order:4;width:32px;height:32px}
+  .hsearch{order:5;width:100%;margin-top:2px;height:34px;padding:2px}
+  .hsearch input{font-size:11.5px}
+  .hsearch button{width:28px;height:28px}
+}
+.hwx[hidden]{display:none}
+/* white unified header */
+header.hd,header.hd.hd-v3{background:#fff!important;border-bottom:1px solid #E3E9DF!important;box-shadow:0 1px 2px rgba(30,70,32,.06)!important;position:sticky;top:0;z-index:120}
+header.hd,header.hd .brand,header.hd .brand b,header.hd .brand i{color:#1E4620!important}
+header.hd .agback,header.hd .hcam,header.hd .hmenu{color:#1E4620!important;background:#fff!important;border:1px solid #D7E3D2!important}
+header.hd .hwx{background:#EAF3E4!important;color:#1E4620!important;border:1px solid #CFE0C9!important}
+header.hd .hsearch input{background:#F4F7F1!important;color:#1E4620!important}
+header.hd .hsearch input::placeholder{color:#7B8B7D!important}
+header.hd .cta{background:#E8710A!important;color:#fff!important}
+header.hd .nv{background:#fff!important;border-top:1px solid #EEF3E8!important}
+header.hd .nv a{color:#1E4620!important;border-color:#E1E8DC!important;background:#F4F7F1!important}
+header.hd .nv a.on{background:#1E4620!important;color:#fff!important;border-color:#1E4620!important}
+/* fixed links strip under the header */
+.aglinks{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px;position:sticky;top:0;z-index:119;background:#fff;border-bottom:1px solid #E3E9DF;box-sizing:border-box;width:100%}
+.aglinks a{display:block;text-align:center;padding:7px 4px;font-size:11.5px;font-weight:700;color:#1E4620;text-decoration:none;border-radius:999px;background:#F4F7F1;border:1px solid #E1E8DC;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aglinks a.on{background:#1E4620;color:#fff;border-color:#1E4620}
+@media(min-width:760px){.aglinks{grid-template-columns:repeat(8,minmax(0,1fr))}.aglinks a{font-size:13px}}
+</style>
+</head>
 <body>
 <div class="tb"><div class="wrap">
   <span><b>دليل ٢٠٢٦</b> — ٢٤١٤ مستحضر معتمد — كل البيانات من توصيات لجنة المبيدات</span>
   <a href="diagnose.html">تعرف أكثر</a>
 </div></div>
 
-<header class="hd"><div class="wrap">
-  <div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
-    <a class="brand" href="index.html"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
-    <div class="tools">
-      <a class="icb" href="search.html" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></a>
-      <a class="cta" href="crops.html">اتفحص المحاصيل<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M14 5l-7 7 7 7"/></svg></a>
-    </div>
-  </div>
+<header class="hd"><div class="wrap"><div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
+  <a class="brand" href="index.html"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
+  <form class="hsearch" action="search.html" role="search">
+    <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
+    <button class="hsb" type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
+  </form>
+  <a class="hcam" href="camera.html" aria-label="شخّص من صورة"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+  <a class="hgo" href="crops.html">اصفح المحاصيل <svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+  <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b></b>°م</span>
+  <button class="hmenu" id="hmenu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  
   <nav class="nv">
-    <a href="index.html">الرئيسية</a>
-    <a href="crops.html">المحاصيل</a>
-    <a href="amrad.html">الأمراض</a>
-    <a href="deficiency.html">نقص العناصر</a>
+    <a class="on" href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a href="crops.html">دليل المحاصيل</a>
+    <a href="amrad.html">دليل الأمراض</a>
     <a href="actives.html">المستحضرات</a>
-    <a href="weeds.html">الحشائش<span class="new">جديد</span></a>
-    <a class="on" href="library.html">المكتبة</a>
-    <a href="about.html">عن أجروتك</a>
+    <a href="library.html">المكتبة</a>
+    <a href="#contact">اتصل بنا</a>
   </nav>
-</div></header>
+  <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+</div></div></header><nav class="aglinks" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="deficiency.html">نقص العناصر</a><a href="actives.html">المستحضرات</a><a href="weeds.html">الحشائش</a><a href="library.html" class="on">المكتبة</a><a href="about.html">عن أجروتك</a></nav>
 
 </div>
 <main class="pg"><div class="wrap">
@@ -2471,6 +2563,33 @@ img{display:block;max-width:100%}
     e.preventDefault();
     if(history.length>1){history.back();}
     else{location.href='index.html';}
+  });
+})();
+</script>
+<script id="aguni-js">
+(function(){
+  var d=document.getElementById('drw'),b=document.getElementById('hmenu');
+  if(d&&b){b.addEventListener('click',function(){d.classList.add('open');b.setAttribute('aria-expanded','true');});
+    d.addEventListener('click',function(e){if(e.target.closest('[data-close]')){d.classList.remove('open');b.setAttribute('aria-expanded','false');}});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){d.classList.remove('open');b.setAttribute('aria-expanded','false');}});}
+  var w=document.getElementById('hwx');
+  if(w){
+    var KEY='wx-alx',TTL=15*60*1000;
+    function show(t){w.querySelector('b').textContent=Math.round(t);w.hidden=false;}
+    var hit=false;
+    try{var c=JSON.parse(sessionStorage.getItem(KEY)||'null');if(c&&(Date.now()-c.t)<TTL&&typeof c.v==='number'){show(c.v);hit=true;}}catch(e){}
+    if(!hit){
+      fetch('https://api.open-meteo.com/v1/forecast?latitude=31.2001&longitude=29.9187&current=temperature_2m&timezone=Africa%2FCairo')
+        .then(function(r){return r.json();})
+        .then(function(j){var v=j&&j.current&&j.current.temperature_2m;if(typeof v!=='number'){w.hidden=true;return;}
+          try{sessionStorage.setItem(KEY,JSON.stringify({v:v,t:Date.now()}));}catch(e){}show(v);})
+        .catch(function(){w.hidden=true;});
+    }
+  }
+  document.addEventListener('click',function(e){
+    var bk=e.target.closest('.agback'); if(!bk) return;
+    e.preventDefault();
+    if(history.length>1){history.back();}else{location.href='index.html';}
   });
 })();
 </script>
