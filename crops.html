@@ -276,7 +276,7 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 
 <script>
 (function(){
-  var PER=200,grid=document.getElementById('cgrid'),cards=[].slice.call(grid.children).filter(function(c){return c.classList.contains('cchip');}),
+  var PER=200,grid=document.getElementById('cgrid'),cards=[].slice.call(grid.querySelectorAll('.cchip')),
       pager=document.getElementById('pager'),empty=document.getElementById('empty'),
       q=document.getElementById('cq'),pills=document.getElementById('pills'),
       sec='all',page=1;
