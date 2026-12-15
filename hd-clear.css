@@ -28,3 +28,14 @@ body.hd-clear .shell-top.is-stuck{background:rgba(6,26,14,.78) !important;
 /* الصفحات اللي ملهاش صورة هيرو: سكريم غامق بلون القسم عشان الكلام الأبيض يبان */
 body.hd-clear.hd-scrim .shell-top{background:linear-gradient(180deg,#0A3F26 0%,#0A3F26 78%,rgba(10,63,38,0) 100%) !important}
 body.hd-clear.hd-scrim .shell-top.is-stuck{background:rgba(6,26,14,.86) !important}
+
+/* سكريم الهيرو يبقى خفيف جدًا عشان الصورة تبان من ورا الهيدر */
+body.hd-clear .t-hero .scrim{background:linear-gradient(180deg,rgba(0,0,0,.46) 0%,rgba(0,0,0,.20) 55%,rgba(0,0,0,0) 100%) !important}
+body.hd-clear .t-hero:before{background:linear-gradient(115deg,rgba(150,40,30,.30) 0%,rgba(150,40,30,.26) 45%,rgba(150,40,30,.22) 100%) !important}
+/* مسافات الناف بار أوسع شوية جنب البحث */
+body.hd-clear .hd.hd-v3 .hd-nav a{padding:0 7px !important}
+body.hd-clear .shell-top,body.hd-clear .shell-top .bar{background:transparent !important}
+
+/* الصفحات اللي عندها صورة هيرو: الهيرو يبدأ من أول الصفحة والهيدر عايم فوقه */
+body.hd-clear.hd-hero{padding-top:0 !important}
+body.hd-clear.hd-hero .shell-top{position:fixed !important;top:0 !important}
