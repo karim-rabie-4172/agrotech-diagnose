@@ -2,7 +2,7 @@
 """كريدت صور الهيرو في فوتر كل صفحة فيها هيرو صورة (شرط الترخيص CC BY-SA)."""
 import glob, io
 
-CREDIT = ('<p class="hero-credits"><b>مصادر صور الهيرو:</b> '
+CREDIT = ('<div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> '
           '<a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> '
           '(<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، '
           '<a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> '
@@ -12,7 +12,7 @@ CREDIT = ('<p class="hero-credits"><b>مصادر صور الهيرو:</b> '
           '<a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> '
           '(<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، '
           '<a href="https://commons.wikimedia.org/wiki/File:Pen_on_a_notebook_(Unsplash).jpg" rel="nofollow">Thomas Martinsen</a> '
-          '(CC0) — عبر ويكيميديا كومنز.</p>')
+          '(CC0) — عبر ويكيميديا كومنز.</p></div>')
 
 SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows')
 
