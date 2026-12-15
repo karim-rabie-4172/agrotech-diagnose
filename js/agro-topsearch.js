@@ -41,7 +41,8 @@
     function sync(){ if(clr) clr.className='ats-x'+(q.value.trim()?' on':''); }
     q.addEventListener('input',sync); sync();
     clr.addEventListener('click',function(){ q.value=''; box.hidden=true; sync(); q.focus(); });
-    function submit(e){ var v=(q.value||'').trim(); if(!v){ if(e)e.preventDefault(); q.focus(); return; } go.href='library.html?q='+encodeURIComponent(v); if(e)e.preventDefault(); location.href=go.href; }
+    var TARGET=window.ATS_TARGET||'library.html?q=';
+    function submit(e){ var v=(q.value||'').trim(); if(!v){ if(e)e.preventDefault(); q.focus(); return; } go.href=TARGET+encodeURIComponent(v); if(e)e.preventDefault(); location.href=go.href; }
     go.addEventListener('click',submit);
     q.addEventListener('keydown',function(e){ if(e.key==='Enter') submit(e); });
     if(window.AgroSearch){ try{ window.AgroSearch.bindSearch({input:q,status:st,results:res,box:box,hint:'اكتب حرفين على الأقل — عربي أو إنجليزي.',prefill:''}); }catch(e){} }

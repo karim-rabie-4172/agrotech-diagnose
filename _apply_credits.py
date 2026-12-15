@@ -10,9 +10,8 @@ CREDIT = ('<div class="wrap"><p class="hero-credits"><b>مصادر صور اله
           '<a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> '
           '(<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، '
           '<a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> '
-          '(<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، '
-          '<a href="https://commons.wikimedia.org/wiki/File:Pen_on_a_notebook_(Unsplash).jpg" rel="nofollow">Thomas Martinsen</a> '
-          '(CC0) — عبر ويكيميديا كومنز.</p></div>')
+          '(<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) '
+          '— عبر ويكيميديا كومنز.</p></div>')
 
 SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows')
 

@@ -110,7 +110,7 @@ def apply_page(f, cfg):
                                                    else x.group(1) + ' hd-trans'), out, count=1)
     out = re.sub(r'<body\b([^>]*?)class="([^"]*)"',
                  lambda x: '<body%sclass="%s"' % (x.group(1), ' '.join(sorted(set(
-                     [c for c in x.group(2).split() if c not in ('hd-dark',)] + ['hd-clear', 'hd-hero'])))),
+                     [c for c in x.group(2).split() if c not in ('hd-dark',)] + ['hd-clear', 'hd-hero', 'hd-gh'])))),
                  out, count=1)
     if out != s:
         io.open(f, 'w', encoding='utf-8').write(out)

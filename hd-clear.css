@@ -197,3 +197,24 @@ body.hd-clear.hd-hero > .ph-hero.gh-hero{margin-top:-40px !important;padding:cal
   .gh-hero .gh-arc.a1{width:380px;height:380px;right:-170px;top:-150px}
   .gh-hero .gh-arc.a2{width:250px;height:250px;right:-90px;top:-80px}
 }
+
+/* ===== موبايل: صف الأقسام يظهر على كل الصفحات (كان بيتشال على صفحات hd-legacy) ===== */
+@media(max-width:1290px){
+  body.hd-gh .hd.hd-v3 > .wrap{grid-template-areas:"top top top" "nav nav nav" "cta search ic" !important}
+  body.hd-gh .hd.hd-v3 .hd-nav{
+    display:flex !important; grid-area:nav !important; align-items:center !important;
+    flex:1 1 100% !important; min-width:0 !important; flex-wrap:nowrap !important;
+    overflow-x:auto !important; overflow-y:hidden !important; white-space:nowrap !important;
+    gap:2px !important; padding:3px 0 6px !important; margin:0 !important; border:0 !important;
+    background:none !important; scrollbar-width:none; -webkit-overflow-scrolling:touch;
+    -webkit-mask-image:linear-gradient(to left,#000 calc(100% - 18px),transparent);
+    mask-image:linear-gradient(to left,#000 calc(100% - 18px),transparent)}
+  body.hd-gh .hd.hd-v3 .hd-nav::-webkit-scrollbar{display:none}
+  body.hd-gh .hd.hd-v3 .hd-nav a{flex:0 0 auto !important; white-space:nowrap !important;
+    font-size:12.5px !important; padding:0 8px !important; line-height:2 !important}
+}
+/* مسافة أمان بين شرائح الهيدر وشريحة الهيرو على الموبايل */
+@media(max-width:620px){
+  body.hd-clear.hd-hero > .ph-hero.gh-hero{padding-top:calc(var(--hd-h,120px) + 34px) !important}
+  .gh-hero .gh-chip{margin:8px auto 14px}
+}
