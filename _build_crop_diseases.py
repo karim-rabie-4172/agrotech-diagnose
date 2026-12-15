@@ -271,7 +271,7 @@ def build(slug):
 <link rel="stylesheet" href="fonts/serif.css?v=1">
 <link rel="stylesheet" href="shop.css?v=3">
 <link rel="stylesheet" href="home-v2.css?v=6">
-<link rel="stylesheet" href="crop-diseases.css?v=4">
+<link rel="stylesheet" href="crop-diseases.css?v=5">
 <link rel="stylesheet" href="shell.css?v=1">
 </head>
 <body class="sr">
