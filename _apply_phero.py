@@ -75,7 +75,7 @@ def build(s, f=''):
 def main():
     stat = {}
     for f in sorted(glob.glob('*.html')):
-        if f.startswith(SKIP) or f == 'index.html':
+        if f.startswith(SKIP) or f in ('index.html','amrad.html','library.html'):
             continue
         s = io.open(f, encoding='utf-8').read()
         out, why = build(s, f)

@@ -23,7 +23,7 @@ def after_shelltop(s):
 res={}
 for f in sorted(glob.glob('*.html')):
     b=os.path.basename(f)
-    if b.startswith(SKIP) or b=='index.html': res['skip']=res.get('skip',0)+1; continue
+    if b.startswith(SKIP) or b in ('index.html','amrad.html','library.html'): res['skip']=res.get('skip',0)+1; continue
     s=io.open(f,encoding='utf-8').read()
     if 'hd-v3' not in s: res['no-v3']=res.get('no-v3',0)+1; continue
     if 'hd-dayblk' in s: res['already']=res.get('already',0)+1; continue
