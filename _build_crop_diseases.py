@@ -103,6 +103,14 @@ CARDS = {
   (2,  'عالي',  'Fusarium mangiferae', 'فطري'),
   (7,  'شديد',  'Lasiodiplodia theobromae', 'بعد الحصاد'),
  ],
+ 'grape': [
+  (4,  'شديد',  'Plasmopara viticola', 'فطري'),
+  (3,  'متوسط', 'Erysiphe necator', 'فطري'),
+  (1,  'شديد',  'Botrytis cinerea', 'فطري'),
+  (2,  'متوسط', 'Elsinoë ampelina', 'فطري'),
+  (5,  'شديد',  'Phyllosticta ampelicida (Guignardia bidwellii)', 'فطري'),
+  (10, 'شديد',  'Lobesia botrana', 'حشرة'),
+ ],
 }
 
 CROPS = {
@@ -194,6 +202,24 @@ CROPS = {
    total_label='مدخل في مكتبة المانجو',
    full_index=('crop-mango.html','الفهرس الكامل لأمراض المانجو — كل المداخل بالصور والمواد الفعالة'),
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('post','بعد الحصاد')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
+ 'grape': dict(
+   cols=3,
+   out='grape-diseases.html', data='data/amrad/grape.json', hero='images/heroes/grape.jpg',
+   hero_credit='صورة الخلفية: كرمة عنب — من أرشيف الموقع',
+   title='أمراض العنب',
+   badge='مكتبة أمراض النبات · الفاكهة',
+   lead='اتعرّف على أهم أمراض العنب وآفاته: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي الكرمة والثمار.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','الفاكهة'),(None,'أمراض العنب')],
+   crop_card=dict(crop_icon='images/heroes/grape.jpg', crop_name='العنب', crop_name_latin='Vitis vinifera',
+                  crop_family='الكرمية', crop_family_latin='Vitaceae'),
+   stats=[('٢٧','مدخل مرض وآفة في مكتبة العنب','M9 12l2 2 4-4'),
+          ('٦','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة العنب',
+   full_index=('crop-grape.html','الفهرس الكامل لأمراض العنب — كل المداخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('fungal','فطري'),('pest','آفات حشرية')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
 }
