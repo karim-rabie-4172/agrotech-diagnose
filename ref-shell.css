@@ -289,3 +289,20 @@ svg{display:block}
 .n{unicode-bidi:isolate;direction:ltr;display:inline-block;font-variant-numeric:tabular-nums}
 .hero-txt .pill{align-self:flex-start}
 .hwx[hidden]{display:none}
+
+/* quick links next to the logo */
+
+/* thin quick-links row under the logo */
+.row-q{flex-wrap:wrap}
+.subnav{order:9;flex:1 0 100%;display:flex;align-items:center;gap:20px;padding:0;margin-top:2px;border-top:1px solid #EEF3E7;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.subnav::-webkit-scrollbar{display:none}
+.subnav a{flex:0 0 auto;font-size:12.5px;font-weight:800;color:#1E4620;text-decoration:none;padding:7px 0 6px;border-bottom:2px solid transparent}
+.subnav a:hover{color:#E8710A}
+.subnav a.on{color:#E8710A;border-bottom-color:#E8710A}
+@media (max-width:760px){.subnav{gap:16px}.subnav a{font-size:12px;padding:6px 0 5px}}
+@media (max-width:600px){.subnav{order:5;gap:15px}.subnav a{font-size:11.5px;padding:6px 0 5px}.hsearch{order:6}}
+
+.subnav .back{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 11px;border-radius:999px;border:1px solid #DDE8D2;background:#F4F8EF;color:#1E4620;font:inherit;font-size:11.5px;font-weight:800;cursor:pointer;position:sticky;inset-inline-start:0;z-index:2}
+.subnav .back:hover{background:#E8710A;border-color:#E8710A;color:#fff}
+.subnav .back svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:2.4}
+.subnav .sep{flex:0 0 auto;width:1px;height:18px;background:#E4EDDB}
