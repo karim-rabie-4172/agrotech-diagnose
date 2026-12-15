@@ -11,11 +11,11 @@ def esc(s): return html.escape(s or '', quote=True)
 PAGES = {
  'disease-tomato-late-blight': dict(
    crop='tomato', idx=8, out='disease-tomato-late-blight.html',
-   title='الندوة المتأخرة', title_en='Late Blight', sci='Phytophthora infestans',
+   title='اللفحة المتأخرة', title_en='Late Blight', sci='Phytophthora infestans',
    sev='شديد', cat='مرض فطري',
    hero_bg='images/heroes/leaf-tomato.jpg',
    hero_credit='صورة الخلفية: Tomato Plant Leaves 02 — Sabina Bajracharya — CC BY-SA 4.0 (Wikimedia Commons)',
-   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('tomato-diseases.html','أمراض الطماطم'),(None,'الندوة المتأخرة')],
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('tomato-diseases.html','أمراض الطماطم'),(None,'اللفحة المتأخرة')],
    parent=('tomato-diseases.html','أمراض الطماطم'),
  ),
 }
@@ -162,7 +162,7 @@ def build(key):
 
         <div class="dp-panel">
           <h2 class="ir-h2" style="font-size:22px">المواد الفعالة المسجّلة</h2>
-          <p class="cd-sub">{ar(len(acts))} مستحضر مسجّل على الطماطم ضد الندوة المتأخرة — الاسم التجاري والمادة الفعالة والجرعة وفترة الأمان زي ما وردوا في توصيات لجنة المبيدات ٢٠٢٦.</p>
+          <p class="cd-sub">{ar(len(acts))} مستحضر مسجّل على الطماطم ضد اللفحة المتأخرة — الاسم التجاري والمادة الفعالة والجرعة وفترة الأمان زي ما وردوا في توصيات لجنة المبيدات ٢٠٢٦.</p>
           <div class="dp-tablewrap">
             <table class="dp-table">
               <thead><tr><th>الاسم التجاري</th><th>المادة الفعالة</th><th>الجرعة</th><th>فترة الأمان</th></tr></thead>
