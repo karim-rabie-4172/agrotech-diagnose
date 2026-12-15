@@ -63,7 +63,7 @@ if __name__=='__main__':
     res={}
     for f in files:
         b=os.path.basename(f)
-        if b.startswith(SKIP) or b=='index.html':
+        if b.startswith(SKIP) or b in ('index.html','about.html','sections.html'):
             res['skipped']=res.get('skipped',0)+1; continue
         r=patch(f); res[r]=res.get(r,0)+1
     print(res,'total',len(files))

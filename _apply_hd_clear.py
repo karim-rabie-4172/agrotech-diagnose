@@ -3,7 +3,7 @@
 بيتشغّل بعد سكربتات البيلد عشان الصفحات المولّدة (زي صفحات المحاصيل) متفقدش التصميم."""
 import io, re, glob, os
 
-SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', 'prev.')
+SKIP = ('preview-', 'index-v2', 'voicetest', 'prev-', 'prev.', 'about.html', 'sections.html')
 HERO_PHOTO = ('class="t-hero', 'class="cd-hero', 'class="crop-hero',
               'class="v2-hero', 'class="ir-hero')
 CSS_LINK = '<link rel="stylesheet" href="hd-clear.css?v=1">\n'
