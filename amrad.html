@@ -208,10 +208,6 @@ header.hd .nv{display:flex;gap:6px;padding:8px 0;flex-wrap:wrap}
 </style>
 <style id="gglass">
 body > .tb{display:none!important}
-.ghero{padding-top:118px}
-
-/* glass header (karim's chosen mockup) */
-.ghero{position:relative;min-height:250px;display:flex;align-items:flex-end;padding:112px 14px 18px;background:linear-gradient(180deg,rgba(6,26,17,.10),rgba(6,26,17,.92)),url(images/heroes/wheat.jpg) center/cover no-repeat}
 .glass{position:fixed;top:0;left:0;right:0;z-index:210;padding:9px 10px 0;transition:background .18s}
 .glass.solid{background:rgba(14,42,27,.97);border-bottom:1px solid rgba(255,255,255,.14)}
 .grow{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
@@ -234,7 +230,13 @@ body > .tb{display:none!important}
 .gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
 .htitle{color:#fff;font-weight:900;font-size:23px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
 .htitle small{display:block;font-size:10.5px;font-weight:700;color:#cfe4d4;margin-bottom:2px}
-body{padding-top:0}
+body.ghashero .ph-hero{padding-top:118px!important}
+body.ghashero .t-hero,body.ghashero .d-hero,body.ghashero .chero{padding-top:182px!important}
+body.ghashero .t-hero,body.ghashero .d-hero{display:block}
+body.ghashero .t-hero > .w,body.ghashero .d-hero > .w{padding-top:56px!important}
+body.ghasband{padding-top:0}
+body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
+body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
 </style>
 </head>
 <body>
