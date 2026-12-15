@@ -111,6 +111,14 @@ CARDS = {
   (5,  'شديد',  'Phyllosticta ampelicida (Guignardia bidwellii)', 'فطري'),
   (10, 'شديد',  'Lobesia botrana', 'حشرة'),
  ],
+ 'cucumber': [
+  (3,  'شديد',  'Pseudoperonospora cubensis', 'فطري'),
+  (2,  'متوسط', 'Erysiphe cichoracearum', 'فطري'),
+  (13, 'شديد',  'Colletotrichum orbiculare', 'فطري'),
+  (5,  'شديد',  'Fusarium oxysporum f. sp. cucumerinum', 'فطري'),
+  (21, 'عالي',  'Cucumber mosaic virus (CMV)', 'فيروسي'),
+  (19, 'عالي',  'Erwinia tracheiphila', 'بكتيري'),
+ ],
 }
 
 CROPS = {
@@ -220,6 +228,24 @@ CROPS = {
    total_label='مدخل في مكتبة العنب',
    full_index=('crop-grape.html','الفهرس الكامل لأمراض العنب — كل المداخل بالصور والمواد الفعالة'),
    cat_order=[('all','كل الأمراض'),('fungal','فطري'),('pest','آفات حشرية')],
+   notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
+ ),
+ 'cucumber': dict(
+   cols=3,
+   out='cucumber-diseases.html', data='data/amrad/cucumber.json', hero='images/heroes/cucumber.jpg',
+   hero_credit='صورة الخلفية: نبات الخيار — من أرشيف الموقع',
+   title='أمراض الخيار',
+   badge='مكتبة أمراض النبات · الخضر',
+   lead='اتعرّف على أهم أمراض الخيار في الحقل والصوب: الأعراض، المسبب، وخطوات المكافحة المتكاملة اللي بتحمي النبات والثمار.',
+   crumb=[('index.html','الرئيسية'),('amrad.html','مكتبة أمراض النبات'),('crops.html','الخضر'),(None,'أمراض الخيار')],
+   crop_card=dict(crop_icon='images/heroes/cucumber.jpg', crop_name='الخيار', crop_name_latin='Cucumis sativus',
+                  crop_family='القرعية', crop_family_latin='Cucurbitaceae'),
+   stats=[('٤٢','مدخل مرض وآفة في مكتبة الخيار','M9 12l2 2 4-4'),
+          ('٦','أمراض رئيسية موثّقة هنا','M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z'),
+          ('٢٠٢٦','توصيات لجنة المبيدات','M4 20V10M10 20V4M16 20v-7M22 20H2')],
+   total_label='مدخل في مكتبة الخيار',
+   full_index=('crop-cucumber.html','الفهرس الكامل لأمراض الخيار — كل المداخل بالصور والمواد الفعالة'),
+   cat_order=[('all','كل الأمراض'),('fungal','فطري'),('bacterial','بكتيري'),('viral','فيروسي')],
    notes='كل كارت مبني على بيانات موثّقة في الموقع: الأعراض والمكافحة من المراجع، والمواد الفعالة والجرعات من توصيات لجنة المبيدات ٢٠٢٦.',
  ),
 }
