@@ -43,3 +43,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+    # Restore the standalone crop directory after the shared page transforms.
+    if os.path.abspath(ROOT) == os.getcwd() and os.path.isfile("_build_crops_pro.py"):
+        import runpy
+        runpy.run_path("_build_crops_pro.py", run_name="__main__")
