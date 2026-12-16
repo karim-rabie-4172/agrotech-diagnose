@@ -101,3 +101,22 @@ body.hd-scrim .hd .hd-search input::placeholder{color:rgba(255,255,255,.92)!impo
    over the hero photo; everywhere else the hero starts right under the
    header/chips row. */
 body:not(.hd-clear) :is(.hero,.page-hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero){padding-top:14px!important}
+
+/* ===== شريط التنقل في تلات صفوف: 3 / 3 / 2 — تحت الهيدر من غير تراكب ===== */
+.nv3{display:block!important;flex:1 1 100%!important;width:100%!important;order:99!important;
+  box-sizing:border-box!important;padding:0 0 10px!important;font-size:13.5px!important;
+  font-weight:700!important;color:#33403A!important}
+.nv3 .nv3-r{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  column-gap:10px!important;row-gap:0!important;align-items:center!important;width:100%!important}
+.nv3 a{display:flex!important;align-items:center!important;gap:5px!important;min-width:0!important;
+  padding:6px 2px!important;border-bottom:2px solid transparent!important;color:inherit!important;
+  text-decoration:none!important;white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important}
+.nv3 a:hover{color:#1E4620!important}
+.nv3 a.on{color:#1E4620!important;border-bottom-color:#E8710A!important}
+.nv3 a .new,.nv3 a .hot{font-size:9.5px!important;font-weight:800!important;color:#fff!important;
+  background:#E8710A!important;border-radius:999px!important;padding:1px 6px!important;
+  position:static!important;flex:0 0 auto!important}
+@media(max-width:760px){
+  .nv3{font-size:12.5px!important;padding-bottom:6px!important}
+  .nv3 a{padding-block:7px!important}
+}
