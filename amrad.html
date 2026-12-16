@@ -171,6 +171,19 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <div class="fg-zoom" id="fg-zoom"><button type="button" id="fg-close">إغلاق ✕</button><img src="" alt="" loading="lazy" decoding="async"></div>
 </main>
 
+<section id="dl-libs" aria-label="مكتبات الأمراض والآفات">
+<style>
+#dl-libs{background:#F4F9EE;border-top:1px solid #E3E9DC;padding:26px 14px}
+#dl-libs .dl-in{max-width:1180px;margin:0 auto}
+#dl-libs h2{margin:0 0 6px;color:#1E4620;font-size:19px;font-weight:900;text-align:center}
+#dl-libs p.dl-sub{margin:0 0 16px;color:#5A6B55;font-size:13.5px;text-align:center}
+#dl-libs .dl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#dl-libs a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:14px;background:#fff;border:1px solid #DDE8D2;color:#1E4620;font-weight:900;font-size:14px;text-decoration:none;text-align:center}
+#dl-libs a:hover,#dl-libs a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}
+@media(max-width:760px){#dl-libs .dl-grid{grid-template-columns:1fr 1fr;gap:9px}#dl-libs a{height:44px;font-size:12.5px}}
+</style>
+<div class="dl-in"><h2>مكتبات الأمراض والآفات بالتفصيل</h2><p class="dl-sub">مكتبة مستقلة لكل محصول: الأعراض بالصور، برنامج المكافحة، والمواد الفعالة المسجّلة.</p><div class="dl-grid"><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></div>
+</section>
 <footer class="ft"><div class="wrap">
   <div class="cols">
     <div>
@@ -514,5 +527,5 @@ img{display:block;max-width:100%}
 </script>
 <!-- pro-links -->
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>
-<nav class="pro-links" aria-label="النسخ الاحترافية"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div></nav>
+<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
 </body></html>
