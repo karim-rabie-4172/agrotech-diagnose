@@ -41,7 +41,7 @@ def build(anchors):
     for row in rows:
         if not row:
             continue
-        out.append('  <div class="nv3-r">')
+        out.append('  <div class="nv3-r" style="--n:%d">' % len(row))
         for a in row:
             out.append('    ' + re.sub(r'\s+', ' ', a.strip()))
         out.append('  </div>')
