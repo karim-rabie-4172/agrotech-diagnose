@@ -63,12 +63,18 @@
 .hero-txt .kmark b{display:block;font-family:'Rubik',system-ui,-apple-system,sans-serif;font-weight:900;line-height:1;letter-spacing:.02em;font-size:clamp(34px,5.6vw,78px);white-space:nowrap;background-image:url(images/heroes/beans.jpg);background-size:cover;background-position:center 50%;background-repeat:no-repeat;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-inline-end:.02em}
 @media(max-width:600px){.hero-txt .kmark{margin:0 0 14px;text-align:center}.hero-txt .kmark b{font-size:11.8vw;letter-spacing:.01em;padding-inline-end:.01em}}
 
-/* ===== صفحة دليل المحاصيل: هيرو فاتح زي الرئيسية ===== */
-.hero{background:linear-gradient(160deg,#F7FBF2 0%,#F2F8EA 55%,#FBFDF8 100%)}
-.hero .hero-in{display:block}
-.hero .hero-txt{display:block;background:none;padding:30px 0 34px;border-radius:0}
-.hero .hero-txt .lead{max-width:62ch}
-@media(max-width:900px){.hero .hero-txt{padding:18px 0 22px}.hero .hero-txt .lead{max-width:none}}
+/* ===== أزرار الهيرو ===== */
+.btns{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.b1{height:46px;padding:0 22px;border-radius:999px;background:var(--g);color:#fff;display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:800;text-decoration:none}
+.b1:hover{background:var(--g2)}
+.b1 svg{width:16px;height:16px;stroke:#fff;fill:none}
+.b2{height:46px;padding:0 20px;border-radius:999px;border:1.5px solid #CBDCC0;background:#fff;color:var(--g);display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:800;text-decoration:none}
+.b2:hover{background:#F3F8EF}
+.b2 svg{width:16px;height:16px;stroke:var(--g);fill:none}
+/* صورة المحصول في ناحية الهيرو الشمال زي الرئيسية */
+.hero .hero-ph{background-image:url(images/heroes/tomato.jpg)}
+@media(max-width:760px){.btns{margin-top:16px}.b1,.b2{height:42px;font-size:12.5px}}
+@media(max-width:600px){.btns{flex-direction:column;align-items:stretch;gap:8px}.b1,.b2{justify-content:center;height:44px;font-size:13px}}
 
 </style>
 
@@ -176,21 +182,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
     <button class="hsb" type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
   </form>
-  <a class="hcam" href="camera.html" aria-label="شخّص من صورة"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
-  <a class="hgo" href="crops.html">اصفح المحاصيل <svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
-  <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b></b>°م</span>
   <button class="hmenu" id="hmenu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  
-  <nav class="nv">
-    <a href="index.html">الرئيسية</a>
-    <a href="about.html">من نحن</a>
-    <a class="on" href="crops.html">دليل المحاصيل</a>
-    <a href="amrad.html">دليل الأمراض</a>
-    <a href="actives.html">المستحضرات</a>
-    <a href="library.html">المكتبة</a>
-    <a href="#contact">اتصل بنا</a>
-  </nav>
-  <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
 </div></div></header>
 
 
@@ -201,7 +193,12 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     <span class="pill"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg>أجروتك</span>
     <h1>دليل المحاصيل</h1>
     <p class="lead">دليلك لأهم المحاصيل الزراعية في مصر: أمراضها وآفاتها وأعشابها ونقص العناصر، ودليل زراعة لكل محصول.</p>
+    <div class="btns">
+      <a class="b1" href="#cgrid">اصفح المحاصيل <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+      <a class="b2" href="https://wa.me/201101871185"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h3l2 5-2.5 1.5a12 12 0 0 0 5 5L16 12l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 5 5.2A2 2 0 0 1 7 3Z"/></svg>اطلب استشارة مجانية</a>
+    </div>
   </div>
+  <div class="hero-ph"><div class="shade"></div></div>
 </div></div></section>
 
 <section class="pg"><div class="wrap">
