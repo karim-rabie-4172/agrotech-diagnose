@@ -80,18 +80,24 @@ body.hd-scrim .hd .hd-search input::placeholder{color:rgba(255,255,255,.92)!impo
 
 /* ---- desktop: the header field is wide enough for the whole placeholder ---- */
 @media(min-width:761px){
-  .hsearch{width:290px}
+  .hsearch{width:290px!important}
 }
 
 /* ---- the disease-library search gets its own row on phones ---- */
 @media(max-width:760px){
-  .cd-tools{flex-wrap:wrap;gap:8px}
-  .cd-search{flex:1 1 100%}
-  .cd-search input{width:100%}
+  .cd-tools{flex-wrap:wrap!important;gap:8px}
+  .cd-search{flex:1 1 100%!important}
+  .cd-search input{width:100%!important}
 }
 
 /* ---- desktop header: keep the whole placeholder visible ---- */
 @media(min-width:761px){
-  .hd-v3 .hd-search{min-width:150px;max-width:180px}
+  .hd-v3 .hd-search{min-width:150px!important;max-width:180px!important}
   .hd-v3 .hd-search input{padding-inline:10px!important}
 }
+
+/* ---- no dead space above the hero when the header sits in the page flow ----
+   hd-clear pages keep the 130px clearance because there the header floats
+   over the hero photo; everywhere else the hero starts right under the
+   header/chips row. */
+body:not(.hd-clear) :is(.hero,.page-hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero){padding-top:14px!important}
