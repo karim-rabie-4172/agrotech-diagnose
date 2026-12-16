@@ -19,17 +19,7 @@ LINKS = [('crops-pro.html', 'دليل المحاصيل'),
          ('actives-pro.html', 'المواد الفعالة'),
          ('library-pro.html', 'المكتبة')]
 
-STYLE = ('<style>.pro-links{background:#0B2E22;padding:14px 16px}'
-         '.pro-links-in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;'
-         'justify-content:center;gap:8px 10px}'
-         '.pro-links-t{color:#C6D8B6;font-weight:900;font-size:13px}'
-         '.pro-links a{display:inline-flex;align-items:center;height:30px;padding:0 13px;border-radius:999px;'
-         'border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.10);color:#fff;'
-         'font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap}'
-         '.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}'
-         '.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A}'
-         '@media(max-width:600px){.pro-links{padding:12px}.pro-links a{height:28px;padding:0 11px;font-size:11.5px}}'
-         '</style>')
+STYLE = ('<style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>')
 
 
 def block(prefix, current):
