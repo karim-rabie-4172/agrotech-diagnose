@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""شريط تنقل علوي في تلات صفوف على كل صفحات الموقع.
+"""شريط تنقل علوي بـ٣ عناصر بس على كل صفحات الموقع.
 
-الصف الأول: الرئيسية، المحاصيل، الأمراض.
-الصفين التاني والتالت: باقي الأقسام موزّعة بالتساوي (٣ + ٢).
+الرئيسية، المحاصيل، الأمراض — وباقي الأقسام مكانها الفوتر وقوائم الأقسام.
 
 الشريط القديم (nav.nv أو nav.hd-nav) بيتحوّل لـ nav.nv3 في نفس مكانه،
 والاستايل بتاعه في search-glass.css. الرئيسية (index.html) ليها هيدر مختلف
@@ -35,8 +34,7 @@ def build(anchors):
     rest = [a for a in anchors if href_of(a) not in MAIN]
     if len(main) < 3 or not rest:
         return None
-    half = (len(rest) + 1) // 2
-    rows = [main, rest[:half], rest[half:]]
+    rows = [main]
     out = ['<nav class="nv3" aria-label="أقسام الموقع">']
     for row in rows:
         if not row:
