@@ -54,6 +54,7 @@ jobs:
           python3 _ensure_search_glass.py .
           python3 _nav_three_rows.py .
           python3 _card_share.py .
+          python3 _add_srcset.py .
           python3 _link_pro_pages.py .
           python3 _add_canonical.py .
           python3 _noindex_internal.py .
