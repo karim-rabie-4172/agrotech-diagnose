@@ -83,11 +83,13 @@ filter_js='''<script>
   const form=document.querySelector('.cp-search'), q=document.getElementById('pro-query');
   const grid=document.querySelector('.pro-filter-grid'), results=document.querySelector('.pro-filter-status'), more=document.querySelector('.pro-more');
   const cards=[...grid.children], limit=12; let shown=limit;
-  const normalize=s=>s.toLowerCase().normalize('NFD').replace(/[\\u064b-\\u065f\\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').trim();
-  function render(){const v=normalize(q.value); const matched=cards.filter(c=>normalize(c.dataset.search||c.textContent).includes(v));const view=new Set(matched.slice(0,shown));cards.forEach(c=>c.hidden=!view.has(c));more.hidden=shown>=matched.length;results.textContent=v?(matched.length?matched.length.toLocaleString('ar-EG')+' نتيجة':'مفيش نتائج. جرّب كلمة تانية.') : '';}
+  const normalize=s=>window.AgroSearch?window.AgroSearch.norm(s):s.toLowerCase().normalize('NFD').replace(/[\\u064b-\\u065f\\u0670]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').trim();
+  function render(){const v=normalize(q.value); const tokens=v.split(/\\s+/).filter(Boolean); const matched=cards.filter(c=>{const text=normalize(c.dataset.search||c.textContent);return tokens.every(t=>text.includes(t));});const view=new Set(matched.slice(0,shown));cards.forEach(c=>c.hidden=!view.has(c));more.hidden=shown>=matched.length;results.textContent=v?(matched.length?matched.length.toLocaleString('ar-EG')+' نتيجة':'مفيش نتائج. جرّب كلمة تانية.') : '';}
   q.addEventListener('input',()=>{shown=limit;render()});
   form.addEventListener('submit',event=>{event.preventDefault(); render(); document.querySelector('.cp-directory').scrollIntoView({block:'start'});});
-  more.addEventListener('click',()=>{shown+=limit;render();}); render();
+  more.addEventListener('click',()=>{shown+=limit;render();});
+  const pre=new URLSearchParams(location.search).get(grid.closest('.pro-actives')?'a':'q');if(pre)q.value=pre;
+  render();
 })();
 </script>'''
 
@@ -101,10 +103,31 @@ for key,aliases in data('actives-ar').items():
     assert aliases
     href='actives.html?'+urlencode({'a':key})
     active_cards.append(f'<li data-search="{e(" ".join([key,*aliases]))}"><a class="cp-card pro-text-card" href="{e(href)}"><div class="cp-card-info"><h3>{e(aliases[0])}</h3><span class="cp-count" dir="ltr">{e(key)}</span><span class="cp-arrow">{arrow}</span></div></a></li>')
-active_body='<ul class="cp-grid pro-route-cards">'+''.join(active_links)+'</ul>'+directory('ابحث عن المادة الفعالة',active_cards)
-page('actives','المستحضرات والمواد الفعالة','من المادة الفعالة للاسم التجاري','اكتب اسم المادة الفعالة بالعربي أو بالإنجليزي وشوف الأسماء التجارية المتداولة في مصر من جداول الموقع.',active_body,filter_js,search_form=local_search('اسم المادة الفعالة بالعربي أو بالإنجليزي','pro-results'))
+lookup_script='''<script src="js/agro-search.js?v=567"></script><script>
+(() => {
+ const AS=window.AgroSearch, q=document.getElementById('pro-query'), out=document.getElementById('pro-db-results');
+ if(!AS||!q||!out)return;
+ const act=out.dataset.scope==='actives'; let ready=false, handle;
+ function result(){const term=q.value.trim(); if(!ready||AS.norm(term).length<2){out.hidden=true;out.replaceChildren();return;}
+ const r=AS.searchBlock(term,act?{products:false}:undefined);
+ let table='';
+ if(act){const hits=AS.rows(term,400), groups=new Map();for(const row of hits){if(!groups.has(row.active))groups.set(row.active,[]);groups.get(row.active).push(row);}
+ const esc=AS.esc; const title='الأسماء التجارية في جداول الموقع';
+ if(hits.length) table='<h3>'+title+'</h3>'+[...groups.entries()].slice(0,25).map(([name,rows])=>'<details><summary>'+esc(name)+' · '+rows.length.toLocaleString('ar-EG')+'</summary><ul>'+rows.map(row=>'<li><b>'+esc(row.trade)+'</b><span>'+esc(row.crop)+' · '+esc(row.pest)+'</span></li>').join('')+'</ul></details>').join('');
+ }
+ out.innerHTML=table+(r.html||'');out.hidden=!out.innerHTML;}
+ q.addEventListener('input',()=>{clearTimeout(handle);handle=setTimeout(result,220);});
+ document.querySelector('.cp-search').addEventListener('submit',result);
+ AS.load().then(()=>{ready=true;result();}).catch(()=>{});
+})();
+</script>'''
+active_body='<ul class="cp-grid pro-route-cards">'+''.join(active_links)+'</ul>'+directory('ابحث عن المادة الفعالة',active_cards)+'<section class="pro-db-results" id="pro-db-results" data-scope="actives" hidden></section>'+str(a.select_one('.calc-disclaimer'))
+page('actives','المستحضرات والمواد الفعالة','من المادة الفعالة للاسم التجاري','اكتب اسم المادة الفعالة بالعربي أو بالإنجليزي وشوف الأسماء التجارية المتداولة في مصر من جداول الموقع.',active_body,filter_js+lookup_script,search_form=local_search('اسم المادة الفعالة بالعربي أو بالإنجليزي','pro-results'))
 
 lib=BeautifulSoup(read('library.html'),'html.parser'); lib_cards=[]
+extra={}
+for row in data('pesticides'):
+    extra.setdefault('pdf/'+row['file'],[]).extend([row.get('crop',''),row.get('disease',''),*(row.get('actives') or [])])
 section_cards=[]
 for i,x in enumerate(lib.select('a.dis-cta')):
     section_cards.append(card(x.b.get_text(' ',strip=True),'', ['images/home/sec-amrad.webp','images/heroes-sec/products.webp'][i],href=x['href']))
@@ -119,8 +142,11 @@ for i,box in enumerate(lib.select('.lib-card')):
     # Preserve alternate view, download and share targets and filenames from the library.
     actions=''.join(f'<a href="{e(a["href"])}"'+(' download="'+e(a['download'])+'"' if a.has_attr('download') else '')+(' target="_blank" rel="noopener"' if a.get('target')=='_blank' else '')+f'>{e(a.get_text(" ",strip=True))}</a>' for a in links if a is not top and a.get_text(' ',strip=True))
     if actions:alt=alt.replace('</a></li>','</a><div class="pro-lib-actions">'+actions+'</div></li>')
-    if card_id:alt=alt.replace('<li>',f'<li id="{e(card_id)}">',1)
+    search_text=' '.join([title,label,desc.get_text(' ',strip=True) if desc else '',*extra.get(url,[])])
+    alt=alt.replace('<li>',f'<li data-search="{e(search_text)}"'+(f' id="{e(card_id)}"' if card_id else '')+'>',1)
+    if top.get('target')=='_blank':alt=alt.replace('class="cp-card"', 'class="cp-card" target="_blank" rel="noopener"',1)
     if i>=8:alt=alt.replace('height="200"','height="200" loading="lazy"',1)
     lib_cards.append(alt)
-lib_body='<ul class="cp-grid pro-route-cards">'+''.join(section_cards)+'</ul>'+directory('الأدلة والكتب',lib_cards)
-page('library','المكتبة','أدلة ومقالات وكتب','كل كتيّب ومقال عن المحاصيل والأمراض، جاهز للعرض والتحميل.',lib_body,filter_js,search_form=local_search('دوّر على كتاب أو دليل أو محصول','pro-results'))
+lib_shortcuts=''.join(f'<a class="pro-secondary" href="{k}">{v}</a>' for k,v in [('articles.html','المقالات'),('books.html','الكتب والملفات'),('library.html#lib-pests','فهرس الأمراض والآفات'),('rodents.html','القوارض الزراعية')])
+lib_body='<ul class="cp-grid pro-route-cards">'+''.join(section_cards)+'</ul><div class="pro-lib-shortcuts">'+lib_shortcuts+'</div>'+directory('الأدلة والكتب',lib_cards)+'<section class="pro-db-results" id="pro-db-results" data-scope="library" hidden></section>'+str(lib.select_one('.lib-note'))
+page('library','المكتبة','أدلة ومقالات وكتب','كل كتيّب ومقال عن المحاصيل والأمراض، جاهز للعرض والتحميل.',lib_body,filter_js+lookup_script,search_form=local_search('دوّر على كتاب أو دليل أو محصول','pro-results'))

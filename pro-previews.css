@@ -33,3 +33,14 @@
 .cp-page .cp-crop-action{grid-column:1/-1;width:100%;border-radius:8px;background:#235a38;color:white;font-weight:800;text-align:center;padding:6px 5px;font-size:12px;margin-top:4px}
 .cp-page .cp-card:active .cp-crop-action{background:#143923}
 @media(min-width:601px){.cp-page #pro-am-groups .cp-card img{aspect-ratio:2.1}}
+@media(min-width:601px){.cp-page.pro-actives .pro-route-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cp-page .pro-db-results{margin-block-start:24px;padding:17px;border-radius:14px;border:1px solid var(--cp-line);background:#fff;overflow:auto}
+.cp-page .pro-db-results a{text-decoration:underline;color:#225a38}
+.cp-page .pro-db-results table{border-collapse:collapse;width:100%}
+.cp-page .pro-db-results td,.cp-page .pro-db-results th{padding:6px;border:1px solid var(--cp-line);text-align:start;font-size:13px;white-space:normal}
+.cp-page .calc-disclaimer,.cp-page .lib-note{font-size:13px;line-height:1.8;margin-top:18px;color:var(--cp-muted)}
+.cp-page .pro-lib-shortcuts{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.cp-page .pro-db-results details{margin-top:8px;border:1px solid var(--cp-line);border-radius:9px;padding:8px 10px}
+.cp-page .pro-db-results summary{font-weight:800;cursor:pointer}
+.cp-page .pro-db-results ul{list-style:none;margin:5px 0 0;padding:0}
+.cp-page .pro-db-results li{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0;border-bottom:1px solid var(--cp-line);font-size:13px}
