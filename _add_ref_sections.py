@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""يضيف أقسام الريفرنس الجديد للنسختين preview-a / preview-b:
-أشهر أمراض النبات (كروت أفقية) + طرق المكافحة (4 أيقونات) + رأي خبير + أحدث المقالات.
+"""يضيف أقسام الريفرنس الجديد للنسختين preview-a / preview-b — نسخة مخففة ومرتبة:
+أشهر أمراض النبات (6 كروت) + طرق المكافحة (4 أيقونات) + رأي خبير + أحدث المقالات (3).
 كل الداتا حقيقية من data/ (amrad.json / diseases-index.json / daily-articles.json).
 """
 import io
@@ -11,19 +11,19 @@ import sys
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MARK = '<!-- ag:ref-sections -->'
+CSS_S, CSS_E = '/* ag:css-start */', '/* ag:css-end */'
+TB_S, TB_E = '/* ag:tb-css-start */', '/* ag:tb-css-end */'
 
 PICKS = [
     ('اللفحة المتأخرة في البطاطس', 'البطاطس'),
     ('البياض الدقيقى في العنب', 'العنب'),
     ('سوسة النخيل الحمراء', 'النخيل'),
     ('دودة الحشد الخريفية في الذرة', 'الذرة'),
-    ('البياض الزغبي في الخيار', 'الخيار'),
     ('الصدأ الأصفر في القمح', 'القمح'),
     ('(الأنثراكنوز) لفحة الأزهار في المانجو', 'المانجو'),
-    ('نيماتودا تعقد الجذور في بنجر السكر', 'بنجر السكر'),
 ]
 
-ARTICLES = ['whitefly-biotype-actives', 'trichoderma', 'tuta-program', 'water-hardness']
+ARTICLES = ['whitefly-biotype-actives', 'trichoderma', 'water-hardness']
 
 
 def clip(s, n=96):
@@ -49,7 +49,6 @@ def build_cards():
         if not os.path.exists(os.path.join(ROOT, href)):
             sys.exit('missing page: ' + href)
         acts = [a for a in (o.get('actives') or []) if a]
-        treat = ''
         if acts and o['rate']:
             treat = acts[0] + ' — ' + o['rate']
         elif o['rate']:
@@ -59,7 +58,7 @@ def build_cards():
         else:
             treat = o['ctl']
         cards.append(dict(name=o['name'], crop=crop, img=o['img'], href=o['href'],
-                          sym=clip(o['sym'], 104), treat=clip(treat, 70)))
+                          sym=clip(o['sym'], 62), treat=clip(treat, 46)))
     return cards
 
 
@@ -71,78 +70,83 @@ def build_articles():
         href = 'article-%s.html' % aid
         if not os.path.exists(os.path.join(ROOT, href)):
             sys.exit('missing article page: ' + href)
-        out.append(dict(title=a['title'], crop=a['crop'], href=href, lead=clip(a.get('lead', ''), 90)))
+        out.append(dict(title=clip(a['title'], 74), crop=a['crop'], href=href))
     return out
 
 
-CSS = """
-/* ---------- ref sections (diseases / ways / expert / articles) ---------- */
-.ag-sec{padding:58px 0}
+CSS = CSS_S + """
+/* ---------- ref sections: مخفّفة ومساحات أوسع ---------- */
+.ag-sec{padding:86px 0}
+.ag-sec:last-of-type{padding-bottom:76px}
 .ag-dis,.ag-exp{background:var(--bg2)}
 .ag-ways,.ag-arts{background:var(--bg)}
-.ag-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
-.ag-head .tt{max-width:660px}
-.ag-head h2{font-size:clamp(23px,2.5vw,33px);color:#fff;line-height:1.32;margin-top:8px}
+.ag-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.ag-head .tt{max-width:560px}
+.ag-head h2{font-size:clamp(24px,2.6vw,34px);color:#fff;line-height:1.34;margin-top:10px}
 .ag-head h2 em{font-family:'Amiri',Georgia,serif;font-style:normal;color:var(--gold-l);font-weight:700}
-.ag-head p{font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.9}
-.ag-head .viewall{margin-inline-start:auto;font-size:13px;font-weight:900;color:var(--gold-l);display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.ag-head p{font-size:13.5px;color:var(--mut);margin-top:10px;line-height:1.9}
+.ag-head .viewall{margin-inline-start:auto;font-size:13px;font-weight:900;color:var(--gold-l);display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding-bottom:6px}
 .ag-head .viewall svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
-.ag-drow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 14px}
+.ag-drow{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 18px}
 .ag-drow::-webkit-scrollbar{height:6px}
-.ag-drow::-webkit-scrollbar-thumb{background:rgba(201,169,97,.35);border-radius:99px}
-.ag-dc{flex:0 0 272px;scroll-snap-align:start;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s,transform .2s}
+.ag-drow::-webkit-scrollbar-thumb{background:rgba(201,169,97,.32);border-radius:99px}
+.ag-dc{flex:0 0 304px;scroll-snap-align:start;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .2s,transform .2s}
 .ag-dc:hover{border-color:var(--line2);transform:translateY(-3px)}
-.ag-dc .im{position:relative;height:150px;overflow:hidden;background:#0c1712}
-.ag-dc .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
-.ag-dc:hover .im img{transform:scale(1.04)}
-.ag-dc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,16,0) 45%,rgba(10,20,16,.9) 100%)}
-.ag-dc .crop{position:absolute;top:10px;inset-inline-start:10px;z-index:2;font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(8,17,12,.8);border:1px solid var(--line2);border-radius:999px;padding:3px 9px}
-.ag-dc .bd{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
-.ag-dc h3{font-size:14.5px;font-weight:900;color:#fff;line-height:1.55;min-height:45px}
-.ag-dc .ln{font-size:12px;line-height:1.8;color:var(--txt2)}
-.ag-dc .ln b{color:var(--gold-l);font-weight:900}
-.ag-dc .tr{font-size:12px;line-height:1.8;color:var(--gold-l);font-weight:800}
-.ag-dc .tr b{color:var(--gold);font-weight:900}
-.ag-dc .go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:900;color:var(--gold-l)}
-.ag-dc .go svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2.6}
-.ag-wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.ag-w{display:flex;flex-direction:column;gap:10px;padding:20px 18px;border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.ag-dc .im{position:relative;height:126px;overflow:hidden;background:#0c1712}
+.ag-dc .im img{width:100%;height:100%;object-fit:cover}
+.ag-dc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,16,0) 50%,rgba(10,20,16,.92) 100%)}
+.ag-dc .crop{position:absolute;top:11px;inset-inline-start:11px;z-index:2;font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(8,17,12,.82);border:1px solid var(--line2);border-radius:999px;padding:3px 10px}
+.ag-dc .bd{padding:15px 18px 16px;display:flex;flex-direction:column;gap:11px;flex:1}
+.ag-dc h3{font-size:15px;font-weight:900;color:#fff;line-height:1.5}
+.ag-dc .ln,.ag-dc .tr{font-size:12.5px;line-height:1.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag-dc .ln{color:var(--txt2)}
+.ag-dc .tr{color:var(--gold-l);font-weight:800}
+.ag-dc .ln b,.ag-dc .tr b{color:var(--gold);font-weight:900}
+.ag-dc .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;color:var(--gold-l);padding-top:2px}
+.ag-dc .go svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
+.ag-wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ag-w{display:flex;flex-direction:column;gap:14px;padding:26px 22px;border-radius:18px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
 .ag-w:hover{border-color:var(--line2);transform:translateY(-3px)}
-.ag-w .wic{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(201,169,97,.10);border:1px solid var(--line2)}
-.ag-w .wic svg{width:24px;height:24px;stroke:var(--gold-l);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.ag-w b{font-size:14.5px;font-weight:900;color:#fff}
-.ag-w span{font-size:12.5px;line-height:1.85;color:var(--mut)}
-.ag-x{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;padding:26px;border-radius:20px;background:linear-gradient(135deg,rgba(201,169,97,.12),rgba(15,29,22,.9));border:1px solid var(--line2)}
-.ag-x .xav{width:86px;height:86px;border-radius:50%;overflow:hidden;border:1px solid var(--line2);background:#0c1712;display:flex;align-items:center;justify-content:center}
+.ag-w .wic{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(201,169,97,.10);border:1px solid var(--line2)}
+.ag-w .wic svg{width:22px;height:22px;stroke:var(--gold-l);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ag-w b{font-size:14.5px;font-weight:900;color:#fff;line-height:1.4}
+.ag-w span{font-size:12.5px;line-height:1.7;color:var(--mut)}
+.ag-x{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:34px;border-radius:22px;background:linear-gradient(135deg,rgba(201,169,97,.11),rgba(15,29,22,.92));border:1px solid var(--line2)}
+.ag-x .xav{width:78px;height:78px;border-radius:50%;overflow:hidden;border:1px solid var(--line2);background:#0c1712}
 .ag-x .xav img{width:100%;height:100%;object-fit:cover}
-.ag-x h3{font-size:clamp(17px,1.9vw,22px);color:#fff;line-height:1.45;margin-top:6px}
-.ag-x p{font-size:13px;color:var(--txt2);margin-top:8px;line-height:1.9;max-width:62ch}
-.ag-x .xby{font-size:12px;font-weight:900;color:var(--gold-l);margin-top:10px}
-.ag-x .xbtn{height:48px;padding:0 24px;font-size:14px}
-.ag-agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.ag-a{display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.ag-x h3{font-size:clamp(18px,2vw,23px);color:#fff;line-height:1.45;margin-top:8px}
+.ag-x p{font-size:13.5px;color:var(--txt2);margin-top:10px;line-height:1.85;max-width:54ch}
+.ag-x .xby{font-size:12px;font-weight:900;color:var(--gold-l);margin-top:12px}
+.ag-x .xbtn{height:50px;padding:0 26px;font-size:14px}
+.ag-agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ag-a{display:flex;flex-direction:column;gap:12px;padding:24px;border-radius:18px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
 .ag-a:hover{border-color:var(--line2);transform:translateY(-3px)}
-.ag-a .chip{font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(201,169,97,.12);border:1px solid var(--line2);border-radius:999px;padding:3px 9px;align-self:flex-start}
-.ag-a h3{font-size:14px;font-weight:900;color:#fff;line-height:1.6;min-height:66px}
-.ag-a .go{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:900;color:var(--gold-l);margin-top:auto}
-.ag-a .go svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2.6}
+.ag-a .chip{font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(201,169,97,.12);border:1px solid var(--line2);border-radius:999px;padding:3px 10px;align-self:flex-start}
+.ag-a h3{font-size:14.5px;font-weight:900;color:#fff;line-height:1.6}
+.ag-a .go{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;color:var(--gold-l);margin-top:auto}
+.ag-a .go svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
+/* تنفيس عام للأقسام القديمة */
+.svc{padding-top:88px}
+.dash{padding-top:82px}
 @media (max-width:1000px){
-  .ag-wgrid,.ag-agrid{grid-template-columns:repeat(2,1fr)}
-  .ag-x{grid-template-columns:auto 1fr;gap:16px}
+  .ag-wgrid{grid-template-columns:repeat(2,1fr)}
+  .ag-agrid{grid-template-columns:1fr}
+  .ag-x{grid-template-columns:auto 1fr;gap:20px}
   .ag-x .xbtn{grid-column:1/-1;justify-content:center;width:100%}
 }
 @media (max-width:640px){
-  .ag-sec{padding:44px 0}
-  .ag-dc{flex:0 0 250px}
-  .ag-dc .im{height:140px}
-  .ag-wgrid,.ag-agrid{grid-template-columns:1fr}
-  .ag-x{grid-template-columns:1fr;text-align:center;padding:22px 18px}
+  .ag-sec{padding:56px 0}
+  .ag-head{margin-bottom:24px}
+  .ag-head h2{font-size:23px}
+  .ag-dc{flex:0 0 calc(100% - 18px)}
+  .ag-dc .im{height:118px}
+  .ag-wgrid{grid-template-columns:1fr}
+  .ag-w{padding:22px 20px}
+  .ag-x{grid-template-columns:1fr;text-align:center;padding:26px 20px}
   .ag-x .xav{margin:0 auto}
-  .ag-head h2{font-size:22px}
-  .ag-dc h3{min-height:0}
-  .ag-a h3{min-height:0}
+  .ag-a{padding:22px 20px}
 }
-"""
+""" + CSS_E
 
 ARROW = '<svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>'
 
@@ -161,13 +165,13 @@ def sections_html(cards, arts):
 
     ways = [
         ('actives.html', '<path d="M9 3h6v4l4 11a2 2 0 0 1-1.9 2.6H6.9A2 2 0 0 1 5 18L9 7Z"/><path d="M9.6 13h4.8"/>',
-         'المكافحة الكيميائية', 'المادة الفعالة المناسبة للعَرَض، بالجرعة وفترة الأمان المسجّلة.'),
+         'المكافحة الكيميائية', 'المادة الفعالة والجرعة وفترة الأمان.'),
         ('control.html', '<path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/>',
-         'المكافحة الحيوية', 'مستحضرات حيوية وأعداء طبيعية تقلل الاعتماد على المبيد.'),
+         'المكافحة الحيوية', 'مستحضرات حيوية وأعداء طبيعية.'),
         ('camera.html', '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/>',
-         'التشخيص المبكر', 'صورة العَرَض أول ما يظهر توفّر رشة ووقت ومصاري.'),
+         'التشخيص المبكر', 'صورة العَرَض توفّر رشة ووقت.'),
         ('control.html', '<path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7Z"/><path d="m9 12 2 2 4-4"/>',
-         'الوقاية', 'دورة زراعية، تقاوي سليمة، تهوية، وريّ معتدل بلا غرق.'),
+         'الوقاية', 'دورة زراعية وتقاوي سليمة وريّ معتدل.'),
     ]
     w = []
     for href, icon, t, s in ways:
@@ -184,8 +188,8 @@ def sections_html(cards, arts):
   <div class="ag-head">
     <div class="tt"><span class="eyebrow"><i></i> دليل الأمراض</span>
       <h2>أشهر <em>أمراض النبات</em></h2>
-      <p>أعراض وتشخيص وعلاج — من بطاقات الدليل المسجّلة، لكل محصول في مصر.</p></div>
-    <a class="viewall" href="amrad.html">عرض جميع الأمراض %s</a>
+      <p>أعراض وتشخيص وعلاج من بطاقات الدليل.</p></div>
+    <a class="viewall" href="amrad.html">كل الأمراض %s</a>
   </div>
   <div class="ag-drow">
     %s
@@ -196,7 +200,7 @@ def sections_html(cards, arts):
   <div class="ag-head">
     <div class="tt"><span class="eyebrow"><i></i> خطط المكافحة</span>
       <h2>طرق <em>المكافحة</em></h2></div>
-    <a class="viewall" href="control.html">اكتشف خطط المكافحة %s</a>
+    <a class="viewall" href="control.html">خطط المكافحة %s</a>
   </div>
   <div class="ag-wgrid">%s</div>
 </div></section>
@@ -207,7 +211,7 @@ def sections_html(cards, arts):
     <div>
       <span class="eyebrow"><i></i> رأي خبير</span>
       <h3>التشخيص الصح أوفر من رشة غلط</h3>
-      <p>ابعت صورة العَرَض على واتساب، ونرد عليك بالتشخيص والمادة الفعالة والجرعة من بيانات الدليل.</p>
+      <p>ابعت صورة العَرَض على واتساب، ونرد بالتشخيص والجرعة.</p>
       <div class="xby">م. كريم ربيع — مهندس مكافحة آفات، الإسكندرية</div>
     </div>
     <a class="b1 xbtn" href="https://wa.me/201101871185">أرسل صورة الآن %s</a>
@@ -217,8 +221,7 @@ def sections_html(cards, arts):
 <section class="ag-sec ag-arts"><div class="wrap">
   <div class="ag-head">
     <div class="tt"><span class="eyebrow"><i></i> من المكتبة</span>
-      <h2>أحدث <em>المقالات</em></h2>
-      <p>مقالات مكتوبة من بيانات الدليل — مكافحة وتسميد وبرامج رش.</p></div>
+      <h2>أحدث <em>المقالات</em></h2></div>
     <a class="viewall" href="articles.html">كل المقالات %s</a>
   </div>
   <div class="ag-agrid">%s</div>
@@ -226,7 +229,7 @@ def sections_html(cards, arts):
 """ % (ARROW, '\n    '.join(d), ARROW, '\n    '.join(w), ARROW, ARROW, '\n    '.join(a))
 
 
-TB_CSS = """
+TB_CSS = TB_S + """
 .tb{background:#08110c;border-bottom:1px solid rgba(255,255,255,.07);font-size:11.5px;position:relative;z-index:70}
 .tb .in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:38px}
 .tb .r,.tb .l{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
@@ -237,7 +240,7 @@ TB_CSS = """
 .tb .soc a:hover{border-color:var(--gold)}
 .tb .soc svg{width:12px;height:12px}
 @media (max-width:820px){.tb .r{display:none}.tb .in{justify-content:center}}
-"""
+""" + TB_E
 
 TB_HTML = """<div class="tb"><div class="wrap"><div class="in">
   <div class="r">
@@ -257,20 +260,22 @@ TB_HTML = """<div class="tb"><div class="wrap"><div class="in">
 
 def patch(path, add_tb):
     s = io.open(path, encoding='utf-8').read()
+    s = re.sub(re.escape(CSS_S) + r'.*?' + re.escape(CSS_E) + r'\n?', '', s, flags=re.S)
+    s = re.sub(re.escape(TB_S) + r'.*?' + re.escape(TB_E) + r'\n?', '', s, flags=re.S)
     if MARK in s:
-        s = s[:s.index(MARK)]
-        s = s.rstrip() + '\n'
-        # remove old css block too
-        s = re.sub(r'\n/\* ---------- ref sections.*?\n(?=</style>)', '\n', s, flags=re.S)
+        i = s.index(MARK)
+        j = s.index('<footer class="ft">', i)
+        s = s[:i] + s[j:]
     if 'fonts/cairo.css' not in s:
         s = s.replace('<link rel="stylesheet" href="fonts/rubik.css">',
                       '<link rel="stylesheet" href="fonts/rubik.css">\n<link rel="stylesheet" href="fonts/cairo.css">', 1)
-    if '</style>' in s:
-        s = s.replace('</style>', CSS + '</style>', 1)
-    if add_tb and 'class="tb"' not in s:
-        s = s.replace('</style>', TB_CSS + '</style>', 1)
-        s = s.replace('<header class="hd">', TB_HTML + '<header class="hd">', 1)
-        s = s.replace('.hd{position:absolute;top:0;', '.hd{position:absolute;top:38px;', 1)
+    s = s.replace('</style>', CSS + '</style>', 1)
+    if add_tb:
+        if 'class="tb"' not in s:
+            s = s.replace('</style>', TB_CSS + '</style>', 1)
+            s = s.replace('<header class="hd">', TB_HTML + '<header class="hd">', 1)
+        if 'top:38px' not in s:
+            s = s.replace('.hd{position:absolute;top:0;', '.hd{position:absolute;top:38px;', 1)
     s = s.replace('<footer class="ft">', sections_html(CARDS, ARTS) + '\n<footer class="ft">', 1)
     io.open(path, 'w', encoding='utf-8').write(s)
     return path
