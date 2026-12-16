@@ -114,3 +114,7 @@ html body .hd-dayblk summary,html body .hd-dayblk .tx,html body .hd-dayblk .tx b
 .hd-dayblk .tx i,.hd-dayblk .more{color:var(--lh-ink2)!important}
 html body .hd-dayblk .bd{color:var(--lh-ink)!important}
 html body .hd-dayblk .bd a,html body .hd-dayblk .go{color:var(--lh-g2)!important}
+
+.lh-hero--plain{padding:30px 0 28px}
+.lh-hero--plain .lh-lock{margin-top:0}
+.lh-hero--plain .lh-title{margin-top:12px}
