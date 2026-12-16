@@ -132,3 +132,8 @@ body:not(.hd-clear) :is(.hero,.page-hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero){
 
 /* أي لينك بيتحقن في الشريط بالجافاسكريبت يطلع بره التقسيمة التلات صفوف */
 .nv3>a{display:none!important}
+
+/* زرار المشاركة العائم يتشال — الزرار جوه الكارت هو الوحيد */
+#ag-share{display:none!important}
+/* لينك الفيديوهات اللي بيتحقن في الشريط يطلع بره التقسيمة */
+.nv3 a[href="videos.html"]{display:none!important}
