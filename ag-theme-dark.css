@@ -231,3 +231,48 @@ header.hd .brand i{color:var(--ag-gold-l) !important}
 .pager button.on{background:rgba(201,169,97,.22) !important;color:#fff !important;border-color:var(--ag-gold) !important}
 .csearch input{color:var(--ag-txt) !important;background:transparent !important}
 div.wrap:has(> .hero-credits),.hero-credits{background:var(--ag-ink) !important;color:var(--ag-mut) !important}
+
+/* v6 — الهيدر الزجاجي (glass) اللي في معظم صفحات الموقع الحقيقية */
+.glass{background:rgba(8,17,12,.94) !important;border-bottom:1px solid var(--ag-line) !important;box-shadow:none !important}
+.glass .grow{background:transparent !important}
+.glass .gbtn,.glass .glogo,.glass .gtemp{background:var(--ag-bg2) !important;border:1px solid var(--ag-line2) !important;color:var(--ag-gold-l) !important}
+.glass .gbtn svg,.glass .gtemp svg{stroke:var(--ag-gold-l) !important}
+.glass .gbrand b{color:#fff !important}
+.glass .gbrand span{color:var(--ag-gold-l) !important}
+.glass .gsearch{background:var(--ag-bg2) !important;border:1px solid var(--ag-line2) !important;box-shadow:none !important}
+.glass .gsearch svg{stroke:var(--ag-gold) !important}
+.glass .gsearch input{background:transparent !important;color:var(--ag-txt) !important}
+.glass .gsearch input::placeholder{color:var(--ag-mut) !important}
+.glass .gnav{background:transparent !important;border:0 !important}
+.glass .gchip{background:var(--ag-bg2) !important;color:var(--ag-gold-l) !important;border:1px solid var(--ag-line2) !important}
+.glass .gchip.on{background:rgba(201,169,97,.22) !important;color:#fff !important;border-color:var(--ag-gold) !important}
+.glass .gchip:hover{background:rgba(201,169,97,.14) !important;color:#fff !important}
+
+/* v7 — كروت وتبويبات صفحات الأمراض/المكتبة */
+.ct,.prod,.pg,.links a,.am-tab,.am-crop{
+  background:linear-gradient(180deg,var(--ag-panel2),var(--ag-panel)) !important;
+  border-color:var(--ag-line) !important;
+  color:var(--ag-txt) !important;
+}
+.ct b,.ct h3,.ct .nm,.prod b,.pg b{color:#fff !important}
+.ct span,.ct p,.prod span,.pg span{color:var(--ag-txt2) !important}
+.am-tab{color:var(--ag-gold-l) !important;border:1px solid var(--ag-line2) !important}
+.am-tab.on{background:rgba(201,169,97,.22) !important;color:#fff !important;border-color:var(--ag-gold) !important}
+.am-crop{color:var(--ag-gold-l) !important;border:1px solid var(--ag-line2) !important}
+.am-crop[aria-pressed="true"]{background:rgba(201,169,97,.22) !important;color:#fff !important}
+
+/* v8 — كروت اختيار القسم في صفحة الأمراض (button.nv-b) */
+.nv-b{
+  background:linear-gradient(180deg,var(--ag-panel2),var(--ag-panel)) !important;
+  border:1px solid var(--ag-line) !important;
+  color:var(--ag-txt) !important;
+  box-shadow:none !important;
+}
+.nv-b:hover{border-color:var(--ag-gold) !important}
+.nv-b .nm{color:#fff !important}
+.nv-b .ct{
+  background:rgba(201,169,97,.14) !important;
+  color:var(--ag-gold-l) !important;
+  border:1px solid var(--ag-line2) !important;
+}
+.nv-crumbs,.nv-title,.nv-crumbs b{color:var(--ag-txt) !important}
