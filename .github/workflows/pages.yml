@@ -34,6 +34,7 @@ jobs:
           python3 _sitemap_groups.py
           python3 _build_search.py
           python3 _split_library_data.py .
+          python3 _chunk_library_data.py .
           python3 _build_missing_images.py
           KEYS=$(python3 -c "import json,io;d=json.load(io.open('data/crop-content.json',encoding='utf-8'));print(' '.join(k for k in d if isinstance(d[k],dict)))")
           python3 _build_crop_page.py $KEYS
