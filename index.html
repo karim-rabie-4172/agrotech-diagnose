@@ -262,6 +262,12 @@ svg{display:block}
 .n{unicode-bidi:isolate;direction:ltr;display:inline-block;font-variant-numeric:tabular-nums}
 .hero-txt .pill{align-self:flex-start}
 .hwx[hidden]{display:none}
+
+/* ---------- AGROTECH wordmark band (top of page) ---------- */
+.kband{background:#fff;padding:18px 0 4px}
+.kband .wrap{display:flex;align-items:center;justify-content:center}
+.kband b{display:block;font-family:'Rubik',system-ui,-apple-system,sans-serif;font-weight:900;line-height:1;letter-spacing:.08em;font-size:clamp(40px,8vw,110px);white-space:nowrap;background:linear-gradient(95deg,#1E4620 0%,#2A6B2C 32%,#4E8B2E 55%,#C98B12 78%,#E8710A 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-inline-end:.08em}
+@media(max-width:600px){.kband{padding:13px 0 3px}.kband b{font-size:11.2vw;letter-spacing:.045em;padding-inline-end:.045em}}
 </style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
@@ -279,6 +285,8 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
 </style></head>
 <body>
+
+<div class="kband" role="img" aria-label="AGROTECH"><div class="wrap"><b>AGROTECH</b></div></div>
 
 <header class="hd"><div class="wrap"><div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
   <a class="brand" href="index.html"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
