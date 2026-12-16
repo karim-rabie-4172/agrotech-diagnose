@@ -20,7 +20,7 @@ body > .tb{display:none!important}
 .gsearch svg{width:15px;height:15px;flex:0 0 auto}
 .gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#1E4620;outline:none}
 .gsearch input::placeholder{color:#6c7a6c;font-weight:600}
-.gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}@media(max-width:760px){body.ghasband .gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}body.ghasband .gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
+.gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}@media(max-width:760px){body.ghasband .gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}body.ghasband .gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap,body.ghasband>.hero{padding-top:216px!important}}
 .gnav::-webkit-scrollbar{display:none}
 .gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
 .gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
@@ -34,7 +34,7 @@ body.ghashero .ph-hero{--ph-h:430px!important;min-height:430px!important;padding
 body.ghashero .t-hero > .w,body.ghashero .d-hero > .w{padding-top:56px!important}
 body.ghasband{padding-top:0}
 body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
-body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
+body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap,body.ghasband > .hero{padding-top:182px}
 </style>"""
 
 JS = """<script id="gglass-js">
@@ -90,7 +90,7 @@ def chips(f):
         out.append('<a class="gchip%s" href="%s">%s</a>' % (' on' if href==act else '', href, label))
     return ''.join(out)
 
-SKIP=('preview-','index-v2','voicetest','prev-','_one','_rows','about-ref','index_prev','index.html')
+SKIP=('preview-','index-v2','voicetest','prev-','_one','_rows','about-ref','index_prev')
 FILES = sys.argv[1:] or sorted(glob.glob('*.html'))
 done=[];skip=[]
 for f in FILES:
