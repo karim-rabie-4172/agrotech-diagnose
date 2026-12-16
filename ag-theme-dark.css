@@ -276,3 +276,17 @@ div.wrap:has(> .hero-credits),.hero-credits{background:var(--ag-ink) !important;
   border:1px solid var(--ag-line2) !important;
 }
 .nv-crumbs,.nv-title,.nv-crumbs b{color:var(--ag-txt) !important}
+
+/* v9: شعار الهيدر + فوتر الأقسام (fbar/tb) الغامق */
+.glogo{background:transparent!important;border:1px solid rgba(201,169,97,.45)!important;width:34px!important;height:34px!important}
+.glogo img{object-fit:contain!important;padding:3px!important;background:transparent!important}
+.grow{gap:7px!important}
+.gbrand{margin-inline-start:1px!important}
+@media(max-width:600px){.gbrand b{font-size:11.5px!important}.gbrand span{font-size:6.5px!important}}
+.fbar{background:#0b1512!important;color:#cfe0d4!important;border-top:1px solid rgba(201,169,97,.18)!important}
+.fbar .links a{color:#E6D3A3!important}
+.fbar .links a:hover{color:#fff!important}
+.fbar .links .sep{background:rgba(255,255,255,.25)!important}
+.tb{background:#08110c!important;color:#cfe0d4!important;border-color:rgba(201,169,97,.15)!important}
+.tb a,.tb span{color:#cfe0d4!important}
+.tb svg{stroke:#c9a961!important}
