@@ -44,3 +44,8 @@
 .cp-page .pro-db-results summary{font-weight:800;cursor:pointer}
 .cp-page .pro-db-results ul{list-style:none;margin:5px 0 0;padding:0}
 .cp-page .pro-db-results li{display:flex;flex-wrap:wrap;gap:6px;padding:4px 0;border-bottom:1px solid var(--cp-line);font-size:13px}
+/* On mobile a visible last odd card completes the row, including filtered grids. */
+@media(max-width:600px){
+ .cp-page .cp-grid>li:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])){grid-column:1/-1}
+ .cp-page .cp-grid>li:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])) .cp-card>img{aspect-ratio:2.6}
+}
