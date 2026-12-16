@@ -6,42 +6,39 @@
 <title>دليل المحاصيل — اجرو تيك جروب | AgroTech Group</title>
 <meta name="description" content="دليل المحاصيل في اجرو تيك جروب: 68 محصولًا مصريًا، لكل محصول أمراضه وآفاته وأعشابه ونقص العناصر ودليل الزراعة — بقلم م. كريم ربيع.">
 <link rel="stylesheet" href="fonts/rubik.css">
-<link rel="stylesheet" href="fonts/cairo.css">
-<link rel="stylesheet" href="ag-theme-dark.css">
-
 <link rel="stylesheet" href="ref-shell.css">
 
 <style>.pg{padding:26px 0 34px}
 .tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px}
 .pills{display:flex;gap:8px;flex-wrap:wrap;min-width:0}
-.pl{height:36px;padding:0 16px;border-radius:8px;border:1px solid var(--ln);background:#12241b;color:#e8f0e9;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;flex:0 0 auto}
+.pl{height:36px;padding:0 16px;border-radius:8px;border:1px solid var(--ln);background:#fff;color:#22331F;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;flex:0 0 auto}
 .pl.on{background:var(--g);border-color:var(--g);color:#fff}
-.csearch{margin-inline-start:auto;display:flex;align-items:center;gap:6px;background:#12241b;border:1px solid var(--ln);border-radius:999px;padding:3px 6px 3px 3px;width:280px}
+.csearch{margin-inline-start:auto;display:flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--ln);border-radius:999px;padding:3px 6px 3px 3px;width:280px}
 .csearch input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:12.5px;font-weight:600;padding:0 8px;outline:none}
 .csearch button{width:30px;height:30px;border-radius:50%;border:0;background:var(--o);display:flex;align-items:center;justify-content:center;cursor:pointer}
 .csearch svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.2}
 .cgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:stretch}
-.cc{border:1px solid var(--ln);border-radius:12px;background:#12241b;overflow:hidden;display:flex;flex-direction:column;height:100%}
-.cc .top{position:relative;height:132px;background:#12241b}
+.cc{border:1px solid var(--ln);border-radius:12px;background:#fff;overflow:hidden;display:flex;flex-direction:column;height:100%}
+.cc .top{position:relative;height:132px;background:#EEF3E8}
 .cc .top img{width:100%;height:100%;object-fit:cover}
-.cc .noimg{display:block;width:100%;height:100%;background:linear-gradient(135deg,#12241b,#12241b)}
+.cc .noimg{display:block;width:100%;height:100%;background:linear-gradient(135deg,#EAF1E2,#DCE8CF)}
 .cc .chip{position:absolute;top:9px;inset-inline-start:9px;color:#fff;font-size:10.5px;font-weight:800;padding:3px 9px;border-radius:6px}
 .cc .chip.g{background:#3F6B2C}.cc .chip.o{background:#E8710A}.cc .chip.d{background:#8A6D1F}
 .cc h3{font-size:15.5px;font-weight:900;margin:11px 13px 6px}
 .cc .meta{list-style:none;margin:0 13px;padding:0;display:flex;flex-direction:column;gap:5px}
-.cc .meta li{display:flex;align-items:flex-start;gap:7px;font-size:11.5px;color:#e8f0e9;line-height:1.6}
-.cc .meta .mi{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:#12241b;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.cc .meta .mi svg{width:11px;height:11px;stroke:#e0745f;fill:none;stroke-width:2}
-.cc .meta b{color:#e8f0e9;font-weight:800}
-.cc .ds span{color:#e8f0e9;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cc .meta li{display:flex;align-items:flex-start;gap:7px;font-size:11.5px;color:#4C5B46;line-height:1.6}
+.cc .meta .mi{flex:0 0 auto;width:19px;height:19px;border-radius:50%;background:#EEF5E6;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.cc .meta .mi svg{width:11px;height:11px;stroke:#3F6B2C;fill:none;stroke-width:2}
+.cc .meta b{color:#16281A;font-weight:800}
+.cc .ds span{color:#5A6852;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cc .go{margin:11px 13px 13px;height:36px;border-radius:8px;background:var(--g);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:6px;margin-top:auto}
 .cc .go:hover{background:#16351A}
 .cc .go svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.4}
 .pager{display:flex;align-items:center;justify-content:center;gap:7px;margin-top:22px}
-.pager button{min-width:34px;height:34px;border-radius:8px;border:1px solid var(--ln);background:#12241b;color:#e8f0e9;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;padding:0 8px}
+.pager button{min-width:34px;height:34px;border-radius:8px;border:1px solid var(--ln);background:#fff;color:#22331F;font:inherit;font-size:12.5px;font-weight:800;cursor:pointer;padding:0 8px}
 .pager button.on{background:var(--g);border-color:var(--g);color:#fff}
 .pager button[disabled]{opacity:.45;cursor:default}
-.empty{padding:40px 0;text-align:center;color:#e8f0e9;font-size:13.5px;display:none}
+.empty{padding:40px 0;text-align:center;color:#5A6852;font-size:13.5px;display:none}
 @media (max-width:1000px){.cgrid{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){
   .cgrid{grid-template-columns:1fr;gap:11px}
@@ -59,7 +56,7 @@
 .ph-hero{--ph-h:330px;display:flex;align-items:flex-end;min-height:var(--ph-h);background-size:cover;background-position:center;background-repeat:no-repeat}
 .ph-hero .pw{width:100%;max-width:1180px;margin:0 auto;padding:26px 20px 30px}
 .ph-hero h1{color:#fff;font-size:clamp(26px,4vw,44px);line-height:1.25;margin:0;font-weight:900;text-shadow:0 2px 10px rgba(0,0,0,.35)}
-.ph-hero .ph-kick{display:inline-block;color:#fff;background:rgba(18,36,27,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:700;margin:0 0 10px}
+.ph-hero .ph-kick{display:inline-block;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:3px 12px;font-size:12px;font-weight:700;margin:0 0 10px}
 @media(max-width:600px){.ph-hero{--ph-h:220px}.ph-hero .pw{padding:18px 14px 20px}.ph-hero h1{font-size:26px}}
 
 
@@ -73,72 +70,32 @@
 
 /* دليل المحاصيل: أزرار محاصيل خفيفة بدل الكروت الكبيرة */
 .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px}
-.cchip{display:flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #22352b;border-radius:999px;background:#12241b;color:#e8f0e9;font-size:13.5px;font-weight:700;line-height:1.4;text-decoration:none;transition:background .16s,border-color .16s,color .16s}
+.cchip{display:flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #E3E9DC;border-radius:999px;background:#fff;color:#2A5C2C;font-size:13.5px;font-weight:700;line-height:1.4;text-decoration:none;transition:background .16s,border-color .16s,color .16s}
 .cchip::before{content:"";width:6px;height:6px;border-radius:50%;background:#E8710A;opacity:.55;flex:0 0 auto}
-.cchip:hover,.cchip:focus-visible{background:#12241b;border-color:#22352b;color:#e8f0e9;outline:none}
+.cchip:hover,.cchip:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
 @media(max-width:600px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cchip{padding:10px 12px;font-size:12.5px}}
 
-.cgh{grid-column:1/-1;margin:10px 2px 0;font-size:15px;font-weight:900;color:#e8f0e9}
+.cgh{grid-column:1/-1;margin:10px 2px 0;font-size:15px;font-weight:900;color:#1E4620}
 @media(max-width:600px){.cgh{font-size:14px;margin:8px 2px 0}}
 
 /* أقسام المحاصيل: ٣ زراير بتفتح وتقفل */
 .cgrid{display:block}
-.cacc{border:1px solid #22352b;border-radius:14px;background:#12241b;margin-bottom:10px;overflow:hidden}
-.cacc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:13px 16px;font-size:14px;font-weight:900;color:#e8f0e9}
+.cacc{border:1px solid #E3E9DC;border-radius:14px;background:#fff;margin-bottom:10px;overflow:hidden}
+.cacc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:13px 16px;font-size:14px;font-weight:900;color:#1E4620}
 .cacc summary::-webkit-details-marker{display:none}
-.cacc summary b{font-size:11.5px;font-weight:800;color:#e8f0e9;background:#12241b;border:1px solid #22352b;border-radius:999px;padding:2px 8px}
-.cacc summary svg{width:16px;height:16px;margin-inline-start:auto;color:#e8f0e9;transition:transform .18s}
+.cacc summary b{font-size:11.5px;font-weight:800;color:#2A5C2C;background:#F4F9EE;border:1px solid #E3E9DC;border-radius:999px;padding:2px 8px}
+.cacc summary svg{width:16px;height:16px;margin-inline-start:auto;color:#2A5C2C;transition:transform .18s}
 .cacc[open] summary svg{transform:rotate(180deg)}
-.cacc[open] summary{border-bottom:1px solid #22352b;background:#12241b}
+.cacc[open] summary{border-bottom:1px solid #EEF3E8;background:#FBFDF8}
 .cacc-body{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;padding:12px}
 @media(max-width:600px){.cacc-body{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:10px}}
 header .hsearch{display:none}
-.ph-hero .ph-lead{color:#EAF3E4;font-size:13.5px;line-height:1.9;margin:8px 0 0;max-width:640px}
-@media(max-width:600px){.ph-hero .ph-lead{font-size:12.5px;line-height:1.8}}
-
-/* شريط اللينكات ظاهر وثابت في الهيدر */
-.hd .nv{display:flex!important;gap:6px;overflow-x:auto;white-space:nowrap;padding:8px 14px;border-top:1px solid rgba(255,255,255,.14);background:rgba(8,40,24,.55);scrollbar-width:none}
-.hd .nv::-webkit-scrollbar{display:none}
-.hd .nv a{flex:0 0 auto;padding:7px 13px;border-radius:999px;font-size:12.5px;font-weight:800;color:#EAF3E4;text-decoration:none;border:1px solid rgba(255,255,255,.18)}
-.hd .nv a.on{background:#E8710A;border-color:#E8710A;color:#fff}
-.hd .nv a:hover{background:rgba(18,36,27,.14)}
-header.hd{background:#0E2A1B;position:sticky;top:0;z-index:120}
-
-.aglinks{position:sticky;top:0;z-index:119;display:flex;gap:6px;overflow-x:auto;white-space:nowrap;padding:8px 14px;background:#0E2A1B;border-top:1px solid rgba(255,255,255,.12);scrollbar-width:none}
-.aglinks::-webkit-scrollbar{display:none}
-.aglinks a{flex:0 0 auto;padding:7px 13px;border-radius:999px;font-size:12.5px;font-weight:800;color:#EAF3E4;text-decoration:none;border:1px solid rgba(255,255,255,.18)}
-.aglinks a.on{background:#E8710A;border-color:#E8710A;color:#fff}
-header.hd ~ .hmenu,.hd ~ .hmenu,body > .hmenu{display:none!important}
-
-.aglinks{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px;overflow:visible!important;white-space:normal!important;border-top:1px solid rgba(255,255,255,.14)}
-.aglinks a{display:block;text-align:center;padding:7px 4px;font-size:11.5px;font-weight:700;color:#EAF3E4;text-decoration:none;border-radius:999px;background:rgba(18,36,27,.07);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.aglinks a.on{background:#E8710A;color:#fff}
-@media(min-width:760px){.aglinks{grid-template-columns:repeat(8,minmax(0,1fr))}.aglinks a{font-size:13px}}
-/* attribution block sits inside the footer look, not after it */
-.hero-credits{background:#12241b!important;color:#e8f0e9!important;margin:0!important;padding:12px 14px!important;font-size:11px!important;line-height:1.9!important;text-align:center;border-top:1px solid #22352b}
-.hero-credits a{color:#e8f0e9!important;text-decoration:underline}
-div.wrap:has(> .hero-credits){background:#12241b!important;max-width:none!important;padding:0!important}
-
-/* white header per karim's request:same as home */
-header.hd{background:#12241b!important;border-bottom:1px solid #22352b!important;box-shadow:0 1px 2px rgba(30,70,32,.06)}
-header.hd,header.hd .brand,header.hd .brand b,header.hd .brand i{color:#e8f0e9!important}
-header.hd .agback,header.hd .hcam,header.hd .hmenu{color:#e8f0e9!important;background:#12241b!important;border:1px solid #22352b!important}
-header.hd .hwx{background:#12241b!important;color:#e8f0e9!important;border:1px solid #22352b!important}
-header.hd svg{stroke:currentColor;color:inherit}
-header.hd .hsearch input{background:#12241b!important;color:#e8f0e9!important;border-color:#22352b!important}
-header.hd .hsearch input::placeholder{color:#e8f0e9!important}
-header.hd .cta{background:#E8710A!important;color:#fff!important;border-color:#E8710A!important}
-header.hd .cta svg{color:#fff!important}
-/* nav strip white with dark text, green active pill */
-.aglinks{background:#12241b!important;border-bottom:1px solid #22352b!important}
-.aglinks a{background:#12241b!important;color:#e8f0e9!important;border:1px solid #22352b}
-.aglinks a.on{background:#1E4620!important;color:#fff!important;border-color:#1E4620!important}
 </style>
 <style>
-.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(18,36,27,.92);color:#e8f0e9;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
-.agback:hover,.agback:focus-visible{background:#12241b;border-color:#22352b;color:#e8f0e9;outline:none}
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
 .agback svg{width:13px;height:13px}
-.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(18,36,27,.92)}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
 @media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
 </style><style>
 /* هيدر ثابت في كل الصفحات */
@@ -148,95 +105,53 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 </style><style>
 /* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
-</style><style id="gglass">
-body > .tb{display:none!important}
-.glass{position:fixed;top:0;left:0;right:0;z-index:210;padding:9px 10px 0;transition:background .18s}
-.glass.solid{background:rgba(14,42,27,.97);border-bottom:1px solid rgba(255,255,255,.14)}
-.grow{display:flex;align-items:center;gap:7px;background:rgba(18,36,27,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
-.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
-.gbtn svg{width:15px;height:15px}
-.glogo{width:32px;height:32px;border-radius:50%;background:#12241b;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
-.glogo img{width:100%;height:100%;object-fit:cover}
-.gbrand b{display:block;color:#fff;font-size:12.5px;font-weight:900;line-height:1.15}
-.gbrand span{display:block;color:#d9ecdd;font-size:7px;letter-spacing:.16em}
-.gsp{flex:1}
-.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
-.gtemp svg{width:13px;height:13px}
-.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(18,36,27,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
-.gsearch svg{width:15px;height:15px;flex:0 0 auto}
-.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#e8f0e9;outline:none}
-.gsearch input::placeholder{color:#e8f0e9;font-weight:600}
-.gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}@media(max-width:760px){body.ghasband .gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}body.ghasband .gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
-.gnav::-webkit-scrollbar{display:none}
-.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(18,36,27,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
-.gchip.on{background:#c9a227;color:#e8f0e9;border-color:#c9a227}
-.htitle{color:#fff;font-weight:900;font-size:23px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
-.htitle small{display:block;font-size:10.5px;font-weight:700;color:#cfe4d4;margin-bottom:2px}
-body.ghashero .ph-hero{padding-top:118px!important}
-body.ghashero .t-hero,body.ghashero .d-hero,body.ghashero .chero{padding-top:182px!important}
-body.ghashero .t-hero,body.ghashero .d-hero{display:block}
-body.ghashero .ph-hero{--ph-h:430px!important;min-height:430px!important;padding-top:0!important}
-@media(max-width:600px){body.ghashero .ph-hero{--ph-h:380px!important;min-height:380px!important}}
-body.ghashero .t-hero > .w,body.ghashero .d-hero > .w{padding-top:56px!important}
-body.ghasband{padding-top:0}
-body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
-body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
-</style>
-<style id="agcrops">
-/* eight links:two even rows, all visible */
-.gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 2px 0;overflow:visible!important}
-.gnav .gchip{flex:none;text-align:center;padding:7px 4px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-</style>
-<style id="agcred">
-/* credits line lives inside the dark footer */
-.hero-credits{background:transparent!important;color:#B9CFBE!important;margin:0!important;padding:8px 0 12px!important;font-size:10.5px!important;line-height:1.8!important;text-align:center;border-top:1px solid rgba(255,255,255,.10)}
-.hero-credits a{color:#EAF3E4!important}
-div.wrap:has(> .hero-credits){background:transparent!important;max-width:1260px!important;padding:0 14px!important}
-.pg{padding-bottom:0!important}
-</style>
-<style id="aghero">
-/* هيرو المحاصيل: صورة كاملة بتدرج زي الرئيسية */
-body.ghashero .ph-hero{--ph-h:420px!important;min-height:420px!important;background-position:center 38%!important}
-@media(max-width:600px){body.ghashero .ph-hero{--ph-h:360px!important;min-height:360px!important;background-position:center 34%!important}}
-</style>
-<style id="ag-dark-inner2">
-body{background:#0a1410!important;color:#e8f0e9!important}
-[style*="#fff"],[style*="#FFF"],[style*="rgb(255, 255, 255)"],[style*="rgb(255,255,255)"],[style*="#f7f4ec"],[style*="#f4f6f4"],[style*="#f3f8f2"],[style*="#fbf8f1"],[style*="rgba(255, 255, 255"],[style*="rgba(255,255,255"]{background:#12241b!important}
-input::placeholder,textarea::placeholder{color:#a9bcae!important}
-input[type="search"],input[type="text"]{color:#e8f0e9!important}
 </style></head>
-<body class="ghashero">
-<div class="glass" id="glass">
-  <div class="grow">
-    <button type="button" class="gbtn agback" aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
-    <a class="glogo" href="index.html" aria-label="اجرو تيك جروب"><img src="images/brand/logo-mark.png" alt="اجرو تيك جروب"></a>
-    <a class="gbrand" href="index.html"><b>اجرو تيك جروب</b><span>AGROTECH GROUP</span></a>
-    <div class="gsp"></div>
-    <span class="gtemp" id="hwx" hidden><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></svg><b></b>&deg;</span>
-    <a class="gbtn" href="camera.html" aria-label="شخّص من صورة"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h3l2-3h8l2 3h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
-  </div>
-  <form class="gsearch" action="search.html" role="search">
-    <svg viewBox="0 0 24 24" fill="none" stroke="#7b887b" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+<body>
+<header class="hd"><div class="wrap"><div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
+  <a class="brand" href="index.html"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
+  <form class="hsearch" action="search.html" role="search">
     <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
+    <button class="hsb" type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
   </form>
-  <nav class="gnav" aria-label="أقسام الموقع"><a class="gchip" href="index.html">الرئيسية</a><a class="gchip on" href="crops.html">المحاصيل</a><a class="gchip" href="amrad.html">الأمراض</a><a class="gchip" href="deficiency.html">نقص العناصر</a><a class="gchip" href="actives.html">المستحضرات</a><a class="gchip" href="weeds.html">الحشائش</a><a class="gchip" href="library.html">المكتبة</a><a class="gchip" href="about.html">عن أجروتك</a></nav>
-</div>
+  <a class="hcam" href="camera.html" aria-label="شخّص من صورة"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+  <a class="hgo" href="crops.html">اصفح المحاصيل <svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+  <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b></b>°م</span>
+  <button class="hmenu" id="hmenu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  
+  <nav class="nv">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من نحن</a>
+    <a class="on" href="crops.html">دليل المحاصيل</a>
+    <a href="amrad.html">دليل الأمراض</a>
+    <a href="actives.html">المستحضرات</a>
+    <a href="library.html">المكتبة</a>
+    <a href="#contact">اتصل بنا</a>
+  </nav>
+  <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+</div></div></header>
 
 
 
-<section class="ph-hero" style="background-image:linear-gradient(180deg,rgba(14,42,27,.08) 0%,rgba(14,42,27,.30) 40%,rgba(14,42,27,.88) 100%),url(images/heroes/wheat.jpg)"><div class="wrap">
+<section class="ph-hero"><div class="wrap">
   <div class="bc">الرئيسية <span>/</span> دليل المحاصيل</div>
-  <h1>دليل المحاصيل</h1><p class="ph-lead">دليل لكل محصول مصري: أمراضه وآفاته وحشائشه ونقص العناصر، مع دليل الزراعة وبرنامج المكافحة — ٦٨ محصولًا من الخضروات والفواكه والمحاصيل الحقلية.</p>
+  <h1>دليل المحاصيل</h1>
+  <p>دليلك لأهم المحاصيل الزراعية في مصر: أمراضها وآفاتها وأعشابها ونقص العناصر، ودليل زراعة لكل محصول.</p>
 </div></section>
 
 <section class="pg"><div class="wrap">
   <div class="tools">
+    <div class="pills" id="pills">
+      <button class="pl on" type="button" data-f="all">كل المحاصيل</button>
+      <button class="pl" type="button" data-f="veg">خضروات</button>
+      <button class="pl" type="button" data-f="fruit">فواكه</button>
+      <button class="pl" type="button" data-f="field">محاصيل حقلية</button>
+    </div>
     <form class="csearch" role="search" onsubmit="return false">
       <input type="search" id="cq" placeholder="ابحث عن محصول…" aria-label="ابحث عن محصول">
       <button type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
     </form>
   </div>
-  <div class="cgrid" id="cgrid"><details class="cacc" data-g="veg" open><summary><span>الخضروات</span><b>22</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
+  <div class="cgrid" id="cgrid"><details class="cacc" data-g="veg"><summary><span>الخضروات</span><b>22</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
 <a class="cchip" data-sec="veg" data-name="البامية okra" href="crop-okra.html">البامية</a>
 <a class="cchip" data-sec="veg" data-name="البروكلي broccoli" href="crop-broccoli.html">البروكلي</a>
 <a class="cchip" data-sec="veg" data-name="البسلة pea" href="crop-pea.html">البسلة</a>
@@ -323,8 +238,7 @@ input[type="search"],input[type="text"]{color:#e8f0e9!important}
     <a href="terms.html">الشروط والأحكام</a>
   </div>
   <div>© ٢٠٢٦ اجرو تيك جروب — جميع الحقوق محفوظة</div>
-</div>
-<div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> <a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) — عبر ويكيميديا كومنز.</p></div></div>
+</div></div>
 
 
 <div class="drw" id="drw" role="dialog" aria-modal="true" aria-label="القائمة">
@@ -411,27 +325,6 @@ input[type="search"],input[type="text"]{color:#e8f0e9!important}
     if(history.length>1){history.back();}
     else{location.href='index.html';}
   });
-})();
-</script>
-<script id="gglass-js">
-(function(){
-  var g=document.getElementById('glass');
-  function onScroll(){ if(g) g.classList.toggle('solid', window.scrollY > 60); }
-  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-  document.addEventListener('click',function(e){
-    var b=e.target.closest('.agback'); if(!b) return;
-    e.preventDefault();
-    if(history.length>1){history.back();}else{location.href='index.html';}
-  });
-  var w=document.getElementById('hwx');
-  if(w){
-    function show(t){w.querySelector('b').textContent=Math.round(t);w.hidden=false;}
-    try{var c=JSON.parse(sessionStorage.getItem('wx-alx')||'null');if(c&&Date.now()-c.t<900000){show(c.v);}}catch(e){}
-    fetch('https://api.open-meteo.com/v1/forecast?latitude=31.2001&longitude=29.9187&current=temperature_2m&timezone=Africa%2FCairo')
-      .then(function(r){return r.json();})
-      .then(function(j){var v=j&&j.current&&j.current.temperature_2m;if(typeof v==='number')show(v);})
-      .catch(function(){});
-  }
 })();
 </script>
 </body>

@@ -9,13 +9,13 @@
   var V=(document.currentScript&&/v=(\d+)/.exec(document.currentScript.src)||[])[1]||'';
   function q(s){return (V?s+(s.indexOf('?')>-1?'&':'?')+'v='+V:s)}
   var TABS=[
-    {id:'enemies',t:'الأعداء الطبيعية',href:'enemies.html',icon:IC.enemies,html:'<p>دليل الأعداء الطبيعية اللي بتساعد في المكافحة، وصفحة المكافحة الحيوية.</p>'
+    {id:'enemies',t:'الأعداء الطبيعية',icon:IC.enemies,html:'<p>دليل الأعداء الطبيعية اللي بتساعد في المكافحة، وصفحة المكافحة الحيوية.</p>'
       +'<a class="qd-link" href="'+q('enemies.html')+'">دليل الأعداء الطبيعية<span>المفترسات والمتطفلات وطريقة استخدامها</span></a>'
       +'<a class="qd-link" href="'+q('biocontrol.html')+'">المكافحة الحيوية<span>البدائل الحيوية للمبيدات الكيميائية</span></a>'},
-    {id:'audio',t:'الصوتيات',href:'audio.html',icon:IC.audio,html:'<p>ملاحظات صوتية قصيرة تسمعها في الحقل.</p>'
+    {id:'audio',t:'الصوتيات',icon:IC.audio,html:'<p>ملاحظات صوتية قصيرة تسمعها في الحقل.</p>'
       +'<a class="qd-link" href="'+q('audio.html')+'">الملاحظات الصوتية<span>مكتبة الصوت</span></a>'
       +'<a class="qd-link" href="'+q('audio-notes.html')+'">تفريغ الملاحظات<span>نص كل ملاحظة</span></a>'},
-    {id:'video',t:'الفيديوهات',href:'videos.html',icon:IC.video,html:'<p>حلقات فيديو من إنتاج اجرو تيك جروب.</p><div id="qd-vids"><a class="qd-link" href="'+q('videos.html')+'">كل الحلقات</a></div>'}
+    {id:'video',t:'الفيديوهات',icon:IC.video,html:'<p>حلقات فيديو من إنتاج اجرو تيك جروب.</p><div id="qd-vids"><a class="qd-link" href="'+q('videos.html')+'">كل الحلقات</a></div>'}
   ];
   // qd-groups: البنود الـ12 اللي كانت في شريط الهيدر اتوزّعت على الشرايط التلاتة
   var QG={
@@ -35,10 +35,10 @@
   var panel=document.createElement('div'); panel.className='qd-panel';
   panel.innerHTML='<div class="qd-head"><b id="qd-title"></b><button class="qd-x" type="button" aria-label="قفل">×</button></div><div class="qd-body" id="qd-body"></div>';
   TABS.forEach(function(t){
-    var a=document.createElement('a'); a.className='qd-btn'; a.href=q(t.href||'index.html');
-    a.setAttribute('aria-label',t.t); a.style.textDecoration='none'; a.style.color='inherit';
-    a.innerHTML=t.icon+'<span>'+t.t+'</span>';
-    bar.appendChild(a);
+    var b=document.createElement('button'); b.type='button'; b.className='qd-btn'; b.setAttribute('aria-expanded','false');
+    b.innerHTML=t.icon+'<span>'+t.t+'</span>';
+    b.addEventListener('click',function(){ open(t,b); });
+    bar.appendChild(b);
   });
   function open(t,btn){
     document.getElementById('qd-title').textContent=t.t;

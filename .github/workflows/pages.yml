@@ -50,8 +50,6 @@ jobs:
           python3 _add_page_toc.py .
           python3 _add_back_btn.py .
           python3 _sticky_header.py .
-          python3 _apply_inner_dark.py crop-*.html
-          python3 _apply_inner_dark2.py '*.html' styles.css shell-fix.css shop.css shell.css hd-clear.css home-header-v3.css disease-page.css dz.css crop-diseases.css pest-page.css
           python3 -c "import io,sys;ok=all(len(io.open(f,encoding='utf-8').read())>2000 for f in ('library-diseases.html','search.html','crop-eggplant.html'));sys.exit(0 if ok else 'build looks broken')"
           echo "build ok"
       - name: Stage site (skip .git)

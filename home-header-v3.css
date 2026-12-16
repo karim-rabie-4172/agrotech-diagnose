@@ -9,10 +9,10 @@
   --p-h:34px;              /* ارتفاع الزرار الموحّد */
   --p-r:999px;             /* الحواف */
   --p-fs:12.5px;           /* الخط */
-  --p-bd:#0f1d16;          /* حدود */
-  --p-ink:#e8f0e9;
-  --p-bg:#0f1d16;
-  --p-bg-h:#0f1d16;
+  --p-bd:#E4EAD9;          /* حدود */
+  --p-ink:#22392B;
+  --p-bg:#fff;
+  --p-bg-h:#F3F7EC;
 }
 .hd-v3 > .wrap{display:flex; align-items:center; gap:10px; min-height:78px}
 .hd-v3 .hd-top{display:contents}
@@ -39,7 +39,7 @@
 .hd-v3 .hd-wx:hover,
 .hd-v3 .hd-spray:hover,
 .hd-v3 .hd-grp summary:hover,
-.hd-v3 .hd-chips a:hover{background:var(--p-bg-h); border-color:#22352b; color:var(--g)}
+.hd-v3 .hd-chips a:hover{background:var(--p-bg-h); border-color:#D3DFC2; color:var(--g)}
 .hd-v3 .hd-wx svg,
 .hd-v3 .hd-spray svg,
 .hd-v3 .hd-grp summary svg,
@@ -57,12 +57,12 @@
 .hd-v3 .hd-wx .c{font-size:11.5px; font-weight:800; color:var(--muted); max-width:96px; overflow:hidden; text-overflow:ellipsis}
 
 /* --- قرار الرش: ٣ حالات --- */
-.hd-v3 .hd-spray[data-k="ok"]{background:#12241b; border-color:#22352b; color:#e0745f}
-.hd-v3 .hd-spray[data-k="ok"] svg{color:#e0745f}
-.hd-v3 .hd-spray[data-k="warn"]{background:#12241b; border-color:#22352b; color:#e6d3a3}
+.hd-v3 .hd-spray[data-k="ok"]{background:#EAF4E4; border-color:#C9E3BC; color:#1E5C15}
+.hd-v3 .hd-spray[data-k="ok"] svg{color:#1E5C15}
+.hd-v3 .hd-spray[data-k="warn"]{background:#FDF3DD; border-color:#EBD6A6; color:#7A5300}
 .hd-v3 .hd-spray[data-k="warn"] svg{color:#B47B00}
-.hd-v3 .hd-spray[data-k="bad"]{background:#12241b; border-color:#22352b; color:#e6d3a3}
-.hd-v3 .hd-spray[data-k="bad"] svg{color:#e6d3a3}
+.hd-v3 .hd-spray[data-k="bad"]{background:#FCE9E6; border-color:#F0C6BF; color:#9C2A1B}
+.hd-v3 .hd-spray[data-k="bad"] svg{color:#C0392B}
 .hd-v3 .hd-spray b{font-weight:900}
 .hd-v3 .hd-spray{flex:0 0 auto}
 
@@ -75,11 +75,11 @@
 /* مرض النهارده — كارت بصورة */
 .hd-v3 .hd-dotd{display:inline-flex; align-items:center; gap:9px; flex:0 0 auto;
   padding:3px 14px 3px 4px; border-radius:var(--p-r);
-  background:linear-gradient(90deg,#12241b,#12241b); border:1px solid #22352b;
+  background:linear-gradient(90deg,#F3F7EC,#FAFCF6); border:1px solid #DDE5CE;
   transition:border-color .15s ease, background .15s ease}
-.hd-v3 .hd-dotd:hover{border-color:#22352b; background:#12241b}
+.hd-v3 .hd-dotd:hover{border-color:#C7D8AE; background:#EEF5E3}
 .hd-v3 .hd-dotd .th{width:34px; height:34px; border-radius:50%; object-fit:cover; flex:0 0 auto;
-  border:2px solid #22352b; box-shadow:0 0 0 1px #DDE5CE}
+  border:2px solid #fff; box-shadow:0 0 0 1px #DDE5CE}
 .hd-v3 .hd-dotd .tx{display:flex; flex-direction:column; line-height:1.15; min-width:0}
 .hd-v3 .hd-dotd i{font-style:normal; font-size:9.5px; font-weight:900; color:var(--or); letter-spacing:.02em}
 .hd-v3 .hd-dotd b{font-size:12.8px; font-weight:900; color:var(--g); max-width:210px;
@@ -90,9 +90,9 @@
 .hd-v3 .hd-grp summary{list-style:none; cursor:pointer}
 .hd-v3 .hd-grp summary::-webkit-details-marker{display:none}
 .hd-v3 .hd-grp summary:after{content:"▾"; font-size:9px; color:var(--muted); margin-inline-start:1px}
-.hd-v3 .hd-grp[open] summary{background:var(--p-bg-h); border-color:#22352b; color:var(--g)}
+.hd-v3 .hd-grp[open] summary{background:var(--p-bg-h); border-color:#D3DFC2; color:var(--g)}
 .hd-v3 .hd-grp-menu{position:absolute; z-index:60; top:calc(100% + 7px); inset-inline-start:0;
-  min-width:238px; background:#12241b; border:1px solid var(--p-bd); border-radius:14px; padding:6px;
+  min-width:238px; background:#fff; border:1px solid var(--p-bd); border-radius:14px; padding:6px;
   box-shadow:0 18px 38px -22px rgba(8,87,21,.55); display:flex; flex-direction:column; gap:2px}
 .hd-v3 .hd-grp-menu a{display:block; padding:8px 11px; border-radius:9px; font-size:12.5px;
   font-weight:800; color:var(--p-ink); white-space:nowrap}
@@ -127,7 +127,7 @@
   .hd-v3 .hd-grp-menu{position:static; min-width:0; flex-direction:row; gap:6px; padding:0;
     background:none; border:0; box-shadow:none}
   .hd-v3 .hd-grp-menu a{display:inline-flex; align-items:center; height:var(--p-h); padding:0 12px;
-    border-radius:var(--p-r); background:#12241b; border:1px solid var(--p-bd);
+    border-radius:var(--p-r); background:#fff; border:1px solid var(--p-bd);
     font-size:var(--p-fs); font-weight:800; color:var(--p-ink)}
   .hd-v3 .hd-chips{display:contents}
   .hd-v3 .hd-dotd{padding:3px 12px 3px 3px; gap:8px}
@@ -149,14 +149,14 @@
    (body.hd-legacy). shell.css بيستهدف .hd بـ!important فيلوّن اللينكات أبيض
    ويكسر ترتيب الصفوف. الرئيسية مش متأثرة لأنها مش بتستخدم shell.css.
    ========================================================================== */
-body.hd-legacy .hd.hd-v3{background:#12241b !important; border-bottom:1px solid #22352b !important}
+body.hd-legacy .hd.hd-v3{background:#fff !important; border-bottom:1px solid #E7E4D6 !important}
 body.hd-legacy .hd.hd-v3 a,body.hd-legacy .hd.hd-v3 a:visited{color:var(--p-ink) !important}
 body.hd-legacy .hd.hd-v3 > .wrap{display:flex !important; flex-wrap:nowrap !important; align-items:center !important;
   gap:10px !important; min-height:78px !important; max-width:1380px !important; margin:0 auto !important;
   padding:0 18px !important; width:100% !important}
 body.hd-legacy .hd.hd-v3 .hd-brand{display:flex !important; align-items:center !important; gap:10px !important; flex:0 0 auto !important}
 body.hd-legacy .hd.hd-v3 .hd-brand b{color:var(--g) !important}
-body.hd-legacy .hd.hd-v3 .hd-brand i{color:#e8f0e9 !important}
+body.hd-legacy .hd.hd-v3 .hd-brand i{color:#6B7A70 !important}
 body.hd-legacy .hd.hd-v3 .hd-nav{display:flex !important; align-items:center !important; flex:1 1 auto !important;
   min-width:0 !important; flex-wrap:nowrap !important; overflow:hidden !important;
   border:0 !important; padding:0 !important; margin:0 !important; background:none !important;
@@ -165,12 +165,12 @@ body.hd-legacy .hd.hd-v3 .hd-nav a{color:var(--p-ink) !important; background:non
   box-shadow:none !important; white-space:nowrap !important}
 body.hd-legacy .hd.hd-v3 .hd-nav a.on{color:var(--g) !important; border-bottom:3px solid var(--or) !important}
 body.hd-legacy .hd.hd-v3 .hd-nav a .hot{background:var(--or) !important; color:#fff !important}
-body.hd-legacy .hd.hd-v3 .hd-search{background:#12241b !important; border:1px solid var(--p-bd) !important;
+body.hd-legacy .hd.hd-v3 .hd-search{background:#fff !important; border:1px solid var(--p-bd) !important;
   flex:0 1 165px !important; min-width:140px !important; max-width:165px !important}
 body.hd-legacy .hd.hd-v3 .hd-search input{color:var(--p-ink) !important; background:transparent !important; border:0 !important}
-body.hd-legacy .hd.hd-v3 .hd-search input::placeholder{color:#e8f0e9 !important}
+body.hd-legacy .hd.hd-v3 .hd-search input::placeholder{color:#8A9A8F !important}
 body.hd-legacy .hd.hd-v3 .hd-search button{background:var(--or) !important; color:#fff !important; border:0 !important}
-body.hd-legacy .hd.hd-v3 .hd-ic{background:#12241b !important; border:1px solid var(--p-bd) !important; color:var(--p-ink) !important}
+body.hd-legacy .hd.hd-v3 .hd-ic{background:#fff !important; border:1px solid var(--p-bd) !important; color:var(--p-ink) !important}
 body.hd-legacy .hd.hd-v3 .hd-cta{background:var(--or) !important; color:#fff !important}
 body.hd-legacy .hd.hd-v3 .hd-cta svg{color:#fff !important}
 
@@ -199,22 +199,22 @@ body.hd-legacy .hd.hd-v3 .hd-cta svg{color:#fff !important}
 .hd-dayblk{max-width:1380px; margin:10px auto 0; padding:0 18px; display:none}
 .hd-dayblk.rdy{display:block}
 .hd-dayblk > summary{list-style:none; cursor:pointer; display:flex; align-items:center; gap:10px;
-  padding:7px 12px 7px 8px; border-radius:16px; border:1px solid #22352b;
-  background:linear-gradient(90deg,#12241b,#12241b); box-shadow:0 6px 16px -12px rgba(253,99,1,.55)}
+  padding:7px 12px 7px 8px; border-radius:16px; border:1px solid #F3D9AE;
+  background:linear-gradient(90deg,#FFF4E1,#FFFBF2); box-shadow:0 6px 16px -12px rgba(253,99,1,.55)}
 .hd-dayblk > summary::-webkit-details-marker{display:none}
 .hd-dayblk .th{width:38px; height:38px; border-radius:50%; object-fit:cover; flex:0 0 auto;
-  border:2px solid #22352b; box-shadow:0 0 0 1px #F3D9AE}
+  border:2px solid #fff; box-shadow:0 0 0 1px #F3D9AE}
 .hd-dayblk .tx{display:flex; flex-direction:column; line-height:1.15; min-width:0; flex:1 1 auto}
-.hd-dayblk .tx i{font-style:normal; font-size:10px; font-weight:900; color:#e6d3a3; letter-spacing:.02em}
-.hd-dayblk .tx b{font-size:13.5px; font-weight:900; color:#e0745f; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.hd-dayblk .tx i{font-style:normal; font-size:10px; font-weight:900; color:#C24E00; letter-spacing:.02em}
+.hd-dayblk .tx b{font-size:13.5px; font-weight:900; color:#085715; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
 .hd-dayblk .more{display:inline-flex; align-items:center; gap:5px; flex:0 0 auto;
-  font-size:11.5px; font-weight:900; color:#e6d3a3; background:#12241b; border:1px solid #22352b;
+  font-size:11.5px; font-weight:900; color:#8A5A00; background:#FFE9C7; border:1px solid #F3D9AE;
   padding:0 10px; height:28px; border-radius:999px}
 .hd-dayblk[open] .more svg{transform:rotate(180deg)}
-.hd-dayblk .bd{padding:10px 12px 12px; border:1px solid #22352b; border-top:0; border-radius:0 0 16px 16px;
-  background:#12241b; margin-top:-6px}
-.hd-dayblk .bd p{margin:0 0 8px; font-size:13.5px; line-height:1.75; color:#e8f0e9; font-weight:700}
-.hd-dayblk .bd .ld{color:#e8f0e9}
+.hd-dayblk .bd{padding:10px 12px 12px; border:1px solid #F3D9AE; border-top:0; border-radius:0 0 16px 16px;
+  background:#FFFBF2; margin-top:-6px}
+.hd-dayblk .bd p{margin:0 0 8px; font-size:13.5px; line-height:1.75; color:#2C3A31; font-weight:700}
+.hd-dayblk .bd .ld{color:#8A7A5C}
 .hd-dayblk .bd .go{display:inline-flex; align-items:center; gap:6px; height:32px; padding:0 14px;
   border-radius:999px; background:#FD6301; color:#fff !important; font-size:12.5px; font-weight:900; text-decoration:none}
 @media (max-width:1290px){
@@ -222,9 +222,3 @@ body.hd-legacy .hd.hd-v3 .hd-cta svg{color:#fff !important}
   .hd-dayblk .tx b{font-size:12.5px; max-width:52vw}
   .hd-dayblk .more{display:none}
 }
-
-/* ag-dark:بلوك «مرض النهارده» غامق */
-.hd-dayblk>summary{background:#0f1d16!important;color:#e8f0e9!important;border:1px solid rgba(201,169,97,.22)!important}
-.hd-dayblk>summary .tx i{color:#c9a961!important}
-.hd-dayblk>summary .tx b{color:#e8f0e9!important}
-.hd-dayblk>summary .more{color:#e6d3a3!important}

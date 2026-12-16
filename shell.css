@@ -25,20 +25,20 @@
 
 /* الهيدر نفسه: شفاف جوه الزجاج */
 .shell-top .hd{background:transparent;border:0;position:static;box-shadow:none}
-.shell-top .hd-brand img{background:#12241b;border-radius:50%;padding:1px}
+.shell-top .hd-brand img{background:#fff;border-radius:50%;padding:1px}
 .shell-top .hd-brand b{color:#fff}
 .shell-top .hd-brand i{color:#C6D8B6}
 .shell-top .hd-nav a{color:#EAF2E1}
-.shell-top .hd-nav a:hover{background:rgba(18,36,27,.12);color:#fff}
+.shell-top .hd-nav a:hover{background:rgba(255,255,255,.12);color:#fff}
 .shell-top .hd-nav a.on{color:#fff}
 .shell-top .hd-nav a.on:after{background:#FD6301}
 .shell-top .hd-nav a .hot{background:#FD6301;color:#fff}
-.shell-top .hd-search{background:rgba(18,36,27,.12);border-color:rgba(255,255,255,.26)}
+.shell-top .hd-search{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.26)}
 .shell-top .hd-search input{color:#fff}
 .shell-top .hd-search input::placeholder{color:#C6D8B6}
 .shell-top .hd-search button{background:#FD6301;color:#fff}
-.shell-top .hd-ic{background:rgba(18,36,27,.10);border-color:rgba(255,255,255,.26);color:#fff}
-.shell-top .hd-ic:hover{background:rgba(18,36,27,.2);color:#fff}
+.shell-top .hd-ic{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.26);color:#fff}
+.shell-top .hd-ic:hover{background:rgba(255,255,255,.2);color:#fff}
 .shell-top .hd-cta{background:#FD6301;color:#fff;box-shadow:0 8px 18px -12px rgba(253,99,1,.9)}
 .shell-top .hd-cta:hover{background:#E85A00}
 
@@ -57,13 +57,13 @@
 .shell-top .hd .hd-brand b{color:#fff !important}
 .shell-top .hd .hd-brand i{color:#C6D8B6 !important}
 .shell-top .hd .hd-nav a{color:#EAF2E1 !important;background:none !important;border:0 !important;box-shadow:none !important}
-.shell-top .hd .hd-nav a:hover{background:rgba(18,36,27,.12) !important;color:#fff !important}
+.shell-top .hd .hd-nav a:hover{background:rgba(255,255,255,.12) !important;color:#fff !important}
 .shell-top .hd .hd-nav a.on{color:#fff !important;border-bottom:3px solid #FD6301 !important}
-.shell-top .hd .hd-search{background:rgba(18,36,27,.12) !important;border:1px solid rgba(255,255,255,.26) !important}
+.shell-top .hd .hd-search{background:rgba(255,255,255,.12) !important;border:1px solid rgba(255,255,255,.26) !important}
 .shell-top .hd .hd-search input{color:#fff !important;background:transparent !important;border:0 !important}
 .shell-top .hd .hd-search input::placeholder{color:#C6D8B6 !important}
 .shell-top .hd .hd-search button{background:#FD6301 !important;color:#fff !important;border:0 !important}
-.shell-top .hd .hd-ic{background:rgba(18,36,27,.10) !important;border:1px solid rgba(255,255,255,.26) !important;color:#fff !important}
+.shell-top .hd .hd-ic{background:rgba(255,255,255,.10) !important;border:1px solid rgba(255,255,255,.26) !important;color:#fff !important}
 .shell-top .hd .hd-cta,.shell-top .hd .hd-cta:visited{background:#FD6301 !important;color:#fff !important}
 .shell-top .hd .hot{background:#FD6301 !important;color:#fff !important}
 
