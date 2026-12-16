@@ -19,7 +19,6 @@ groups=[('المحاصيل',lambda f:f.startswith('crop-')),
         ('الحشائش',lambda f:f.startswith('weed-')),
         ('المقالات',lambda f:f.startswith('article-')),
         ('المعارض والصور',lambda f:f.startswith('gallery-') or f.startswith('photos-')),
-        ('English pages',lambda f:f.startswith('en/')),
         ('أدلة PDF',lambda f:False)]
 used=set()
 secs=[]

@@ -10,6 +10,7 @@ Usage: python3 _noindex_internal.py [root]
 """
 import io
 import os
+import re
 import sys
 
 INTERNAL = [
@@ -17,6 +18,8 @@ INTERNAL = [
     'crop-preview.html', 'prev-broccoli.html', 'prev-cauliflower.html',
     'gallery-old.html', 'amrad-list.html', 'stats.html', 'voicetest.html',
     'index-v2.html',
+    # مفيش نسخة إنجليزي: الصفحات دي تفضل موجودة باللينك بس مش تتأرشف
+    'en/about.html', 'en/camera.html', 'en/index.html', 'en/library.html',
 ]
 TAG = '<meta name="robots" content="noindex,nofollow">'
 
@@ -34,6 +37,12 @@ def main():
         if '</head>' not in low:
             continue
         if 'noindex' in low:
+            continue
+        if re.search(r'<meta name="robots"[^>]*>', html, re.I):
+            html = re.sub(r'<meta name="robots"[^>]*>', TAG, html, count=1, flags=re.I)
+            with io.open(path, 'w', encoding='utf-8') as fh:
+                fh.write(html)
+            touched += 1
             continue
         cut = low.find('</head>')
         html = html[:cut] + TAG + '\n' + html[cut:]

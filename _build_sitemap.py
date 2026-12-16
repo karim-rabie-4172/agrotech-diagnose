@@ -16,7 +16,7 @@ import sys
 from datetime import date
 
 BASE = 'https://karim-rabie-4172.github.io/agrotech-diagnose/'
-SKIP_DIRS = {'.git', '_site', 'node_modules', '_queue', 'preview', 'guide-src', 'scripts'}
+SKIP_DIRS = {'.git', '_site', 'node_modules', '_queue', 'preview', 'guide-src', 'scripts', 'en'}
 
 # الصفحات الرئيسية بتاخد أولوية أعلى
 INTERNAL = {'missing-images.html', 'qr.html', 'control.html', 'banned.html', 'crop-preview.html',
