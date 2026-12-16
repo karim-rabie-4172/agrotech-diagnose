@@ -36,13 +36,13 @@
 
 <style>
 .nut-head{cursor:pointer;justify-content:space-between;padding:2px 0}
-.nut-head .nut-arrow{font-size:14px;color:#2f6b3a;transition:transform .25s;margin-inline-start:auto}
+.nut-head .nut-arrow{font-size:14px;color:#e0745f;transition:transform .25s;margin-inline-start:auto}
 .nut-card:not(.collapsed) .nut-head .nut-arrow{transform:rotate(180deg)}
 .nut-card.collapsed .nut-body{display:none}
 .nut-more-wrap{text-align:center;margin:2px 0 22px}
 .nut-more{background:#0b2e22;color:#fff;border:0;border-radius:999px;padding:13px 28px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 10px 24px -18px rgba(11,46,34,.9)}
 .nut-more:active{transform:translateY(1px)}
-.etab{width:100%;border-collapse:collapse;margin:6px 0 2px;font-size:12.5px}.etab th{background:#eef4ea;color:#0b2e22;font-weight:900;text-align:right;padding:6px 7px;border:1px solid #d7dfd0}.etab td{padding:6px 7px;border:1px solid #e2e7dd;vertical-align:top;line-height:1.6}.etsrc{margin:2px 0 12px;font-size:11px;color:#6b7a66;font-weight:700}.esteps{margin:6px 0 2px;padding-inline-start:20px}.esteps li{margin-bottom:6px;line-height:1.8}
+.etab{width:100%;border-collapse:collapse;margin:6px 0 2px;font-size:12.5px}.etab th{background:#12241b;color:#e8f0e9;font-weight:900;text-align:right;padding:6px 7px;border:1px solid #22352b}.etab td{padding:6px 7px;border:1px solid #22352b;vertical-align:top;line-height:1.6}.etsrc{margin:2px 0 12px;font-size:11px;color:#e8f0e9;font-weight:700}.esteps{margin:6px 0 2px;padding-inline-start:20px}.esteps li{margin-bottom:6px;line-height:1.8}
 /* treat-css */
 </style>
 <link rel="stylesheet" href="shop.css">
@@ -51,10 +51,10 @@
 <link rel="stylesheet" href="home-header-v3.css?v=3">
 <link rel="stylesheet" href="hd-clear.css?v=1">
 <style>
-.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
-.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(18,36,27,.92);color:#e8f0e9;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#12241b;border-color:#22352b;color:#e8f0e9;outline:none}
 .agback svg{width:13px;height:13px}
-.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(18,36,27,.92)}
 @media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
 </style><style>
 /* هيدر ثابت في كل الصفحات */
@@ -66,27 +66,27 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
 </style><style id="aguni">
 .hsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:var(--ink);outline:none;padding:0 8px}
-.hsearch input::placeholder{color:#8B9884;font-weight:600}
+.hsearch input::placeholder{color:#e8f0e9;font-weight:600}
 .hsb{width:30px;height:30px;border-radius:50%;border:0;background:var(--o);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
 .hsb:hover{background:#D9650A}
 .hsb svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.4}
-.hcam{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
-.hcam:hover{background:#F2F6EE}
-.hcam svg{width:17px;height:17px;stroke:#3F6B2C;fill:none;stroke-width:1.9}
+.hcam{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:#12241b;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hcam:hover{background:#12241b}
+.hcam svg{width:17px;height:17px;stroke:#e0745f;fill:none;stroke-width:1.9}
 .hgo{height:36px;padding:0 14px;border-radius:999px;background:var(--o);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex:0 0 auto}
 .hgo:hover{background:#D9650A}
 .hgo svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.4}
 .hwx b{font-weight:800}
 .hwx svg{width:16px;height:16px;stroke:#E8710A;fill:none;stroke-width:2}
-.hmenu{width:38px;height:38px;border-radius:10px;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
-.hmenu:hover{background:#F2F6EE}
-.hmenu svg{width:19px;height:19px;stroke:#1E4620;fill:none;stroke-width:2.2;stroke-linecap:round}
+.hmenu{width:38px;height:38px;border-radius:10px;border:1px solid var(--ln);background:#12241b;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
+.hmenu:hover{background:#12241b}
+.hmenu svg{width:19px;height:19px;stroke:#e8f0e9;fill:none;stroke-width:2.2;stroke-linecap:round}
 .hd .row{display:flex;align-items:center;gap:16px;padding:11px 0}
 .brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;min-width:0}
 .brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
 .brand b{display:block;font-size:16px;line-height:1.15;color:var(--g);font-weight:800}
 .brand i{display:block;font-style:normal;font-size:9px;letter-spacing:1.5px;color:#93A98C;font-weight:700;margin-top:2px}
-.nv{display:flex;align-items:center;gap:20px;font-size:13.5px;font-weight:700;color:#33403A;margin-inline-start:auto}
+.nv{display:flex;align-items:center;gap:20px;font-size:13.5px;font-weight:700;color:#e8f0e9;margin-inline-start:auto}
 .nv a{padding:9px 0;border-bottom:2px solid transparent;white-space:nowrap}
 .nv a:hover{color:var(--g)}
 .nv a.on{color:var(--g);border-bottom-color:var(--o)}
@@ -137,19 +137,19 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 }
 .hwx[hidden]{display:none}
 /* white unified header */
-header.hd,header.hd.hd-v3{background:#fff!important;border-bottom:1px solid #E3E9DF!important;box-shadow:0 1px 2px rgba(30,70,32,.06)!important;position:sticky;top:0;z-index:120}
-header.hd,header.hd .brand,header.hd .brand b,header.hd .brand i{color:#1E4620!important}
-header.hd .agback,header.hd .hcam,header.hd .hmenu{color:#1E4620!important;background:#fff!important;border:1px solid #D7E3D2!important}
-header.hd .hwx{background:#EAF3E4!important;color:#1E4620!important;border:1px solid #CFE0C9!important}
-header.hd .hsearch input{background:#F4F7F1!important;color:#1E4620!important}
-header.hd .hsearch input::placeholder{color:#7B8B7D!important}
+header.hd,header.hd.hd-v3{background:#12241b!important;border-bottom:1px solid #22352b!important;box-shadow:0 1px 2px rgba(30,70,32,.06)!important;position:sticky;top:0;z-index:120}
+header.hd,header.hd .brand,header.hd .brand b,header.hd .brand i{color:#e8f0e9!important}
+header.hd .agback,header.hd .hcam,header.hd .hmenu{color:#e8f0e9!important;background:#12241b!important;border:1px solid #22352b!important}
+header.hd .hwx{background:#12241b!important;color:#e8f0e9!important;border:1px solid #22352b!important}
+header.hd .hsearch input{background:#12241b!important;color:#e8f0e9!important}
+header.hd .hsearch input::placeholder{color:#e8f0e9!important}
 header.hd .cta{background:#E8710A!important;color:#fff!important}
-header.hd .nv{background:#fff!important;border-top:1px solid #EEF3E8!important}
-header.hd .nv a{color:#1E4620!important;border-color:#E1E8DC!important;background:#F4F7F1!important}
+header.hd .nv{background:#12241b!important;border-top:1px solid #22352b!important}
+header.hd .nv a{color:#e8f0e9!important;border-color:#22352b!important;background:#12241b!important}
 header.hd .nv a.on{background:#1E4620!important;color:#fff!important;border-color:#1E4620!important}
 /* fixed links strip under the header */
-.aglinks{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px;position:sticky;top:0;z-index:119;background:#fff;border-bottom:1px solid #E3E9DF;box-sizing:border-box;width:100%}
-.aglinks a{display:block;text-align:center;padding:7px 4px;font-size:11.5px;font-weight:700;color:#1E4620;text-decoration:none;border-radius:999px;background:#F4F7F1;border:1px solid #E1E8DC;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.aglinks{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:8px 10px;position:sticky;top:0;z-index:119;background:#12241b;border-bottom:1px solid #22352b;box-sizing:border-box;width:100%}
+.aglinks a{display:block;text-align:center;padding:7px 4px;font-size:11.5px;font-weight:700;color:#e8f0e9;text-decoration:none;border-radius:999px;background:#12241b;border:1px solid #22352b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .aglinks a.on{background:#1E4620;color:#fff;border-color:#1E4620}
 @media(min-width:760px){.aglinks{grid-template-columns:repeat(8,minmax(0,1fr))}.aglinks a{font-size:13px}}
 </style>
@@ -157,24 +157,24 @@ header.hd .nv a.on{background:#1E4620!important;color:#fff!important;border-colo
 body > .tb{display:none!important}
 .glass{position:fixed;top:0;left:0;right:0;z-index:210;padding:9px 10px 0;transition:background .18s}
 .glass.solid{background:rgba(14,42,27,.97);border-bottom:1px solid rgba(255,255,255,.14)}
-.grow{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
-.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
+.grow{display:flex;align-items:center;gap:7px;background:rgba(18,36,27,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
+.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
 .gbtn svg{width:15px;height:15px}
-.glogo{width:32px;height:32px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
+.glogo{width:32px;height:32px;border-radius:50%;background:#12241b;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
 .glogo img{width:100%;height:100%;object-fit:cover}
 .gbrand b{display:block;color:#fff;font-size:12.5px;font-weight:900;line-height:1.15}
 .gbrand span{display:block;color:#d9ecdd;font-size:7px;letter-spacing:.16em}
 .gsp{flex:1}
-.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
+.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
 .gtemp svg{width:13px;height:13px}
-.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(18,36,27,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .gsearch svg{width:15px;height:15px;flex:0 0 auto}
-.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#1E4620;outline:none}
-.gsearch input::placeholder{color:#6c7a6c;font-weight:600}
+.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#e8f0e9;outline:none}
+.gsearch input::placeholder{color:#e8f0e9;font-weight:600}
 .gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}@media(max-width:760px){body.ghasband .gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}body.ghasband .gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
 .gnav::-webkit-scrollbar{display:none}
-.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
-.gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
+.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(18,36,27,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
+.gchip.on{background:#c9a227;color:#e8f0e9;border-color:#c9a227}
 .htitle{color:#fff;font-weight:900;font-size:23px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
 .htitle small{display:block;font-size:10.5px;font-weight:700;color:#cfe4d4;margin-bottom:2px}
 body.ghashero .ph-hero{padding-top:118px!important}
@@ -187,7 +187,12 @@ body.ghasband{padding-top:0}
 body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
 body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
 </style>
-</head>
+<style id="ag-dark-inner2">
+body{background:#0a1410!important;color:#e8f0e9!important}
+[style*="#fff"],[style*="#FFF"],[style*="rgb(255, 255, 255)"],[style*="rgb(255,255,255)"],[style*="#f7f4ec"],[style*="#f4f6f4"],[style*="#f3f8f2"],[style*="#fbf8f1"],[style*="rgba(255, 255, 255"],[style*="rgba(255,255,255"]{background:#12241b!important}
+input::placeholder,textarea::placeholder{color:#a9bcae!important}
+input[type="search"],input[type="text"]{color:#e8f0e9!important}
+</style></head>
 <body class="hd-clear hd-gh hd-hero hd-legacy ghashero">
 <div class="shell-top">
 <div class="glass" id="glass">
@@ -231,31 +236,31 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 .def-hero h1{margin:0 0 6px;font-size:22px;color:#fff}
 .def-hero p{margin:0;font-size:13px;color:#d7ead9;line-height:1.7}
 .def-chips{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 16px}
-.chip{background:#fff;border:1.5px solid #dbe6dd;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:800;color:#0b2e22;text-decoration:none}
-.chip b{color:#8a6d00}
-.nut-card{background:#fff;border-radius:18px;padding:14px 14px 10px;margin:0 0 14px;box-shadow:0 10px 26px -24px rgba(11,46,34,.9)}
-.nut-head{display:flex;gap:10px;align-items:center;border-bottom:2px solid #facc15;padding-bottom:8px;margin-bottom:8px}
-.nut-sym{background:#facc15;color:#0b2e22;font-weight:900;font-size:18px;border-radius:10px;padding:5px 9px;min-width:46px;text-align:center}
-.nut-card h3{margin:0;font-size:17px;color:#0b2e22}
-.nut-card h3 small{color:#2f6b3a;font-size:11px}
-.nut-lead{margin:3px 0 0;font-size:11.5px;color:#4b6b57;font-weight:600;line-height:1.6}
-.nut-card h4{margin:10px 0 4px;font-size:12.5px;color:#0b2e22;border-right:4px solid #facc15;padding-right:7px}
+.chip{background:#12241b;border:1.5px solid #22352b;border-radius:999px;padding:6px 11px;font-size:12.5px;font-weight:800;color:#e8f0e9;text-decoration:none}
+.chip b{color:#e6d3a3}
+.nut-card{background:#12241b;border-radius:18px;padding:14px 14px 10px;margin:0 0 14px;box-shadow:0 10px 26px -24px rgba(11,46,34,.9)}
+.nut-head{display:flex;gap:10px;align-items:center;border-bottom:2px solid #22352b;padding-bottom:8px;margin-bottom:8px}
+.nut-sym{background:#facc15;color:#e8f0e9;font-weight:900;font-size:18px;border-radius:10px;padding:5px 9px;min-width:46px;text-align:center}
+.nut-card h3{margin:0;font-size:17px;color:#e8f0e9}
+.nut-card h3 small{color:#e0745f;font-size:11px}
+.nut-lead{margin:3px 0 0;font-size:11.5px;color:#e8f0e9;font-weight:600;line-height:1.6}
+.nut-card h4{margin:10px 0 4px;font-size:12.5px;color:#e8f0e9;border-right:4px solid #22352b;padding-right:7px}
 .nut-card ul{margin:0;padding-inline-start:17px;font-size:12.3px;line-height:1.8}
 .nut-card .key li{font-weight:800}
 .nut-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:6px}
-.nut-card .ph{margin:0;border:1px solid #e2ebe4;border-radius:12px;overflow:hidden}
+.nut-card .ph{margin:0;border:1px solid #22352b;border-radius:12px;overflow:hidden}
 .nut-card .ph img{width:100%;height:118px;object-fit:cover;display:block}
-.nut-card .def-book .ph img{height:170px;object-fit:contain;background:#f2efe6}
-.nut-card .ph figcaption{font-size:9px;line-height:1.5;padding:5px 6px;color:#1d3327}
-.nut-card .ph .cr{color:#4b6b57}
-.nut-src{font-size:9.5px;color:#4b6b57;background:#f3f7f3;border-radius:9px;padding:7px;margin:9px 0 4px;line-height:1.6}
+.nut-card .def-book .ph img{height:170px;object-fit:contain;background:#12241b}
+.nut-card .ph figcaption{font-size:9px;line-height:1.5;padding:5px 6px;color:#e8f0e9}
+.nut-card .ph .cr{color:#e8f0e9}
+.nut-src{font-size:9.5px;color:#e8f0e9;background:#12241b;border-radius:9px;padding:7px;margin:9px 0 4px;line-height:1.6}
 
-.btn-dl{display:inline-flex;align-items:center;gap:8px;background:#facc15;color:#0b2e22;font-weight:900;text-decoration:none;
+.btn-dl{display:inline-flex;align-items:center;gap:8px;background:#facc15;color:#e8f0e9;font-weight:900;text-decoration:none;
  padding:11px 20px;border-radius:999px;margin-top:12px;font-size:13.5px;box-shadow:0 8px 20px -14px rgba(0,0,0,.6)}
-.btn-dl svg{width:17px;height:17px;stroke:#0b2e22;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.btn-dl svg{width:17px;height:17px;stroke:#e8f0e9;stroke-width:2.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .btn-dl-wrap{text-align:center;margin:6px 0 18px}
 .btn-dl small{font-weight:700;font-size:11px;opacity:.8}
-.nophoto{font-size:11.5px;color:#8a5a00;background:#fff8e6;border-radius:9px;padding:9px;margin:6px 0}
+.nophoto{font-size:11.5px;color:#e6d3a3;background:#12241b;border-radius:9px;padding:9px;margin:6px 0}
 </style>
 <div class="wrap">
 <div class="def-hero"><a class="btn-dl" href="deficiency-book.pdf" download><svg viewBox="0 0 24 24"><path d="M12 3v12"/><path d="M7 11l5 5 5-5"/><path d="M4 20h16"/></svg> تحميل الكتاب كامل <small>(PDF · 45 صفحة)</small></a></div>
@@ -274,7 +279,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 <table class="etab"><thead><tr><th>المادة</th><th>نسبة العنصر</th><th>الاستخدام</th></tr></thead><tbody><tr><td>حديد مخلّب EDDHA</td><td>٦٪ Fe</td><td>أرضي — ثابت وفعّال من pH ٤ لـ ٩، الأفضل للأراضي الجيرية والقلوية</td></tr><tr><td>حديد مخلّب EDTA</td><td>٥–١٢٪ Fe</td><td>أرضي/رش — فعّال في الأراضي الحامضية بس</td></tr><tr><td>كبريتات حديدوز</td><td>١٩٪ Fe</td><td>رش ورقي — الأرخص</td></tr><tr><td>كبريتات حديدوز-أمونيوم</td><td>١٦٪ Fe + N + S</td><td>أرضي/رش</td></tr></tbody></table>
 <p class="etsrc">المصدر: FAO — Plant nutrition for food security (Bulletin 16, 2006)، الفصل 5</p>
 <h4>خطوات العلاج — تعمل إيه</h4>
-<ol class="esteps"><li>رش كبريتات حديدوز ٠٫٥–٢٪، وتتكرر كل ١٠–١٥ يوم — FAO: الحديد من أصعب العناصر علاجًا في الحقل فالرش لازم يتكرر.</li><li>أو ٢–٣ رشات بمحلول ١٪ كبريتات حديدوز على فاصل أسبوع.</li><li>شيلات الحديد للرش: ٠٫٢٪ (منتج ٥٪ Fe) للفاكهة عند ٤٠٠ لتر/هكتار.</li><li>في الأراضي الجيرية استخدم EDDHA أرضي بدل EDTA — EDTA بيتكسر في pH العالي والحديد بيتثبت في التربة.</li></ol>
+<ol class="esteps"><li>رش كبريتات حديدوز ٠٫٥–٢٪، وتتكرر كل ١٠–١٥ يوم — FAO:الحديد من أصعب العناصر علاجًا في الحقل فالرش لازم يتكرر.</li><li>أو ٢–٣ رشات بمحلول ١٪ كبريتات حديدوز على فاصل أسبوع.</li><li>شيلات الحديد للرش: ٠٫٢٪ (منتج ٥٪ Fe) للفاكهة عند ٤٠٠ لتر/هكتار.</li><li>في الأراضي الجيرية استخدم EDDHA أرضي بدل EDTA — EDTA بيتكسر في pH العالي والحديد بيتثبت في التربة.</li></ol>
 <p class="etsrc">المصدر: FAO — نفس المرجع، الفصل 7 (الرش الورقي) — FAO — نفس المرجع، الفصل 8 (توصيات المحاصيل)</p>
 <!-- /treat:Fe -->
  <h4>صور</h4><div class="nut-grid"><figure class="ph"><img src="images/photos/faba/k-4c6fe39a.webp" alt="نقص الحديد على فول بلدي" loading="lazy" decoding="async" width="695" height="505"><figcaption><b>فول بلدي</b> — الحديد<br><span class="cr">م. كريم ربيع</span></figcaption></figure><figure class="ph"><img src="images/def/Fe_peach_0.jpg" alt="نقص الحديد على خوخ" loading="lazy" decoding="async" width="1000" height="750"><figcaption><b>خوخ</b> — أوراق حديثة مصفرة والعروق خضراء<br><span class="cr">Alandmanson · CC0</span></figcaption></figure><figure class="ph"><img src="images/def/Fe_sugarcane_0.jpg" alt="نقص الحديد على قصب" loading="lazy" decoding="async" width="1000" height="928"><figcaption><b>قصب</b> — خطوط صفراء وخضراء متبادلة<br><span class="cr">Amityadav8 · CC BY-SA 3.0</span></figcaption></figure><figure class="ph"><img src="images/def/Fe_citrus_0.jpg" alt="نقص الحديد على موالح" loading="lazy" decoding="async" width="1000" height="1777"><figcaption><b>موالح</b> — اصفرار الأوراق الحديثة<br><span class="cr">Eiku en exil · CC BY-SA 4.0</span></figcaption></figure></div>
@@ -340,7 +345,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 <table class="etab"><thead><tr><th>المادة</th><th>نسبة العنصر</th><th>الاستخدام</th></tr></thead><tbody><tr><td>كبريتات ماغنسيوم (إبسوم)</td><td>١٠٪ Mg</td><td>رش ورقي أو أرضي</td></tr><tr><td>سلفات بوتاسيوم-ماغنسيوم</td><td>١١٪ Mg + ٢٢٪ K₂O</td><td>أرضي</td></tr><tr><td>دولوميت</td><td>Mg + Ca</td><td>أرضي — للأراضي الحامضية اللي محتاجة جير مع ماغنسيوم</td></tr></tbody></table>
 <p class="etsrc">المصدر: FAO — Plant nutrition for food security (Bulletin 16, 2006)، الفصل 5</p>
 <h4>خطوات العلاج — تعمل إيه</h4>
-<ol class="esteps"><li>رش ورقي بمحلول ٢٪ كبريتات ماغنسيوم = ٠٫٨ كجم Mg/هكتار عند ٤٠٠ لتر ماء/هكتار (≈٠٫٣٤ كجم Mg/فدان).</li><li>BFS: ٣ لتر/هكتار رشة صيانة و٧ لتر/هكتار عند النقص، في ١٠٠–٢٠٠ لتر ماء/هكتار، ربيع/صيف (حبوب، بطاطس، بنجر، خضر).</li><li>في الأراضي الحامضية، الجير الدولوميتي بيعالج الماغنسيوم والحموضة مع بعض.</li></ol>
+<ol class="esteps"><li>رش ورقي بمحلول ٢٪ كبريتات ماغنسيوم = ٠٫٨ كجم Mg/هكتار عند ٤٠٠ لتر ماء/هكتار (≈٠٫٣٤ كجم Mg/فدان).</li><li>BFS:٣ لتر/هكتار رشة صيانة و٧ لتر/هكتار عند النقص، في ١٠٠–٢٠٠ لتر ماء/هكتار، ربيع/صيف (حبوب، بطاطس، بنجر، خضر).</li><li>في الأراضي الحامضية، الجير الدولوميتي بيعالج الماغنسيوم والحموضة مع بعض.</li></ol>
 <p class="etsrc">المصدر: FAO — نفس المرجع، الفصل 7 (الرش الورقي) — BFS — Nutrient Deficiency Identification Guide، صفحة 82</p>
 <!-- /treat:Mg -->
  <h4>صور</h4><div class="nut-grid"><figure class="ph"><img src="images/photos/potato/k-20c0be39.webp" alt="نقص الماغنسيوم على بطاطس" loading="lazy" decoding="async" width="960" height="340"><figcaption><b>بطاطس</b> — الماغنسيوم<br><span class="cr">م. كريم ربيع</span></figcaption></figure><figure class="ph"><img src="images/def/Mg_maize_0.jpg" alt="نقص الماغنسيوم على ذرة" loading="lazy" decoding="async" width="1000" height="545"><figcaption><b>ذرة</b> — خطوط صفراء بين العروق<br><span class="cr">Alandmanson · CC BY 4.0</span></figcaption></figure></div>
@@ -362,7 +367,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 <table class="etab"><thead><tr><th>المادة</th><th>نسبة العنصر</th><th>الاستخدام</th></tr></thead><tbody><tr><td>نترات كالسيوم</td><td>١٦٪ N + ٢٠٪ Ca</td><td>أرضي أو رش</td></tr><tr><td>جبس زراعي (كبريتات كالسيوم)</td><td>Ca + S</td><td>أرضي — بيحسّن قوام التربة ويقلل الصوديوم</td></tr></tbody></table>
 <p class="etsrc">المصدر: FAO — Plant nutrition for food security (Bulletin 16, 2006)، الفصل 5</p>
 <h4>خطوات العلاج — تعمل إيه</h4>
-<ol class="esteps"><li>الكالسيوم أساسًا إضافة أرضية (نترات كالسيوم أو جبس)؛ الكالسيوم مش متحرك في النبات، فالأعراض بتظهر على النمو الجديد ولازم تدارك سريع.</li><li>FAO: الرش بيقدر يضيف كميات محدودة من الكالسيوم، والمحاليل لازم تكون مخففة (١–٢٪) عشان متحرقش الأوراق.</li><li>في الأراضي الجيرية العالية الكالسيوم غالبًا مش نقص تربة، والمشكلة تكون في النقل داخل النبات أو الري غير المنتظم.</li></ol>
+<ol class="esteps"><li>الكالسيوم أساسًا إضافة أرضية (نترات كالسيوم أو جبس)؛ الكالسيوم مش متحرك في النبات، فالأعراض بتظهر على النمو الجديد ولازم تدارك سريع.</li><li>FAO:الرش بيقدر يضيف كميات محدودة من الكالسيوم، والمحاليل لازم تكون مخففة (١–٢٪) عشان متحرقش الأوراق.</li><li>في الأراضي الجيرية العالية الكالسيوم غالبًا مش نقص تربة، والمشكلة تكون في النقل داخل النبات أو الري غير المنتظم.</li></ol>
 <p class="etsrc">المصدر: FAO — نفس المرجع، الفصل 7 (الرش الورقي)</p>
 <!-- /treat:Ca -->
  <h4>صور</h4><div class="nut-grid"><figure class="ph"><img src="images/photos/tomato/k-55a9657a.webp" alt="نقص الكالسيوم على طماطم" loading="lazy" decoding="async" width="800" height="277"><figcaption><b>طماطم</b> — الكالسيوم<br><span class="cr">م. كريم ربيع</span></figcaption></figure><figure class="ph"><img src="images/photos/tomato/k-9121d7a8.webp" alt="نقص الكالسيوم على طماطم" loading="lazy" decoding="async" width="800" height="378"><figcaption><b>طماطم</b> — الكالسيوم<br><span class="cr">م. كريم ربيع</span></figcaption></figure><figure class="ph"><img src="images/disease-crops/mango-fruit-stem-end.webp" alt="نقص الكالسيوم على مانجو" loading="lazy" decoding="async" width="710" height="796"><figcaption><b>مانجو</b> — الكالسيوم<br><span class="cr">م. كريم ربيع</span></figcaption></figure><figure class="ph"><img src="images/def/Ca_tomato_1.jpg" alt="نقص الكالسيوم على طماطم" loading="lazy" decoding="async" width="1000" height="665"><figcaption><b>طماطم</b> — عفن الطرف الزهري<br><span class="cr">A13ean · CC BY-SA 3.0</span></figcaption></figure></div>
@@ -428,7 +433,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 <table class="etab"><thead><tr><th>المادة</th><th>نسبة العنصر</th><th>الاستخدام</th></tr></thead><tbody><tr><td>كلوريد بوتاسيوم (MOP)</td><td>٤٠–٦٠٪ K₂O</td><td>أرضي — الأرخص والأشهر</td></tr><tr><td>سلفات بوتاسيوم (SOP)</td><td>٥٠٪ K₂O + ١٨٪ S</td><td>أرضي — للمحاصيل الحساسة للكلور</td></tr><tr><td>سلفات بوتاسيوم-ماغنسيوم</td><td>١١٪ Mg + ٢٢٪ K₂O + ٢٢٪ S</td><td>أرضي — لما تحتاج بوتاسيوم وماغنسيوم وكبريت مع بعض</td></tr></tbody></table>
 <p class="etsrc">المصدر: FAO — Plant nutrition for food security (Bulletin 16, 2006)، الفصل 5</p>
 <h4>خطوات العلاج — تعمل إيه</h4>
-<ol class="esteps"><li>الإضافة الأرضية هي الأساس: الحفاظ على مستوى بوتاسيوم متاح في التربة، لأن العلاج وقت ظهور الأعراض صعب.</li><li>الرش الورقي بالبوتاسيوم حل مؤقت لأزمة طلب (خصوصًا في مرحلة امتلاء الحبوب/الدرنات) مش بديل عن الأرضي.</li><li>FAO: الكميات اللي الرش بيوصلها من البوتاسيوم محدودة جدًا مقارنة باحتياج المحصول.</li></ol>
+<ol class="esteps"><li>الإضافة الأرضية هي الأساس: الحفاظ على مستوى بوتاسيوم متاح في التربة، لأن العلاج وقت ظهور الأعراض صعب.</li><li>الرش الورقي بالبوتاسيوم حل مؤقت لأزمة طلب (خصوصًا في مرحلة امتلاء الحبوب/الدرنات) مش بديل عن الأرضي.</li><li>FAO:الكميات اللي الرش بيوصلها من البوتاسيوم محدودة جدًا مقارنة باحتياج المحصول.</li></ol>
 <p class="etsrc">المصدر: FAO — نفس المرجع، الفصل 7 (الرش الورقي)</p>
 <!-- /treat:K -->
  <h4>صور</h4><div class="nut-grid"><figure class="ph"><img src="images/def/K_soybean_1.jpg" alt="نقص البوتاسيوم على فول صويا" loading="lazy" decoding="async" width="1000" height="775"><figcaption><b>فول صويا</b> — اصفرار واحتراق الحواف<br><span class="cr">Alandmanson · CC BY-SA 4.0</span></figcaption></figure><figure class="ph"><img src="images/def/K_potato_0.jpg" alt="نقص البوتاسيوم على بطاطس" loading="lazy" decoding="async" width="1000" height="665"><figcaption><b>بطاطس</b> — احتراق حواف الأوراق القديمة<br><span class="cr">Simranpreetsidhu · CC BY-SA 4.0</span></figcaption></figure><figure class="ph"><img src="images/def/K_tomato_0.jpg" alt="نقص البوتاسيوم على طماطم" loading="lazy" decoding="async" width="1000" height="750"><figcaption><b>طماطم</b> — اصفرار حول عنق الثمرة<br><span class="cr">Goldlocki · CC BY-SA 3.0</span></figcaption></figure></div>
@@ -494,7 +499,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 <table class="etab"><thead><tr><th>المادة</th><th>نسبة العنصر</th><th>الاستخدام</th></tr></thead><tbody><tr><td>كبريتات نحاس</td><td>٢٤٪ Cu</td><td>أرضي أو رش مخفف جدًا</td></tr><tr><td>نحاس مخلّب Cu-EDTA</td><td>١٢–١٣٪ Cu</td><td>رش — أأمن من الكبريتات</td></tr><tr><td>أوكسي كلوريد نحاس</td><td>حسب المنتج</td><td>رش — FAO بتفضله على الكبريتات للرش</td></tr></tbody></table>
 <p class="etsrc">المصدر: FAO — Plant nutrition for food security (Bulletin 16, 2006)، الفصل 5</p>
 <h4>خطوات العلاج — تعمل إيه</h4>
-<ol class="esteps"><li>الرش: ٠٫٠٢٥٪ نحاس (١٠٠ جم Cu/هكتار ≈ ٤٠٠ جم كبريتات نحاس/هكتار ≈ ١٧٠ جم/فدان).</li><li>شيلة نحاس ٠٫١٣٪ (منتج ١٤٪ Cu) للحبوب عند ٤٠٠ لتر/هكتار.</li><li>BFS: ٢ لتر/هكتار رشة صيانة و٤ لتر/هكتار عند النقص، في ١٠٠–٢٠٠ لتر ماء/هكتار.</li><li>تحذير FAO: الكبريتات ممكن تحرق الورق وتأكل أجهزة الرش حتى في تركيزات منخفضة — الأفضل مركبات النحاس أو الشيلات.</li></ol>
+<ol class="esteps"><li>الرش: ٠٫٠٢٥٪ نحاس (١٠٠ جم Cu/هكتار ≈ ٤٠٠ جم كبريتات نحاس/هكتار ≈ ١٧٠ جم/فدان).</li><li>شيلة نحاس ٠٫١٣٪ (منتج ١٤٪ Cu) للحبوب عند ٤٠٠ لتر/هكتار.</li><li>BFS:٢ لتر/هكتار رشة صيانة و٤ لتر/هكتار عند النقص، في ١٠٠–٢٠٠ لتر ماء/هكتار.</li><li>تحذير FAO: الكبريتات ممكن تحرق الورق وتأكل أجهزة الرش حتى في تركيزات منخفضة — الأفضل مركبات النحاس أو الشيلات.</li></ol>
 <p class="etsrc">المصدر: FAO — نفس المرجع، الفصل 7 (الرش الورقي) — BFS — Nutrient Deficiency Identification Guide، صفحة 82</p>
 <!-- /treat:Cu -->
  <h4>صور</h4><div class="nut-grid"><figure class="ph"><img src="images/def/Cu_cabbage_0.jpg" alt="نقص النحاس على كرنب" loading="lazy" decoding="async" width="1000" height="750"><figcaption><b>كرنب</b> — بقع صغيرة فاتحة على الورقة<br><span class="cr">Forest and Kim Starr · CC BY 3.0 us</span></figcaption></figure></div>

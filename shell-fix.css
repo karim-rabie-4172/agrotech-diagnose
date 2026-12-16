@@ -2,16 +2,16 @@
    ويشيل التكرار البصري مع الأدوات اللي الصفحات بتحقنها بالجافاسكريبت. */
 /* header */
 .hd, .hd *{box-sizing:border-box}
-.hd a, .hd a:visited{color:#2B4433 !important; text-decoration:none !important; font-weight:800}
-.hd .hd-brand b{color:#085715 !important; font-size:19px !important}
-.hd .hd-brand i{color:#7C8B7F !important}
+.hd a, .hd a:visited{color:#e8f0e9 !important; text-decoration:none !important; font-weight:800}
+.hd .hd-brand b{color:#e0745f !important; font-size:19px !important}
+.hd .hd-brand i{color:#e8f0e9 !important}
 .hd .hd-nav{display:flex; align-items:center; gap:0; flex:1 1 auto; min-width:0}
-.hd .hd-nav a{padding:0 11px !important; font-size:13.5px !important; white-space:nowrap; color:#2B4433 !important; border:0 !important; background:none !important; box-shadow:none !important; outline:0 !important; border-radius:0 !important}
-.hd .hd-nav a.on{color:#085715 !important; font-weight:900 !important; box-shadow:none !important; border-bottom:3px solid #FD6301 !important}
-.hd .hd-search{display:flex; align-items:center; gap:0; background:#FBFAF6 !important; border:1px solid #E3E7DA !important; border-radius:999px !important; padding:0 4px 0 0 !important; min-width:210px; max-width:290px}
-.hd .hd-search input{flex:1 1 auto; min-width:0; height:38px !important; padding:0 14px !important; margin:0 !important; border:0 !important; border-radius:999px !important; background:transparent !important; color:#22362A !important; font-size:13px !important; box-shadow:none !important}
+.hd .hd-nav a{padding:0 11px !important; font-size:13.5px !important; white-space:nowrap; color:#e8f0e9 !important; border:0 !important; background:none !important; box-shadow:none !important; outline:0 !important; border-radius:0 !important}
+.hd .hd-nav a.on{color:#e0745f !important; font-weight:900 !important; box-shadow:none !important; border-bottom:3px solid #FD6301 !important}
+.hd .hd-search{display:flex; align-items:center; gap:0; background:#12241b !important; border:1px solid #22352b !important; border-radius:999px !important; padding:0 4px 0 0 !important; min-width:210px; max-width:290px}
+.hd .hd-search input{flex:1 1 auto; min-width:0; height:38px !important; padding:0 14px !important; margin:0 !important; border:0 !important; border-radius:999px !important; background:transparent !important; color:#e8f0e9 !important; font-size:13px !important; box-shadow:none !important}
 .hd .hd-search button{flex:0 0 34px; width:34px; height:34px !important; margin:0 !important; padding:0 !important; border:0 !important; border-radius:50% !important; background:#085715 !important; color:#fff !important; display:grid; place-items:center; cursor:pointer}
-.hd .hd-ic{flex:0 0 38px; width:38px; height:38px !important; display:grid; place-items:center; border:1px solid #E3E7DA !important; border-radius:50% !important; background:#fff !important; color:#2B4433 !important}
+.hd .hd-ic{flex:0 0 38px; width:38px; height:38px !important; display:grid; place-items:center; border:1px solid #22352b !important; border-radius:50% !important; background:#12241b !important; color:#e8f0e9 !important}
 .hd .hd-cta{flex:0 0 auto; display:inline-flex; align-items:center; gap:6px; background:#FD6301 !important; color:#fff !important; border-radius:999px !important; padding:11px 18px !important; font-size:13px !important; font-weight:900 !important}
 .hd .hd-cta svg{stroke:#fff !important}
 .hd .hot{background:#FD6301 !important; color:#fff !important; border-radius:6px; font-size:9px !important; line-height:1.4 !important; padding:1px 5px !important; position:absolute; top:8px; inset-inline-start:2px; display:inline-block}
@@ -29,30 +29,30 @@ form.ag-srch, .ag-srch{display:none !important}
 /* الأدوات المحقونة بالجافاسكريبت: بنسيب اللينكات ونشيل بوكس البحث المكرر */
 .qd-q, .qd-head, .qd-panel, .qd-body{display:none !important}
 .qd-bar{position:static !important}
-.qd-bar{background:#EEF5E3 !important; border-top:1px solid #E3E7DA !important; border-bottom:1px solid #E3E7DA !important}
-.qd-chip{color:#2B4433 !important; background:#fff !important; border:1px solid #E3E7DA !important; border-radius:999px !important; font-weight:800 !important}
+.qd-bar{background:#12241b !important; border-top:1px solid #22352b !important; border-bottom:1px solid #22352b !important}
+.qd-chip{color:#e8f0e9 !important; background:#12241b !important; border:1px solid #22352b !important; border-radius:999px !important; font-weight:800 !important}
 
 /* ===== شريط البحث العائم (agro-topsearch) — يطابق الهيدر الجديد ===== */
 body .ats-wrap{padding:9px 12px 5px !important}
-body .ats-wrap.stuck{background:rgba(251,250,246,.97) !important;border-bottom:1px solid #E3E7D8 !important;box-shadow:0 8px 22px -20px rgba(0,0,0,.35) !important}
-body .ats-card{background:#fff !important;border:1px solid #E3E7D8 !important;box-shadow:0 6px 18px -16px rgba(8,87,21,.5) !important;padding:6px 9px 5px !important}
-body .ats-wrap.stuck .ats-card{background:#fff !important}
-body .ats-lbl{color:#3A4A40 !important}
-body .ats-f{background:#F5F7EE !important;border:1px solid #DDE5CE !important}
-body .ats-ic{color:#085715 !important}
-body .ats-f input{color:#22331F !important}
-body .ats-f input::placeholder{color:#6B7A63 !important;opacity:1 !important}
-body .ats-x{background:#EEF2E4 !important;border-color:#DDE5CE !important;color:#123B22 !important}
+body .ats-wrap.stuck{background:rgba(251,250,246,.97) !important;border-bottom:1px solid #22352b !important;box-shadow:0 8px 22px -20px rgba(0,0,0,.35) !important}
+body .ats-card{background:#12241b !important;border:1px solid #22352b !important;box-shadow:0 6px 18px -16px rgba(8,87,21,.5) !important;padding:6px 9px 5px !important}
+body .ats-wrap.stuck .ats-card{background:#12241b !important}
+body .ats-lbl{color:#e8f0e9 !important}
+body .ats-f{background:#12241b !important;border:1px solid #22352b !important}
+body .ats-ic{color:#e0745f !important}
+body .ats-f input{color:#e8f0e9 !important}
+body .ats-f input::placeholder{color:#e8f0e9 !important;opacity:1 !important}
+body .ats-x{background:#12241b !important;border-color:#22352b !important;color:#e8f0e9 !important}
 body .ats-go{background:#FD6301 !important;color:#fff !important}
-body .ats-box{background:#fff !important;border:1px solid #E3E7D8 !important;box-shadow:0 12px 28px -22px rgba(0,0,0,.4) !important}
-body .ats-box *,body .ats-box a,body .ats-box b,body .ats-box strong{color:#22331F !important}
-body .ats-st{color:#5A6B52 !important}
+body .ats-box{background:#12241b !important;border:1px solid #22352b !important;box-shadow:0 12px 28px -22px rgba(0,0,0,.4) !important}
+body .ats-box *,body .ats-box a,body .ats-box b,body .ats-box strong{color:#e8f0e9 !important}
+body .ats-st{color:#e8f0e9 !important}
 body .ats-wrap:focus-within .ats-card{border-color:#B9D08F !important;box-shadow:0 0 0 2px rgba(8,87,21,.12) !important}
 
 /* صفحات الدليل عندها header a{...pill...} — نلغيها على هيدر الموقع الموحّد */
 .hd .hd-brand, .hd a.hd-brand{border:0 !important;border-radius:0 !important;padding:0 !important;background:transparent !important}
 .hd .hd-nav a{border:0 !important;border-radius:0 !important;background:transparent !important;padding:9px 9px !important}
-.hd .hd-nav a:hover{background:#F3F7EC !important}
+.hd .hd-nav a:hover{background:#12241b !important}
 .hd .hd-ic{border:0 !important;border-radius:50% !important}
 
 /* الموبايل: الناف بار كان كل لينك فيه بارتفاع ٧٨px (جاي من CSS الصفحات) → فراغ أبيض كبير ولينك لوحده في سطر */
@@ -64,7 +64,7 @@ body .ats-wrap:focus-within .ats-card{border-color:#B9D08F !important;box-shadow
   .hd .hd-nav a:has(.hot){margin-inline-start:0 !important}
 }
 
-/* shell glass: تصغير عناصر النافبار عشان كل اللينكات تبان على ١٤٤٠ */
+/* shell glass:تصغير عناصر النافبار عشان كل اللينكات تبان على ١٤٤٠ */
 .shell-top .hd .hd-nav a{padding:0 8px !important;font-size:12.8px !important}
 .shell-top .hd .hd-search{min-width:150px !important;max-width:230px !important}
 .shell-top .hd .hd-cta{padding:10px 15px !important;font-size:12.5px !important}

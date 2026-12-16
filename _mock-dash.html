@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>موك-أب ١ — الداشبورد</title>
+<link rel="stylesheet" href="fonts/rubik.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F7F1;color:#0E2A1B;font-family:Rubik,Cairo,system-ui,sans-serif;font-weight:600}
+a{text-decoration:none;color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 16px}
+/* top bar */
+.bar{background:#fff;border-bottom:1px solid #E3EAE1;position:sticky;top:0;z-index:9}
+.bar .w{display:flex;align-items:center;gap:10px;height:58px}
+.bar img{width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid #E3EAE1}
+.bar b{font-size:14px;font-weight:900}
+.bar small{display:block;font-size:8.5px;letter-spacing:.14em;color:#7C8B7E;font-weight:800}
+.bar .sp{flex:1}
+.chip{font-size:11px;font-weight:800;background:#EFF4EC;border:1px solid #DDE7D9;border-radius:999px;padding:6px 9px;color:#3D5A45;white-space:nowrap}
+@media(max-width:430px){.bar .chip.cam{display:none}}
+/* hero search */
+.hd{padding:26px 0 6px;text-align:center}
+.hd .kick{display:inline-block;font-size:11.5px;font-weight:800;color:#2A5C2C;background:#E6EFE3;border-radius:999px;padding:6px 13px}
+.hd h1{font-size:27px;line-height:1.35;font-weight:900;margin:14px 0 6px}
+.hd p{margin:0;font-size:13px;line-height:1.9;color:#5C6B62}
+.sbox{margin:20px auto 10px;background:#fff;border-radius:20px;box-shadow:0 14px 34px rgba(14,42,27,.10);border:1px solid #E3EAE1;padding:12px;display:flex;align-items:center;gap:10px}
+.sbox .ic{width:46px;height:46px;border-radius:14px;background:#0E2A1B;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.sbox .ic svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round}
+.sbox input{flex:1;min-width:0;border:0;outline:none;font-family:inherit;font-size:15px;font-weight:700;color:#0E2A1B;background:transparent}
+.sbox input::placeholder{color:#8A9A8C;font-weight:600}
+.sbox .go{background:#E8710A;color:#fff;border:0;border-radius:13px;padding:12px 16px;font-family:inherit;font-size:13px;font-weight:900}
+.hints{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:0 0 4px}
+.hints a{font-size:11px;font-weight:800;color:#3D5A45;background:#fff;border:1px solid #E3EAE1;border-radius:999px;padding:6px 11px}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:20px 0 0}
+.st{background:#fff;border:1px solid #E3EAE1;border-radius:16px;padding:14px 12px;display:flex;align-items:center;gap:10px}
+.st i{width:36px;height:36px;border-radius:11px;background:#EFF4EC;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.st i svg{width:18px;height:18px;stroke:#2A5C2C;fill:none;stroke-width:2}
+.st b{display:block;font-size:19px;font-weight:900;line-height:1}
+.st span{font-size:10.5px;color:#6C7C6E;font-weight:700}
+/* tiles */
+.sec-t{margin:24px 0 10px;display:flex;align-items:center;justify-content:space-between}
+.sec-t h2{font-size:15px;font-weight:900;margin:0}
+.sec-t a{font-size:11.5px;font-weight:800;color:#2A5C2C}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{background:#fff;border:1px solid #E3EAE1;border-radius:16px;padding:16px 12px;text-align:center;transition:.15s}
+.tile i{width:44px;height:44px;margin:0 auto 8px;border-radius:14px;background:#0E2A1B;display:flex;align-items:center;justify-content:center}
+.tile i svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.tile b{display:block;font-size:12.5px;font-weight:900}
+.tile span{display:block;font-size:10px;color:#7C8B7E;font-weight:700;margin-top:2px}
+/* today */
+.today{margin:24px 0 0;background:#fff;border:1px solid #E3EAE1;border-radius:18px;padding:12px}
+.today .tt{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.today .tt b{font-size:12.5px;font-weight:900;background:#0E2A1B;color:#fff;border-radius:999px;padding:5px 12px}
+.today .tt span{font-size:10.5px;color:#7C8B7E;font-weight:700}
+.today .row{display:flex;gap:12px;align-items:flex-start}
+.today img{width:78px;height:78px;border-radius:12px;object-fit:cover;flex:0 0 auto}
+.today h3{margin:0 0 2px;font-size:15px;font-weight:900}
+.today p{margin:0 0 6px;font-size:11px;color:#6C7C6E;font-weight:700}
+.today .kv{display:block;border-bottom:1px dashed #E3EAE1;padding:4px 0}
+.today .kv span{display:block;font-size:10px;color:#7C8B7E;font-weight:700}
+.today .kv b{display:block;font-size:11.5px;margin-top:1px}
+.today .kv span{color:#7C8B7E;font-weight:700}
+.today .kv b{font-weight:900}
+/* whatsapp */
+.wa{margin:16px 0 26px;background:#0E2A1B;border-radius:18px;padding:16px;display:flex;align-items:center;gap:12px;color:#fff}
+.wa i{width:42px;height:42px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.wa i svg{width:22px;height:22px;fill:#fff}
+.wa b{display:block;font-size:13.5px;font-weight:900}
+.wa span{display:block;font-size:10.5px;color:#BFD6C6;font-weight:700}
+.wa .btn{margin-inline-start:auto;background:#E8710A;color:#fff;border-radius:12px;padding:10px 13px;font-size:11.5px;font-weight:900;white-space:nowrap}
+.foot{text-align:center;font-size:10.5px;color:#8A9A8C;padding:0 0 22px;font-weight:700}
+@media(min-width:760px){
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .tiles{grid-template-columns:repeat(4,1fr)}
+  .hd h1{font-size:38px}
+}
+</style>
+</head>
+<body>
+<div class="bar"><div class="w">
+  <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
+  <div><b>اجرو تيك جروب</b><small>AGROTECH GROUP</small></div>
+  <div class="sp"></div>
+  <span class="chip">١٧° الإسكندرية</span>
+  <a class="chip cam" href="camera.html">شخّص من صورة</a>
+</div></div>
+
+<div class="w">
+  <div class="hd">
+    <span class="kick">إرشاد ميداني مصري · بصور وأعراض حقيقية</span>
+    <h1>دور… واعرف المرض والعلاج</h1>
+    <p>محصول، مرض، مادة فعالة، أو اسم مستحضر — كله في خانة واحدة.</p>
+  </div>
+
+  <form class="sbox" action="search.html">
+    <span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span>
+    <input type="search" name="q" placeholder="اكتب اسم المحصول أو العَرَض…">
+    <button class="go" type="submit">ابحث</button>
+  </form>
+  <div class="hints">
+    <a href="search.html?q=تبقع">تبقع</a>
+    <a href="search.html?q=ذبول">ذبول</a>
+    <a href="search.html?q=اصفرار">اصفرار</a>
+    <a href="search.html?q=الطماطم">الطماطم</a>
+    <a href="search.html?q=ذبابة بيضاء">ذبابة بيضاء</a>
+  </div>
+
+  <div class="stats">
+    <div class="st"><i><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></i><div><b>٦٨</b><span>محصولًا في الدليل</span></div></div>
+    <div class="st"><i><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg></i><div><b>٢٠٥٩</b><span>بطاقة تشخيص</span></div></div>
+    <div class="st"><i><svg viewBox="0 0 24 24"><path d="M9 3h6l-1 6h4L8 21l2-8H5z"/></svg></i><div><b>٢٣٣</b><span>مادة فعالة</span></div></div>
+    <div class="st"><i><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M9 8V5h6v3"/></svg></i><div><b>٢٤١٤</b><span>مستحضرًا مسجّلًا</span></div></div>
+  </div>
+
+  <div class="sec-t"><h2>الأقسام</h2><a href="sections.html">كل الأقسام ←</a></div>
+  <div class="tiles">
+    <a class="tile" href="crops.html"><i><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></i><b>المحاصيل</b><span>٦٨ محصولًا</span></a>
+    <a class="tile" href="amrad.html"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v5M12 16h.01"/></svg></i><b>الأمراض</b><span>٢٠٥٩ بطاقة</span></a>
+    <a class="tile" href="actives.html"><i><svg viewBox="0 0 24 24"><path d="M9 3h6l-1 6h4L8 21l2-8H5z"/></svg></i><b>المستحضرات</b><span>٢٣٣ مادة فعالة</span></a>
+    <a class="tile" href="library.html"><i><svg viewBox="0 0 24 24"><path d="M4 5h7v15H4zM13 5h7v15h-7z"/></svg></i><b>المكتبة</b><span>٨٥ مقالة</span></a>
+    <a class="tile" href="enemies.html"><i><svg viewBox="0 0 24 24"><path d="M12 20c-4 0-7-2.6-7-6.5C5 8 8.5 5 12 4c3.5 1 7 4 7 9.5 0 3.9-3 6.5-7 6.5z"/><path d="M12 20V9"/></svg></i><b>الأعداء الطبيعية</b><span>دليل المكافحة</span></a>
+    <a class="tile" href="videos.html"><i><svg viewBox="0 0 24 24"><rect x="3" y="6" width="12" height="12" rx="2"/><path d="m15 12 6-3.5v11L15 12z"/></svg></i><b>الفيديوهات</b><span>حلقات اجرو تيك</span></a>
+    <a class="tile" href="audio.html"><i><svg viewBox="0 0 24 24"><path d="M4 10v4h3l4 3V7l-4 3H4z"/><path d="M16 9.5a4 4 0 0 1 0 5"/></svg></i><b>الصوتيات</b><span>ملاحظات الحقل</span></a>
+    <a class="tile" href="about.html"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.5-4 4-5.6 7-5.6S17.5 16 19 20"/></svg></i><b>عن أجروتك</b><span>م. كريم ربيع</span></a>
+  </div>
+
+  <div class="today">
+    <div class="tt"><b>مرض اليوم</b><span>١٦ ديسمبر</span></div>
+    <div class="row">
+      <img src="images/gallery/cantaloupe-b156.webp" alt="ذباب المقات">
+      <div style="flex:1">
+        <h3>ذباب المقات</h3>
+        <p>محصول: الكنتالوب</p>
+        <div class="kv"><span>المادة الفعالة</span><b>Spinosad</b></div>
+        <div class="kv"><span>المعدل</span><b>٥٠٠ سم٣ / ٤ لتر ماء</b></div>
+        <div class="kv"><span>فترة الأمان</span><b>يوم واحد</b></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wa">
+    <i><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4-2.4 11 11 0 0 1-2.3-3.4c-.2-.6-.3-1.2 0-1.7.2-.4.9-1.2 1.2-1.3.3-.1.7 0 .9.3l.9 1.4c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.4 0 .7.4.7 1.7 2.1 2.6 2.5.3.1.5.1.7-.1l.6-.6c.2-.2.4-.2.7-.1l1.4.7c.3.2.4.5.3.9Z"/></svg></i>
+    <div><b>عندك عَرَض في المحصول؟</b><span>ابعت صورة على واتساب ونرد بالتشخيص والجرعة</span></div>
+    <a class="btn" href="https://wa.me/201101871185">افتح واتساب</a>
+  </div>
+  <div class="foot">م. كريم ربيع — مهندس مكافحة آفات · الإسكندرية، مصر · 01101871185</div>
+</div>
+</body>
+</html>

@@ -37,38 +37,38 @@
 <style>
 .sf-hero-note{max-width:760px;margin:0 auto}
 .sf-sec{padding:26px 0 6px}
-.sf-h2{font-size:clamp(19px,2.4vw,25px);font-weight:900;color:#0b2e22;margin:0 0 4px;display:flex;align-items:center;gap:9px}
+.sf-h2{font-size:clamp(19px,2.4vw,25px);font-weight:900;color:#e8f0e9;margin:0 0 4px;display:flex;align-items:center;gap:9px}
 .sf-h2::before{content:"";width:6px;height:22px;border-radius:3px;background:#c8a24a;display:inline-block}
-.sf-lead{margin:0 0 16px;color:#4d5c53;font-size:14.5px;line-height:1.75}
+.sf-lead{margin:0 0 16px;color:#e8f0e9;font-size:14.5px;line-height:1.75}
 .sf-grid{display:grid;gap:12px;grid-template-columns:1fr}
 @media(min-width:680px){.sf-grid.two{grid-template-columns:1fr 1fr}}
-.sf-card{background:#fff;border:1px solid #cfd8d1;border-radius:16px;padding:14px 15px;box-shadow:0 1px 0 rgba(11,46,34,.04)}
-.sf-card h3{margin:0 0 7px;font-size:16.5px;color:#0b2e22;font-weight:900}
-.sf-card p{margin:0 0 7px;font-size:14.5px;line-height:1.8;color:#28362e}
-.sf-card ul{margin:0;padding:0 18px 0 0;font-size:14.5px;line-height:1.9;color:#28362e}
+.sf-card{background:#12241b;border:1px solid #22352b;border-radius:16px;padding:14px 15px;box-shadow:0 1px 0 rgba(11,46,34,.04)}
+.sf-card h3{margin:0 0 7px;font-size:16.5px;color:#e8f0e9;font-weight:900}
+.sf-card p{margin:0 0 7px;font-size:14.5px;line-height:1.8;color:#e8f0e9}
+.sf-card ul{margin:0;padding:0 18px 0 0;font-size:14.5px;line-height:1.9;color:#e8f0e9}
 .sf-card li{margin:0 0 4px}
-.sf-src{font-size:11.5px;color:#6b7a71;margin:8px 0 0!important;line-height:1.6}
-.sf-src a{color:#2f6b45}
+.sf-src{font-size:11.5px;color:#e8f0e9;margin:8px 0 0!important;line-height:1.6}
+.sf-src a{color:#e0745f}
 .sf-emg{background:#0b2e22;color:#f6f2e6;border-radius:18px;padding:18px 17px}
 .sf-emg h3{margin:0 0 6px;font-size:17px;color:#f6f2e6}
 .sf-emg p{margin:0 0 8px;font-size:14.5px;line-height:1.8;color:#e7e2d2}
-.sf-tel{display:inline-block;background:#c8a24a;color:#0b2e22;font-weight:900;font-size:20px;letter-spacing:.5px;text-decoration:none;border-radius:12px;padding:9px 16px;margin:6px 0 4px;direction:ltr}
-.sf-tel:hover{background:#e6cd8d}
-.sf-warn{background:#fdf6e3;border:1px solid #e8d9a8;border-radius:14px;padding:13px 15px;font-size:14.5px;line-height:1.85;color:#5c4a12}
-.sf-acc{background:#eef4ef;border:1px solid rgba(11,46,34,.16);border-radius:14px;margin:0 0 10px;overflow:hidden}
-.sf-acc>summary{list-style:none;cursor:pointer;padding:14px 16px 14px 44px;position:relative;font-weight:900;font-size:16.5px;color:#0b2e22}
+.sf-tel{display:inline-block;background:#c8a24a;color:#e8f0e9;font-weight:900;font-size:20px;letter-spacing:.5px;text-decoration:none;border-radius:12px;padding:9px 16px;margin:6px 0 4px;direction:ltr}
+.sf-tel:hover{background:#12241b}
+.sf-warn{background:#12241b;border:1px solid #22352b;border-radius:14px;padding:13px 15px;font-size:14.5px;line-height:1.85;color:#e6d3a3}
+.sf-acc{background:#12241b;border:1px solid rgba(11,46,34,.16);border-radius:14px;margin:0 0 10px;overflow:hidden}
+.sf-acc>summary{list-style:none;cursor:pointer;padding:14px 16px 14px 44px;position:relative;font-weight:900;font-size:16.5px;color:#e8f0e9}
 .sf-acc>summary::-webkit-details-marker{display:none}
 .sf-acc>summary::after{content:"";position:absolute;left:18px;top:50%;width:10px;height:10px;border-right:2.4px solid #0b2e22;border-bottom:2.4px solid #0b2e22;transform:translateY(-70%) rotate(45deg);transition:transform .18s}
 .sf-acc[open]>summary::after{transform:translateY(-30%) rotate(225deg)}
-.sf-acc>div{padding:0 16px 14px;font-size:14.5px;line-height:1.9;color:#28362e}
+.sf-acc>div{padding:0 16px 14px;font-size:14.5px;line-height:1.9;color:#e8f0e9}
 .sf-acc>div ul{margin:0;padding:0 18px 0 0}
 .sf-acc>div li{margin:0 0 5px}
 .sf-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 6px}
-.sf-chips span{background:#eef4ef;border:1px solid #cfd8d1;color:#0b2e22;border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:700}
+.sf-chips span{background:#12241b;border:1px solid #22352b;color:#e8f0e9;border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:700}
 .sf-srcs{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.8}
-.sf-srcs li{margin:0 0 9px;padding:0 0 9px;border-bottom:1px dashed #d7e0d8}
+.sf-srcs li{margin:0 0 9px;padding:0 0 9px;border-bottom:1px dashed #22352b}
 .sf-srcs li:last-child{border:0}
-.sf-srcs a{color:#2f6b45;font-weight:700}
+.sf-srcs a{color:#e0745f;font-weight:700}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MedicalWebPage","name":"السلامة والإسعافات الأولية من المبيدات","inLanguage":"ar","url":"https://karim-rabie-4172.github.io/agrotech-diagnose/safety.html","audience":{"@type":"PeopleAudience","audienceType":"farmers"},"citation":["https://www.epa.gov/pesticide-incidents/first-aid-case-pesticide-exposure","https://www.sfda.gov.sa/ar/awarenessarticle/%D8%A7%D9%84%D8%AA%D8%B3%D9%85%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D8%A8%D9%8A%D8%AF-%D9%88-%D8%A7%D9%84%D8%A5%D8%B3%D8%B9%D8%A7%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A9","https://www.epa.gov/pesticide-worker-safety/personal-protective-equipment-pesticide-handlers","https://www.epa.gov/safepestcontrol/storing-pesticides-safely","https://hospitals.asu.edu.eg/ar/page/15"]}</script>
 <link rel="stylesheet" href="shop.css">
@@ -77,10 +77,10 @@
 <link rel="stylesheet" href="home-header-v3.css?v=3">
 <link rel="stylesheet" href="hd-clear.css?v=1">
 <style>
-.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
-.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(18,36,27,.92);color:#e8f0e9;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#12241b;border-color:#22352b;color:#e8f0e9;outline:none}
 .agback svg{width:13px;height:13px}
-.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(18,36,27,.92)}
 @media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
 </style><style>
 /* هيدر ثابت في كل الصفحات */
@@ -94,24 +94,24 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 body > .tb{display:none!important}
 .glass{position:fixed;top:0;left:0;right:0;z-index:210;padding:9px 10px 0;transition:background .18s}
 .glass.solid{background:rgba(14,42,27,.97);border-bottom:1px solid rgba(255,255,255,.14)}
-.grow{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
-.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
+.grow{display:flex;align-items:center;gap:7px;background:rgba(18,36,27,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
+.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
 .gbtn svg{width:15px;height:15px}
-.glogo{width:32px;height:32px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
+.glogo{width:32px;height:32px;border-radius:50%;background:#12241b;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
 .glogo img{width:100%;height:100%;object-fit:cover}
 .gbrand b{display:block;color:#fff;font-size:12.5px;font-weight:900;line-height:1.15}
 .gbrand span{display:block;color:#d9ecdd;font-size:7px;letter-spacing:.16em}
 .gsp{flex:1}
-.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
+.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
 .gtemp svg{width:13px;height:13px}
-.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(18,36,27,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .gsearch svg{width:15px;height:15px;flex:0 0 auto}
-.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#1E4620;outline:none}
-.gsearch input::placeholder{color:#6c7a6c;font-weight:600}
+.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#e8f0e9;outline:none}
+.gsearch input::placeholder{color:#e8f0e9;font-weight:600}
 .gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}@media(max-width:760px){body.ghasband .gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}body.ghasband .gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
 .gnav::-webkit-scrollbar{display:none}
-.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
-.gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
+.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(18,36,27,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
+.gchip.on{background:#c9a227;color:#e8f0e9;border-color:#c9a227}
 .htitle{color:#fff;font-weight:900;font-size:23px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
 .htitle small{display:block;font-size:10.5px;font-weight:700;color:#cfe4d4;margin-bottom:2px}
 body.ghashero .ph-hero{padding-top:118px!important}
@@ -124,7 +124,12 @@ body.ghasband{padding-top:0}
 body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
 body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
 </style>
-</head>
+<style id="ag-dark-inner2">
+body{background:#0a1410!important;color:#e8f0e9!important}
+[style*="#fff"],[style*="#FFF"],[style*="rgb(255, 255, 255)"],[style*="rgb(255,255,255)"],[style*="#f7f4ec"],[style*="#f4f6f4"],[style*="#f3f8f2"],[style*="#fbf8f1"],[style*="rgba(255, 255, 255"],[style*="rgba(255,255,255"]{background:#12241b!important}
+input::placeholder,textarea::placeholder{color:#a9bcae!important}
+input[type="search"],input[type="text"]{color:#e8f0e9!important}
+</style></head>
 <body class="hd-clear hd-hero ghashero">
 <div class="shell-top">
 <div class="glass" id="glass">
@@ -312,8 +317,8 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
     <div class="sf-card">
       <h3>وقبل الحصاد</h3>
       <p>فترة الأمان قبل الحصاد لكل محصول ومستحضر موجودة في العدّاد.</p>
-      <p><a href="phi.html?v=567" style="color:#0b2e22;font-weight:900">افتح عدّاد فترة الأمان ←</a></p>
-      <p style="margin-top:12px"><a href="banned.html?v=567" style="color:#0b2e22;font-weight:900">المبيدات الممنوعة ←</a></p>
+      <p><a href="phi.html?v=567" style="color:#e8f0e9;font-weight:900">افتح عدّاد فترة الأمان ←</a></p>
+      <p style="margin-top:12px"><a href="banned.html?v=567" style="color:#e8f0e9;font-weight:900">المبيدات الممنوعة ←</a></p>
     </div>
   </div>
 </div></section>

@@ -36,7 +36,7 @@
 
 <style>
 #pr-crops{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 6px}
-#pr-crops a{border:1px solid #cfdccf;background:#fff;color:#0b2e22;padding:6px 11px;border-radius:999px;font-size:12.5px;text-decoration:none;line-height:1.4}
+#pr-crops a{border:1px solid #22352b;background:#12241b;color:#e8f0e9;padding:6px 11px;border-radius:999px;font-size:12.5px;text-decoration:none;line-height:1.4}
 #pr-crops a.active{background:#0b2e22;color:#fff;border-color:#0b2e22}
 #pr-crops a:hover{border-color:#2f6b45}
 </style>
@@ -46,10 +46,10 @@
 <link rel="stylesheet" href="home-header-v3.css?v=3">
 <link rel="stylesheet" href="hd-clear.css?v=1">
 <style>
-.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
-.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(18,36,27,.92);color:#e8f0e9;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#12241b;border-color:#22352b;color:#e8f0e9;outline:none}
 .agback svg{width:13px;height:13px}
-.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(18,36,27,.92)}
 @media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
 </style><style>
 /* هيدر ثابت في كل الصفحات */
@@ -63,24 +63,24 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 body > .tb{display:none!important}
 .glass{position:fixed;top:0;left:0;right:0;z-index:210;padding:9px 10px 0;transition:background .18s}
 .glass.solid{background:rgba(14,42,27,.97);border-bottom:1px solid rgba(255,255,255,.14)}
-.grow{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
-.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
+.grow{display:flex;align-items:center;gap:7px;background:rgba(18,36,27,.13);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.26);border-radius:16px;padding:6px 7px}
+.gbtn{height:34px;min-width:34px;border-radius:11px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);color:#fff;display:flex;align-items:center;justify-content:center;padding:0 9px;cursor:pointer}
 .gbtn svg{width:15px;height:15px}
-.glogo{width:32px;height:32px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
+.glogo{width:32px;height:32px;border-radius:50%;background:#12241b;display:flex;align-items:center;justify-content:center;overflow:hidden;flex:0 0 auto}
 .glogo img{width:100%;height:100%;object-fit:cover}
 .gbrand b{display:block;color:#fff;font-size:12.5px;font-weight:900;line-height:1.15}
 .gbrand span{display:block;color:#d9ecdd;font-size:7px;letter-spacing:.16em}
 .gsp{flex:1}
-.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
+.gtemp{color:#fff;font-weight:900;font-size:11.5px;background:rgba(18,36,27,.18);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 9px;display:flex;align-items:center;gap:4px}
 .gtemp svg{width:13px;height:13px}
-.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.gsearch{margin:8px 2px 0;display:flex;align-items:center;gap:8px;background:rgba(18,36,27,.94);border-radius:999px;height:38px;padding:0 13px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .gsearch svg{width:15px;height:15px;flex:0 0 auto}
-.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#1E4620;outline:none}
-.gsearch input::placeholder{color:#6c7a6c;font-weight:600}
+.gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#e8f0e9;outline:none}
+.gsearch input::placeholder{color:#e8f0e9;font-weight:600}
 .gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}@media(max-width:760px){body.ghasband .gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}body.ghasband .gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
 .gnav::-webkit-scrollbar{display:none}
-.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
-.gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
+.gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(18,36,27,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
+.gchip.on{background:#c9a227;color:#e8f0e9;border-color:#c9a227}
 .htitle{color:#fff;font-weight:900;font-size:23px;line-height:1.15;text-shadow:0 2px 10px rgba(0,0,0,.35)}
 .htitle small{display:block;font-size:10.5px;font-weight:700;color:#cfe4d4;margin-bottom:2px}
 body.ghashero .ph-hero{padding-top:118px!important}
@@ -93,7 +93,12 @@ body.ghasband{padding-top:0}
 body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
 body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
 </style>
-</head>
+<style id="ag-dark-inner2">
+body{background:#0a1410!important;color:#e8f0e9!important}
+[style*="#fff"],[style*="#FFF"],[style*="rgb(255, 255, 255)"],[style*="rgb(255,255,255)"],[style*="#f7f4ec"],[style*="#f4f6f4"],[style*="#f3f8f2"],[style*="#fbf8f1"],[style*="rgba(255, 255, 255"],[style*="rgba(255,255,255"]{background:#12241b!important}
+input::placeholder,textarea::placeholder{color:#a9bcae!important}
+input[type="search"],input[type="text"]{color:#e8f0e9!important}
+</style></head>
 <body class="hd-clear hd-hero ghashero">
 
 <div class="shell-top">
@@ -177,12 +182,12 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
     </div>
 
     <div class="group-head"><h3>الأعداء الطبيعية — دليل مصوّر</h3><span class="group-count" id="en-cnt">—</span></div>
-    <p style="font-size:13.5px;font-weight:700;color:#5c6b62;margin:0 0 12px">كل عدو طبيعي ورد في الملحق الأول، والآفة اللي بيقاومها من المصدر المكتوب جنبه. اللي ملقيناش له مصدر مقروء مكتوب «غير متوفر».</p>
-    <div id="bc-enemies" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-bottom:18px"><p style="font-size:13.5px;color:#5c6b62;font-weight:700">بجيب الأعداء الطبيعية…</p></div>
+    <p style="font-size:13.5px;font-weight:700;color:#e8f0e9;margin:0 0 12px">كل عدو طبيعي ورد في الملحق الأول، والآفة اللي بيقاومها من المصدر المكتوب جنبه. اللي ملقيناش له مصدر مقروء مكتوب «غير متوفر».</p>
+    <div id="bc-enemies" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin-bottom:18px"><p style="font-size:13.5px;color:#e8f0e9;font-weight:700">بجيب الأعداء الطبيعية…</p></div>
 
     <div class="group-head"><h3>مكتبة المكافحة الحيوية</h3><span class="group-count">٧ مقالات</span></div>
-    <p style="font-size:13.5px;font-weight:700;color:#5c6b62;margin:0 0 12px">شرح مفصّل لكل نوع من عوامل المكافحة الحيوية — البكتيريا، الفطريات، الإنزيمات، وBt.</p>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:18px"><a href="article-bacillus-thuringiensis.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">Bacillus thuringiensis (Bt): السلالة والسم هي اللي بتحدد الحشرة</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biocontrol-bacteria.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">البكتيريا النافعة في المكافحة الحيوية: باسيلس وبسيدوموناس وستربتوميسيس</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biocontrol-fungi.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">الفطريات النافعة غير الترايكوديرما: خمسة فطريات بتشتغل بطرق مختلفة</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biocontrol-enzymes.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">الإنزيمات والنواتج الحيوية: كيتينيز وجلوكانيز ونواتج الخمائر والأحماض العضوية</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a><a href="article-trichoderma.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">الترايكوديرما: فطر نافع في التربة</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biopesticides-map.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">المبيدات الحيوية: خريطة المجموعات وإزاي تختار من بينها</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a><a href="article-fungal-antibiotics.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#fffdf6;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#0b2e22;line-height:1.6">المضادات الحيوية الفطرية: فاليدوكسيل أمين A وبلاستيسيدين A</b><span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;margin-top:4px">اقرأ المقال ←</span></a></div>
+    <p style="font-size:13.5px;font-weight:700;color:#e8f0e9;margin:0 0 12px">شرح مفصّل لكل نوع من عوامل المكافحة الحيوية — البكتيريا، الفطريات، الإنزيمات، وBt.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-bottom:18px"><a href="article-bacillus-thuringiensis.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">Bacillus thuringiensis (Bt): السلالة والسم هي اللي بتحدد الحشرة</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biocontrol-bacteria.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">البكتيريا النافعة في المكافحة الحيوية: باسيلس وبسيدوموناس وستربتوميسيس</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biocontrol-fungi.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">الفطريات النافعة غير الترايكوديرما: خمسة فطريات بتشتغل بطرق مختلفة</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biocontrol-enzymes.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">الإنزيمات والنواتج الحيوية: كيتينيز وجلوكانيز ونواتج الخمائر والأحماض العضوية</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a><a href="article-trichoderma.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">الترايكوديرما: فطر نافع في التربة</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a><a href="article-biopesticides-map.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">المبيدات الحيوية: خريطة المجموعات وإزاي تختار من بينها</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a><a href="article-fungal-antibiotics.html" style="display:block;text-decoration:none;color:inherit;border:1.5px solid rgba(11,46,34,.14);border-radius:14px;background:#12241b;padding:12px 14px"><b style="display:block;font-size:15.5px;font-weight:900;color:#e8f0e9;line-height:1.6">المضادات الحيوية الفطرية: فاليدوكسيل أمين A وبلاستيسيدين A</b><span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;margin-top:4px">اقرأ المقال ←</span></a></div>
 
     <p class="calc-disclaimer">الصفحة دي تلخيص للملحق الأول زي ما هو منشور في البيانات — مفيش أسماء أعداء أو أرقام مضافة من عندنا. الملف كامل (٨ صفحات) فيه باقي الملاحق: دودة الحشد، النمل الأبيض، الفئران، القواقع، والثعابين.</p>
     <div class="crop-index" style="margin-top:14px"><a href="enemies.html?v=567">دليل الأعداء الطبيعية</a><a href="pdf/annex-guide-8.pdf" target="_blank" rel="noopener">الملف كامل — ٨ صفحات PDF</a><a href="control.html">كل الإرشادات</a></div>
@@ -227,18 +232,18 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
     var items=d.items||[];
     var cnt=document.getElementById('en-cnt'); if(cnt) cnt.textContent=items.length+' عدو';
     box.innerHTML=items.map(function(e){
-      var prey=e.pest? esc(e.pest) : '<span style="color:#a15c00">غير متوفر — مفيش مصدر مقروء بيحدد الآفة</span>';
-      var src=e.srcUrl? '<a href="'+esc(e.srcUrl)+'" target="_blank" rel="noopener" style="color:#155f45;font-weight:900;font-size:12px">'+esc(e.srcName||'المصدر')+' ←</a>' : '<span style="font-size:12px;font-weight:800;color:#7a8a80">'+esc(e.srcName||'مفيش مصدر خارجي')+'</span>';
-      return '<div style="border:1.5px solid rgba(11,46,34,.14);border-radius:16px;background:#fffdf6;overflow:hidden">'
+      var prey=e.pest? esc(e.pest) : '<span style="color:#e6d3a3">غير متوفر — مفيش مصدر مقروء بيحدد الآفة</span>';
+      var src=e.srcUrl? '<a href="'+esc(e.srcUrl)+'" target="_blank" rel="noopener" style="color:#e0745f;font-weight:900;font-size:12px">'+esc(e.srcName||'المصدر')+' ←</a>' : '<span style="font-size:12px;font-weight:800;color:#e8f0e9">'+esc(e.srcName||'مفيش مصدر خارجي')+'</span>';
+      return '<div style="border:1.5px solid rgba(11,46,34,.14);border-radius:16px;background:#12241b;overflow:hidden">'
         +(e.img? '<img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" style="width:100%;height:150px;object-fit:cover;display:block" decoding="async">':'')
         +'<div style="padding:11px 13px">'
-        +'<b style="display:block;font-size:16px;font-weight:900;color:#0b2e22;line-height:1.5">'+esc(e.name)+'</b>'
-        +(e.latin?'<span style="display:block;font-size:12px;font-weight:800;color:#5c6b62;direction:ltr;text-align:right">'+esc(e.latin)+'</span>':'')
-        +'<span style="display:block;font-size:13.5px;font-weight:700;color:#3a4a41;margin-top:6px;line-height:1.8"><b style="color:#155f45">بيشتغل على:</b> '+prey+'</span>'
+        +'<b style="display:block;font-size:16px;font-weight:900;color:#e8f0e9;line-height:1.5">'+esc(e.name)+'</b>'
+        +(e.latin?'<span style="display:block;font-size:12px;font-weight:800;color:#e8f0e9;direction:ltr;text-align:right">'+esc(e.latin)+'</span>':'')
+        +'<span style="display:block;font-size:13.5px;font-weight:700;color:#e8f0e9;margin-top:6px;line-height:1.8"><b style="color:#e0745f">بيشتغل على:</b> '+prey+'</span>'
         +'<span style="display:block;margin-top:7px">'+src+'</span>'
         +'</div></div>';
     }).join('');
-  }).catch(function(){ box.innerHTML='<p style="font-size:13.5px;color:#5c6b62;font-weight:700">مش قادر أحمّل قائمة الأعداء دلوقتي — <a href="enemies.html">افتح الدليل</a>.</p>'; });
+  }).catch(function(){ box.innerHTML='<p style="font-size:13.5px;color:#e8f0e9;font-weight:700">مش قادر أحمّل قائمة الأعداء دلوقتي — <a href="enemies.html">افتح الدليل</a>.</p>'; });
 })();
 </script>
 <script src="js/all-sections.js?v=573" defer></script>

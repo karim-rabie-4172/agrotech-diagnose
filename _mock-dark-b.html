@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نسخة ب — اجرو تيك جروب | مكافحة آفات النباتات — ذكاء المحاصيل</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="fonts/rubik.css">
+<link rel="stylesheet" href="fonts/cairo.css">
+<link rel="stylesheet" href="fonts/serif.css">
+<style>
+:root{
+  --bg:#0a1410; --bg2:#0d1a13; --panel:#0f1d16; --panel2:#12241b;
+  --gold:#c9a961; --gold-l:#E6D3A3; --gold-d:#a88a45;
+  --txt:#F1F5F0; --txt2:#CBD6CD; --mut:#93A498;
+  --line:rgba(255,255,255,.10); --line2:rgba(201,169,97,.28);
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Rubik','Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;font-weight:600;font-size:16px;line-height:1.8;color:var(--txt);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+svg{display:block}
+.wrap{max-width:1260px;margin:0 auto;padding:0 24px}
+.n{unicode-bidi:isolate;direction:ltr;display:inline-block;font-variant-numeric:tabular-nums}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:800;color:var(--gold-l)}
+.eyebrow i{width:26px;height:1px;background:var(--gold);display:block}
+h1,h2,h3{font-weight:900;letter-spacing:-.4px}
+
+/* top bar */
+.tb{background:#08110c;border-bottom:1px solid rgba(255,255,255,.07);font-size:11.5px}
+.tb .in{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:38px}
+.tb .r,.tb .l{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.tb a,.tb span{display:inline-flex;align-items:center;gap:6px;color:#9FB0A2;font-weight:700}
+.tb a:hover{color:var(--gold-l)}
+.tb svg{width:13px;height:13px;stroke:var(--gold-d);fill:none;stroke-width:1.9}
+.tb .soc a{width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;padding:0}
+.tb .soc a:hover{border-color:var(--gold)}
+.tb .soc svg{width:12px;height:12px}
+
+/* header */
+.hd{position:relative;z-index:40;background:linear-gradient(180deg,#0d1a13,#0b1710);border-bottom:1px solid var(--line);padding:14px 0}
+.hd .in{display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand img{width:46px;height:46px;border-radius:10px;object-fit:cover;box-shadow:0 0 0 1px rgba(201,169,97,.45)}
+.brand b{display:block;font-size:17px;color:#fff;line-height:1.2;font-weight:900}
+.brand i{display:block;font-style:normal;font-size:9px;letter-spacing:.6px;color:var(--gold-l);font-weight:800}
+.nv{display:flex;align-items:center;gap:1px;margin-inline-start:6px}
+.nv a{font-size:13px;font-weight:700;color:var(--txt2);padding:9px 10px;border-radius:8px;white-space:nowrap}
+.nv a:hover{color:var(--gold-l);background:rgba(201,169,97,.08)}
+.nv a.on{color:#fff}
+.nv a.on:after{content:"";display:block;height:2px;background:var(--gold);border-radius:2px;margin-top:6px}
+.hd .end{display:flex;align-items:center;gap:9px;margin-inline-start:auto}
+.hic{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hic:hover{border-color:var(--gold);background:rgba(201,169,97,.1)}
+.hic svg{width:17px;height:17px;stroke:var(--gold-l);fill:none;stroke-width:2}
+.gpill{height:42px;padding:0 20px;border-radius:999px;background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#20180a;font-size:13px;font-weight:900;display:inline-flex;align-items:center;gap:8px;white-space:nowrap;box-shadow:0 10px 22px rgba(201,169,97,.2)}
+.gpill:hover{filter:brightness(1.06)}
+.gpill svg{width:14px;height:14px;stroke:#20180a;fill:none;stroke-width:2.4}
+.hmenu{display:none;width:40px;height:40px;border-radius:10px;border:1px solid rgba(255,255,255,.16);background:transparent;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.hmenu svg{width:20px;height:20px;stroke:var(--gold-l);fill:none;stroke-width:2.2;stroke-linecap:round}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 0;background:var(--bg)}
+.hero .bgi{position:absolute;inset:0;z-index:0}
+.hero .bgi img{width:100%;height:100%;object-fit:cover;object-position:center 40%}
+.hero .veil{position:absolute;inset:0;z-index:1;background:
+  linear-gradient(270deg,rgba(10,20,16,.95) 0%,rgba(10,20,16,.86) 34%,rgba(10,20,16,.42) 68%,rgba(10,20,16,.20) 100%),
+  linear-gradient(180deg,rgba(10,20,16,.86) 0%,rgba(10,20,16,.10) 26%,rgba(10,20,16,.22) 62%,rgba(10,20,16,.96) 100%)}
+.hero-in{position:relative;z-index:3;max-width:720px;padding-bottom:26px}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line2);border-radius:999px;padding:6px 14px;font-size:11.5px;font-weight:800;color:var(--gold-l);background:rgba(201,169,97,.08)}
+.badge svg{width:13px;height:13px;stroke:var(--gold);fill:none;stroke-width:2}
+h1{margin:18px 0 0;font-size:clamp(34px,4.4vw,60px);line-height:1.12;color:#fff;letter-spacing:-.8px}
+h1 em{font-family:'Amiri',Georgia,serif;font-style:normal;font-weight:700;color:var(--gold-l);display:block}
+.lead{margin:18px 0 0;font-size:15px;line-height:1.95;color:var(--txt2);max-width:34em}
+.btns{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:26px 0 0}
+.b1{height:50px;padding:0 24px;border-radius:999px;background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#20180a;font-size:14px;font-weight:900;display:inline-flex;align-items:center;gap:9px;box-shadow:0 12px 28px rgba(201,169,97,.24)}
+.b1:hover{filter:brightness(1.06)}
+.b1 svg{width:16px;height:16px;stroke:#20180a;fill:none;stroke-width:2.6}
+.b2{height:50px;padding:0 20px;border-radius:999px;border:1px solid rgba(255,255,255,.26);color:#fff;font-size:13.5px;font-weight:800;display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.04)}
+.b2:hover{border-color:var(--gold);color:var(--gold-l)}
+.b2 svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2}
+.stats{position:relative;z-index:3;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.12);padding:20px 0 26px}
+.st{padding:2px 20px;border-inline-start:1px solid rgba(255,255,255,.1)}
+.st:first-child{border-inline-start:0;padding-inline-start:0}
+.st b{display:block;font-size:clamp(21px,2.2vw,28px);font-weight:900;color:var(--gold-l);line-height:1.15;letter-spacing:-.5px}
+.st span{display:block;font-size:11.5px;color:var(--mut);font-weight:700;margin-top:2px}
+
+/* features strip */
+.strip{background:#0d1a13;border-block:1px solid var(--line)}
+.strip .in{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:16px 0}
+.sf{display:flex;align-items:center;gap:11px;padding:6px 18px;border-inline-start:1px solid rgba(255,255,255,.08)}
+.sf:first-child{border-inline-start:0;padding-inline-start:0}
+.sf .ic{width:34px;height:34px;border-radius:9px;background:rgba(201,169,97,.1);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.sf .ic svg{width:17px;height:17px;stroke:var(--gold-l);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sf b{display:block;font-size:12px;color:#fff;font-weight:900;line-height:1.4}
+.sf span{display:block;font-size:10.5px;color:var(--mut);font-weight:700;line-height:1.5}
+
+/* founder */
+.founder{padding:52px 0 0}
+.fhead{display:flex;align-items:flex-end;gap:18px;margin-bottom:20px}
+.fhead h2{font-size:clamp(23px,2.6vw,34px);color:#fff;margin-top:10px}
+.fhead h2 em{font-family:'Amiri',Georgia,serif;font-style:normal;color:var(--gold-l);font-weight:700}
+.fhead p{font-size:12.5px;color:var(--mut);font-weight:600;padding-bottom:6px;max-width:30em}
+.fgrid{display:grid;grid-template-columns:.9fr 1.5fr;gap:16px}
+.fcard{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line2);background:linear-gradient(180deg,#12241b,#0f1d16);padding:22px;display:flex;flex-direction:column;justify-content:flex-end;min-height:300px}
+.fcard .mark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:.10}
+.fcard .mark svg{width:180px;height:180px;stroke:var(--gold-l);fill:none;stroke-width:1}
+.fcard .top{position:absolute;top:20px;inset-inline-start:20px;display:flex;align-items:center;gap:9px}
+.fcard .top img{width:38px;height:38px;border-radius:9px;object-fit:cover}
+.fcard .tag{font-size:10px;font-weight:900;color:#20180a;background:var(--gold-l);border-radius:999px;padding:3px 10px}
+.fcard h3{position:relative;font-size:19px;color:#fff}
+.fcard .role{position:relative;font-size:12px;color:var(--gold-l);font-weight:800;margin-top:2px}
+.fcard p{position:relative;font-size:12.5px;color:var(--txt2);font-weight:600;line-height:1.85;margin-top:10px}
+.fcard .soc{position:relative;display:flex;gap:8px;margin-top:14px}
+.fcard .soc a{width:32px;height:32px;border-radius:50%;border:1px solid var(--line2);display:flex;align-items:center;justify-content:center}
+.fcard .soc a:hover{background:rgba(201,169,97,.12)}
+.fcard .soc svg{width:14px;height:14px;stroke:var(--gold-l);fill:none;stroke-width:1.9}
+.cards4{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.k{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel);min-height:150px}
+.k:hover{border-color:var(--line2)}
+.k img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.72}
+.k:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,16,.10) 0%,rgba(10,20,16,.86) 74%)}
+.k .bd{position:relative;z-index:2;padding:14px 15px;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.k .row{display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.k .ic{width:26px;height:26px;border-radius:7px;background:rgba(201,169,97,.16);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.k .ic svg{width:14px;height:14px;stroke:var(--gold-l);fill:none;stroke-width:1.9}
+.k .cnt{font-size:10px;font-weight:900;color:var(--gold-l);border:1px solid var(--line2);border-radius:999px;padding:1px 7px;margin-inline-start:auto}
+.k h4{font-size:14px;color:#fff;font-weight:900;line-height:1.4}
+.k p{font-size:11px;color:var(--mut);font-weight:600;line-height:1.6;margin-top:2px}
+.k .more{display:inline-flex;align-items:center;gap:5px;margin-top:8px;font-size:11px;font-weight:900;color:var(--gold-l)}
+.k .more svg{width:12px;height:12px;stroke:var(--gold);fill:none;stroke-width:2.6}
+
+/* small three */
+.small{padding:16px 0 0}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.sm{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--panel);min-height:128px}
+.sm:hover{border-color:var(--line2)}
+.sm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.sm:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,20,16,.55) 0%,rgba(10,20,16,.93) 82%)}
+.sm .bd{position:relative;z-index:2;padding:15px;display:flex;align-items:center;gap:12px;height:100%}
+.sm .ic{width:36px;height:36px;border-radius:10px;background:rgba(201,169,97,.14);border:1px solid var(--line2);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.sm .ic svg{width:17px;height:17px;stroke:var(--gold-l);fill:none;stroke-width:1.9}
+.sm b{display:block;font-size:13.5px;color:#fff;font-weight:900}
+.sm span{display:block;font-size:11px;color:var(--mut);font-weight:700}
+.sm .num{margin-inline-start:auto;font-size:17px;font-weight:900;color:var(--gold-l)}
+
+/* expert + whatsapp */
+.expert{padding:34px 0 0}
+.xcard{display:grid;grid-template-columns:1.4fr .6fr;align-items:stretch;border-radius:20px;overflow:hidden;border:1px solid var(--line2);background:linear-gradient(120deg,#12241b 0%,#0f1d16 100%)}
+.xcard .tx{padding:28px 26px}
+.xcard h3{font-size:clamp(19px,2vw,25px);color:#fff;line-height:1.45}
+.xcard h3 em{font-family:'Amiri',Georgia,serif;font-style:normal;color:var(--gold-l);font-weight:700}
+.xcard p{font-size:12.5px;color:var(--mut);font-weight:600;margin-top:7px;max-width:32em}
+.xcard .go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;height:46px;padding:0 22px;border-radius:999px;background:linear-gradient(180deg,var(--gold-l),var(--gold));color:#20180a;font-size:13.5px;font-weight:900}
+.xcard .go svg{width:15px;height:15px;stroke:#20180a;fill:none;stroke-width:2.4}
+.xcard .ph{position:relative;min-height:170px}
+.xcard .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.xcard .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,28,21,0) 0%,rgba(13,28,21,.8) 96%)}
+.waband{padding:14px 0 0}
+.wacard{display:flex;align-items:center;gap:16px;flex-wrap:wrap;border-radius:16px;border:1px solid rgba(37,211,102,.28);background:linear-gradient(120deg,rgba(18,80,45,.55),rgba(11,26,19,.9));padding:18px 22px}
+.wacard .ic{width:44px;height:44px;border-radius:50%;background:rgba(37,211,102,.16);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.wacard .ic svg{width:23px;height:23px;fill:#4ADE80;stroke:none}
+.wacard h3{font-size:15px;color:#fff}
+.wacard p{font-size:11.5px;color:var(--txt2);font-weight:600}
+.wacard .go{margin-inline-start:auto;height:42px;padding:0 20px;border-radius:999px;background:#25D366;color:#062713;font-size:12.5px;font-weight:900;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.wacard .go svg{width:14px;height:14px;stroke:#062713;fill:none;stroke-width:2.6}
+
+/* footer */
+.ft{margin-top:44px;background:#08110c;border-top:1px solid var(--line);padding:40px 0 0}
+.fg{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.15fr;gap:26px}
+.fbrand{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.fbrand img{width:40px;height:40px;border-radius:9px;object-fit:cover;box-shadow:0 0 0 1px rgba(201,169,97,.4)}
+.fbrand b{display:block;font-size:15px;color:#fff}
+.fbrand i{display:block;font-style:normal;font-size:8.5px;letter-spacing:1.4px;color:var(--gold-l);font-weight:800}
+.ft p.bl{font-size:12.5px;color:var(--mut);font-weight:600;line-height:1.9;max-width:30em}
+.ft h4{font-size:12px;font-weight:900;color:#fff;margin-bottom:11px}
+.ft .col a,.ft .col span{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--mut);padding:3.5px 0}
+.ft .col a:hover{color:var(--gold-l)}
+.ft .col svg{width:14px;height:14px;stroke:var(--gold-d);fill:none;stroke-width:1.9;flex:0 0 auto}
+.fbot{margin-top:30px;border-top:1px solid var(--line);padding:15px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:11.5px;font-weight:600;color:#7C8C81}
+.fbot .l{display:flex;align-items:center;gap:14px}
+.fbot a:hover{color:var(--gold-l)}
+.fbot .sep{width:1px;height:12px;background:rgba(255,255,255,.14)}
+
+@media(max-width:1080px){
+  .nv{display:none}
+  .hmenu{display:flex}
+  .fgrid{grid-template-columns:1fr}
+  .cards4{grid-template-columns:1fr 1fr}
+  .strip .in{grid-template-columns:1fr 1fr;gap:10px 0}
+  .sf:nth-child(3){border-inline-start:0;padding-inline-start:0}
+  .sgrid{grid-template-columns:1fr}
+  .fg{grid-template-columns:1fr 1fr}
+}
+@media(max-width:700px){
+  body{font-size:15px}
+  .tb .r{display:none}
+  .tb .in{justify-content:center}
+  .hero{padding:34px 0 0}
+  .hero .veil{background:linear-gradient(180deg,rgba(10,20,16,.93) 0%,rgba(10,20,16,.78) 46%,rgba(10,20,16,.72) 72%,rgba(10,20,16,.96) 100%)}
+  h1{font-size:33px}
+  .lead{font-size:14px}
+  .b1,.b2{width:100%;justify-content:center}
+  .stats{grid-template-columns:1fr 1fr;gap:12px 0;padding:16px 0 20px}
+  .st:nth-child(odd){border-inline-start:0;padding-inline-start:0}
+  .st b{font-size:21px}
+  .strip .in{grid-template-columns:1fr;padding:12px 0}
+  .sf{border-inline-start:0;padding:8px 0;border-top:1px solid rgba(255,255,255,.06)}
+  .sf:first-child{border-top:0}
+  .fhead{flex-direction:column;align-items:flex-start;gap:6px}
+  .cards4{grid-template-columns:1fr}
+  .xcard{grid-template-columns:1fr}
+  .xcard .ph{order:-1;min-height:140px}
+  .wacard .go{margin-inline-start:0;width:100%;justify-content:center}
+  .fg{grid-template-columns:1fr;gap:20px}
+  .brand b{font-size:15px}
+  .brand img{width:40px;height:40px}
+  .hd .end .gpill{display:none}
+}
+
+/* ---------- ref sections (diseases / ways / expert / articles) ---------- */
+.ag-sec{padding:58px 0}
+.ag-dis,.ag-exp{background:var(--bg2)}
+.ag-ways,.ag-arts{background:var(--bg)}
+.ag-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.ag-head .tt{max-width:660px}
+.ag-head h2{font-size:clamp(23px,2.5vw,33px);color:#fff;line-height:1.32;margin-top:8px}
+.ag-head h2 em{font-family:'Amiri',Georgia,serif;font-style:normal;color:var(--gold-l);font-weight:700}
+.ag-head p{font-size:13.5px;color:var(--mut);margin-top:8px;line-height:1.9}
+.ag-head .viewall{margin-inline-start:auto;font-size:13px;font-weight:900;color:var(--gold-l);display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.ag-head .viewall svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
+.ag-drow{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 14px}
+.ag-drow::-webkit-scrollbar{height:6px}
+.ag-drow::-webkit-scrollbar-thumb{background:rgba(201,169,97,.35);border-radius:99px}
+.ag-dc{flex:0 0 272px;scroll-snap-align:start;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .2s,transform .2s}
+.ag-dc:hover{border-color:var(--line2);transform:translateY(-3px)}
+.ag-dc .im{position:relative;height:150px;overflow:hidden;background:#0c1712}
+.ag-dc .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.ag-dc:hover .im img{transform:scale(1.04)}
+.ag-dc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,16,0) 45%,rgba(10,20,16,.9) 100%)}
+.ag-dc .crop{position:absolute;top:10px;inset-inline-start:10px;z-index:2;font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(8,17,12,.8);border:1px solid var(--line2);border-radius:999px;padding:3px 9px}
+.ag-dc .bd{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.ag-dc h3{font-size:14.5px;font-weight:900;color:#fff;line-height:1.55;min-height:45px}
+.ag-dc .ln{font-size:12px;line-height:1.8;color:var(--txt2)}
+.ag-dc .ln b{color:var(--gold-l);font-weight:900}
+.ag-dc .tr{font-size:12px;line-height:1.8;color:var(--gold-l);font-weight:800}
+.ag-dc .tr b{color:var(--gold);font-weight:900}
+.ag-dc .go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:900;color:var(--gold-l)}
+.ag-dc .go svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2.6}
+.ag-wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ag-w{display:flex;flex-direction:column;gap:10px;padding:20px 18px;border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.ag-w:hover{border-color:var(--line2);transform:translateY(-3px)}
+.ag-w .wic{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(201,169,97,.10);border:1px solid var(--line2)}
+.ag-w .wic svg{width:24px;height:24px;stroke:var(--gold-l);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ag-w b{font-size:14.5px;font-weight:900;color:#fff}
+.ag-w span{font-size:12.5px;line-height:1.85;color:var(--mut)}
+.ag-x{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:22px;padding:26px;border-radius:20px;background:linear-gradient(135deg,rgba(201,169,97,.12),rgba(15,29,22,.9));border:1px solid var(--line2)}
+.ag-x .xav{width:86px;height:86px;border-radius:50%;overflow:hidden;border:1px solid var(--line2);background:#0c1712;display:flex;align-items:center;justify-content:center}
+.ag-x .xav img{width:100%;height:100%;object-fit:cover}
+.ag-x h3{font-size:clamp(17px,1.9vw,22px);color:#fff;line-height:1.45;margin-top:6px}
+.ag-x p{font-size:13px;color:var(--txt2);margin-top:8px;line-height:1.9;max-width:62ch}
+.ag-x .xby{font-size:12px;font-weight:900;color:var(--gold-l);margin-top:10px}
+.ag-x .xbtn{height:48px;padding:0 24px;font-size:14px}
+.ag-agrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ag-a{display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:16px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.ag-a:hover{border-color:var(--line2);transform:translateY(-3px)}
+.ag-a .chip{font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(201,169,97,.12);border:1px solid var(--line2);border-radius:999px;padding:3px 9px;align-self:flex-start}
+.ag-a h3{font-size:14px;font-weight:900;color:#fff;line-height:1.6;min-height:66px}
+.ag-a .go{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:900;color:var(--gold-l);margin-top:auto}
+.ag-a .go svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:2.6}
+@media (max-width:1000px){
+  .ag-wgrid,.ag-agrid{grid-template-columns:repeat(2,1fr)}
+  .ag-x{grid-template-columns:auto 1fr;gap:16px}
+  .ag-x .xbtn{grid-column:1/-1;justify-content:center;width:100%}
+}
+@media (max-width:640px){
+  .ag-sec{padding:44px 0}
+  .ag-dc{flex:0 0 250px}
+  .ag-dc .im{height:140px}
+  .ag-wgrid,.ag-agrid{grid-template-columns:1fr}
+  .ag-x{grid-template-columns:1fr;text-align:center;padding:22px 18px}
+  .ag-x .xav{margin:0 auto}
+  .ag-head h2{font-size:22px}
+  .ag-dc h3{min-height:0}
+  .ag-a h3{min-height:0}
+}
+/* ag:css-start */
+/* ---------- ref sections: مخفّفة ومساحات أوسع ---------- */
+.ag-sec{padding:86px 0}
+.ag-sec:last-of-type{padding-bottom:76px}
+.ag-dis,.ag-exp{background:var(--bg2)}
+.ag-ways,.ag-arts{background:var(--bg)}
+.ag-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.ag-head .tt{max-width:560px}
+.ag-head h2{font-size:clamp(24px,2.6vw,34px);color:#fff;line-height:1.34;margin-top:10px}
+.ag-head h2 em{font-family:'Amiri',Georgia,serif;font-style:normal;color:var(--gold-l);font-weight:700}
+.ag-head p{font-size:13.5px;color:var(--mut);margin-top:10px;line-height:1.9}
+.ag-head .viewall{margin-inline-start:auto;font-size:13px;font-weight:900;color:var(--gold-l);display:inline-flex;align-items:center;gap:8px;white-space:nowrap;padding-bottom:6px}
+.ag-head .viewall svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
+.ag-drow{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 18px}
+.ag-drow::-webkit-scrollbar{height:6px}
+.ag-drow::-webkit-scrollbar-thumb{background:rgba(201,169,97,.32);border-radius:99px}
+.ag-dc{flex:0 0 304px;scroll-snap-align:start;display:flex;flex-direction:column;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:border-color .2s,transform .2s}
+.ag-dc:hover{border-color:var(--line2);transform:translateY(-3px)}
+.ag-dc .im{position:relative;height:126px;overflow:hidden;background:#0c1712}
+.ag-dc .im img{width:100%;height:100%;object-fit:cover}
+.ag-dc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,16,0) 50%,rgba(10,20,16,.92) 100%)}
+.ag-dc .crop{position:absolute;top:11px;inset-inline-start:11px;z-index:2;font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(8,17,12,.82);border:1px solid var(--line2);border-radius:999px;padding:3px 10px}
+.ag-dc .bd{padding:15px 18px 16px;display:flex;flex-direction:column;gap:11px;flex:1}
+.ag-dc h3{font-size:15px;font-weight:900;color:#fff;line-height:1.5}
+.ag-dc .ln,.ag-dc .tr{font-size:12.5px;line-height:1.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ag-dc .ln{color:var(--txt2)}
+.ag-dc .tr{color:var(--gold-l);font-weight:800}
+.ag-dc .ln b,.ag-dc .tr b{color:var(--gold);font-weight:900}
+.ag-dc .go{margin-top:auto;display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;color:var(--gold-l);padding-top:2px}
+.ag-dc .go svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
+.ag-wgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.ag-w{display:flex;flex-direction:column;gap:14px;padding:26px 22px;border-radius:18px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.ag-w:hover{border-color:var(--line2);transform:translateY(-3px)}
+.ag-w .wic{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(201,169,97,.10);border:1px solid var(--line2)}
+.ag-w .wic svg{width:22px;height:22px;stroke:var(--gold-l);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ag-w b{font-size:14.5px;font-weight:900;color:#fff;line-height:1.4}
+.ag-w span{font-size:12.5px;line-height:1.7;color:var(--mut)}
+.ag-x{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;padding:34px;border-radius:22px;background:linear-gradient(135deg,rgba(201,169,97,.11),rgba(15,29,22,.92));border:1px solid var(--line2)}
+.ag-x .xav{width:78px;height:78px;border-radius:50%;overflow:hidden;border:1px solid var(--line2);background:#0c1712}
+.ag-x .xav img{width:100%;height:100%;object-fit:cover}
+.ag-x h3{font-size:clamp(18px,2vw,23px);color:#fff;line-height:1.45;margin-top:8px}
+.ag-x p{font-size:13.5px;color:var(--txt2);margin-top:10px;line-height:1.85;max-width:54ch}
+.ag-x .xby{font-size:12px;font-weight:900;color:var(--gold-l);margin-top:12px}
+.ag-x .xbtn{height:50px;padding:0 26px;font-size:14px}
+.ag-agrid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ag-a{display:flex;flex-direction:column;gap:12px;padding:24px;border-radius:18px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.ag-a:hover{border-color:var(--line2);transform:translateY(-3px)}
+.ag-a .chip{font-size:10.5px;font-weight:900;color:var(--gold-l);background:rgba(201,169,97,.12);border:1px solid var(--line2);border-radius:999px;padding:3px 10px;align-self:flex-start}
+.ag-a h3{font-size:14.5px;font-weight:900;color:#fff;line-height:1.6}
+.ag-a .go{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:900;color:var(--gold-l);margin-top:auto}
+.ag-a .go svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:2.4}
+/* تنفيس عام للأقسام القديمة */
+.svc{padding-top:88px}
+.dash{padding-top:82px}
+@media (max-width:1000px){
+  .ag-wgrid{grid-template-columns:repeat(2,1fr)}
+  .ag-agrid{grid-template-columns:1fr}
+  .ag-x{grid-template-columns:auto 1fr;gap:20px}
+  .ag-x .xbtn{grid-column:1/-1;justify-content:center;width:100%}
+}
+@media (max-width:640px){
+  .ag-sec{padding:56px 0}
+  .ag-head{margin-bottom:24px}
+  .ag-head h2{font-size:23px}
+  .ag-dc{flex:0 0 calc(100% - 18px)}
+  .ag-dc .im{height:118px}
+  .ag-wgrid{grid-template-columns:1fr}
+  .ag-w{padding:22px 20px}
+  .ag-x{grid-template-columns:1fr;text-align:center;padding:26px 20px}
+  .ag-x .xav{margin:0 auto}
+  .ag-a{padding:22px 20px}
+}
+/* ag:css-end *//* ag:palette */
+:root{--ink:#08110c}
+.tb,.ft{background:var(--ink)}
+.tb{border-bottom:1px solid var(--line)}
+.ft{border-top:1px solid var(--line)}
+.svc,.ag-ways,.ag-arts,.expert,.cta{background:var(--bg)}
+.dash,.ag-dis,.ag-exp{background:var(--bg2)}
+.dc,.ag-dc,.ag-w,.ag-a,.fcard,.xcard,.tcard,.dcard,.c{background:linear-gradient(180deg,var(--panel2),var(--panel));border-color:var(--line)}
+.ag-dc .im,.ag-x .xav{background:var(--panel)}
+.b2{background:rgba(15,29,22,.55);border-color:var(--line2);color:var(--gold-l)}
+.ag-x{background:linear-gradient(135deg,rgba(201,169,97,.10),var(--panel))}
+</style>
+</head>
+<body>
+
+<div class="tb"><div class="wrap"><div class="in">
+  <div class="r">
+    <a href="tel:01101871185"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg>01101871185</a>
+    <a href="mailto:kemorabiee4@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>kemorabiee4@gmail.com</a>
+    <span><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>الإسكندرية — مصر</span>
+  </div>
+  <div class="l soc">
+    <a href="https://wa.me/201101871185" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg></a>
+    <a href="tel:01101871185" aria-label="اتصال"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg></a>
+    <a href="mailto:kemorabiee4@gmail.com" aria-label="إيميل"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
+  </div>
+</div></div></div>
+
+<header class="hd"><div class="wrap"><div class="in">
+  <a class="brand" href="#"><img src="images/brand/logo-mark.png" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>مكافحة آفات النباتات — ذكاء المحاصيل</i></span></a>
+  <nav class="nv">
+    <a class="on" href="#">الرئيسية</a>
+    <a href="amrad.html">أمراض النبات</a>
+    <a href="control.html">مكافحة الآفات</a>
+    <a href="actives.html">المستحضرات</a>
+    <a href="crops.html">دليل المحاصيل</a>
+    <a href="articles.html">المقالات</a>
+    <a href="sections.html">المزيد</a>
+  </nav>
+  <div class="end">
+    <a class="gpill" href="https://wa.me/201101871185">اسأل خبير <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+    <a class="hic" href="search.html" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></a>
+    <button class="hmenu" type="button" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></div></header>
+
+<section class="hero">
+  <div class="bgi"><img src="images/heroes/barley.jpg" alt="حقل شعير"></div>
+  <div class="veil"></div>
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="badge"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg>مكافحة آفات النباتات — ذكاء المحاصيل</span>
+      <h1>اعرف المرض…<em>واختار العلاج الصح</em></h1>
+      <p class="lead">دليل مصري لتشخيص أمراض النبات والآفات ونقص العناصر: صورة العَرَض، المادة الفعالة، والجرعة.<br>بيانات مسجّلة من الحقل، مش تقديرات.</p>
+      <div class="btns">
+        <a class="b1" href="amrad.html">اكتشف أمراض النبات <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+        <a class="b2" href="control.html"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7Z"/></svg>إرشادات المكافحة</a>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="st"><b><bdi class="n">68</bdi></b><span>محصولًا موثّقًا</span></div>
+      <div class="st"><b><bdi class="n">2,059</bdi></b><span>بطاقة تشخيص</span></div>
+      <div class="st"><b><bdi class="n">233</bdi></b><span>مادة فعالة</span></div>
+      <div class="st"><b><bdi class="n">2,414</bdi></b><span>مستحضرًا مسجّلًا</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip"><div class="wrap"><div class="in">
+  <div class="sf"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7Z"/><path d="m9 12 2 2 4-4"/></svg></span><span><b>بيانات مسجّلة</b><span>مستحضرات ومواد فعالة مسجّلة</span></span></div>
+  <div class="sf"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="12" cy="12" r="3"/></svg></span><span><b>صور حقيقية من الحقل</b><span>أعراض موثّقة بالصور</span></span></div>
+  <div class="sf"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-4 8a2 2 0 0 0 1.8 3h8.4A2 2 0 0 0 18 17l-4-8V3"/></svg></span><span><b>جرعة ومعدل</b><span>لكل حالة من البيانات</span></span></div>
+  <div class="sf"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><span><b>دليل مصري</b><span>لمحاصيل مصر والمنطقة العربية</span></span></div>
+</div></div></div>
+
+<section class="founder"><div class="wrap">
+  <div class="fhead">
+    <div>
+      <span class="eyebrow"><i></i> تعرّف على المؤسس</span>
+      <h2>مين <em>ورا الدليل</em></h2>
+    </div>
+    <p>خبرة ميدانية في مكافحة الآفات، متجمّعة في دليل واحد للقراءة والتشخيص السريع في الحقل.</p>
+  </div>
+
+  <div class="fgrid">
+    <div class="fcard">
+      <div class="mark"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/><path d="M12 21V9"/></svg></div>
+      <div class="top"><img src="images/brand/logo-mark.png" alt="اجرو تيك جروب"><span class="tag">مؤسس اجرو تيك جروب</span></div>
+      <h3>م. كريم ربيع</h3>
+      <div class="role">مهندس مكافحة آفات — الإسكندرية</div>
+      <p>بيجمع دليل مصري لتشخيص أمراض النبات والآفات ونقص العناصر: العَرَض بالصورة، المادة الفعالة، والجرعة — عشان المهندس يوصل للتشخيص الصح من غير تخمين.</p>
+      <div class="soc">
+        <a href="https://wa.me/201101871185" aria-label="واتساب"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg></a>
+        <a href="tel:01101871185" aria-label="اتصال"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.6a2 2 0 0 1-.5 2.1L8.1 9.6a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.4c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.7 2Z"/></svg></a>
+        <a href="mailto:kemorabiee4@gmail.com" aria-label="إيميل"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
+      </div>
+    </div>
+
+    <div class="cards4">
+      <a class="k" href="amrad.html">
+        <img src="images/heroes/grape.jpg" alt="أمراض النبات">
+        <div class="bd"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span><span class="cnt"><bdi class="n">2,059</bdi> بطاقة</span></div>
+          <h4>مكتبة أمراض النبات</h4><p>أعراض بالصور، المادة الفعالة، والجرعة لكل مرض.</p>
+          <span class="more">استكشف <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
+      </a>
+      <a class="k" href="control.html">
+        <img src="images/heroes/cotton.jpg" alt="مكافحة الآفات">
+        <div class="bd"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7Z"/></svg></span></div>
+          <h4>مكافحة الآفات</h4><p>إرشادات وبرامج مكافحة للمحاصيل المصرية.</p>
+          <span class="more">استكشف <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
+      </a>
+      <a class="k" href="actives.html">
+        <img src="images/heroes/citrus.jpg" alt="المستحضرات والتركيبات">
+        <div class="bd"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-4 8a2 2 0 0 0 1.8 3h8.4A2 2 0 0 0 18 17l-4-8V3"/></svg></span><span class="cnt"><bdi class="n">233</bdi> مادة</span></div>
+          <h4>المستحضرات والتركيبات</h4><p>مسجّلة بمادتها الفعالة ومجموعة مقاومتها.</p>
+          <span class="more">استكشف <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
+      </a>
+      <a class="k" href="irac.html">
+        <img src="images/heroes/leaf-tomato.jpg" alt="إدارة مقاومة المبيدات">
+        <div class="bd"><div class="row"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 1 16 0 8 8 0 0 1-16 0Z"/><path d="M12 8v4l3 2"/></svg></span></div>
+          <h4>إدارة مقاومة المبيدات</h4><p>مجموعات IRAC/FRAC ودوران المواد الفعالة.</p>
+          <span class="more">استكشف <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</div></section>
+
+<section class="small"><div class="wrap"><div class="sgrid">
+  <a class="sm" href="crops.html">
+    <img src="images/heroes/tomato.jpg" alt="دليل المحاصيل">
+    <div class="bd"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span>
+      <span><b>دليل المحاصيل</b><span>بطاقة لكل محصول</span></span><span class="num"><bdi class="n">68</bdi></span></div>
+  </a>
+  <a class="sm" href="articles.html">
+    <img src="images/heroes/wheat.jpg" alt="المقالات">
+    <div class="bd"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h7a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H4Z"/><path d="M20 5h-4a3 3 0 0 0-3 3v11a2 2 0 0 1 2-2h5Z"/></svg></span>
+      <span><b>المقالات</b><span>مكافحة وتسميد وبرامج رش</span></span><span class="num"><bdi class="n">85</bdi></span></div>
+  </a>
+  <a class="sm" href="amrad.html" id="ag-today-link">
+    <img id="ag-today-img" src="images/heroes/mango.jpg" alt="مرض اليوم">
+    <div class="bd"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+      <span><b>مرض اليوم</b><span id="ag-today-sub">—</span></span><span class="num" style="font-size:12px" id="ag-today-name">—</span></div>
+  </a>
+</div></div></section>
+
+<section class="expert"><div class="wrap">
+  <div class="xcard">
+    <div class="tx">
+      <h3>اسأل <em>خبير</em></h3>
+      <p>عندك عَرَض مش واضح في المحصول؟ ابعت صورة على واتساب، ونرد عليك بالتشخيص والمادة الفعالة والجرعة.</p>
+      <a class="go" href="https://wa.me/201101871185">اسأل خبير على واتساب <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+    </div>
+    <div class="ph"><img src="images/heroes/wheat.jpg" alt="حقل قمح"></div>
+  </div>
+
+</div></section>
+
+<!-- ag:ref-sections -->
+<section class="ag-sec ag-dis"><div class="wrap">
+  <div class="ag-head">
+    <div class="tt"><span class="eyebrow"><i></i> دليل الأمراض</span>
+      <h2>أشهر <em>أمراض النبات</em></h2>
+      <p>أعراض وتشخيص وعلاج من بطاقات الدليل.</p></div>
+    <a class="viewall" href="amrad.html">كل الأمراض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+  </div>
+  <div class="ag-drow">
+    <a class="ag-dc" href="disease-potato-late-blight.html?v=533"><div class="im"><img src="images/amrad/amrad-potato-d4.webp" alt="اللفحة المتأخرة في البطاطس" loading="lazy"><span class="crop">البطاطس</span></div><div class="bd"><h3>اللفحة المتأخرة في البطاطس</h3><div class="ln"><b>أعراض:</b> كائن شبيه بالفطريات (أوميسيت) صُنِّف حديثًا…</div><div class="tr"><b>العلاج:</b> دايميثومورف — 50 جم/100 لتر ماء</div><span class="go">تفاصيل المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a>
+    <a class="ag-dc" href="disease-grape-powdery-mildew.html?v=533"><div class="im"><img src="images/amrad/amrad-grape-p145.webp" alt="البياض الدقيقى في العنب" loading="lazy"><span class="crop">العنب</span></div><div class="bd"><h3>البياض الدقيقى في العنب</h3><div class="ln"><b>أعراض:</b> طبقة بيضاء رمادية دقيقية على سطح الأوراق العلوي وسويقات…</div><div class="tr"><b>العلاج:</b> تيبوكونازول — 155 جم/فدان</div><span class="go">تفاصيل المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a>
+    <a class="ag-dc" href="disease-datepalm-red-palm-weevil.html?v=533"><div class="im"><img src="images/amrad/ins-rpw.webp" alt="سوسة النخيل الحمراء" loading="lazy"><span class="crop">النخيل</span></div><div class="bd"><h3>سوسة النخيل الحمراء</h3><div class="ln"><b>أعراض:</b> ثقوب في جذع النخلة يخرج منها سائل بني ذو رائحة تخمر ونشارة…</div><div class="tr"><b>العلاج:</b> تولفينبيراد — 60 سم3/لتر ماء (حقن)</div><span class="go">تفاصيل المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a>
+    <a class="ag-dc" href="disease-maize-fall-armyworm.html?v=533"><div class="im"><img src="images/amrad/ins-faw.webp" alt="دودة الحشد الخريفية في الذرة" loading="lazy"><span class="crop">الذرة</span></div><div class="bd"><h3>دودة الحشد الخريفية في الذرة</h3><div class="ln"><b>أعراض:</b> أكل وعلامات تغذية على كل أجزاء النبات، وفضلات على الأوراق…</div><div class="tr"><b>العلاج:</b> إندوكساكارب — 400 جم/فدان</div><span class="go">تفاصيل المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a>
+    <a class="ag-dc" href="disease-wheat-yellow-rust.html?v=533"><div class="im"><img src="images/amrad/amrad-wheat-01-stripe-rust-1.webp" alt="الصدأ الأصفر في القمح" loading="lazy"><span class="crop">القمح</span></div><div class="bd"><h3>الصدأ الأصفر في القمح</h3><div class="ln"><b>أعراض:</b> بثرات صفراء إلى برتقالية صغيرة مرتبة في خطوط طولية على…</div><div class="tr"><b>العلاج:</b> بروبيكونازول — 40 سم3/100 لتر ماء</div><span class="go">تفاصيل المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a>
+    <a class="ag-dc" href="disease-mango-anthracnose-blossom-blight.html?v=533"><div class="im"><img src="images/amrad/mango_blossom_blight.webp" alt="(الأنثراكنوز) لفحة الأزهار في المانجو" loading="lazy"><span class="crop">المانجو</span></div><div class="bd"><h3>(الأنثراكنوز) لفحة الأزهار في المانجو</h3><div class="ln"><b>أعراض:</b> بقع سوداء صغيرة على النورات الزهرية تتسع وتموت الأزهار وتتحول…</div><div class="tr"><b>العلاج:</b> تقليم لتحسين التهوية ودخول الشمس</div><span class="go">تفاصيل المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a>
+  </div>
+</div></section>
+
+<section class="ag-sec ag-ways"><div class="wrap">
+  <div class="ag-head">
+    <div class="tt"><span class="eyebrow"><i></i> خطط المكافحة</span>
+      <h2>طرق <em>المكافحة</em></h2></div>
+    <a class="viewall" href="control.html">خطط المكافحة <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+  </div>
+  <div class="ag-wgrid"><a class="ag-w" href="actives.html"><span class="wic"><svg viewBox="0 0 24 24"><path d="M9 3h6v4l4 11a2 2 0 0 1-1.9 2.6H6.9A2 2 0 0 1 5 18L9 7Z"/><path d="M9.6 13h4.8"/></svg></span><b>المكافحة الكيميائية</b><span>المادة الفعالة والجرعة وفترة الأمان.</span></a>
+    <a class="ag-w" href="control.html"><span class="wic"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><b>المكافحة الحيوية</b><span>مستحضرات حيوية وأعداء طبيعية.</span></a>
+    <a class="ag-w" href="camera.html"><span class="wic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></span><b>التشخيص المبكر</b><span>صورة العَرَض توفّر رشة ووقت.</span></a>
+    <a class="ag-w" href="control.html"><span class="wic"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7Z"/><path d="m9 12 2 2 4-4"/></svg></span><b>الوقاية</b><span>دورة زراعية وتقاوي سليمة وريّ معتدل.</span></a></div>
+</div></section>
+
+<section class="ag-sec ag-exp"><div class="wrap">
+  <div class="ag-x">
+    <div class="xav"><img src="images/brand/kareem-avatar.webp" alt="م. كريم ربيع"></div>
+    <div>
+      <span class="eyebrow"><i></i> رأي خبير</span>
+      <h3>التشخيص الصح أوفر من رشة غلط</h3>
+      <p>ابعت صورة العَرَض على واتساب، ونرد بالتشخيص والجرعة.</p>
+      <div class="xby">م. كريم ربيع — مهندس مكافحة آفات، الإسكندرية</div>
+    </div>
+    <a class="b1 xbtn" href="https://wa.me/201101871185">أرسل صورة الآن <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+  </div>
+</div></section>
+
+<section class="ag-sec ag-arts"><div class="wrap">
+  <div class="ag-head">
+    <div class="tt"><span class="eyebrow"><i></i> من المكتبة</span>
+      <h2>أحدث <em>المقالات</em></h2></div>
+    <a class="viewall" href="articles.html">كل المقالات <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+  </div>
+  <div class="ag-agrid"><a class="ag-a" href="article-whitefly-biotype-actives.html"><span class="chip">آفات</span><h3>الذبابة البيضاء: المواد اللي بتأثر على جنس B وجنس Q</h3><span class="go">اقرأ المقال <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></a>
+    <a class="ag-a" href="article-trichoderma.html"><span class="chip">مكافحة حيوية</span><h3>الترايكوديرما: فطر نافع في التربة — السلالات، الشغل، وأسباب الفشل</h3><span class="go">اقرأ المقال <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></a>
+    <a class="ag-a" href="article-water-hardness.html"><span class="chip">مكافحة</span><h3>عسر المياه: العدو الخفي للرش والتسميد</h3><span class="go">اقرأ المقال <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></a></div>
+</div></section>
+
+<footer class="ft"><div class="wrap">
+  <div class="fg">
+    <div>
+      <div class="fbrand"><img src="images/brand/logo-mark.png" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></div>
+      <p class="bl">دليل مصري لتشخيص أمراض النبات والآفات ونقص العناصر — بقلم م. كريم ربيع، مهندس مكافحة آفات، الإسكندرية.</p>
+    </div>
+    <div class="col">
+      <h4>أقسام الموقع</h4>
+      <a href="amrad.html">أمراض النبات</a>
+      <a href="control.html">مكافحة الآفات</a>
+      <a href="actives.html">المستحضرات</a>
+      <a href="crops.html">دليل المحاصيل</a>
+      <a href="articles.html">المقالات</a>
+    </div>
+    <div class="col">
+      <h4>أدوات</h4>
+      <a href="search.html">البحث في الموقع</a>
+      <a href="camera.html">شخّص من صورة</a>
+      <a href="irac.html">إدارة المقاومة</a>
+      <a href="gallery.html">معرض الصور</a>
+      <a href="sections.html">كل الأقسام</a>
+    </div>
+    <div class="col">
+      <h4>تواصل</h4>
+      <a href="https://wa.me/201101871185"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Z"/></svg>01101871185</a>
+      <a href="mailto:kemorabiee4@gmail.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>kemorabiee4@gmail.com</a>
+      <span><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg>الإسكندرية — مصر</span>
+    </div>
+  </div>
+  <div class="fbot">
+    <div>© ٢٠٢٦ اجرو تيك جروب — جميع الحقوق محفوظة</div>
+    <div class="l"><a href="sitemap.html">خريطة الموقع</a><span class="sep"></span><a href="terms.html">الشروط والأحكام</a></div>
+  </div>
+</div></footer>
+
+<script>
+/* مرض اليوم — نفس اختيار صفحة «النهاردة» */
+(function(){
+  var EP=new Date(2026,0,1).getTime();
+  function t0(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())}
+  fetch('data/daily-pool.json').then(function(r){return r.json()}).then(function(P){
+    var a=P.diseases||[]; if(!a.length) return;
+    var i=Math.round((t0()-EP)/86400000), d=a[((i%a.length)+a.length)%a.length];
+    var img=document.getElementById('ag-today-img'),nm=document.getElementById('ag-today-name'),sub=document.getElementById('ag-today-sub'),lnk=document.getElementById('ag-today-link');
+    if(img&&d[2]){img.src=d[2];img.alt=d[0]}
+    if(nm) nm.textContent=d[0]||'—';
+    if(sub) sub.textContent=(d[1]?('محصول: '+d[1]+' · '):'')+(d[4]||'');
+    if(lnk&&d[3]) lnk.href=d[3];
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
