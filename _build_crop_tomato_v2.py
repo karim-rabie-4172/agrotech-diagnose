@@ -112,7 +112,7 @@ page = '''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>الطماطم — اعرف المرض، برنامج الرش، والأخطاء اللي بتكلف الموسم | اجرو تيك جروب</title>
 <meta name="description" content="صفحة الطماطم: @@n_ent@@ مدخل مرضي وحشري من بيانات الموقع بصور الأعراض، دورة الإصابة، برنامج الرش بـ@@n_lib@@ مستحضر مسجّل بالمعدل وفترة الأمان ورقم صفحة التوصيات — م. كريم ربيع.">
-<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/crop-tomato.html">
+<link rel="canonical" href="@@canonical@@">
 <meta name="theme-color" content="#7a1f12">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="اجرو تيك جروب">

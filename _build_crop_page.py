@@ -1051,7 +1051,8 @@ def build(key):
                 nav_sym=nav_sym, nav_cycle=nav_cycle, nav_prog=nav_prog,
                 title_tail=title_tail,
                 checks=checks, pdfs=pdfs_html,
-                pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})))
+                pages='، '.join(str(p) for p in sorted({r.get('book_page') for r in lib if r.get('book_page')})),
+                canonical='https://karim-rabie-4172.github.io/agrotech-diagnose/crop-%s.html' % key)
     for k, v in VALS.items():
         page = page.replace('@@%s@@' % k, str(v))
     rows = [r for r in RATES if isinstance(r, dict) and r.get('crop') == name and r.get('trade')]

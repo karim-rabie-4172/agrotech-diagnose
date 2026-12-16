@@ -3,8 +3,9 @@
 """Ensures every page has a canonical link.
 
 - a page listed in DUPES points at its original
-- every other page points at itself
-Idempotent: pages that already carry a canonical are left alone.
+- every other page points at itself, correcting a canonical inherited
+  from a generator template
+Idempotent: pages already pointing at the right target are left alone.
 
 Usage: python3 _add_canonical.py [root]
 """
@@ -46,11 +47,13 @@ def main():
                 continue
             rel = os.path.relpath(path, root).replace(os.sep, '/')
             has = 'rel="canonical"' in html
-            if has and rel not in DUPES:
-                continue
             target = DUPES.get(rel, rel)
             tag = '<link rel="canonical" href="%s%s">' % (BASE, target)
             if has:
+                # الصفحات المولّدة بتورّث canonical من القالب، فبنصحّحه مش بنسيبه
+                cur = re.search(r'<link rel="canonical" href="([^"]*)">', html)
+                if cur and cur.group(1) == '%s%s' % (BASE, target):
+                    continue
                 html = re.sub(r'<link rel="canonical" href="[^"]*">', tag, html, count=1)
                 with io.open(path, 'w', encoding='utf-8') as fh:
                     fh.write(html)
