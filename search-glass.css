@@ -120,3 +120,12 @@ body:not(.hd-clear) :is(.hero,.page-hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero){
   .nv3{font-size:12.5px!important;padding-bottom:6px!important}
   .nv3 a{padding-block:7px!important}
 }
+
+/* ===== زرار مشاركة واتساب على كروت الأمراض ===== */
+.am-share-row{display:flex;justify-content:flex-start;margin:10px 0 0}
+.am-share{display:inline-flex!important;align-items:center!important;gap:7px!important;
+  background:#25D366!important;color:#fff!important;text-decoration:none!important;
+  border-radius:999px!important;padding:8px 14px!important;font-size:13px!important;
+  font-weight:800!important;line-height:1!important}
+.am-share:hover{background:#1EBE5A!important}
+.am-share svg{flex:0 0 auto}

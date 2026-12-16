@@ -25,8 +25,25 @@
       : '<span class="am-noimg-why searching">تحت البحث</span>';
   }
 
+  function shareURL(c, cid) {
+    var base = location.origin + location.pathname;
+    return base + '?crop=' + encodeURIComponent(state.key || '') + '#' + cid;
+  }
+
+  function shareHTML(c, cid) {
+    var url = shareURL(c, cid);
+    var txt = (c.name || '') + ' — ' + (c.crop || '') + '\n' + url;
+    var wa = 'https://wa.me/?text=' + encodeURIComponent(txt);
+    return '<div class="am-share-row">' +
+      '<a class="am-share" href="' + esc(wa) + '" target="_blank" rel="noopener" ' +
+      'aria-label="ابعت الكارت على واتساب"><svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">' +
+      '<path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.02c-1.5 0-2.97-.4-4.26-1.16l-.3-.18-3.12.82.83-3.04-.2-.31a8.1 8.1 0 0 1-1.24-4.32c0-4.48 3.65-8.13 8.14-8.13 2.17 0 4.21.85 5.74 2.38a8.07 8.07 0 0 1 2.38 5.75c0 4.49-3.65 8.13-8.13 8.13zm4.47-6.09c-.24-.12-1.45-.72-1.68-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.28.18-.52.06-.24-.12-1.03-.38-1.96-1.21-.72-.65-1.21-1.45-1.35-1.69-.14-.25-.02-.38.11-.5.11-.11.25-.28.37-.42.12-.14.16-.24.24-.4.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.42-.55-.42h-.47c-.16 0-.42.06-.64.31-.22.25-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.16 1.69 2.58 4.1 3.62.57.25 1.02.4 1.37.51.58.18 1.1.16 1.52.1.46-.07 1.45-.59 1.65-1.17.2-.57.2-1.06.14-1.17-.06-.1-.22-.16-.46-.28z"/></svg>' +
+      '<span>مشاركة</span></a></div>';
+  }
+
   function cardHTML(c) {
-    var h = '<article class="fg-card" data-name="' + esc(c.name) + '" data-crop="' + esc(c.crop) + '">';
+    var cid = 'c-' + encodeURIComponent(String(c.name || ''));
+    var h = '<article class="fg-card" id="' + esc(cid) + '" data-name="' + esc(c.name) + '" data-crop="' + esc(c.crop) + '">';
     var ims = c.images || [];
     var creds = c.img_srcs || [];
     var cred = function (n) { return creds[n] || c.img_src || ''; };
@@ -72,6 +89,7 @@
         }).join('') + '</tbody></table>';
     }
     if (c.note) h += '<p class="fg-note">' + esc(c.note) + '</p>';
+    h += shareHTML(c, cid);
     return h + '</div></article>';
   }
 
