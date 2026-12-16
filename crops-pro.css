@@ -68,3 +68,4 @@
 .hsearch{overflow:hidden;padding-inline-start:6px}
 .hsearch input{text-overflow:ellipsis;overflow:hidden;padding-inline:10px}
 .hsearch button{flex:0 0 auto}
+@media(min-width:761px){.hsearch{width:290px}}
