@@ -59,3 +59,12 @@
  .cp-page .cp-arrow{width:25px;height:25px}
  .cp-page .cp-arrow svg{width:14px;height:14px}
 }
+
+/* ---------- search bars: glass over the hero photo, text never clipped ---------- */
+.cp-page .cp-search{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);-webkit-backdrop-filter:blur(16px) saturate(1.2);backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 10px 30px #0523134d}
+.cp-page .cp-search input{color:#fff;text-shadow:0 1px 3px #0b2416a8;text-overflow:ellipsis;padding-inline:14px}
+.cp-page .cp-search input::placeholder{color:#ffffffe6;opacity:1;text-shadow:0 1px 3px #0b2416a8}
+.cp-page .cp-search button{background:#e8710a;box-shadow:0 4px 16px #00000038}
+.hsearch{overflow:hidden;padding-inline-start:6px}
+.hsearch input{text-overflow:ellipsis;overflow:hidden;padding-inline:10px}
+.hsearch button{flex:0 0 auto}
