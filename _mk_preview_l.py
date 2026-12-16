@@ -10,22 +10,17 @@ OUT = 'preview-l.html'
 src = subprocess.check_output(['git', 'show', COMMIT + ':crops.html']).decode('utf-8')
 
 CSS = '''<style id="l-markhero">
-.kmark-band{background:linear-gradient(180deg,#F7FBF2 0%,#FFFFFF 100%);border-bottom:1px solid #E3E9DC;margin-top:175px;padding:14px 0 16px}
+.kmark-band{background:linear-gradient(180deg,#0E5326 0%,#177A38 100%)}
 .kmark-band .in{display:flex;justify-content:center}
-.kmark-band svg{display:block;width:100%;max-width:520px;height:auto;overflow:visible}
-@media(min-width:761px){.kmark-band{margin-top:150px;padding:18px 0 20px}}
-@media(max-width:760px){.kmark-band svg{max-width:100%}}
+.kmark-band{background:linear-gradient(180deg,#0E5326 0%,#1B8A3F 100%);margin:0}
+.kmark-band .wrap.in{padding:0}
+.kmark-band .kmark{display:block;font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(40px,11.2vw,86px);line-height:1;letter-spacing:-1px;text-align:center;white-space:nowrap;color:#F6EFDD;text-shadow:0 2px 0 rgba(0,0,0,.18)}
+@media(min-width:761px){.kmark-band{padding:196px 0 30px}}
+@media(max-width:760px){.kmark-band{padding:208px 0 24px}.kmark-band .kmark{font-size:11.6vw}}
 </style>'''
 
 BAND = '''<section class="kmark-band"><div class="wrap in">
-  <svg viewBox="0 0 1000 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="AGROTECH">
-    <defs>
-      <pattern id="lph" patternUnits="userSpaceOnUse" x="0" y="0" width="1000" height="200">
-        <image href="images/heroes/tomato.jpg" x="0" y="0" width="1000" height="200" preserveAspectRatio="xMidYMid slice"/>
-      </pattern>
-    </defs>
-    <text x="500" y="150" text-anchor="middle" font-family="Cairo, sans-serif" font-weight="900" font-size="168" letter-spacing="-2" fill="url(#lph)">AGROTECH</text>
-  </svg>
+  <div class="kmark" role="img" aria-label="AGROTECH">AGROTECH</div>
 </div></section>
 '''
 

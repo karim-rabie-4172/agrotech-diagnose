@@ -14,9 +14,8 @@ OUT = 'preview-k.html'
 src = subprocess.check_output(['git', 'show', COMMIT + ':index.html']).decode('utf-8')
 
 CSS = '''<style id="k-markhero">
-.hero-txt .kmark{display:block;width:100%;max-width:360px;height:auto;margin:0 0 14px;overflow:visible}
-.hero-txt .kmark text{letter-spacing:-1px}
-@media(max-width:760px){.hero-txt .kmark{max-width:100%;margin:0 auto 12px}}
+.hero-txt .kmark{display:block;font-family:'Cairo',sans-serif;font-weight:900;font-size:clamp(40px,11.2vw,86px);line-height:1;letter-spacing:-1px;text-align:center;white-space:nowrap;margin:0 0 12px;background:url(images/heroes/tomato.jpg) center 42%/cover no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+@media(max-width:760px){.hero-txt .kmark{font-size:11.6vw;margin:0 0 10px}}
 </style>'''
 
 HERO = '''<svg class="kmark" viewBox="0 0 1000 200" preserveAspectRatio="xMidYMid meet" role="img" aria-label="AGROTECH">
