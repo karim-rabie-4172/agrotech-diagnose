@@ -174,7 +174,13 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
  .hero .grid{grid-template-columns:1fr;gap:26px}
  .hero{padding-top:28px}
  .hero h1{font-size:32px}
- .markwrap{padding:4px 0 96px}
+ .hero .grid{display:flex;flex-direction:column;gap:0}
+ .markwrap{display:contents}
+ .mark{order:1;margin-top:4px}
+ .lock{order:2;margin:10px 0 0}
+ .hero .grid>div:first-child{order:3;margin-top:22px}
+ .fa{order:4;margin-top:20px}
+ .fb{order:5;margin-top:12px}
  .lock b{font-size:20px}
  .lock .ln{width:36px}
  .markwrap{padding-bottom:0}
