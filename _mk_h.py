@@ -32,14 +32,18 @@ ARTICLES = [
     ('مكافحة', 'عسر المياه: العدو الخفي للرش والتسميد', 'article-water-hardness.html'),
 ]
 SERVICES = [
-    ('تشخيص أمراض وآفات', 'بطاقة لكل محصول: الأعراض بالصور، والفرق بينها وبين المشاكل الشبهة.', 'amrad.html',
-     '<path d="M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16Z"/><path d="M16.5 16.5 21 21"/>'),
-    ('برامج مكافحة', 'خطط رش بالمادة الفعالة والجرعة وفترة الأمان قبل الحصاد.', 'control.html',
-     '<path d="M7 3h10v4l-2 2v10a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V9L7 7V3Z"/><path d="M9 13h6"/>'),
-    ('دليل المحاصيل', 'محصول واحد لكل صفحة، بالأمراض والآفات اللي بتصيبه.', 'crops.html',
-     '<path d="M12 21c0-6 3-9 8-9-1 5-3 9-8 9Z"/><path d="M12 21C12 15 9 12 4 12c1 5 3 9 8 9Z"/><path d="M12 21V9"/>'),
-    ('المكتبة التطبيقية', 'مقالات في الآفات والمكافحة الحيوية وجودة مياه الرش.', 'library.html',
-     '<path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2V5Z"/><path d="M13 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"/>'),
+    ('تشخيص أمراض وآفات', 'بطاقة لكل محصول بالأعراض بالصور.', 'amrad.html',
+     '<path d="M11 3a8 8 0 1 0 0 16 8 8 0 0 0 0-16Z"/><path d="M16.5 16.5 21 21"/>',
+     'images/cards/cucumber--disease-cucumber-1.jpg'),
+    ('برامج مكافحة', 'خطط رش بالمادة الفعالة والجرعة.', 'control.html',
+     '<path d="M7 3h10v4l-2 2v10a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2V9L7 7V3Z"/><path d="M9 13h6"/>',
+     'images/cards/citrus--disease-citrus-leafminer.jpg'),
+    ('دليل المحاصيل', 'محصول واحد لكل صفحة بأمراضه وآفاته.', 'crops.html',
+     '<path d="M12 21c0-6 3-9 8-9-1 5-3 9-8 9Z"/><path d="M12 21C12 15 9 12 4 12c1 5 3 9 8 9Z"/><path d="M12 21V9"/>',
+     'images/heroes/citrus.jpg'),
+    ('المكتبة التطبيقية', 'مقالات في الآفات والمكافحة الحيوية.', 'library.html',
+     '<path d="M4 5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2V5Z"/><path d="M13 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5"/>',
+     'images/amrad/amrad-grape-p145.webp'),
 ]
 
 H_CSS = """
@@ -76,13 +80,13 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
 .hero .grid{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center}
 .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:12px;font-weight:700;color:var(--g2);box-shadow:0 3px 10px rgba(20,60,30,.05)}
 .badge svg{width:14px;height:14px;stroke:var(--g);fill:none;stroke-width:1.8}
-.hero h1{font-size:46px;line-height:1.32;margin-top:0}
+.hero h1{font-size:47px;line-height:1.24;margin-top:20px}
 .hero h1 span{color:var(--g)}
-.hero p{font-size:16.5px;color:var(--ink2);margin-top:20px;max-width:26em;line-height:1.9}
+.hero p{font-size:15.5px;color:var(--ink2);margin-top:18px;max-width:29em;line-height:1.95}
 .hero .btns{display:flex;gap:14px;align-items:center;margin-top:28px;flex-wrap:wrap}
 .b2{display:inline-flex;align-items:center;gap:9px;border:1.5px solid #CFE0CD;color:var(--g2);border-radius:999px;padding:11px 22px;font-size:13.5px;font-weight:800;background:#fff}
 .b2:hover{border-color:var(--g);color:var(--g)}
-.markwrap{position:relative;padding:6px 0 22px}
+.markwrap{position:relative;padding:56px 0 170px}
 .mark{display:block;width:100%;height:auto;overflow:visible}
 .lock{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:18px}
 .lock .ln{height:1px;width:64px;background:#CFE0CD}
@@ -100,7 +104,7 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
 .fb .r:first-of-type{border-top:0}
 .fb .r span{color:var(--ink2)}
 .fb .r b{font-family:'Cairo',sans-serif;font-weight:900;color:var(--g2)}
-.strip{margin-top:44px;border-top:1px solid var(--line);padding:24px 0 28px}
+.strip{margin-top:26px;border-top:1px solid var(--line);padding:22px 0 26px}
 .strip .in{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .strip .s{display:flex;align-items:center;gap:11px}
 .strip .ic{width:38px;height:38px;border-radius:11px;background:var(--g3);display:grid;place-items:center;flex:none}
@@ -108,7 +112,6 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
 .strip b{display:block;font-family:'Cairo',sans-serif;font-size:21px;font-weight:900;color:#0F2A19;line-height:1.15}
 .strip span{font-size:12px;color:var(--ink2)}
 .sec{padding:78px 0}
-.sec.first{padding-top:104px}
 .sec.alt{background:var(--g4);border-block:1px solid var(--line)}
 .sh{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .sh h2{font-size:34px;line-height:1.3}
@@ -116,14 +119,18 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
 .sh p{font-size:14.5px;color:var(--ink2);margin-top:10px;max-width:44em}
 .more{font-size:13px;font-weight:800;color:var(--g2);display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px}
 .more:hover{border-color:var(--g);color:var(--g)}
-.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
-.sc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 22px;transition:.2s}
-.sc:hover{border-color:#BFDDBB;box-shadow:0 14px 30px rgba(18,58,30,.08);transform:translateY(-2px)}
-.sc .ic{width:46px;height:46px;border-radius:13px;background:var(--g3);display:grid;place-items:center;margin-bottom:16px}
-.sc .ic svg{width:23px;height:23px;stroke:var(--g2);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.sc h3{font-size:17.5px}
-.sc p{font-size:13px;color:var(--ink2);margin-top:9px;line-height:1.85}
-.sc .lk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:var(--g);margin-top:14px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.sc{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}
+.sc:hover{border-color:#BFDDBB;box-shadow:0 14px 30px rgba(18,58,30,.10);transform:translateY(-2px)}
+.sc .cov{position:relative;aspect-ratio:16/8.4;overflow:hidden;background:#EFF5ED}
+.sc .cov img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.sc:hover .cov img{transform:scale(1.05)}
+.sc .cov .ic{position:absolute;inset-inline-start:8px;top:8px;width:30px;height:30px;background:rgba(255,255,255,.92);border-radius:10px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;box-shadow:0 4px 10px rgba(18,58,30,.10)}
+.sc .cov .ic svg{width:17px;height:17px;stroke:var(--g2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sc .bd{padding:13px 15px 15px}
+.sc h3{font-size:15px;line-height:1.45}
+.sc p{font-size:12px;color:var(--ink2);margin-top:6px;line-height:1.7}
+.sc .lk{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:var(--g);margin-top:10px}
 .prods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
 .pr{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}
 .pr b{display:block;font-family:'Cairo',sans-serif;font-size:20px;font-weight:900;color:#0F2A19}
@@ -174,23 +181,23 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
  .mnav a{flex:none;font-size:12.5px;font-weight:700;color:var(--g2);border:1px solid var(--line);border-radius:999px;padding:7px 14px;background:var(--g4)}
  .hero .grid{grid-template-columns:1fr;gap:26px}
  .hero{padding-top:28px}
- .hero h1{font-size:30px;line-height:1.34}
+ .hero h1{font-size:32px}
  .hero .grid{display:flex;flex-direction:column;gap:0}
  .markwrap{display:contents}
  .mark{order:1;margin-top:4px}
  .lock{order:2;margin:10px 0 0}
- .hero .grid>div:first-child{order:3;margin-top:26px}
-
+ .hero .grid>div:first-child{order:3;margin-top:22px}
+ .fa{order:4;margin-top:20px}
+ .fb{order:5;margin-top:12px}
  .lock b{font-size:20px}
  .lock .ln{width:36px}
  .markwrap{padding-bottom:0}
  .fa{position:static;margin-top:18px}
  .fb{position:static;margin-top:12px}
  .strip .in{grid-template-columns:1fr 1fr;gap:14px}
- .svc,.prods{grid-template-columns:1fr 1fr}
+ .svc,.prods{grid-template-columns:1fr 1fr;gap:12px}
  .dgrid,.arts{grid-template-columns:1fr}
  .sec{padding:56px 0}
- .sec.first{padding-top:64px}
  .sh h2{font-size:26px}
  .band h2{font-size:21px}
  .band .nums{gap:22px}
@@ -199,7 +206,7 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
  .tb .in{gap:14px;font-size:11.5px}
  .tb .sp{gap:10px}
 }
-@media(max-width:420px){.svc,.prods{grid-template-columns:1fr}}
+@media(max-width:420px){.prods{grid-template-columns:1fr}.svc{grid-template-columns:1fr 1fr;gap:10px}.sc h3{font-size:13.5px}.sc p{font-size:11.5px}.sc .bd{padding:20px 12px 12px}}
 """
 
 IC_PHONE = '<svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2 1a12 12 0 0 0 6 6l1-2 5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 4 5a2 2 0 0 1 2-2Z"/></svg>'
@@ -236,8 +243,9 @@ H_BODY = f"""
 <section class="hero"><div class="wrap">
   <div class="grid">
     <div>
-      <h1>اعرف عَرَض محصولك<br><span>والمادة الفعالة والجرعة.</span></h1>
-      <p>بطاقات تشخيص بالصور لكل محصول، ومستحضرات مسجّلة بفترة الأمان.</p>
+      <span class="badge">{IC_LEAF}دليل مصري لتشخيص أمراض النبات والآفات</span>
+      <h1>كل عَرَض على الورقة<br><span>له تشخيص ومادة فعالة وجرعة.</span></h1>
+      <p>بطاقات تشخيص لكل محصول بالصور، ومستحضرات مسجّلة بالاسم التجاري والمادة الفعالة وفترة الأمان من جداول لجنة المبيدات — بقلم م. كريم ربيع، مهندس مكافحة آفات.</p>
       <div class="btns">
         <a class="cta" href="amrad.html">ابدأ التشخيص<span class="ar">←</span></a>
         <a class="b2" href="camera.html"><svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8"><path d="M4 8h3l1.5-2h7L17 8h3v11H4Z"/><circle cx="12" cy="13" r="3"/></svg>شخّص من صورة</a>
@@ -257,6 +265,16 @@ H_BODY = f"""
         <div style="text-align:center"><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></div>
         <span class="ln"></span>
       </div>
+      <div class="fcard fa">
+        <img src="images/amrad/amrad-potato-d4.webp" alt="بطاقة تشخيص">
+        <div><div class="t">بطاقات التشخيص</div><div class="v"><bdi class="n">2,059</bdi> بطاقة</div></div>
+      </div>
+      <div class="fcard fb">
+        <h5><em></em>الدليل مبني على المصادر</h5>
+        <div class="r"><span>محاصيل موثّقة</span><b><bdi class="n">68</bdi></b></div>
+        <div class="r"><span>مواد فعالة</span><b><bdi class="n">233</bdi></b></div>
+        <div class="r"><span>مقالات تطبيقية</span><b><bdi class="n">85</bdi></b></div>
+      </div>
     </div>
   </div>
   <div class="strip"><div class="in">
@@ -267,11 +285,11 @@ H_BODY = f"""
   </div></div>
 </div></section>
 
-<section class="sec first"><div class="wrap">
+<section class="sec"><div class="wrap">
   <div class="sh"><div><h2>حلول <span>الدليل</span></h2><p>أربع أدوات بتغطي الطريق من العَرَض لحد الجرعة.</p></div><a class="more" href="about.html">اعرف أكتر عن الدليل</a></div>
   <div class="svc">
-""" + "".join(f"""    <a class="sc" href="{u}"><span class="ic"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">{ic}</svg></span><h3>{t}</h3><p>{d}</p><span class="lk">اعرف المزيد ←</span></a>
-""" for (t, d, u, ic) in SERVICES) + f"""  </div>
+""" + "".join(f"""    <a class="sc" href="{u}"><span class="cov"><img src="{cv}" alt="{t}" loading="lazy"><span class="ic"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">{ic}</svg></span></span><span class="bd"><h3>{t}</h3><p>{d}</p><span class="lk">اعرف المزيد ←</span></span></a>
+""" for (t, d, u, ic, cv) in SERVICES) + f"""  </div>
 </div></section>
 
 <section class="band"><div class="wrap in">
