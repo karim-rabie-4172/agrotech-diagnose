@@ -71,16 +71,6 @@
 .b2{height:46px;padding:0 20px;border-radius:999px;border:1.5px solid #CBDCC0;background:#fff;color:var(--g);display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:800;text-decoration:none}
 .b2:hover{background:#F3F8EF}
 .b2 svg{width:16px;height:16px;stroke:var(--g);fill:none}
-/* ===== هيدر شفاف (glass) فوق الهيرو ===== */
-:root{--hdh:69px}
-@media(max-width:760px){:root{--hdh:104px}}
-@media(max-width:600px){:root{--hdh:104px}}
-.hd{background:rgba(255,255,255,.10);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid rgba(30,70,32,.12)}
-.hd::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 85%)}
-.hd .wrap{position:relative;z-index:1}
-.hero{margin-top:calc(-1 * var(--hdh))}
-.hero .hero-txt{padding-top:calc(38px + var(--hdh))}
-@media(max-width:760px){.hero .hero-txt{padding-top:calc(22px + var(--hdh))}}
 /* صورة المحصول في ناحية الهيرو الشمال زي الرئيسية */
 .hero .hero-ph{background-image:url(images/heroes/tomato.jpg)}
 @media(max-width:760px){.btns{margin-top:16px}.b1,.b2{height:42px;font-size:12.5px}}
@@ -400,7 +390,6 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   });
 })();
 </script>
-<script>(function(){var hd=document.querySelector('header.hd');function m(){if(hd)document.documentElement.style.setProperty('--hdh',hd.offsetHeight+'px');}m();addEventListener('load',m);addEventListener('resize',m);})();</script>
 </body>
 </html>
 
