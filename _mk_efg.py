@@ -435,7 +435,7 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
 .bar .ar{color:var(--orange);font-size:22px}
 .band{position:relative;height:380px;overflow:hidden}
 .band img{width:100%;height:100%;object-fit:cover}
-.band .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,43,27,.94) 0%,rgba(11,43,27,.7) 45%,rgba(11,43,27,.2) 100%)}
+.band .ov{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,43,27,.96) 0%,rgba(11,43,27,.88) 45%,rgba(11,43,27,.7) 100%)}
 .band .in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center}
 .band h2{font-size:44px;color:#fff;max-width:16em}
 .band p{color:#D8E3DB;font-size:15px;margin-top:14px;max-width:34em}
@@ -475,7 +475,7 @@ h1,h2,h3{font-family:'Cairo','Rubik',sans-serif;font-weight:900;letter-spacing:-
 @media(max-width:980px){.nv{display:none}.mnav{display:block;background:var(--green2)}
 .mnav .in{display:flex;gap:8px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
 .mnav a{flex:0 0 auto;font-size:12px;font-weight:800;color:#C9D7CD;border:1px solid #2A4B37;padding:6px 13px;white-space:nowrap}
-.hero h1{font-size:42px}.hero .grid{grid-template-columns:1fr}.grid3,.prods,.arts{grid-template-columns:1fr 1fr}.stats .in{grid-template-columns:1fr 1fr}.bar{grid-template-columns:44px 1fr;gap:6px 12px}.bar .no{grid-column:1;grid-row:1}.bar b{grid-column:2;grid-row:1}.bar>span.d{grid-column:2;grid-row:2}.bar .ar{display:none}.band{height:auto;padding:44px 0}.band .in{position:static}.ft .cols{grid-template-columns:1fr 1fr}.sec h2,.band h2,.contact h2{font-size:32px}}
+.hero h1{font-size:42px}.hero .grid{grid-template-columns:1fr}.grid3,.prods,.arts{grid-template-columns:1fr 1fr}.stats .in{grid-template-columns:1fr 1fr}.bar{grid-template-columns:44px 1fr;gap:6px 12px}.bar .no{grid-column:1;grid-row:1}.bar b{grid-column:2;grid-row:1}.bar>span.d{grid-column:2;grid-row:2}.bar .ar{display:none}.band{height:auto;padding:0}.band .ov{display:none}.band img{height:220px}.band .in{position:static;background:#0B2B1B;padding:30px 0}.ft .cols{grid-template-columns:1fr 1fr}.sec h2,.band h2,.contact h2{font-size:32px}}
 @media(max-width:620px){.hero h1{font-size:34px}.grid3,.prods,.arts{grid-template-columns:1fr}.stats b{font-size:30px}.sec{padding:56px 0}}
 """
 
@@ -575,9 +575,12 @@ def page(name, title, desc, css, body):
 </html>
 """
 
-E_BODY = E_BODY.replace('{footer()}', footer())
-F_BODY = F_BODY.replace('{footer()}', footer())
-G_BODY = G_BODY.replace('{footer()}', footer())
+def _fin(body):
+    return body.replace('{footer()}', footer()).replace('{WA}', WA)
+
+E_BODY = _fin(E_BODY)
+F_BODY = _fin(F_BODY)
+G_BODY = _fin(G_BODY)
 
 open('preview-e.html', 'w').write(page('e', 'اجرو تيك جروب — اتجاه تحريري (preview-e)',
     'دليل مصري لتشخيص أمراض النبات: العَرَض، المادة الفعالة، الجرعة.', E_CSS, E_BODY))
