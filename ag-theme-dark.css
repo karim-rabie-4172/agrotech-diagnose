@@ -290,3 +290,7 @@ div.wrap:has(> .hero-credits),.hero-credits{background:var(--ag-ink) !important;
 .tb{background:#08110c!important;color:#cfe0d4!important;border-color:rgba(201,169,97,.15)!important}
 .tb a,.tb span{color:#cfe0d4!important}
 .tb svg{stroke:#c9a961!important}
+
+/* v10: لينكات الفوتر بلا خلفية */
+.fbar .links a,.fbar a{background:transparent!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;text-decoration:none!important}
+.fbar .links a:hover,.fbar a:hover{color:#fff!important;text-decoration:underline!important}
