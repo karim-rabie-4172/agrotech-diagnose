@@ -222,3 +222,9 @@ body.hd-legacy .hd.hd-v3 .hd-cta svg{color:#fff !important}
   .hd-dayblk .tx b{font-size:12.5px; max-width:52vw}
   .hd-dayblk .more{display:none}
 }
+
+/* ag-dark: بلوك «مرض النهارده» غامق */
+.hd-dayblk>summary{background:#0f1d16!important;color:#e8f0e9!important;border:1px solid rgba(201,169,97,.22)!important}
+.hd-dayblk>summary .tx i{color:#c9a961!important}
+.hd-dayblk>summary .tx b{color:#e8f0e9!important}
+.hd-dayblk>summary .more{color:#e6d3a3!important}
