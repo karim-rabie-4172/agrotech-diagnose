@@ -107,7 +107,7 @@ if __name__ == '__main__':
     res = {}
     for f in sorted(glob.glob('*.html')):
         b = os.path.basename(f)
-        if b.startswith(SKIP) or b in ('index.html','amrad.html','library.html'):
+        if b.startswith(SKIP) or b in ('index.html','crops.html','amrad.html','library.html'):
             res['skip'] = res.get('skip', 0) + 1
             continue
         r = patch(f)

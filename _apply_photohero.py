@@ -12,39 +12,8 @@ import glob, hashlib, io, json, os, re
 
 SKIP_PREFIX = ('preview-', 'index-v2', 'voicetest', 'prev-', '_one', '_rows',
                'crop-', 'ghersa-preview')
-SKIP_EXACT = ('index.html', 'offline.html', 'amrad-detail.html', 'about.html', 'sections.html', 'amrad.html', 'library.html')
+SKIP_EXACT = ('index.html', 'crops.html', 'offline.html', 'amrad-detail.html', 'about.html', 'sections.html', 'amrad.html', 'library.html')
 MAP_PATH = 'data/hero-images.json'
-
-# ---------- شعار AGROTECH المتعبّي بصورة محصول (data/kmark-pages.json) ----------
-KMARK_PATH = 'data/kmark-pages.json'
-KMARK_CSS = (
-    '.ph-hero .kmark{display:table;margin:0 0 14px auto;background:#F4F8EF;border-radius:14px;'
-    'padding:11px 20px 14px;box-shadow:0 10px 26px rgba(4,22,13,.32)}'
-    '.ph-hero .kmark b{display:block;font-family:\'Rubik\',system-ui,-apple-system,sans-serif;'
-    'font-weight:900;line-height:1;letter-spacing:.02em;font-size:clamp(24px,3.2vw,42px);'
-    'white-space:nowrap;background-image:url(%s);background-size:cover;background-position:center 50%%;'
-    'background-repeat:no-repeat;background-clip:text;-webkit-background-clip:text;color:transparent;'
-    '-webkit-text-fill-color:transparent;padding-inline-end:.02em}'
-    '@media(max-width:600px){.ph-hero .kmark{margin:0 0 11px auto;padding:9px 13px 11px;border-radius:11px}'
-    '.ph-hero .kmark b{font-size:8.6vw;letter-spacing:.01em;padding-inline-end:.01em}}'
-)
-
-
-def load_kmark():
-    """بيرجّع (مجموعة الصفحات, مسار صورة التعبئة)."""
-    try:
-        d = json.load(io.open(KMARK_PATH, encoding='utf-8'))
-    except Exception:
-        return set(), None
-    return set(d.get('pages') or []), d.get('photo')
-
-
-def kmark_html(pages, photo, f):
-    if f not in pages or not photo:
-        return ''
-    return ('<style>' + KMARK_CSS % photo + '</style>'
-            '<div class="kmark" role="img" aria-label="AGROTECH"><b>AGROTECH</b></div>')
-
 
 DEFAULTS = {
     "weeds": {"label": "الحشائش", "height": 330,
@@ -153,10 +122,6 @@ def apply_hero(f, s, img=None, height=None):
     if not m:
         return s, 'no-shell2'
     top = hero_html(label, image, hgt, h1, lead, MAP[key].get('pos', 'center')) + ('\n' + day + '\n' if day else '')
-    kpages, kphoto = load_kmark()
-    km = kmark_html(kpages, kphoto, f)
-    if km:
-        top = top.replace('<div class="pw">', '<div class="pw">' + km, 1)
     out = s[:m.end()] + '\n' + top + s[m.end():]
     # الهيدر يبقى شفاف فوق الصورة: كلاس على الهيدر نفسه (أقوى من ستايل الصفحة)
     out = re.sub(r'<header class="([^"]*)"',
@@ -189,10 +154,6 @@ def refresh_hero(f, s, img=None, height=None):
     if not h1:
         return s, 'no-title'
     new = hero_html(label, image, hgt, h1.group(0), lead.group(1) if lead else '', pos)
-    kpages, kphoto = load_kmark()
-    km = kmark_html(kpages, kphoto, f)
-    if km:
-        new = new.replace('<div class="pw">', '<div class="pw">' + km, 1)
     out = s[:m.start()] + new.rstrip('\n') + s[m.end():]
     out = re.sub(r'<header class="([^"]*)"',
                  lambda x: '<header class="%s"' % (x.group(1) if 'hd-trans' in x.group(1) else x.group(1) + ' hd-trans'),
