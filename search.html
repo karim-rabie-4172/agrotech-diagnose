@@ -63,7 +63,7 @@ body > .tb{display:none!important}
 .gsearch svg{width:15px;height:15px;flex:0 0 auto}
 .gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#1E4620;outline:none}
 .gsearch input::placeholder{color:#6c7a6c;font-weight:600}
-.gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}
+.gnav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 2px 0}@media(max-width:760px){.gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}.gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}}@media(max-width:760px){body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
 .gnav::-webkit-scrollbar{display:none}
 .gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
 .gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
@@ -80,7 +80,7 @@ body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172p
 body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
 </style>
 </head>
-<body class="ghashero">
+<body class="ghasband">
 <div class="glass" id="glass">
   <div class="grow">
     <button type="button" class="gbtn agback" aria-label="رجوع"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
@@ -92,7 +92,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
   </div>
   <form class="gsearch" action="search.html" role="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="#7b887b" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-    <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
+    <input type="search" id="q" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
   </form>
   <nav class="gnav" aria-label="أقسام الموقع"><a class="gchip" href="index.html">الرئيسية</a><a class="gchip" href="crops.html">المحاصيل</a><a class="gchip" href="amrad.html">الأمراض</a><a class="gchip" href="deficiency.html">نقص العناصر</a><a class="gchip" href="actives.html">المستحضرات</a><a class="gchip" href="weeds.html">الحشائش</a><a class="gchip" href="library.html">المكتبة</a><a class="gchip" href="about.html">عن أجروتك</a></nav>
 </div>
@@ -122,7 +122,7 @@ for (var i=0;i<DATA.length;i++){
   d._n = norm(d.n);
   d._s = norm(d.sc);
 }
-var q = document.getElementById('q'), out = document.getElementById('out'),
+var q = document.getElementById('q') || document.querySelector('.gsearch input[name="q"], input[name="q"], #gsq'), out = document.getElementById('out'),
     cnt = document.getElementById('count'), chips = document.getElementById('chips');
 CHIPS.forEach(function(t){
   var a = document.createElement('a');

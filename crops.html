@@ -163,7 +163,7 @@ body > .tb{display:none!important}
 .gsearch svg{width:15px;height:15px;flex:0 0 auto}
 .gsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:#1E4620;outline:none}
 .gsearch input::placeholder{color:#6c7a6c;font-weight:600}
-.gnav{display:flex;gap:6px;margin:8px 2px 0;overflow-x:auto;scrollbar-width:none}
+.gnav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 2px 0}@media(max-width:760px){.gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important}.gnav .gchip{justify-content:center;text-align:center;white-space:nowrap;font-size:10.5px!important;padding:7px 2px!important;min-width:0}}@media(max-width:760px){body.ghasband::before{height:208px!important}body.ghasband>main,body.ghasband>.pg,body.ghasband>.wrap{padding-top:216px!important}}
 .gnav::-webkit-scrollbar{display:none}
 .gchip{flex:0 0 auto;padding:6px 11px;border-radius:999px;font-size:11.5px;font-weight:800;color:#fff;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.28);text-decoration:none}
 .gchip.on{background:#c9a227;color:#0e2a1b;border-color:#c9a227}
@@ -178,6 +178,23 @@ body.ghashero .t-hero > .w,body.ghashero .d-hero > .w{padding-top:56px!important
 body.ghasband{padding-top:0}
 body.ghasband::before{content:"";position:fixed;top:0;left:0;right:0;height:172px;background:linear-gradient(180deg,#0e2a1b,#123a26 60%,#0e2a1b);z-index:200}
 body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px}
+</style>
+<style id="agcrops">
+/* eight links: two even rows, all visible */
+.gnav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:8px 2px 0;overflow:visible!important}
+.gnav .gchip{flex:none;text-align:center;padding:7px 4px;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+</style>
+<style id="agcred">
+/* credits line lives inside the dark footer */
+.hero-credits{background:transparent!important;color:#B9CFBE!important;margin:0!important;padding:8px 0 12px!important;font-size:10.5px!important;line-height:1.8!important;text-align:center;border-top:1px solid rgba(255,255,255,.10)}
+.hero-credits a{color:#EAF3E4!important}
+div.wrap:has(> .hero-credits){background:transparent!important;max-width:1260px!important;padding:0 14px!important}
+.pg{padding-bottom:0!important}
+</style>
+<style id="aghero">
+/* هيرو المحاصيل: صورة كاملة بتدرج زي الرئيسية */
+body.ghashero .ph-hero{--ph-h:420px!important;min-height:420px!important;background-position:center 38%!important}
+@media(max-width:600px){body.ghashero .ph-hero{--ph-h:360px!important;min-height:360px!important;background-position:center 34%!important}}
 </style>
 </head>
 <body class="ghashero">
@@ -199,7 +216,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
 
 
 
-<section class="ph-hero" style="background-image:linear-gradient(180deg,rgba(14,42,27,.55),rgba(14,42,27,.82)),url(images/heroes/wheat.jpg)"><div class="wrap">
+<section class="ph-hero" style="background-image:linear-gradient(180deg,rgba(14,42,27,.08) 0%,rgba(14,42,27,.30) 40%,rgba(14,42,27,.88) 100%),url(images/heroes/wheat.jpg)"><div class="wrap">
   <div class="bc">الرئيسية <span>/</span> دليل المحاصيل</div>
   <h1>دليل المحاصيل</h1><p class="ph-lead">دليل لكل محصول مصري: أمراضه وآفاته وحشائشه ونقص العناصر، مع دليل الزراعة وبرنامج المكافحة — ٦٨ محصولًا من الخضروات والفواكه والمحاصيل الحقلية.</p>
 </div></section>
@@ -211,7 +228,7 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
       <button type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
     </form>
   </div>
-  <div class="cgrid" id="cgrid"><details class="cacc" data-g="veg"><summary><span>الخضروات</span><b>22</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
+  <div class="cgrid" id="cgrid"><details class="cacc" data-g="veg" open><summary><span>الخضروات</span><b>22</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cacc-body"><a class="cchip" data-sec="veg" data-name="الباذنجان eggplant" href="crop-eggplant.html">الباذنجان</a>
 <a class="cchip" data-sec="veg" data-name="البامية okra" href="crop-okra.html">البامية</a>
 <a class="cchip" data-sec="veg" data-name="البروكلي broccoli" href="crop-broccoli.html">البروكلي</a>
 <a class="cchip" data-sec="veg" data-name="البسلة pea" href="crop-pea.html">البسلة</a>
@@ -298,7 +315,8 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
     <a href="terms.html">الشروط والأحكام</a>
   </div>
   <div>© ٢٠٢٦ اجرو تيك جروب — جميع الحقوق محفوظة</div>
-</div></div>
+</div>
+<div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> <a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) — عبر ويكيميديا كومنز.</p></div></div>
 
 
 <div class="drw" id="drw" role="dialog" aria-modal="true" aria-label="القائمة">
@@ -387,7 +405,6 @@ body.ghasband > main,body.ghasband > .pg,body.ghasband > .wrap{padding-top:182px
   });
 })();
 </script>
-<div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> <a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) — عبر ويكيميديا كومنز.</p></div>
 <script id="gglass-js">
 (function(){
   var g=document.getElementById('glass');

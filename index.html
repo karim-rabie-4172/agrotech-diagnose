@@ -262,6 +262,14 @@ svg{display:block}
 .n{unicode-bidi:isolate;direction:ltr;display:inline-block;font-variant-numeric:tabular-nums}
 .hero-txt .pill{align-self:flex-start}
 .hwx[hidden]{display:none}
+
+@media (max-width:760px){
+  .hero-in{grid-template-columns:1fr!important}
+  .hero-txt{padding:22px 14px!important;border-bottom-left-radius:0!important}
+  .hero h1{font-size:27px!important;line-height:1.34!important;letter-spacing:0!important}
+  .hero .lead{font-size:13.5px!important}
+}
+h1,h2,.htitle,.ph-hero h1,.hero h1{overflow-wrap:anywhere;word-break:break-word;max-width:100%}
 </style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
@@ -277,7 +285,35 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 </style><style>
 /* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
-</style></head>
+</style><style id="agtoday">
+/* مرض اليوم + كارت العرض — الرئيسية */
+.band .in{grid-template-columns:1.15fr .85fr!important;align-items:start!important}
+.tday{background:#F7FAF5;border:1px solid rgba(11,46,34,.10);border-radius:16px;padding:12px 12px 10px}
+.tday-h{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 10px}
+.tday-lbl{display:inline-flex;align-items:center;gap:6px;background:#0E2A1B;color:#fff;font-size:12px;font-weight:900;border-radius:999px;padding:5px 12px}
+.tday-lbl:before{content:"";width:7px;height:7px;border-radius:50%;background:#c9a227;display:inline-block}
+.tday-date{font-size:11px;font-weight:700;color:#5C6B62}
+.tday-card{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:start;text-decoration:none;color:inherit}
+.tday-ph{border-radius:12px;overflow:hidden;background:#E7EFE6;aspect-ratio:1/1}
+.tday-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tday-tx h4{margin:0 0 3px;font-size:16.5px;font-weight:900;color:#0E2A1B;line-height:1.35}
+.tday-sub{margin:0 0 7px;font-size:12px;font-weight:700;color:#5C6B62}
+.tday-rows{display:grid;gap:4px;margin:0 0 8px}
+.tday-rows div{display:flex;justify-content:space-between;gap:8px;font-size:12px;border-bottom:1px dashed rgba(11,46,34,.12);padding-bottom:3px}
+.tday-rows span{color:#5C6B62;font-weight:700}
+.tday-rows b{font-weight:900;color:#0E2A1B;text-align:end}
+.tday-go{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:900;color:#1E4620}
+.tday-go svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.bx-cta{margin-top:14px;background:#fff;border:1px solid rgba(11,46,34,.10);border-radius:16px;padding:14px}
+.bx-cta h4{margin:0 0 6px}
+.sig{margin:9px 0 0!important;font-size:11.5px!important;color:#5C6B62!important;font-weight:700}
+@media(max-width:760px){
+  .band .in{grid-template-columns:1fr!important}
+  .tday-card{grid-template-columns:96px 1fr;gap:10px}
+  .tday-tx h4{font-size:15px}
+}
+</style>
+</head>
 <body>
 
 <header class="hd"><div class="wrap"><div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
@@ -366,13 +402,27 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 
 <section class="band" id="contact"><div class="wrap"><div class="in">
   <div class="bx">
-    <h4>عندك عَرَض في المحصول؟</h4>
+    <div class="tday" id="ag-today">
+      <div class="tday-h">
+        <span class="tday-lbl">مرض اليوم</span>
+        <span class="tday-date" id="ag-today-date"></span>
+      </div>
+      <a class="tday-card" id="ag-today-link" href="amrad.html">
+        <div class="tday-ph"><img id="ag-today-img" src="images/heroes/mango.jpg" alt="مرض اليوم" loading="lazy"></div>
+        <div class="tday-tx">
+          <h4 id="ag-today-name">مش متاح في البيانات</h4>
+          <p id="ag-today-sub" class="tday-sub"></p>
+          <div class="tday-rows" id="ag-today-rows"></div>
+          <span class="tday-go">صفحة المرض <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span>
+        </div>
+      </a>
+    </div>
+    <div class="bx-cta">
+      <h4>عندك عَرَض في المحصول؟</h4>
     <p>ابعت صورة العَرَض على واتساب، ونرد عليك بالتشخيص والمادة الفعالة والجرعة.</p>
     <div class="row"><a class="go2" href="https://wa.me/201101871185"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.2 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a12 12 0 0 1-4-2.4 11 11 0 0 1-2.3-3.4c-.2-.6-.3-1.2 0-1.7.2-.4.9-1.2 1.2-1.3.3-.1.7 0 .9.3l.9 1.4c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.4 0 .7.4.7 1.7 2.1 2.6 2.5.3.1.5.1.7-.1l.6-.6c.2-.2.4-.2.7-.1l1.4.7c.3.2.4.5.3.9Z"/></svg>افتح واتساب</a></div>
-  </div>
-  <div class="bx">
-    <div class="ph"><img src="images/hero-home2.webp" alt="حقل مصري"></div>
-    <p style="margin-top:9px">م. كريم ربيع — مهندس مكافحة آفات، الإسكندرية.</p>
+      <p class="sig">م. كريم ربيع — مهندس مكافحة آفات، الإسكندرية.</p>
+    </div>
   </div>
   <div class="bx">
     <h4>أقسام سريعة</h4>
@@ -383,6 +433,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
       <a href="library.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>المكتبة والمقالات</a>
       <a href="about.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>من نحن</a>
     </div>
+  </div>
   </div>
 </div></div></section>
 
@@ -460,6 +511,39 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     var a=card.querySelector('a[href]');
     if(a && a.getAttribute('href')) location.href=a.href;
   });
+})();
+</script>
+<!-- مرض اليوم في الرئيسية -->
+<script>
+/* مرض اليوم في الرئيسية — نفس اختيار صفحة «النهاردة»: بيتغيّر بالتاريخ */
+(function(){
+  var box=document.getElementById('ag-today'); if(!box) return;
+  var EP=new Date(2026,0,1).getTime();
+  function esc(v){return String(v==null?'':v).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
+  function t0(){var n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())}
+  try{
+    var dt=document.getElementById('ag-today-date');
+    if(dt) dt.textContent=t0().toLocaleDateString('ar-EG',{day:'numeric',month:'long'});
+  }catch(e){}
+  fetch('data/daily-pool.json').then(function(r){return r.json()}).then(function(P){
+    var a=P.diseases||[]; if(!a.length) return;
+    var i=Math.round((t0()-EP)/86400000), d=a[((i%a.length)+a.length)%a.length];
+    var link=document.getElementById('ag-today-link');
+    var img=document.getElementById('ag-today-img');
+    var nm=document.getElementById('ag-today-name');
+    var sub=document.getElementById('ag-today-sub');
+    var rows=document.getElementById('ag-today-rows');
+    if(link&&d[3]) link.href=d[3];
+    if(img&&d[2]){img.src=d[2];img.alt=d[0]}
+    if(nm) nm.textContent=d[0]||'مش متاح في البيانات';
+    if(sub) sub.textContent=d[1]?('محصول: '+d[1]):'';
+    var r='';
+    function row(k,v){ if(v) r+='<div><span>'+k+'</span><b>'+esc(v)+'</b></div>' }
+    row('المادة الفعالة',d[4]);
+    row('المعدل',d[5]);
+    row('فترة الأمان',d[6]===''||d[6]==null?'':(d[6]+' يوم'));
+    if(rows) rows.innerHTML=r;
+  }).catch(function(){});
 })();
 </script>
 </body>
