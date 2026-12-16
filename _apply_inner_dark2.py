@@ -175,6 +175,17 @@ def process_js(path):
         return True
     return False
 
+def _skip(path):
+    import os
+    b = os.path.basename(path)
+    return b == 'index.html' or b.startswith('preview-') or b.startswith('_chk') or b.startswith('_sim')
+
+
 if __name__ == '__main__':
-    n = sum(1 for p in sys.argv[1:] if (process_js(p) if p.endswith('.js') else process(p)))
-    print('themed:', n, 'of', len(sys.argv) - 1)
+    import glob as _glob
+    expanded = []
+    for a in sys.argv[1:]:
+        expanded.extend(sorted(_glob.glob(a)) if any(c in a for c in '*?[') else [a])
+    paths = [p for p in expanded if not _skip(p)]
+    n = sum(1 for p in paths if (process_js(p) if p.endswith('.js') else process(p)))
+    print('themed:', n, 'of', len(paths))
