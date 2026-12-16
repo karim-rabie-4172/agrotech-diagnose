@@ -15,6 +15,7 @@ from PIL import Image
 
 MIN = 80_000
 SMALL_W = 480
+MID_W = 640
 SIZES = '(max-width:699px) 92vw, 430px'
 
 
@@ -56,7 +57,20 @@ def main():
                 except Exception:
                     return tag
             tagged += 1
-            add = ' srcset="%s 900w, %s 480w" sizes="%s"' % (p, small, SIZES)
+            mid = base + '-640.webp'
+            if not os.path.exists(mid):
+                try:
+                    im = Image.open(p).convert('RGB')
+                    w, h = im.size
+                    if w > MID_W:
+                        im.resize((MID_W, round(h * MID_W / w)), Image.LANCZOS).save(mid, 'WEBP', quality=72, method=6)
+                        made += 1
+                except Exception:
+                    mid = None
+            if mid and os.path.exists(mid):
+                add = ' srcset="%s 900w, %s 640w, %s 480w" sizes="%s"' % (p, mid, small, SIZES)
+            else:
+                add = ' srcset="%s 900w, %s 480w" sizes="%s"' % (p, small, SIZES)
             return tag[:-1] + add + '>'
 
         s = re.sub(r'<img\b[^>]*>', repl, s)
