@@ -1,0 +1,97 @@
+/* ============================================================
+   search-glass.css — one frosted search bar for every page.
+   Linked site-wide by _ensure_search_glass.py (build step).
+   Adds glass background + keeps placeholder text inside the field.
+   No page content or destinations are changed.
+   ============================================================ */
+
+/* ---- text never clips: ellipsis inside the field, nothing outside it ---- */
+:where(input[type="search"]){min-width:0;max-width:100%;text-overflow:ellipsis;overflow:hidden}
+
+/* any search field that has no styling of its own still gets the frosted look */
+:where(input[type="search"]){
+  background:rgba(255,255,255,.55);
+  border:1px solid rgba(30,70,32,.16);
+  border-radius:14px;
+  -webkit-backdrop-filter:blur(16px) saturate(1.2);
+  backdrop-filter:blur(16px) saturate(1.2);
+}
+
+/* ---- light headers (home, crops directory, pro pages, inner pages) ---- */
+.hsearch,
+.hd .hd-search{
+  background:rgba(255,255,255,.55)!important;
+  border:1px solid rgba(30,70,32,.16)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.25);
+  backdrop-filter:blur(16px) saturate(1.25);
+  box-shadow:0 8px 24px -18px rgba(6,26,14,.75), inset 0 1px 0 rgba(255,255,255,.75);
+  min-width:0;
+  overflow:hidden;
+}
+.hsearch input,
+.hd .hd-search input{padding-inline:14px!important;text-overflow:ellipsis;overflow:hidden;min-width:0}
+.hsearch button,
+.hd .hd-search button{flex:0 0 auto}
+
+/* ---- header over a photo or a dark shell: white glass, white text ---- */
+.shell-top .hd-search,
+body.hd-clear .hd .hd-search,
+body.hd-clear .hd.hd-v3 .hd-search,
+body.hd-scrim .hd .hd-search{
+  background:rgba(255,255,255,.18)!important;
+  border:1px solid rgba(255,255,255,.45)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.2);
+  backdrop-filter:blur(16px) saturate(1.2);
+  box-shadow:0 10px 30px -14px rgba(5,35,19,.6);
+}
+.shell-top .hd-search input,
+body.hd-clear .hd .hd-search input,
+body.hd-clear .hd.hd-v3 .hd-search input,
+body.hd-scrim .hd .hd-search input{color:#fff!important;text-shadow:0 1px 3px rgba(11,36,22,.65)}
+.shell-top .hd-search input::placeholder,
+body.hd-clear .hd .hd-search input::placeholder,
+body.hd-clear .hd.hd-v3 .hd-search input::placeholder,
+body.hd-scrim .hd .hd-search input::placeholder{color:rgba(255,255,255,.92)!important;opacity:1}
+
+/* ---- search fields that live inside page content ---- */
+.am-search,
+.lib-search-inner,
+.csearch,
+.cd-search{
+  background:rgba(255,255,255,.62)!important;
+  border:1px solid rgba(30,70,32,.16)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.25);
+  backdrop-filter:blur(16px) saturate(1.25);
+  box-shadow:0 8px 24px -20px rgba(6,26,14,.8);
+}
+.am-search,
+.csearch input,
+.cd-search input{padding-inline:14px}
+
+/* ---- the remaining search forms on inner pages ---- */
+.ag-srch,.sbox,.f-search,.am-tools,.ats-f{
+  background:rgba(255,255,255,.62)!important;
+  border:1px solid rgba(30,70,32,.16)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(1.25);
+  backdrop-filter:blur(16px) saturate(1.25);
+  box-shadow:0 8px 24px -20px rgba(6,26,14,.8);
+}
+.ag-srch input,.sbox input,.f-search input,.am-tools input,.ats-f input{padding-inline:14px}
+
+/* ---- desktop: the header field is wide enough for the whole placeholder ---- */
+@media(min-width:761px){
+  .hsearch{width:290px}
+}
+
+/* ---- the disease-library search gets its own row on phones ---- */
+@media(max-width:760px){
+  .cd-tools{flex-wrap:wrap;gap:8px}
+  .cd-search{flex:1 1 100%}
+  .cd-search input{width:100%}
+}
+
+/* ---- desktop header: keep the whole placeholder visible ---- */
+@media(min-width:761px){
+  .hd-v3 .hd-search{min-width:150px;max-width:180px}
+  .hd-v3 .hd-search input{padding-inline:10px!important}
+}
