@@ -118,3 +118,7 @@ html body .hd-dayblk .bd a,html body .hd-dayblk .go{color:var(--lh-g2)!important
 .lh-hero--plain{padding:30px 0 28px}
 .lh-hero--plain .lh-lock{margin-top:0}
 .lh-hero--plain .lh-title{margin-top:12px}
+html body .hd-dayblk>summary{background:#fff!important;background-image:none!important;border-color:var(--lh-line)!important;color:var(--lh-ink)!important}
+html body .hd-dayblk>summary .tx i{color:var(--lh-ink2)!important}
+html body .hd-dayblk>summary .tx b{color:var(--lh-ink)!important}
+html body .hd-dayblk>summary .more{color:var(--lh-g2)!important}
