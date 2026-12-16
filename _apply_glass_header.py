@@ -90,7 +90,7 @@ def chips(f):
         out.append('<a class="gchip%s" href="%s">%s</a>' % (' on' if href==act else '', href, label))
     return ''.join(out)
 
-SKIP=('preview-','index-v2','voicetest','prev-','_one','_rows','about-ref','index_prev')
+SKIP=('preview-','index-v2','voicetest','prev-','_one','_rows','about-ref','index_prev','index.html')
 FILES = sys.argv[1:] or sorted(glob.glob('*.html'))
 done=[];skip=[]
 for f in FILES:
