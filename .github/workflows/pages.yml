@@ -51,6 +51,7 @@ jobs:
           python3 _add_back_btn.py .
           python3 _sticky_header.py .
           python3 _ensure_search_glass.py .
+          python3 _build_sitemap.py .
           python3 -c "import io,sys;ok=all(len(io.open(f,encoding='utf-8').read())>2000 for f in ('library-diseases.html','search.html','crop-eggplant.html'));sys.exit(0 if ok else 'build looks broken')"
           echo "build ok"
       - name: Stage site (skip .git)
