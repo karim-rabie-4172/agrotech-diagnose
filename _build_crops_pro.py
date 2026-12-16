@@ -1,31 +1,16 @@
 """Build the standalone crop directory. The standard crops page is read-only."""
-import json
 import re
 from html import escape
 from pathlib import Path
 
-AR = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
-
-def ar(n):
-    return str(n).translate(AR)
-
-
-def data(name):
-    return json.loads(Path(f'data/{name}.json').read_text(encoding='utf-8'))
-
+from _agro_pro_data import CATEGORIES, ar, data, stats
 
 crops = data('crops')
 nav = {c['key']: c for g in data('amrad-nav')['groups'] for c in g['crops']}
 disease_types = {'fungal', 'bacterial', 'viral', 'nematode', 'other'}
 assert {c['key'] for c in crops} == nav.keys()
-stats = (
-    (len(crops), 'محصول'),
-    (sum(len(s['cards']) for s in data('amrad')['sections']), 'بطاقة تشخيص'),
-    (len(data('actives-ar')), 'مادة فعالة'),
-    (len(data('book2026')['products']), 'مستحضر · دليل ٢٠٢٦'),
-    (len(list(Path().glob('article-*.html'))), 'مقالة'),
-)
-stat_markup = '\n'.join(f'<li><strong>{ar(n)}</strong><span>{label}</span></li>' for n, label in stats)
+summary = stats()
+stat_markup = '\n'.join(f'<li><strong>{ar(n)}</strong><span>{label}</span></li>' for n, label in summary)
 arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>'
 card_markup = []
 for i, c in enumerate(crops):
@@ -44,7 +29,7 @@ for i, c in enumerate(crops):
     lazy = ' loading="lazy" decoding="async"' if i >= 8 else ''
     card_markup.append(f'''<li data-category="{sec}"><a class="cp-card" href="{href}">
         <img src="{img}" alt="" width="320" height="200"{lazy}>
-        <div class="cp-card-info"><h3>{name}</h3><span class="cp-count">{label}</span><span class="cp-arrow">{arrow}</span></div>
+        <div class="cp-card-info"><h3>{name}</h3><span class="cp-count">{label}</span><span class="cp-arrow">{arrow}</span><span class="cp-crop-action">افتح المحصول</span></div>
       </a></li>''')
 
 shell = Path('crops.html').read_text(encoding='utf-8')
@@ -79,9 +64,9 @@ page = f'''{head}</head>
         <h2 id="cp-directory-title">تصفّح المحاصيل</h2>
         <div class="cp-filters" aria-label="تصفية المحاصيل" hidden>
           <button type="button" data-filter="all" aria-pressed="true">الكل</button>
-          <button type="button" data-filter="veg" aria-pressed="false">خضروات</button>
-          <button type="button" data-filter="fruit" aria-pressed="false">فواكه</button>
-          <button type="button" data-filter="field" aria-pressed="false">محاصيل حقلية</button>
+          <button type="button" data-filter="veg" aria-pressed="false">{CATEGORIES['veg']}</button>
+          <button type="button" data-filter="fruit" aria-pressed="false">{CATEGORIES['fruit']}</button>
+          <button type="button" data-filter="field" aria-pressed="false">{CATEGORIES['field']}</button>
         </div>
       </div>
       <p class="cp-announce" aria-live="polite"></p>
@@ -114,4 +99,4 @@ page = f'''{head}</head>
 </html>
 '''
 Path('crops-pro.html').write_text(page, encoding='utf-8')
-print('crops-pro.html', stats)
+print('crops-pro.html', summary)

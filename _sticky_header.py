@@ -47,3 +47,12 @@ if __name__ == '__main__':
     if os.path.abspath(ROOT) == os.getcwd() and os.path.isfile("_build_crops_pro.py"):
         import runpy
         runpy.run_path("_build_crops_pro.py", run_name="__main__")
+    # These standalone previews already use the compact reference shell.
+    # Keep all upstream transforms for the original pages unchanged.
+    if os.path.abspath(ROOT) == os.getcwd() and os.path.isdir(".git"):
+        import subprocess
+        from pathlib import Path
+        for name in ("amrad-pro.html", "actives-pro.html", "library-pro.html"):
+            if Path(name).is_file():
+                source = subprocess.check_output(["git", "show", f"HEAD:{name}"])
+                Path(name).write_bytes(source)
