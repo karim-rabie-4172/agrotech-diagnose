@@ -177,18 +177,13 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 /* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
 
-/* هيدر زجاجي أخضر فوق صورة الهيرو */
-:root{--hdh:69px}
-.hd.hd{background:linear-gradient(180deg,rgba(18,54,24,.44),rgba(18,54,24,.26));backdrop-filter:saturate(150%) blur(16px);-webkit-backdrop-filter:saturate(150%) blur(16px);border-bottom:1px solid rgba(255,255,255,.22);box-shadow:0 8px 24px rgba(10,34,14,.12)}
-.hd.hd .wrap{position:relative;z-index:1}
-.hd.hd .brand b{color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.35)}
-.hd.hd .brand i{color:rgba(255,255,255,.85);text-shadow:0 1px 8px rgba(0,0,0,.3)}
-@media(min-width:761px){
-.hero.hero{margin-top:calc(-1 * var(--hdh))}
-.hero .hero-txt{padding-top:calc(38px + var(--hdh))}
-}
-@media(min-width:761px) and (max-width:1080px){.hero .hero-txt{padding-top:calc(26px + var(--hdh))}}
-@media(max-width:760px){.hd.hd{background:linear-gradient(180deg,rgba(18,54,24,.62),rgba(18,54,24,.44))}}
+/* خلفية صورة خلف بلوك دليل المحاصيل */
+.hero .hero-txt{background-image:linear-gradient(180deg,rgba(12,34,16,.52) 0%,rgba(12,34,16,.30) 55%,rgba(12,34,16,.48) 100%),url(images/heroes/wheat.jpg);background-size:cover;background-position:center;background-repeat:no-repeat}
+.hero .hero-txt h1{color:#fff}
+.hero .hero-txt .lead{color:rgba(255,255,255,.93)}
+.hero .hero-txt .pill{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5);color:#fff}
+.hero .hero-txt .pill svg{stroke:#fff}
+.hero .hero-txt .b1{border:1px solid rgba(255,255,255,.45);box-shadow:0 8px 20px rgba(0,0,0,.25)}
 </style></head>
 <body>
 <header class="hd"><div class="wrap"><div class="row"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
@@ -403,10 +398,6 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     else{location.href='index.html';}
   });
 })();
-</script>
-
-<script>
-(function(){function setH(){var h=document.querySelector('header.hd');if(h&&h.offsetHeight){document.documentElement.style.setProperty('--hdh',h.offsetHeight+'px');}}setH();window.addEventListener('load',setH);window.addEventListener('resize',setH);})();
 </script>
 </body>
 </html>
