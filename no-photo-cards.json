@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 17:58 EET",
+ "generated": "2026-12-17 17:59 EET",
  "total_cards": 2277,
- "no_photo_count": 80,
+ "no_photo_count": 84,
  "cards": [
   {
    "id": "arugula-1",
@@ -306,6 +306,38 @@
    "name": "لفحة أوراق الفيلوستيكتا",
    "sec": "fungal",
    "en": "Phyllosticta leaf blight"
+  },
+  {
+   "id": "hibiscus-13",
+   "crop": "الكركديه",
+   "crop_key": "hibiscus",
+   "name": "أمراض فيروسية (تجعد الأوراق وموزايك العروق الصفراء)",
+   "sec": "viral",
+   "en": "Viral diseases (leaf curl, yellow vein mosaic)"
+  },
+  {
+   "id": "hibiscus-15",
+   "crop": "الكركديه",
+   "crop_key": "hibiscus",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphis gossypii / Myzus persicae — Aphids"
+  },
+  {
+   "id": "hibiscus-17",
+   "crop": "الكركديه",
+   "crop_key": "hibiscus",
+   "name": "ديدان اللوز",
+   "sec": "insects",
+   "en": "Helicoverpa armigera / Pectinophora gossypiella — Bollworms"
+  },
+  {
+   "id": "hibiscus-23",
+   "crop": "الكركديه",
+   "crop_key": "hibiscus",
+   "name": "نقص الكالسيوم في الكركديه",
+   "sec": "deficiency",
+   "en": "Calcium deficiency in hibiscus (Ca)"
   },
   {
    "id": "leek-4",
