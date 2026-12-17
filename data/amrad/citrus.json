@@ -2374,17 +2374,23 @@
    }
   ],
   "images": [
-   "images/amrad/citrus-psorosis-2.webp"
+   "images/amrad/citrus-psorosis-2.webp",
+   "images/amrad/citrus-psorosis-leaf-bugwood.webp",
+   "images/amrad/citrus-psorosis-tree-bugwood.webp"
   ],
   "actives": [],
   "actives_none": "مفيش مستحضر مسجّل في توصيات لجنة المبيدات للمرض ده على الموالح.",
   "img_src": "",
   "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة جامعة كاليفورنيا المذكورة، وبدون أي معدلات من عندنا.",
   "img_srcs": [
-   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/psorosis/"
+   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/psorosis/",
+   "Bugwood.org — Citrus psorosis virus (5384685)",
+   "Bugwood.org — Citrus psorosis, dead branches (5384683)"
   ],
   "img_licenses": [
-   ""
+   "",
+   "Bugwood / UGA — CC BY 3.0",
+   "Bugwood / UGA — CC BY 3.0"
   ]
  },
  {
@@ -2481,6 +2487,30 @@
   "img_licenses": [
    "",
    ""
+  ]
+ },
+ {
+  "name": "التبقع الأسود في الموالح",
+  "crop": "الموالح",
+  "sec": "fungal",
+  "kind": "مرض فطري",
+  "en": "Citrus black spot — Phyllosticta citricarpa (Guignardia citricarpa)",
+  "cause": "فطر Phyllosticta citricarpa. بيصيب الثمار والأوراق، والأعراض على الثمرة هي اللي بتسبب الخسارة الاقتصادية لأنها بتمنع التصدير.",
+  "symptoms": "بقع صغيرة بنية-حمراء على قشرة الثمرة بتكبر ومركزها بيرمادي، وغالبًا حواليها هالة، وفي بعض الحالات بقع سوداء ناتئة على القشرة. الإصابة القديمة بتخلي الثمرة تتساقط قبل الحصاد.",
+  "conditions": "رطوبة عالية ودرجات حرارة دافئة مع فترات مطر أو ندى طويل على الثمرة. الأوراق المتساقطة المصابة هي مصدر العدوى في الموسم اللي بعده.",
+  "control": "إزالة الأوراق والثمار المتساقطة من تحت الشجرة، تقليم لتهوية قلب الشجرة، والرش الوقائي في الفترات اللي فيها رطوبة عالية وندى طويل.",
+  "actives": [],
+  "actives_none": "مفيش مستحضر مسجّل باسم المرض ده في توصيات لجنة المبيدات على الموالح — راجع ملصق المستحضر قبل الاستخدام.",
+  "note": "المسبب والأعراض وظروف الإصابة والمكافحة من الوصف العام للمرض، وبدون أي معدلات من عندنا.",
+  "images": [
+   "images/amrad/citrus-black-spot-fruit-commons.webp"
+  ],
+  "img_src": "صورة من أرشيف علمي",
+  "img_srcs": [
+   "Wikimedia Commons — Citrus black spot on orange fruit"
+  ],
+  "img_licenses": [
+   "CC BY-SA"
   ]
  }
 ]

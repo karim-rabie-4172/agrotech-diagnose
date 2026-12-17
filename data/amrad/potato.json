@@ -3021,14 +3021,17 @@
   "actives": [],
   "note": "المستحضرات والجرعات كما وردت في النشرة.",
   "images": [
-   "images/amrad/potato-potato-bacterial-ring-rot-01.webp"
+   "images/amrad/potato-potato-bacterial-ring-rot-01.webp",
+   "images/amrad/potato-ring-rot-wilt-commons.webp"
   ],
   "img_src": "المصدر: نشرة البطاطس - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي — صفحة 70-71",
   "img_srcs": [
-   "المصدر: نشرة البطاطس - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي — صفحة 70-71"
+   "المصدر: نشرة البطاطس - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي — صفحة 70-71",
+   "Wikimedia Commons — bacterial ring rot wilt (Clavibacter sepedonicus)"
   ],
   "img_licenses": [
-   "نشرة رسمية — وزارة الزراعة المصرية"
+   "نشرة رسمية — وزارة الزراعة المصرية",
+   "CC BY-SA"
   ],
   "src_line": "المصدر: نشرة البطاطس - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي — صفحة 70-71",
   "bulletin": true,
@@ -3316,17 +3319,20 @@
    }
   ],
   "images": [
-   "images/amrad/potato-cyst-nematode-2.webp"
+   "images/amrad/potato-cyst-nematode-2.webp",
+   "images/amrad/potato-cyst-nematode-tubers-commons.webp"
   ],
   "actives": [],
   "actives_none": "الكارت ده اضطراب فسيولوجي أو نيماتودا — مفيش مستحضر مسجّل في توصيات لجنة المبيدات له على البطاطس.",
   "img_src": "",
   "note": "المحتوى من المصادر الجامعية المذكورة، وبدون أي معدلات أو مستحضرات من عندنا.",
   "img_srcs": [
-   "المصدر: USDA Agricultural Research Service (ARS) — https://www.ars.usda.gov/oc/images/photos/aug11/d814-1/"
+   "المصدر: USDA Agricultural Research Service (ARS) — https://www.ars.usda.gov/oc/images/photos/aug11/d814-1/",
+   "Wikimedia Commons — Globodera cysts on potato tubers"
   ],
   "img_licenses": [
-   ""
+   "",
+   "CC BY-SA"
   ]
  },
  {
@@ -3543,6 +3549,30 @@
   ],
   "img_licenses": [
    ""
+  ]
+ },
+ {
+  "name": "تبقع الألترناريا (Alternaria alternata) في البطاطس",
+  "crop": "البطاطس",
+  "sec": "fungal",
+  "kind": "مرض فطري",
+  "en": "Alternaria leaf spot of potato — Alternaria alternata",
+  "cause": "فطر Alternaria alternata، مختلف عن فطر اللفحة المبكرة (A. solani). بيصيب الأوراق في نهاية الموسم أكتر، وبيبان بوضوح لما النبات يكون تحت إجهاد أو العمر متأخر.",
+  "symptoms": "بقع بنية صغيرة بتكبر وبتاخد شكل دوائر متداخلة على الورقة، غالبًا مع هالة صفراء حول البقعة. الإصابة الشديدة بتخلي الورقة تجف وتسقط، وبتقلل مساحة التمثيل الغذائي في آخر الموسم.",
+  "conditions": "رطوبة وحرارة معتدلة إلى دافئة، وإجهاد النبات (نقص تغذية أو عطش) بيزود الإصابة. الفطر بيعيش على بقايا الأوراق المصابة في التربة.",
+  "control": "دورة زراعية وحرق أو تقليب بقايا المحصول، تغذية متوازنة وري منتظم لتقليل الإجهاد، وتقليل الرطوبة على المجموع الخضري.",
+  "actives": [],
+  "actives_none": "مفيش مستحضر مسجّل باسم المرض ده في توصيات لجنة المبيدات على البطاطس — راجع ملصق المستحضر قبل الاستخدام.",
+  "note": "المسبب والأعراض وظروف الإصابة والمكافحة من الوصف العام للمرض، وبدون أي معدلات من عندنا.",
+  "images": [
+   "images/amrad/potato-alternaria-leaf-commons.webp"
+  ],
+  "img_src": "صورة من أرشيف علمي",
+  "img_srcs": [
+   "Wikimedia Commons — Alternaria alternata on potato leaves"
+  ],
+  "img_licenses": [
+   "CC BY-SA"
   ]
  }
 ]
