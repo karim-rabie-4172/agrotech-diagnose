@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة الرش — الجرعة وكمية المستحضر للمساحة | اجرو تيك جروب</title>
+<meta name="description" content="حاسبة رش مجانية: اختار المحصول والمرض والمستحضر، واكتب المساحة وكمية الماء، وتطلعلك الجرعة وكمية المستحضر المطلوبة وفترة الأمان — من المعدلات المسجّلة في كروت الموقع.">
+<meta name="theme-color" content="#1E4620">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<style>
+:root{--g1:#1E4620;--g2:#2A6B2C;--g3:#4E8B2E;--or:#E8710A;--bg:#F6F8F3;--ink:#16210F;--mut:#5C6B52;--line:#DCE5D3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.75}
+a{color:var(--g2)}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+header.top{background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;padding:18px 0 22px}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:20px}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.top a{color:#fff;text-decoration:none;font-size:14px;border:1px solid rgba(255,255,255,.45);padding:6px 12px;border-radius:999px}
+h1{font-size:24px;margin:22px 0 6px}
+.lead{color:var(--mut);margin:0 0 18px;font-size:15px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+label{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+select,input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.row{grid-template-columns:1fr}}
+.hint{font-size:12.5px;color:var(--mut);margin:6px 0 0}
+.btn{display:inline-block;background:var(--or);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;margin-top:14px}
+.btn:active{transform:translateY(1px)}
+.out{display:none;margin-top:18px}
+.out.on{display:block}
+.big{font-size:22px;font-weight:800;color:var(--g1)}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media(max-width:600px){.kv{grid-template-columns:1fr}}
+.kv div{background:#F1F6EC;border-radius:10px;padding:10px 12px;font-size:14px}
+.kv b{display:block;font-size:12px;color:var(--mut);font-weight:600}
+.warn{background:#FFF4E6;border:1px solid #F3C98B;color:#7A4A05;border-radius:10px;padding:10px 12px;font-size:13.5px;margin-top:12px}
+.note{font-size:12.5px;color:var(--mut);margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+.err{color:#A4261B;font-weight:700;font-size:14px;margin-top:10px}
+footer{color:var(--mut);font-size:13px;padding:26px 0 40px;text-align:center}
+</style>
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/spray-calculator.html">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/spray-calculator.html">
+<meta property="og:site_name" content="اجرو تيك جروب">
+<meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">اجرو تيك جروب <small>م. كريم ربيع — مهندس مكافحة آفات</small></div>
+  <a href="index.html">الرئيسية</a>
+</div></header>
+
+<main class="wrap">
+  <h1>حاسبة الرش</h1>
+  <p class="lead">اختار المحصول والإصابة والمستحضر، واكتب المساحة وكمية الماء. الحاسبة بتحوّل المعدل المسجّل في الكارت لكمية المستحضر اللي محتاجها لمساحتك.</p>
+
+  <div class="panel">
+    <label for="crop">المحصول</label>
+    <select id="crop"><option value="">— اختار المحصول —</option></select>
+
+    <div style="margin-top:14px">
+      <label for="card">الإصابة / المرض</label>
+      <select id="card" disabled><option value="">اختار المحصول الأول</option></select>
+      <p class="hint">بتظهر الكروت اللي فيها مستحضر مسجّل بمعدل.</p>
+    </div>
+
+    <div style="margin-top:14px">
+      <label for="active">المستحضر / المادة الفعالة</label>
+      <select id="active" disabled><option value="">اختار الإصابة الأول</option></select>
+    </div>
+
+    <div class="row" style="margin-top:14px">
+      <div>
+        <label for="area">المساحة</label>
+        <input id="area" type="number" min="0" step="0.25" placeholder="مثال: 1">
+      </div>
+      <div>
+        <label for="unit">الوحدة</label>
+        <select id="unit">
+          <option value="feddan">فدان</option>
+          <option value="qirat">قيراط</option>
+        </select>
+      </div>
+    </div>
+
+    <div style="margin-top:14px">
+      <label for="water">كمية الماء (لتر)</label>
+      <input id="water" type="number" min="0" step="10" placeholder="مثال: 200">
+      <p class="hint">الماء مهم لو المعدل مكتوب «لكل ١٠٠ لتر ماء». لو المعدل «للفدان» الحاسبة بتحسب على المساحة.</p>
+    </div>
+
+    <div id="seedBox" style="margin-top:14px;display:none">
+      <label for="seed">كمية التقاوي / البذور (كجم)</label>
+      <input id="seed" type="number" min="0" step="1" placeholder="مثال: 30">
+    </div>
+
+    <button class="btn" id="go">احسب الكمية</button>
+    <div class="err" id="err"></div>
+  </div>
+
+  <div class="panel out" id="out">
+    <div class="big" id="qty"></div>
+    <div class="kv">
+      <div><b>المستحضر</b><span id="oAct"></span></div>
+      <div><b>المعدل في المصدر</b><span id="oRate"></span></div>
+      <div><b>المساحة</b><span id="oArea"></span></div>
+      <div><b>الماء</b><span id="oWater"></span></div>
+      <div><b>فترة الأمان (PHI)</b><span id="oPhi"></span></div>
+      <div><b>الإصابة</b><span id="oCard"></span></div>
+    </div>
+    <div class="warn" id="oWarn" style="display:none"></div>
+    <p class="note">المعدلات منقولة من المصدر المذكور في الكارت — راجع ملصق المستحضر قبل الاستخدام. الحاسبة بتحوّل المعدل لكمية، ومش بتضيف أي توصية من عندها.</p>
+  </div>
+</main>
+
+<footer>اجرو تيك جروب — الإسكندرية، مصر · واتساب 01101871185</footer>
+
+<script>
+var DATA=null;
+function $(id){return document.getElementById(id)}
+function txt(el,v){el.textContent=v}
+
+fetch('data/tools-calc.json').then(function(r){return r.json()}).then(function(d){
+  DATA=d;
+  var s=$('crop');
+  d.crops.slice().sort(function(a,b){return a.ar.localeCompare(b.ar,'ar')}).forEach(function(c){
+    var o=document.createElement('option'); o.value=c.key; o.textContent=c.ar+' ('+c.cards.length+')'; s.appendChild(o);
+  });
+}).catch(function(){$('err').textContent='مش قادر أحمّل بيانات المستحضرات. جرّب تحديث الصفحة.'});
+
+function cropObj(){ if(!DATA) return null; var k=$('crop').value; return DATA.crops.filter(function(c){return c.key===k})[0]||null; }
+
+$('crop').addEventListener('change',function(){
+  var c=cropObj(), cs=$('card'), as=$('active');
+  cs.innerHTML=''; as.innerHTML='<option value="">اختار الإصابة الأول</option>'; as.disabled=true;
+  if(!c){cs.disabled=true;cs.innerHTML='<option value="">اختار المحصول الأول</option>';return}
+  cs.disabled=false; cs.innerHTML='<option value="">— اختار الإصابة —</option>';
+  c.cards.slice().sort(function(a,b){return a.n.localeCompare(b.n,'ar')}).forEach(function(k,i){
+    var o=document.createElement('option'); o.value=i; o.textContent=k.n; cs.appendChild(o);
+  });
+});
+
+$('card').addEventListener('change',function(){
+  var c=cropObj(), as=$('active'); as.innerHTML='';
+  if(!c||$('card').value===''){as.disabled=true;as.innerHTML='<option value="">اختار الإصابة الأول</option>';return}
+  var k=c.cards[parseInt($('card').value,10)];
+  as.disabled=false; as.innerHTML='<option value="">— اختار المستحضر —</option>';
+  k.act.forEach(function(a,i){
+    var o=document.createElement('option'); o.value=i; o.textContent=a[0]+' — '+a[1]; as.appendChild(o);
+  });
+});
+
+function arDigits(s){return (s||'').replace(/[\u0660-\u0669]/g,function(d){return String(d.charCodeAt(0)-0x0660)})}
+
+function parseRate(s){
+  var t=arDigits(s).replace(/،/g,',');
+  var m=t.match(/([0-9]+(?:\.[0-9]+)?)\s*(سم3|سم٢|سم|مل|لتر|جم|جرام|كجم|كيلو|كج)/);
+  if(!m) return null;
+  var amt=parseFloat(m[1]), unit=m[2];
+  unit={'سم':'سم3','سم٢':'سم3','مل':'سم3','جرام':'جم','كيلو':'كجم','كج':'كجم'}[unit]||unit;
+  var rest=t.slice(m.index+m[0].length);
+  var res={amt:amt,unit:unit,basis:'other',per:0,raw:s};
+  if(/طن/.test(rest)){res.basis='ton';return res}
+  if(/تقاو|بذور|درنات/.test(rest)&&/كجم|كيلو/.test(rest)&&!/فدان/.test(rest)){res.basis='seed';return res}
+  if(/فدان/.test(rest)){res.basis='feddan';return res}
+  if(/قيراط/.test(rest)){res.basis='qirat';return res}
+  var w=rest.match(/([0-9]+(?:\.[0-9]+)?)\s*لتر\s*ماء/);
+  if(w){res.basis='water';res.per=parseFloat(w[1]);return res}
+  if(/لتر\s*ماء/.test(rest)){res.basis='water';res.per=100;return res}
+  return res;
+}
+
+function fmt(v){
+  if(v>=100) return Math.round(v).toLocaleString('ar-EG');
+  return (Math.round(v*100)/100).toLocaleString('ar-EG');
+}
+function unitOut(unit,v){
+  if(unit==='سم3'&&v>=1000) return fmt(v/1000)+' لتر';
+  if(unit==='جم'&&v>=1000) return fmt(v/1000)+' كجم';
+  return fmt(v)+' '+unit;
+}
+
+$('go').addEventListener('click',function(){
+  $('err').textContent='';
+  var c=cropObj();
+  if(!c){$('err').textContent='اختار المحصول الأول.';return}
+  if($('card').value===''){$('err').textContent='اختار الإصابة.';return}
+  var k=c.cards[parseInt($('card').value,10)];
+  if($('active').value===''){$('err').textContent='اختار المستحضر.';return}
+  var a=k.act[parseInt($('active').value,10)];
+  var area=parseFloat($('area').value||'0'), water=parseFloat($('water').value||'0'), seed=parseFloat($('seed').value||'0');
+  var r=parseRate(a[1]);
+  var feddan = $('unit').value==='qirat' ? area/24 : area;
+  var total=null, basisTxt='', warn='';
+  if(!r){warn='المعدل مكتوب في المصدر بشكل مش قياسي: «'+a[1]+'» — راجعه من الكارت قبل الحساب.'}
+  else if(r.basis==='water'){
+    if(!water){$('err').textContent='اكتب كمية الماء باللتر عشان المعدل محسوب لكل '+fmt(r.per)+' لتر ماء.';return}
+    total=r.amt*(water/r.per); basisTxt='لكل '+fmt(r.per)+' لتر ماء';
+  } else if(r.basis==='feddan'){
+    if(!feddan){$('err').textContent='اكتب المساحة.';return}
+    total=r.amt*feddan; basisTxt='لكل فدان';
+  } else if(r.basis==='qirat'){
+    if(!area){$('err').textContent='اكتب المساحة.';return}
+    total=r.amt*area; basisTxt='لكل قيراط';
+  } else if(r.basis==='seed'){
+    if(!seed){showSeed('كجم');$('err').textContent='المعدل ده معاملة تقاوي — اكتب كمية التقاوي بالكجم.';return}
+    total=r.amt*seed; basisTxt='لكل كجم تقاوي';
+  } else if(r.basis==='ton'){
+    var ton=parseFloat($('seed').value||'0');
+    if(!ton){showSeed('طن');$('err').textContent='المعدل ده لكل طن — اكتب الكمية بالطن.';return}
+    total=r.amt*ton; basisTxt='لكل طن';
+  } else {
+    warn='المعدل مكتوب في المصدر بشكل مش قياسي: «'+a[1]+'» — راجعه من الكارت قبل الحساب.';
+  }
+  $('qty').textContent = total!==null ? ('الكمية المطلوبة: '+unitOut(r.unit,total)) : 'الكمية: مش قابلة للحساب تلقائيًا';
+  txt($('oAct'),a[0]);
+  txt($('oRate'),a[1]+(basisTxt?' — '+basisTxt:''));
+  txt($('oArea'), fmt(area)+' '+($('unit').value==='qirat'?'قيراط':'فدان')+(feddan?(' = '+fmt(feddan)+' فدان'):''));
+  txt($('oWater'), water?fmt(water)+' لتر':'—');
+  txt($('oPhi'), a[2]||'—');
+  txt($('oCard'), k.n);
+  var wb=$('oWarn');
+  if(warn){wb.textContent=warn;wb.style.display='block'}else{wb.style.display='none'}
+  $('out').classList.add('on');
+});
+
+function showSeed(u){
+  $('seedBox').style.display='block';
+  $('seedBox').querySelector('label').textContent='الكمية ('+u+')';
+  $('seedBox').querySelector('input').placeholder = (u==='طن'?'مثال: 1':'مثال: 30');
+}
+
+$('active').addEventListener('change',function(){
+  var c=cropObj(); if(!c||$('card').value===''){return}
+  var k=c.cards[parseInt($('card').value,10)];
+  if($('active').value===''){return}
+  var a=k.act[parseInt($('active').value,10)];
+  var r=parseRate(a[1]);
+  if(r&&r.basis==='seed'){showSeed('كجم')}
+  else if(r&&r.basis==='ton'){showSeed('طن')}
+  else {$('seedBox').style.display='none'}
+});
+</script>
+</body>
+</html>
