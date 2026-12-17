@@ -39,7 +39,7 @@ def ev(e):
 run('Runtime.enable')
 run('Page.enable')
 run('Emulation.setDeviceMetricsOverride', width=390, height=1000, deviceScaleFactor=2, mobile=True)
-B = 'http://127.0.0.1:8821/amrad.html'
+B = 'http://127.0.0.1:8823/amrad.html'
 run('Page.navigate', url=B)
 time.sleep(3)
 ev("localStorage.setItem('ag-entered','1')")
