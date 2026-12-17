@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:42 EET",
+ "generated": "2026-12-17 21:43 EET",
  "total_cards": 2398,
- "no_photo_count": 153,
+ "no_photo_count": 137,
  "cards": [
   {
    "id": "arugula-1",
@@ -188,22 +188,6 @@
    "en": "Root-knot nematode"
   },
   {
-   "id": "citrus-40",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "عفن الجذور والتاج بالأرميلاريا في الموالح",
-   "sec": "fungal",
-   "en": "⁦Armillaria root rot⁩ (⁦oak root fungus⁩) — ⁦Armillaria mellea⁩"
-  },
-  {
-   "id": "citrus-41",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "اللفحة البكتيرية (لفحة الموالح)",
-   "sec": "bacterial",
-   "en": "⁦Bacterial blast⁩ (⁦citrus blast⁩) — ⁦Pseudomonas syringae⁩"
-  },
-  {
    "id": "citrus-42",
    "crop": "الموالح",
    "crop_key": "citrus",
@@ -220,68 +204,12 @@
    "en": "⁦Brown rot of citrus⁩ — ⁦Phytophthora spp.⁩"
   },
   {
-   "id": "citrus-44",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "عفن الجذور الجاف في الموالح",
-   "sec": "fungal",
-   "en": "⁦Dry root rot of citrus⁩ — ⁦Fusarium solani complex⁩"
-  },
-  {
-   "id": "citrus-45",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "الإكسوكورتس في الموالح",
-   "sec": "viral",
-   "en": "⁦Exocortis⁩ — ⁦Citrus exocortis viroid⁩ (⁦CEVd⁩)"
-  },
-  {
-   "id": "citrus-46",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "صمغ الهيفودرما في الموالح",
-   "sec": "fungal",
-   "en": "⁦Hyphoderma gummosis⁩ — ⁦Hyphoderma spp.⁩"
-  },
-  {
    "id": "citrus-47",
    "crop": "الموالح",
    "crop_key": "citrus",
    "name": "تنخر أنابيب اللحاء في الليمون",
    "sec": "other",
    "en": "⁦Lemon sieve tube necrosis⁩"
-  },
-  {
-   "id": "citrus-48",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "البسوروسيس في الموالح",
-   "sec": "viral",
-   "en": "⁦Psorosis⁩ — ⁦Citrus psorosis virus⁩"
-  },
-  {
-   "id": "citrus-49",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "التبقع بالسبتوريا في الموالح",
-   "sec": "fungal",
-   "en": "⁦Septoria spot of citrus⁩ — ⁦Septoria citri⁩"
-  },
-  {
-   "id": "citrus-50",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "مرض العناد (ستبورن) في الموالح",
-   "sec": "other",
-   "en": "⁦Stubborn disease⁩ — ⁦Spiroplasma citri⁩"
-  },
-  {
-   "id": "citrus-51",
-   "crop": "الموالح",
-   "crop_key": "citrus",
-   "name": "عفن الجذور بالفيتوفثورا في الموالح",
-   "sec": "fungal",
-   "en": "⁦Phytophthora root rot of citrus⁩ — ⁦Phytophthora spp.⁩"
   },
   {
    "id": "coriander-7",
@@ -940,14 +868,6 @@
    "en": "⁦Tomato spotted wilt virus⁩ (⁦TSWV⁩)"
   },
   {
-   "id": "potato-50",
-   "crop": "البطاطس",
-   "crop_key": "potato",
-   "name": "نيماتودا كيس البطاطس",
-   "sec": "nematode",
-   "en": "⁦Potato cyst nematode⁩ — ⁦Globodera pallida⁩, ⁦G. rostochiensis⁩"
-  },
-  {
    "id": "potato-57",
    "crop": "البطاطس",
    "crop_key": "potato",
@@ -1148,60 +1068,12 @@
    "en": "Root-knot nematode"
   },
   {
-   "id": "tomato-68",
-   "crop": "الطماطم",
-   "crop_key": "tomato",
-   "name": "تقرح الساق بالألترناريا في الطماطم",
-   "sec": "fungal",
-   "en": "⁦Alternaria stem canker⁩ — ⁦Alternaria alternata f. sp. lycopersici⁩"
-  },
-  {
-   "id": "tomato-71",
-   "crop": "الطماطم",
-   "crop_key": "tomato",
-   "name": "عفن الجذور الفليني في الطماطم",
-   "sec": "fungal",
-   "en": "⁦Corky root rot⁩ — ⁦Pyrenochaeta lycopersici⁩"
-  },
-  {
-   "id": "tomato-74",
-   "crop": "الطماطم",
-   "crop_key": "tomato",
-   "name": "عفن قدم الطماطم الفيوزاريومي",
-   "sec": "fungal",
-   "en": "⁦Fusarium foot rot⁩ — ⁦Fusarium solani⁩"
-  },
-  {
-   "id": "tomato-75",
-   "crop": "الطماطم",
-   "crop_key": "tomato",
-   "name": "فيروس توباكو ستريك في الطماطم",
-   "sec": "viral",
-   "en": "⁦Tobacco streak⁩ — ⁦Tobacco streak virus⁩"
-  },
-  {
    "id": "tomato-76",
    "crop": "الطماطم",
    "crop_key": "tomato",
    "name": "فيروس التقزم الشجيري في الطماطم",
    "sec": "viral",
    "en": "⁦Tomato bushy stunt virus⁩ (⁦TBSV⁩)"
-  },
-  {
-   "id": "tomato-77",
-   "crop": "الطماطم",
-   "crop_key": "tomato",
-   "name": "الكلوروس المعدي في الطماطم",
-   "sec": "viral",
-   "en": "⁦Tomato infectious chlorosis⁩ — ⁦Tomato infectious chlorosis virus⁩ (⁦TICV⁩)"
-  },
-  {
-   "id": "tomato-78",
-   "crop": "الطماطم",
-   "crop_key": "tomato",
-   "name": "عفن الجذور بالفيتوفثورا في الطماطم",
-   "sec": "fungal",
-   "en": "⁦Phytophthora root rot⁩ — ⁦Phytophthora parasitica⁩, ⁦P. capsici⁩"
   },
   {
    "id": "zucchini-24",
