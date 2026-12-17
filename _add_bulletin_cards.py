@@ -168,6 +168,10 @@ def per_img_credit(card, n, fallback):
         note = ''
         if i < len(ims) and isinstance(ims[i], dict):
             note = str(ims[i].get('note') or '')
+        note = note.strip()
+        if note and len(note) <= 240:
+            out.append(note)
+            continue
         m = re.search(r'المصدر\s*:.*$', note)
         out.append(m.group(0).strip() if m else fallback)
     return out
@@ -336,8 +340,11 @@ def main():
     index_path = os.path.join(ROOT, 'data', 'amrad', 'index.json')
     index = json.load(io.open(index_path, encoding='utf-8'))
     for crop_ar, key in new_crops:
-        if not any(norm(c['ar']) == norm(crop_ar) for c in index['crops']):
-            index['crops'].append({'ar': crop_ar, 'key': key, 'n': 0, 'counts': {}})
+        if any(norm(c['ar']) == norm(crop_ar) for c in index['crops']):
+            continue
+        if any(c.get('key') == key for c in index['crops']):
+            continue  # نفس المفتاح موجود بالفعل
+        index['crops'].append({'ar': crop_ar, 'key': key, 'n': 0, 'counts': {}})
     for crop_ar in touched_crops:
         key = key_of_crop(crop_ar, index)
         cpath = os.path.join(ROOT, 'data', 'amrad', key + '.json')
