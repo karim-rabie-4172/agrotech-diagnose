@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:46 EET",
- "total_cards": 2413,
- "no_photo_count": 135,
+ "generated": "2026-12-17 21:47 EET",
+ "total_cards": 2419,
+ "no_photo_count": 140,
  "cards": [
   {
    "id": "arugula-1",
@@ -154,6 +154,30 @@
    "name": "التبقع الأبيض في الكرنب",
    "sec": "fungal",
    "en": "⁦White spot of cole crops⁩ — ⁦Mycosphaerella spp.⁩"
+  },
+  {
+   "id": "carrot-39",
+   "crop": "الجزر",
+   "crop_key": "carrot",
+   "name": "تقزم الجزر المبرقش (موتلي دفارف)",
+   "sec": "viral",
+   "en": "⁦Carrot motley dwarf⁩ — ⁦Carrot redleaf virus⁩ + ⁦Carrot mottle virus⁩"
+  },
+  {
+   "id": "carrot-40",
+   "crop": "الجزر",
+   "crop_key": "carrot",
+   "name": "التورق الرفيع في الجزر",
+   "sec": "viral",
+   "en": "⁦Carrot thin leaf virus⁩"
+  },
+  {
+   "id": "carrot-41",
+   "crop": "الجزر",
+   "crop_key": "carrot",
+   "name": "العفن الجنوبي في الجزر (سكليروشيوم)",
+   "sec": "fungal",
+   "en": "⁦Southern blight of carrot⁩ — ⁦Sclerotium rolfsii⁩"
   },
   {
    "id": "celery-3",
@@ -668,6 +692,30 @@
    "en": "Root-knot nematode"
   },
   {
+   "id": "maize-39",
+   "crop": "الذرة",
+   "crop_key": "maize",
+   "name": "تقزم الذرة (كورن ستانت)",
+   "sec": "viral",
+   "en": "⁦Corn stunt⁩ — ⁦corn stunt spiroplasma⁩"
+  },
+  {
+   "id": "maize-40",
+   "crop": "الذرة",
+   "crop_key": "maize",
+   "name": "موزاييك الذرة المتقزم (MDMV)",
+   "sec": "viral",
+   "en": "⁦Maize dwarf mosaic virus⁩"
+  },
+  {
+   "id": "maize-41",
+   "crop": "الذرة",
+   "crop_key": "maize",
+   "name": "عفن الجذور بالإكسيروهيلوم في الذرة",
+   "sec": "fungal",
+   "en": "⁦Exserohilum root rot of corn⁩"
+  },
+  {
    "id": "mallow-2",
    "crop": "الخبازي",
    "crop_key": "mallow",
@@ -922,14 +970,6 @@
    "name": "نقص الزنك في بنجر السكر",
    "sec": "deficiency",
    "en": "Zinc deficiency in sugarbeet (Zn)"
-  },
-  {
-   "id": "sugarbeet-34",
-   "crop": "بنجر السكر",
-   "crop_key": "sugarbeet",
-   "name": "العفن الطري البكتيري في الجذور",
-   "sec": "bacterial",
-   "en": "Bacterial soft rot — بكتيريا العفن الطري (Pectobacterium / Erwinia spp.)"
   },
   {
    "id": "sugarbeet-38",
