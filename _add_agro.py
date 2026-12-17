@@ -322,7 +322,10 @@ def build(d, preview=False):
 
 def main():
     data_path = os.path.join(ROOT, 'data/crop-agro.json')
-    slim = {k: {'name': v['name'], 'rows': [{'label': l, 'items': i, 'source': s} for l, i, s in v['rows']]} for k, v in DATA.items()}
+    slim = {}
+    if os.path.exists(data_path):
+        slim = json.load(io.open(data_path, encoding='utf-8'))
+    slim.update({k: {'name': v['name'], 'rows': [{'label': l, 'items': i, 'source': s} for l, i, s in v['rows']]} for k, v in DATA.items()})
     io.open(data_path, 'w', encoding='utf-8').write(json.dumps(slim, ensure_ascii=False, indent=1))
     n = 0
     for key, d in DATA.items():
