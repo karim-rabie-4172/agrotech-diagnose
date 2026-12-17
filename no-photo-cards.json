@@ -1,0 +1,863 @@
+{
+ "generated": "2026-12-17 17:14 EET",
+ "total_cards": 2277,
+ "no_photo_count": 107,
+ "cards": [
+  {
+   "id": "arugula-1",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "التقرح الجذري (كلاب روت)",
+   "sec": "fungal",
+   "en": "Clubroot (Plasmodiophora brassicae)"
+  },
+  {
+   "id": "arugula-2",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "arugula-3",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "تبقع الأوراق (ألترناريا وسيركوسبورا)",
+   "sec": "fungal",
+   "en": "Alternaria / Cercospora leaf spot"
+  },
+  {
+   "id": "arugula-4",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "البياض الزغبي",
+   "sec": "fungal",
+   "en": "Downy mildew"
+  },
+  {
+   "id": "arugula-5",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "ذبابة الأوراق",
+   "sec": "insects",
+   "en": "Leaf-mining fly"
+  },
+  {
+   "id": "arugula-6",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "براغيث الجرجير (Flea beetle)",
+   "sec": "insects",
+   "en": "Flea beetle"
+  },
+  {
+   "id": "arugula-7",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "arugula-8",
+   "crop": "الجرجير",
+   "crop_key": "arugula",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "celery-1",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "التبقع السبتوري",
+   "sec": "fungal",
+   "en": "Septoria leaf spot (Septoria apiicola)"
+  },
+  {
+   "id": "celery-2",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "لفحة السيركوسبورا",
+   "sec": "fungal",
+   "en": "Cercospora blight"
+  },
+  {
+   "id": "celery-3",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "عفن القلب والتاج (فيوزاريوم)",
+   "sec": "fungal",
+   "en": "Fusarium yellows / crown rot"
+  },
+  {
+   "id": "celery-4",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "celery-5",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "التبقع البكتيري",
+   "sec": "bacterial",
+   "en": "Bacterial leaf spot"
+  },
+  {
+   "id": "celery-6",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "celery-7",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "صانعات الأنفاق",
+   "sec": "insects",
+   "en": "Leaf miner"
+  },
+  {
+   "id": "celery-8",
+   "crop": "الكرفس",
+   "crop_key": "celery",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "chard-1",
+   "crop": "السلق",
+   "crop_key": "chard",
+   "name": "تبقع الأوراق السيركوسبوري",
+   "sec": "fungal",
+   "en": "Cercospora leaf spot (Cercospora beticola)"
+  },
+  {
+   "id": "chard-3",
+   "crop": "السلق",
+   "crop_key": "chard",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "chard-4",
+   "crop": "السلق",
+   "crop_key": "chard",
+   "name": "البياض الزغبي",
+   "sec": "fungal",
+   "en": "Downy mildew"
+  },
+  {
+   "id": "chard-5",
+   "crop": "السلق",
+   "crop_key": "chard",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "chard-6",
+   "crop": "السلق",
+   "crop_key": "chard",
+   "name": "خنفساء وبراغيث الأوراق",
+   "sec": "insects",
+   "en": "Leaf beetles / flea beetle"
+  },
+  {
+   "id": "chard-7",
+   "crop": "السلق",
+   "crop_key": "chard",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "coriander-1",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "coriander-2",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "الذبول الفيوزاريومي",
+   "sec": "fungal",
+   "en": "Fusarium wilt"
+  },
+  {
+   "id": "coriander-3",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "تبقع الأوراق (ألترناريا وسيركوسبورا)",
+   "sec": "fungal",
+   "en": "Alternaria / Cercospora leaf spot"
+  },
+  {
+   "id": "coriander-4",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "البياض الدقيقي",
+   "sec": "fungal",
+   "en": "Powdery mildew"
+  },
+  {
+   "id": "coriander-5",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "البياض الزغبي",
+   "sec": "fungal",
+   "en": "Downy mildew"
+  },
+  {
+   "id": "coriander-6",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "coriander-7",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "الذبابة البيضاء",
+   "sec": "insects",
+   "en": "Whitefly"
+  },
+  {
+   "id": "coriander-8",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "التربس",
+   "sec": "insects",
+   "en": "Thrips"
+  },
+  {
+   "id": "coriander-9",
+   "crop": "الكسبرة",
+   "crop_key": "coriander",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "cotton_seedling_damping",
+   "crop": "القطن",
+   "crop_key": "cotton",
+   "name": "عفن البذور وموت البادرات (خناق الرقبة)",
+   "sec": "fungal",
+   "en": "Seedling damping-off and sore shin — Rhizoctonia solani (أهم وأكثر المسببات شيوعاً تحت الظروف المصرية) ومجموعة فطريات تربة أخرى"
+  },
+  {
+   "id": "cycadpalm-6",
+   "crop": "نخيل السايكس",
+   "crop_key": "cycadpalm",
+   "name": "الحلزون والقواقع",
+   "sec": "other",
+   "en": "Snails and slugs"
+  },
+  {
+   "id": "dill-2",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "dill-3",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "البياض الدقيقي",
+   "sec": "fungal",
+   "en": "Powdery mildew"
+  },
+  {
+   "id": "dill-4",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "البياض الزغبي",
+   "sec": "fungal",
+   "en": "Downy mildew"
+  },
+  {
+   "id": "dill-5",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "التربس",
+   "sec": "insects",
+   "en": "Thrips"
+  },
+  {
+   "id": "dill-6",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "dill-7",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "صانعات الأنفاق",
+   "sec": "insects",
+   "en": "Leaf miner"
+  },
+  {
+   "id": "dill-8",
+   "crop": "الشبت",
+   "crop_key": "dill",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "fenugreek-1",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "fenugreek-2",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "الذبول (فيوزاريوم)",
+   "sec": "fungal",
+   "en": "Fusarium wilt"
+  },
+  {
+   "id": "fenugreek-3",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "البياض الدقيقي",
+   "sec": "fungal",
+   "en": "Powdery mildew"
+  },
+  {
+   "id": "fenugreek-4",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "تبقع الأوراق",
+   "sec": "fungal",
+   "en": "Leaf spot"
+  },
+  {
+   "id": "fenugreek-5",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "الصدأ",
+   "sec": "fungal",
+   "en": "Rust"
+  },
+  {
+   "id": "fenugreek-6",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "fenugreek-7",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "العنكبوت الأحمر",
+   "sec": "insects",
+   "en": "Spider mite"
+  },
+  {
+   "id": "fenugreek-8",
+   "crop": "الحلبة",
+   "crop_key": "fenugreek",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "leek-1",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "صدأ الكرات",
+   "sec": "fungal",
+   "en": "Leek rust (Puccinia allii)"
+  },
+  {
+   "id": "leek-2",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "تبقع الأوراق البنفسجي (ألترناريا)",
+   "sec": "fungal",
+   "en": "Purple blotch (Alternaria porri)"
+  },
+  {
+   "id": "leek-3",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "لفحة الأوراق (فيتوفثورا)",
+   "sec": "fungal",
+   "en": "Leek white rot / Phytophthora leaf blight"
+  },
+  {
+   "id": "leek-4",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "العفن الأبيض (سكليروشيوم)",
+   "sec": "fungal",
+   "en": "White rot (Sclerotium cepivorum)"
+  },
+  {
+   "id": "leek-6",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "التربس",
+   "sec": "insects",
+   "en": "Thrips (Thrips tabaci)"
+  },
+  {
+   "id": "leek-7",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "فيروس اصفرار وتقزم البصل والكرات",
+   "sec": "viral",
+   "en": "Onion yellow dwarf virus"
+  },
+  {
+   "id": "leek-8",
+   "crop": "الكرات",
+   "crop_key": "leek",
+   "name": "نيماتودا الساق والأوراق",
+   "sec": "nematode",
+   "en": "Stem and bulb nematode (Ditylenchus)"
+  },
+  {
+   "id": "lupin-1",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "الأنثراكنوز",
+   "sec": "fungal",
+   "en": "Anthracnose (Colletotrichum lupini)"
+  },
+  {
+   "id": "lupin-2",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "lupin-3",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "الذبول الفيوزاريومي",
+   "sec": "fungal",
+   "en": "Fusarium wilt"
+  },
+  {
+   "id": "lupin-4",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "تبقع الأوراق (بليوكيتا)",
+   "sec": "fungal",
+   "en": "Pleiochaeta leaf spot"
+  },
+  {
+   "id": "lupin-5",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "الصدأ",
+   "sec": "fungal",
+   "en": "Rust"
+  },
+  {
+   "id": "lupin-6",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "lupin-7",
+   "crop": "الترمس",
+   "crop_key": "lupin",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "mallow-1",
+   "crop": "الخبازي",
+   "crop_key": "mallow",
+   "name": "صدأ الخبازي",
+   "sec": "fungal",
+   "en": "Mallow rust (Puccinia malvacearum)"
+  },
+  {
+   "id": "mallow-2",
+   "crop": "الخبازي",
+   "crop_key": "mallow",
+   "name": "تبقع الأوراق",
+   "sec": "fungal",
+   "en": "Leaf spot"
+  },
+  {
+   "id": "mallow-3",
+   "crop": "الخبازي",
+   "crop_key": "mallow",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "mallow-4",
+   "crop": "الخبازي",
+   "crop_key": "mallow",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "mallow-5",
+   "crop": "الخبازي",
+   "crop_key": "mallow",
+   "name": "العنكبوت الأحمر",
+   "sec": "insects",
+   "en": "Spider mite"
+  },
+  {
+   "id": "mallow-6",
+   "crop": "الخبازي",
+   "crop_key": "mallow",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "minor-fruits-4",
+   "crop": "فاكهة محدودة الانتشار",
+   "crop_key": "minor-fruits",
+   "name": "العفن البني",
+   "sec": "fungal",
+   "en": "Brown rot"
+  },
+  {
+   "id": "molokhia-1",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "molokhia-2",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "الذبول (فيوزاريوم وفيرتيسيليوم)",
+   "sec": "fungal",
+   "en": "Fusarium / Verticillium wilt"
+  },
+  {
+   "id": "molokhia-3",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "العفن الأبيض (سكليروتينيا)",
+   "sec": "fungal",
+   "en": "Sclerotinia white mold"
+  },
+  {
+   "id": "molokhia-4",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "تبقع الأوراق (سيركوسبورا وألترناريا)",
+   "sec": "fungal",
+   "en": "Cercospora / Alternaria leaf spot"
+  },
+  {
+   "id": "molokhia-5",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "البياض الزغبي",
+   "sec": "fungal",
+   "en": "Downy mildew"
+  },
+  {
+   "id": "molokhia-6",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "فيروس موزاييك الملوخية وتجعد الأوراق",
+   "sec": "viral",
+   "en": "Molokhia mosaic / leaf curl virus"
+  },
+  {
+   "id": "molokhia-7",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "molokhia-8",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "الذبابة البيضاء",
+   "sec": "insects",
+   "en": "Whitefly"
+  },
+  {
+   "id": "molokhia-9",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "صانعات الأنفاق (الليفت مينر)",
+   "sec": "insects",
+   "en": "Leaf miner"
+  },
+  {
+   "id": "molokhia-10",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "التربس",
+   "sec": "insects",
+   "en": "Thrips"
+  },
+  {
+   "id": "molokhia-11",
+   "crop": "الملوخية",
+   "crop_key": "molokhia",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "parsley-1",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "parsley-2",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "العفن الأبيض (سكليروتينيا)",
+   "sec": "fungal",
+   "en": "Sclerotinia white mold"
+  },
+  {
+   "id": "parsley-3",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "تبقع الأوراق (سبتوريا وسيركوسبورا)",
+   "sec": "fungal",
+   "en": "Septoria / Cercospora leaf spot"
+  },
+  {
+   "id": "parsley-4",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "البياض الدقيقي",
+   "sec": "fungal",
+   "en": "Powdery mildew"
+  },
+  {
+   "id": "parsley-5",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "الذبابة البيضاء",
+   "sec": "insects",
+   "en": "Whitefly"
+  },
+  {
+   "id": "parsley-6",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "صانعات الأنفاق",
+   "sec": "insects",
+   "en": "Leaf miner"
+  },
+  {
+   "id": "parsley-7",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "parsley-8",
+   "crop": "البقدونس",
+   "crop_key": "parsley",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "radish-1",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "التقرح الجذري (كلاب روت)",
+   "sec": "fungal",
+   "en": "Clubroot (Plasmodiophora brassicae)"
+  },
+  {
+   "id": "radish-2",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "التعفن الطري البكتيري",
+   "sec": "bacterial",
+   "en": "Bacterial soft rot"
+  },
+  {
+   "id": "radish-3",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Damping-off / root rot"
+  },
+  {
+   "id": "radish-4",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "تبقع الأوراق الألترناري",
+   "sec": "fungal",
+   "en": "Alternaria leaf spot"
+  },
+  {
+   "id": "radish-5",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "البياض الدقيقي",
+   "sec": "fungal",
+   "en": "Powdery mildew"
+  },
+  {
+   "id": "radish-7",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "براغيث الأرض",
+   "sec": "insects",
+   "en": "Flea beetle"
+  },
+  {
+   "id": "radish-8",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "المن",
+   "sec": "insects",
+   "en": "Aphids"
+  },
+  {
+   "id": "radish-9",
+   "crop": "الفجل",
+   "crop_key": "radish",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "strawberry_leaf_blight",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "مرض لفحة الأوراق",
+   "sec": "fungal",
+   "en": "Leaf blight — Dendrophoma obscurans"
+  },
+  {
+   "id": "sugarbeet-23",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "نقص الزنك في بنجر السكر",
+   "sec": "deficiency",
+   "en": "Zinc deficiency in sugarbeet (Zn)"
+  },
+  {
+   "id": "sb_bacterial_soft_rot",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "العفن الطري البكتيري في الجذور",
+   "sec": "bacterial",
+   "en": "Bacterial soft rot — بكتيريا العفن الطري (Pectobacterium / Erwinia spp.)"
+  },
+  {
+   "id": "taro-2",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "العفن الطري للدرنة (بكتيري)",
+   "sec": "bacterial",
+   "en": "Corm soft rot"
+  },
+  {
+   "id": "taro-3",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "أعفان الجذور وموت البادرات",
+   "sec": "fungal",
+   "en": "Root rot / damping-off"
+  },
+  {
+   "id": "taro-4",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "تبقع الأوراق (سيركوسبورا وكلادوسبوريوم)",
+   "sec": "fungal",
+   "en": "Cercospora / Cladosporium leaf spot"
+  },
+  {
+   "id": "taro-5",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "فيروس موزاييك القلقاس (DAS-ELISA)",
+   "sec": "viral",
+   "en": "Dasheen mosaic virus"
+  },
+  {
+   "id": "taro-6",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "البق الدقيقي",
+   "sec": "insects",
+   "en": "Mealybug"
+  },
+  {
+   "id": "taro-7",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "العنكبوت الأحمر",
+   "sec": "insects",
+   "en": "Spider mite"
+  },
+  {
+   "id": "taro-8",
+   "crop": "القلقاس",
+   "crop_key": "taro",
+   "name": "نيماتودا تعقد الجذور",
+   "sec": "nematode",
+   "en": "Root-knot nematode"
+  },
+  {
+   "id": "zucchini-zinc",
+   "crop": "zucchini",
+   "crop_key": "zucchini",
+   "name": "نقص الزنك في الكوسة",
+   "sec": "deficiency",
+   "en": "Zinc deficiency (Zn)"
+  }
+ ]
+}
