@@ -136,6 +136,11 @@ def convert_images(files, out_prefix, rel_dir='images/amrad'):
         dst = os.path.join(dst_dir, name)
         im = Image.open(f).convert('RGB')
         w, h = im.size
+        if h and w / float(h) > 2.2:      # شريط عريض: اقص مربع من النص
+            side = h
+            left = max(0, (w - side) // 2)
+            im = im.crop((left, 0, left + side, side))
+            w, h = im.size
         scale = 2 if max(w, h) < 700 else 1
         if scale > 1:
             im = im.resize((w * scale, h * scale), Image.LANCZOS)
@@ -203,6 +208,7 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
     force_images = '--force-images' in sys.argv
+    union_images = '--union' in sys.argv
     crop_key_override = None
     for a in sys.argv[1:]:
         if a.startswith('--crop-key='):
@@ -339,6 +345,20 @@ def main():
             if hit is not None:
                 merged = dict(hit)
                 merged.update(e)
+                if union_images and hit.get('images') and e.get('images'):
+                    union = list(e['images'])
+                    srcs = list(e.get('img_srcs') or [])
+                    lics = list(e.get('img_licenses') or [])
+                    old_srcs = hit.get('img_srcs') or []
+                    old_lics = hit.get('img_licenses') or []
+                    for i, im in enumerate(hit['images']):
+                        if im not in union:
+                            union.append(im)
+                            srcs.append(old_srcs[i] if i < len(old_srcs) else (hit.get('img_src') or ''))
+                            lics.append(old_lics[i] if i < len(old_lics) else '')
+                    merged['images'] = union
+                    merged['img_srcs'] = srcs
+                    merged['img_licenses'] = lics
                 if (not e.get('images') and hit.get('images')) and not force_images:
                     merged['images'] = hit['images']
                     merged['img_srcs'] = hit.get('img_srcs') or []
