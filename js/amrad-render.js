@@ -43,7 +43,7 @@
 
   function cardHTML(c) {
     var cid = 'c-' + encodeURIComponent(String(c.name || ''));
-    var h = '<article class="fg-card" id="' + esc(cid) + '" data-name="' + esc(c.name) + '" data-crop="' + esc(c.crop) + '">';
+    var h = '<article class="fg-card' + (c.bulletin ? ' bulletin' : '') + '" id="' + esc(cid) + '" data-name="' + esc(c.name) + '" data-crop="' + esc(c.crop) + '">';
     var ims = c.images || [];
     var creds = c.img_srcs || [];
     var cred = function (n) { return creds[n] || c.img_src || ''; };
@@ -62,9 +62,10 @@
     h += '<div class="fg-body"><h2>' + esc(c.name) + '</h2><div class="fg-meta">' +
       '<span class="fg-badge crop">' + esc(c.crop) + '</span>' +
       '<span class="fg-badge kind">' + esc(c.kind) + '</span></div>';
-    if (!ims.length) h += whyOf(c.name);
+    if (!ims.length && !c.bulletin) h += whyOf(c.name);
     if (c.en) h += '<p class="fg-en" style="font-size:12px;color:#5a6b62;margin:2px 0 6px">' + esc(c.en) + '</p>';
     if (c.symptoms) h += '<h3>الأعراض</h3><p>' + esc(c.symptoms) + '</p>';
+    if (c.cause) h += '<h3>الأسباب</h3><p>' + esc(c.cause) + '</p>';
     if (c.fruit) h += '<h3>على الثمرة</h3><p>' + esc(c.fruit) + '</p>';
     if (c.diff) h += '<h3>الفرق عن الشبيه</h3><p>' + esc(c.diff) + '</p>';
     if (c.control) h += '<h3>المكافحة</h3><p>' + esc(c.control) + '</p>';
