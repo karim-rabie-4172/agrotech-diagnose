@@ -361,6 +361,10 @@ def main():
                     merged['img_licenses'] = hit.get('img_licenses') or []
                     if hit.get('img_src'):
                         merged['img_src'] = hit['img_src']
+                if not (e.get('src_line') or '').strip() and (hit.get('src_line') or '').strip():
+                    merged['src_line'] = hit['src_line']
+                if not (e.get('img_src') or '').strip() and (hit.get('img_src') or '').strip():
+                    merged['img_src'] = hit['img_src']
                 if not e.get('actives') and hit.get('actives'):
                     merged['actives'] = hit['actives']
                 merged['bulletin'] = True
