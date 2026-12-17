@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:44 EET",
- "total_cards": 2398,
- "no_photo_count": 120,
+ "generated": "2026-12-17 21:46 EET",
+ "total_cards": 2413,
+ "no_photo_count": 135,
  "cards": [
   {
    "id": "arugula-1",
@@ -114,6 +114,46 @@
    "name": "إجهاد الجفاف في الشعير",
    "sec": "other",
    "en": "⁦Drought stress in barley⁩"
+  },
+  {
+   "id": "cabbage-34",
+   "crop": "الكرنب",
+   "crop_key": "cabbage",
+   "name": "اللفحة البكتيرية في الكرنب (الكول كروبس)",
+   "sec": "bacterial",
+   "en": "⁦Bacterial blight of cole crops⁩ — ⁦Pseudomonas syringae pv. maculicola⁩"
+  },
+  {
+   "id": "cabbage-35",
+   "crop": "الكرنب",
+   "crop_key": "cabbage",
+   "name": "عفن الجذور بالفيتوفثورا في الكرنب",
+   "sec": "fungal",
+   "en": "⁦Phytophthora root rot of cole crops⁩ — ⁦Phytophthora spp.⁩"
+  },
+  {
+   "id": "cabbage-36",
+   "crop": "الكرنب",
+   "crop_key": "cabbage",
+   "name": "أمراض الريزوكتونيا في الكرنب (موت البادرات وعفن القاعدة)",
+   "sec": "fungal",
+   "en": "⁦Rhizoctonia diseases of cole crops⁩ — ⁦Rhizoctonia solani⁩"
+  },
+  {
+   "id": "cabbage-37",
+   "crop": "الكرنب",
+   "crop_key": "cabbage",
+   "name": "ذبول الفرتيسيليوم في الكرنب",
+   "sec": "fungal",
+   "en": "⁦Verticillium wilt of cole crops⁩ — ⁦Verticillium dahliae⁩"
+  },
+  {
+   "id": "cabbage-38",
+   "crop": "الكرنب",
+   "crop_key": "cabbage",
+   "name": "التبقع الأبيض في الكرنب",
+   "sec": "fungal",
+   "en": "⁦White spot of cole crops⁩ — ⁦Mycosphaerella spp.⁩"
   },
   {
    "id": "celery-3",
@@ -498,6 +538,86 @@
    "name": "نيماتودا الساق والأوراق",
    "sec": "nematode",
    "en": "Stem and bulb nematode (Ditylenchus)"
+  },
+  {
+   "id": "lettuce-33",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "الأصفرار الأسترالي (أستر يلو) في الخس",
+   "sec": "other",
+   "en": "⁦Aster yellows⁩ — ⁦phytoplasma⁩"
+  },
+  {
+   "id": "lettuce-34",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "الاصفرار الغربي للبنجر في الخس",
+   "sec": "viral",
+   "en": "⁦Beet western yellows virus⁩ (⁦BWYV⁩)"
+  },
+  {
+   "id": "lettuce-35",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "مرض العروق الكبيرة (بيج فين) في الخس",
+   "sec": "viral",
+   "en": "⁦Big vein⁩ — ⁦Mirafiori lettuce big-vein virus⁩ (⁦transmitted by Olpidium brassicae⁩)"
+  },
+  {
+   "id": "lettuce-36",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "عفن الجذور الفليني في الخس",
+   "sec": "bacterial",
+   "en": "⁦Corky root⁩ — ⁦Rhizomonas suberifaciens⁩"
+  },
+  {
+   "id": "lettuce-37",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "احتراق أطراف الأوراق (تيب بيرن) في الخس",
+   "sec": "other",
+   "en": "⁦Tipburn of lettuce⁩"
+  },
+  {
+   "id": "lettuce-38",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "فيروسات التوسبو (TSWV وINSV) في الخس",
+   "sec": "viral",
+   "en": "⁦Tospoviruses⁩ — ⁦Tomato spotted wilt virus⁩, ⁦Impatiens necrotic spot virus⁩"
+  },
+  {
+   "id": "lettuce-39",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "التبقع الورنيشي (فارنيش سبوت) في الخس",
+   "sec": "bacterial",
+   "en": "⁦Varnish spot⁩ — ⁦Pseudomonas cichorii⁩"
+  },
+  {
+   "id": "lettuce-40",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "ذبول الفرتيسيليوم في الخس",
+   "sec": "fungal",
+   "en": "⁦Verticillium wilt of lettuce⁩ — ⁦Verticillium dahliae⁩"
+  },
+  {
+   "id": "lettuce-41",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "تدهور الخس الفيروسي (ليتس داي باك)",
+   "sec": "viral",
+   "en": "⁦Lettuce dieback⁩ — ⁦Lettuce necrotic stunt virus⁩ (⁦Tombusvirus⁩)"
+  },
+  {
+   "id": "lettuce-42",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "عفن القاعدة بالفوما في الخس",
+   "sec": "fungal",
+   "en": "⁦Phoma basal rot⁩ — ⁦Phoma exigua⁩"
   },
   {
    "id": "lupin-1",
