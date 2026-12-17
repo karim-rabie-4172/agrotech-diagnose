@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:16 EET",
- "total_cards": 2293,
- "no_photo_count": 83,
+ "generated": "2026-12-17 21:28 EET",
+ "total_cards": 2322,
+ "no_photo_count": 105,
  "cards": [
   {
    "id": "arugula-1",
@@ -50,6 +50,30 @@
    "name": "فيروس اصفرار وتقزم الشعير",
    "sec": "viral",
    "en": "Barley yellow dwarf virus (BYDV) — Barley yellow dwarf virus (BYDV) — عزلات منها BYDV-PAV و BYDV-MAV و BYDV-RMV، وكذلك CYDV-RPV"
+  },
+  {
+   "id": "barley-37",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "تعفن الجذور بالتيك أول في الشعير",
+   "sec": "fungal",
+   "en": "⁦Take-all⁩ — ⁦Gaeumannomyces graminis⁩"
+  },
+  {
+   "id": "barley-38",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "صدأ الساق (الصدأ الأسود) في الشعير",
+   "sec": "fungal",
+   "en": "⁦Stem rust of barley⁩ — ⁦Puccinia graminis⁩"
+  },
+  {
+   "id": "barley-39",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "سواد السنابل (بلاكبوانت) في الشعير",
+   "sec": "fungal",
+   "en": "⁦Black point of barley⁩"
   },
   {
    "id": "celery-3",
@@ -130,6 +154,38 @@
    "name": "التربس",
    "sec": "insects",
    "en": "Thrips"
+  },
+  {
+   "id": "cotton-46",
+   "crop": "القطن",
+   "crop_key": "cotton",
+   "name": "لفحة أسكوكيتا وتقرح الساق في القطن",
+   "sec": "fungal",
+   "en": "⁦Ascochyta blight⁩ / ⁦cotton stem canker⁩ — ⁦Phoma exigua⁩ (⁦Ascochyta gossypii⁩)"
+  },
+  {
+   "id": "cotton-47",
+   "crop": "القطن",
+   "crop_key": "cotton",
+   "name": "البياض الزغبي الكاذب (أريوليت ميلديو) في القطن",
+   "sec": "fungal",
+   "en": "⁦Areolate mildew⁩ (⁦false mildew⁩) — ⁦Ramularia gossypii⁩"
+  },
+  {
+   "id": "cotton-48",
+   "crop": "القطن",
+   "crop_key": "cotton",
+   "name": "تبقع الأوراق بالسيركوسبورا في القطن",
+   "sec": "fungal",
+   "en": "⁦Cercospora leaf spot of cotton⁩ — ⁦Cercospora spp.⁩"
+  },
+  {
+   "id": "cotton-49",
+   "crop": "القطن",
+   "crop_key": "cotton",
+   "name": "تبقع الأوراق بالستيمفيليوم في القطن",
+   "sec": "fungal",
+   "en": "⁦Stemphylium leaf spot of cotton⁩ — ⁦Stemphylium solani⁩"
   },
   {
    "id": "cycadpalm-6",
@@ -444,12 +500,116 @@
    "en": "Root-knot nematode"
   },
   {
+   "id": "potato-41",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "البقع السوداء في البطاطس",
+   "sec": "fungal",
+   "en": "⁦Black dot⁩ — ⁦Colletotrichum coccodes⁩"
+  },
+  {
+   "id": "potato-42",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "العفن الفحمي في البطاطس",
+   "sec": "fungal",
+   "en": "⁦Charcoal rot⁩ — ⁦Macrophomina phaseolina⁩"
+  },
+  {
+   "id": "potato-47",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "موزاييك الخيار في البطاطس",
+   "sec": "viral",
+   "en": "⁦Cucumber mosaic⁩ — ⁦Cucumber mosaic virus⁩ (⁦CMV⁩)"
+  },
+  {
+   "id": "potato-49",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "تأثير الجليفوسيت على نبات البطاطس",
+   "sec": "other",
+   "en": "⁦Glyphosate injury on potato plants⁩"
+  },
+  {
+   "id": "potato-50",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "تأثير الجليفوسيت على درنات البطاطس",
+   "sec": "other",
+   "en": "⁦Glyphosate residues and injury in potato tubers and seed⁩"
+  },
+  {
+   "id": "potato-51",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "الحشائش الحولية عريضة الأوراق في البطاطس",
+   "sec": "other",
+   "en": "⁦Annual broadleaf weeds in potato⁩ (⁦incl. nightshades⁩ — ⁦Solanum spp.⁩)"
+  },
+  {
+   "id": "potato-52",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "الحشائش النجيلية الحولية والمعمرة في البطاطس",
+   "sec": "other",
+   "en": "⁦Annual and perennial grass weeds in potato⁩ (⁦incl. quackgrass⁩, ⁦nutsedge⁩)"
+  },
+  {
+   "id": "potato-54",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "الحشرات القارضة على البطاطس (الدودة القارضة)",
+   "sec": "insects",
+   "en": "⁦Cutworms on potato⁩ — ⁦black cutworm⁩ (⁦Agrotis ipsilon⁩), ⁦variegated cutworm⁩ (⁦Peridroma saucia⁩)"
+  },
+  {
+   "id": "potato-55",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "تأثير الجبريلك على درنات البطاطس",
+   "sec": "other",
+   "en": "⁦Gibberellin⁩ (⁦GA⁩) ⁦effects on potato tubers⁩"
+  },
+  {
    "id": "pricklypear-25",
    "crop": "التين الشوكي",
    "crop_key": "pricklypear",
    "name": "مرض الفيتوبلازما (تضخم القلوادات / «ماتشو»)",
    "sec": "viral",
    "en": "Phytoplasma disease (cladode enlargement, macho)"
+  },
+  {
+   "id": "pricklypear-41",
+   "crop": "التين الشوكي",
+   "crop_key": "pricklypear",
+   "name": "التبقع الفحمي في التين الشوكي",
+   "sec": "fungal",
+   "en": "⁦Charcoal spot of Opuntia⁩ — ⁦Stevensea⁩ (⁦Diplotheca⁩) ⁦wrightii⁩"
+  },
+  {
+   "id": "pricklypear-42",
+   "crop": "التين الشوكي",
+   "crop_key": "pricklypear",
+   "name": "لفحة الشمس (سكورتش) في التين الشوكي",
+   "sec": "fungal",
+   "en": "⁦Scorch⁩ (⁦sunscald⁩) ⁦of prickly pear⁩ — ⁦Hendersonia opuntiae⁩"
+  },
+  {
+   "id": "pricklypear-43",
+   "crop": "التين الشوكي",
+   "crop_key": "pricklypear",
+   "name": "عفن الساق في الصبار",
+   "sec": "fungal",
+   "en": "⁦Stem rot of cacti⁩ — ⁦Drechslera cactivorum⁩"
+  },
+  {
+   "id": "pricklypear-44",
+   "crop": "التين الشوكي",
+   "crop_key": "pricklypear",
+   "name": "فيروس سامونز (التبقع الحلقي) في التين الشوكي",
+   "sec": "viral",
+   "en": "⁦Opuntia Sammons⁩' ⁦virus⁩ (⁦Sammons⁩' ⁦virus of Opuntia⁩) — ⁦genus Tobamovirus⁩"
   },
   {
    "id": "radish-2",
@@ -530,6 +690,30 @@
    "name": "العفن الطري البكتيري في الجذور",
    "sec": "bacterial",
    "en": "Bacterial soft rot — بكتيريا العفن الطري (Pectobacterium / Erwinia spp.)"
+  },
+  {
+   "id": "sugarbeet-38",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "فيروسات اصفرار وموزاييك البنجر (المنقولة بالمن)",
+   "sec": "viral",
+   "en": "⁦Aphid-borne viruses of sugar beet⁩ — ⁦Beet yellows virus⁩ (⁦BYV⁩), ⁦Beet western yellows virus⁩ (⁦BWYV⁩), ⁦Beet chlorosis virus⁩ (⁦BChV⁩), ⁦Beet mosaic virus⁩ (⁦BtMV⁩)"
+  },
+  {
+   "id": "sugarbeet-39",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "عفن الجذور بالفيتوفثورا في بنجر السكر",
+   "sec": "fungal",
+   "en": "⁦Phytophthora root rot⁩ — ⁦Phytophthora drechsleri⁩"
+  },
+  {
+   "id": "sugarbeet-40",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "موزاييك التربة المحمول في بنجر السكر",
+   "sec": "viral",
+   "en": "⁦Beet soil-borne mosaic⁩ — ⁦Beet soil-borne mosaic virus⁩ (⁦BSBMV⁩)"
   },
   {
    "id": "taro-2",
@@ -652,14 +836,6 @@
    "en": "⁦Verticillium wilt⁩ — ⁦Verticillium dahliae⁩"
   },
   {
-   "id": "zucchini-36",
-   "crop": "الكوسة",
-   "crop_key": "zucchini",
-   "name": "فيروسات البوتي في القرعيات (موزاييك الكوسة الأصفر وموزاييك البطيخ)",
-   "sec": "viral",
-   "en": "⁦Potyviruses⁩ — ⁦Zucchini yellow mosaic virus⁩ (⁦ZYMV⁩), ⁦Watermelon mosaic virus⁩ (⁦WMV⁩), ⁦Papaya ringspot virus⁩ (⁦PRSV⁩)"
-  },
-  {
    "id": "zucchini-37",
    "crop": "الكوسة",
    "crop_key": "zucchini",
@@ -668,7 +844,7 @@
    "en": "⁦Squash mosaic virus⁩ (⁦SqMV⁩)"
   }
  ],
- "crop_page_cards_without_photo_count": 105,
+ "crop_page_cards_without_photo_count": 103,
  "crop_page_cards_without_photo": [
   {
    "crop_key": "eggplant",
@@ -724,16 +900,6 @@
    "crop_key": "potato",
    "id": "bacterial_wilt",
    "name": "الذبول البكتيري"
-  },
-  {
-   "crop_key": "potato",
-   "id": "اضرار-مبيد-الجليفوسيت-Glyphosate-علي-البطاطس",
-   "name": "أضرار مبيد الجليفوسيت (Glyphosate) على البطاطس"
-  },
-  {
-   "crop_key": "potato",
-   "id": "اضرار-مبيد-الجليفوسيت-Glyphosate-علي-الدرنات",
-   "name": "أضرار مبيد الجليفوسيت (Glyphosate) على الدرنات"
   },
   {
    "crop_key": "potato",
