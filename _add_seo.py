@@ -351,6 +351,7 @@ def main():
             if missing and 'محاصيل تانية في الدليل' not in html:
                 html = add_missing_crop_links(html, missing, names)
         elif name == 'amrad.html':
+            html = link_index_from_amrad(html)
             items = [(label, page_url(s + '.html')) for s, label in disease_items]
             html = strip_managed_ld(html, {'CollectionPage', 'ItemList', 'BreadcrumbList'})
             html = add_ld(html, [
@@ -375,7 +376,174 @@ def main():
                 fh.write(html)
             changed += 1
 
+    made = build_disease_index(root)
+    if made:
+        print('seo: فهرس الأمراض %d مرض/آفة' % made)
     print('seo: %d/%d صفحات اتظبطت' % (changed, len(pages)))
+
+
+
+
+# ---------------------------------------------------------------- فهرس الأمراض الثابت
+
+INDEX_PAGE = 'amrad-index.html'
+KIND_AR = {'fungal': 'مرض فطري', 'bacterial': 'مرض بكتيري', 'viral': 'مرض فيروسي',
+           'nematode': 'نيماتودا', 'insect': 'آفة حشرية', 'mite': 'أكاروس',
+           'weed': 'حشائش', 'other': 'أخرى'}
+
+INDEX_CSS = """
+*{box-sizing:border-box}
+body{margin:0;background:#F7F4EC;color:#0B2E22;font-family:Cairo,'Rubik',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;line-height:1.7}
+a{color:inherit}
+.w{max-width:1000px;margin:0 auto;padding:0 16px}
+header{background:#0B2E22;color:#F4E4B6;padding:16px 0 18px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15px}
+.brand i{width:26px;height:26px;border-radius:8px;background:#C8A24A;display:inline-block}
+h1{font-size:23px;margin:12px 0 6px}
+.sub{margin:0;font-size:13.5px;opacity:.9}
+.nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.nav a{font-size:12.5px;font-weight:800;text-decoration:none;background:rgba(255,255,255,.1);border:1px solid rgba(244,228,182,.35);border-radius:999px;padding:6px 12px}
+main{padding:20px 0 40px}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
+.stat{background:#fff;border:1.5px solid #E3DDCC;border-radius:12px;padding:8px 12px;font-size:12.5px;font-weight:800}
+.stat b{font-size:15px;color:#0B2E22}
+.jump{margin:0 0 22px;font-size:12.5px;font-weight:800;color:#5D6F64}
+.jump a{display:inline-block;text-decoration:none;background:#fff;border:1.5px solid #E3DDCC;border-radius:999px;padding:4px 10px;margin:0 0 6px 6px}
+section.crop{background:#fff;border:1.5px solid #E3DDCC;border-radius:16px;padding:14px 16px;margin:0 0 12px}
+section.crop h2{font-size:16px;margin:0 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+section.crop h2 a{text-decoration:none;color:#0B2E22}
+section.crop h2 .n{font-size:11.5px;font-weight:800;color:#5D6F64;background:#EEF3EA;border-radius:999px;padding:2px 9px}
+ul.d{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:2px 14px}
+@media(min-width:720px){ul.d{grid-template-columns:1fr 1fr}}
+ul.d li{font-size:13.5px;padding:2px 0}
+ul.d a{text-decoration:none;border-bottom:1px dotted #C9D8BE}
+ul.d span.k{font-size:10.5px;font-weight:800;color:#2C5A48;background:#EEF3EA;border:1px solid #DBE6DB;border-radius:999px;padding:0 7px;margin-inline-start:6px}
+footer{background:#0B2E22;color:#F4E4B6;padding:18px 0;font-size:12.5px;text-align:center}
+footer b{color:#fff}
+"""
+
+
+def build_disease_index(root):
+    """فهرس HTML ثابت لكل الأمراض والآفات — نص بيتفهرس ولينكات داخلية لصفحات المحاصيل."""
+    data_dir = os.path.join(root, 'data')
+    amrad_dir = os.path.join(data_dir, 'amrad')
+    if not os.path.isdir(amrad_dir):
+        return 0
+    crops_meta = {}
+    crops_path = os.path.join(data_dir, 'crops.json')
+    if os.path.exists(crops_path):
+        for c in json.load(io.open(crops_path, encoding='utf-8')):
+            crops_meta[c['key']] = c.get('name') or c['key']
+    groups = []
+    total = 0
+    for fn in sorted(os.listdir(amrad_dir)):
+        if not fn.endswith('.json'):
+            continue
+        key = fn[:-5]
+        try:
+            entries = json.load(io.open(os.path.join(amrad_dir, fn), encoding='utf-8'))
+        except Exception:
+            continue
+        if not isinstance(entries, list):
+            continue
+        items, seen = [], set()
+        for e in entries:
+            if not isinstance(e, dict):
+                continue
+            name = (e.get('name') or '').strip()
+            if not name or name in seen:
+                continue
+            seen.add(name)
+            items.append((name, KIND_AR.get(e.get('sec'), e.get('kind') or '')))
+        if not items:
+            continue
+        crop_ar = crops_meta.get(key) or (entries[0].get('crop') or key)
+        page = 'crop-%s.html' % key
+        if not os.path.exists(os.path.join(root, page)):
+            continue
+        groups.append((crop_ar, page, key, items))
+        total += len(items)
+    if not groups:
+        return 0
+    groups.sort(key=lambda g: g[0])
+    jump = ''.join('<a href="#c-%s">%s</a>' % (esc(g[2]), esc(g[0])) for g in groups)
+    blocks = []
+    for crop_ar, page, key, items in groups:
+        lis = ''.join('<li><a href="%s">%s</a>%s</li>'
+                      % (page, esc(n), ('<span class="k">%s</span>' % esc(k)) if k else '')
+                      for n, k in items)
+        blocks.append('<section class="crop" id="c-%s"><h2><a href="%s">%s</a>'
+                      '<span class="n">%s</span></h2><ul class="d">%s</ul></section>'
+                      % (esc(key), page, esc(crop_ar), ar_num(len(items)), lis))
+    title = 'فهرس أمراض وآفات المحاصيل — كل مرض بمحصوله | اجرو تيك'
+    desc = ('فهرس كامل لأمراض وآفات المحاصيل في مصر: %s مرض وآفة على %s محصولًا، مرتبين بالمحصول، '
+            'ولينك مباشر لصفحة كل محصول فيها الأعراض والمكافحة والمستحضر المسجّل بالمعدل.' % (ar_num(total), ar_num(len(groups))))
+    ld = [
+        {'@context': 'https://schema.org', '@type': 'CollectionPage', '@id': BASE + INDEX_PAGE + '#collection',
+         'name': title, 'description': desc, 'url': BASE + INDEX_PAGE, 'inLanguage': 'ar',
+         'isPartOf': {'@id': BASE + '#website'},
+         'mainEntity': {'@type': 'ItemList', 'name': 'فهرس الأمراض بالمحصول',
+                        'numberOfItems': len(groups),
+                        'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': g[0],
+                                             'url': BASE + g[1]} for i, g in enumerate(groups)]}},
+        crumb_ld([('الرئيسية', BASE), ('أمراض المحاصيل', BASE + 'amrad.html'), ('فهرس الأمراض', BASE + INDEX_PAGE)]),
+    ]
+    html = ('<!DOCTYPE html>\n<html lang="ar" dir="rtl">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            '<title>%s</title>\n<meta name="description" content="%s">\n'
+            '<link rel="canonical" href="%s">\n'
+            '<meta name="robots" content="%s">\n'
+            '<meta property="og:type" content="website">\n'
+            '<meta property="og:site_name" content="%s">\n'
+            '<meta property="og:title" content="%s">\n'
+            '<meta property="og:description" content="%s">\n'
+            '<meta property="og:url" content="%s">\n'
+            '<meta property="og:image" content="%s">\n'
+            '<meta name="twitter:card" content="summary_large_image">\n'
+            '<link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">\n'
+            '<link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">\n'
+            '<link rel="stylesheet" href="fonts/cairo.css">\n'
+            '<style>%s</style>\n%s\n</head>\n<body>\n'
+            '<header><div class="w"><div class="brand"><i></i>اجرو تيك جروب</div>'
+            '<h1>فهرس أمراض وآفات المحاصيل</h1>'
+            '<p class="sub">كل مرض وآفة في الموقع، مرتبين بالمحصول — دوس على اسم المحصول تفتح صفحته بالأعراض والمكافحة وبرنامج الرش.</p>'
+            '<div class="nav"><a href="index.html">الرئيسية</a><a href="crops.html">دليل المحاصيل</a>'
+            '<a href="amrad.html">بحث بالمرض</a><a href="search.html">بحث</a></div></div></header>\n'
+            '<main><div class="w">'
+            '<div class="stats"><div class="stat"><b>%s</b> مرض وآفة</div>'
+            '<div class="stat"><b>%s</b> محصول</div></div>'
+            '<p class="jump">روح للمحصول: %s</p>'
+            '%s'
+            '</div></main>\n'
+            '<footer><div class="w">اجرو تيك جروب — <b>م. كريم ربيع</b>، مهندس مكافحة آفات</div></footer>\n'
+            '</body>\n</html>\n'
+            % (esc(title), esc(desc), BASE + INDEX_PAGE, ROBOTS, SITE_NAME, esc(title), esc(desc),
+               BASE + INDEX_PAGE, OG_IMAGE, INDEX_CSS,
+               '\n'.join('<script type="application/ld+json">%s</script>'
+                         % json.dumps(o, ensure_ascii=False, separators=(',', ':')) for o in ld),
+               ar_num(total), ar_num(len(groups)), jump, '\n'.join(blocks)))
+    with io.open(os.path.join(root, INDEX_PAGE), 'w', encoding='utf-8') as fh:
+        fh.write(html)
+    return total
+
+
+def ar_num(n):
+    return str(n).translate(str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩'))
+
+
+def link_index_from_amrad(html):
+    """لينك ظاهر لفهرس الأمراض من صفحة «بحث بالمرض» عشان الصفحة مش تبقى يتيمة."""
+    if INDEX_PAGE in html:
+        return html
+    block = ('<div style="max-width:1100px;margin:0 auto;padding:10px 14px 0">'
+             '<a href="%s" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;'
+             'font-size:12.5px;font-weight:800;color:#0B2E22;background:#F4E4B6;border:1px solid #C8A24A;'
+             'border-radius:999px;padding:6px 13px">فهرس كل الأمراض بالمحصول</a></div>'
+             % INDEX_PAGE)
+    m = re.search(r'<main\b[^>]*>', html)
+    if m:
+        return html[:m.end()] + block + html[m.end():]
+    return html.replace('<body', '<body', 1)
 
 
 if __name__ == '__main__':
