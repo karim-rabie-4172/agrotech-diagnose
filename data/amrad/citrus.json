@@ -2215,23 +2215,27 @@
   "kind": "مرض فطري",
   "en": "Dry root rot of citrus — Fusarium solani",
   "symptoms": "يعد من الأمراض الهامة التي تصيب أشجار الموالح حيث يصيب أصول الموالح، فالسترانج والستريميلو والليمون المخرفش واليوسفي كلوباترا أكثر حساسية للإصابة من النارنج والبرتقال السكري.\nالمسبب المرضي: فطر Fusarium solani.\nالأعراض المرضية: الفطر يصيب الجذور الكبيرة حيث يتكون عفن رطب على القلف في بداية الإصابة، يتحول بعد ذلك إلى عفن جاف وتشقق القشرة وسهولة إنسلاخها عن الجذور مع وجود تقرحات بنية اللون. والخشب أسفل الإصابة يتلون بصيغة بنية أو رمادية اللون، والصيغة الإرجوانية قد تتكون أحياناً في الكامبيوم ولا يتحلل الخشب أسفل الإصابة. وبمجرد أن يظهر المرض على منطقة التاج فإن الشجرة تتدهور.\nكما يمكن أن تحدث الإصابة بالعفن الجاف بعد الإصابة بمرض التصمغ أو إصابة منطقة التاج أو الجذور بأضرار مختلفة أو الإصابة بالنيماتودا أو إستخدام كميات زائدة من السماد أو مبيدات الحشائش.",
-  "cause": "",
+  "cause": "مركب فطري بيتكون أساسًا من ⁦Fusarium solani⁩، وبيدخل الشجرة من التاج أو الجذور الكبيرة اللي اتجرحت.",
   "control": "لم تذكر النشرة بند مكافحة منفصلاً لهذا المرض؛ المكافحة الواردة في النشرة هي برنامج مكافحة أعفان الجذور الفطرية في الموالح (ص ٥٢): إنتخاب البذور من أشجار سليمة، وتنظيم الري في المشتل، والزراعة في تربة نظيفة، ومعاملة البذور بالماء الساخن ٥٢°م لمدة ١٠ دقائق أو بالفيتافاكس ثيرام ٣ جم/كجم بذرة، ورش البادرات بمخلوط البنليت ١٪ + بريفيكيور ان ١٥٪.",
   "actives": [],
   "note": "النشرة تعرض المرض دون بند مكافحة خاص به، والبند المكتوب مأخوذ من برنامج مكافحة أعفان الجذور في نفس النشرة ومذكور ذلك صراحة. لا توجد صورة واضحة للمرض في النشرة (الصورة الموجودة تجميعة صغيرة من خمس لوحات غير واضحة).",
   "images": [
-   "images/amrad/citrus-citrus-dry-root-rot-01.webp"
+   "images/amrad/citrus-citrus-dry-root-rot-01.webp",
+   "images/amrad/citrus-dry-root-rot-2.webp"
   ],
   "img_src": "المصدر: University of California Statewide IPM Program (UC IPM)، صفحة المرض على ipm.ucanr.edu",
   "img_srcs": [
-   "المصدر: University of California Statewide IPM Program (UC IPM)، صفحة المرض على ipm.ucanr.edu"
+   "المصدر: University of California Statewide IPM Program (UC IPM)، صفحة المرض على ipm.ucanr.edu",
+   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/dry-root-rot/"
   ],
   "img_licenses": [
+   "",
    ""
   ],
   "src_line": "المصدر: نشرة «زراعة وإنتاج الموالح» - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي (٢٠١٩) — صفحة ٥٢",
   "bulletin": true,
-  "src_id": "citrus_dry_root_rot"
+  "src_id": "citrus_dry_root_rot",
+  "conditions": "الفطر بيدخل من الجروح: إصابة فيتوفثورا، جروح ميكانيكية، تقريض الفئران/القوارض، أو حرق جذور من تسميد زائد. غرق التربة حول التاج والجذور لمدد طويلة بيزود فرصة الإصابة."
  },
  {
   "name": "عفن الجذور والتاج بالأرميلاريا في الموالح",
@@ -2288,36 +2292,6 @@
   "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة جامعة كاليفورنيا المذكورة، وبدون أي معدلات من عندنا.",
   "img_srcs": [
    "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/bacterial-blast-citrus-blast/"
-  ],
-  "img_licenses": [
-   ""
-  ]
- },
- {
-  "name": "عفن الجذور الجاف في الموالح",
-  "crop": "الموالح",
-  "sec": "fungal",
-  "kind": "مرض فطري",
-  "en": "⁦Dry root rot of citrus⁩ — ⁦Fusarium solani complex⁩",
-  "cause": "مركب فطري بيتكون أساسًا من ⁦Fusarium solani⁩، وبيدخل الشجرة من التاج أو الجذور الكبيرة اللي اتجرحت.",
-  "symptoms": "أعراض عامة شبه الفيتوفثورا: ضعف نمو، لون ورق أخضر باهت، نمو جديد ضعيف، وجفاف أفرع. لو اتشالت القلفة، الخشب تحت القلف بيبان بني أو رمادي متغير اللون، والقلفة نفسها بتبان ميتة وجافة.",
-  "conditions": "الفطر بيدخل من الجروح: إصابة فيتوفثورا، جروح ميكانيكية، تقريض الفئران/القوارض، أو حرق جذور من تسميد زائد. غرق التربة حول التاج والجذور لمدد طويلة بيزود فرصة الإصابة.",
-  "control": "إدارة البستان كويس وبالخصوص الري: لازم كمية المياه تطابق احتياج الشجرة، وتخلي الجذع ناشف (ضبط الرشاشات بحيث المياه متوصلش للجذع)، والتأكد من الصرف بحيث المياه متتخزنش حول الجذور، وتجنب جرح الجذور والتاج.",
-  "sources": [
-   {
-    "university": "University of California IPM (UC ANR)",
-    "url": "https://ipm.ucanr.edu/agriculture/citrus/dry-root-rot"
-   }
-  ],
-  "images": [
-   "images/amrad/citrus-dry-root-rot-2.webp"
-  ],
-  "actives": [],
-  "actives_none": "مفيش مستحضر مسجّل في توصيات لجنة المبيدات للمرض ده على الموالح.",
-  "img_src": "",
-  "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة جامعة كاليفورنيا المذكورة، وبدون أي معدلات من عندنا.",
-  "img_srcs": [
-   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/dry-root-rot/"
   ],
   "img_licenses": [
    ""
@@ -2493,16 +2467,19 @@
    }
   ],
   "images": [
-   "images/amrad/citrus-phytophthora-root-rot-2.webp"
+   "images/amrad/citrus-phytophthora-root-rot-2.webp",
+   "images/amrad/citrus-phytophthora-crown-rot.webp"
   ],
   "actives": [],
   "actives_none": "مفيش مستحضر مسجّل في توصيات لجنة المبيدات للمرض ده على الموالح.",
   "img_src": "",
   "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة جامعة كاليفورنيا المذكورة، وبدون أي معدلات من عندنا.",
   "img_srcs": [
-   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/phytophthora-root-rot/"
+   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/citrus/phytophthora-root-rot/",
+   "صورة من أرشيف علمي — إرشاد جامعي"
   ],
   "img_licenses": [
+   "",
    ""
   ]
  }
