@@ -93,8 +93,14 @@ def ld_blocks(html):
     return re.findall(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S)
 
 
+SENT_START = '<!--seo-ld-->'
+SENT_END = '<!--/seo-ld-->'
+
+
 def strip_managed_ld(html, types):
-    """بيشيل بلوكات JSON-LD من الأنواع المطلوبة."""
+    """بيشيل منطقة السيو المولّدة + أي بلوكات JSON-LD من الأنواع المطلوبة."""
+    html = re.sub(r'<!--seo-ld-->.*?<!--/seo-ld-->\n?', '', html, flags=re.S)
+
     def repl(m):
         try:
             data = json.loads(m.group(1))
@@ -116,7 +122,8 @@ def strip_managed_ld(html, types):
 def add_ld(html, objs):
     payload = '\n'.join('<script type="application/ld+json">%s</script>'
                         % json.dumps(o, ensure_ascii=False, separators=(',', ':')) for o in objs)
-    return html.replace('</head>', payload + '\n</head>', 1)
+    block = '%s\n%s\n%s\n' % (SENT_START, payload, SENT_END)
+    return html.replace('</head>', block + '</head>', 1)
 
 
 def fix_ld_urls(html, url, page):
@@ -276,6 +283,10 @@ def main():
             else:
                 continue
         texts[name] = html
+
+    # الملفات اللي مالها </head> ولا <body> (أجزاء بتتحقن جوه صفحات، زي amrad-crop-*.html)
+    # مش صفحات مستقلة — بنستبعدها من كل الخطوات
+    pages = [n for n in pages if n in texts and n != INDEX_PAGE]  # فهرس الأمراض بيتولّد تحت
 
     # بيانات صفحات المحاصيل والأمراض للقوائم المنظمة
     crop_items = []
