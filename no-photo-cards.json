@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:43 EET",
+ "generated": "2026-12-17 21:44 EET",
  "total_cards": 2398,
- "no_photo_count": 137,
+ "no_photo_count": 125,
  "cards": [
   {
    "id": "arugula-1",
@@ -260,38 +260,6 @@
    "en": "⁦Stemphylium leaf spot of cotton⁩ — ⁦Stemphylium solani⁩"
   },
   {
-   "id": "cucumber-46",
-   "crop": "الخيار",
-   "crop_key": "cucumber",
-   "name": "التبقع الزاوي البكتيري في القرعيات",
-   "sec": "bacterial",
-   "en": "⁦Angular leaf spot⁩ — ⁦Pseudomonas syringae pv. lachrymans⁩"
-  },
-  {
-   "id": "cucumber-47",
-   "crop": "الخيار",
-   "crop_key": "cucumber",
-   "name": "العفن الفحمي (ماكروفومينا) في القرعيات",
-   "sec": "fungal",
-   "en": "⁦Charcoal rot⁩ — ⁦Macrophomina phaseolina⁩"
-  },
-  {
-   "id": "cucumber-48",
-   "crop": "الخيار",
-   "crop_key": "cucumber",
-   "name": "اصفرار القرعيات المنقول بالمن",
-   "sec": "viral",
-   "en": "⁦Cucurbit aphid-borne yellows⁩ — ⁦CABYV⁩ (⁦Polerovirus⁩)"
-  },
-  {
-   "id": "cucumber-49",
-   "crop": "الخيار",
-   "crop_key": "cucumber",
-   "name": "تقزم واصفرار القرعيات",
-   "sec": "viral",
-   "en": "⁦Cucurbit yellow stunting disorder⁩ — ⁦CYSDV⁩ (⁦Crinivirus⁩, ⁦Closteroviridae⁩)"
-  },
-  {
    "id": "cucumber-50",
    "crop": "الخيار",
    "crop_key": "cucumber",
@@ -314,14 +282,6 @@
    "name": "الذبول المفاجئ في القرعيات",
    "sec": "fungal",
    "en": "⁦Sudden wilt⁩ — ⁦Pythium spp.⁩, ⁦Acremonium sp.⁩, ⁦Rhizopycnis sp.⁩"
-  },
-  {
-   "id": "cucumber-53",
-   "crop": "الخيار",
-   "crop_key": "cucumber",
-   "name": "ذبول الفرتيسيليوم في القرعيات",
-   "sec": "fungal",
-   "en": "⁦Verticillium wilt⁩ — ⁦Verticillium dahliae⁩"
   },
   {
    "id": "cucumber-54",
@@ -476,14 +436,6 @@
    "en": "Root-knot nematode"
   },
   {
-   "id": "grape-43",
-   "crop": "العنب",
-   "crop_key": "grape",
-   "name": "عفن الجذور والتاج بالأرميلاريا في العنب",
-   "sec": "fungal",
-   "en": "⁦Armillaria root rot⁩ (⁦oak root fungus⁩) — ⁦Armillaria mellea⁩"
-  },
-  {
    "id": "grape-44",
    "crop": "العنب",
    "crop_key": "grape",
@@ -492,36 +444,12 @@
    "en": "⁦Botryosphaeria dieback⁩ (⁦Bot canker⁩)"
   },
   {
-   "id": "grape-45",
-   "crop": "العنب",
-   "crop_key": "grape",
-   "name": "تبقع القضبان والأوراق بالفوموبسيس في العنب",
-   "sec": "fungal",
-   "en": "⁦Phomopsis cane and leafspot⁩ — ⁦Diaporthe⁩/⁦Phomopsis spp.⁩"
-  },
-  {
    "id": "grape-46",
    "crop": "العنب",
    "crop_key": "grape",
    "name": "تدهور الخشب بالفوموبسيس في العنب",
    "sec": "fungal",
    "en": "⁦Phomopsis dieback⁩"
-  },
-  {
-   "id": "grape-47",
-   "crop": "العنب",
-   "crop_key": "grape",
-   "name": "مرض بيرس في العنب",
-   "sec": "bacterial",
-   "en": "⁦Pierce⁩'⁦s disease⁩ — ⁦Xylella fastidiosa⁩"
-  },
-  {
-   "id": "grape-48",
-   "crop": "العنب",
-   "crop_key": "grape",
-   "name": "عفن العناقيد الصيفي (العفن الحامض) في العنب",
-   "sec": "fungal",
-   "en": "⁦Summer bunch rot⁩ (⁦sour rot⁩)"
   },
   {
    "id": "hibiscus-10",
@@ -828,22 +756,6 @@
    "en": "⁦Cork spot of pear⁩"
   },
   {
-   "id": "pepper-38",
-   "crop": "الفلفل",
-   "crop_key": "pepper",
-   "name": "موزايك البرسيم في الفلفل",
-   "sec": "viral",
-   "en": "⁦Alfalfa mosaic virus⁩ (⁦AMV⁩)"
-  },
-  {
-   "id": "pepper-39",
-   "crop": "الفلفل",
-   "crop_key": "pepper",
-   "name": "تجعد القمة في الفلفل",
-   "sec": "viral",
-   "en": "⁦Beet curly top virus⁩"
-  },
-  {
    "id": "pepper-40",
    "crop": "الفلفل",
    "crop_key": "pepper",
@@ -858,14 +770,6 @@
    "name": "موزايك البوتي في الفلفل",
    "sec": "viral",
    "en": "⁦Potyvirus mosaic diseases of pepper⁩ (⁦PVY⁩, ⁦TEV⁩, ⁦PepMoV⁩)"
-  },
-  {
-   "id": "pepper-42",
-   "crop": "الفلفل",
-   "crop_key": "pepper",
-   "name": "تبقع الطماطم الذابل (TSWV) في الفلفل",
-   "sec": "viral",
-   "en": "⁦Tomato spotted wilt virus⁩ (⁦TSWV⁩)"
   },
   {
    "id": "potato-57",
