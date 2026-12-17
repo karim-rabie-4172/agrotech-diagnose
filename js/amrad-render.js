@@ -15,6 +15,22 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
     });
   }
+  function bidiSafe(t) {
+    var s = String(t == null ? '' : t), out = '', buf = '', mode = null;
+    function flush() {
+      if (!buf) return;
+      out += (mode === 'ltr') ? '<bdi dir="ltr">' + esc(buf) + '</bdi>' : esc(buf);
+      buf = '';
+    }
+    for (var i = 0; i < s.length; i++) {
+      var ch = s.charAt(i);
+      var m = /[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]/.test(ch) ? 'rtl' : 'ltr';
+      if (m !== mode) { flush(); mode = m; }
+      buf += ch;
+    }
+    flush();
+    return out;
+  }
   function norm(s) {
     return (s || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[\u0623\u0625\u0622]/g, '\u0627')
       .replace(/\u0649/g, '\u064A').replace(/\u0629/g, '\u0647').replace(/\s+/g, ' ').trim();
@@ -58,7 +74,6 @@
       }
     }
     var _c0 = cred(0);
-    if (_c0) h += '<p class="fg-src am-src">' + esc(_c0) + '</p>';
     h += '<div class="fg-body"><h2>' + esc(c.name) + '</h2><div class="fg-meta">' +
       '<span class="fg-badge crop">' + esc(c.crop) + '</span>' +
       '<span class="fg-badge kind">' + esc(c.kind) + '</span></div>';
@@ -95,6 +110,18 @@
       ? '<div class="fg-note am-warn" role="note" style="margin-top:12px;padding:10px 12px;border-right:4px solid #E8710A;background:#FFF6EC;color:#6B3E06;font-size:13px;line-height:1.85;border-radius:6px">' +
         '<b style="display:block;margin-bottom:4px">' + (/تسجيل|مسجل/.test(c.note) ? 'تنبيه التسجيل' : 'ملاحظة المصدر') + '</b>' + esc(c.note) + '</div>'
       : '<p class="fg-note">' + esc(c.note) + '</p>';
+    if (_c0) {
+      var credLines = ims.map(function (x, n) {
+        var label = ims.length > 1 ? 'صورة ' + (n + 1) : 'مصدر الصورة';
+        var txt = String(cred(n)).replace(/^المصدر:\s*/, '');
+        return '<div style="margin-top:6px">' +
+          '<b style="display:block;color:#2A6B2C;font-size:11px">' + esc(label) + '</b>' +
+          '<span dir="ltr" style="display:block;text-align:left;unicode-bidi:plaintext;font-size:11px;color:#5a6b62;line-height:1.85">' + esc(txt) + '</span>' +
+          '</div>';
+      }).join('');
+      h += '<div class="fg-src am-src" style="margin-top:12px;padding-top:8px;border-top:1px solid #e4e9dd">' +
+        '<b style="display:block;color:#1E4620;font-size:11.5px;margin-bottom:2px">مصدر الصور</b>' + credLines + '</div>';
+    }
     h += shareHTML(c, cid);
     return h + '</div></article>';
   }
