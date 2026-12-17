@@ -136,18 +136,7 @@ def convert_images(files, out_prefix, rel_dir='images/amrad'):
         dst = os.path.join(dst_dir, name)
         im = Image.open(f).convert('RGB')
         w, h = im.size
-        if h and w / float(h) > 2.2:      # شريط عريض: اقص المربع الأكثر تفاصيل
-            from PIL import ImageStat, ImageFilter
-            side = h
-            best, best_score = 0, -1.0
-            step = max(1, (w - side) // 24)
-            for left in range(0, w - side + 1, step):
-                patch = im.crop((left, 0, left + side, side)).convert('L')
-                score = ImageStat.Stat(patch.filter(ImageFilter.FIND_EDGES)).stddev[0]
-                if score > best_score:
-                    best_score, best = score, left
-            im = im.crop((best, 0, best + side, side))
-            w, h = im.size
+        # الشرائط العريضة (زي UC IPM 1250x365) بنسيبها كاملة بعرض الكارت ومفيش قص
         scale = 2 if max(w, h) < 700 else 1
         if scale > 1:
             im = im.resize((w * scale, h * scale), Image.LANCZOS)
