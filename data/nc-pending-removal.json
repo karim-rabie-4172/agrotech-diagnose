@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-17",
  "note": "صور CC BY-NC موجودة على الموقع لحد ما بديل حر يتركب على نفس الكارت — قاعدة: أول ما صورة حرة تتركب، امسح صورة NC في نفس الكوميت.",
- "count": 301,
+ "count": 300,
  "images": [
   {
    "image": "images/disease-crops/eggplant-bacterial_wilt.jpg",
@@ -3787,22 +3787,6 @@
    ]
   },
   {
-   "image": "images/amrad/strawberry-البياض-الدقيقي-2.webp",
-   "imgnum": "1577224",
-   "photographer": "Gerald Holmes\",\"photographerimagesystemid\":35540,\"photographerid\":\"8D2F358D-8086-46B5-B21D-FF283BD72412\",\"organization\":\"California Polytechnic State",
-   "organization": "California Polytechnic State University at San Luis Obispo\",\"organizationid\":125247,\"photographerwebsite\":\"https://strawberry.calpoly.edu/\",\"descriptori",
-   "host": "watermelon (Citrullus lanatus (Thunb.) Matsum. u0026 Nakai)\",\"hostdisplaynameformatted\":\"watermelonu003cbr/u003e(u003cemu003eCitrullus lanatusu003c/em",
-   "license": "CC BY-NC 3.0",
-   "page": "https://www.ipmimages.org/browse/detail.cfm?imgnum=1577224",
-   "cards": [
-    {
-     "crop": "strawberry",
-     "crop_ar": "الفراولة",
-     "card": "البياض-الدقيقي"
-    }
-   ]
-  },
-  {
    "image": "images/strawberry/العنكبوت-الاحمر.jpg",
    "imgnum": "5424186",
    "photographer": "David Cappaert\",\"photographerimagesystemid\":4192,\"photographerid\":\"07EEB454-3511-4D6A-AD19-58525B295E92\",\"organization\":\"Quamash EcoResearch\",\"organ",
@@ -4841,5 +4825,13 @@
    "images/disease-crops/onion-leaf-blight.webp",
    "images/gallery/carrot-b117.webp"
   ]
- }
+ },
+ "replaced": [
+  {
+   "image": "images/amrad/strawberry-البياض-الدقيقي-2.webp",
+   "replaced_by": "images/disease-crops/strawberry-powdery-mildew-commons.jpg",
+   "card": "strawberry|البياض-الدقيقي",
+   "date": "2026-12-17"
+  }
+ ]
 }
