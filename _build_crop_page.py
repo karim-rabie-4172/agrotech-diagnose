@@ -872,7 +872,7 @@ def build(key):
         if _ok and _k not in HIDDEN_XC:
             continue
         _noimg.append(e)
-    if _noimg:
+    if False and _noimg:
         _rows = []
         for e in _noimg:
             _ctl = e.get('control') if isinstance(e.get('control'), dict) else {}
