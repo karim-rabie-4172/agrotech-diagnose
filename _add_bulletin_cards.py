@@ -33,19 +33,36 @@ def slug(s):
     return out or 'card'
 
 
+def card_blob(card):
+    return norm(' '.join(str(card.get(k, '')) for k in
+                        ('id', 'name_ar', 'name_en', 'kind', 'sec', 'pathogen', 'cause')))
+
+
+def is_parasitic_weed(card):
+    return bool(re.search(r'orobanche|هالوك|cuscuta|حامول|striga|هالوك', card_blob(card)))
+
+
 def is_physio(card):
     if card.get('sec') in ('physio', 'physiological'):
         return True
+    blob = card_blob(card)
+    if re.search(r'فسيولوج|physiolog', blob):
+        return True
     if card.get('cause') and not str(card.get('pathogen') or '').strip():
         return True
-    blob = norm(' '.join(str(card.get(k, '')) for k in ('id', 'name_ar', 'name_en', 'kind', 'sec')))
-    return bool(re.search(r'فسيولوج|physiolog', blob))
+    return False
 
 
 def infer_sec(card):
+    blob = card_blob(card)
+    if is_parasitic_weed(card):
+        return 'other'
     if card.get('sec') in KIND:
         return card['sec']
     if is_physio(card):
+        # نقص عنصر (زي عفن الطرف الزهري = نقص كالسيوم) يفضل في قسم نقص العناصر
+        if re.search(r'نقص|deficien', blob) and re.search(r'كالسيوم|calcium|بورون|boron', blob):
+            return 'deficiency'
         return 'other'
     blob = norm(' '.join(str(card.get(k, '')) for k in ('id', 'name_ar', 'name_en', 'pathogen', 'kind')))
     if re.search(r'بكتير|bacteri|ralstonia|pseudomonas|xanthomonas|erwinia|pectobact', blob):
@@ -244,7 +261,8 @@ def main():
             'name': card['name_ar'].strip(),
             'crop': crop_ar,
             'sec': sec,
-            'kind': PHYSIO if (sec == 'other' and is_physio(card)) else KIND[sec],
+            'kind': ('حشيشة متطفلة' if is_parasitic_weed(card) else
+                     (PHYSIO if (sec == 'other' and is_physio(card)) else KIND[sec])),
             'en': en,
             'symptoms': card.get('symptoms', ''),
             'cause': card.get('cause', ''),
