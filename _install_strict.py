@@ -9,7 +9,8 @@ PKG = sys.argv[1]
 SLOTS = ['img'] + ['img%d' % i for i in range(2, 7)]
 cc = json.load(open(ROOT + '/data/crop-content.json', encoding='utf-8'))
 KEYS = sorted([k for k, v in cc.items() if isinstance(v, dict)], key=len, reverse=True)
-items = json.load(open(glob.glob(PKG + '/**/mapping*.json', recursive=True)[0], encoding='utf-8'))
+f = glob.glob(PKG + '/**/mapping*.json', recursive=True) + glob.glob(PKG + '/**/manifest.json', recursive=True)
+items = json.load(open(f[0], encoding='utf-8'))
 items = items['items'] if isinstance(items, dict) else items
 
 
@@ -33,6 +34,10 @@ placed = 0
 for it in items:
     cid = it['card_id']
     src = PKG + '/' + it['file']
+    if not os.path.exists(src):
+        alt = glob.glob(PKG + '/**/' + os.path.basename(it['file']), recursive=True)
+        if alt:
+            src = alt[0]
     if not os.path.exists(src):
         print('MISSING', src); continue
     dst = 'images/amrad/%s.webp' % os.path.splitext(os.path.basename(src))[0]
