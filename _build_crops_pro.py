@@ -8,9 +8,7 @@ from _agro_pro_data import CATEGORIES, ar, data, stats
 crops = data('crops')
 nav = {c['key']: c for g in data('amrad-nav')['groups'] for c in g['crops']}
 disease_types = {'fungal', 'bacterial', 'viral', 'nematode', 'other'}
-# الكتالوج لازم يكون مجموعة فرعية من الناف: فيه محاصيل مضافة في amrad-nav
-# وليها صفحات (جرجير، كرفس، سلق، كسبرة، شبت، حلبة، كراث، خبيزة، بقدونس) بس مش في data/crops.json
-assert {c['key'] for c in crops} <= nav.keys(), sorted({c['key'] for c in crops} - nav.keys())
+assert {c['key'] for c in crops} == nav.keys()
 summary = stats()
 stat_markup = '\n'.join(f'<li><strong>{ar(n)}</strong><span>{label}</span></li>' for n, label in summary)
 arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>'
@@ -18,7 +16,8 @@ card_markup = []
 for i, c in enumerate(crops):
     key, name, sec = c['key'], escape(c['name']), c['section']
     href, img = f'crop-{key}.html', f'images/heroes/{key}.jpg'
-    assert Path(href).is_file() and Path(img).is_file(), key
+    assert Path(href).is_file(), key
+    has_img = Path(img).is_file()  # 9 محاصيل لسه من غير صورة hero
     n = sum(len(t['items']) for t in nav[key]['types'] if t['sec'] in disease_types)
     if n == 0:
         label = 'لا أمراض مدرجة'
@@ -29,8 +28,9 @@ for i, c in enumerate(crops):
     else:
         label = f'{ar(n)} {"أمراض" if n <= 10 else "مرضًا"}'
     lazy = ' loading="lazy" decoding="async"' if i >= 8 else ''
-    card_markup.append(f'''<li data-category="{sec}"><a class="cp-card" href="{href}">
-        <img src="{img}" alt="" width="320" height="200"{lazy}>
+    thumb = (f'<img src="{img}" alt="" width="320" height="200"{lazy}>' if has_img else '')
+    card_markup.append(f'''<li data-category="{sec}"><a class="cp-card{' cp-card--noimg' if not has_img else ''}" href="{href}">
+        {thumb}
         <div class="cp-card-info"><h3>{name}</h3><span class="cp-count">{label}</span><span class="cp-arrow">{arrow}</span><span class="cp-crop-action">افتح المحصول</span></div>
       </a></li>''')
 
