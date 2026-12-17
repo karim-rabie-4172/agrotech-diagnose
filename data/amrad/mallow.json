@@ -1,1 +1,25 @@
-[{"name": "صدأ الخبازي", "crop": "الخبازي", "sec": "fungal", "kind": "مرض فطري", "en": "Mallow rust (Puccinia malvacearum)", "symptoms": "بثرات بنية أو برتقالية مرتفعة على السطح السفلي للأوراق، بتبان كأنها حبوب، والورقة بتصفر وتجف.", "diff": "التبقع بقع مسطحة؛ الصدأ بثرات مرتفعة بتطلع بودرة على اللمس.", "control": "إزالة الأوراق المصابة، تهوية، وعدم زيادة الآزوت.", "actives": [], "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.", "images": ["images/amrad/mallow-mal-rust1.webp"], "img_src": "المصدر: ويكيميديا كومنز — تصوير Ryan Hodnett — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hollyhock_Rust_(Puccinia_malvacearum)_on_Mallow_(Malva_sp.)_-_London,_England_2023-10-30.jpg", "img_srcs": ["المصدر: ويكيميديا كومنز — تصوير Ryan Hodnett — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hollyhock_Rust_(Puccinia_malvacearum)_on_Mallow_(Malva_sp.)_-_London,_England_2023-10-30.jpg"], "img_licenses": ["CC BY-SA 4.0"], "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"}, {"name": "تبقع الأوراق", "crop": "الخبازي", "sec": "fungal", "kind": "مرض فطري", "en": "Leaf spot", "symptoms": "بقع بنية دائرية بمركز فاتح على الأوراق، بتكبر وبتندمج، والورق بيتشح ويقل الحش.", "diff": "الصدأ بثرات مرتفعة؛ هنا بقع مسطحة.", "control": "تقاوي نظيفة، إزالة البقايا، ورش نحاس عند أول بقع.", "actives": [], "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.", "images": [], "img_src": "", "img_srcs": [], "img_licenses": [], "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"}, {"name": "أعفان الجذور وموت البادرات", "crop": "الخبازي", "sec": "fungal", "kind": "مرض فطري", "en": "Damping-off / root rot", "symptoms": "موت بادرات وفراغات، تقرحات بنية عند سطح التربة، وجذور متعفنة.", "diff": "التبقع على الورق؛ هنا تعفن القاعدة والجذور.", "control": "صرف، رية خفيفة، وتشميس التربة.", "actives": [], "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.", "images": [], "img_src": "", "img_srcs": [], "img_licenses": [], "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"}, {"name": "المن", "crop": "الخبازي", "sec": "insects", "kind": "حشرة", "en": "Aphids", "symptoms": "حشرات متجمعة على القمم وظهر الأوراق، تجعد وندوة عسلية.", "diff": "الذبابة البيضاء أجنحة بيضاء وبتطير.", "control": "رش ماء قوي، تشجيع الأعداء الحيوية، ومكافحة عند تجاوز الحد.", "actives": [], "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.", "images": [], "img_src": "", "img_srcs": [], "img_licenses": [], "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"}, {"name": "العنكبوت الأحمر", "crop": "الخبازي", "sec": "insects", "kind": "أكاروس", "en": "Spider mite", "symptoms": "تنقيط أصفر دقيق ونسيج عنكبوتي على الضهر، وجفاف الأوراق في الجو الجاف.", "diff": "التربس خطوط فضية؛ العنكبوت تنقيط ونسيج.", "control": "ري منتظم ورفع الرطوبة، وإزالة الحشائش.", "actives": [], "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.", "images": [], "img_src": "", "img_srcs": [], "img_licenses": [], "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"}, {"name": "نيماتودا تعقد الجذور", "crop": "الخبازي", "sec": "nematode", "kind": "نيماتودا", "en": "Root-knot nematode", "symptoms": "عقد على الجذور، تقزم واصفرار، وضعف الحش.", "diff": "أعفان الجذور بتسود الجذور.", "control": "دورة زراعية وشمسنة.", "actives": [], "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.", "images": [], "img_src": "", "img_srcs": [], "img_licenses": [], "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"}]
+[
+ {
+  "name": "صدأ الخبازي",
+  "crop": "الخبازي",
+  "sec": "fungal",
+  "kind": "مرض فطري",
+  "en": "Mallow rust (Puccinia malvacearum)",
+  "symptoms": "بثرات بنية أو برتقالية مرتفعة على السطح السفلي للأوراق، بتبان كأنها حبوب، والورقة بتصفر وتجف.",
+  "diff": "التبقع بقع مسطحة؛ الصدأ بثرات مرتفعة بتطلع بودرة على اللمس.",
+  "control": "إزالة الأوراق المصابة، تهوية، وعدم زيادة الآزوت.",
+  "actives": [],
+  "note": "مفيش مستحضر مسجل على المحصول ده في توصيات لجنة المبيدات 2026.",
+  "images": [
+   "images/amrad/mallow-mal-rust1.webp"
+  ],
+  "img_src": "المصدر: ويكيميديا كومنز — تصوير Ryan Hodnett — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hollyhock_Rust_(Puccinia_malvacearum)_on_Mallow_(Malva_sp.)_-_London,_England_2023-10-30.jpg",
+  "img_srcs": [
+   "المصدر: ويكيميديا كومنز — تصوير Ryan Hodnett — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Hollyhock_Rust_(Puccinia_malvacearum)_on_Mallow_(Malva_sp.)_-_London,_England_2023-10-30.jpg"
+  ],
+  "img_licenses": [
+   "CC BY-SA 4.0"
+  ],
+  "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"
+ }
+]
