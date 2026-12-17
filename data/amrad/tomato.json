@@ -1279,7 +1279,9 @@
    "images/amrad/b2-tomato-2.webp",
    "images/amrad/b3-tomato-item6-3.webp",
    "images/amrad/x25-tomato-tomato-----2.webp",
-   "images/amrad/x25-tomato-tomato-----3.webp"
+   "images/amrad/x25-tomato-tomato-----3.webp",
+   "images/amrad/tomato-tomato-septoria-leaf-spot-01.webp",
+   "images/amrad/tomato-septoria-leaf-commons.webp"
   ],
   "img_src": "المصدر: Common Diseases of Tomatoes (P3175) — Mississippi State University Extension (Clarissa Balbalian et al.) 2021",
   "img_srcs": [
@@ -1288,7 +1290,9 @@
    "أوراق طماطم عليها بقع صغيرة دائرية بمركز رمادي وحافة داكنة — سبتوريا — المصدر: جامعة كورنيل — معرض أمراض الخضر في لونغ آيلاند (LIVE)",
    "المصدر: ويكيميديا كومنز — صورة: Wolan268 — رخصة CC0 (ملك عام)",
    "المصدر: جامعة كورنيل — معرض أمراض الخضر في لونغ آيلاند (LIVE)",
-   "المصدر: ويكيميديا كومنز — https://commons.wikimedia.org/wiki/File:Tomato_septoria_leaf_spot_3006.jpg"
+   "المصدر: ويكيميديا كومنز — https://commons.wikimedia.org/wiki/File:Tomato_septoria_leaf_spot_3006.jpg",
+   "المصدر: دليل الإدارة المتكاملة لآفات الطماطم في شرق وجنوب أفريقيا (A Guide to IPM in Tomato Production in Eastern and Southern Africa) - ICIPE — صفحة 90-91 + لوحة 38",
+   "Wikimedia Commons — Septoria lycopersici leaf spot"
   ],
   "img_licenses": [
    "",
@@ -1296,8 +1300,13 @@
    "all rights reserved (credit required)",
    "CC0 (ملك عام)",
    "all rights reserved (credit required)",
-   "CC0 (ملك عام)"
-  ]
+   "CC0 (ملك عام)",
+   "نشرة رسمية — وزارة الزراعة المصرية",
+   "CC BY-SA"
+  ],
+  "bulletin": true,
+  "src_line": "المصدر: دليل الإدارة المتكاملة لآفات الطماطم في شرق وجنوب أفريقيا (A Guide to IPM in Tomato Production in Eastern and Southern Africa) - ICIPE — صفحة 90-91 + لوحة 38",
+  "src_id": "tomato_septoria_leaf_spot"
  },
  {
   "name": "أنثراكنوز الطماطم",
@@ -4656,14 +4665,17 @@
   "actives": [],
   "note": "المستحضرات والجرعات كما وردت في النشرة.",
   "images": [
-   "images/amrad/tomato-tomato-broomrape-01.webp"
+   "images/amrad/tomato-tomato-broomrape-01.webp",
+   "images/amrad/tomato-broomrape-flower-spikes.webp"
   ],
   "img_src": "المصدر: إنتاج الخضر - كلية الزراعة، جامعة الموصل — صفحة 44",
   "img_srcs": [
-   "المصدر: إنتاج الخضر - كلية الزراعة، جامعة الموصل — صفحة 44"
+   "المصدر: إنتاج الخضر - كلية الزراعة، جامعة الموصل — صفحة 44",
+   "Flickr — Orobanche sp. on tomato"
   ],
   "img_licenses": [
-   "نشرة رسمية — وزارة الزراعة المصرية"
+   "نشرة رسمية — وزارة الزراعة المصرية",
+   "CC BY"
   ],
   "src_line": "المصدر: إنتاج الخضر - كلية الزراعة، جامعة الموصل — صفحة 44",
   "bulletin": true,
@@ -4721,34 +4733,6 @@
   "src_line": "المصدر: دليل الإدارة المتكاملة لآفات الطماطم في شرق وجنوب أفريقيا (A Guide to IPM in Tomato Production in Eastern and Southern Africa) - ICIPE — صفحة 69-70 + لوحة 28",
   "bulletin": true,
   "src_id": "tomato_damping_off"
- },
- {
-  "name": "تبقع سبتوريا على الأوراق",
-  "crop": "الطماطم",
-  "sec": "fungal",
-  "kind": "مرض فطري",
-  "en": "Septoria leaf spot — Septoria lycopersici",
-  "symptoms": "قد يحدث المرض على نباتات في أي عمر، لكنه يصبح أوضح عادة بعد بدء عقد الثمار. تظهر أولاً بقع صغيرة (٢-٣ مم) مشبعة بالماء على الأوراق الأقدم، ثم تصبح دائرية بمراكز رمادية وحواف سوداء. لاحقاً تظهر نقاط سوداء دقيقة في مراكز البقع وهي الأجسام الثمرية (البكنيديات) للفطر. البقع أصغر من بقع اللفحة المبكرة وبدون حلقات متحدة المركز وأكثر عدداً. الأوراق المصابة تموت وتسقط، وبسبب تساقط الأوراق تتعرض الثمار للفحة الشمس. الثمار لا تتبقع، وعند اشتداد المرض قد يحدث تبقع في الساق والأزهار.\nمصدر العدوى والانتشار: الفطر يصيب الباذنجان والبطاطس والبندورة الشجرية وحشائش مثل عنب الديب، ويبقى في البذور أو على مخلفات النباتات المصابة. الجراثيم تنتجها البكنيديات وتتحرر على الورقة في الجو الرطب وتتناثر على الأوراق الأخرى بالمطر أو بملامسة المجموع الخضري المبتل. الفطر أنشط ما يكون عند ٢٠-٢٧°م، وفي المواسم الحارة الجافة يسبب ضرراً قليلاً.",
-  "cause": "",
-  "control": "استخدام تقاوي معتمدة خالية من المرض. الحرث العميق لدفن مخلفات المحصول. العناية بالخدمة وإزالة الحشائش الباذنجانية. التدوير حتى ٣ سنوات مع محاصيل نجيلية أو بقولية. التبكير في الزراعة للهروب من المرض، وعند ظهور الأعراض مبكراً في الموسم المطير يمكن الرش: كلوروثالونيل (مثل Bravo وDaconil) أو مانكوزيب (مثل Dithane M45) يعطيان مكافحة مرضية. استخدام المنتجات المسجلة على الطماطم ومراعاة فترة ما قبل الحصاد.",
-  "actives": [],
-  "note": "ترجمة من الإنجليزية (الدليل صادر بالإنجليزية). الدليل يذكر أسماء المواد الفعالة والمنتجات التجارية بدون جرعات رقمية، والجرعة تُؤخذ من بطاقة المنتج.",
-  "images": [
-   "images/amrad/tomato-tomato-septoria-leaf-spot-01.webp",
-   "images/amrad/tomato-septoria-leaf-commons.webp"
-  ],
-  "img_src": "المصدر: دليل الإدارة المتكاملة لآفات الطماطم في شرق وجنوب أفريقيا (A Guide to IPM in Tomato Production in Eastern and Southern Africa) - ICIPE — صفحة 90-91 + لوحة 38",
-  "img_srcs": [
-   "المصدر: دليل الإدارة المتكاملة لآفات الطماطم في شرق وجنوب أفريقيا (A Guide to IPM in Tomato Production in Eastern and Southern Africa) - ICIPE — صفحة 90-91 + لوحة 38",
-   "Wikimedia Commons — Septoria lycopersici leaf spot"
-  ],
-  "img_licenses": [
-   "نشرة رسمية — وزارة الزراعة المصرية",
-   "CC BY-SA"
-  ],
-  "src_line": "المصدر: دليل الإدارة المتكاملة لآفات الطماطم في شرق وجنوب أفريقيا (A Guide to IPM in Tomato Production in Eastern and Southern Africa) - ICIPE — صفحة 90-91 + لوحة 38",
-  "bulletin": true,
-  "src_id": "tomato_septoria_leaf_spot"
  },
  {
   "name": "تقرح الساق بالألترناريا في الطماطم",
