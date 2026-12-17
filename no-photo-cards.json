@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:32 EET",
- "total_cards": 2379,
- "no_photo_count": 151,
+ "generated": "2026-12-17 21:33 EET",
+ "total_cards": 2382,
+ "no_photo_count": 154,
  "cards": [
   {
    "id": "arugula-1",
@@ -74,6 +74,14 @@
    "name": "سواد السنابل (بلاكبوانت) في الشعير",
    "sec": "fungal",
    "en": "⁦Black point of barley⁩"
+  },
+  {
+   "id": "barley-40",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "نيماتودا تقرح الجذور في الشعير",
+   "sec": "nematode",
+   "en": "⁦Root-lesion nematode on barley⁩ — ⁦Pratylenchus neglectus⁩, ⁦P. thornei⁩"
   },
   {
    "id": "celery-3",
@@ -788,6 +796,14 @@
    "en": "Root-knot nematode"
   },
   {
+   "id": "pear-31",
+   "crop": "الكمثرى",
+   "crop_key": "pear",
+   "name": "فيروس الحفرة الحجرية في الكمثرى",
+   "sec": "viral",
+   "en": "⁦Stony pit of pear⁩ — ⁦graft-transmissible virus⁩ (⁦apple stem pitting virus⁩ / ⁦apple chlorotic leaf spot virus associated⁩)"
+  },
+  {
    "id": "pepper-38",
    "crop": "الفلفل",
    "crop_key": "pepper",
@@ -1026,6 +1042,14 @@
    "name": "موزاييك التربة المحمول في بنجر السكر",
    "sec": "viral",
    "en": "⁦Beet soil-borne mosaic⁩ — ⁦Beet soil-borne mosaic virus⁩ (⁦BSBMV⁩)"
+  },
+  {
+   "id": "sugarbeet-41",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "البياض الزغبي في بنجر السكر",
+   "sec": "fungal",
+   "en": "⁦Downy mildew of sugar beet⁩ — ⁦Peronospora farinosa f. sp. betae⁩"
   },
   {
    "id": "taro-2",
