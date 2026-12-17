@@ -302,7 +302,7 @@ def main():
             'cause': card.get('cause', ''),
             'control': card.get('control', ''),
             'actives': card.get('actives') or parse_actives(card.get('control')),
-            'note': card.get('note') or 'المستحضرات والجرعات كما وردت في النشرة.',
+            'note': card.get('note') or card.get('control_note') or 'المستحضرات والجرعات كما وردت في النشرة.',
             'images': images_rel,
             'img_src': src_line,
             'img_srcs': per_img_credit(card, len(images_rel), src_line),
