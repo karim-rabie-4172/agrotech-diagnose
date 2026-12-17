@@ -23,7 +23,7 @@ def diagnosis_groups():
     groups = {k:{'key':k,'title':label,'crops':[]} for k,label in CATEGORIES.items()}
     nav = {c['key']:c for g in data('amrad-nav')['groups'] for c in g['crops']}
     crops = data('crops')
-    assert {c['key'] for c in crops} == nav.keys()
+    assert {c['key'] for c in crops} <= nav.keys(), sorted({c['key'] for c in crops} - nav.keys())
     for c in crops:
         groups[c['section']]['crops'].append(nav[c['key']])
     return list(groups.values())

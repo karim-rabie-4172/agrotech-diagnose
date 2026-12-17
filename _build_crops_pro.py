@@ -8,7 +8,9 @@ from _agro_pro_data import CATEGORIES, ar, data, stats
 crops = data('crops')
 nav = {c['key']: c for g in data('amrad-nav')['groups'] for c in g['crops']}
 disease_types = {'fungal', 'bacterial', 'viral', 'nematode', 'other'}
-assert {c['key'] for c in crops} == nav.keys()
+# الكتالوج لازم يكون مجموعة فرعية من الناف: فيه محاصيل مضافة في amrad-nav
+# وليها صفحات (جرجير، كرفس، سلق، كسبرة، شبت، حلبة، كراث، خبيزة، بقدونس) بس مش في data/crops.json
+assert {c['key'] for c in crops} <= nav.keys(), sorted({c['key'] for c in crops} - nav.keys())
 summary = stats()
 stat_markup = '\n'.join(f'<li><strong>{ar(n)}</strong><span>{label}</span></li>' for n, label in summary)
 arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg>'
