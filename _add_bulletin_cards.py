@@ -257,6 +257,8 @@ def main():
         crop_ar = card.get('crop') or ''
         sec = infer_sec(card)
         src_obj = card.get('source') or {}
+        if isinstance(src_obj, str):
+            src_obj = {'bulletin': src_obj}
         bulletin = src_obj.get('bulletin') or card.get('bulletin') or ''
         pages = str(src_obj.get('pages') or card.get('pages') or '').strip()
         src_line = 'المصدر: ' + bulletin + (' — صفحة ' + pages if pages else '') if bulletin else ''
