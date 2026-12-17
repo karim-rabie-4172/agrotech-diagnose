@@ -121,7 +121,7 @@ def _src_text_map():
             if not isinstance(_e, dict):
                 continue
             _s = (_e.get('img_source') or '').strip()
-            for _f in ('img', 'img2', 'img3'):
+            for _f in ('img', 'img2', 'img3', 'img4', 'img5', 'img6', 'img7', 'img8'):
                 _p = (_e.get(_f) or '')
                 if _p:
                     _m.setdefault(_p.split('?')[0], _s)
@@ -663,7 +663,7 @@ def build(key):
     def _renderable(e):
         _i = clean_img(e.get('img'))
         if not ok_img(_i):
-            for _a in ('img2', 'img3'):
+            for _a in ('img2', 'img3', 'img4', 'img5', 'img6', 'img7', 'img8'):
                 _c = clean_img(e.get(_a))
                 if ok_img(_c):
                     _i = _c
@@ -720,7 +720,7 @@ def build(key):
     for e in sym:
         img = clean_img(e.get('img'))
         if not ok_img(img):
-            for _alt in ('img2', 'img3'):
+            for _alt in ('img2', 'img3', 'img4', 'img5', 'img6', 'img7', 'img8'):
                 _c = clean_img(e.get(_alt))
                 if ok_img(_c):
                     img = _c
@@ -866,7 +866,7 @@ def build(key):
         if not isinstance(e, dict) or not (e.get('name_ar') or '').strip():
             continue
         _k = '%s|%s' % (key, (e.get('id') or '').strip())
-        _ok = any(ok_img(clean_img(c)) for c in (e.get('img'), e.get('img2'), e.get('img3')))
+        _ok = any(ok_img(clean_img(c)) for c in [e.get('img')] + [e.get('img%d' % i) for i in range(2, 9)])
         if not _ok:
             _ok = any(ok_img(clean_img(g.get('src') if isinstance(g, dict) else g)) for g in (e.get('imgs') or []))
         if _ok and _k not in HIDDEN_XC:
