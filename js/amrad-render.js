@@ -105,6 +105,7 @@
   }
 
   function render() {
+    var t = norm(state.q);
     var list = cardsFor();
     var shown = list.slice(0, state.shown);
     var rest = list.length - shown.length;
@@ -159,7 +160,7 @@
   }
 
   function boot() {
-    picker = document.getElementById('am-pick');
+    picker = document.getElementById('am-pick') || document.getElementById('am-crops');
     view = document.getElementById('am-view');
     host = document.getElementById('am-host');
     titleEl = document.getElementById('am-title');
@@ -186,7 +187,7 @@
       .then(function (d) { (d.notfound || []).forEach(function (n) { WHY[norm(n)] = 'notfound'; }); render(); })
       .catch(function () {});
 
-    [].slice.call(picker.querySelectorAll('.am-pick')).forEach(function (b) {
+    [].slice.call(picker.querySelectorAll('.am-pick, .am-crop')).forEach(function (b) {
       b.addEventListener('click', function () { open(b.getAttribute('data-crop'), b.getAttribute('data-key')); });
     });
     tabs.forEach(function (b) {
@@ -201,7 +202,7 @@
     fetch('data/amrad/index.json', { cache: 'force-cache' }).then(function (r) { return r.json(); }).then(function (idx) {
       var map = {}, total = 0;
       (idx.crops || []).forEach(function (c) { map[c.ar] = c.n; total += c.n; });
-      [].slice.call(picker.querySelectorAll('.am-pick')).forEach(function (b) {
+      [].slice.call(picker.querySelectorAll('.am-pick, .am-crop')).forEach(function (b) {
         var n = map[b.getAttribute('data-crop')];
         var ct = b.querySelector('.ct');
         if (n && ct) ct.textContent = n;
@@ -209,7 +210,7 @@
       var qs = new URLSearchParams(location.search);
       var wantCrop = qs.get('crop');
       if (wantCrop) {
-        var pb = [].slice.call(picker.querySelectorAll('.am-pick')).filter(function (b) {
+        var pb = [].slice.call(picker.querySelectorAll('.am-pick, .am-crop')).filter(function (b) {
           return b.getAttribute('data-key') === wantCrop;
         })[0];
         if (pb) { open(pb.getAttribute('data-crop'), wantCrop); if (qs.get('noimg') === '1') { state.noimg = true; render(); } }

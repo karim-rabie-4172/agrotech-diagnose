@@ -20,14 +20,14 @@
   function pick(btn) {
     var card = btn.closest('.am-card, .fg-card');
     if (!card) return;
-    var mainBtn = card.querySelector('.am-media .am-z');
+    var mainBtn = card.querySelector('.am-media .am-z') || card.querySelector('.fg-media button');
     var main = card.querySelector('.am-main');
-    if (!main || !mainBtn) return;
+    if (!main) return;
     var src = btn.getAttribute('data-src') || '';
     var full = btn.getAttribute('data-full') || src;
     var credit = btn.getAttribute('data-credit') || '';
     main.src = src;
-    mainBtn.setAttribute('data-full', full);
+    if (mainBtn) mainBtn.setAttribute('data-full', full);
     var line = card.querySelector('.am-src');
     if (line && credit) line.textContent = credit;
     var thumbs = card.querySelectorAll('.am-th');
