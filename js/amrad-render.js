@@ -91,7 +91,7 @@
           return '<tr><td>' + esc(m.name) + '</td><td>' + esc(m.content) + '</td><td>' + esc(m.use) + '</td></tr>';
         }).join('') + '</tbody></table>';
     }
-    if (c.note) h += c.bulletin
+    if (c.note && c.note !== 'المستحضرات والجرعات كما وردت في النشرة.') h += c.bulletin
       ? '<div class="fg-note am-warn" role="note" style="margin-top:12px;padding:10px 12px;border-right:4px solid #E8710A;background:#FFF6EC;color:#6B3E06;font-size:13px;line-height:1.85;border-radius:6px">' +
         '<b style="display:block;margin-bottom:4px">' + (/تسجيل|مسجل/.test(c.note) ? 'تنبيه التسجيل' : 'ملاحظة المصدر') + '</b>' + esc(c.note) + '</div>'
       : '<p class="fg-note">' + esc(c.note) + '</p>';
