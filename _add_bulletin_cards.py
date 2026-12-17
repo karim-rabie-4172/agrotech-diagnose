@@ -149,6 +149,31 @@ def key_of_crop(crop_ar, index):
     return crop_key_for(crop_ar, index)
 
 
+def per_img_credit(card, n, fallback):
+    """سطر مصدر لكل صورة من حقل note لو فيه «المصدر:»، وإلا سطر مصدر النشرة."""
+    out = []
+    ims = card.get('images') or []
+    for i in range(n):
+        note = ''
+        if i < len(ims) and isinstance(ims[i], dict):
+            note = str(ims[i].get('note') or '')
+        m = re.search(r'المصدر\s*:.*$', note)
+        out.append(m.group(0).strip() if m else fallback)
+    return out
+
+
+def per_img_license(card, n):
+    out = []
+    ims = card.get('images') or []
+    for i in range(n):
+        note = ''
+        if i < len(ims) and isinstance(ims[i], dict):
+            note = str(ims[i].get('note') or '') + ' ' + str(ims[i].get('license') or '')
+        m = re.search(r'(CC[ -]BY(?:[ -]SA)?\s*[\d.]*|CC0\s*[\d.]*|Public domain|ملكية عامة)', note)
+        out.append(m.group(1).strip() if m else '')
+    return out
+
+
 def crop_key_for(crop_ar, index):
     for c in index['crops']:
         if norm(c['ar']) == norm(crop_ar):
@@ -278,8 +303,8 @@ def main():
             'note': card.get('note') or 'المستحضرات والجرعات كما وردت في النشرة.',
             'images': images_rel,
             'img_src': src_line,
-            'img_srcs': [src_line] * len(images_rel),
-            'img_licenses': ['نشرة رسمية — وزارة الزراعة المصرية'] * len(images_rel),
+            'img_srcs': per_img_credit(card, len(images_rel), src_line),
+            'img_licenses': per_img_license(card, len(images_rel)),
             'src_line': src_line,
             'bulletin': True,
             'src_id': card.get('id', ''),
