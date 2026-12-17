@@ -10,8 +10,8 @@ for f in ('index.html','ref-shell.css'):
 crops=json.load(io.open('data/crops.json'))
 counts=json.load(io.open('data/crop-counts.json'))
 SEASON = json.load(io.open('data/crop-season.json', encoding='utf-8'))
-SEC={'veg':'خضروات','fruit':'فواكه','field':'محاصيل حقلية'}
-CLS={'veg':'g','fruit':'o','field':'d'}
+SEC={'veg':'خضروات','fruit':'فواكه','field':'محاصيل حقلية','herb':'أعشاب'}
+CLS={'veg':'g','fruit':'o','field':'d','herb':'h'}
 
 def guide_of(c):
     for cd in (c.get('cardData') or []):

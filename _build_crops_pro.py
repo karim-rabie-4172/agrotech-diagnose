@@ -72,6 +72,7 @@ page = f'''{head}</head>
           <button type="button" data-filter="veg" aria-pressed="false">{CATEGORIES['veg']}</button>
           <button type="button" data-filter="fruit" aria-pressed="false">{CATEGORIES['fruit']}</button>
           <button type="button" data-filter="field" aria-pressed="false">{CATEGORIES['field']}</button>
+          <button type="button" data-filter="herb" aria-pressed="false">{CATEGORIES['herb']}</button>
         </div>
       </div>
       <p class="cp-announce" aria-live="polite"></p>

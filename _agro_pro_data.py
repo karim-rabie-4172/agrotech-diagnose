@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-CATEGORIES = {'veg':'خضروات','fruit':'فواكه','field':'محاصيل حقلية'}
+CATEGORIES = {'veg':'خضروات','fruit':'فواكه','field':'محاصيل حقلية','herb':'أعشاب'}
 ARABIC = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
 
 def ar(value): return str(value).translate(ARABIC)
