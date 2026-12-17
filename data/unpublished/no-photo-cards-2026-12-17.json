@@ -2,7 +2,7 @@
  "generated": "2026-12-17",
  "source_commit": "22d752fb",
  "reason": "كروت من غير صور — اتشالت من الموقع المنشور بقرار صاحب المشروع، محفوظة للاسترجاع أول ما تتوفر صور",
- "count": 161,
+ "count": 159,
  "cards": [
   {
    "crop_key": "apple",
@@ -2984,40 +2984,6 @@
    "crop_key": "lettuce",
    "crop": "الخس",
    "card_id": null,
-   "name": "مرض العروق الكبيرة (بيج فين) في الخس",
-   "sec": "viral",
-   "en": "⁦Big vein⁩ — ⁦Mirafiori lettuce big-vein virus⁩ (⁦transmitted by Olpidium brassicae⁩)",
-   "card": {
-    "name": "مرض العروق الكبيرة (بيج فين) في الخس",
-    "crop": "الخس",
-    "sec": "viral",
-    "kind": "مرض فيروسي",
-    "en": "⁦Big vein⁩ — ⁦Mirafiori lettuce big-vein virus⁩ (⁦transmitted by Olpidium brassicae⁩)",
-    "cause": "فيروس بيج فين المحمول في التربة، بينقله فطر تربي (⁦Olpidium brassicae⁩) بيلتصق بجذور الخس.",
-    "symptoms": "عروق الأوراق بتتضخم وتبقى شفافة جدًا (بتتشاف بسهولة لو حطيت الورقة على النور)، والتضخم بيعمل تجعيد وتشوه في باقي الورقة، والنباتات شديدة الإصابة بتتقزم وبتفقد قيمتها التسويقية.",
-    "conditions": "الفيروس محمول في التربة ومعاه الناقل الفطري، فالعدوى بتحصل في الأراضي الموبوءة وبتزيد في الجو البارد الرطب.",
-    "control": "تجنب الأراضي الموبوءة، وأصناف متحملة حيث تتاح، وتحسين الصرف والتهوية، وإدارة التربة بشكل يقلل نشاط الفطر الناقل.",
-    "sources": [
-     {
-      "university": "University of California IPM (UC ANR)",
-      "url": "https://ipm.ucanr.edu/agriculture/lettuce/big-vein"
-     }
-    ],
-    "images": [],
-    "actives": [],
-    "actives_none": "مفيش مستحضر مسجّل في توصيات لجنة المبيدات للمرض ده على الخس.",
-    "img_src": "",
-    "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة جامعة كاليفورنيا المذكورة، وبدون أي معدلات من عندنا.",
-    "img_srcs": [],
-    "img_licenses": [],
-    "reason": "",
-    "shared": ""
-   }
-  },
-  {
-   "crop_key": "lettuce",
-   "crop": "الخس",
-   "card_id": null,
    "name": "عفن الجذور الفليني في الخس",
    "sec": "bacterial",
    "en": "⁦Corky root⁩ — ⁦Rhizomonas suberifaciens⁩",
@@ -3878,38 +3844,6 @@
     "img_srcs": [],
     "img_licenses": [],
     "source": "توصيات لجنة المبيدات 2026 — ملحق المحاصيل الصغيرة (ص 394-401)"
-   }
-  },
-  {
-   "crop_key": "okra",
-   "crop": "البامية",
-   "card_id": null,
-   "name": "لفحة الأزهار والثمار في البامية",
-   "sec": "fungal",
-   "en": "⁦Blossom and fruit blight⁩ — ⁦Choanephora cucurbitarum⁩",
-   "card": {
-    "name": "لفحة الأزهار والثمار في البامية",
-    "crop": "البامية",
-    "sec": "fungal",
-    "kind": "مرض فطري",
-    "en": "⁦Blossom and fruit blight⁩ — ⁦Choanephora cucurbitarum⁩",
-    "cause": "فطر ⁦Choanephora cucurbitarum.⁩ بيهاجم الثمار الصغيرة والأزهار.",
-    "symptoms": "الثمار الصغيرة والأزهار بتتغطى بنمو فطري خيطي كثيف بيديها شكل «اللحية» أو الشعيرات، والأنسجة المصابة بتتحول لمادة طرية متعفنة.",
-    "conditions": "الجو الدافي الرطب بيشجع تطور المرض بشكل واضح، والعدوى بتبدأ من الأزهار الذابلة والأنسجة الرطبة.",
-    "control": "تحسين التهوية وتقليل الرطوبة حول النباتات، وشيل الأزهار والثمار المصابة باستمرار، وجمع الثمار في الوقت المناسب قبل ما تتأثر، والرش بمبيد فطري معتمد للمحصول عند توقع الجو الرطب الدافي.",
-    "sources": [
-     {
-      "university": "Texas A&M AgriLife Extension — Texas Plant Disease Handbook",
-      "url": "https://plantdiseasehandbook.tamu.edu/food-fiber/vegetables/okra/"
-     }
-    ],
-    "images": [],
-    "actives": [],
-    "actives_none": "مفيش مستحضر مسجّل في توصيات لجنة المبيدات للمرض ده على البامية.",
-    "img_src": "",
-    "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة Texas Plant Disease Handbook المذكورة، وبدون أي معدلات من عندنا.",
-    "img_srcs": [],
-    "img_licenses": []
    }
   },
   {
@@ -14221,7 +14155,7 @@
    }
   ]
  },
- "total_archived": 268,
+ "total_archived": 266,
  "crop_page_cards_unusable_image": {
   "reason": "كروت كانت ظاهرة في قسم «أمراض من غير صورة» في صفحات المحاصيل — صورتهم ناقصة أو أقل من 700 بكسل، فاتشالوا من الموقع واتحفظوا هنا",
   "count": 23,
