@@ -488,10 +488,16 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     extra+=group('ملفات أخرى للمحصول',rest,'');
     html+=fold('جدول المبيدات والملفات',extra,'المستحضرات والملفات');
     if(c.images&&c.images.length){
-      html+=fold('صور الآفات','<div class="dis-imgs">'+c.images.map(function(im){
-            return '<figure class="dis-fig"><img src="'+im.src+'" alt="'+esc(im.caption||'')+'" loading="lazy" decoding="async">'
-              +'<figcaption>'+esc(im.caption||'')+'</figcaption></figure>';
-          }).join('')+'</div>',c.images.length+' صورة');
+      var _fig=function(im){return '<figure class="dis-fig"><img src="'+im.src+'" alt="'+esc(im.caption||'')+'" loading="lazy" decoding="async">'
+              +'<figcaption>'+esc(im.caption||'')+'</figcaption></figure>';};
+      var _big=c.images.slice(0,2), _small=c.images.slice(2);
+      var _gal='<div class="dis-imgs">'+_big.map(_fig).join('')+'</div>';
+      if(_small.length){
+        _gal+='<div class="dis-strip">'+_small.map(function(im){
+          return '<a class="dis-thumb" href="'+im.src+'" target="_blank" rel="noopener"><img src="'+im.src+'" alt="'+esc(im.caption||'')+'" loading="lazy" decoding="async"></a>';
+        }).join('')+'</div>';
+      }
+      html+=fold('صور الآفات',_gal,c.images.length+' صورة');
     }
     html+=fold('الحشائش والمكافحة',weedsSection(c),'');
     var tools=fold('أدوات المحصول','<div class="calc-card"><p style="margin:0 0 12px">احسب كمية المبيد للتنك وآخر يوم حصاد للمحصول ده.</p>'
