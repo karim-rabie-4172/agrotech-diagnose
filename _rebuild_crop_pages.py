@@ -67,10 +67,21 @@ def article(c, color, idx=0):
              '<span class="am-b k">%s</span></div>' % (color, esc(c.get('crop')), esc(c.get('kind')))]
     if c.get('shared'):
         parts.append('<span class="am-b sh">مشترك مع %s</span>' % esc(c['shared']))
+    if (c.get('cause') or '').strip():
+        parts.append('<h4>المسبب</h4><p>%s</p>' % esc(c['cause']).replace('\n', '<br>'))
     if c.get('symptoms'):
         parts.append('<h4>الأعراض</h4><p>%s</p>' % esc(c['symptoms']).replace('\n', '<br>'))
+    if (c.get('conditions') or '').strip():
+        parts.append('<h4>ظروف الإصابة</h4><p>%s</p>' % esc(c['conditions']).replace('\n', '<br>'))
     if c.get('control'):
         parts.append('<h4>المكافحة</h4><p>%s</p>' % esc(c['control']).replace('\n', '<br>'))
+    for _s in (c.get('sources') or []):
+        _u = (_s.get('url') or '').strip()
+        _uni = (_s.get('university') or '').strip()
+        if not _u:
+            continue
+        parts.append('<p class="am-src">المصدر: %s — <a href="%s" dir="ltr" rel="nofollow">%s</a></p>'
+                     % (esc(_uni), esc(_u), esc(_u)))
     parts.append(actives_html(c))
     _nt = (c.get('note') or '').strip()
     if _nt and not _nt.startswith('مفيش مستحضر مسجّل في الأدلة'):
@@ -111,6 +122,9 @@ def main():
         # keep everything up to the first section heading (search box + intro), rebuild the grids
         k = block.find('<h3 class="am-sec-h">')
         head = block if k < 0 else block[:k]
+        _m = re.search(r'(أمراض\s+[^—]{1,40}?\s*—\s*)(\d+)(\s*مرض)', head)
+        if _m and int(_m.group(2)) != len(cards):
+            head = head[:_m.start(2)] + str(len(cards)) + head[_m.end(2):]
         if 'id="am-hash-open"' not in head:
             head += ('<script id="am-hash-open">(function(){function go(){var m=(location.hash||"").replace("#","");'
                      'if(!m)return;var el=document.getElementById(m);if(!el)return;'

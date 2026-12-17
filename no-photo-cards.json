@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:12 EET",
- "total_cards": 2277,
- "no_photo_count": 67,
+ "generated": "2026-12-17 21:16 EET",
+ "total_cards": 2293,
+ "no_photo_count": 83,
  "cards": [
   {
    "id": "arugula-1",
@@ -468,6 +468,54 @@
    "en": "Root-knot nematode"
   },
   {
+   "id": "strawberry-29",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "الساق الحمراء في الفراولة",
+   "sec": "fungal",
+   "en": "⁦Red stele⁩ — ⁦Phytophthora fragariae⁩"
+  },
+  {
+   "id": "strawberry-30",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "ذبول الفيوزاريوم في الفراولة",
+   "sec": "fungal",
+   "en": "⁦Fusarium wilt⁩ — ⁦Fusarium oxysporum f. sp. fragariae⁩"
+  },
+  {
+   "id": "strawberry-31",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "عفن التاج بالفحم (ماكروفومينا) في الفراولة",
+   "sec": "fungal",
+   "en": "⁦Macrophomina crown rot⁩ (⁦charcoal rot⁩) — ⁦Macrophomina phaseolina⁩"
+  },
+  {
+   "id": "strawberry-32",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "ذبول الفرتيسيليوم في الفراولة",
+   "sec": "fungal",
+   "en": "⁦Verticillium wilt⁩ — ⁦Verticillium dahliae⁩"
+  },
+  {
+   "id": "strawberry-33",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "عفن الثمار بالميوكور في الفراولة",
+   "sec": "fungal",
+   "en": "⁦Mucor fruit rot⁩ — ⁦Mucor spp.⁩ (⁦M. mucedo⁩, ⁦M. piriformis⁩)"
+  },
+  {
+   "id": "strawberry-34",
+   "crop": "الفراولة",
+   "crop_key": "strawberry",
+   "name": "تبقع أوراق الفراولة (زيشيا)",
+   "sec": "fungal",
+   "en": "⁦Strawberry leaf blotch⁩ — ⁦Zythia fragariae⁩"
+  },
+  {
    "id": "sugarbeet-23",
    "crop": "بنجر السكر",
    "crop_key": "sugarbeet",
@@ -533,11 +581,91 @@
   },
   {
    "id": "zucchini-24",
-   "crop": "zucchini",
+   "crop": "الكوسة",
    "crop_key": "zucchini",
    "name": "نقص الزنك في الكوسة",
    "sec": "deficiency",
    "en": "Zinc deficiency (Zn)"
+  },
+  {
+   "id": "zucchini-28",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "التبقع الزاوي البكتيري في القرعيات",
+   "sec": "bacterial",
+   "en": "⁦Angular leaf spot⁩ — ⁦Pseudomonas syringae pv. lachrymans⁩"
+  },
+  {
+   "id": "zucchini-29",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "العفن الفحمي (ماكروفومينا) في القرعيات",
+   "sec": "fungal",
+   "en": "⁦Charcoal rot⁩ — ⁦Macrophomina phaseolina⁩"
+  },
+  {
+   "id": "zucchini-30",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "اصفرار القرعيات المنقول بالمن",
+   "sec": "viral",
+   "en": "⁦Cucurbit aphid-borne yellows⁩ — ⁦CABYV⁩ (⁦Polerovirus⁩)"
+  },
+  {
+   "id": "zucchini-31",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "تقزم واصفرار القرعيات",
+   "sec": "viral",
+   "en": "⁦Cucurbit yellow stunting disorder⁩ — ⁦CYSDV⁩ (⁦Crinivirus⁩, ⁦Closteroviridae⁩)"
+  },
+  {
+   "id": "zucchini-32",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "تجعد القمة في القرعيات",
+   "sec": "viral",
+   "en": "⁦Curly top⁩ — ⁦Beet curly top virus⁩"
+  },
+  {
+   "id": "zucchini-33",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "عفن التاج والقدم الفيوزاريومي في الكوسة",
+   "sec": "fungal",
+   "en": "⁦Fusarium crown and foot rot⁩ — ⁦Fusarium solani f. sp. cucurbitae⁩"
+  },
+  {
+   "id": "zucchini-34",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "الذبول المفاجئ في القرعيات",
+   "sec": "fungal",
+   "en": "⁦Sudden wilt⁩ — ⁦Pythium spp.⁩, ⁦Acremonium sp.⁩, ⁦Rhizopycnis sp.⁩"
+  },
+  {
+   "id": "zucchini-35",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "ذبول الفرتيسيليوم في القرعيات",
+   "sec": "fungal",
+   "en": "⁦Verticillium wilt⁩ — ⁦Verticillium dahliae⁩"
+  },
+  {
+   "id": "zucchini-36",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "فيروسات البوتي في القرعيات (موزاييك الكوسة الأصفر وموزاييك البطيخ)",
+   "sec": "viral",
+   "en": "⁦Potyviruses⁩ — ⁦Zucchini yellow mosaic virus⁩ (⁦ZYMV⁩), ⁦Watermelon mosaic virus⁩ (⁦WMV⁩), ⁦Papaya ringspot virus⁩ (⁦PRSV⁩)"
+  },
+  {
+   "id": "zucchini-37",
+   "crop": "الكوسة",
+   "crop_key": "zucchini",
+   "name": "موزاييك الكوسة (فيروس موزاييك القرع)",
+   "sec": "viral",
+   "en": "⁦Squash mosaic virus⁩ (⁦SqMV⁩)"
   }
  ],
  "crop_page_cards_without_photo_count": 105,
