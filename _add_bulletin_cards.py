@@ -41,6 +41,16 @@ def card_blob(card):
                         ('id', 'name_ar', 'name_en', 'kind', 'sec', 'pathogen', 'cause')))
 
 
+DEFAULT_NOTE = 'المستحضرات والجرعات كما وردت في النشرة.'
+
+
+def _card_note(card):
+    n = (card.get('note') or '').strip()
+    if n and n != DEFAULT_NOTE:
+        return n
+    return (card.get('control_note') or card.get('img_note') or n or DEFAULT_NOTE)
+
+
 def is_parasitic_weed(card):
     return bool(re.search(r'orobanche|هالوك|cuscuta|حامول|striga|هالوك', card_blob(card)))
 
@@ -304,7 +314,7 @@ def main():
             'cause': card.get('cause', ''),
             'control': card.get('control', ''),
             'actives': card.get('actives') or ([] if card.get('control_note') else parse_actives(card.get('control'))),
-            'note': card.get('note') or card.get('control_note') or 'المستحضرات والجرعات كما وردت في النشرة.',
+            'note': _card_note(card),
             'images': images_rel,
             'img_src': src_line,
             'img_srcs': per_img_credit(card, len(images_rel), src_line),
