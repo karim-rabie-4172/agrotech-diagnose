@@ -157,7 +157,14 @@ def convert_images(files, out_prefix, rel_dir='images/amrad'):
 
 
 def key_of_crop(crop_ar, index):
-    return crop_key_for(crop_ar, index)
+    k = crop_key_for(crop_ar, index)
+    if k:
+        return k
+    n = norm(crop_ar)
+    for c in index.get('crops', []):
+        if norm(c.get('key') or '') == n:
+            return c['key']
+    return None
 
 
 def per_img_credit(card, n, fallback):
