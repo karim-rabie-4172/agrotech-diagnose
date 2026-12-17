@@ -218,6 +218,10 @@
       }
       var line = document.getElementById('am-total');
       if (line) line.textContent = 'اختار المحصول — ' + (idx.crops ? idx.crops.length : '') + ' محصول — ' + total + ' كارت مرض';
+      var intro = document.getElementById('am-intro-total');
+      if (intro && total) intro.textContent = String(total).replace(/[0-9]/g, function (d) {
+        return '٠١٢٣٤٥٦٧٨٩'[d];
+      });
     }).catch(function () {});
 
   }
