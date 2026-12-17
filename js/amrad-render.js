@@ -112,12 +112,15 @@
       : '<p class="fg-note">' + esc(c.note) + '</p>';
     if (_c0) {
       var credLines = ims.map(function (x, n) {
-        var label = ims.length > 1 ? 'صورة ' + (n + 1) : 'مصدر الصورة';
-        var txt = String(cred(n)).replace(/^المصدر:\s*/, '');
-        return '<div style="margin-top:6px">' +
-          '<b style="display:block;color:#2A6B2C;font-size:11px">' + esc(label) + '</b>' +
-          '<span dir="ltr" style="display:block;text-align:left;unicode-bidi:plaintext;font-size:11px;color:#5a6b62;line-height:1.85">' + esc(txt) + '</span>' +
-          '</div>';
+        var raw = String(cred(n) || '').replace(/\s+/g, ' ').trim();
+        var cap = '', src = raw;
+        var mm = raw.match(/^(.*?)\s*المصدر\s*:\s*(.+)$/);
+        if (mm) { cap = mm[1].trim(); src = mm[2].trim(); }
+        var line = '<div style="margin-top:6px">' +
+          '<b style="display:block;color:#2A6B2C;font-size:11px">' + esc(ims.length > 1 ? 'صورة ' + (n + 1) : 'مصدر الصورة') + '</b>';
+        if (cap) line += '<span dir="rtl" style="display:block;text-align:right;font-size:11.5px;color:#3d4a3f;line-height:1.8">' + esc(cap) + '</span>';
+        line += '<span dir="ltr" style="display:block;text-align:left;unicode-bidi:plaintext;font-size:11px;color:#5a6b62;line-height:1.8">' + esc(src) + '</span></div>';
+        return line;
       }).join('');
       h += '<div class="fg-src am-src" style="margin-top:12px;padding-top:8px;border-top:1px solid #e4e9dd">' +
         '<b style="display:block;color:#1E4620;font-size:11.5px;margin-bottom:2px">مصدر الصور</b>' + credLines + '</div>';
