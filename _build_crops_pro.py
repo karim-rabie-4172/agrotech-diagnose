@@ -35,6 +35,9 @@ for i, c in enumerate(crops):
       </a></li>''')
 
 shell = Path('crops.html').read_text(encoding='utf-8')
+if '</head>' not in shell:
+    # crops.html ممكن يوصل من غير </head> (ملف قيد الإصلاح) — بنقفله قبل <body> بدل ما البناء يقع
+    shell = re.sub(r'<body', '</head>\n<body', shell, count=1, flags=re.I) if re.search(r'<body', shell, re.I) else shell + '</head>'
 head, rest = shell.split('</head>', 1)
 header = re.search(r'<header\b[^>]*>.*?</header>', rest, re.S).group()
 footer = re.search(r'<div class="tb tb-bot">.*?(?=<div class="drw")', rest, re.S).group().strip()
