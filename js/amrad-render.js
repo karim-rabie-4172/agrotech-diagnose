@@ -44,7 +44,7 @@
   function whyOf(name) {
     return WHY[norm(name)] === 'notfound'
       ? '<span class="am-noimg-why notfound">مفيش صورة مطابقة</span>'
-      : '<span class="am-noimg-why searching">تحت البحث</span>';
+      : '<span class="am-noimg-why searching">صورة قيد التوثيق</span>';
   }
 
   function shareURL(c, cid) {

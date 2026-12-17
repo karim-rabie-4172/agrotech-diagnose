@@ -35,7 +35,7 @@
     var why = (WHY && WHY[norm(card.getAttribute('data-name'))]) || 'searching';
     var sp = document.createElement('span');
     sp.className = 'am-noimg-why ' + (why === 'notfound' ? 'notfound' : 'searching');
-    sp.textContent = why === 'notfound' ? 'مفيش صورة مطابقة' : 'تحت البحث';
+    sp.textContent = why === 'notfound' ? 'مفيش صورة مطابقة' : 'صورة قيد التوثيق';
     return sp;
   }
 
