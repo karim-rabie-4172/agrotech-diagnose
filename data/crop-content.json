@@ -8534,7 +8534,11 @@
      "actives": [],
      "text": "مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش — المعدل وفترة الأمان بيتحددوا من المستحضر المسجّل على محصولك في الجدول فوق."
-    }
+    },
+    "img2": "images/amrad/mango-البياض-الدقيقي-2.webp",
+    "img2_source": "المصدر: Bugwood.org — جامعة جورجيا (UGA) — https://www.invasive.org/browse/detail.cfm?imgnum=5572847",
+    "img3": "images/amrad/mango-البياض-الدقيقي-3.webp",
+    "img3_source": "المصدر: Bugwood.org — جامعة جورجيا (UGA) — https://www.invasive.org/browse/detail.cfm?imgnum=5627185"
    },
    {
     "id": "الحشائش-الحوليه-عريضه-الاوراق",
@@ -56820,7 +56824,9 @@
     "img4": "images/amrad/sugarbeet-تبقع-الاوراق-2.webp",
     "img4_source": "المصدر: جامعة ولاية يوتا (USU Extension) — https://extension.usu.edu/planthealth/ipm/notes_ag/veg-cercospora-leaf-spot.php",
     "img5": "images/amrad/sugarbeet-تبقع-الاوراق-3.webp",
-    "img5_source": "المصدر: جامعة ولاية يوتا (USU Extension) — https://extension.usu.edu/planthealth/ipm/notes_ag/veg-cercospora-leaf-spot.php"
+    "img5_source": "المصدر: جامعة ولاية يوتا (USU Extension) — https://extension.usu.edu/planthealth/ipm/notes_ag/veg-cercospora-leaf-spot.php",
+    "img6": "images/amrad/guava-تبقع-الاوراق-2.webp",
+    "img6_source": "المصدر: Bugwood.org — جامعة جورجيا (UGA) — https://www.invasive.org/browse/detail.cfm?imgnum=5267100"
    },
    {
     "id": "صانعات-الانفاق",
@@ -146376,9 +146382,9 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "images/disease-crops/guava-leaf-spot.jpg",
+    "img": "images/guava-leaf-spot-ugv.jpg",
     "img_source": "المصدر: جامعة القرية العالمية (University of Global Village)، مجموعة صور أمراض أوراق الجوافة، صورة لتبقع الأوراق، رخصة CC BY 4.0؛ https://data.mendeley.com/datasets/cc3rttngdr/3 ؛ https://creativecommons.org/licenses/by/4.0/",
-    "img_page": 9,
+    "img_page": "",
     "imgs": [
      {
       "src": "images/disease-crops/guava-leaf-spot.jpg",
@@ -146537,9 +146543,20 @@
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
     },
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
-    "img2": "images/guava-leaf-spot-ugv.jpg",
-    "img2_source": "المصدر: جامعة القرية العالمية (University of Global Village)، مجموعة صور أمراض أوراق الجوافة، صورة لتبقع الأوراق، رخصة CC BY 4.0؛ https://data.mendeley.com/datasets/cc3rttngdr/3 ؛ https://creativecommons.org/licenses/by/4.0/",
-    "img2_page": ""
+    "img2": null,
+    "img2_source": null,
+    "img2_page": null,
+    "img3": null,
+    "img3_source": null,
+    "img3_page": null,
+    "img4": null,
+    "img4_source": null,
+    "img4_page": null,
+    "img5": null,
+    "img5_source": null,
+    "img5_page": null,
+    "img6": "images/amrad/guava-تبقع-الاوراق-2.webp",
+    "img6_source": ""
    },
    {
     "id": "حلم-صدا-اوراق-الجوافه",
@@ -154341,7 +154358,7 @@
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
     "img": "images/disease-crops/pomegranate-fruit-rot.jpg",
-    "img2": "",
+    "img2": "images/amrad/pomegranate-عفن-الثمار-2.webp",
     "img3": "",
     "img_source": "UF/IFAS Extension — Diseases of Pomegranate (Punica granatum) in Florida (PP349، مراجعة 2024)",
     "img_page": 2,
@@ -154493,7 +154510,8 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "img2_source": "المصدر: Bugwood.org — جامعة جورجيا (UGA) — https://www.invasive.org/browse/detail.cfm?imgnum=5605345"
    },
    {
     "id": "انشقاق-الثمار",
@@ -154910,11 +154928,11 @@
     },
     "control_extra": [],
     "products_note": "مفيش أي مبيد فطري مسجل على المحصول ده في كتاب التوصيات (لجنة المبيدات 2026)، فالمكافحة زراعية وحيوية أولا.",
-    "img": "images/amrad/pomegranate-cercospora.webp",
+    "img": "",
     "img2": "",
-    "img3": "",
-    "img_source": "المصدر: Florida Division of Plant Industry , Florida Department of Agriculture and Consumer Services, Bugwood.org / PlantVillage – Penn State · صفحة المصدر",
-    "img_page": "",
+    "img3": null,
+    "img_source": null,
+    "img_page": null,
     "symptoms_source": "",
     "differ": "الفرق عن الأنثراكنوز: التبقع بقع ميتة رمادية أو بنية بحدود واضحة من غير مراكز برتقالية ولا تعفن غائر في الثمرة.",
     "imgs": [
@@ -155074,7 +155092,19 @@
      ],
      "text": "المواد دي من مجموعات FRAC/IRAC/HRAC ومسجلة على المرض ده في كتاب لجنة المبيدات 2026 على المحاصيل المذكورة جنب كل مادة.",
      "note": "التسجيل على المحصول ده لازم يتأكد من الملصق قبل الرش."
-    }
+    },
+    "img2_source": null,
+    "img2_page": null,
+    "img3_source": null,
+    "img3_page": null,
+    "img4": null,
+    "img4_source": null,
+    "img4_page": null,
+    "img5": null,
+    "img5_source": null,
+    "img5_page": null,
+    "img6": "images/amrad/pomegranate-تبقع-الاوراق-2.webp",
+    "img6_source": ""
    },
    {
     "id": "الحشرات-القشرية",
