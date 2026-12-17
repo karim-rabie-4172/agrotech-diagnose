@@ -1202,6 +1202,8 @@ def build(key):
                 page = page.replace(_mk, _frag + _mk, 1)
             elif '<details class="t-fold" open>' in page:
                 page = page.replace('<details class="t-fold" open>', _frag + '<details class="t-fold" open>', 1)
+            elif '<footer' in page:
+                page = page.replace('<footer', '\n<section class="t-sec" id="diseases"><div class="w">' + _frag + '</div></details></div></section>\n<footer', 1)
             _aid = 'amrad-crop-%s' % key
             if '<nav class="t-nav">' in page and ('href="#%s"' % _aid) not in page:
                 page = page.replace('<nav class="t-nav">', '<nav class="t-nav"><a href="#%s" style="color:#0b2e22;font-weight:900">الأمراض</a>' % _aid, 1)
