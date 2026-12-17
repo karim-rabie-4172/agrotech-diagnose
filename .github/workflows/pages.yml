@@ -64,6 +64,7 @@ jobs:
           python3 _add_agro7.py
           python3 _add_agro8.py
           python3 _add_agro9.py
+          python3 _add_agro10.py
           python3 _add_srcset.py .
           python3 _link_pro_pages.py .
           python3 _add_canonical.py .
