@@ -301,7 +301,7 @@ def main():
             'symptoms': card.get('symptoms', ''),
             'cause': card.get('cause', ''),
             'control': card.get('control', ''),
-            'actives': card.get('actives') or parse_actives(card.get('control')),
+            'actives': card.get('actives') or ([] if card.get('control_note') else parse_actives(card.get('control'))),
             'note': card.get('note') or card.get('control_note') or 'المستحضرات والجرعات كما وردت في النشرة.',
             'images': images_rel,
             'img_src': src_line,
