@@ -564,192 +564,6 @@
   "src_id": "wheat_black_rust"
  },
  {
-  "name": "الصدأ الأصفر المخطط",
-  "crop": "القمح",
-  "sec": "fungal",
-  "kind": "مرض فطري",
-  "shared": "",
-  "reason": "",
-  "en": "Stripe rust / Yellow rust",
-  "symptoms": "بثرات صفراء (يوريديا) طالعة من الورقة ومرتبة في خطوط طولية على طول النصل، ومن هنا جاله اسم «المخطط». في المراحل المبكرة ممكن الخطوط ماتبانش، وتشوف بثرات صفراء متفرقة بس. في الإصابة الشديدة بيثمر على السنابل كمان (قنابع وسفا).",
-  "control": "أصناف مقاومة للصدأ، زراعة في الميعاد، والتخلص من العوائل البديلة (Mahonia والبرباريس) حوالين الحقل، ومتابعة الحقل أسبوعياً من أول التفريع.",
-  "actives": [
-   {
-    "trade": "مومينتوس",
-    "actives": "فلوزينام + تيبوكونازول — Fluazinam + Tebuconazole",
-    "rate": "400 سم3/فدان",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "مونتورو",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "40 سم3/100 لتر ماء",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "إند-راست",
-    "actives": "سيبروكونازول — Cyproconazole",
-    "rate": "50 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "اكس- سرتوجن",
-    "actives": "بيراكلوستروبين + بروبيكونازول — Pyraclostrobin + Propiconazole",
-    "rate": "40 سم3/100 لتر ماء",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "بروباز",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "بينوزد",
-    "actives": "بروبيكونازول + أزوكسيستروبين — Propiconazole + Azoxystrobin",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "تلت",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "تلتزول",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "تندرو إكس",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "50 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "ديفيد يند اكسرتمي",
-    "actives": "ميتالاكسيل-إم — Metalaxyl-M",
-    "rate": "",
-    "phi": "120 يوم"
-   },
-   {
-    "trade": "زولفانيل",
-    "actives": "بروبيكونازول + أزوكسيستروبين — Propiconazole + Azoxystrobin",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "ستار- إكس",
-    "actives": "بيكوكسيستروبين + تريفوكسيستروبين — Picoxystrobin + Trifloxystrobin",
-    "rate": "250 سم3/فدان",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "كانزا براند",
-    "actives": "ديفينوكونازول + فلوديوكسونيل — Difenoconazole + Fludioxonil",
-    "rate": "2سم/3كجم تقاوى",
-    "phi": "110 يوم"
-   },
-   {
-    "trade": "كانزابر يس",
-    "actives": "بيكوكسيستروبين — Picoxystrobin",
-    "rate": "200 سم3/فدان",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "كانزازول",
-    "actives": "أزوكسيستروبين + سيبروكونازول — Azoxystrobin + Cyproconazole",
-    "rate": "300 سم3/فدان",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "كروان",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "30 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "كومبيالكت",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "كينول",
-    "actives": "بروبيكونازول + ديفينوكونازول — Propiconazole + Difenoconazole",
-    "rate": "25 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "ليدر",
-    "actives": "بروكلوراز — Prochloraz",
-    "rate": "400 سم3/فدان",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "ليكوبار",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "50 سم3/100 لتر ماء",
-    "phi": "30 يوم"
-   },
-   {
-    "trade": "ميكوزوالن",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "30 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   },
-   {
-    "trade": "مينارا",
-    "actives": "سيبروكونازول + بروبيكونازول — Cyproconazole + Propiconazole",
-    "rate": "200 سم3/فدان",
-    "phi": "42 يوم"
-   },
-   {
-    "trade": "نصرزول",
-    "actives": "بروبيكونازول — Propiconazole",
-    "rate": "30 سم3/100 لتر ماء",
-    "phi": "35 يوم"
-   }
-  ],
-  "note": "",
-  "images": [
-   "images/amrad/amrad-ref-wheat-123-1.webp",
-   "images/amrad/amrad-ref-wheat-123-2.webp",
-   "images/amrad/amrad-ref-wheat-123-3.webp",
-   "images/amrad/amrad-ref-wheat-123-4.webp",
-   "images/amrad/amrad-ref-wheat-123-5.webp",
-   "images/amrad/amrad-ref-wheat-123-6.webp",
-   "images/amrad/amrad-ref-wheat-123-7.webp",
-   "images/amrad/amrad-ref-wheat-123-8.webp",
-   "images/amrad/wheat_yellow_rust.webp"
-  ],
-  "img_src": "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-  "img_srcs": [
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
-   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)"
-  ],
-  "img_licenses": [
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   "",
-   ""
-  ]
- },
- {
   "name": "الصدأ البني",
   "crop": "القمح",
   "sec": "fungal",
@@ -1128,7 +942,17 @@
    "images/amrad/amrad-wheat-01-stripe-rust-3.webp",
    "images/amrad/amrad-wheat-b1-w15-stripe-rust-yellow-1.webp",
    "images/amrad/amrad-wheat-b1-w15-stripe-rust-yellow-2.webp",
-   "images/amrad/amrad-wheat-b1-w15-stripe-rust-yellow-3.webp"
+   "images/amrad/amrad-wheat-b1-w15-stripe-rust-yellow-3.webp",
+   "images/amrad/wheat-wheat-yellow-rust-01.webp",
+   "images/amrad/amrad-ref-wheat-123-1.webp",
+   "images/amrad/amrad-ref-wheat-123-2.webp",
+   "images/amrad/amrad-ref-wheat-123-3.webp",
+   "images/amrad/amrad-ref-wheat-123-4.webp",
+   "images/amrad/amrad-ref-wheat-123-5.webp",
+   "images/amrad/amrad-ref-wheat-123-6.webp",
+   "images/amrad/amrad-ref-wheat-123-7.webp",
+   "images/amrad/amrad-ref-wheat-123-8.webp",
+   "images/amrad/wheat_yellow_rust.webp"
   ],
   "img_src": "المصدر: Wheat Disease Identification (K-State MF2994) — ص15 · Field Guide to Wheat Disease Identification (PNW 698) — ص4",
   "img_srcs": [
@@ -1137,7 +961,17 @@
    "المصدر: Wheat Disease Identification (K-State MF2994) — ص15 · Field Guide to Wheat Disease Identification (PNW 698) — ص4",
    "المصدر: باجوود (Bugwood.org) — تصوير: Howard F. Schwartz — الرخصة: CC BY 3.0 US / CC BY-NC 3.0 US",
    "المصدر: باجوود (Bugwood.org) — تصوير: Howard F. Schwartz — الرخصة: CC BY 3.0 US / CC BY-NC 3.0 US",
-   "المصدر: باجوود (Bugwood.org) — تصوير: Howard F. Schwartz — الرخصة: CC BY 3.0 US / CC BY-NC 3.0 US"
+   "المصدر: باجوود (Bugwood.org) — تصوير: Howard F. Schwartz — الرخصة: CC BY 3.0 US / CC BY-NC 3.0 US",
+   "المصدر: مادة علمية: زراعة القمح في الأراضي القديمة، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي، ص26",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)",
+   "المصدر: Stripe Rust Image Gallery — Washington State University (striperust.wsu.edu)"
   ],
   "img_licenses": [
    "",
@@ -1145,7 +979,17 @@
    "",
    "CC BY 3.0 US / CC BY-NC 3.0 US (Bugwood Image Usage)",
    "CC BY 3.0 US / CC BY-NC 3.0 US (Bugwood Image Usage)",
-   "CC BY 3.0 US / CC BY-NC 3.0 US (Bugwood Image Usage)"
+   "CC BY 3.0 US / CC BY-NC 3.0 US (Bugwood Image Usage)",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
   ]
  },
  {
@@ -3463,82 +3307,6 @@
    "© WSU Extension - used with credit",
    "© WSU Extension - used with credit"
   ]
- },
- {
-  "name": "الصدأ الأصفر (الصدأ المخطط)",
-  "crop": "القمح",
-  "sec": "fungal",
-  "kind": "مرض فطري",
-  "en": "Yellow (stripe) rust — مرض فطري — النشرة لا تذكر الاسم العلمي للفطر",
-  "symptoms": "هو أخطر الأصداء الثلاثة، وتظهر أعراضه خلال شهر يناير على شكل بثرات مسحوقية (بقع صغيرة صفراء) مرتبة في خطوط طولية مع محور الورقة ومتوازية، وتظهر الإصابة على الأوراق والأغماد والقنابع على السنابل، وعند مسح الأوراق بالأصابع تظهر بودرة صفراء اللون على الأصابع، وفي نهاية الموسم أو عند اشتداد الحرارة يتحول اللون الأصفر إلى اللون الأسود اللامع، ويُناسب المرض درجات الحرارة المنخفضة من 6 إلى 12 درجة مئوية ليلاً ومن 12 إلى 18 درجة نهاراً، مع الرطوبة العالية، بحيث يكون الفرق بين درجات حرارة الليل والنهار كبيراً، ولذلك ينتشر المرض في مناطق شمال ووسط الدلتا بكثرة عن المناطق الأخرى، إلا أنه في الآونة الأخيرة ظهرت سلالات جديدة للفطر تتحمل درجات الحرارة العالية وأصبح المرض ينتشر في مجال أوسع من درجات الحرارة لذا يظهر في شمال البلاد وجنوبها.",
-  "cause": "",
-  "control": "أفضل طرق المكافحة هي زراعة الأصناف المقاومة المُوصى بها واتباع السياسة الصنفية بزراعة الصنف المُوصى به في كل منطقة، وعند ظهور الإصابة بأمراض الأصداء يجب سرعة إجراء الرش لمنع انتشار المرض، خاصة في الإصابات المبكرة بأحد المبيدات المسجلة والموصى بها بالجدول التالي:\n• أوبرا SE 18.3% — 500 سم3 للفدان\n• بيلزول EC 25% — 200 سم3 للفدان\n• تلت EC 25% — 25 سم3 لكل 100 لتر ماء\n• كروان EC 25% — 30 سم3 لكل 100 لتر ماء\n• كينول EC 25% — 25 سم3 لكل 100 لتر ماء\n• مينارا EC 41% — 200 سم3 للفدان\n• مونتورو EC 30% — 40 سم3 لكل 100 لتر ماء\n• نصرزول EC 25% — 30 سم3 لكل 100 لتر ماء\n\nالمادة الفعالة وفترة الأمان لكل مبيد — من توصيات لجنة المبيدات الزراعية ٢٠٢٤، جدول الصدأ الأصفر المخطط في القمح، ص ٣٤:\n• تلت EC 25% — Propiconazole — ٢٥ سم³/١٠٠ لتر ماء — فترة أمان ٣٠ يوماً\n• كروان EC 25% — Propiconazole — ٣٠ سم³/١٠٠ لتر ماء — فترة أمان ٣٥ يوماً\n• كينول EC 25% — Propiconazole — ٢٥ سم³/١٠٠ لتر ماء — فترة أمان ٣٥ يوماً\n• نصرزول EC 25% — Propiconazole — ٣٠ سم³/١٠٠ لتر ماء — فترة أمان ٣٥ يوماً\n• تنتزول EC 25% — Propiconazole — ٢٥ سم³/١٠٠ لتر ماء — فترة أمان ٣٠ يوماً\n• زولفانيل EC 25% — Propiconazole — ٢٥ سم³/١٠٠ لتر ماء — فترة أمان ٣٥ يوماً\n• مونتورو EC 30% — Difenoconazole 15% + Propiconazole 15% — ٤٠ سم³/١٠٠ لتر ماء — فترة الأمان غير محددة في الجدول\n• ليكوبار SE 40% — Azoxystrobin 16% + Propiconazole 24% — ٥٠ سم³/١٠٠ لتر ماء — فترة أمان ٣٠ يوماً\n• سترونج اكس EC 30.4% — Pyraclostrobin 18.7% + Propiconazole 11.7% — ٤٠ سم³/١٠٠ لتر ماء — فترة أمان ٣٠ يوماً\n• مينارا EC 41% — Cyproconazole 16% + Propiconazole 25% — ٢٠٠ سم³/فدان — فترة أمان ٤٢ يوماً\n(أوبرا SE 18.3% وبيلزول EC 25% واردان في نشرة بحوث القمح، ولم أجدهما في جدول لجنة المبيدات ٢٠٢٤، فلم تُذكر لهما مادة فعالة أو فترة أمان.)",
-  "actives": [
-   {
-    "actives": "تلت EC 25% — Propiconazole",
-    "rate": "٢٥ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٠ يوماً"
-   },
-   {
-    "actives": "كروان EC 25% — Propiconazole",
-    "rate": "٣٠ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٥ يوماً"
-   },
-   {
-    "actives": "كينول EC 25% — Propiconazole",
-    "rate": "٢٥ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٥ يوماً"
-   },
-   {
-    "actives": "نصرزول EC 25% — Propiconazole",
-    "rate": "٣٠ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٥ يوماً"
-   },
-   {
-    "actives": "تنتزول EC 25% — Propiconazole",
-    "rate": "٢٥ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٠ يوماً"
-   },
-   {
-    "actives": "زولفانيل EC 25% — Propiconazole",
-    "rate": "٢٥ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٥ يوماً"
-   },
-   {
-    "actives": "مونتورو EC 30% — Difenoconazole 15% + Propiconazole 15%",
-    "rate": "٤٠ سم³/١٠٠ لتر ماء",
-    "phi": "فترة الأمان غير محددة في الجدول"
-   },
-   {
-    "actives": "ليكوبار SE 40% — Azoxystrobin 16% + Propiconazole 24%",
-    "rate": "٥٠ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٠ يوماً"
-   },
-   {
-    "actives": "سترونج اكس EC 30.4% — Pyraclostrobin 18.7% + Propiconazole 11.7%",
-    "rate": "٤٠ سم³/١٠٠ لتر ماء",
-    "phi": "فترة أمان ٣٠ يوماً"
-   },
-   {
-    "actives": "مينارا EC 41% — Cyproconazole 16% + Propiconazole 25%",
-    "rate": "٢٠٠ سم³/فدان",
-    "phi": "فترة أمان ٤٢ يوماً"
-   }
-  ],
-  "note": "المعدلات من نشرة قسم بحوث القمح — وزارة الزراعة؛ المواد الفعالة وفترات الأمان من توصيات لجنة المبيدات الزراعية ٢٠٢٤ ص ٣٤ (جدول الصدأ الأصفر المخطط في القمح). الجدول المصري يفرد الصدأ الأصفر المخطط بالاسم، ونشرة بحوث القمح توصي بنفس المبيدات الثمانية للأصداء الثلاثة.",
-  "images": [
-   "images/amrad/wheat-wheat-yellow-rust-01.webp"
-  ],
-  "img_src": "المصدر: مادة علمية: زراعة القمح في الأراضي القديمة، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي، ص26",
-  "img_srcs": [
-   "المصدر: مادة علمية: زراعة القمح في الأراضي القديمة، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي، ص26"
-  ],
-  "img_licenses": [
-   ""
-  ],
-  "src_line": "المصدر: مادة علمية: زراعة القمح في الأراضي القديمة (أرض الوادي) — قسم بحوث القمح، معهد بحوث المحاصيل الحقلية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي، وزارة الزراعة واستصلاح الأراضي — والمادة الفعالة وفترة الأمان: التوصيات المعتمدة لمكافحة الآفات الزراعية ٢٠٢٤، لجنة مبيدات الآفات الزراعية، وزارة الزراعة واستصلاح الأراضي — صفحة 25-26 — وتوصيات لجنة المبيدات ص ٣٤",
-  "bulletin": true,
-  "src_id": "wheat_yellow_rust"
  },
  {
   "name": "الصدأ البرتقالي (صدأ الأوراق)",
