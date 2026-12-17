@@ -80,7 +80,7 @@
       });
       h += '</tbody></table>';
     } else {
-      h += '<p class="fg-note">مفيش مستحضر مسجّل في الأدلة.</p>';
+      if (!c.bulletin) h += '<p class="fg-note">مفيش مستحضر مسجّل في الأدلة.</p>';
     }
     var mats = (c.materials || []).filter(function (m) { return m && typeof m === 'object'; });
     if (mats.length) {

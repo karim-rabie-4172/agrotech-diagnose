@@ -19,6 +19,9 @@ SECT = ['fungal', 'bacterial', 'viral', 'nematode', 'other', 'insects', 'deficie
 KIND = {'fungal': 'مرض فطري', 'bacterial': 'مرض بكتيري', 'viral': 'مرض فيروسي',
         'nematode': 'نيماتودا', 'other': 'أخرى', 'insects': 'آفة حشرية', 'deficiency': 'نقص عنصر'}
 PHYSIO = 'عيب فسيولوجي'
+ALIAS = {'الذرة الشامية': 'maize', 'الذرة الشاميه': 'maize', 'ذرة شامية': 'maize',
+         'الموالح والحمضيات': 'citrus', 'الحمضيات': 'citrus',
+         'بنجر السكر': 'sugarbeet', 'الفول البلدي': 'faba', 'فول بلدي': 'faba'}
 
 
 def norm(s):
@@ -143,16 +146,16 @@ def convert_images(files, out_prefix, rel_dir='images/amrad'):
 
 
 def key_of_crop(crop_ar, index):
-    for c in index['crops']:
-        if norm(c['ar']) == norm(crop_ar):
-            return c['key']
-    return None
+    return crop_key_for(crop_ar, index)
 
 
 def crop_key_for(crop_ar, index):
     for c in index['crops']:
         if norm(c['ar']) == norm(crop_ar):
             return c['key']
+    for alias, key in ALIAS.items():
+        if norm(alias) == norm(crop_ar):
+            return key
     return None
 
 
@@ -166,6 +169,8 @@ def next_key(crop_ar, page_files):
         if m and norm(m.group(1)) == norm(crop_ar):
             return os.path.basename(f)[len('amrad-crop-'):-len('.html')]
     base = slug(crop_ar)
+    if not re.match(r'^[a-z0-9-]+$', base) or base == 'card':
+        base = 'crop-%d' % (abs(hash(norm(crop_ar))) % 100000)
     return base
 
 
@@ -219,6 +224,7 @@ def main():
     added, updated, touched_crops, new_crops = [], [], set(), []
     pending = {}
     skipped = []
+    merged_names = []
     for card in payload:
         crop_ar = card.get('crop') or ''
         sec = infer_sec(card)
@@ -304,11 +310,20 @@ def main():
                 if norm(c.get('name')) == norm(e['name']):
                     hit = c
                     break
-            if hit is not None and not hit.get('bulletin'):
-                skipped.append(crop_ar + ' — ' + e['name'])
-                continue
             if hit is not None:
-                hit.update(e)
+                merged = dict(hit)
+                merged.update(e)
+                if not e.get('images') and hit.get('images'):
+                    merged['images'] = hit['images']
+                    merged['img_srcs'] = hit.get('img_srcs') or []
+                    merged['img_licenses'] = hit.get('img_licenses') or []
+                    if hit.get('img_src'):
+                        merged['img_src'] = hit['img_src']
+                if not e.get('actives') and hit.get('actives'):
+                    merged['actives'] = hit['actives']
+                merged['bulletin'] = True
+                hit.clear(); hit.update(merged)
+                merged_names.append(crop_ar + ' — ' + e['name'])
             else:
                 cards.append(e)
         json.dump(cards, io.open(cpath, 'w', encoding='utf-8'), ensure_ascii=False)
@@ -357,11 +372,12 @@ def main():
     if added_btns:
         io.open(html_path, 'w', encoding='utf-8').write(html)
 
-    added = [e['name'] for k, v in pending.items() for e in v if (k + ' — ' + e['name']) not in skipped]
+    added = [e['name'] for k, v in pending.items() for e in v]
+    added = [n for n in added if n not in [x.split(' — ')[-1] for x in merged_names]]
     updated = []
     print(json.dumps({'cards_in_file': len(payload), 'added': added, 'updated': updated,
                       'crops': sorted(touched_crops), 'new_crop_buttons': added_btns,
-                      'skipped_existing': skipped,
+                      'merged_existing': merged_names,
                       'total_cards': sum(len(s['cards']) for s in master['sections'])},
                      ensure_ascii=False, indent=1))
     return 0
