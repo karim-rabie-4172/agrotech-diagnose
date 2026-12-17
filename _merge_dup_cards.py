@@ -119,7 +119,9 @@ for f in sorted(glob.glob('data/amrad/*.json')):
         bb = binomials(b)
         target = None
         for o in cards:
-            if o is b or o.get('bulletin'):
+            if o is b:
+                continue
+            if o.get('bulletin') and not o.get('merged_from'):
                 continue
             if key_of(o['name'], crop_ar) == kb and kb:
                 target = o
