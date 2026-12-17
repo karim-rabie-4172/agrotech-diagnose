@@ -572,12 +572,22 @@
    "en": "Zinc deficiency (Zn)"
   }
  ],
- "crop_page_cards_without_photo_count": 107,
+ "crop_page_cards_without_photo_count": 130,
  "crop_page_cards_without_photo": [
+  {
+   "crop_key": "eggplant",
+   "id": "الذبابه-البيضاء",
+   "name": "الذبابة البيضاء"
+  },
   {
    "crop_key": "eggplant",
    "id": "اضرار-مبيدات-الباذنجان",
    "name": "أضرار مبيدات الحشائش"
+  },
+  {
+   "crop_key": "okra",
+   "id": "الذبابه-البيضاء",
+   "name": "الذبابة البيضاء"
   },
   {
    "crop_key": "okra",
@@ -596,6 +606,11 @@
   },
   {
    "crop_key": "pea",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
+  },
+  {
+   "crop_key": "pea",
    "id": "نقص-المغنيسيوم-البازلاء",
    "name": "نقص المغنيسيوم"
   },
@@ -603,6 +618,16 @@
    "crop_key": "onion",
    "id": "الكيميرا-Chimera",
    "name": "الكيميرا (Chimera)"
+  },
+  {
+   "crop_key": "sweetpotato",
+   "id": "colorado_potato_beetle",
+   "name": "خنفساء البطاطس"
+  },
+  {
+   "crop_key": "sweetpotato",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "sweetpotato",
@@ -623,6 +648,11 @@
    "crop_key": "sweetpotato",
    "id": "اضرار-مبيدات-البطاطا",
    "name": "أضرار مبيدات الحشائش"
+  },
+  {
+   "crop_key": "potato",
+   "id": "bacterial_wilt",
+   "name": "الذبول البكتيري"
   },
   {
    "crop_key": "potato",
@@ -651,6 +681,11 @@
   },
   {
    "crop_key": "potato",
+   "id": "دوده-ورق",
+   "name": "دودة ورق"
+  },
+  {
+   "crop_key": "potato",
    "id": "gibberellin-injury",
    "name": "تأثير الجبريلك على الدرنات"
   },
@@ -663,6 +698,11 @@
    "crop_key": "carrot",
    "id": "لفحة-الحرارة-الجزر",
    "name": "لفحة الحرارة"
+  },
+  {
+   "crop_key": "artichoke",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "artichoke",
@@ -681,6 +721,16 @@
   },
   {
    "crop_key": "lettuce",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
+  },
+  {
+   "crop_key": "lettuce",
+   "id": "دودة-ورق-القطن-الخس",
+   "name": "دودة ورق القطن"
+  },
+  {
+   "crop_key": "lettuce",
    "id": "نقص-المغنيسيوم-الخس",
    "name": "نقص المغنيسيوم"
   },
@@ -691,8 +741,18 @@
   },
   {
    "crop_key": "cucumber",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
+  },
+  {
+   "crop_key": "cucumber",
    "id": "نقص-عنصر-الزنك",
    "name": "نقص عنصر الزنك"
+  },
+  {
+   "crop_key": "spinach",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "spinach",
@@ -711,13 +771,38 @@
   },
   {
    "crop_key": "tomato",
+   "id": "colorado_potato_beetle",
+   "name": "خنفساء البطاطس"
+  },
+  {
+   "crop_key": "tomato",
+   "id": "tylcv",
+   "name": "فيروس تجعد ورق الطماطم"
+  },
+  {
+   "crop_key": "tomato",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
+  },
+  {
+   "crop_key": "tomato",
    "id": "ظاهره-فسيولوجيه-تسمي-السوسنه-السحاب",
    "name": "السوسته (السحاب) في الطماطم"
+  },
+  {
+   "crop_key": "tomato",
+   "id": "phytoplasma",
+   "name": "الفيتوبلازما"
   },
   {
    "crop_key": "beans",
    "id": "نقص-المغنيسيوم-الفاصوليا",
    "name": "نقص المغنيسيوم"
+  },
+  {
+   "crop_key": "pepper",
+   "id": "الذبابه-البيضاء",
+   "name": "الذبابة البيضاء"
   },
   {
    "crop_key": "pumpkin",
@@ -728,6 +813,11 @@
    "crop_key": "pumpkin",
    "id": "اضرار-مبيدات-الحشائش-القرع",
    "name": "أضرار مبيدات الحشائش"
+  },
+  {
+   "crop_key": "cauliflower",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "cantaloupe",
@@ -743,6 +833,11 @@
    "crop_key": "cantaloupe",
    "id": "لفحة-الشمس-الكنتالوب",
    "name": "لفحة الشمس على الثمار"
+  },
+  {
+   "crop_key": "zucchini",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "zucchini",
@@ -786,6 +881,11 @@
   },
   {
    "crop_key": "faba",
+   "id": "دودة-ورق-القطن-الفول",
+   "name": "دودة ورق القطن"
+  },
+  {
+   "crop_key": "faba",
    "id": "صانعة-انفاق-الفول",
    "name": "صانعة أنفاق الأوراق"
   },
@@ -798,6 +898,11 @@
    "crop_key": "hibiscus",
    "id": "الذبابة-البيضاء-الكركديه",
    "name": "الذبابة البيضاء"
+  },
+  {
+   "crop_key": "hibiscus",
+   "id": "دودة-ورق-القطن-الكركديه",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "hibiscus",
@@ -818,6 +923,11 @@
    "crop_key": "hibiscus",
    "id": "اضرار-مبيدات-الكركديه",
    "name": "أضرار مبيدات الحشائش"
+  },
+  {
+   "crop_key": "cowpea",
+   "id": "الذبابه-البيضاء",
+   "name": "الذبابة البيضاء"
   },
   {
    "crop_key": "cowpea",
@@ -968,6 +1078,11 @@
    "crop_key": "grape",
    "id": "نقص-المغنيسيوم",
    "name": "نقص المغنيسيوم (اصفرار بين العروق)"
+  },
+  {
+   "crop_key": "strawberry",
+   "id": "دوده-ورق-القطن",
+   "name": "دودة ورق القطن"
   },
   {
    "crop_key": "cherimoya",
