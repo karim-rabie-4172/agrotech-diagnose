@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-17 21:47 EET",
- "total_cards": 2419,
- "no_photo_count": 140,
+ "generated": "2026-12-17 21:48 EET",
+ "total_cards": 2451,
+ "no_photo_count": 172,
  "cards": [
+  {
+   "id": "apple-30",
+   "crop": "التفاح",
+   "crop_key": "apple",
+   "name": "عفن الجذور بالأرميلاريا في التفاح",
+   "sec": "fungal",
+   "en": "⁦Armillaria root rot⁩ (⁦oak root fungus⁩) — ⁦Armillaria mellea⁩"
+  },
+  {
+   "id": "apple-31",
+   "crop": "التفاح",
+   "crop_key": "apple",
+   "name": "لفحة الأزهار البكتيرية في التفاح",
+   "sec": "bacterial",
+   "en": "⁦Bacterial blossom blast of apple⁩ — ⁦Pseudomonas syringae⁩"
+  },
+  {
+   "id": "apple-32",
+   "crop": "التفاح",
+   "crop_key": "apple",
+   "name": "التقرح الأوروبي في التفاح",
+   "sec": "fungal",
+   "en": "⁦European canker of apple⁩ — ⁦Neonectria galligena⁩"
+  },
+  {
+   "id": "apple-33",
+   "crop": "التفاح",
+   "crop_key": "apple",
+   "name": "عفن الجذور والتاج بالفيتوفثورا في التفاح",
+   "sec": "fungal",
+   "en": "⁦Phytophthora root and crown rot of apple⁩"
+  },
   {
    "id": "arugula-1",
    "crop": "الجرجير",
@@ -114,6 +146,134 @@
    "name": "إجهاد الجفاف في الشعير",
    "sec": "other",
    "en": "⁦Drought stress in barley⁩"
+  },
+  {
+   "id": "beans-23",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "هالة البلاك (اللفحة الهالية)",
+   "sec": "bacterial",
+   "en": "⁦Halo blight of beans⁩ — ⁦Pseudomonas syringae pv. phaseolicola⁩"
+  },
+  {
+   "id": "beans-24",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "التبقع البني البكتيري",
+   "sec": "bacterial",
+   "en": "⁦Bacterial brown spot of beans⁩ — ⁦Pseudomonas syringae pv. syringae⁩"
+  },
+  {
+   "id": "beans-25",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "ذبول الفيوزاريوم (اصفرار الفيوزاريوم)",
+   "sec": "fungal",
+   "en": "⁦Fusarium wilt⁩ (⁦Fusarium yellows⁩) ⁦of beans⁩ — ⁦Fusarium oxysporum f. sp. phaseoli⁩"
+  },
+  {
+   "id": "beans-26",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "العفن الأبيض (سكليروتينيا) في الفاصوليا",
+   "sec": "fungal",
+   "en": "⁦White mold of beans⁩ — ⁦Sclerotinia sclerotiorum⁩"
+  },
+  {
+   "id": "beans-27",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "العفن الجنوبي في الفاصوليا",
+   "sec": "fungal",
+   "en": "⁦Southern blight of beans⁩ — ⁦Sclerotium rolfsii⁩"
+  },
+  {
+   "id": "beans-28",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "العفن الفحمي في الفاصوليا",
+   "sec": "fungal",
+   "en": "⁦Charcoal rot of beans⁩ — ⁦Macrophomina phaseolina⁩"
+  },
+  {
+   "id": "beans-29",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "موزايك أصفر الفاصوليا (BYMV)",
+   "sec": "viral",
+   "en": "⁦Bean yellow mosaic virus⁩"
+  },
+  {
+   "id": "beans-30",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "موزايك الخيار في الفاصوليا (CMV)",
+   "sec": "viral",
+   "en": "⁦Cucumber mosaic virus in beans⁩"
+  },
+  {
+   "id": "beans-31",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "كيرلي توب (التجعد البنجري) في الفاصوليا",
+   "sec": "viral",
+   "en": "⁦Curly top of beans⁩ — ⁦Beet curly top virus⁩"
+  },
+  {
+   "id": "beans-32",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "موزايك الألفالفا (النقطة الصفرا) في الفاصوليا",
+   "sec": "viral",
+   "en": "⁦Alfalfa mosaic virus in beans⁩"
+  },
+  {
+   "id": "beans-33",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "عفن البيثيوم (الذبول وعفن الساق) في الفاصوليا",
+   "sec": "fungal",
+   "en": "⁦Pythium disease of beans⁩ — ⁦Pythium aphanidermatum⁩"
+  },
+  {
+   "id": "beans-34",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "الرأس الأصلع (بالدهيد) في الفاصوليا",
+   "sec": "other",
+   "en": "⁦Baldhead of beans⁩ (⁦physiological disorder⁩)"
+  },
+  {
+   "id": "beans-35",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "القطع المبكر (كات أوت) في اللوبيا السودا",
+   "sec": "other",
+   "en": "⁦Early cut out in blackeyes⁩"
+  },
+  {
+   "id": "beans-36",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "لفحة الشمس في الفاصوليا",
+   "sec": "other",
+   "en": "⁦Sunscald of beans⁩"
+  },
+  {
+   "id": "beans-37",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "ضرر الأوزون في الفاصوليا",
+   "sec": "other",
+   "en": "⁦Ozone injury on beans⁩"
+  },
+  {
+   "id": "beans-38",
+   "crop": "الفاصوليا",
+   "crop_key": "beans",
+   "name": "ضرر الريح والبرد والرمل في الفاصوليا",
+   "sec": "other",
+   "en": "⁦Wind⁩, ⁦hail and sand damage on beans⁩"
   },
   {
    "id": "cabbage-34",
@@ -644,6 +804,46 @@
    "en": "⁦Phoma basal rot⁩ — ⁦Phoma exigua⁩"
   },
   {
+   "id": "lettuce-43",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "موزايك الألفالفا في الخس",
+   "sec": "viral",
+   "en": "⁦Lettuce⁩ — ⁦Alfalfa mosaic virus⁩"
+  },
+  {
+   "id": "lettuce-44",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "سمية الأمونيوم في الخس",
+   "sec": "other",
+   "en": "⁦Ammonium toxicity in lettuce⁩"
+  },
+  {
+   "id": "lettuce-45",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "التقزم الأصفر البنجري في الخس",
+   "sec": "viral",
+   "en": "⁦Lettuce⁩ — ⁦Beet yellow stunt virus⁩"
+  },
+  {
+   "id": "lettuce-46",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "كلوروسيس الخس (اصفرار الخس الفيروسي)",
+   "sec": "viral",
+   "en": "⁦Lettuce chlorosis virus⁩"
+  },
+  {
+   "id": "lettuce-47",
+   "crop": "الخس",
+   "crop_key": "lettuce",
+   "name": "موزايك اللفت في الخس",
+   "sec": "viral",
+   "en": "⁦Lettuce⁩ — ⁦Turnip mosaic virus⁩ (⁦TuMV⁩)"
+  },
+  {
    "id": "lupin-1",
    "crop": "الترمس",
    "crop_key": "lupin",
@@ -804,6 +1004,14 @@
    "en": "⁦Charcoal rot⁩ — ⁦Macrophomina phaseolina⁩"
   },
   {
+   "id": "olive-31",
+   "crop": "الزيتون",
+   "crop_key": "olive",
+   "name": "لفحة البوتريوسفيريا في الزيتون",
+   "sec": "fungal",
+   "en": "⁦Botryosphaeria blight of olive⁩ — ⁦Botryosphaeria dothidea⁩"
+  },
+  {
    "id": "onion-44",
    "crop": "البصل",
    "crop_key": "onion",
@@ -866,6 +1074,54 @@
    "name": "نيماتودا تعقد الجذور",
    "sec": "nematode",
    "en": "Root-knot nematode"
+  },
+  {
+   "id": "peach-27",
+   "crop": "الخوخ",
+   "crop_key": "peach",
+   "name": "عفن الجذور بالأرميلاريا في الخوخ",
+   "sec": "fungal",
+   "en": "⁦Armillaria root rot of peach⁩ — ⁦Armillaria mellea⁩"
+  },
+  {
+   "id": "peach-28",
+   "crop": "الخوخ",
+   "crop_key": "peach",
+   "name": "التقرح البكتيري في الخوخ",
+   "sec": "bacterial",
+   "en": "⁦Bacterial canker of peach⁩ — ⁦Pseudomonas syringae⁩"
+  },
+  {
+   "id": "peach-29",
+   "crop": "الخوخ",
+   "crop_key": "peach",
+   "name": "التدرن التاجي (كراون جال) في الخوخ",
+   "sec": "bacterial",
+   "en": "⁦Crown gall of peach⁩ — ⁦Agrobacterium tumefaciens⁩"
+  },
+  {
+   "id": "peach-30",
+   "crop": "الخوخ",
+   "crop_key": "peach",
+   "name": "عفن الجاكيت في الخوخ",
+   "sec": "fungal",
+   "en": "⁦Jacket rot of peach⁩"
+  },
+  {
+   "id": "peach-31",
+   "crop": "الخوخ",
+   "crop_key": "peach",
+   "name": "عفن الثمار الناضجة في الخوخ",
+   "sec": "fungal",
+   "en": "⁦Ripe fruit rot of peach⁩ — ⁦Monilinia and Botrytis⁩"
+  },
+  {
+   "id": "peach-32",
+   "crop": "الخوخ",
+   "crop_key": "peach",
+   "name": "ذبول الفرتيسيليوم في الخوخ",
+   "sec": "fungal",
+   "en": "⁦Verticillium wilt of peach⁩ — ⁦Verticillium dahliae⁩"
   },
   {
    "id": "pear-34",
