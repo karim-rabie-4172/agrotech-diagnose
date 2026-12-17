@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""srcset للصور الكبيرة في صفحات المحاصيل وصفحة photos.
+"""srcset لكل صور صفحات المحاصيل وصفحة photos (360/480/640 + الأصل).
 
 Idempotent.
 Usage: python3 _add_srcset.py [root]
@@ -13,10 +13,29 @@ import sys
 
 from PIL import Image
 
-MIN = 80_000
-SMALL_W = 480
-MID_W = 640
+MIN = 25_000
+W360 = 360
+W480 = 480
+W640 = 640
 SIZES = '(max-width:699px) 92vw, 430px'
+
+
+def make_var(p, width, quality=70):
+    base = os.path.splitext(p)[0]
+    out = '%s-%d.webp' % (base, width)
+    if os.path.exists(out):
+        return out
+    try:
+        with Image.open(p) as im:
+            im = im.convert('RGB')
+            w, h = im.size
+            if w <= width:
+                return None
+            im.resize((width, max(1, round(h * width / float(w)))), Image.LANCZOS).save(
+                out, 'WEBP', quality=quality, method=6)
+        return out
+    except Exception:
+        return None
 
 
 def main():
@@ -33,8 +52,6 @@ def main():
         def repl(m):
             nonlocal made, tagged
             tag = m.group(0)
-            if 'srcset=' in tag:
-                return tag
             src = re.search(r'src="([^"]+)"', tag)
             if not src:
                 return tag
@@ -43,35 +60,27 @@ def main():
                 return tag
             if os.path.getsize(p) <= MIN:
                 return tag
-            base, ext = os.path.splitext(p)
-            small = base + '-480.webp'
-            if not os.path.exists(small):
-                try:
-                    im = Image.open(p).convert('RGB')
+            try:
+                with Image.open(p) as im:
                     w, h = im.size
-                    if w <= SMALL_W:
-                        return tag
-                    im = im.resize((SMALL_W, round(h * SMALL_W / w)), Image.LANCZOS)
-                    im.save(small, 'WEBP', quality=70, method=6)
-                    made += 1
-                except Exception:
-                    return tag
-            tagged += 1
-            mid = base + '-640.webp'
-            if not os.path.exists(mid):
-                try:
-                    im = Image.open(p).convert('RGB')
-                    w, h = im.size
-                    if w > MID_W:
-                        im.resize((MID_W, round(h * MID_W / w)), Image.LANCZOS).save(mid, 'WEBP', quality=72, method=6)
+            except Exception:
+                return tag
+            if w <= W360:
+                return tag
+            parts = []
+            for width, q in ((W640, 72), (W480, 70), (W360, 68)):
+                v = make_var(p, width, q)
+                if v:
+                    if not os.path.exists(v):
                         made += 1
-                except Exception:
-                    mid = None
-            if mid and os.path.exists(mid):
-                add = ' srcset="%s 900w, %s 640w, %s 480w" sizes="%s"' % (p, mid, small, SIZES)
-            else:
-                add = ' srcset="%s 900w, %s 480w" sizes="%s"' % (p, small, SIZES)
-            return tag[:-1] + add + '>'
+                    parts.append('%s %dw' % (v, width))
+            if not parts:
+                return tag
+            ss = ', '.join(parts + ['%s %dw' % (p, w)])
+            new = re.sub(r'\s+srcset="[^"]*"', '', tag)
+            new = re.sub(r'\s+sizes="[^"]*"', '', new)
+            tagged += 1
+            return new[:-1].rstrip() + ' srcset="%s" sizes="%s">' % (ss, SIZES)
 
         s = re.sub(r'<img\b[^>]*>', repl, s)
         if s != orig:
