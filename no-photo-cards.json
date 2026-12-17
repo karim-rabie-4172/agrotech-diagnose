@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:33 EET",
- "total_cards": 2386,
- "no_photo_count": 158,
+ "generated": "2026-12-17 21:34 EET",
+ "total_cards": 2396,
+ "no_photo_count": 168,
  "cards": [
   {
    "id": "arugula-1",
@@ -82,6 +82,46 @@
    "name": "نيماتودا تقرح الجذور في الشعير",
    "sec": "nematode",
    "en": "⁦Root-lesion nematode on barley⁩ — ⁦Pratylenchus neglectus⁩, ⁦P. thornei⁩"
+  },
+  {
+   "id": "barley-41",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "إجهاد حراري في الشعير",
+   "sec": "other",
+   "en": "⁦Heat stress in barley⁩"
+  },
+  {
+   "id": "barley-42",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "الصقيع والبرد في الشعير",
+   "sec": "other",
+   "en": "⁦Frost and cold injury in barley⁩"
+  },
+  {
+   "id": "barley-43",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "أضرار الرياح والرقاد في الشعير",
+   "sec": "other",
+   "en": "⁦Wind damage and lodging in barley⁩"
+  },
+  {
+   "id": "barley-44",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "فشل التلقيح في الشعير",
+   "sec": "other",
+   "en": "⁦Lack of pollination⁩ / ⁦poor grain set in barley⁩"
+  },
+  {
+   "id": "barley-45",
+   "crop": "الشعير",
+   "crop_key": "barley",
+   "name": "إجهاد الجفاف في الشعير",
+   "sec": "other",
+   "en": "⁦Drought stress in barley⁩"
   },
   {
    "id": "celery-3",
@@ -1082,6 +1122,46 @@
    "name": "البياض الزغبي في بنجر السكر",
    "sec": "fungal",
    "en": "⁦Downy mildew of sugar beet⁩ — ⁦Peronospora farinosa f. sp. betae⁩"
+  },
+  {
+   "id": "sugarbeet-42",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "تبقع الأوراق بالرامولاريا في بنجر السكر",
+   "sec": "fungal",
+   "en": "⁦Ramularia leaf spot of sugar beet⁩ — ⁦Ramularia beticola⁩"
+  },
+  {
+   "id": "sugarbeet-43",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "نيماتودا تعقد الجذور في بنجر السكر",
+   "sec": "nematode",
+   "en": "⁦Root-knot nematode of sugar beet⁩ — ⁦Meloidogyne hapla⁩"
+  },
+  {
+   "id": "sugarbeet-44",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "إجهاد حراري في بنجر السكر",
+   "sec": "other",
+   "en": "⁦Heat stress in sugar beet⁩"
+  },
+  {
+   "id": "sugarbeet-45",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "الصقيع والبرد في بنجر السكر",
+   "sec": "other",
+   "en": "⁦Frost and cold injury in sugar beet⁩"
+  },
+  {
+   "id": "sugarbeet-46",
+   "crop": "بنجر السكر",
+   "crop_key": "sugarbeet",
+   "name": "إجهاد الجفاف وسوء إدارة المياه في بنجر السكر",
+   "sec": "other",
+   "en": "⁦Drought stress and water mismanagement in sugar beet⁩"
   },
   {
    "id": "taro-2",
