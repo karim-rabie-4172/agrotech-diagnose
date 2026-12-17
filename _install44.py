@@ -51,8 +51,8 @@ for it in items:
             continue
         ent = next((e for e in (v.get('entries') or []) if (e.get('id') or '') == cid), None)
         if ent is None and '-' in cid:
-            short = cid.split('-', 1)[1]
-            ent = next((e for e in (v.get('entries') or []) if (e.get('id') or '') == short), None)
+            ent = next((e for e in (v.get('entries') or [])
+                        if cid.endswith('-' + (e.get('id') or ''))), None)
         if ent:
             break
     if not ent:
