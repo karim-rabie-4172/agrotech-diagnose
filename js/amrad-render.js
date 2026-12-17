@@ -31,6 +31,12 @@
     flush();
     return out;
   }
+  function bullets(t) {
+    var s = String(t == null ? '' : t).replace(/\r/g, '');
+    s = s.replace(/^[ \t]*\*+[ \t]*/gm, '\u2022 ');
+    s = s.replace(/[ \t]*\*+[ \t]*/g, ' ');
+    return s.replace(/\u2022\s*\u2022/g, '\u2022').replace(/[ \t]+$/gm, '');
+  }
   function norm(s) {
     return (s || '').replace(/[\u064B-\u0652\u0640]/g, '').replace(/[\u0623\u0625\u0622]/g, '\u0627')
       .replace(/\u0649/g, '\u064A').replace(/\u0629/g, '\u0647').replace(/\s+/g, ' ').trim();
@@ -79,11 +85,11 @@
       '<span class="fg-badge kind">' + esc(c.kind) + '</span></div>';
     if (!ims.length && !c.bulletin) h += whyOf(c.name);
     if (c.en) h += '<p class="fg-en" style="font-size:12px;color:#5a6b62;margin:2px 0 6px">' + esc(c.en) + '</p>';
-    if (c.symptoms) h += '<h3>الأعراض</h3><p>' + esc(c.symptoms) + '</p>';
-    if (c.cause) h += '<h3>الأسباب</h3><p>' + esc(c.cause) + '</p>';
-    if (c.fruit) h += '<h3>على الثمرة</h3><p>' + esc(c.fruit) + '</p>';
-    if (c.diff) h += '<h3>الفرق عن الشبيه</h3><p>' + esc(c.diff) + '</p>';
-    if (c.control) h += '<h3>المكافحة</h3><p' + (c.bulletin ? ' style="white-space:pre-line;line-height:1.9"' : '') + '>' + esc(c.control) + '</p>';
+    if (c.symptoms) h += '<h3>الأعراض</h3><p style="white-space:pre-line;line-height:1.9">' + esc(bullets(c.symptoms)) + '</p>';
+    if (c.cause) h += '<h3>الأسباب</h3><p style="white-space:pre-line;line-height:1.9">' + esc(bullets(c.cause)) + '</p>';
+    if (c.fruit) h += '<h3>على الثمرة</h3><p style="white-space:pre-line;line-height:1.9">' + esc(bullets(c.fruit)) + '</p>';
+    if (c.diff) h += '<h3>الفرق عن الشبيه</h3><p style="white-space:pre-line;line-height:1.9">' + esc(bullets(c.diff)) + '</p>';
+    if (c.control) h += '<h3>المكافحة</h3><p style="white-space:pre-line;line-height:1.9">' + esc(bullets(c.control)) + '</p>';
     var acts = c.actives || [];
     if (acts.length || !c.bulletin) {
       h += '<h3>المواد الفعالة</h3>';
