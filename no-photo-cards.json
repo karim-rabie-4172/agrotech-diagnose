@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 17:32 EET",
+ "generated": "2026-12-17 17:34 EET",
  "total_cards": 2277,
- "no_photo_count": 108,
+ "no_photo_count": 91,
  "cards": [
   {
    "id": "arugula-1",
@@ -188,54 +188,6 @@
    "en": "Root-knot nematode"
   },
   {
-   "id": "coriander-1",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "أعفان الجذور وموت البادرات",
-   "sec": "fungal",
-   "en": "Damping-off / root rot"
-  },
-  {
-   "id": "coriander-2",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "الذبول الفيوزاريومي",
-   "sec": "fungal",
-   "en": "Fusarium wilt"
-  },
-  {
-   "id": "coriander-3",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "تبقع الأوراق (ألترناريا وسيركوسبورا)",
-   "sec": "fungal",
-   "en": "Alternaria / Cercospora leaf spot"
-  },
-  {
-   "id": "coriander-4",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "البياض الدقيقي",
-   "sec": "fungal",
-   "en": "Powdery mildew"
-  },
-  {
-   "id": "coriander-5",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "البياض الزغبي",
-   "sec": "fungal",
-   "en": "Downy mildew"
-  },
-  {
-   "id": "coriander-6",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "المن",
-   "sec": "insects",
-   "en": "Aphids"
-  },
-  {
    "id": "coriander-7",
    "crop": "الكسبرة",
    "crop_key": "coriander",
@@ -250,14 +202,6 @@
    "name": "التربس",
    "sec": "insects",
    "en": "Thrips"
-  },
-  {
-   "id": "coriander-9",
-   "crop": "الكسبرة",
-   "crop_key": "coriander",
-   "name": "نيماتودا تعقد الجذور",
-   "sec": "nematode",
-   "en": "Root-knot nematode"
   },
   {
    "id": "cotton_seedling_damping",
@@ -564,92 +508,12 @@
    "en": "Brown rot"
   },
   {
-   "id": "molokhia-1",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "أعفان الجذور وموت البادرات",
-   "sec": "fungal",
-   "en": "Damping-off / root rot"
-  },
-  {
    "id": "molokhia-2",
    "crop": "الملوخية",
    "crop_key": "molokhia",
    "name": "الذبول (فيوزاريوم وفيرتيسيليوم)",
    "sec": "fungal",
    "en": "Fusarium / Verticillium wilt"
-  },
-  {
-   "id": "molokhia-3",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "العفن الأبيض (سكليروتينيا)",
-   "sec": "fungal",
-   "en": "Sclerotinia white mold"
-  },
-  {
-   "id": "molokhia-4",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "تبقع الأوراق (سيركوسبورا وألترناريا)",
-   "sec": "fungal",
-   "en": "Cercospora / Alternaria leaf spot"
-  },
-  {
-   "id": "molokhia-5",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "البياض الزغبي",
-   "sec": "fungal",
-   "en": "Downy mildew"
-  },
-  {
-   "id": "molokhia-6",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "فيروس موزاييك الملوخية وتجعد الأوراق",
-   "sec": "viral",
-   "en": "Molokhia mosaic / leaf curl virus"
-  },
-  {
-   "id": "molokhia-7",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "المن",
-   "sec": "insects",
-   "en": "Aphids"
-  },
-  {
-   "id": "molokhia-8",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "الذبابة البيضاء",
-   "sec": "insects",
-   "en": "Whitefly"
-  },
-  {
-   "id": "molokhia-9",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "صانعات الأنفاق (الليفت مينر)",
-   "sec": "insects",
-   "en": "Leaf miner"
-  },
-  {
-   "id": "molokhia-10",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "التربس",
-   "sec": "insects",
-   "en": "Thrips"
-  },
-  {
-   "id": "molokhia-11",
-   "crop": "الملوخية",
-   "crop_key": "molokhia",
-   "name": "نيماتودا تعقد الجذور",
-   "sec": "nematode",
-   "en": "Root-knot nematode"
   },
   {
    "id": "parsley-1",
