@@ -340,7 +340,14 @@ def main():
                 s = s[:a] + block.rstrip('\n') + s[b:]
             else:
                 anchor = '<section class="t-sec" id="symptoms">' if not preview else '<section class="wrap pgc">'
-                s = s.replace(anchor, block + anchor, 1) if anchor in s else s.replace('</main>', block + '</main>', 1)
+                if anchor in s:
+                    s = s.replace(anchor, block + anchor, 1)
+                elif '</main>' in s:
+                    s = s.replace('</main>', block + '</main>', 1)
+                elif '<section class="t-sec"' in s:
+                    s = s.replace('<section class="t-sec"', block + '<section class="t-sec"', 1)
+                else:
+                    s = s.replace('<footer', block + '<footer', 1)
             io.open(path, 'w', encoding='utf-8').write(s)
             n += 1
     print('agro blocks:', n)
