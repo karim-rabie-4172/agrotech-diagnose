@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 19:18 EET",
+ "generated": "2026-12-17 19:22 EET",
  "total_cards": 2277,
- "no_photo_count": 82,
+ "no_photo_count": 72,
  "cards": [
   {
    "id": "arugula-1",
@@ -34,14 +34,6 @@
    "name": "البياض الزغبي",
    "sec": "fungal",
    "en": "Downy mildew"
-  },
-  {
-   "id": "arugula-5",
-   "crop": "الجرجير",
-   "crop_key": "arugula",
-   "name": "ذبابة الأوراق",
-   "sec": "insects",
-   "en": "Leaf-mining fly"
   },
   {
    "id": "arugula-6",
@@ -98,22 +90,6 @@
    "name": "التبقع البكتيري",
    "sec": "bacterial",
    "en": "Bacterial leaf spot"
-  },
-  {
-   "id": "celery-7",
-   "crop": "الكرفس",
-   "crop_key": "celery",
-   "name": "صانعات الأنفاق",
-   "sec": "insects",
-   "en": "Leaf miner"
-  },
-  {
-   "id": "chard-1",
-   "crop": "السلق",
-   "crop_key": "chard",
-   "name": "تبقع الأوراق السيركوسبوري",
-   "sec": "fungal",
-   "en": "Cercospora leaf spot (Cercospora beticola)"
   },
   {
    "id": "chard-3",
@@ -196,14 +172,6 @@
    "en": "Damping-off / root rot"
   },
   {
-   "id": "dill-3",
-   "crop": "الشبت",
-   "crop_key": "dill",
-   "name": "البياض الدقيقي",
-   "sec": "fungal",
-   "en": "Powdery mildew"
-  },
-  {
    "id": "dill-4",
    "crop": "الشبت",
    "crop_key": "dill",
@@ -228,14 +196,6 @@
    "en": "Aphids"
   },
   {
-   "id": "dill-7",
-   "crop": "الشبت",
-   "crop_key": "dill",
-   "name": "صانعات الأنفاق",
-   "sec": "insects",
-   "en": "Leaf miner"
-  },
-  {
    "id": "dill-8",
    "crop": "الشبت",
    "crop_key": "dill",
@@ -258,14 +218,6 @@
    "name": "الذبول (فيوزاريوم)",
    "sec": "fungal",
    "en": "Fusarium wilt"
-  },
-  {
-   "id": "fenugreek-3",
-   "crop": "الحلبة",
-   "crop_key": "fenugreek",
-   "name": "البياض الدقيقي",
-   "sec": "fungal",
-   "en": "Powdery mildew"
   },
   {
    "id": "fenugreek-4",
@@ -492,28 +444,12 @@
    "en": "Septoria / Cercospora leaf spot"
   },
   {
-   "id": "parsley-4",
-   "crop": "البقدونس",
-   "crop_key": "parsley",
-   "name": "البياض الدقيقي",
-   "sec": "fungal",
-   "en": "Powdery mildew"
-  },
-  {
    "id": "parsley-5",
    "crop": "البقدونس",
    "crop_key": "parsley",
    "name": "الذبابة البيضاء",
    "sec": "insects",
    "en": "Whitefly"
-  },
-  {
-   "id": "parsley-6",
-   "crop": "البقدونس",
-   "crop_key": "parsley",
-   "name": "صانعات الأنفاق",
-   "sec": "insects",
-   "en": "Leaf miner"
   },
   {
    "id": "parsley-7",
@@ -546,14 +482,6 @@
    "name": "التعفن الطري البكتيري",
    "sec": "bacterial",
    "en": "Bacterial soft rot"
-  },
-  {
-   "id": "radish-5",
-   "crop": "الفجل",
-   "crop_key": "radish",
-   "name": "البياض الدقيقي",
-   "sec": "fungal",
-   "en": "Powdery mildew"
   },
   {
    "id": "radish-8",
@@ -626,14 +554,6 @@
    "name": "فيروس موزاييك القلقاس (DAS-ELISA)",
    "sec": "viral",
    "en": "Dasheen mosaic virus"
-  },
-  {
-   "id": "taro-6",
-   "crop": "القلقاس",
-   "crop_key": "taro",
-   "name": "البق الدقيقي",
-   "sec": "insects",
-   "en": "Mealybug"
   },
   {
    "id": "taro-7",
