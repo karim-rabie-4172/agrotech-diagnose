@@ -43,7 +43,7 @@ for p in sorted(used):
             with Image.open(p) as im:
                 im = im.convert('RGBA' if im.mode in ('RGBA', 'LA') else 'RGB')
                 nh = max(1, round(h * t / float(w)))
-                im.resize((t, nh), Image.LANCZOS).save(q, 'WEBP', quality=84, method=4)
+                im.resize((t, nh), Image.LANCZOS).save(q, 'WEBP', quality=72, method=6)
             made += 1
         vs[str(t)] = q
     if vs:
