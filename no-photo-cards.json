@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:34 EET",
- "total_cards": 2396,
- "no_photo_count": 168,
+ "generated": "2026-12-17 21:36 EET",
+ "total_cards": 2399,
+ "no_photo_count": 170,
  "cards": [
   {
    "id": "arugula-1",
@@ -492,6 +492,14 @@
    "en": "⁦Distorted leaves⁩ (⁦shoestringing⁩) ⁦of eggplant⁩"
   },
   {
+   "id": "faba-30",
+   "crop": "الفول البلدي",
+   "crop_key": "faba",
+   "name": "فيروس تبرقش البذور في البازلاء (PSbMV) في الفول",
+   "sec": "viral",
+   "en": "⁦Pea seed-borne mosaic virus⁩ (⁦PSbMV⁩)"
+  },
+  {
    "id": "fenugreek-1",
    "crop": "الحلبة",
    "crop_key": "fenugreek",
@@ -788,6 +796,22 @@
    "en": "⁦Charcoal rot⁩ — ⁦Macrophomina phaseolina⁩"
   },
   {
+   "id": "onion-44",
+   "crop": "البصل",
+   "crop_key": "onion",
+   "name": "العفن الأزرق في البصل",
+   "sec": "fungal",
+   "en": "⁦Blue mold⁩ — ⁦Penicillium spp.⁩"
+  },
+  {
+   "id": "onion-45",
+   "crop": "البصل",
+   "crop_key": "onion",
+   "name": "اللفحة الجنوبية في البصل",
+   "sec": "fungal",
+   "en": "⁦Southern blight⁩ — ⁦Sclerotium rolfsii⁩"
+  },
+  {
    "id": "parsley-1",
    "crop": "البقدونس",
    "crop_key": "parsley",
@@ -1066,14 +1090,6 @@
    "name": "نيماتودا تعقد الجذور",
    "sec": "nematode",
    "en": "Root-knot nematode"
-  },
-  {
-   "id": "strawberry-33",
-   "crop": "الفراولة",
-   "crop_key": "strawberry",
-   "name": "عفن الثمار بالميوكور في الفراولة",
-   "sec": "fungal",
-   "en": "⁦Mucor fruit rot⁩ — ⁦Mucor spp.⁩ (⁦M. mucedo⁩, ⁦M. piriformis⁩)"
   },
   {
    "id": "sugarbeet-23",
