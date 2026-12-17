@@ -2,163 +2,504 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
+
+<script src="js/pageface.js?v=567"></script>
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>المشخّص — اعرف المرض من الأعراض | اجرو تيك جروب</title>
-<meta name="description" content="مشخّص مجاني: اختار المحصول وعلّم على الأعراض اللي شايفها، ويطلعلك الأمراض والآفات المحتملة بصورها وكروتها من نفس بيانات الموقع.">
-<meta name="theme-color" content="#1E4620">
-<link rel="stylesheet" href="fonts/cairo.css?v=567">
-<style>
-:root{--g1:#1E4620;--g2:#2A6B2C;--g3:#4E8B2E;--or:#E8710A;--bg:#F6F8F3;--ink:#16210F;--mut:#5C6B52;--line:#DCE5D3}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.75}
-a{color:var(--g2)}
-.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
-header.top{background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;padding:18px 0 22px}
-header.top .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
-.brand{font-weight:800;font-size:20px}
-.brand small{display:block;font-weight:500;font-size:12px;opacity:.85}
-.top a{color:#fff;text-decoration:none;font-size:14px;border:1px solid rgba(255,255,255,.45);padding:6px 12px;border-radius:999px}
-h1{font-size:24px;margin:22px 0 6px}
-.lead{color:var(--mut);margin:0 0 18px;font-size:15px}
-.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
-label.main{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
-select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink)}
-.syms{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:14px}
-.syms label{display:flex;gap:8px;align-items:flex-start;background:#F4F8EF;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:14px;cursor:pointer}
-.syms input{margin-top:5px;accent-color:var(--g2)}
-.btn{display:inline-block;background:var(--or);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;margin-top:14px}
-.btn.ghost{background:#fff;color:var(--g2);border:1px solid var(--g2);margin-inline-start:8px}
-.err{color:#A4261B;font-weight:700;font-size:14px;margin-top:10px}
-.res{margin-top:8px}
-.card{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
-.card img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto;background:#E9EFE2}
-.card .t{flex:1;min-width:0}
-.card h3{margin:0 0 4px;font-size:17px}
-.card p{margin:0;font-size:13.5px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tags{margin-top:6px;font-size:12.5px;color:var(--g2);font-weight:700}
-.note{font-size:12.5px;color:var(--mut);margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
-footer{color:var(--mut);font-size:13px;padding:26px 0 40px;text-align:center}
-@media(max-width:520px){.card img{width:92px;height:76px}}
-</style>
+<title>التشخيص بالخطوات — من المحصول لنوع الإصابة | اجرو تيك جروب | AgroTech Group</title>
+<meta name="description" content="اجرو تيك جروب (AgroTech Group) — تشخيص بالخطوات: اختار المحصول ونوع المشكلة، وتطلعلك الأعراض المصوّرة المحتملة مع صفحة المكافحة والمبيدات المعتمدة — م. كريم ربيع، مكافحة آفات.">
 <link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/diagnose.html">
-<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/diagnose.html">
-<meta property="og:site_name" content="اجرو تيك جروب">
-<meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
-<meta property="og:type" content="website">
-<meta name="twitter:card" content="summary_large_image">
 <meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="اجرو تيك جروب">>
+<meta property="og:locale" content="ar_EG">
+<meta property="og:title" content="التشخيص بالخطوات | اجرو تيك جروب | AgroTech Group">
+<meta property="og:description" content="من المحصول لنوع الإصابة: أعراض مصوّرة ومكافحة معتمدة.">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/diagnose.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="اجرو تيك">
+<link rel="manifest" href="/agrotech-diagnose/manifest.json?v=570">
+<meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="اجرو تيك جروب">
+<meta name="twitter:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<link rel="icon" href="/agrotech-diagnose/favicon-2026.ico?v=570" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/agrotech-diagnose/icons/agrotech-32-2026.png?v=570">
+<link rel="icon" type="image/svg+xml" href="/agrotech-diagnose/icons/agrotech-icon-2026.svg?v=570">
+<link rel="apple-touch-icon" sizes="180x180" href="/agrotech-diagnose/icons/agrotech-180-2026.png?v=570">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="styles.css?v=567">
+
+<link rel="stylesheet" href="shop.css">
+<link rel="stylesheet" href="shell-fix.css">
+<link rel="stylesheet" href="shell.css?v=1">
+<link rel="stylesheet" href="home-header-v3.css?v=3">
+<link rel="stylesheet" href="hd-clear.css?v=1">
+<style>
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+.agback svg{width:13px;height:13px}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
+@media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
+</style><style>
+/* هيدر ثابت في كل الصفحات */
+header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
+.hd .wrap,.hd-top,.hd-nav,.row{position:relative}
+@media(max-width:600px){header.hd,header.hd-v3,.hd{position:sticky;top:0}}
+</style><style>
+/* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
+form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
+</style><link rel="stylesheet" href="search-glass.css?v=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J0T9DHT8CJ');
+</script>
+<meta name="twitter:card" content="summary_large_image">
 </head>
-<body>
-<header class="top"><div class="wrap">
-  <div class="brand">اجرو تيك جروب <small>م. كريم ربيع — مهندس مكافحة آفات</small></div>
-  <a href="index.html">الرئيسية</a>
-</div></header>
+<body class="hd-clear hd-hero">
 
-<main class="wrap">
-  <h1>المشخّص</h1>
-  <p class="lead">اختار المحصول، وعلّم على الأعراض اللي شايفها في الحقل. النتيجة بتطلع الأمراض والآفات المحتملة بصورها وكروتها — من نفس بيانات الموقع.</p>
-
-  <div class="panel">
-    <label class="main" for="crop">المحصول</label>
-    <select id="crop"><option value="">— اختار المحصول —</option></select>
-    <div class="syms" id="syms"></div>
-    <button class="btn" id="go">شوف النتيجة</button>
-    <button class="btn ghost" id="reset">مسح الاختيار</button>
-    <div class="err" id="err"></div>
+<div class="shell-top">
+<header class="hd hd-v3 hd-trans">
+  <div class="wrap">
+    <div class="hd-top"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button>
+      <a class="hd-brand" href="index.html">
+        <img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
+        <span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span>
+      </a>
+      <a class="hd-wx" id="wx-chip" href="today.html" title="طقس الإسكندرية وقرار الرش">
+        <svg id="wx-chip-i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
+        <b id="wx-chip-t">—</b><span class="c" id="wx-chip-c"></span>
+      </a>
+    </div>
+    <nav class="nv3" aria-label="أقسام الموقع">
+  <div class="nv3-r" style="--n:3">
+    <a href="index.html">الرئيسية</a>
+    <a class="on" href="crops.html">المحاصيل</a>
+    <a href="amrad.html">الأمراض</a>
+  </div>
+  <div class="nv3-r" style="--n:3">
+    <a href="deficiency.html">نقص العناصر</a>
+    <a href="actives.html">المستحضرات</a>
+    <a href="weeds.html">الحشائش<span class="hot">جديد</span></a>
+  </div>
+  <div class="nv3-r" style="--n:2">
+    <a href="articles.html">المكتبة</a>
+    <a href="about.html">عن أجروتك</a>
+  </div>
+</nav>
+    <form class="hd-search" action="search.html" role="search">
+      <input id="q" name="q" type="search" placeholder="دوّر في أجروتك…" aria-label="بحث في الموقع">
+      <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
+    </form>
+    <a class="hd-ic" href="camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+    <a class="hd-cta" href="crops.html">اتصفح المحاصيل
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
+    </a>
+  </div>
+  <div class="wrap hd-under-wrap">
+    <div class="hd-under">
+      <a class="hd-spray" id="spray-link" href="today.html" data-k="" title="قرار الرش النهاردة">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h8M3.5 11h5"/><path d="M16 3.5s3.4 3.9 3.4 6.1a3.4 3.4 0 0 1-6.8 0c0-2.2 3.4-6.1 3.4-6.1z"/></svg><b id="spray-t">—</b>
+      </a>
+      <details class="hd-grp">
+        <summary><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.2" cy="6.2" r="2.1"/><circle cx="17.8" cy="6.2" r="2.1"/><circle cx="12" cy="17.6" r="2.1"/><path d="M7.4 7.8l3.2 7.7M16.6 7.8l-3.2 7.7M8.3 6.2h7.4"/></svg><span>مجموعة كيميائية</span></summary>
+        <div class="hd-grp-menu">
+          <a href="frac.html">مجاميع FRAC — الفطريات</a>
+          <a href="irac-groups.html">مجاميع IRAC — الحشرات والأكاروس</a>
+          <a href="hrac.html">مجاميع HRAC — الحشائش</a>
+        </div>
+      </details>
+      <nav class="hd-chips" aria-label="أقسام الموقع">
+        <a href="deficiency.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 10.2A6 6 0 0 1 6 13.2C6 9.4 12 3 12 3z"/></svg><span>نقص العناصر</span></a>
+        <a href="actives.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3h5M10.5 3v5.2L5.6 17a2 2 0 0 0 1.8 3h9.2a2 2 0 0 0 1.8-3l-4.9-8.8V3"/></svg><span>المستحضرات</span></a>
+        <a href="weeds.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V9M12 9c0-3 2-5 5-5 0 3-2 5-5 5zM12 13c0-3-2-5-5-5 0 3 2 5 5 5z"/></svg><span>الحشائش</span></a>
+        <a href="articles.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 5.5v15"/></svg><span>المكتبة</span></a>
+        <a href="about.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg><span>عن أجروتك</span></a>
+      </nav>
+    </div>
   </div>
 
-  <div class="res" id="res"></div>
-</main>
+</header>
+</div>
+<section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.58),rgba(4,22,13,.76)),url(images/hero-home2.webp)"><div class="pw"><p class="ph-kick">أجروتك</p><h1>التشخيص بالخطوات</h1><p class="ph-lead">اختار المحصول، بعدها نوع المشكلة، وتطلعلك الأعراض المصوّرة اللي بتشبه حالتك — كل نتيجة بصورة ومصدر وصفحة فيها المكافحة.</p></div></section>
+<details class="hd-dayblk" id="dayblk">
+  <summary>
+    <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
+    <span class="tx"><i>مرض النهارده</i><b id="dotd-name">—</b></span>
+    <span class="more">الأعراض والمكافحة<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
+  </summary>
+  <div class="bd" id="dotd-body">
+    <p class="ld">بنجهّز أعراض المرض…</p>
+    <a id="dotd-link" class="go" href="amrad.html">افتح صفحة المرض كاملة</a>
+  </div>
+</details>
 
-<footer>اجرو تيك جروب — الإسكندرية، مصر · واتساب 01101871185</footer>
+
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+<section class="library-page">
+  <div class="wrap">
+    <div class="group-head"><h3>١ — المحصول</h3><span class="group-count">اللي بتشتغل عليه</span></div>
+    <div class="calc-card" style="margin-bottom:18px">
+      <label style="display:block">المحصول
+        <select id="g-crop" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px"></select>
+      </label>
+    </div>
+
+    <div class="group-head"><h3>٢ — نوع المشكلة</h3><span class="group-count">شكل الإصابة</span></div>
+    <div class="calc-card" style="margin-bottom:18px">
+      <label style="display:block">المشكلة
+        <select id="g-type" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+          <option value="all">مش متأكد — وريني كل الاحتمالات</option>
+          <option value="insects">حشرات</option>
+          <option value="mites">أكاروس (حلم / عنكبوت)</option>
+          <option value="nema">نيماتودا</option>
+          <option value="disease">أمراض (فطر / بكتيريا / فيروس)</option>
+          <option value="nutrient">نقص عناصر</option>
+          <option value="weeds">حشائش</option>
+          <option value="animal">حيوانات (قوارض)</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="group-head" id="g-res"><h3>٣ — النتيجة</h3><span class="group-count" id="g-count">—</span></div>
+    <div id="g-out"><p class="calc-out">اختار المحصول ونوع المشكلة.</p></div>
+    <p class="calc-disclaimer">النتايج متجمّعة من جداول المبيدات المعتمدة وبيانات الموقع اجرو تيك جروب وصور المعرض — مش تشخيص نهائي. طابق الصورة والأعراض، ولو مش متأكد اسأل مهندس مكافحة قبل الرش.</p>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="brandcol">
+      <div class="brandline"><img src="images/brand/logo-2026-group.jpg" alt=""><div><b>اجرو تيك جروب</b><div style="font-size:11px; letter-spacing:.14em; opacity:.8">AGROTECH GROUP</div></div></div>
+      <p class="slogan">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
+    </div>
+    <div><h3>أقسام الموقع</h3><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="weeds.html">الحشائش</a><a href="actives.html">المستحضرات</a><a href="articles.html">المكتبة</a></div>
+    <div><h3>تواصل</h3><a href="https://wa.me/201101871185" rel="noopener">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="about.html">م. كريم ربيع</a><a href="diagnose.html">خطوات التشخيص</a></div>
+  </div>
+  <div class="wrap"><div class="copy">اجرو تيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٥ المنشورة في مكتبة الموقع.</div></div>
+<div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> <a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) — عبر ويكيميديا كومنز.</p></div>
+</footer>
 
 <script>
-var DATA=null, CUR=null;
-var SYM=[
- {k:'بقع بنية على الأوراق', w:['بقع بنية','بقع بنى','بني محمر','بقع داكنة','بقع بنية داكنة']},
- {k:'بقع سوداء', w:['بقع سوداء','اسوداد','بقع سود']},
- {k:'اصفرار / بقع صفراء', w:['اصفرار','بقع صفراء','بقع صفر','يصفر']},
- {k:'مسحوق أو طبقة بيضاء على الورق', w:['مسحوق أبيض','طبقة بيضاء','بياض دقيقي','بياض زغبي']},
- {k:'ذبول النبات', w:['ذبول','يذبل','الذبول']},
- {k:'تعفن في الجذور', w:['تعفن الجذور','عفن الجذور','جذور متعفنة','الجذور بنية']},
- {k:'تعفن في الثمار', w:['تعفن الثمار','عفن الثمار','تعفن الطرف الزهري']},
- {k:'تقرحات على الساق أو قاعدة الساق', w:['تقرح','قاعدة الساق','قلف','تاج']},
- {k:'بقع بحلقات أو هالة', w:['هالة','حلقات','بقع دائرية','دوائر متداخلة']},
- {k:'تبرقش / موزايك', w:['تبرقش','موزايك','فيسي','أعراض فيروسية','بقع خضراء فاتحة']},
- {k:'تجعد أو تشوه الأوراق', w:['تجعد','تشوه','التفاف','التواء']},
- {k:'موت البادرات', w:['موت البادرات','قبل الإنبات','سقوط البادرات','البادرات']},
- {k:'تخطط أو خطوط على الورق', w:['تخطط','خطوط','شرائط','خطوط صفراء']},
- {k:'بثور أو صدأ برتقالي', w:['بثور','صدأ','برتقالي']},
- {k:'سقوط الأوراق', w:['سقوط الأوراق','تساقط الأوراق','تسقط']},
- {k:'زغب رمادي أو عفن رمادي', w:['زغب رمادي','عفن رمادي','طبقة رمادية']},
- {k:'ثقوب أو تآكل في الأوراق', w:['ثقوب','تآكل','قرض']},
- {k:'حشرات أو أطوار ظاهرة على النبات', w:['حشرات','الحشرة','المن','ذبابة','تربس','عنكبوت','يرقات','حلم']}
-];
-function $(id){return document.getElementById(id)}
-function ar(s){return s||''}
+(function(){
+  var data=null;
+  var CURFILE={'pest-tomato-15.pdf':'pest-tomato-23.pdf','pest-potato-11.pdf':'pest-potato-13.pdf','pest-pepper-8.pdf':'pest-pepper-8f.pdf','pest-eggplant-3.pdf':'pest-eggplant-2.pdf','pest-cucumber-7.pdf':'pest-cucumber-8.pdf','pest-zucchini-3.pdf':'pest-zucchini-2.pdf','pest-okra-3.pdf':'pest-okra-2.pdf','pest-grape-35.pdf':'pest-grape-33.pdf','pest-mango-12.pdf':'pest-mango-11.pdf','pest-citrus-24.pdf':'pest-citrus-22.pdf','pest-strawberry-11.pdf':'pest-strawberry-12.pdf'};
 
-fetch('data/tools-diag.json').then(function(r){return r.json()}).then(function(d){
-  DATA=d;
-  var s=$('crop');
-  d.crops.slice().sort(function(a,b){return a.ar.localeCompare(b.ar,'ar')}).forEach(function(c){
-    var o=document.createElement('option'); o.value=c.key; o.textContent=c.ar+' ('+c.cards.length+')'; s.appendChild(o);
-  });
-  renderSyms();
-}).catch(function(){$('err').textContent='مش قادر أحمّل بيانات الكروت. جرّب تحديث الصفحة.'});
+  function $(id){return document.getElementById(id)}
+  function uniq(a){return a.filter(function(v,i){return a.indexOf(v)===i})}
+  function fill(sel,items,ph){
+    sel.innerHTML='';
+    var o=document.createElement('option'); o.value=''; o.textContent=ph; sel.appendChild(o);
+    items.forEach(function(v){var e=document.createElement('option'); e.value=v; e.textContent=v; sel.appendChild(e)});
+  }
+  function unitLabel(u){return u==='جم'?'جم':(u==='سم3'?'سم³':(u||''))}
+  function rowsFor(crop,pest,trade){
+    return data.filter(function(r){return (!crop||r.crop===crop)&&(!pest||r.pest===pest)&&(!trade||r.trade===trade)});
+  }
+  function fmt(n){
+    var s=(Math.round(n*100)/100).toString();
+    return s;
+  }
 
-function renderSyms(){
-  var box=$('syms'); box.innerHTML='';
-  SYM.forEach(function(s,i){
-    var l=document.createElement('label');
-    var cb=document.createElement('input'); cb.type='checkbox'; cb.value=i;
-    var sp=document.createElement('span'); sp.textContent=s.k;
-    l.appendChild(cb); l.appendChild(sp); box.appendChild(l);
-  });
-}
-
-$('crop').addEventListener('change',function(){
-  var k=this.value; CUR=DATA?DATA.crops.filter(function(c){return c.key===k})[0]:null;
-  $('res').innerHTML=''; $('err').textContent='';
-});
-
-$('reset').addEventListener('click',function(){
-  document.querySelectorAll('.syms input').forEach(function(c){c.checked=false});
-  $('res').innerHTML=''; $('err').textContent='';
-});
-
-$('go').addEventListener('click',function(){
-  $('err').textContent='';
-  if(!CUR){$('err').textContent='اختار المحصول الأول.';return}
-  var picked=[];
-  document.querySelectorAll('.syms input:checked').forEach(function(c){picked.push(SYM[parseInt(c.value,10)])});
-  if(!picked.length){$('err').textContent='علّم على عرض واحد على الأقل.';return}
-  var scored=CUR.cards.map(function(card){
-    var hit=0, names=[];
-    picked.forEach(function(s){
-      for(var i=0;i<s.w.length;i++){
-        if(card.s.indexOf(s.w[i])>-1){hit++;names.push(s.k);break}
+  // ---- mixing calculator ----
+  function mixUpdate(){
+    if(!data) return;
+    var crop=$('c-crop').value, pest=$('c-pest').value, trade=$('c-trade').value;
+    var tank=parseFloat($('c-tank').value||'0');
+    var fed=parseFloat($('c-feddan').value||'1');
+    var out=$('c-out'), src=$('c-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    $('c-feddan-wrap').hidden = !(r && r.rate.basis==='perFeddan');
+    if(!r){ out.textContent='اختار المبيد وحجم التنك.'; src.textContent=''; return; }
+    var v=r.rate.value, u=unitLabel(r.rate.unit), txt='';
+    if(r.rate.basis==='per100L'){
+      var amt=v*tank/100;
+      txt='<b>'+fmt(amt)+' '+u+'</b> لكل تنك '+fmt(tank)+' لتر<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+    } else if(r.rate.basis==='perFeddan'){
+      var total=v*fed;
+      txt='<b>'+fmt(total)+' '+u+'</b> لكل '+fmt(fed)+' فدان<br><span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>';
+      if(tank>0) txt+='<br><span class="muted">لو بتقسّم الفدان على تنكات، اقسم الكمية على عدد التنكات.</span>';
+    } else if(r.rate.basis==='perKgSeed'||r.rate.basis==='perTonSeed'){
+      txt='<b>'+fmt(v)+' '+u+'</b> '+r.rate.raw.replace(/^\s*\d+(?:[.,]\d+)?\s*(كجم|جم|سم3|سم|لتر|مل)?/,'')+'<br><span class="muted">معاملة تقاوى: المعدل في الجدول '+r.rate.raw+'</span>';
+    } else {
+      txt='<b>'+r.rate.raw+'</b>';
+    }
+    if(r.rate.note) txt+='<br><span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>';
+    var price=parseFloat($('c-price').value||'0'), pack=parseFloat($('c-pack').value||'0'), pu=$('c-pack-unit').value;
+    if(price>0 && pack>0){
+      var per=price/pack; // price per unit as selected
+      var amountBase=null;
+      if(r.rate.basis==='per100L') amountBase=v*tank/100;
+      else if(r.rate.basis==='perFeddan') amountBase=v*fed;
+      if(amountBase!==null){
+        // convert amount (in rate unit) and pack to a common base
+        var toBase=function(val,unit){ if(unit==='جم'||unit==='g') return val; if(unit==='كجم'||unit==='kg') return val*1000; if(unit==='لتر'||unit==='L') return val*1000; if(unit==='سم3'||unit==='ml') return val; return val; };
+        var amtBase=toBase(amountBase, r.rate.unit);
+        var packBase=toBase(pack, pu);
+        var pricePerBase=price/packBase;
+        var cost=amtBase*pricePerBase;
+        txt+='<br><b>التكلفة: '+fmt(cost)+' جنيه</b> <span class="muted">('+ (r.rate.basis==='per100L'? 'للتنك '+fmt(tank)+' لتر' : 'لـ'+fmt(fed)+' فدان') +')</span>';
       }
-    });
-    return {card:card,hit:hit,names:names};
-  }).filter(function(x){return x.hit>0}).sort(function(a,b){
-    if(b.hit!==a.hit) return b.hit-a.hit;
-    return (b.card.img?1:0)-(a.card.img?1:0);
-  }).slice(0,8);
+    }
+    out.innerHTML=txt;
+    src.textContent='جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'، فترة الأمان '+r.phi+' يوم.';
+  }
 
-  var res=$('res');
-  if(!scored.length){res.innerHTML='<div class="panel">مفيش كارت في '+CUR.ar+' فيه الأعراض دي بالنص. جرّب تعليم أعراض أقل أو أعم، أو بص على صفحة المحصول كاملة.</div>';return}
-  var h='<p class="lead">أقرب '+scored.length+' احتمال في '+CUR.ar+' — مرتبة حسب عدد الأعراض المطابقة:</p>';
-  scored.forEach(function(x){
-    var c=x.card, href='amrad-crop-'+CUR.key+'.html'+(c.a?('#'+c.a):'');
-    h+='<div class="card">'+
-       (c.img?('<img loading="lazy" src="'+c.img+'" alt="'+c.n+'">'):'<img alt="">')+
-       '<div class="t"><h3><a href="'+href+'">'+c.n+'</a></h3>'+
-       '<p>'+c.s+'</p>'+
-       '<div class="tags">مطابق: '+x.hit+' من '+picked.length+' عرض · '+x.names.join(' · ')+'</div></div></div>';
+  // ---- area calculator ----
+  function areaUpdate(){
+    if(!data) return;
+    var crop=$('a-crop').value, pest=$('a-pest').value, trade=$('a-trade').value;
+    var area=parseFloat($('a-area').value||'0');
+    var water=parseFloat($('a-water').value||'0');
+    var out=$('a-out'), src=$('a-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    if(!r){ out.textContent='اختار المحصول والآفة والمبيد، واكتب المساحة وكمية الماء لكل فدان.'; src.textContent=''; return; }
+    var v=r.rate.value, u=unitLabel(r.rate.unit);
+    var parts=[];
+    var totalWater = (water>0 && area>0) ? water*area : null;
+    if(totalWater) parts.push('<b>الماء: '+fmt(totalWater)+' لتر</b> <span class="muted">('+fmt(area)+' فدان × '+fmt(water)+' لتر/فدان)</span>');
+    if(r.rate.basis==='per100L'){
+      if(totalWater) parts.push('<b>المبيد: '+fmt(v*totalWater/100)+' '+u+'</b>');
+      else parts.push('<b>المبيد: '+fmt(v)+' '+u+' لكل 100 لتر ماء</b> <span class="muted">(اكتب الماء لكل فدان عشان يتحسب للمساحة)</span>');
+      if(totalWater) parts.push('<span class="muted">لكل تنك 100 لتر: '+fmt(v)+' '+u+'</span>');
+    } else if(r.rate.basis==='perFeddan'){
+      if(area>0) parts.push('<b>المبيد: '+fmt(v*area)+' '+u+'</b> <span class="muted">('+fmt(v)+' '+u+' × '+fmt(area)+' فدان)</span>');
+      else parts.push('<b>المبيد: '+fmt(v)+' '+u+' لكل فدان</b>');
+    } else {
+      parts.push('<b>'+r.rate.raw+'</b> <span class="muted">— المعدل في الجدول مش بالمساحة ولا بالماء، راجعه في الملف.</span>');
+    }
+    parts.push('<b>فترة الأمان: '+r.phi+' يوم</b>');
+    var d=$('a-date').value;
+    if(d && r.phi>=0){
+      var dt=new Date(d+'T00:00:00'); dt.setDate(dt.getDate()+r.phi);
+      var fmtAr=dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+      var iso=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+      parts.push('آخر يوم ينفع فيه الحصاد: <b>'+fmtAr+'</b> <span class="muted">('+iso+')</span>');
+    }
+    if(r.rate.note) parts.push('<span class="muted">ملاحظة الجدول: '+r.rate.note+'</span>');
+    parts.push('<span class="muted">المعدل في الجدول: '+r.rate.raw+'</span>');
+    out.innerHTML=parts.join('<br>');
+    var cur=CURFILE[r.file]||r.file, moved=cur!==r.file;
+    src.innerHTML='جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+(moved?'':'، صفحة '+r.pdf_page)+' في <a href="pdf/'+cur+'" target="_blank" rel="noopener">'+cur+'</a>. كمية الماء لكل فدان مش في بيانات الموقع — بتتكتب حسب الرشاشة.';
+  }
+
+  // ---- PHI calculator ----
+  function phiUpdate(){
+    if(!data) return;
+    var crop=$('p-crop').value, pest=$('p-pest').value, trade=$('p-trade').value;
+    var out=$('p-out'), src=$('p-src');
+    var r=rowsFor(crop,pest,trade)[0];
+    if(!r){ out.textContent='اختار المبيد وتاريخ الرش.'; src.textContent=''; return; }
+    var d=$('p-date').value;
+    var msg='<b>فترة الأمان: '+r.phi+' يوم</b>';
+    if(d){
+      var dt=new Date(d+'T00:00:00');
+      dt.setDate(dt.getDate()+r.phi);
+      var fmtAr=dt.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+      var iso=dt.getFullYear()+'-'+String(dt.getMonth()+1).padStart(2,'0')+'-'+String(dt.getDate()).padStart(2,'0');
+      msg+='<br>آخر يوم ينفع فيه الحصاد: <b>'+fmtAr+'</b> <span class="muted">('+iso+')</span>';
+      msg+='<br><span class="muted">قبل كده ما تحصدش. لو رشت تاني، احسب من تاريخ آخر رشة.</span>';
+    }
+    out.innerHTML=msg;
+    src.textContent='جدول مبيدات '+r.crop+' في المكتبة — صفحة التفاصيل '+r.book_page+'.';
+  }
+
+  function cascade(prefix, onChange){
+    var crop=$(prefix+'-crop'), pest=$(prefix+'-pest'), trade=$(prefix+'-trade');
+    fill(crop, uniq(data.map(function(r){return r.crop})), 'كل المحاصيل');
+    fill(pest, [], 'اختار المحصول الأول');
+    fill(trade, [], 'اختار الآفة الأول');
+    crop.addEventListener('change', function(){
+      var cs=rowsFor(crop.value,'','');
+      fill(pest, uniq(cs.map(function(r){return r.pest}).filter(Boolean)), 'كل الآفات');
+      fill(trade, [], 'اختار الآفة الأول');
+      onChange();
+    });
+    pest.addEventListener('change', function(){
+      var rs=rowsFor(crop.value,pest.value,'');
+      fill(trade, uniq(rs.map(function(r){return r.trade})), 'كل المبيدات');
+      onChange();
+    });
+    trade.addEventListener('change', onChange);
+  }
+
+  fetch('data/rates.json').then(function(r){return r.json()}).then(function(rows){
+    data=rows;
+    cascade('a', areaUpdate);
+    cascade('c', mixUpdate);
+    cascade('p', phiUpdate);
+    ['a-area','a-water','a-date'].forEach(function(id){ $(id).addEventListener('input', areaUpdate); $(id).addEventListener('change', areaUpdate); });
+    $('c-tank').addEventListener('input', mixUpdate);
+    $('c-feddan').addEventListener('input', mixUpdate);
+    ['c-price','c-pack','c-pack-unit'].forEach(function(id){ $(id).addEventListener('input', mixUpdate); $(id).addEventListener('change', mixUpdate); });
+    var td=new Date();
+    $('p-date').value=td.getFullYear()+'-'+String(td.getMonth()+1).padStart(2,'0')+'-'+String(td.getDate()).padStart(2,'0');
+    $('p-date').addEventListener('change', phiUpdate);
+    var pre=new URLSearchParams(location.search).get('crop');
+    if(pre){ ['a-crop','c-crop','p-crop'].forEach(function(id){ var sel=$(id); if([].some.call(sel.options,function(o){return o.value===pre})){ sel.value=pre; sel.dispatchEvent(new Event('change')); } }); }
+    areaUpdate(); mixUpdate(); phiUpdate();
+  }).catch(function(){
+    $('c-out').textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.';
   });
-  h+='<p class="note">النتيجة احتمالية ومبنية على نص الأعراض في كروت الموقع — مش تشخيص نهائي. أكّد بالصورة، وبالمعمل لو محتاج، وراجع الكارت والمصدر قبل أي رش.</p>';
-  res.innerHTML=h;
-});
+})();
+
+(function(){
+  var UNIT_FACTORS={
+    area:{'فدان':1,'هكتار':0.420083,'قيراط':24,'متر مربع':4200.83,'كيلومتر مربع':0.00420083},
+    vol:{'لتر':1,'جالون أمريكي':0.264172052,'سم³ (مل)':1000,'متر مكعب':0.001},
+    conc:{'ppm (مجم/لتر)':1,'% (نسبة مئوية)':10000,'جم/لتر':1000,'مجم/لتر':1},
+    wv:{'جم/لتر':1,'كجم/لتر':1000,'مجم/لتر':0.001,'% وزن/حجم':10}
+  };
+  function $(id){return document.getElementById(id)}
+  function fillUnits(){
+    var k=$('u-kind').value, u=Object.keys(UNIT_FACTORS[k]);
+    ['u-from','u-to'].forEach(function(id,i){
+      var sel=$(id); sel.innerHTML='';
+      u.forEach(function(n,j){var o=document.createElement('option'); o.value=n; o.textContent=n; if(j===(i?1:0)) o.selected=true; sel.appendChild(o)});
+    });
+    convert();
+  }
+  function convert(){
+    var k=$('u-kind').value, v=parseFloat($('u-val').value||'0');
+    var f=UNIT_FACTORS[k], a=$('u-from').value, b=$('u-to').value;
+    if(!(a in f)||!(b in f)) return;
+    var out=v*f[b]/f[a];
+    var nice = Math.abs(out)>=1000 ? Math.round(out).toLocaleString('en-US') : (Math.round(out*10000)/10000);
+    $('u-out').innerHTML='<b>'+nice+'</b> '+b+' <span class="muted">= '+v+' '+a+'</span>';
+  }
+  if(!$('u-kind')) return;
+  $('u-kind').addEventListener('change',fillUnits);
+  ['u-val','u-from','u-to'].forEach(function(id){ $(id).addEventListener('input',convert); $(id).addEventListener('change',convert); });
+  fillUnits();
+})();
 </script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
+
+</html>
+<script src="js/agro-search.js?v=567"></script>
+<script>
+(function(){
+  var AS=null, cropSel=document.getElementById('g-crop'), typeSel=document.getElementById('g-type'),
+      out=document.getElementById('g-out'), cnt=document.getElementById('g-count');
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function strip(c){ return String(c||'').replace(/^حشائش\s+/,'').trim(); }
+  function boot(){
+    AS=window.AgroSearch; if(!AS) return setTimeout(boot,150);
+    AS.load().then(function(){
+      var idx=AS.pestIndex(), crops={};
+      idx.forEach(function(e){ (e.cropList||[]).forEach(function(c){ var n=strip(c.name); if(n) crops[n]=(crops[n]||0)+1; }); });
+      (AS.nutrientList()||[]).forEach(function(n){ (n.crops||[]).forEach(function(c){ var k=strip(c); if(k) crops[k]=(crops[k]||0)+1; }); });
+      var names=Object.keys(crops).sort(function(a,b){ return crops[b]-crops[a]; });
+      var opts='<option value="all">كل المحاصيل</option>';
+      names.forEach(function(n){ opts+='<option value="'+esc(n)+'">'+esc(n)+'</option>'; });
+      cropSel.innerHTML=opts;
+      cropSel.value = names.indexOf('الطماطم')>-1 ? 'الطماطم' : 'all';
+      render();
+    });
+  }
+  function card(e){
+    var crops=(e.cropList||[]).map(function(c){ return strip(c.name); }).slice(0,3).join(' · ');
+    return '<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(e.name)+'" style="display:block;text-decoration:none;color:inherit">'
+      + (e.img?'<img class="prod-img" src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" decoding="async">':'')
+      + '<div class="prod-top"><b>'+esc(e.name)+'</b><span class="prod-use">'+(e.extra&&!e.n?'بدون مبيد معتمد':(e.n+' مبيد'))+'</span></div>'
+      + '<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+e.cropCount+' محصول</div>'
+      + '<div class="prod-active">'+esc(crops)+'</div>'
+      + '<span class="prod-src">الأعراض والمكافحة ←</span></a>';
+  }
+  function nutrientCard(n){
+    return '<a class="prod prod-nut" href="nutrients.html#n-'+esc(n.key)+'" style="display:block;text-decoration:none;color:inherit">'
+      + ((n.images&&n.images[0]&&n.images[0].src)?'<img class="prod-img" src="'+esc(n.images[0].src)+'" alt="'+esc(n.name)+'" loading="lazy" decoding="async">':'')
+      + '<div class="prod-top"><b>نقص '+esc(n.name)+'</b><span class="prod-use">'+esc(n.symbol||'')+'</span></div>'
+      + '<div class="prod-active">'+esc((n.symptoms||[]).slice(0,2).join(' · '))+'</div>'
+      + '<span class="prod-src">الأعراض والعلاج ←</span></a>';
+  }
+  function render(){
+    if(!AS||!AS.pestIndex) return;
+    var crop=cropSel.value, type=typeSel.value, idx=AS.pestIndex(), hits=[], nuts=[];
+    idx.forEach(function(e){
+      if(crop!=='all'){
+        var ok=(e.cropList||[]).some(function(c){ return strip(c.name)===crop; });
+        if(!ok) return;
+      }
+      var t=AS.typeOf(e.name);
+      if(type==='all'){ hits.push(e); return; }
+      if(type==='disease' && t==='disease') hits.push(e);
+      else if(type===t) hits.push(e);
+    });
+    if(type==='nutrient'||type==='all'){
+      (AS.nutrientList()||[]).forEach(function(n){
+        if(crop!=='all' && !(n.crops||[]).some(function(c){ return strip(c)===crop; })) return;
+        nuts.push(n);
+      });
+    }
+    hits.sort(function(a,b){ return b.cropCount-a.cropCount || b.n-a.n; });
+    var html='';
+    if(hits.length){
+      html+='<div class="rate-head"><h3>'+(type==='all'?'الاحتمالات':typeSel.options[typeSel.selectedIndex].textContent)+'</h3><span>'+hits.length+' نتيجة</span></div><div class="prod-grid">'+hits.map(card).join('')+'</div>';
+    }
+    if(nuts.length){
+      html+='<div class="rate-head"><h3>نقص العناصر</h3><span>'+nuts.length+' نتيجة</span></div><div class="prod-grid">'+nuts.map(nutrientCard).join('')+'</div>';
+    }
+    if(!html) html='<p class="calc-out">مفيش نتايج بالمحصول والنوع دول. جرّب «كل المحاصيل» أو «مش متأكد».</p>';
+    out.innerHTML=html;
+    cnt.textContent=(hits.length+nuts.length)+' نتيجة';
+  }
+  cropSel.addEventListener('change',render);
+  typeSel.addEventListener('change',render);
+  boot();
+})();
+</script>
+<script src="js/defs.js?v=567"></script>
+<script src="js/site-widgets.js?v=569" defer></script>
+<script src="js/pwa-install.js?v=567" defer></script>
+<script src="js/agro-chat.js?v=567" defer></script>
+<script src="js/crop-tiles.js?v=567" defer></script>
+<script src="js/share.js?v=567" defer></script>
+<script src="js/splash.js?v=570" defer></script>
+<script src="js/visits.js?v=567" defer></script>
+<script src="js/quickdrawer.js?v=567" defer></script>
+<script src="js/bidi.js?v=567" defer></script>
+<script src="js/actives-ar.js?v=567" defer></script>
+<script src="js/wx-chip.js?v=567" defer></script>
+<script src="js/agro-topsearch.js?v=568" defer></script>
+<script src="js/all-sections.js?v=573" defer></script>
+<script src="js/img-zoom.js?v=1" defer></script>
+<script src="shell.js?v=1"></script>
+<script src="js/hd-wx.js?v=3" defer></script>
+<script src="js/hd-day.js?v=3" defer></script>
+<script src="js/hd-stuck.js?v=1" defer></script>
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.agback'); if(!b) return;
+    e.preventDefault();
+    if(history.length>1){history.back();}
+    else{location.href='index.html';}
+  });
+})();
+</script>
+<!-- pro-links -->
+<style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>
+<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
 </body>
 </html>

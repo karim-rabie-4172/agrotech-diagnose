@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مشخّص الأعراض — اعرف المرض من الأعراض اللي شايفها | اجرو تيك جروب</title>
+<meta name="description" content="مشخّص مجاني: اختار المحصول وعلّم على الأعراض اللي شايفها، ويطلعلك الأمراض والآفات المحتملة بصورها وكروتها من نفس بيانات الموقع.">
+<meta name="theme-color" content="#1E4620">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<style>
+:root{--g1:#1E4620;--g2:#2A6B2C;--g3:#4E8B2E;--or:#E8710A;--bg:#F6F8F3;--ink:#16210F;--mut:#5C6B52;--line:#DCE5D3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;line-height:1.75}
+a{color:var(--g2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+header.top{background:linear-gradient(135deg,var(--g1),var(--g2));color:#fff;padding:18px 0 22px}
+header.top .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:20px}
+.brand small{display:block;font-weight:500;font-size:12px;opacity:.85}
+.top a{color:#fff;text-decoration:none;font-size:14px;border:1px solid rgba(255,255,255,.45);padding:6px 12px;border-radius:999px}
+h1{font-size:24px;margin:22px 0 6px}
+.lead{color:var(--mut);margin:0 0 18px;font-size:15px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+label.main{display:block;font-weight:700;font-size:14px;margin:0 0 6px}
+select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink)}
+.syms{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:14px}
+.syms label{display:flex;gap:8px;align-items:flex-start;background:#F4F8EF;border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:14px;cursor:pointer}
+.syms input{margin-top:5px;accent-color:var(--g2)}
+.btn{display:inline-block;background:var(--or);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-family:inherit;font-size:16px;font-weight:800;cursor:pointer;margin-top:14px}
+.btn.ghost{background:#fff;color:var(--g2);border:1px solid var(--g2);margin-inline-start:8px}
+.err{color:#A4261B;font-weight:700;font-size:14px;margin-top:10px}
+.res{margin-top:8px}
+.card{display:flex;gap:12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
+.card img{width:120px;height:90px;object-fit:cover;border-radius:10px;flex:0 0 auto;background:#E9EFE2}
+.card .t{flex:1;min-width:0}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;font-size:13.5px;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.tags{margin-top:6px;font-size:12.5px;color:var(--g2);font-weight:700}
+.note{font-size:12.5px;color:var(--mut);margin-top:14px;border-top:1px dashed var(--line);padding-top:10px}
+footer{color:var(--mut);font-size:13px;padding:26px 0 40px;text-align:center}
+@media(max-width:520px){.card img{width:92px;height:76px}}
+</style>
+<link rel="canonical" href="https://karim-rabie-4172.github.io/agrotech-diagnose/moshakhis.html">
+<meta property="og:url" content="https://karim-rabie-4172.github.io/agrotech-diagnose/moshakhis.html">
+<meta property="og:site_name" content="اجرو تيك جروب">
+<meta property="og:image" content="https://karim-rabie-4172.github.io/agrotech-diagnose/icons/brand/og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand">اجرو تيك جروب <small>م. كريم ربيع — مهندس مكافحة آفات</small></div>
+  <a href="index.html">الرئيسية</a>
+</div></header>
+
+<main class="wrap">
+  <h1>المشخّص</h1>
+  <p class="lead">اختار المحصول، وعلّم على الأعراض اللي شايفها في الحقل. النتيجة بتطلع الأمراض والآفات المحتملة بصورها وكروتها — من نفس بيانات الموقع.</p>
+
+  <div class="panel">
+    <label class="main" for="crop">المحصول</label>
+    <select id="crop"><option value="">— اختار المحصول —</option></select>
+    <div class="syms" id="syms"></div>
+    <button class="btn" id="go">شوف النتيجة</button>
+    <button class="btn ghost" id="reset">مسح الاختيار</button>
+    <div class="err" id="err"></div>
+  </div>
+
+  <div class="res" id="res"></div>
+</main>
+
+<footer>اجرو تيك جروب — الإسكندرية، مصر · واتساب 01101871185</footer>
+
+<script>
+var DATA=null, CUR=null;
+var SYM=[
+ {k:'بقع بنية على الأوراق', w:['بقع بنية','بقع بنى','بني محمر','بقع داكنة','بقع بنية داكنة']},
+ {k:'بقع سوداء', w:['بقع سوداء','اسوداد','بقع سود']},
+ {k:'اصفرار / بقع صفراء', w:['اصفرار','بقع صفراء','بقع صفر','يصفر']},
+ {k:'مسحوق أو طبقة بيضاء على الورق', w:['مسحوق أبيض','طبقة بيضاء','بياض دقيقي','بياض زغبي']},
+ {k:'ذبول النبات', w:['ذبول','يذبل','الذبول']},
+ {k:'تعفن في الجذور', w:['تعفن الجذور','عفن الجذور','جذور متعفنة','الجذور بنية']},
+ {k:'تعفن في الثمار', w:['تعفن الثمار','عفن الثمار','تعفن الطرف الزهري']},
+ {k:'تقرحات على الساق أو قاعدة الساق', w:['تقرح','قاعدة الساق','قلف','تاج']},
+ {k:'بقع بحلقات أو هالة', w:['هالة','حلقات','بقع دائرية','دوائر متداخلة']},
+ {k:'تبرقش / موزايك', w:['تبرقش','موزايك','فيسي','أعراض فيروسية','بقع خضراء فاتحة']},
+ {k:'تجعد أو تشوه الأوراق', w:['تجعد','تشوه','التفاف','التواء']},
+ {k:'موت البادرات', w:['موت البادرات','قبل الإنبات','سقوط البادرات','البادرات']},
+ {k:'تخطط أو خطوط على الورق', w:['تخطط','خطوط','شرائط','خطوط صفراء']},
+ {k:'بثور أو صدأ برتقالي', w:['بثور','صدأ','برتقالي']},
+ {k:'سقوط الأوراق', w:['سقوط الأوراق','تساقط الأوراق','تسقط']},
+ {k:'زغب رمادي أو عفن رمادي', w:['زغب رمادي','عفن رمادي','طبقة رمادية']},
+ {k:'ثقوب أو تآكل في الأوراق', w:['ثقوب','تآكل','قرض']},
+ {k:'حشرات أو أطوار ظاهرة على النبات', w:['حشرات','الحشرة','المن','ذبابة','تربس','عنكبوت','يرقات','حلم']}
+];
+function $(id){return document.getElementById(id)}
+function ar(s){return s||''}
+
+fetch('data/tools-diag.json').then(function(r){return r.json()}).then(function(d){
+  DATA=d;
+  var s=$('crop');
+  d.crops.slice().sort(function(a,b){return a.ar.localeCompare(b.ar,'ar')}).forEach(function(c){
+    var o=document.createElement('option'); o.value=c.key; o.textContent=c.ar+' ('+c.cards.length+')'; s.appendChild(o);
+  });
+  renderSyms();
+}).catch(function(){$('err').textContent='مش قادر أحمّل بيانات الكروت. جرّب تحديث الصفحة.'});
+
+function renderSyms(){
+  var box=$('syms'); box.innerHTML='';
+  SYM.forEach(function(s,i){
+    var l=document.createElement('label');
+    var cb=document.createElement('input'); cb.type='checkbox'; cb.value=i;
+    var sp=document.createElement('span'); sp.textContent=s.k;
+    l.appendChild(cb); l.appendChild(sp); box.appendChild(l);
+  });
+}
+
+$('crop').addEventListener('change',function(){
+  var k=this.value; CUR=DATA?DATA.crops.filter(function(c){return c.key===k})[0]:null;
+  $('res').innerHTML=''; $('err').textContent='';
+});
+
+$('reset').addEventListener('click',function(){
+  document.querySelectorAll('.syms input').forEach(function(c){c.checked=false});
+  $('res').innerHTML=''; $('err').textContent='';
+});
+
+$('go').addEventListener('click',function(){
+  $('err').textContent='';
+  if(!CUR){$('err').textContent='اختار المحصول الأول.';return}
+  var picked=[];
+  document.querySelectorAll('.syms input:checked').forEach(function(c){picked.push(SYM[parseInt(c.value,10)])});
+  if(!picked.length){$('err').textContent='علّم على عرض واحد على الأقل.';return}
+  var scored=CUR.cards.map(function(card){
+    var hit=0, names=[];
+    picked.forEach(function(s){
+      for(var i=0;i<s.w.length;i++){
+        if(card.s.indexOf(s.w[i])>-1){hit++;names.push(s.k);break}
+      }
+    });
+    return {card:card,hit:hit,names:names};
+  }).filter(function(x){return x.hit>0}).sort(function(a,b){
+    if(b.hit!==a.hit) return b.hit-a.hit;
+    return (b.card.img?1:0)-(a.card.img?1:0);
+  }).slice(0,8);
+
+  var res=$('res');
+  if(!scored.length){res.innerHTML='<div class="panel">مفيش كارت في '+CUR.ar+' فيه الأعراض دي بالنص. جرّب تعليم أعراض أقل أو أعم، أو بص على صفحة المحصول كاملة.</div>';return}
+  var h='<p class="lead">أقرب '+scored.length+' احتمال في '+CUR.ar+' — مرتبة حسب عدد الأعراض المطابقة:</p>';
+  scored.forEach(function(x){
+    var c=x.card, href='amrad-crop-'+CUR.key+'.html'+(c.a?('#'+c.a):'');
+    h+='<div class="card">'+
+       (c.img?('<img loading="lazy" src="'+c.img+'" alt="'+c.n+'">'):'<img alt="">')+
+       '<div class="t"><h3><a href="'+href+'">'+c.n+'</a></h3>'+
+       '<p>'+c.s+'</p>'+
+       '<div class="tags">مطابق: '+x.hit+' من '+picked.length+' عرض · '+x.names.join(' · ')+'</div></div></div>';
+  });
+  h+='<p class="note">النتيجة احتمالية ومبنية على نص الأعراض في كروت الموقع — مش تشخيص نهائي. أكّد بالصورة، وبالمعمل لو محتاج، وراجع الكارت والمصدر قبل أي رش.</p>';
+  res.innerHTML=h;
+});
+</script>
+</body>
+</html>
