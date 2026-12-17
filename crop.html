@@ -395,9 +395,12 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
          
         +(e.img_note?'<p class="cc-imgnote">'+esc(e.img_note)+'</p>':'')
         +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
+        +(e.cause?'<span class="cc-h">المسبب</span><p>'+escbr(e.cause)+'</p>':'')
         +(e.symptoms?'<span class="cc-h">الأعراض</span><p>'+escbr(e.symptoms)+'</p>':'')
+        +(e.conditions?'<span class="cc-h">ظروف الإصابة</span><p>'+escbr(e.conditions)+'</p>':'')
         +(e.timing?'<span class="cc-h">ظروف الظهور</span><p>'+escbr(e.timing)+'</p>':'')
         +ctlHtml
+        +((e.sources&&e.sources.length)?'<p class="am-src">المصدر: '+esc(e.sources[0].university||'')+' — <a href="'+esc(e.sources[0].url||'')+'" dir="ltr" rel="nofollow">'+esc(e.sources[0].url||'')+'</a></p>':'')
         +(e.differ&&e.differ.length?'<span class="cc-h">متلخبطهوش مع</span><div class="cc-differ">'+e.differ.map(function(x){return '<a href="?c='+encodeURIComponent(x.crop||key)+'&d='+encodeURIComponent(x.id)+'">'+esc(x.label||x.id)+'</a>';}).join('')+'</div>':'')
         +effBlock(e)
         +(e.products_note?'<p class="cc-none">'+esc(e.products_note)+'</p>':'')

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 21:28 EET",
- "total_cards": 2322,
- "no_photo_count": 105,
+ "generated": "2026-12-17 21:31 EET",
+ "total_cards": 2350,
+ "no_photo_count": 128,
  "cards": [
   {
    "id": "arugula-1",
@@ -138,6 +138,102 @@
    "name": "نيماتودا تعقد الجذور",
    "sec": "nematode",
    "en": "Root-knot nematode"
+  },
+  {
+   "id": "citrus-40",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "عفن الجذور والتاج بالأرميلاريا في الموالح",
+   "sec": "fungal",
+   "en": "⁦Armillaria root rot⁩ (⁦oak root fungus⁩) — ⁦Armillaria mellea⁩"
+  },
+  {
+   "id": "citrus-41",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "اللفحة البكتيرية (لفحة الموالح)",
+   "sec": "bacterial",
+   "en": "⁦Bacterial blast⁩ (⁦citrus blast⁩) — ⁦Pseudomonas syringae⁩"
+  },
+  {
+   "id": "citrus-42",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "أمراض البوتريتس في الموالح",
+   "sec": "fungal",
+   "en": "⁦Botrytis diseases and disorders of citrus⁩ — ⁦Botrytis cinerea⁩"
+  },
+  {
+   "id": "citrus-43",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "العفن البني في الموالح",
+   "sec": "fungal",
+   "en": "⁦Brown rot of citrus⁩ — ⁦Phytophthora spp.⁩"
+  },
+  {
+   "id": "citrus-44",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "عفن الجذور الجاف في الموالح",
+   "sec": "fungal",
+   "en": "⁦Dry root rot of citrus⁩ — ⁦Fusarium solani complex⁩"
+  },
+  {
+   "id": "citrus-45",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "الإكسوكورتس في الموالح",
+   "sec": "viral",
+   "en": "⁦Exocortis⁩ — ⁦Citrus exocortis viroid⁩ (⁦CEVd⁩)"
+  },
+  {
+   "id": "citrus-46",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "صمغ الهيفودرما في الموالح",
+   "sec": "fungal",
+   "en": "⁦Hyphoderma gummosis⁩ — ⁦Hyphoderma spp.⁩"
+  },
+  {
+   "id": "citrus-47",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "تنخر أنابيب اللحاء في الليمون",
+   "sec": "other",
+   "en": "⁦Lemon sieve tube necrosis⁩"
+  },
+  {
+   "id": "citrus-48",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "البسوروسيس في الموالح",
+   "sec": "viral",
+   "en": "⁦Psorosis⁩ — ⁦Citrus psorosis virus⁩"
+  },
+  {
+   "id": "citrus-49",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "التبقع بالسبتوريا في الموالح",
+   "sec": "fungal",
+   "en": "⁦Septoria spot of citrus⁩ — ⁦Septoria citri⁩"
+  },
+  {
+   "id": "citrus-50",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "مرض العناد (ستبورن) في الموالح",
+   "sec": "other",
+   "en": "⁦Stubborn disease⁩ — ⁦Spiroplasma citri⁩"
+  },
+  {
+   "id": "citrus-51",
+   "crop": "الموالح",
+   "crop_key": "citrus",
+   "name": "عفن الجذور بالفيتوفثورا في الموالح",
+   "sec": "fungal",
+   "en": "⁦Phytophthora root rot of citrus⁩ — ⁦Phytophthora spp.⁩"
   },
   {
    "id": "coriander-7",
@@ -500,14 +596,6 @@
    "en": "Root-knot nematode"
   },
   {
-   "id": "potato-41",
-   "crop": "البطاطس",
-   "crop_key": "potato",
-   "name": "البقع السوداء في البطاطس",
-   "sec": "fungal",
-   "en": "⁦Black dot⁩ — ⁦Colletotrichum coccodes⁩"
-  },
-  {
    "id": "potato-42",
    "crop": "البطاطس",
    "crop_key": "potato",
@@ -516,60 +604,92 @@
    "en": "⁦Charcoal rot⁩ — ⁦Macrophomina phaseolina⁩"
   },
   {
-   "id": "potato-47",
-   "crop": "البطاطس",
-   "crop_key": "potato",
-   "name": "موزاييك الخيار في البطاطس",
-   "sec": "viral",
-   "en": "⁦Cucumber mosaic⁩ — ⁦Cucumber mosaic virus⁩ (⁦CMV⁩)"
-  },
-  {
    "id": "potato-49",
    "crop": "البطاطس",
    "crop_key": "potato",
-   "name": "تأثير الجليفوسيت على نبات البطاطس",
-   "sec": "other",
-   "en": "⁦Glyphosate injury on potato plants⁩"
+   "name": "نيماتودا تقرح الجذور في البطاطس",
+   "sec": "nematode",
+   "en": "⁦Root-lesion nematode⁩ — ⁦Pratylenchus neglectus⁩, ⁦P. penetrans⁩"
   },
   {
    "id": "potato-50",
    "crop": "البطاطس",
    "crop_key": "potato",
-   "name": "تأثير الجليفوسيت على درنات البطاطس",
-   "sec": "other",
-   "en": "⁦Glyphosate residues and injury in potato tubers and seed⁩"
+   "name": "نيماتودا كيس البطاطس",
+   "sec": "nematode",
+   "en": "⁦Potato cyst nematode⁩ — ⁦Globodera pallida⁩, ⁦G. rostochiensis⁩"
   },
   {
    "id": "potato-51",
    "crop": "البطاطس",
    "crop_key": "potato",
-   "name": "الحشائش الحولية عريضة الأوراق في البطاطس",
+   "name": "أضرار الصقيع والتبريد على درنات البطاطس",
    "sec": "other",
-   "en": "⁦Annual broadleaf weeds in potato⁩ (⁦incl. nightshades⁩ — ⁦Solanum spp.⁩)"
+   "en": "⁦Freezing and chilling injury of potato tubers⁩"
   },
   {
    "id": "potato-52",
    "crop": "البطاطس",
    "crop_key": "potato",
-   "name": "الحشائش النجيلية الحولية والمعمرة في البطاطس",
+   "name": "الجروح الميكانيكية وتشقق الدرنات",
    "sec": "other",
-   "en": "⁦Annual and perennial grass weeds in potato⁩ (⁦incl. quackgrass⁩, ⁦nutsedge⁩)"
+   "en": "⁦Mechanical injury and cracking of potato tubers⁩"
+  },
+  {
+   "id": "potato-53",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "القلب الأسود في درنات البطاطس",
+   "sec": "other",
+   "en": "⁦Blackheart of potato tubers⁩"
   },
   {
    "id": "potato-54",
    "crop": "البطاطس",
    "crop_key": "potato",
-   "name": "الحشرات القارضة على البطاطس (الدودة القارضة)",
-   "sec": "insects",
-   "en": "⁦Cutworms on potato⁩ — ⁦black cutworm⁩ (⁦Agrotis ipsilon⁩), ⁦variegated cutworm⁩ (⁦Peridroma saucia⁩)"
+   "name": "البقع السوداء الميكانيكية في الدرنات (كدمات)",
+   "sec": "other",
+   "en": "⁦Black spot bruising of potato tubers⁩"
   },
   {
    "id": "potato-55",
    "crop": "البطاطس",
    "crop_key": "potato",
-   "name": "تأثير الجبريلك على درنات البطاطس",
+   "name": "تشقق الدرنات والنمو الثانوي",
    "sec": "other",
-   "en": "⁦Gibberellin⁩ (⁦GA⁩) ⁦effects on potato tubers⁩"
+   "en": "⁦Growth cracks and secondary growth of potato tubers⁩"
+  },
+  {
+   "id": "potato-56",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "لسعة الشمس على درنات البطاطس",
+   "sec": "other",
+   "en": "⁦Sunscald on potato tubers⁩"
+  },
+  {
+   "id": "potato-57",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "أضرار البرد (الهيل) والرياح على البطاطس",
+   "sec": "other",
+   "en": "⁦Hail and wind damage on potato⁩"
+  },
+  {
+   "id": "potato-58",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "فشل التلقيح في البطاطس",
+   "sec": "other",
+   "en": "⁦Lack of pollination⁩ / ⁦poor fruit set in potato⁩"
+  },
+  {
+   "id": "potato-59",
+   "crop": "البطاطس",
+   "crop_key": "potato",
+   "name": "إجهاد الجفاف وسوء إدارة المياه في البطاطس",
+   "sec": "other",
+   "en": "⁦Drought stress and water mismanagement in potato⁩"
   },
   {
    "id": "pricklypear-25",
@@ -626,30 +746,6 @@
    "name": "نيماتودا تعقد الجذور",
    "sec": "nematode",
    "en": "Root-knot nematode"
-  },
-  {
-   "id": "strawberry-29",
-   "crop": "الفراولة",
-   "crop_key": "strawberry",
-   "name": "الساق الحمراء في الفراولة",
-   "sec": "fungal",
-   "en": "⁦Red stele⁩ — ⁦Phytophthora fragariae⁩"
-  },
-  {
-   "id": "strawberry-30",
-   "crop": "الفراولة",
-   "crop_key": "strawberry",
-   "name": "ذبول الفيوزاريوم في الفراولة",
-   "sec": "fungal",
-   "en": "⁦Fusarium wilt⁩ — ⁦Fusarium oxysporum f. sp. fragariae⁩"
-  },
-  {
-   "id": "strawberry-31",
-   "crop": "الفراولة",
-   "crop_key": "strawberry",
-   "name": "عفن التاج بالفحم (ماكروفومينا) في الفراولة",
-   "sec": "fungal",
-   "en": "⁦Macrophomina crown rot⁩ (⁦charcoal rot⁩) — ⁦Macrophomina phaseolina⁩"
   },
   {
    "id": "strawberry-32",
@@ -764,6 +860,102 @@
    "en": "Root-knot nematode"
   },
   {
+   "id": "tomato-68",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "تقرح الساق بالألترناريا في الطماطم",
+   "sec": "fungal",
+   "en": "⁦Alternaria stem canker⁩ — ⁦Alternaria alternata f. sp. lycopersici⁩"
+  },
+  {
+   "id": "tomato-69",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "التبقع البكتيري الدقيق (بكتيري سبيك) في الطماطم",
+   "sec": "bacterial",
+   "en": "⁦Bacterial speck⁩ — ⁦Pseudomonas syringae pv. tomato⁩"
+  },
+  {
+   "id": "tomato-70",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "العفن الأسود في ثمار الطماطم",
+   "sec": "fungal",
+   "en": "⁦Black mold⁩ — ⁦Alternaria alternata⁩"
+  },
+  {
+   "id": "tomato-71",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "عفن الجذور الفليني في الطماطم",
+   "sec": "fungal",
+   "en": "⁦Corky root rot⁩ — ⁦Pyrenochaeta lycopersici⁩"
+  },
+  {
+   "id": "tomato-72",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "تجعد القمة في الطماطم",
+   "sec": "viral",
+   "en": "⁦Curly top⁩ — ⁦Beet curly top virus⁩"
+  },
+  {
+   "id": "tomato-73",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "عفن التاج والجذور الفيوزاريومي في الطماطم",
+   "sec": "fungal",
+   "en": "⁦Fusarium crown and root rot⁩ — ⁦Fusarium oxysporum f. sp. radicis-lycopersici⁩"
+  },
+  {
+   "id": "tomato-74",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "عفن قدم الطماطم الفيوزاريومي",
+   "sec": "fungal",
+   "en": "⁦Fusarium foot rot⁩ — ⁦Fusarium solani⁩"
+  },
+  {
+   "id": "tomato-75",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "فيروس توباكو ستريك في الطماطم",
+   "sec": "viral",
+   "en": "⁦Tobacco streak⁩ — ⁦Tobacco streak virus⁩"
+  },
+  {
+   "id": "tomato-76",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "فيروس التقزم الشجيري في الطماطم",
+   "sec": "viral",
+   "en": "⁦Tomato bushy stunt virus⁩ (⁦TBSV⁩)"
+  },
+  {
+   "id": "tomato-77",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "الكلوروس المعدي في الطماطم",
+   "sec": "viral",
+   "en": "⁦Tomato infectious chlorosis⁩ — ⁦Tomato infectious chlorosis virus⁩ (⁦TICV⁩)"
+  },
+  {
+   "id": "tomato-78",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "عفن الجذور بالفيتوفثورا في الطماطم",
+   "sec": "fungal",
+   "en": "⁦Phytophthora root rot⁩ — ⁦Phytophthora parasitica⁩, ⁦P. capsici⁩"
+  },
+  {
+   "id": "tomato-79",
+   "crop": "الطماطم",
+   "crop_key": "tomato",
+   "name": "عفن الثمار بالعفن المائي (ووتر ميلد) في الطماطم",
+   "sec": "fungal",
+   "en": "⁦Water mold fruit rot⁩ — ⁦Pythium⁩/⁦Phytophthora⁩"
+  },
+  {
    "id": "zucchini-24",
    "crop": "الكوسة",
    "crop_key": "zucchini",
@@ -794,14 +986,6 @@
    "name": "اصفرار القرعيات المنقول بالمن",
    "sec": "viral",
    "en": "⁦Cucurbit aphid-borne yellows⁩ — ⁦CABYV⁩ (⁦Polerovirus⁩)"
-  },
-  {
-   "id": "zucchini-31",
-   "crop": "الكوسة",
-   "crop_key": "zucchini",
-   "name": "تقزم واصفرار القرعيات",
-   "sec": "viral",
-   "en": "⁦Cucurbit yellow stunting disorder⁩ — ⁦CYSDV⁩ (⁦Crinivirus⁩, ⁦Closteroviridae⁩)"
   },
   {
    "id": "zucchini-32",
@@ -844,7 +1028,7 @@
    "en": "⁦Squash mosaic virus⁩ (⁦SqMV⁩)"
   }
  ],
- "crop_page_cards_without_photo_count": 103,
+ "crop_page_cards_without_photo_count": 99,
  "crop_page_cards_without_photo": [
   {
    "crop_key": "eggplant",
@@ -903,28 +1087,8 @@
   },
   {
    "crop_key": "potato",
-   "id": "الحشائش-الحوليه-عريضه-الاوراق",
-   "name": "الحشائش الحولية عريضة الاوراق"
-  },
-  {
-   "crop_key": "potato",
-   "id": "الحشائش-النجيليه-الحوليه-واملعمره",
-   "name": "الحشائش النجيلية الحولية واملعمرة"
-  },
-  {
-   "crop_key": "potato",
-   "id": "الدرنات-الهوائيه",
-   "name": "الدرنات الهوائية"
-  },
-  {
-   "crop_key": "potato",
-   "id": "دوده-ورق",
-   "name": "دودة ورق"
-  },
-  {
-   "crop_key": "potato",
    "id": "gibberellin-injury",
-   "name": "تأثير الجبريلك على الدرنات"
+   "name": "تأثير الجبريلك على درنات البطاطس"
   },
   {
    "crop_key": "carrot",
