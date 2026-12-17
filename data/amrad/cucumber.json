@@ -1061,19 +1061,27 @@
   "images": [
    "images/amrad/cucurbit-angular-leaf-spot-p671.webp",
    "images/amrad/cucurbit_angular_leaf_spot_p671.webp",
-   "images/amrad/amrad-g1-cucumber13.webp"
+   "images/amrad/amrad-g1-cucumber13.webp",
+   "images/amrad/cucumber-angular-leaf-spot-2.webp",
+   "images/amrad/cucumber-angular-leaf-spot-field-bugwood.webp"
   ],
   "img_src": "المصدر: Canadian Phytopathological Society — Diseases and Pests of Vegetable Crops in Canada (1994), plate p.671 — ص671",
   "img_srcs": [
    "المصدر: Canadian Phytopathological Society — Diseases and Pests of Vegetable Crops in Canada (1994), plate p.671 — ص671",
    "المصدر: Canadian Phytopathological Society — Diseases and Pests of Vegetable Crops in Canada (1994), plate p.671 — ص671",
-   "المصدر: Washington State University Extension (Mount Vernon vegetable problem photo gallery)"
+   "المصدر: Washington State University Extension (Mount Vernon vegetable problem photo gallery)",
+   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/cucurbits/angular-leaf-spot/",
+   "Bugwood / UGA — CC BY 3.0"
   ],
   "img_licenses": [
    "",
    "",
-   ""
-  ]
+   "",
+   "",
+   "CC BY 3.0"
+  ],
+  "cause": "بكتيريا ⁦Pseudomonas syringae pv. lachrymans.⁩ بتعيش على بقايا النباتات المصابة في التربة وعلى البذرة.",
+  "conditions": "الجو الرطب بيشجع المرض، والمطر أو الري بالرش بيسبب انتشار سريع. كمان بيتنقل بالعمال أثناء الجمع وبالآلات اللي بتعدي في الحقل."
  },
  {
   "name": "الأنثراكنوز",
@@ -2602,14 +2610,17 @@
   "actives": [],
   "note": "المستحضرات والجرعات كما وردت في النشرة.",
   "images": [
-   "images/amrad/cucumber-cucumber-rhizoctonia-01.webp"
+   "images/amrad/cucumber-cucumber-rhizoctonia-01.webp",
+   "images/amrad/cucumber-rhizoctonia-belly-rot-bugwood.webp"
   ],
   "img_src": "المصدر: University of California Statewide IPM Program (UC IPM)، صفحة المرض على ipm.ucanr.edu",
   "img_srcs": [
-   "المصدر: University of California Statewide IPM Program (UC IPM)، صفحة المرض على ipm.ucanr.edu"
+   "المصدر: University of California Statewide IPM Program (UC IPM)، صفحة المرض على ipm.ucanr.edu",
+   "Bugwood / UGA — CC BY 3.0"
   ],
   "img_licenses": [
-   ""
+   "",
+   "CC BY 3.0"
   ],
   "src_line": "المصدر: نشرة الخيار - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي — صفحة 23-24",
   "bulletin": true,
@@ -2639,36 +2650,6 @@
   "src_line": "المصدر: نشرة الخيار - وزارة الزراعة المصرية، مركز البحوث الزراعية، الإدارة المركزية للإرشاد الزراعي — صفحة 24",
   "bulletin": true,
   "src_id": "cucumber_white_mold"
- },
- {
-  "name": "التبقع الزاوي البكتيري في القرعيات",
-  "sec": "bacterial",
-  "kind": "مرض بكتيري",
-  "en": "⁦Angular leaf spot⁩ — ⁦Pseudomonas syringae pv. lachrymans⁩",
-  "cause": "بكتيريا ⁦Pseudomonas syringae pv. lachrymans.⁩ بتعيش على بقايا النباتات المصابة في التربة وعلى البذرة.",
-  "symptoms": "بقع مشبعة بالمياه على الأوراق بتحول لرمادي أو بني فاتح، وممكن يظهر حولها هالة صفرا. البقع محصورة بين عروق الورقة فبتاخد شكل زاوي. لما النسيج المصاب ينشف ممكن يتفتت ويسيب الورقة ممزقة. بقع الثمار عادةً سطحية. (المصدر بيذكر إن المرض أكتر شيوعًا في الخيار)",
-  "conditions": "الجو الرطب بيشجع المرض، والمطر أو الري بالرش بيسبب انتشار سريع. كمان بيتنقل بالعمال أثناء الجمع وبالآلات اللي بتعدي في الحقل.",
-  "control": "أصناف مقاومة متاحة في الخيار. تقليل الري بالرش، وجمع الثمار وقت ما العروش ناشفة عشان نقلل الانتشار، واستخدام بذرة خالية من المسبب، وتبديل المحصول بعيد عن القرعيات.",
-  "sources": [
-   {
-    "university": "University of California IPM (UC ANR)",
-    "url": "https://ipm.ucanr.edu/agriculture/cucurbits/angular-leaf-spot"
-   }
-  ],
-  "crop": "الخيار",
-  "images": [
-   "images/amrad/cucumber-angular-leaf-spot-2.webp"
-  ],
-  "actives": [],
-  "actives_none": "مفيش مستحضر مسجّل في توصيات لجنة المبيدات للمرض ده على الخيار.",
-  "img_src": "",
-  "note": "المسبب والأعراض وظروف الإصابة والمكافحة من صفحة جامعة كاليفورنيا المذكورة، وبدون أي معدلات من عندنا.",
-  "img_srcs": [
-   "المصدر: University of California Statewide IPM Program (UC IPM) — https://ipm.ucanr.edu/agriculture/cucurbits/angular-leaf-spot/"
-  ],
-  "img_licenses": [
-   ""
-  ]
  },
  {
   "name": "العفن الفحمي (ماكروفومينا) في القرعيات",
