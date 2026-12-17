@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17 17:56 EET",
+ "generated": "2026-12-17 17:57 EET",
  "total_cards": 2277,
- "no_photo_count": 81,
+ "no_photo_count": 83,
  "cards": [
   {
    "id": "arugula-1",
@@ -300,6 +300,14 @@
    "en": "Root-knot nematode"
   },
   {
+   "id": "hibiscus-10",
+   "crop": "الكركديه",
+   "crop_key": "hibiscus",
+   "name": "لفحة أوراق الفيلوستيكتا",
+   "sec": "fungal",
+   "en": "Phyllosticta leaf blight"
+  },
+  {
    "id": "leek-4",
    "crop": "الكرات",
    "crop_key": "leek",
@@ -506,6 +514,14 @@
    "name": "نيماتودا تعقد الجذور",
    "sec": "nematode",
    "en": "Root-knot nematode"
+  },
+  {
+   "id": "pricklypear-25",
+   "crop": "التين الشوكي",
+   "crop_key": "pricklypear",
+   "name": "مرض الفيتوبلازما (تضخم القلوادات / «ماتشو»)",
+   "sec": "viral",
+   "en": "Phytoplasma disease (cladode enlargement, macho)"
   },
   {
    "id": "radish-2",
