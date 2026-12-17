@@ -381,8 +381,17 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
       return '<div class="cc-row" id="d-'+esc(e.id)+'" data-d="'+esc(e.id)+'" data-kind="'+esc(e.kind||'غير محدد')+'" data-t="'+esc((e.name_ar||'')+' '+(e.symptoms||'')+' '+(e.kind||'')+' '+(e.name_en||''))+'" data-name="'+esc(e.name_ar||'')+'" data-sym="'+esc(e.symptoms||'')+'" data-ctl="'+esc(((e.control&&(e.control.cultural||' ')+(e.control.chemical||''))||'').slice(0,600))+'"'+'><button type="button" class="cc-btn" aria-expanded="false"><span>'+esc(e.name_ar||'—')
         +(e.kind?' <i class="cc-k">'+esc(e.kind)+'</i>':'')+'</span><i class="cc-ico">▼</i></button>'
         +'<div class="cc-panel" hidden>'
-        +(e.img?'<img class="cc-img" src="'+esc(e.img)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'<p class="cc-none" style="margin:0 0 8px">الصورة: غير متوفر</p>')
-        +[2,3,4,5,6,7,8].map(function(_i){var _p=e['img'+_i];return _p?'<img class="cc-img" src="'+esc(_p)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">':'';}).join('')
+        +(function(){
+            var _all=[]; if(e.img)_all.push(e.img);
+            [2,3,4,5,6,7,8].forEach(function(_i){ if(e['img'+_i]) _all.push(e['img'+_i]); });
+            if(!_all.length) return '<p class="cc-none" style="margin:0 0 8px">الصورة: غير متوفر</p>';
+            var _big=_all.slice(0,2), _rest=_all.slice(2);
+            var out=_big.map(function(src){return '<img class="cc-img" src="'+esc(src)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async">';}).join('');
+            if(_rest.length){
+              out+='<div class="dis-strip">'+_rest.map(function(src){return '<a class="dis-thumb" href="'+esc(src)+'" target="_blank" rel="noopener"><img src="'+esc(src)+'" alt="'+esc(e.name_ar||'')+'" loading="lazy" decoding="async"></a>';}).join('')+'</div>';
+            }
+            return out;
+          })()
          
         +(e.img_note?'<p class="cc-imgnote">'+esc(e.img_note)+'</p>':'')
         +(e.name_en?'<p class="cc-lat">'+esc(e.name_en)+(e.scientific?' · <i>'+esc(e.scientific)+'</i>':'')+'</p>':'')
