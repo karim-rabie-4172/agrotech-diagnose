@@ -177,6 +177,7 @@ def next_key(crop_ar, page_files):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry' in sys.argv
+    force_images = '--force-images' in sys.argv
     crop_key_override = None
     for a in sys.argv[1:]:
         if a.startswith('--crop-key='):
@@ -313,7 +314,7 @@ def main():
             if hit is not None:
                 merged = dict(hit)
                 merged.update(e)
-                if not e.get('images') and hit.get('images'):
+                if (not e.get('images') and hit.get('images')) and not force_images:
                     merged['images'] = hit['images']
                     merged['img_srcs'] = hit.get('img_srcs') or []
                     merged['img_licenses'] = hit.get('img_licenses') or []
