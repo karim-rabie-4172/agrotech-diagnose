@@ -123,7 +123,7 @@
         var mm = raw.match(/^(.*?)\s*المصدر\s*:\s*(.+)$/);
         if (mm) { cap = mm[1].trim(); src = mm[2].trim(); }
         var line = '<div style="margin-top:6px">' +
-          '<b style="display:block;color:#2A6B2C;font-size:11px">' + esc(ims.length > 1 ? 'صورة ' + (n + 1) : 'مصدر الصورة') + '</b>';
+          (ims.length > 1 ? '<b style="display:block;color:#2A6B2C;font-size:11px">' + esc('صورة ' + (n + 1)) + '</b>' : '');
         if (cap) line += '<span dir="rtl" style="display:block;text-align:right;font-size:11.5px;color:#3d4a3f;line-height:1.8">' + esc(cap) + '</span>';
         line += '<span dir="ltr" style="display:block;text-align:left;unicode-bidi:plaintext;font-size:11px;color:#5a6b62;line-height:1.8">' + esc(src) + '</span></div>';
         return line;
