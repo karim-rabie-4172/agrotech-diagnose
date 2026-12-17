@@ -83,6 +83,13 @@ def rank(path):
 
 def main():
     root = sys.argv[1] if len(sys.argv) > 1 else '.'
+    # تمريرة السيو على الصفحات المبنية قبل ما نجمع اللينكات
+    # (بتصلّح canonical و og:url، بتكتب العناوين والوصف، وبتضيف البيانات المنظمة)
+    try:
+        import _add_seo
+        _add_seo.main()
+    except Exception as exc:
+        print('seo step skipped:', exc)
     old = existing()
     today = date.today().isoformat()
     pages = collect(root)
