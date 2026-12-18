@@ -56,7 +56,8 @@ for v in sorted(needed):
         missing += 1
 print('made:', made, 'missing:', missing)
 
-# ---- home: template2 look (hero image + our numbers) ----
+# ---- home: now built from template3 by _build_home3.py (HOME_FROM_TEMPLATE3)
+if False:  # legacy template2 home swap, superseded
 src_home = ROOT + '/preview2/b/home.html'
 h = open(src_home, encoding='utf-8').read()
 h = h.replace('href="assets/site.css"', 'href="assets/home2.css"')
