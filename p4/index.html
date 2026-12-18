@@ -743,6 +743,7 @@ footer .slogan,footer .copy{color:#6B7A66!important}
 })();
 </script>
 
+
 <script id="acc">
 (function(){
   var CHEV='<svg class="acc-c" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
@@ -826,6 +827,9 @@ footer .slogan,footer .copy{color:#6B7A66!important}
     var cards=document.querySelectorAll('a.card');
     for(var i=0;i<cards.length;i++) card(cards[i]);
     /* the card list itself lives behind one button */
+    /* the 40-page index on the home lives behind its own button too */
+    var pgi=document.querySelector('.pgindex');
+    if(pgi) wrapBlock(pgi,'افتح فهرس الصفحات الأربعين','٤٠','acc-pages');
     var lists=document.querySelectorAll('.cards');
     for(var j=0;j<lists.length;j++){
       var g=lists[j];
