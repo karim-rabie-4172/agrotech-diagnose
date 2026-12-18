@@ -136,6 +136,13 @@ for a, b in REPL:
     s = s.replace(a, b)
 print('numbers now:', _CARDS, 'cards /', _CROPS, 'crops /', _ROWS, 'rows /', _ACT, 'actives')
 
+
+# ---- Karim: the big AGROTECH wordmark comes off the hero (small header logo stays) ----
+import re as _re
+_before = s.count('class="kmark"')
+s = _re.sub(r'<div class="kmark"[^>]*>.*?</div>\s*', '', s, count=1, flags=_re.S)
+print('wordmark blocks removed:', _before, '-> now', s.count('class="kmark"'))
+
 io.open(OUT + '/index.html', 'w', encoding='utf-8').write(s)
 print('preview4/index.html', os.path.getsize(OUT + '/index.html'), 'bytes')
 print('trust', s.count('trustbar'), 'founder', s.count('founder'), 'pgindex links', s.count('class="pgindex"'))
