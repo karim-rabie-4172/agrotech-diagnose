@@ -479,7 +479,7 @@ footer .slogan,footer .copy{color:#6B7A66!important}
 </style>
 <style id="acc">
 /* ---- expandable rows ---- */
-.acc-wrap{max-width:1260px;margin:0 auto;padding:0 16px}
+.acc-wrap{max-width:1260px;margin:6px auto;padding:0 16px;position:relative;z-index:3}
 .acc-h{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;box-sizing:border-box;
   background:#fff;border:1px solid #E9F0E2;border-radius:12px;padding:13px 15px;font-family:inherit;
   font-weight:800;font-size:13px;color:#16281A;cursor:pointer;text-align:right;line-height:1.5}
@@ -744,6 +744,8 @@ footer .slogan,footer .copy{color:#6B7A66!important}
 </script>
 
 
+
+
 <script id="acc">
 (function(){
   var CHEV='<svg class="acc-c" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
@@ -827,9 +829,40 @@ footer .slogan,footer .copy{color:#6B7A66!important}
     var cards=document.querySelectorAll('a.card');
     for(var i=0;i<cards.length;i++) card(cards[i]);
     /* the card list itself lives behind one button */
-    /* the 40-page index on the home lives behind its own button too */
-    var pgi=document.querySelector('.pgindex');
-    if(pgi) wrapBlock(pgi,'افتح فهرس الصفحات الأربعين','٤٠','acc-pages');
+    /* every remaining block of content becomes a closed button */
+    var band=document.querySelector('.liteband');
+    if(band&&band.parentNode){ while(band.firstChild) band.parentNode.insertBefore(band.firstChild, band); band.parentNode.removeChild(band); }
+    function titleOf(el,fb){ var h=el.querySelector('h1,h2,h3,h4'); var t=h?h.textContent.replace(/\s+/g,' ').trim():''; return t||fb; }
+    var BLOCKS=[
+      ['.hero','الواجهة','acc-hero'],
+      ['.ph-hero','عنوان الصفحة','acc-hero'],
+      ['.tb.tb-bot','تواصل معنا','acc-contact'],
+      ['.band','نصيحة وتواصل','acc-band'],
+      ['.prevnext','الصفحة السابقة والتالية','acc-prev'],
+      ['.pro-links','النسخ الاحترافية والمكتبات','acc-prolinks'],
+      ['footer','روابط الفوتر ومصادر الصور','acc-footer'],
+      ['.fbar','حقوق النشر وخريطة الموقع','acc-fbar']
+    ];
+    for(var b=0;b<BLOCKS.length;b++){
+      var els=document.querySelectorAll(BLOCKS[b][0]);
+      for(var k=0;k<els.length;k++){
+        var el=els[k];
+        if(el.dataset.acc||el.closest('.acc-body')||el.closest('header')||el.closest('.p4drawer')) continue;
+        wrapBlock(el,titleOf(el,BLOCKS[b][1]),'',BLOCKS[b][2]);
+      }
+    }
+    /* sections: the card list keeps its own button, the section intro gets one */
+    var svcs=document.querySelectorAll('.svc');
+    for(var q=0;q<svcs.length;q++){
+      var sv=svcs[q];
+      if(sv.dataset.acc||sv.closest('.acc-body')) continue;
+      if(sv.querySelector('.acc-wrap')){
+        var hd=sv.querySelector('.head');
+        if(hd&&!hd.dataset.acc&&!hd.closest('.acc-body')) wrapBlock(hd,titleOf(hd,'مقدمة القسم'),'','acc-intro-'+q);
+      } else {
+        wrapBlock(sv,titleOf(sv,'قسم'),'','acc-pages');
+      }
+    }
     var lists=document.querySelectorAll('.cards');
     for(var j=0;j<lists.length;j++){
       var g=lists[j];
