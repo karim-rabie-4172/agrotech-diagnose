@@ -400,6 +400,120 @@ p{line-height:1.8}
 }
 </style>
 <style id="p4drawerz">.p4drawer{z-index:99999!important}</style>
+<style id="lighter">
+/* ---- lighter layer: air + lighter cards ---- */
+.svc{padding:52px 0 48px!important}
+.head{margin-bottom:30px!important}
+.secsub{max-width:44ch;margin-left:auto;margin-right:auto;line-height:1.85!important}
+.cards{gap:16px!important}
+.card{padding:12px 12px 10px!important;border:1px solid #EDF2E7!important;border-radius:12px!important;
+  box-shadow:0 2px 8px rgba(30,70,32,.04)!important}
+.card .thumb{width:58px!important;height:58px!important;border-radius:9px!important}
+.card h3{font-size:13.5px!important;line-height:1.6!important;margin-top:8px!important}
+.card p{font-size:11.5px!important;line-height:1.75!important;margin-top:4px!important}
+.card .foot{margin-top:8px!important;padding-top:7px!important}
+/* inner pages: less stack above the card list so the cards start sooner */
+.ph-hero{padding-bottom:1.9rem!important}
+.stats{padding:0!important;margin-bottom:0!important}
+.stats .wrap{padding:10px 0!important}
+/* home: one lighter band instead of the pro-strip + numbers + feature lines wall */
+.liteband{background:#fff;border-top:1px solid #E9F0E2;border-bottom:1px solid #E9F0E2;padding:2px 0 6px}
+.liteband #pro-strip{background:transparent!important;border:0!important;padding:14px 14px 2px!important;margin:0!important}
+.liteband #pro-strip .ps-t{font-size:11.5px!important;font-weight:700!important;color:#6B7A66!important;margin:0 0 8px!important}
+.liteband #pro-strip .ps-in{gap:8px!important}
+.liteband #pro-strip a{height:32px!important;border:0!important;background:#F2F8EC!important;color:#1E4620!important;
+  border-radius:9px!important;font-size:12px!important;font-weight:800!important}
+.liteband .stats{background:transparent!important;border:0!important;margin:0!important;padding:0!important}
+.liteband .stats .wrap{padding:6px 0!important;gap:6px!important}
+.liteband .stats .st .ic{width:26px!important;height:26px!important;border-radius:8px!important}
+.liteband .stats .st b{font-size:15.5px!important}
+.liteband .stats .st span{font-size:10.5px!important}
+.liteband .trustbar{background:transparent!important;border:0!important;padding:0!important}
+.liteband .trustbar .wrap{padding:8px 0 10px!important;border-top:1px solid #F0F5EA!important}
+.liteband .trustbar .t{font-size:11px!important;font-weight:600!important;color:#5F6C5C!important;gap:6px!important}
+.liteband .trustbar .t svg{width:15px!important;height:15px!important;opacity:.75}
+.liteband .trustbar .t i{font-size:10px!important;font-style:normal!important;opacity:.8}
+.allb{font-size:11.5px!important;font-weight:700!important;opacity:.92}
+</style>
+<style id="acc">
+/* ---- expandable rows ---- */
+.acc-wrap{max-width:1260px;margin:0 auto;padding:0 16px}
+.acc-h{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;box-sizing:border-box;
+  background:#fff;border:1px solid #E9F0E2;border-radius:12px;padding:13px 15px;font-family:inherit;
+  font-weight:800;font-size:13px;color:#16281A;cursor:pointer;text-align:right;line-height:1.5}
+.acc-h .acc-t{display:flex;align-items:center;gap:8px;min-width:0}
+.acc-h .acc-n{font-weight:900;color:#4B7A33;font-size:12px}
+.acc-h .acc-c{width:18px;height:18px;flex:none;transition:transform .18s;fill:none;stroke:currentColor;
+  stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+.acc-h[aria-expanded="true"] .acc-c{transform:rotate(180deg);opacity:.9}
+.acc-h[aria-expanded="true"]{border-color:#DCE8D1;box-shadow:0 2px 10px rgba(30,70,32,.05)}
+.acc-body{padding:12px 0 2px}
+.acc-sec{background:transparent!important;border:0!important;padding:0!important;margin:0 0 10px!important}
+.acc-sec>.acc-body{padding:12px 16px 4px;max-width:1260px;margin:0 auto}
+/* cards: compact row + details button */
+.card.acc{padding:12px!important}
+.card.acc .acc-card{margin-top:9px;padding:9px 12px;font-size:11.5px;border-radius:10px;background:#F6FAF0;border-color:#E7EFDD}
+.card.acc .acc-body{padding:10px 0 0}
+.card.acc .acc-body .foot{margin-top:2px}
+.card.acc .crop-link{font-weight:800;color:#2E6B34;text-decoration:none;font-size:11.5px}
+.card.acc .crop-link:after{content:" ←"}
+.acc-body>.cards{padding-top:4px}
+.card-meta{margin-top:7px;display:flex;flex-wrap:wrap;gap:6px}
+.card-meta .badge{position:static!important;inset:auto!important;display:inline-block;font-size:10px;
+  padding:3px 8px;border-radius:6px;opacity:.95}
+/* ---- nothing floats: in-flow blocks ---- */
+.oc-flow{position:static!important;inset:auto!important;display:grid!important;grid-template-columns:1fr!important;
+  gap:8px!important;margin:14px 0 0!important;padding:0!important}
+.oc-flow .oc{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #E9F0E2;border-radius:12px;
+  padding:10px 12px;box-shadow:none!important;backdrop-filter:none!important}
+.oc-flow .oc b{font-size:12px!important}
+.oc-flow .oc i{font-size:10.5px!important}
+.oc-flow .oc img{width:40px!important;height:40px!important;border-radius:9px}
+.allb{position:static!important;inset:auto!important;display:inline-flex!important;margin:0 0 12px!important;
+  font-size:11.5px!important;font-weight:700!important;opacity:.92}
+</style>
+<style id="bright">
+/* ---- brighter, warmer ---- */
+body{background:#FDFAF4!important;color:#1C2A1A}
+.hero{background:#FDFAF4!important}
+.svc{background:#FBF6EC!important}
+.stats{background:#FFFDF9!important;border-color:#F2EADC!important}
+.trustbar{background:#FFFDF9!important;border-color:#F2EADC!important}
+/* the big dark bands become warm paper */
+.band{background:#FFF7EA!important;color:#1C2A1A!important;border-top:1px solid #F3E7D3!important;border-bottom:1px solid #F3E7D3!important}
+.band h2,.band h3,.band h4,.band b,.band .bx h4{color:#1C2A1A!important}
+.band p,.band .bx p,.band li{color:#4B5A48!important;opacity:1!important}
+.band a{color:#2E6B34!important}
+/* footer + the quick-links strip: light warm instead of deep green */
+.fbar{background:#F8F2E6!important;color:#4B5A48!important;border-top:1px solid #F0E7D6!important}
+.fbar a,.fbar b,.fbar .brandline b{color:#1C2A1A!important}
+footer{background:#FBF6EC!important;color:#4B5A48!important}
+footer h3,footer b{color:#1C2A1A!important}
+footer a{color:#2E6B34!important}
+footer .slogan,footer .copy{color:#6B7A66!important}
+.pro-links{background:#FBF6EC!important;border-top:1px solid #F1E7D6!important}
+.pro-links-t{color:#7A8574!important}
+.pro-links a{background:#FFFDF9!important;border-color:#EFE6D6!important;color:#2E6B34!important}
+.pro-links a:hover,.pro-links a:focus-visible,.pro-links a[aria-current]{background:#E8710A!important;border-color:#E8710A!important;color:#fff!important}
+.hero-credits{color:#7A8574!important}
+.hero-credits a{color:#4B7A33!important}
+.tb,.tb-bot{background:#F8F2E6!important;color:#4B5A48!important;border-color:#F0E7D6!important}
+.tb .r a,.tb .r span,.tb .l,.tb .l span{color:#3F4E3C!important}
+.tb .r a:hover{color:#1C2A1A!important}
+.tb .r svg{stroke:#6F8A5E!important}
+.tb .l .sep{background:#E4D9C4!important}
+/* softer edges everywhere */
+.card,.acc-h,.pgindex a,.oc-flow .oc{border-color:#F0E8DA!important;box-shadow:0 2px 10px rgba(90,70,40,.045)!important}
+.card,.acc-h,.oc-flow .oc{border-radius:14px!important}
+.pgindex a{border-radius:12px!important;box-shadow:none!important}
+.pgindex a b{background:#FBF0DC!important;color:#B4620D!important}
+.acc-h[aria-expanded="true"]{border-color:#EADFC9!important;box-shadow:0 3px 12px rgba(90,70,40,.06)!important}
+.card.acc .acc-card{background:#FBF6EC!important;border-color:#EFE6D6!important}
+/* inner-page hero: light scrim, dark text, photo still visible */
+.ph-hero h1{color:#16281A!important;text-shadow:none!important}
+.ph-hero .ph-lead{color:#42503F!important;text-shadow:none!important}
+.ph-hero .ph-kick{color:#2E6B34!important;background:rgba(255,253,249,.8)!important;padding:4px 10px!important;border-radius:999px!important;display:inline-block!important}
+</style>
 </head>
 <body>
 
@@ -444,7 +558,7 @@ p{line-height:1.8}
     </div>
   </div>
 </div></div></section>
-<section id="pro-strip" aria-label="النسخ الاحترافية">
+<div class="liteband"><section id="pro-strip" aria-label="النسخ الاحترافية">
 <style>
 #pro-strip{background:#F4F9EE;border-top:1px solid #E3E9DC;border-bottom:1px solid #E3E9DC;padding:18px 14px;margin:0}
 #pro-strip .ps-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
@@ -467,7 +581,7 @@ p{line-height:1.8}
   <div class="t"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg><span>كل كارت بصورة<i>وأعراض من مرجع</i></span></div>
   <div class="t"><svg viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-4 8a2 2 0 0 0 1.8 3h8.4A2 2 0 0 0 18 17l-4-8V3"/></svg><span>معدل وفترة أمان<i>على كل مستحضر</i></span></div>
   <div class="t"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/></svg><span>مجاني من غير تسجيل<i>مفتوح للجميع</i></span></div>
-</div></section>
+</div></section></div>
 
 
 <section class="svc"><div class="wrap">
@@ -605,5 +719,130 @@ p{line-height:1.8}
 <!-- pro-links -->
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>
 <nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="/agrotech-diagnose/crops-pro.html">دليل المحاصيل</a><a href="/agrotech-diagnose/amrad-pro.html">الأمراض والآفات</a><a href="/agrotech-diagnose/actives-pro.html">المواد الفعالة</a><a href="/agrotech-diagnose/library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="/agrotech-diagnose/citrus-diseases.html">أمراض الموالح</a><a href="/agrotech-diagnose/grape-diseases.html">أمراض العنب</a><a href="/agrotech-diagnose/mango-diseases.html">أمراض المانجو</a><a href="/agrotech-diagnose/potato-diseases.html">أمراض البطاطس</a><a href="/agrotech-diagnose/wheat-diseases.html">أمراض القمح</a><a href="/agrotech-diagnose/cotton-pests.html">آفات القطن</a></div></nav>
-<div class="p4drawer" onclick="if(event.target===this)document.documentElement.classList.remove('p4open')"><div class="p4drawer-in"><button class="p4x" type="button" onclick="document.documentElement.classList.remove('p4open')">إغلاق ✕</button><h3>كل الصفحات (٤٠)</h3><div class="p4grid"><a href="index.html"><b>١</b><span>الرئيسية</span></a><a href="/agrotech-diagnose/about.html"><b>٢</b><span>من نحن</span></a><a href="services.html"><b>٣</b><span>خدماتنا</span></a><a href="/agrotech-diagnose/diseases.html"><b>٤</b><span>أمراض النبات</span></a><a href="pests.html"><b>٥</b><span>مكافحة الآفات</span></a><a href="/agrotech-diagnose/crops.html"><b>٦</b><span>دليل المحاصيل</span></a><a href="/agrotech-diagnose/formulations.html"><b>٧</b><span>المستحضرات</span></a><a href="/agrotech-diagnose/irac.html"><b>٨</b><span>إدارة المقاومة IRAC</span></a><a href="/agrotech-diagnose/articles.html"><b>٩</b><span>المقالات</span></a><a href="consultation.html"><b>١٠</b><span>اطلب استشارة</span></a><a href="/agrotech-diagnose/shop-contact.html"><b>١١</b><span>اتصل بنا</span></a><a href="/agrotech-diagnose/tomato-diseases.html"><b>١٢</b><span>أمراض الطماطم</span></a><a href="/agrotech-diagnose/potato-diseases.html"><b>١٣</b><span>أمراض البطاطس</span></a><a href="/agrotech-diagnose/wheat-diseases.html"><b>١٤</b><span>أمراض القمح</span></a><a href="/agrotech-diagnose/citrus-diseases.html"><b>١٥</b><span>أمراض الموالح</span></a><a href="/agrotech-diagnose/crop-maize.html"><b>١٦</b><span>الذرة</span></a><a href="/agrotech-diagnose/crop-cotton.html"><b>١٧</b><span>القطن</span></a><a href="/agrotech-diagnose/cucumber-diseases.html"><b>١٨</b><span>الخيار</span></a><a href="/agrotech-diagnose/crop-eggplant.html"><b>١٩</b><span>الباذنجان</span></a><a href="/agrotech-diagnose/crop-faba.html"><b>٢٠</b><span>الفول البلدي</span></a><a href="/agrotech-diagnose/grape-diseases.html"><b>٢١</b><span>العنب</span></a><a href="/agrotech-diagnose/mango-diseases.html"><b>٢٢</b><span>المانجو</span></a><a href="/agrotech-diagnose/crop-onion.html"><b>٢٣</b><span>البصل</span></a><a href="/agrotech-diagnose/crop-pepper.html"><b>٢٤</b><span>الفلفل</span></a><a href="/agrotech-diagnose/crop-rice.html"><b>٢٥</b><span>الأرز</span></a><a href="/agrotech-diagnose/crop-strawberry.html"><b>٢٦</b><span>الفراولة</span></a><a href="/agrotech-diagnose/crop-olive.html"><b>٢٧</b><span>الزيتون</span></a><a href="/agrotech-diagnose/fert.html"><b>٢٨</b><span>التسميد</span></a><a href="irrigation.html"><b>٢٩</b><span>أنظمة الري</span></a><a href="seeds.html"><b>٣٠</b><span>البذور والتقاوي</span></a><a href="/agrotech-diagnose/crop-banana.html"><b>٣١</b><span>أمراض الموز</span></a><a href="/agrotech-diagnose/crop-sugarbeet.html"><b>٣٢</b><span>بنجر السكر</span></a><a href="/agrotech-diagnose/crop-guava.html"><b>٣٣</b><span>أمراض الجوافة</span></a><a href="/agrotech-diagnose/crop-datepalm.html"><b>٣٤</b><span>النخيل والتمور</span></a><a href="/agrotech-diagnose/crop-pomegranate.html"><b>٣٥</b><span>أمراض الرمان</span></a><a href="/agrotech-diagnose/crop-sugarcane.html"><b>٣٦</b><span>قصب السكر</span></a><a href="leafy.html"><b>٣٧</b><span>الورقيات</span></a><a href="herbs.html"><b>٣٨</b><span>الأعشاب</span></a><a href="organic.html"><b>٣٩</b><span>الزراعة العضوية</span></a><a href="smart.html"><b>٤٠</b><span>الزراعة الذكية</span></a></div></div></div><script>if(location.hash==="#allpages"){document.documentElement.classList.add("p4open");}</script><script id="nosp">if(location.search.indexOf("nosp=1")>-1){try{localStorage.setItem("ag-entered","1")}catch(e){}var t=setInterval(function(){var b=document.getElementById("ag-splash-enter");if(b)b.click();var s=document.getElementById("ag-splash");if(s)s.remove();},60);setTimeout(function(){clearInterval(t);},10000);}</script></body>
+<div class="p4drawer" onclick="if(event.target===this)document.documentElement.classList.remove('p4open')"><div class="p4drawer-in"><button class="p4x" type="button" onclick="document.documentElement.classList.remove('p4open')">إغلاق ✕</button><h3>كل الصفحات (٤٠)</h3><div class="p4grid"><a href="index.html"><b>١</b><span>الرئيسية</span></a><a href="/agrotech-diagnose/about.html"><b>٢</b><span>من نحن</span></a><a href="services.html"><b>٣</b><span>خدماتنا</span></a><a href="/agrotech-diagnose/diseases.html"><b>٤</b><span>أمراض النبات</span></a><a href="pests.html"><b>٥</b><span>مكافحة الآفات</span></a><a href="/agrotech-diagnose/crops.html"><b>٦</b><span>دليل المحاصيل</span></a><a href="/agrotech-diagnose/formulations.html"><b>٧</b><span>المستحضرات</span></a><a href="/agrotech-diagnose/irac.html"><b>٨</b><span>إدارة المقاومة IRAC</span></a><a href="/agrotech-diagnose/articles.html"><b>٩</b><span>المقالات</span></a><a href="consultation.html"><b>١٠</b><span>اطلب استشارة</span></a><a href="/agrotech-diagnose/shop-contact.html"><b>١١</b><span>اتصل بنا</span></a><a href="/agrotech-diagnose/tomato-diseases.html"><b>١٢</b><span>أمراض الطماطم</span></a><a href="/agrotech-diagnose/potato-diseases.html"><b>١٣</b><span>أمراض البطاطس</span></a><a href="/agrotech-diagnose/wheat-diseases.html"><b>١٤</b><span>أمراض القمح</span></a><a href="/agrotech-diagnose/citrus-diseases.html"><b>١٥</b><span>أمراض الموالح</span></a><a href="/agrotech-diagnose/crop-maize.html"><b>١٦</b><span>الذرة</span></a><a href="/agrotech-diagnose/crop-cotton.html"><b>١٧</b><span>القطن</span></a><a href="/agrotech-diagnose/cucumber-diseases.html"><b>١٨</b><span>الخيار</span></a><a href="/agrotech-diagnose/crop-eggplant.html"><b>١٩</b><span>الباذنجان</span></a><a href="/agrotech-diagnose/crop-faba.html"><b>٢٠</b><span>الفول البلدي</span></a><a href="/agrotech-diagnose/grape-diseases.html"><b>٢١</b><span>العنب</span></a><a href="/agrotech-diagnose/mango-diseases.html"><b>٢٢</b><span>المانجو</span></a><a href="/agrotech-diagnose/crop-onion.html"><b>٢٣</b><span>البصل</span></a><a href="/agrotech-diagnose/crop-pepper.html"><b>٢٤</b><span>الفلفل</span></a><a href="/agrotech-diagnose/crop-rice.html"><b>٢٥</b><span>الأرز</span></a><a href="/agrotech-diagnose/crop-strawberry.html"><b>٢٦</b><span>الفراولة</span></a><a href="/agrotech-diagnose/crop-olive.html"><b>٢٧</b><span>الزيتون</span></a><a href="/agrotech-diagnose/fert.html"><b>٢٨</b><span>التسميد</span></a><a href="irrigation.html"><b>٢٩</b><span>أنظمة الري</span></a><a href="seeds.html"><b>٣٠</b><span>البذور والتقاوي</span></a><a href="/agrotech-diagnose/crop-banana.html"><b>٣١</b><span>أمراض الموز</span></a><a href="/agrotech-diagnose/crop-sugarbeet.html"><b>٣٢</b><span>بنجر السكر</span></a><a href="/agrotech-diagnose/crop-guava.html"><b>٣٣</b><span>أمراض الجوافة</span></a><a href="/agrotech-diagnose/crop-datepalm.html"><b>٣٤</b><span>النخيل والتمور</span></a><a href="/agrotech-diagnose/crop-pomegranate.html"><b>٣٥</b><span>أمراض الرمان</span></a><a href="/agrotech-diagnose/crop-sugarcane.html"><b>٣٦</b><span>قصب السكر</span></a><a href="leafy.html"><b>٣٧</b><span>الورقيات</span></a><a href="herbs.html"><b>٣٨</b><span>الأعشاب</span></a><a href="organic.html"><b>٣٩</b><span>الزراعة العضوية</span></a><a href="smart.html"><b>٤٠</b><span>الزراعة الذكية</span></a></div></div></div><script>if(location.hash==="#allpages"){document.documentElement.classList.add("p4open");}</script><script id="nosp">if(location.search.indexOf("nosp=1")>-1){try{localStorage.setItem("ag-entered","1")}catch(e){}var t=setInterval(function(){var b=document.getElementById("ag-splash-enter");if(b)b.click();var s=document.getElementById("ag-splash");if(s)s.remove();},60);setTimeout(function(){clearInterval(t);},10000);}</script>
+
+
+
+
+<script id="acc">
+(function(){
+  var CHEV='<svg class="acc-c" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  function head(title,num){
+    var b=document.createElement('button');
+    b.type='button'; b.className='acc-h'; b.setAttribute('aria-expanded','false');
+    b.innerHTML='<span class="acc-t">'+(num?'<span class="acc-n">'+num+'</span>':'')+'<span>'+title+'</span></span>'+CHEV;
+    return b;
+  }
+  function bind(h,body,host){
+    h.addEventListener('click',function(){
+      var open=h.getAttribute('aria-expanded')==='true';
+      h.setAttribute('aria-expanded',open?'false':'true');
+      body.hidden=open;
+      if(host) host.classList.toggle('open',!open);
+    });
+  }
+  function section(el,title,num){
+    if(!el||el.dataset.acc) return;
+    el.dataset.acc='1';
+    var body=document.createElement('div'); body.className='acc-body'; body.hidden=true;
+    while(el.firstChild) body.appendChild(el.firstChild);
+    var w=document.createElement('div'); w.className='acc-wrap';
+    var h=head(title,num); w.appendChild(h);
+    el.appendChild(w); el.appendChild(body);
+    el.classList.add('acc-sec');
+    bind(h,body,el);
+  }
+  function wrapBlock(el,title,num,id){
+    if(!el||el.dataset.acc) return;
+    el.dataset.acc='1';
+    var body=document.createElement('div'); body.className='acc-body'; body.hidden=true;
+    var h=head(title,num);
+    if(id) h.id=id;
+    var w=document.createElement('div'); w.className='acc-wrap';
+    w.appendChild(h);
+    el.parentNode.insertBefore(w, el);
+    el.parentNode.insertBefore(body, el.nextSibling);
+    body.appendChild(el);
+    bind(h,body,null);
+  }
+  function ar(n){return String(n).replace(/\d/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d];});}
+  function card(a){
+    if(!a||a.dataset.acc||!a.classList.contains('card')) return;
+    a.dataset.acc='1';
+    var href=a.getAttribute('href')||'';
+    var top=a.querySelector('.top'), ttl=a.querySelector('h3'), p=a.querySelector('p'), foot=a.querySelector('.foot');
+    var badge=a.querySelector('.badge');
+    var d=document.createElement('div');
+    d.className=a.className+' acc';
+    if(top) d.appendChild(top);
+    if(ttl) d.appendChild(ttl);
+    if(badge){
+      var meta=document.createElement('div'); meta.className='card-meta';
+      meta.appendChild(badge); d.appendChild(meta);
+    }
+    var body=document.createElement('div'); body.className='acc-body'; body.hidden=true;
+    if(p) body.appendChild(p);
+    if(foot){
+      var link=document.createElement('a');
+      link.href=href; link.className='crop-link'; link.textContent='صفحة المحصول';
+      foot.appendChild(link);
+      body.appendChild(foot);
+    }
+    var h=head('التفاصيل'); h.className+=' acc-card';
+    d.appendChild(h); d.appendChild(body);
+    a.parentNode.replaceChild(d,a);
+    bind(h,body,d);
+  }
+  function run(){
+    /* hero overlay cards -> normal flow, under the hero image */
+    var oc=document.querySelector('.ov-cards');
+    if(oc){
+      var host=document.querySelector('.hero .wrap')||oc.parentNode;
+      host.appendChild(oc); oc.classList.add('oc-flow');
+    }
+    var home=!!document.querySelector('#pro-strip');
+    section(document.querySelector('#pro-strip'),'النسخ الاحترافية','٤');
+    section(document.querySelector('.stats'),home?'أرقام الموقع':'أرقام القسم','');
+    section(document.querySelector('.trustbar'),'مميزات الموقع','');
+    var cards=document.querySelectorAll('a.card');
+    for(var i=0;i<cards.length;i++) card(cards[i]);
+    /* the card list itself lives behind one button */
+    var lists=document.querySelectorAll('.cards');
+    for(var j=0;j<lists.length;j++){
+      var g=lists[j];
+      var n=g.querySelectorAll('.card').length;
+      wrapBlock(g, home?'الأقسام والكروت':'كروت الصفحة', ar(n), 'acc-cards');
+    }
+  }
+  function boot(){
+    run();
+    /* a #acc-cards link opens that list straight from the URL */
+    if(location.hash){
+      var t=document.getElementById(location.hash.slice(1));
+      if(t&&t.classList&&t.classList.contains('acc-h')) t.click();
+    }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot);
+  else boot();
+})();
+</script>
+
+
+<script id="bright">
+(function(){
+  var LIGHT='linear-gradient(180deg,rgba(255,251,244,.95),rgba(253,246,234,.97))';
+  function run(){
+    var hs=document.querySelectorAll('.ph-hero');
+    for(var i=0;i<hs.length;i++){
+      var el=hs[i], bi=el.style.backgroundImage||'';
+      if(bi.indexOf('url(')>-1 && bi.indexOf('linear-gradient')>-1){
+        el.style.backgroundImage=bi.replace(/linear-gradient\(.*?\),\s*url\(/, LIGHT+',url(');
+      }
+    }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run);
+  else run();
+})();
+</script>
+</body>
 </html>
