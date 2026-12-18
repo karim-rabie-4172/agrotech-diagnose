@@ -229,5 +229,12 @@ def _pfix(m):
 
 s = re.sub(r'<p([^>]*)>([^<]{5,600}?)</p>', _pfix, s, flags=re.S)
 
+
+# ---------- 10) شيل شريط المحرر من نسخة المعاينة ----------
+s = re.sub(r'<div class="editbar" id="editbar">.*?</div>\s*</div>',
+           '<div class="editbar" id="editbar" style="display:none!important" aria-hidden="true"></div>', s, count=1, flags=re.S)
+if '</head>' in s:
+    s = s.replace('</head>', '<style>.editbar,#editbar{display:none!important}</style></head>', 1)
+
 io.open(OUT, 'w', encoding='utf-8').write(s)
 print('wrote', OUT, os.path.getsize(OUT) // 1024, 'KB')

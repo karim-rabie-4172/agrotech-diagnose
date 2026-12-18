@@ -288,7 +288,7 @@ body.editing [data-edit]:focus{outline:2px solid var(--gold);background:rgba(238
   .editbar .wrap{justify-content:center}
 }
 </style>
-</head>
+<style>.editbar,#editbar{display:none!important}</style></head>
 <body>
 
 <div class="topbar">
@@ -718,13 +718,7 @@ body.editing [data-edit]:focus{outline:2px solid var(--gold);background:rgba(238
   </div>
 </footer>
 
-<div class="editbar" id="editbar">
-  <div class="wrap">
-    <span class="hint"><b>قالب جاهز للتعديل:</b> فعّل التعديل ودوس على أي نص مظلّل بالأصفر عشان تغيّره، وبعدين نزّل نسختك.</span>
-    <button type="button" id="editToggle">✎ تعديل النصوص</button>
-    <button type="button" id="downloadBtn">تنزيل النسخة المعدّلة</button>
-  </div>
-</div>
+<div class="editbar" id="editbar" style="display:none!important" aria-hidden="true"></div>
 
 <script>
 // قائمة الموبايل
