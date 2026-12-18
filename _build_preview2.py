@@ -19,6 +19,9 @@ PAGES = [
     ('eggplant', 'الباذنجان'), ('faba', 'الفول البلدي'), ('grapes', 'العنب'), ('mango', 'المانجو'),
     ('onion', 'البصل'), ('pepper', 'الفلفل'), ('rice', 'الأرز'), ('strawberry', 'الفراولة'),
     ('olive', 'الزيتون'), ('nutrition', 'التسميد'), ('irrigation', 'أنظمة الري'), ('seeds', 'البذور والتقاوي'),
+    ('banana', 'أمراض الموز'), ('beet', 'بنجر السكر'), ('guava', 'أمراض الجوافة'),
+    ('palm', 'النخيل والتمور'), ('pomegranate', 'أمراض الرمان'), ('sugarcane', 'قصب السكر'),
+    ('leafy', 'الورقيات'), ('herbs', 'الأعشاب'), ('organic', 'الزراعة العضوية'), ('smart', 'الزراعة الذكية'),
 ]
 ROUTE_NO = {r: i + 1 for i, (r, _) in enumerate(PAGES)}
 ROUTE_TITLE = dict(PAGES)
@@ -71,6 +74,7 @@ header = re.sub(r'(<nav id="mobileMenu"[^>]*>).*?(</nav>)',
 header = header.replace('حماية النبات • ذاكة المحاصيل', 'تشخيص • مكافحة • إرشاد')
 header = header.replace('حماية النبات • ذكاء المحاصيل', 'تشخيص • مكافحة • إرشاد')
 header = header.replace('استشارة مجانية ←', 'اطلب استشارة ←')
+header = header.replace('كل الصفحات (30)', 'كل الصفحات (40)')
 
 OVERRIDE = """
 .page{display:block!important}
@@ -114,15 +118,12 @@ def page(route, title, desc, h1, sub, body):
              % ROUTE_TITLE[route]) if route != 'home' else \
             '<nav class="crumb" aria-label="مسار التنقل"><span>الرئيسية</span></nav>'
     phero = ('<div class="phero"><div class="wrap phero-grid"><div>'
-             '<span class="badge">صفحة %d من 30</span>%s'
+             '<span class="badge">صفحة %d من %d</span>%s'
              '<h1>%s</h1><p>%s</p></div></div></div>'
-             % (ROUTE_NO[route], crumb, h1, sub))
+             % (ROUTE_NO[route], len(PAGES), crumb, h1, sub))
     doc = ('<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
            '<meta name="viewport" content="width=device-width,initial-scale=1">'
            '<title>%s</title><meta name="description" content="%s">'
-           '<link rel="preconnect" href="https://fonts.googleapis.com">'
-           '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-           '<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">'
            '<link rel="stylesheet" href="assets/site.css">'
            '</head><body>%s<main>%s%s</main>%s</body></html>'
            % (title, desc, header, phero, body, footer))
@@ -156,12 +157,47 @@ N_ACT = len(actives)
 
 
 
-def img(p):
-    p = p.strip()
+from PIL import Image as _Img
+
+_DIMS = {}
+
+
+def opt_src(p, size=420):
+    p = p.strip().split('?')[0]
     if p.startswith('http'):
-        return p
-    p = p.split('?')[0]
-    return '../../' + p if p.startswith('images/') else p
+        return p, None, None
+    base = os.path.splitext(os.path.basename(p))[0]
+    src = os.path.join(ROOT, p)
+    w = h = None
+    if os.path.exists(src):
+        key = (src, size)
+        if key not in _DIMS:
+            try:
+                im = _Img.open(src)
+                iw, ih = im.size
+                le = max(iw, ih)
+                if le > size:
+                    r = size / float(le)
+                    iw, ih = max(1, int(iw * r)), max(1, int(ih * r))
+                _DIMS[key] = (iw, ih)
+            except Exception:
+                _DIMS[key] = (None, None)
+        w, h = _DIMS[key]
+    return 'images/opt/%s.webp' % base, w, h
+
+
+def img(p, size=420):
+    return opt_src(p, size)[0]
+
+
+def img_tag(p, alt, size=420, lazy=True):
+    src, w, h = opt_src(p, size)
+    attrs = ' src="%s" alt="%s"' % (src, alt)
+    if w and h:
+        attrs += ' width="%d" height="%d"' % (w, h)
+    if lazy:
+        attrs += ' loading="lazy" decoding="async"'
+    return '<img%s>' % attrs
 
 
 def clean(t):
@@ -170,7 +206,7 @@ def clean(t):
     return t
 
 
-FRAG = {'corn': 'maize', 'grapes': 'grape'}
+FRAG = {'corn': 'maize', 'grapes': 'grape', 'beet': 'sugarbeet', 'palm': 'datepalm'}
 
 
 def cards_from_fragment(key):
@@ -187,23 +223,37 @@ def cards_from_fragment(key):
         desc = ''
         for pm in re.finditer(r'<p[^>]*>(.*?)</p>', body, re.S):
             t = clean(pm.group(1))
-            if len(t) > 25:
-                desc = t
+            if len(t) > 25 and not t.startswith('المصدر') and 'المصدر:' not in t[:30]:
+                desc = (t[:150].rsplit(' ', 1)[0] + '…') if len(t) > 150 else t
                 break
         out.append({'name': name, 'img': im.group(1) if im else '', 'desc': desc})
     return out
 
 
+_eager = {'n': 0}
+
+
 def card_html(c, crop_ar=''):
-    im = img(c['img']) if c.get('img') else ''
-    media = ('<div class="am-media"><img src="%s" alt="%s"></div>' % (im, c['name'])
-             if im else '')
+    media = ''
+    if c.get('img'):
+        _eager['n'] += 1
+        media = '<div class="am-media">%s</div>' % img_tag(c['img'], c['name'], 420, lazy=_eager['n'] > 6)
     return ('<article class="am-card">%s<div class="am-body"><h3>%s</h3>%s</div></article>'
             % (media, c['name'], ('<p>%s</p>' % c['desc']) if c.get('desc') else ''))
 
 
-def cardgrid(items):
-    return '<div class="cards">' + ''.join(items) + '</div>'
+def cardgrid(items, limit=24):
+    if len(items) <= limit:
+        return '<div class="cards">' + ''.join(items) + '</div>'
+    head = ''.join(items[:limit])
+    rest = ''.join(items[limit:])
+    n = len(items) - limit
+    return ('<div class="cards">' + head + '</div>'
+            + '<div class="cards" id="moreCards" hidden>' + rest + '</div>'
+            + '<p style="text-align:center;margin-top:16px"><button type="button" id="moreBtn" '
+              'onclick="var m=document.getElementById(\'moreCards\');m.hidden=false;this.parentNode.remove()" '
+              'style="background:var(--green);color:#fff;border:none;border-radius:999px;padding:.7rem 1.6rem;font-weight:800">'
+              'اعرض المزيد (%d كارت)</button></p>' % n)
 
 
 def stats_strip(items):
@@ -285,7 +335,8 @@ built.append(('home', page('home', 'اجرو تيك جروب — أمراض وآ
 
 # ---------------- crop pages ----------------
 CROP_PAGES = ['tomato', 'potato', 'wheat', 'citrus', 'corn', 'cotton', 'cucumber', 'eggplant',
-              'faba', 'grapes', 'mango', 'onion', 'pepper', 'rice', 'strawberry', 'olive']
+              'faba', 'grapes', 'mango', 'onion', 'pepper', 'rice', 'strawberry', 'olive',
+              'banana', 'beet', 'guava', 'palm', 'pomegranate', 'sugarcane']
 for key in CROP_PAGES:
     cs = cards_from_fragment(key)
     ar = CROP_AR.get(key, ROUTE_TITLE[key])
@@ -502,6 +553,70 @@ body = ('<section class="sec"><div class="wrap">'
 built.append(('seeds', page('seeds', 'البذور والتقاوي ومواعيد الزراعة — %s محصول | اجرو تيك جروب' % ar_num(len(season)),
                             'مواعيد الزراعة والتقاوي والاحتياج المائي لكل محصول.',
                             'البذور والتقاوي', 'مواعيد الزراعة من أدلة المحاصيل.', body)))
+
+# ---------------- leafy / herbs (aggregate) ----------------
+def aggregate_page(route, title_ar, keys, intro):
+    all_cards = []
+    for k in keys:
+        if k not in CROP_AR:
+            continue
+        for c in cards_from_fragment(k):
+            c2 = dict(c)
+            c2['desc'] = (CROP_AR[k] + ' — ' + (c.get('desc') or ''))[:160]
+            all_cards.append(c2)
+    body = ('<section class="sec"><div class="wrap">'
+            + stats_strip([(ar_num(len(all_cards)), 'كارت مرض وآفة'), (ar_num(len(keys)), 'محصول')])
+            + '<p class="lead">%s</p>' % intro
+            + cardgrid([card_html(c) for c in all_cards])
+            + '</div></section>')
+    built.append((route, page(route, '%s — %s كارت | اجرو تيك جروب' % (title_ar, ar_num(len(all_cards))),
+                              '%s: أمراض وآفات بالصور والأعراض.' % title_ar,
+                              title_ar, '%s كارت على %s محصول.' % (ar_num(len(all_cards)), ar_num(len(keys))), body)))
+
+
+aggregate_page('leafy', 'الورقيات',
+               ['lettuce', 'spinach', 'chard', 'arugula', 'celery', 'parsley', 'coriander', 'dill'],
+               'كل كروت أمراض وآفات الورقيات في مكان واحد، بصور الأعراض واسم المحصول على كل كارت.')
+
+_herb_keys = [k for k in ['coriander', 'dill', 'parsley', 'cumin', 'anise', 'fennel', 'mint', 'sage'] if k in CROP_AR]
+aggregate_page('herbs', 'الأعشاب', _herb_keys,
+               'أمراض وآفات الأعشاب اللي عندنا كروت ليها، من نفس قاعدة بيانات الموقع.')
+
+# ---------------- organic ----------------
+_org = []
+for ck, v in agro.items():
+    rs = [r for r in v.get('rows', []) if ('عضوي' in r.get('label', '') or 'السماد البلدي' in ' '.join(r.get('items', []))[:200])]
+    if rs:
+        _org.append((v.get('name') or ck, rs))
+_org_rows = ''
+for nm, rs in _org[:12]:
+    _org_rows += '<tr><th style="width:150px">%s</th><td>%s</td></tr>' % (nm, '<br>'.join(
+        '%s: %s' % (r['label'], ' '.join(r.get('items', [])[:2])) for r in rs))
+body = ('<section class="sec"><div class="wrap">'
+        + stats_strip([(ar_num(len(_org)), 'محصول فيه بيانات تسميد عضوي'), (ar_num(N_ACT), 'مادة فعالة في المكتبة')])
+        + '<p class="lead">الزراعة العضوية عندنا معناها: خدمة أرض صح، وتسميد عضوي متحلل، وتدوير مجموعة المادة الفعالة، وعدم الرش من غير تشخيص.</p>'
+        + '<table class="tb"><tbody>' + _org_rows + '</tbody></table>'
+        + '<div class="note">أي منتج أو شهادة عضوية مش موجودة في بياناتنا مش مكتوبة هنا. الصفحة بتعرض اللي عندنا فعلاً من أدلة الزراعة.</div>'
+        + '<p style="margin-top:14px"><a class="btn ghost" href="irac.html">إدارة المقاومة IRAC</a></p>'
+        + '</div></section>')
+built.append(('organic', page('organic', 'الزراعة العضوية — تسميد وخدمة أرض | اجرو تيك جروب',
+                              'التسميد العضوي وخدمة الأرض وتدوير المادة الفعالة من أدلة الزراعة.',
+                              'الزراعة العضوية', 'خدمة أرض وتسميد عضوي وتدوير مجموعة.', body)))
+
+# ---------------- smart ----------------
+body = ('<section class="sec"><div class="wrap">'
+        + stats_strip([(fmt(TOTAL_CARDS), 'كارت في قاعدة البيانات'), (fmt(N_ROWS), 'توصية مبيد'), (ar_num(N_ACT), 'مادة فعالة')])
+        + '<p class="lead">الأدوات اللي بنستخدمها في الشغل، وكلها متاحة على الموقع.</p>'
+        + '<div class="tools">'
+        + '<div class="tool"><h3>حاسبة محلول الرش</h3><p>تحسب كمية المبيد والماء على مساحة الفدان أو عدد اللترات.</p><a href="' + LIVE + 'spray-calculator.html">افتح الحاسبة</a></div>'
+        + '<div class="tool"><h3>المشخص</h3><p>تختار المحصول والعرض اللي شايفه وتوصل للأمراض المرشحة بالصور.</p><a href="' + LIVE + 'moshakhis.html">افتح المشخص</a></div>'
+        + '<div class="tool"><h3>مكتبة المبيدات</h3><p>' + fmt(N_ROWS) + ' توصية مسجّلة بالجرعة وفترة ما قبل الحصاد.</p><a href="' + LIVE + 'pesticides.html">افتح المكتبة</a></div>'
+        + '</div>'
+        + '<div class="note">مفيش هنا أي كلام عن ذكاء اصطناعي أو أجهزة مش موجودة. اللي مكتوب هو اللي شغال فعلاً على الموقع.</div>'
+        + '</div></section>')
+built.append(('smart', page('smart', 'الزراعة الذكية — أدوات الموقع | اجرو تيك جروب',
+                            'أدوات الموقع: حاسبة الرش، المشخص، مكتبة المبيدات.',
+                            'الزراعة الذكية', 'أدوات بتوفر وقت وتقلل الرش العشوائي.', body)))
 
 print('pages built:', len(built))
 for r, n in built:
