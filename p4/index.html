@@ -746,6 +746,7 @@ footer .slogan,footer .copy{color:#6B7A66!important}
 
 
 
+
 <script id="acc">
 (function(){
   var CHEV='<svg class="acc-c" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
@@ -822,6 +823,9 @@ footer .slogan,footer .copy{color:#6B7A66!important}
       var host=document.querySelector('.hero .wrap')||oc.parentNode;
       host.appendChild(oc); oc.classList.add('oc-flow');
     }
+    /* the nav's #contact link must land somewhere: the contact strip is the contact block */
+    var ctb=document.querySelector('.tb.tb-bot');
+    if(ctb&&!document.getElementById('contact')) ctb.id='contact';
     var home=!!document.querySelector('#pro-strip');
     section(document.querySelector('#pro-strip'),'النسخ الاحترافية','٤');
     section(document.querySelector('.stats'),home?'أرقام الموقع':'أرقام القسم','');
