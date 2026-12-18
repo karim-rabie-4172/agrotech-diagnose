@@ -622,6 +622,7 @@ footer .slogan,footer .copy{color:#6B7A66!important}
 })();
 </script>
 
+
 <script id="acc">
 (function(){
   var CHEV='<svg class="acc-c" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
@@ -702,18 +703,21 @@ footer .slogan,footer .copy{color:#6B7A66!important}
     var ctb=document.querySelector('.tb.tb-bot');
     if(ctb&&!document.getElementById('contact')) ctb.id='contact';
     /* the site's injected search widget: keep it in flow and below the page's first row */
-    function fixWidget(){
+    function fixWidget(doScroll){
       var w=document.querySelector('.ats-wrap');
-      if(!w) return;
+      var q=document.getElementById('ats-q');
+      if(q){ q.removeAttribute('autofocus'); try{ q.blur(); }catch(e){} }
+      if(!w){ if(doScroll&&!location.hash) window.scrollTo(0,0); return; }
       w.style.position='static'; w.style.zIndex='auto'; w.style.top='auto'; w.style.margin='0 0 6px';
       var hb=document.querySelector('.ph-hero');
       if(hb&&hb.parentNode&&hb.parentNode.classList&&hb.parentNode.classList.contains('acc-body')){
         var body=hb.parentNode;
         body.parentNode.insertBefore(w, body.nextSibling);
       }
+      if(doScroll&&!location.hash) window.scrollTo(0,0);
     }
-    fixWidget(); setTimeout(fixWidget,300); setTimeout(fixWidget,1200);
-    window.addEventListener('load',fixWidget);
+    fixWidget(); setTimeout(function(){fixWidget(true);},300); setTimeout(function(){fixWidget(true);},1200);
+    window.addEventListener('load',function(){fixWidget(true);});
     var home=!!document.querySelector('#pro-strip');
     section(document.querySelector('#pro-strip'),'النسخ الاحترافية','٤');
     section(document.querySelector('.stats'),home?'أرقام الموقع':'أرقام القسم','');
