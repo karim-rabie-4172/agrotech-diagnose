@@ -765,6 +765,7 @@ footer .slogan,footer .copy{color:#6B7A66!important}
 </script>
 
 
+
 <script id="acc">
 (function(){
   var CHEV='<svg class="acc-c" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
@@ -857,9 +858,23 @@ footer .slogan,footer .copy{color:#6B7A66!important}
         body.parentNode.insertBefore(w, body.nextSibling);
       }
       if(doScroll&&!location.hash) window.scrollTo(0,0);
+      fixHeaderGap();
+    }
+    function fixHeaderGap(){
+      var hd=document.querySelector('header');
+      if(!hd) return;
+      var hb=hd.getBoundingClientRect().bottom;
+      var hero=document.getElementById('acc-hero');
+      var aw=hero?(hero.closest('.acc-wrap')||hero):document.querySelector('.acc-wrap');
+      if(!aw) return;
+      aw.style.marginTop='';
+      if(hb<=0) return;
+      var at=aw.getBoundingClientRect().top;
+      if(at<hb) aw.style.marginTop=Math.round(hb-at+8)+'px';
     }
     fixWidget(); setTimeout(function(){fixWidget(true);},300); setTimeout(function(){fixWidget(true);},1200);
     window.addEventListener('load',function(){fixWidget(true);});
+    window.addEventListener('resize',function(){fixHeaderGap();});
     var home=!!document.querySelector('#pro-strip');
     section(document.querySelector('#pro-strip'),'النسخ الاحترافية','٤');
     section(document.querySelector('.stats'),home?'أرقام الموقع':'أرقام القسم','');
