@@ -196,7 +196,7 @@ def cards_from_fragment(key):
 
 def card_html(c, crop_ar=''):
     im = img(c['img']) if c.get('img') else ''
-    media = ('<div class="am-media"><img src="%s" alt="%s" loading="lazy" decoding="async"></div>' % (im, c['name'])
+    media = ('<div class="am-media"><img src="%s" alt="%s"></div>' % (im, c['name'])
              if im else '')
     return ('<article class="am-card">%s<div class="am-body"><h3>%s</h3>%s</div></article>'
             % (media, c['name'], ('<p>%s</p>' % c['desc']) if c.get('desc') else ''))
@@ -252,7 +252,7 @@ for c in top_crops:
     href = ('%s.html' % rk) if rk in ROUTE_NO else ('%samrad-crop-%s.html' % (LIVE, c['key']))
     _cs = cards_from_fragment(rk)
     _im = next((img(c['img']) for c in _cs if c.get('img')), '')
-    media = ('<div class="am-media"><img src="%s" alt="%s" loading="lazy" decoding="async"></div>' % (_im, c['ar'])) if _im else ''
+    media = ('<div class="am-media"><img src="%s" alt="%s"></div>' % (_im, c['ar'])) if _im else ''
     feat.append('<a class="am-card" href="%s">%s<div class="am-body"><h3>%s</h3><p>%s كارت مرض وآفة</p></div></a>'
                 % (href, media, c['ar'], ar_num(c['n'])))
 sec_counts = ''.join('<div class="stat"><b>%s</b><span>%s</span></div>' % (ar_num(len(s['cards'])), s['title'])
