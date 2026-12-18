@@ -111,6 +111,31 @@ s = s[:j] + TRUST + s[j:]
 k = s.find('<section class="band"')
 s = s[:k] + INDEX + s[k:]
 
+
+# ---- real numbers, straight from the data (they were stale on the live home) ----
+import json as _json
+_idx = _json.load(io.open(ROOT + '/data/amrad/index.json', encoding='utf-8'))['crops']
+_CROPS = len(_idx)
+_CARDS = sum(c['n'] for c in _idx)
+_ROWS = len(_json.load(io.open(ROOT + '/data/pesticides.json', encoding='utf-8'))['rows'])
+_ACT = len({r[1].strip() for r in _json.load(io.open(ROOT + '/data/pesticides.json', encoding='utf-8'))['rows']
+            if isinstance(r, list) and len(r) > 1 and r[1]})
+
+REPL = [
+    ('<bdi class="n">68</bdi>', '<bdi class="n">%d</bdi>' % _CROPS),
+    ('>68<', '>%d<' % _CROPS),
+    ('2,059', '{:,}'.format(_CARDS)),
+    ('<bdi class="n">233</bdi>', '<bdi class="n">%d</bdi>' % _ACT),
+    ('>233<', '>%d<' % _ACT),
+    ('٢٣٣ مادة فعالة', '%s مادة فعالة' % str(_ACT).translate(AR)),
+    ('2,414', '{:,}'.format(_ROWS)),
+    ('مستحضرًا مسجّلًا', 'توصية مبيد مسجّلة'),
+    ('>مستحضرًا<', '>توصية مبيد<'),
+]
+for a, b in REPL:
+    s = s.replace(a, b)
+print('numbers now:', _CARDS, 'cards /', _CROPS, 'crops /', _ROWS, 'rows /', _ACT, 'actives')
+
 io.open(OUT + '/index.html', 'w', encoding='utf-8').write(s)
 print('preview4/index.html', os.path.getsize(OUT + '/index.html'), 'bytes')
 print('trust', s.count('trustbar'), 'founder', s.count('founder'), 'pgindex links', s.count('class="pgindex"'))
