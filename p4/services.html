@@ -169,7 +169,179 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 .srch-row{display:flex;align-items:center;gap:6px;flex:1 1 100%;order:5;min-width:0}
 .srch-row .hsearch,.srch-row .hd-search{flex:1 1 auto;max-width:none;min-width:0}
 .srch-row .allpg{flex:none}
-</style><style id="tpl2-format">
+</style><style id="hdhome">
+:root{--g:#1E4620;--g2:#2A5C2C;--o:#E8710A;--o2:#F2913E;--ink:#1B231D;--mut:#6B7863;--ln:#E3E9DC;--soft:#F4F9EE;--soft2:#EEF5E6}
+/* ---------- top bar ---------- */
+.tb{background:var(--g);color:#EAF2E4;font-size:12.5px}
+.tb .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:34px;padding-top:4px;padding-bottom:4px}
+.tb .r{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.tb .r a,.tb .r span{display:inline-flex;align-items:center;gap:7px;color:#EAF2E4}
+.tb .r a:hover{color:#fff}
+.tb .r svg{width:14px;height:14px;stroke:#BBD3AE;fill:none;stroke-width:1.8}
+.tb .l{display:flex;align-items:center;gap:12px;font-weight:700;color:#fff}
+.tb .l .sep{width:1px;height:12px;background:rgba(255,255,255,.28)}
+
+.tb-bot{background:#18381A;border-bottom:1px solid rgba(255,255,255,.12)}
+
+/* ---------- header search group ---------- */
+.hsearch{display:flex;align-items:center;gap:6px;background:#F4F6F2;border:1px solid var(--ln);border-radius:999px;padding:3px 3px 3px 5px;width:250px;flex:0 1 auto}
+.hsearch input{flex:1;min-width:0;border:0;background:transparent;font-family:inherit;font-size:12px;font-weight:600;color:var(--ink);outline:none;padding:0 8px}
+.hsearch input::placeholder{color:#8B9884;font-weight:600}
+.hsb{width:30px;height:30px;border-radius:50%;border:0;background:var(--o);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
+.hsb:hover{background:#D9650A}
+.hsb svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.4}
+.hcam{width:36px;height:36px;border-radius:50%;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.hcam:hover{background:#F2F6EE}
+.hcam svg{width:17px;height:17px;stroke:#3F6B2C;fill:none;stroke-width:1.9}
+.hgo{height:36px;padding:0 14px;border-radius:999px;background:var(--o);color:#fff;font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:5px;white-space:nowrap;flex:0 0 auto}
+.hgo:hover{background:#D9650A}
+.hgo svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:2.4}
+
+/* ---------- weather chip + hamburger ---------- */
+.hwx{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:999px;background:#EEF5E6;border:1px solid #DDE8D2;color:#1E4620;font-size:12.5px;font-weight:800;white-space:nowrap;flex:0 0 auto}
+.hwx b{font-weight:800}
+.hwx svg{width:16px;height:16px;stroke:#E8710A;fill:none;stroke-width:2}
+.hmenu{width:38px;height:38px;border-radius:10px;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;flex:0 0 auto;padding:0}
+.hmenu:hover{background:#F2F6EE}
+.hmenu svg{width:19px;height:19px;stroke:#1E4620;fill:none;stroke-width:2.2;stroke-linecap:round}
+.drw{position:fixed;inset:0;z-index:120;display:none}
+.drw.open{display:block}
+.drw .bg{position:absolute;inset:0;background:rgba(12,26,13,.45)}
+.drw .panel{position:absolute;inset-inline-end:0;top:0;height:100%;width:min(330px,88vw);background:#fff;box-shadow:-10px 0 40px rgba(12,26,13,.22);padding:16px 18px 24px;overflow:auto}
+.drw .top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--ln)}
+.drw .top b{font-size:15px;color:#1E4620;font-weight:800}
+.drw .x{width:34px;height:34px;border-radius:50%;border:1px solid var(--ln);background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.drw .x svg{width:16px;height:16px;stroke:#1E4620;fill:none;stroke-width:2.2}
+.drw a.lnk{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 2px;border-bottom:1px solid #EEF3E7;font-size:13.5px;font-weight:700;color:#28352B}
+.drw a.lnk:hover{color:var(--o)}
+.drw a.lnk svg{width:13px;height:13px;stroke:#9DB096;fill:none;stroke-width:2.4}
+.drw .grp{font-size:10.5px;font-weight:800;color:#93A98C;letter-spacing:.4px;margin:16px 0 4px}
+.drw .wa{margin-top:16px;height:42px;border-radius:999px;background:var(--o);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center;gap:8px}
+.drw .wa svg{width:16px;height:16px;fill:#fff;stroke:none}
+
+/* ---------- header ---------- */
+.hd{background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:50}
+.hd .row{display:flex;align-items:center;gap:16px;padding:11px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto;min-width:0}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.brand b{display:block;font-size:16px;line-height:1.15;color:var(--g);font-weight:800}
+.brand i{display:block;font-style:normal;font-size:9px;letter-spacing:1.5px;color:#93A98C;font-weight:700;margin-top:2px}
+.nv{display:flex;align-items:center;gap:20px;font-size:13.5px;font-weight:700;color:#33403A;margin-inline-start:auto}
+.nv a{padding:9px 0;border-bottom:2px solid transparent;white-space:nowrap}
+.nv a:hover{color:var(--g)}
+.nv a.on{color:var(--g);border-bottom-color:var(--o)}
+.srchb{width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--g);flex:0 0 auto}
+.srchb:hover{background:#F2F6EE}
+.srchb svg{width:19px;height:19px;stroke:var(--g);fill:none;stroke-width:2}
+.cta{height:42px;padding:0 20px;border-radius:999px;background:var(--o);color:#fff;display:inline-flex;align-items:center;gap:9px;font-size:13.5px;font-weight:800;white-space:nowrap;flex:0 0 auto;box-shadow:0 6px 16px rgba(232,113,10,.22)}
+.cta:hover{background:#D9650A}
+.cta svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.2}
+
+
+/* هيدر ثابت في كل الصفحات */
+header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
+.hd .wrap,.hd-top,.hd-nav,.row{position:relative}
+@media(max-width:600px){header.hd,header.hd-v3,.hd{position:sticky;top:0}}
+
+/* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
+form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
+
+/* imported from the templates, drawn in our palette */
+.trustbar{background:#fff;border-bottom:1px solid #E4EBD9}
+.trustbar .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:12px 0}
+.trustbar .t{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:700;color:#16281A}
+.trustbar .t svg{width:16px;height:16px;stroke:#4B7A33;fill:none;stroke-width:2.2;flex:none}
+.trustbar .t i{display:block;font-style:normal;font-weight:600;font-size:10.5px;color:#5F6C5C}
+@media(max-width:820px){.trustbar .wrap{grid-template-columns:repeat(2,1fr)}}
+.founder{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid #E4EBD9;border-radius:16px;padding:16px;box-shadow:0 10px 24px rgba(30,70,32,.06)}
+.founder .ph{height:170px;border-radius:12px;background:linear-gradient(135deg,#12351F,#2E6B3A);display:grid;place-items:center;color:#fff;font-weight:900;font-size:30px}
+.founder h3{font-size:16px;color:#16281A;margin-bottom:4px}
+.founder .role{font-size:12px;color:#4B7A33;font-weight:800;margin-bottom:8px}
+.founder p{font-size:12.5px;line-height:1.9;color:#5F6C5C}
+.founder .more{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;color:#4B7A33}
+@media(max-width:700px){.founder{grid-template-columns:1fr}.founder .ph{height:120px}}
+.pgindex{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pgindex a{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid #E4EBD9;border-radius:10px;padding:7px 8px;font-size:11.5px;font-weight:700;color:#16281A;line-height:1.35}
+.pgindex a b{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#EAF2E2;color:#4B7A33;font-size:10px;flex:none}
+.pgindex a span{min-width:0}
+.pgindex a:hover{border-color:#4B7A33}
+@media(max-width:420px){.pgindex{gap:6px}.pgindex a{padding:6px 6px;font-size:10.5px;gap:5px}.pgindex a b{width:16px;height:16px;font-size:9.5px}}
+.allpg{position:relative;display:none}
+@media(max-width:900px){.allpg{display:block}}
+.allpg>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;color:#16281A;background:#EAF2E2;border:1px solid #D6E3C6;border-radius:999px;padding:5px 10px}
+.allpg>summary::-webkit-details-marker{display:none}
+.allpg[open]>summary{background:#4B7A33;color:#fff}
+.allpg-in{position:absolute;top:calc(100% + 8px);inset-inline-start:0;z-index:80;width:min(92vw,420px);max-height:64vh;overflow:auto;background:#fff;border:1px solid #E4EBD9;border-radius:14px;box-shadow:0 18px 40px rgba(6,48,31,.18);padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.allpg-in a{display:flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;color:#16281A;padding:5px 6px;border-radius:8px}
+.allpg-in a:hover{background:#F4F8EF}
+.allpg-in a b{display:grid;place-items:center;width:18px;height:18px;border-radius:50%;background:#EAF2E2;color:#4B7A33;font-size:10px;flex:none}
+.secttl{font-size:19px;color:#16281A;margin-bottom:4px}
+.secsub{font-size:12.5px;color:#5F6C5C;margin-bottom:14px}
+
+/* --- header fixes (Karim) --- */
+.hd-backrow{display:flex;justify-content:flex-start;padding:6px 0 0}
+.hd-backrow .agback{background:#EAF2E2;border:1px solid #D6E3C6;color:#16281A;border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;gap:5px}
+.hd-backrow .agback svg{width:13px;height:13px}
+/* smaller search */
+.hd .hsearch{flex:0 1 210px;max-width:210px}
+.hd .hsearch input{height:34px;font-size:12px;padding:0 34px 0 10px}
+.hd .hsearch .hsb{width:28px;height:28px}
+.hd-search{flex:0 1 220px;max-width:220px}
+.hd-search input{height:32px;font-size:12px}
+/* all-pages chip lives in the row, next to the search */
+.allpg{display:block;position:relative;flex:none}
+.allpg>summary{font-size:11px;padding:5px 9px;white-space:nowrap}
+@media(max-width:900px){
+  .allpg>summary{font-size:10.5px;padding:4px 8px}
+  .hd .hsearch{flex:1 1 120px;max-width:none}
+}
+
+.srch-row{display:flex;align-items:center;gap:6px;flex:1 1 100%;order:5;min-width:0}
+.srch-row .hsearch,.srch-row .hd-search{flex:1 1 auto;max-width:none;min-width:0}
+.srch-row .allpg{flex:none}
+
+.p4drawer{display:none;position:fixed;inset:0;z-index:300;background:rgba(6,48,31,.45)}
+html.p4open .p4drawer{display:block}
+.p4drawer-in{position:absolute;top:0;right:0;bottom:0;width:min(92vw,430px);background:#fff;padding:12px 12px 24px;overflow:auto;box-shadow:-10px 0 30px rgba(6,48,31,.25)}
+.p4drawer h3{font-size:14px;color:#16281A;margin:2px 0 10px}
+.p4x{float:left;background:#EAF2E2;border:1px solid #D6E3C6;border-radius:999px;padding:4px 12px;font-size:11.5px;font-weight:800;color:#16281A;cursor:pointer}
+html.p4open header .nv,html.p4open header .nv3,html.p4open header .hd-chips,html.p4open header .hd-under{display:none!important}
+.p4grid{display:grid;grid-template-columns:1fr 1fr;gap:5px;clear:both}
+.p4grid a{display:flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;color:#16281A;padding:5px 6px;border-radius:8px}
+.p4grid a:hover{background:#F4F8EF}
+.p4grid a b{display:grid;place-items:center;width:17px;height:17px;border-radius:50%;background:#EAF2E2;color:#4B7A33;font-size:9.5px;flex:none}
+
+
+
+/* header reset on inner pages: neutralise the page's own shell rules */
+header.hd .wrap{display:block!important;max-width:1260px;margin:0 auto;padding:0 14px}
+header.hd .row{display:flex!important;align-items:center;gap:10px;padding:8px 0;flex-wrap:wrap}
+header.hd .brand{color:inherit!important;display:flex;align-items:center;gap:9px}
+header.hd .brand b{color:#1E4620!important;font-size:15.5px;font-weight:800}
+header.hd .brand i{color:#93A98C!important;font-size:9px;letter-spacing:1.4px;font-style:normal}
+header.hd .brand img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+header.hd .srch-row{display:flex!important;align-items:center;gap:8px;flex:1 1 100%;order:5}
+header.hd .hsearch{flex:1 1 auto;max-width:230px;height:38px}
+header.hd .hsearch input{font-size:12px}
+header.hd svg{max-width:22px;max-height:22px}
+header.hd .agback svg{width:14px;height:14px;max-width:14px;max-height:14px}
+header.hd .cta,header.hd .hgo{display:none!important}
+header.hd .hd-backrow{display:flex;justify-content:flex-start;padding:6px 0 0}
+header.hd .agback{height:26px;padding:0 10px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:11.5px;font-weight:800;display:inline-flex;align-items:center;gap:5px}
+header.hd{background:#fff!important}
+header.hd .row{flex-wrap:wrap!important;gap:8px!important}
+header.hd .brand{flex:0 0 auto!important;margin-inline-start:0!important}
+header.hd .hcam,header.hd .hwx,header.hd .hmenu{order:5!important;margin-inline-start:0!important}
+header.hd .srch-row{flex:1 1 100%!important;order:9!important}
+@media(max-width:820px){
+ header.hd .row{gap:8px!important;padding:6px 0 2px!important}
+ header.hd .brand b{font-size:14px!important}
+ header.hd .brand img{width:34px!important;height:34px!important}
+ header.hd .hwx{display:none!important}
+}
+header.hd .nv{display:none}
+</style>
+<style id="tpl2-format">
 /* tpl2 formatting layer — template2 geometry + type scale, our colours and content untouched */
 body{line-height:1.8}
 h1{font-size:clamp(2.2rem,4.4vw,3.7rem)!important;font-weight:900!important;line-height:1.3!important;letter-spacing:0!important;margin:1rem 0 .8rem!important}
@@ -201,67 +373,28 @@ p{line-height:1.8}
 <body class="hd-clear hd-hero">
 
 <div class="shell-top">
-<header class="hd hd-v3 hd-trans">
-  <div class="wrap"><div class="hd-backrow"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button></div>
-    <div class="hd-top">
-      <a class="hd-brand" href="index.html">
-        <img src="/agrotech-diagnose/images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب">
-        <span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span>
-      </a>
-      <a class="hd-wx" id="wx-chip" href="/agrotech-diagnose/today.html" title="طقس الإسكندرية وقرار الرش">
-        <svg id="wx-chip-i" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>
-        <b id="wx-chip-t">—</b><span class="c" id="wx-chip-c"></span>
-      </a>
-    </div>
-    <nav class="nv3" aria-label="أقسام الموقع">
-  <div class="nv3-r" style="--n:3">
-    <a href="index.html">الرئيسية</a>
-    <a class="on" href="/agrotech-diagnose/crops.html">المحاصيل</a>
-    <a href="/agrotech-diagnose/amrad.html">الأمراض</a>
-  </div>
-  <div class="nv3-r" style="--n:3">
-    <a href="/agrotech-diagnose/deficiency.html">نقص العناصر</a>
-    <a href="/agrotech-diagnose/actives.html">المستحضرات</a>
-    <a href="/agrotech-diagnose/weeds.html">الحشائش<span class="hot">جديد</span></a>
-  </div>
-  <div class="nv3-r" style="--n:2">
-    <a href="/agrotech-diagnose/articles.html">المكتبة</a>
-    <a href="/agrotech-diagnose/about.html">عن أجروتك</a>
-  </div>
-</nav>
-    <div class="srch-row"><form class="hd-search" action="search.html" role="search">
-      <input id="q" name="q" type="search" placeholder="دوّر في أجروتك…" aria-label="بحث في الموقع">
-      <button type="submit" aria-label="بحث"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></button>
-    </form><details class="allpg"><summary>كل الصفحات (٤٠)</summary><div class="allpg-in"><a href="index.html"><b>١</b>الرئيسية</a><a href="/agrotech-diagnose/about.html"><b>٢</b>من نحن</a><a href="services.html"><b>٣</b>خدماتنا</a><a href="/agrotech-diagnose/diseases.html"><b>٤</b>أمراض النبات</a><a href="pests.html"><b>٥</b>مكافحة الآفات</a><a href="/agrotech-diagnose/crops.html"><b>٦</b>دليل المحاصيل</a><a href="/agrotech-diagnose/formulations.html"><b>٧</b>المستحضرات</a><a href="/agrotech-diagnose/irac.html"><b>٨</b>إدارة المقاومة IRAC</a><a href="/agrotech-diagnose/articles.html"><b>٩</b>المقالات</a><a href="consultation.html"><b>١٠</b>اطلب استشارة</a><a href="/agrotech-diagnose/shop-contact.html"><b>١١</b>اتصل بنا</a><a href="/agrotech-diagnose/tomato-diseases.html"><b>١٢</b>أمراض الطماطم</a><a href="/agrotech-diagnose/potato-diseases.html"><b>١٣</b>أمراض البطاطس</a><a href="/agrotech-diagnose/wheat-diseases.html"><b>١٤</b>أمراض القمح</a><a href="/agrotech-diagnose/citrus-diseases.html"><b>١٥</b>أمراض الموالح</a><a href="/agrotech-diagnose/crop-maize.html"><b>١٦</b>الذرة</a><a href="/agrotech-diagnose/crop-cotton.html"><b>١٧</b>القطن</a><a href="/agrotech-diagnose/cucumber-diseases.html"><b>١٨</b>الخيار</a><a href="/agrotech-diagnose/crop-eggplant.html"><b>١٩</b>الباذنجان</a><a href="/agrotech-diagnose/crop-faba.html"><b>٢٠</b>الفول البلدي</a><a href="/agrotech-diagnose/grape-diseases.html"><b>٢١</b>العنب</a><a href="/agrotech-diagnose/mango-diseases.html"><b>٢٢</b>المانجو</a><a href="/agrotech-diagnose/crop-onion.html"><b>٢٣</b>البصل</a><a href="/agrotech-diagnose/crop-pepper.html"><b>٢٤</b>الفلفل</a><a href="/agrotech-diagnose/crop-rice.html"><b>٢٥</b>الأرز</a><a href="/agrotech-diagnose/crop-strawberry.html"><b>٢٦</b>الفراولة</a><a href="/agrotech-diagnose/crop-olive.html"><b>٢٧</b>الزيتون</a><a href="/agrotech-diagnose/fert.html"><b>٢٨</b>التسميد</a><a href="irrigation.html"><b>٢٩</b>أنظمة الري</a><a href="seeds.html"><b>٣٠</b>البذور والتقاوي</a><a href="/agrotech-diagnose/crop-banana.html"><b>٣١</b>أمراض الموز</a><a href="/agrotech-diagnose/crop-sugarbeet.html"><b>٣٢</b>بنجر السكر</a><a href="/agrotech-diagnose/crop-guava.html"><b>٣٣</b>أمراض الجوافة</a><a href="/agrotech-diagnose/crop-datepalm.html"><b>٣٤</b>النخيل والتمور</a><a href="/agrotech-diagnose/crop-pomegranate.html"><b>٣٥</b>أمراض الرمان</a><a href="/agrotech-diagnose/crop-sugarcane.html"><b>٣٦</b>قصب السكر</a><a href="leafy.html"><b>٣٧</b>الورقيات</a><a href="herbs.html"><b>٣٨</b>الأعشاب</a><a href="organic.html"><b>٣٩</b>الزراعة العضوية</a><a href="smart.html"><b>٤٠</b>الزراعة الذكية</a></div></details></div>
-    <a class="hd-ic" href="/agrotech-diagnose/camera.html" aria-label="تشخيص من صورة" title="تشخيص من صورة"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h3l2-2h8l2 2h3v11H3z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
-    <a class="hd-cta" href="/agrotech-diagnose/crops.html">اتصفح المحاصيل
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg>
-    </a>
-  </div>
-  <div class="wrap hd-under-wrap">
-    <div class="hd-under">
-      <a class="hd-spray" id="spray-link" href="/agrotech-diagnose/today.html" data-k="" title="قرار الرش النهاردة">
-        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5h8M3.5 11h5"/><path d="M16 3.5s3.4 3.9 3.4 6.1a3.4 3.4 0 0 1-6.8 0c0-2.2 3.4-6.1 3.4-6.1z"/></svg><b id="spray-t">—</b>
-      </a>
-      <details class="hd-grp">
-        <summary><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6.2" cy="6.2" r="2.1"/><circle cx="17.8" cy="6.2" r="2.1"/><circle cx="12" cy="17.6" r="2.1"/><path d="M7.4 7.8l3.2 7.7M16.6 7.8l-3.2 7.7M8.3 6.2h7.4"/></svg><span>مجموعة كيميائية</span></summary>
-        <div class="hd-grp-menu">
-          <a href="/agrotech-diagnose/frac.html">مجاميع FRAC — الفطريات</a>
-          <a href="/agrotech-diagnose/irac-groups.html">مجاميع IRAC — الحشرات والأكاروس</a>
-          <a href="/agrotech-diagnose/hrac.html">مجاميع HRAC — الحشائش</a>
-        </div>
-      </details>
-      <nav class="hd-chips" aria-label="أقسام الموقع">
-        <a href="/agrotech-diagnose/deficiency.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.4 6 10.2A6 6 0 0 1 6 13.2C6 9.4 12 3 12 3z"/></svg><span>نقص العناصر</span></a>
-        <a href="/agrotech-diagnose/actives.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 3h5M10.5 3v5.2L5.6 17a2 2 0 0 0 1.8 3h9.2a2 2 0 0 0 1.8-3l-4.9-8.8V3"/></svg><span>المستحضرات</span></a>
-        <a href="/agrotech-diagnose/weeds.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20V9M12 9c0-3 2-5 5-5 0 3-2 5-5 5zM12 13c0-3-2-5-5-5 0 3 2 5 5 5z"/></svg><span>الحشائش</span></a>
-        <a href="/agrotech-diagnose/articles.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5zM4 5.5v15"/></svg><span>المكتبة</span></a>
-        <a href="/agrotech-diagnose/about.html"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.4"/><path d="M4.8 20a7.2 7.2 0 0 1 14.4 0"/></svg><span>عن أجروتك</span></a>
-      </nav>
-    </div>
-  </div>
-
-</header>
+<header class="hd"><div class="wrap"><div class="hd-backrow"><button type="button" class="agback" aria-label="رجوع للصفحة السابقة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>رجوع</span></button></div><div class="row">
+  <a class="brand" href="index.html"><img src="/agrotech-diagnose/images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
+  <div class="srch-row"><form class="hsearch" action="search.html" role="search">
+    <input type="search" name="q" placeholder="دور على محصول أو مرض أو مستحضر…" aria-label="بحث">
+    <button class="hsb" type="submit" aria-label="ابحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg></button>
+  </form><details class="allpg"><summary>كل الصفحات (٤٠)</summary><div class="allpg-in"><a href="index.html"><b>١</b>الرئيسية</a><a href="/agrotech-diagnose/about.html"><b>٢</b>من نحن</a><a href="services.html"><b>٣</b>خدماتنا</a><a href="/agrotech-diagnose/diseases.html"><b>٤</b>أمراض النبات</a><a href="pests.html"><b>٥</b>مكافحة الآفات</a><a href="/agrotech-diagnose/crops.html"><b>٦</b>دليل المحاصيل</a><a href="/agrotech-diagnose/formulations.html"><b>٧</b>المستحضرات</a><a href="/agrotech-diagnose/irac.html"><b>٨</b>إدارة المقاومة IRAC</a><a href="/agrotech-diagnose/articles.html"><b>٩</b>المقالات</a><a href="consultation.html"><b>١٠</b>اطلب استشارة</a><a href="/agrotech-diagnose/shop-contact.html"><b>١١</b>اتصل بنا</a><a href="/agrotech-diagnose/tomato-diseases.html"><b>١٢</b>أمراض الطماطم</a><a href="/agrotech-diagnose/potato-diseases.html"><b>١٣</b>أمراض البطاطس</a><a href="/agrotech-diagnose/wheat-diseases.html"><b>١٤</b>أمراض القمح</a><a href="/agrotech-diagnose/citrus-diseases.html"><b>١٥</b>أمراض الموالح</a><a href="/agrotech-diagnose/crop-maize.html"><b>١٦</b>الذرة</a><a href="/agrotech-diagnose/crop-cotton.html"><b>١٧</b>القطن</a><a href="/agrotech-diagnose/cucumber-diseases.html"><b>١٨</b>الخيار</a><a href="/agrotech-diagnose/crop-eggplant.html"><b>١٩</b>الباذنجان</a><a href="/agrotech-diagnose/crop-faba.html"><b>٢٠</b>الفول البلدي</a><a href="/agrotech-diagnose/grape-diseases.html"><b>٢١</b>العنب</a><a href="/agrotech-diagnose/mango-diseases.html"><b>٢٢</b>المانجو</a><a href="/agrotech-diagnose/crop-onion.html"><b>٢٣</b>البصل</a><a href="/agrotech-diagnose/crop-pepper.html"><b>٢٤</b>الفلفل</a><a href="/agrotech-diagnose/crop-rice.html"><b>٢٥</b>الأرز</a><a href="/agrotech-diagnose/crop-strawberry.html"><b>٢٦</b>الفراولة</a><a href="/agrotech-diagnose/crop-olive.html"><b>٢٧</b>الزيتون</a><a href="/agrotech-diagnose/fert.html"><b>٢٨</b>التسميد</a><a href="irrigation.html"><b>٢٩</b>أنظمة الري</a><a href="seeds.html"><b>٣٠</b>البذور والتقاوي</a><a href="/agrotech-diagnose/crop-banana.html"><b>٣١</b>أمراض الموز</a><a href="/agrotech-diagnose/crop-sugarbeet.html"><b>٣٢</b>بنجر السكر</a><a href="/agrotech-diagnose/crop-guava.html"><b>٣٣</b>أمراض الجوافة</a><a href="/agrotech-diagnose/crop-datepalm.html"><b>٣٤</b>النخيل والتمور</a><a href="/agrotech-diagnose/crop-pomegranate.html"><b>٣٥</b>أمراض الرمان</a><a href="/agrotech-diagnose/crop-sugarcane.html"><b>٣٦</b>قصب السكر</a><a href="leafy.html"><b>٣٧</b>الورقيات</a><a href="herbs.html"><b>٣٨</b>الأعشاب</a><a href="organic.html"><b>٣٩</b>الزراعة العضوية</a><a href="smart.html"><b>٤٠</b>الزراعة الذكية</a></div></details></div>
+  <a class="hcam" href="/agrotech-diagnose/camera.html" aria-label="شخّص من صورة"><svg viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.2"/></svg></a>
+  <a class="hgo" href="/agrotech-diagnose/crops.html">اصفح المحاصيل <svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></a>
+  <span class="hwx" id="hwx" hidden aria-label="درجة الحرارة الآن في الإسكندرية"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4l1.6 1.6M17 17l1.6 1.6M18.6 5.4 17 7M7 17l-1.6 1.6"/></svg><b></b>°م</span>
+  <button class="hmenu" id="hmenu" type="button" aria-label="القائمة" aria-expanded="false" onclick="document.documentElement.classList.toggle('p4open')"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  
+  <nav class="nv">
+  <div class="nv-r"><a class="on" href="index.html">الرئيسية</a>
+        <a href="/agrotech-diagnose/crops.html">دليل المحاصيل</a>
+        <a href="/agrotech-diagnose/amrad.html">دليل الأمراض</a></div>
+  <div class="nv-r"><a href="/agrotech-diagnose/about.html">من نحن</a>
+        <a href="/agrotech-diagnose/actives.html">المستحضرات</a></div>
+  <div class="nv-r"><a href="/agrotech-diagnose/library.html">المكتبة</a>
+        <a href="#contact">اتصل بنا</a></div>
+    </nav>
+  <a class="cta" href="https://wa.me/201101871185">اطلب استشارة مجانية <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
+</div></div></header>
 </div>
 <section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.72),rgba(4,22,13,.88)),url(/agrotech-diagnose/images/heroes/tomato.jpg)"><div class="pw"><p class="ph-kick">خدماتنا</p><h1>خدماتنا</h1><p class="ph-lead">أدوات تشخيص وحساب وبرامج رش ومكتبة، كلها شغالة على الموقع ومجانية للاستخدام.</p></div></section><section class="stats"><div class="wrap"><div class="st"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><div><b><bdi class="n">٢٢٦١</bdi></b><span>كارت مرض وآفة</span></div></div><div class="st"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6l-4 8a2 2 0 0 0 1.8 3h8.4A2 2 0 0 0 18 17l-4-8V3"/></svg></span><div><b><bdi class="n">٢١٦٣</bdi></b><span>توصية مبيد</span></div></div><div class="st"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><div><b><bdi class="n">٥٠٩</bdi></b><span>مادة فعالة</span></div></div><div class="st"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16V9h7l2 4h5v3"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/></svg></span><div><b><bdi class="n">٨٣</bdi></b><span>محصول</span></div></div></div></section><section class="svc"><div class="wrap"><div class="head"><span class="lbl"></span><h2 class="secttl">الخدمات المتاحة</h2></div><p class="secsub">كل أداة هنا بتحوّلك على صفحتها الحقيقية على الموقع. مفيش أسعار ولا مواعيد رد مكتوبة من غير مصدر.</p><div class="cards"><a class="card" href="/agrotech-diagnose/moshakhis.html"><div class="top"></div><h3>التشخيص</h3><p>مشخّص الأعراض بيوصلّك للمرض من اللي شايفه، والصورة بتتقرأ من الكاميرا.</p><div class="foot"><span>افتح المشخّص</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/diagnose.html"><div class="top"></div><h3>التشخيص بالخطوات</h3><p>أسئلة متسلسلة من المحصول لنوع الإصابة.</p><div class="foot"><span>ابدأ التشخيص</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/symptoms.html"><div class="top"></div><h3>دليل الأعراض</h3><p>بتختار العَرَض بالمقلوب وتوصل للمرض.</p><div class="foot"><span>افتح الدليل</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/spray-calculator.html"><div class="top"></div><h3>حاسبة محلول الرش</h3><p>كمية المبيد والمية وعدد التانكات على المساحة.</p><div class="foot"><span>افتح الحاسبة</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/tank.html"><div class="top"></div><h3>حاسبة التانك والتحويل</h3><p>من لكل فدان لكل ١٠٠ لتر، وكثافة الزراعة.</p><div class="foot"><span>افتح الحاسبة</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/phi.html"><div class="top"></div><h3>فترة الأمان</h3><p>باقي كام يوم قبل الحصاد على المستحضر اللي هترشه.</p><div class="foot"><span>افتح العدّاد</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/program.html"><div class="top"></div><h3>برنامج الرش الموسمي</h3><p>برنامج لكل محصول بالتوقيت والمستحضر.</p><div class="foot"><span>افتح البرنامج</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/calendar.html"><div class="top"></div><h3>تقويم الرش الشهري</h3><p>إيه اللي بيتزرع الشهر ده والأمراض المتوقعة.</p><div class="foot"><span>افتح التقويم</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/library.html"><div class="top"></div><h3>المكتبة</h3><p>٢٢٦١ كارت مرض وآفة و٢١٦٣ توصية مبيد مسجّلة.</p><div class="foot"><span>افتح المكتبة</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/cards.html"><div class="top"></div><h3>بطاقات الرش</h3><p>بطاقة PDF لكل محصول تطبعها وتاخدها الحقل.</p><div class="foot"><span>افتح البطاقات</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/ghersa.html"><div class="top"></div><h3>مجلة غرسة</h3><p>مقالات حقلية مصرية بأرقام ومصادر.</p><div class="foot"><span>افتح غرسة</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a><a class="card" href="/agrotech-diagnose/visit.html"><div class="top"></div><h3>زيارة وتواصل</h3><p>اطلب زيارة أو ابعت سؤالك.</p><div class="foot"><span>اطلب زيارة</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div></a></div></div></section><div class="wrap"><div class="tipsbox"><h3>نصائح عملية</h3><ul><li>مفيش خدمة بتحتاج تسجيل أو حساب — كل الأدوات مفتوحة.</li><li>البيانات كلها من توصيات لجنة المبيدات وأدلة المحاصيل المنشورة في المكتبة.</li><li>لو محتاج معاينة في الأرض، اطلب زيارة من صفحة الزيارة.</li></ul></div></div><div class="wrap"><div class="prevnext"><a href="index.html"><span>الصفحة السابقة</span>الرئيسية</a><a href="pests.html"><span>الصفحة التالية</span>مكافحة الآفات</a></div></div><section class="band"><div class="wrap"><div class="bx"><h4>عندك عَرَض في المحصول؟</h4><p>ابعت صورة العَرَض على واتساب، ونرد عليك بالتشخيص والمادة الفعالة والجرعة.</p><a class="go2" href="https://wa.me/201101871185">افتح واتساب</a></div><div class="bx"><h4>ابدأ من التشخيص</h4><p>٢٢٦١ كارت مرض وآفة على ٨٣ محصول، و٢١٦٣ توصية مبيد مسجّلة.</p><a class="go2" href="/agrotech-diagnose/moshakhis.html">افتح مشخّص الأعراض</a></div></div></section><footer class="ft">
   <div class="wrap">
@@ -312,5 +445,5 @@ p{line-height:1.8}
 <!-- pro-links -->
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>
 <nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="/agrotech-diagnose/crops-pro.html">دليل المحاصيل</a><a href="/agrotech-diagnose/amrad-pro.html">الأمراض والآفات</a><a href="/agrotech-diagnose/actives-pro.html">المواد الفعالة</a><a href="/agrotech-diagnose/library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="/agrotech-diagnose/citrus-diseases.html">أمراض الموالح</a><a href="/agrotech-diagnose/grape-diseases.html">أمراض العنب</a><a href="/agrotech-diagnose/mango-diseases.html">أمراض المانجو</a><a href="/agrotech-diagnose/potato-diseases.html">أمراض البطاطس</a><a href="/agrotech-diagnose/wheat-diseases.html">أمراض القمح</a><a href="/agrotech-diagnose/cotton-pests.html">آفات القطن</a></div></nav>
-<script id="nosp">if(location.search.indexOf("nosp=1")>-1){try{localStorage.setItem("ag-entered","1")}catch(e){}var t=setInterval(function(){var b=document.getElementById("ag-splash-enter");if(b)b.click();var s=document.getElementById("ag-splash");if(s)s.remove();},60);setTimeout(function(){clearInterval(t);},10000);}</script></body>
+<script id="nosp">if(location.search.indexOf("nosp=1")>-1){try{localStorage.setItem("ag-entered","1")}catch(e){}var t=setInterval(function(){var b=document.getElementById("ag-splash-enter");if(b)b.click();var s=document.getElementById("ag-splash");if(s)s.remove();},60);setTimeout(function(){clearInterval(t);},10000);}</script><div class="p4drawer" onclick="if(event.target===this)document.documentElement.classList.remove('p4open')"><div class="p4drawer-in"><button class="p4x" type="button" onclick="document.documentElement.classList.remove('p4open')">إغلاق ✕</button><h3>كل الصفحات (٤٠)</h3><div class="p4grid"><a href="index.html"><b>١</b><span>الرئيسية</span></a><a href="/agrotech-diagnose/about.html"><b>٢</b><span>من نحن</span></a><a href="services.html"><b>٣</b><span>خدماتنا</span></a><a href="/agrotech-diagnose/diseases.html"><b>٤</b><span>أمراض النبات</span></a><a href="pests.html"><b>٥</b><span>مكافحة الآفات</span></a><a href="/agrotech-diagnose/crops.html"><b>٦</b><span>دليل المحاصيل</span></a><a href="/agrotech-diagnose/formulations.html"><b>٧</b><span>المستحضرات</span></a><a href="/agrotech-diagnose/irac.html"><b>٨</b><span>إدارة المقاومة IRAC</span></a><a href="/agrotech-diagnose/articles.html"><b>٩</b><span>المقالات</span></a><a href="consultation.html"><b>١٠</b><span>اطلب استشارة</span></a><a href="/agrotech-diagnose/shop-contact.html"><b>١١</b><span>اتصل بنا</span></a><a href="/agrotech-diagnose/tomato-diseases.html"><b>١٢</b><span>أمراض الطماطم</span></a><a href="/agrotech-diagnose/potato-diseases.html"><b>١٣</b><span>أمراض البطاطس</span></a><a href="/agrotech-diagnose/wheat-diseases.html"><b>١٤</b><span>أمراض القمح</span></a><a href="/agrotech-diagnose/citrus-diseases.html"><b>١٥</b><span>أمراض الموالح</span></a><a href="/agrotech-diagnose/crop-maize.html"><b>١٦</b><span>الذرة</span></a><a href="/agrotech-diagnose/crop-cotton.html"><b>١٧</b><span>القطن</span></a><a href="/agrotech-diagnose/cucumber-diseases.html"><b>١٨</b><span>الخيار</span></a><a href="/agrotech-diagnose/crop-eggplant.html"><b>١٩</b><span>الباذنجان</span></a><a href="/agrotech-diagnose/crop-faba.html"><b>٢٠</b><span>الفول البلدي</span></a><a href="/agrotech-diagnose/grape-diseases.html"><b>٢١</b><span>العنب</span></a><a href="/agrotech-diagnose/mango-diseases.html"><b>٢٢</b><span>المانجو</span></a><a href="/agrotech-diagnose/crop-onion.html"><b>٢٣</b><span>البصل</span></a><a href="/agrotech-diagnose/crop-pepper.html"><b>٢٤</b><span>الفلفل</span></a><a href="/agrotech-diagnose/crop-rice.html"><b>٢٥</b><span>الأرز</span></a><a href="/agrotech-diagnose/crop-strawberry.html"><b>٢٦</b><span>الفراولة</span></a><a href="/agrotech-diagnose/crop-olive.html"><b>٢٧</b><span>الزيتون</span></a><a href="/agrotech-diagnose/fert.html"><b>٢٨</b><span>التسميد</span></a><a href="irrigation.html"><b>٢٩</b><span>أنظمة الري</span></a><a href="seeds.html"><b>٣٠</b><span>البذور والتقاوي</span></a><a href="/agrotech-diagnose/crop-banana.html"><b>٣١</b><span>أمراض الموز</span></a><a href="/agrotech-diagnose/crop-sugarbeet.html"><b>٣٢</b><span>بنجر السكر</span></a><a href="/agrotech-diagnose/crop-guava.html"><b>٣٣</b><span>أمراض الجوافة</span></a><a href="/agrotech-diagnose/crop-datepalm.html"><b>٣٤</b><span>النخيل والتمور</span></a><a href="/agrotech-diagnose/crop-pomegranate.html"><b>٣٥</b><span>أمراض الرمان</span></a><a href="/agrotech-diagnose/crop-sugarcane.html"><b>٣٦</b><span>قصب السكر</span></a><a href="leafy.html"><b>٣٧</b><span>الورقيات</span></a><a href="herbs.html"><b>٣٨</b><span>الأعشاب</span></a><a href="organic.html"><b>٣٩</b><span>الزراعة العضوية</span></a><a href="smart.html"><b>٤٠</b><span>الزراعة الذكية</span></a></div></div></div><script>if(location.hash==="#allpages"){document.documentElement.classList.add("p4open");}</script></body>
 </html>
