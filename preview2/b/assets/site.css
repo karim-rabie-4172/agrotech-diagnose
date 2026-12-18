@@ -241,3 +241,30 @@ header .nav{gap:.9rem}
 .cards a.am-card .am-body h3{font-size:.95rem;color:var(--deep)}
 .sec h2{font-size:1.35rem;color:var(--deep);margin-bottom:6px}
 .sec .lead{color:var(--muted);font-size:.92rem;margin-bottom:16px}
+
+/* --- split topic pages + index names (added with the banana split) --- */
+.ktag{display:inline-block;background:var(--green-soft);color:var(--deep);border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800;margin-bottom:6px}
+.card .body details{margin-top:8px}
+.card .body details summary{cursor:pointer;font-size:12px;font-weight:800;color:var(--green)}
+.card .body details p{font-size:12.5px;line-height:1.7;margin-top:6px;color:#444}
+.card .body .go{display:inline-block;margin-top:8px;font-size:12.5px;font-weight:800;color:var(--gold)}
+ul.names{list-style:none;padding:0;margin:0 0 8px}
+ul.names li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;font-size:13.5px;line-height:1.9}
+ul.names li a{color:var(--green);text-decoration:none}
+ul.names li a:hover{text-decoration:underline}
+a.card{display:block;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);text-decoration:none}
+a.card .thumb{height:128px;overflow:hidden}
+a.card .thumb img{width:100%;height:128px;object-fit:cover;display:block}
+a.card .body{padding:12px 14px}
+a.card .body h3{font-size:1rem;color:var(--deep);margin:2px 0 4px}
+a.card .body p{font-size:12.5px;color:var(--muted)}
+details.more{margin:14px 0}
+details.more>summary{cursor:pointer;display:inline-block;background:var(--green);color:#fff;border-radius:999px;padding:.55rem 1.3rem;font-size:13px;font-weight:800;margin-bottom:12px}
+details.more[open]>summary{margin-bottom:16px}
+
+/* --- glass header on every page (Karim) --- */
+.topbar{background:rgba(255,255,255,.46);-webkit-backdrop-filter:blur(14px) saturate(150%);backdrop-filter:blur(14px) saturate(150%);color:var(--deep);border-bottom:1px solid rgba(6,48,31,.06)}
+.topbar .ic{color:var(--green)}
+.topbar .ed{font-weight:700}
+header{background:linear-gradient(rgba(255,255,255,.74),rgba(255,255,255,.56));-webkit-backdrop-filter:blur(20px) saturate(160%);backdrop-filter:blur(20px) saturate(160%);border-bottom:1px solid rgba(6,48,31,.10);box-shadow:0 10px 26px rgba(6,48,31,.07)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){header{background:rgba(255,255,255,.95)}.topbar{background:#f4f7f2}}
