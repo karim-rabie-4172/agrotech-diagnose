@@ -13,23 +13,41 @@ AR = str.maketrans('0123456789', '٠١٢٣٤٥٦٧٨٩')
 def ar(n):
     return str(n).translate(AR)
 
+def normk(s):
+    return re.sub(r'\s+', '', str(s or ''))
+
 def load():
     e = json.load(open(SRC, encoding='utf-8'))['tomato']['entries']
+    try:
+        V = json.load(open('data/tomato-verified.json', encoding='utf-8'))['verified']
+    except Exception:
+        V = {}
     items, dropped = [], 0
     for x in e:
         rows = []
         for q in (x.get('products') or []):
             trade = (q.get('trade') or '').strip()
+            v = V.get(normk(trade))
             if not trade or trade in ('—', '-', '–'):
+                # قاعدة كريم: مفيش صف بيتشال — الصف بيفضل واسمه بيتعلّم لحد ما يتراجع مع المصدر
                 dropped += 1
+                rows.append(['اسم المستحضر غير مقروء — قيد المراجعة',
+                             (q.get('active_ar') or q.get('active') or '').strip(),
+                             ((q.get('form') or '') + (q.get('conc') or '')).strip(),
+                             (q.get('rate') or '').strip(),
+                             '' if q.get('phi') in (None, '', 0) else str(q.get('phi')), ''])
                 continue
-            rows.append([
-                trade,
-                (q.get('active_ar') or q.get('active') or '').strip(),
-                ((q.get('form') or '') + (q.get('conc') or '')).strip(),
-                (q.get('rate') or '').strip(),
-                '' if q.get('phi') in (None, '', 0) else str(q.get('phi')),
-            ])
+            if v:
+                # صف متحقق من الصفحة المطبوعة: كل مواد الملصق زي ما هي مطبوعة
+                rows.append([trade, v['actives'], v['form'], v['rate'], v['phi'], str(v['page'])])
+            else:
+                rows.append([
+                    trade,
+                    (q.get('active_ar') or q.get('active') or '').strip(),
+                    ((q.get('form') or '') + (q.get('conc') or '')).strip(),
+                    (q.get('rate') or '').strip(),
+                    '' if q.get('phi') in (None, '', 0) else str(q.get('phi')), ''])
+
         items.append({'id': x['id'], 'name': x['name_ar'], 'kind': x.get('kind', ''), 'rows': rows})
     # اللي عنده مستحضرات الأول، وبعدها بالعدد
     items.sort(key=lambda it: (-len(it['rows']), it['name']))
@@ -160,7 +178,7 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
      var row=el('div','srow');
      var m=el('div','s-main'); m.appendChild(el('b',null,r[0])); if(r[1])m.appendChild(el('span','s-act',r[1]));
      row.appendChild(m);
-     [['التركيبة',fmt(r[2])],['المعدل',r[3]],['أمان',r[4]?ar(r[4])+' يوم':'—']].forEach(function(p){{
+     [['التركيبة',fmt(r[2])],['المعدل',r[3]],['أمان',r[4]?ar(r[4])+' يوم':'—'],['صفحة',r[5]?ar(r[5]):'—']].forEach(function(p){{
        if(!p[1])return;
        var c=el('div','s-cell'); c.appendChild(el('span','lbl',p[0])); c.appendChild(el('span','val',p[1])); row.appendChild(c);
      }});
