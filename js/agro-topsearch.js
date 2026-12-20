@@ -26,7 +26,7 @@
     if(document.querySelector('.ats-wrap')) return;
     // لو الصفحة فيها شريط بحث خاص بيها، منعملش تكرار
     if(document.querySelector('.hp-searchwrap, .cc-topwrap')) return;
-    var host=document.querySelector('.ph-hero')||document.querySelector('.page-hero')||document.querySelector('header')||document.querySelector('.topbar')||document.querySelector('main')||document.body;
+    var host=document.querySelector('.aghero')||document.querySelector('.ph-hero')||document.querySelector('.page-hero')||document.querySelector('header')||document.querySelector('.topbar')||document.querySelector('main')||document.body;
     var style=document.createElement('style'); style.textContent=CSS; document.head.appendChild(style);
     var wrap=document.createElement('div'); wrap.className='ats-wrap';
     wrap.innerHTML='<div class="ats-card"><p class="ats-lbl">دوّر في مكتبة أجروتك</p><div class="ats-f">'
