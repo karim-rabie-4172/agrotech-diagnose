@@ -48,7 +48,54 @@ def media(c):
     return main + '<div class="am-thumbs">%s</div>' % thumbs
 
 
+RB_CSS = ('<style>.am-card table.rb-t{width:100%;border-collapse:collapse;background:transparent;border:0}'
+          '.am-card table.rb-t th{background:rgba(255,255,255,.07);color:#CBD8CC;font-size:12.5px;padding:9px 8px;'
+          'border-bottom:1px solid rgba(255,255,255,.12);font-weight:700;text-align:right}'
+          '.am-card table.rb-t td{color:#EAF0E8;font-size:13.5px;padding:9px 8px;'
+          'border-bottom:1px solid rgba(255,255,255,.10);vertical-align:top;text-align:right}'
+          '.am-card table.rb-t td.am-act-col{color:#FF5A4D;font-weight:900}'
+          '.am-card table.rb-t td.rb-trade{font-weight:800;color:#fff}'
+          '.am-card .rb-count{display:inline-block;background:rgba(255,255,255,.10);color:#F4F0E4;border-radius:999px;'
+          'padding:4px 12px;font-size:12.5px;font-weight:700;margin:0 0 10px}'
+          '@media(max-width:760px){.am-card table.rb-t thead{display:none}'
+          '.am-card table.rb-t,.am-card table.rb-t tbody,.am-card table.rb-t tr,.am-card table.rb-t td{display:block;width:100%}'
+          '.am-card table.rb-t tr{border:1px solid rgba(255,255,255,.14);border-radius:14px;margin:0 0 10px;padding:10px 12px}'
+          '.am-card table.rb-t td{border:0;padding:6px 0;font-size:14.5px;line-height:1.7}'
+          '.am-card table.rb-t td:before{content:attr(data-l);display:block;color:#93A497;font-size:11.5px;font-weight:400;line-height:1.4}'
+          '.am-card table.rb-t td.rb-trade{font-size:17px;color:#fff;padding:0 0 8px;'
+          'border-bottom:1px solid rgba(255,255,255,.10);margin-bottom:6px}'
+          '.am-card table.rb-t td.rb-trade:before{content:none}}</style>')
+
+
+def rebuild_html(c):
+    """جدول معاد بناؤه من كتاب التوصيات — ٦ أعمدة زي الكتاب، نسب التركيز والمادة الفعالة كاملة."""
+    rb = c.get('rebuild') or {}
+    rows, page = rb.get('rows') or [], rb.get('page')
+    if not rows:
+        return ''
+    trs = []
+    for r in rows:
+        phi = r.get('phi') or '—'
+        phi = (phi + ' يوم') if str(phi).isdigit() else phi
+        comp = ('%s %s' % (r.get('form') or '', r.get('conc') or '')).strip()
+        trs.append('<tr><td class="rb-trade" data-l="المستحضر">%s</td><td data-l="التركيبة">%s</td>'
+                   '<td class="am-act-col" data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td>'
+                   '<td data-l="فترة الأمان">%s</td><td data-l="رقم التسجيل">%s</td></tr>'
+                   % (esc(r.get('trade')), esc(comp), esc(r.get('actives_ar') or r.get('actives')),
+                      esc(r.get('rate')), esc(phi), esc(r.get('reg_no') or '—')))
+    return ('<!--rb:start-->' + RB_CSS + '<h4>المواد الفعالة</h4>'
+            '<span class="rb-count">%d مستحضر — منقولة من جدول الكتاب بالحرف (ص %s)</span>'
+            '<table class="rb-t"><thead><tr><th>المستحضر</th><th>التركيبة</th><th>المادة الفعالة</th>'
+            '<th>المعدل</th><th>فترة الأمان</th><th>رقم التسجيل</th></tr></thead><tbody>%s</tbody></table>'
+            '<p class="am-note">كل صف في الجدول ده منقول من جدول صفحة %s في «التوصيات المعتمدة لمكافحة الآفات '
+            'الزراعية ٢٠٢٦» (لجنة المبيدات). نسب التركيز مكتوبة زي ما هي مطبوعة، ومفيش صف اتشال. فترة الأمان اللي '
+            'الكتاب سايبها فاضية مكتوب جنبها «غير مذكور في الصفحة».</p><!--rb:end-->'
+            % (len(rows), page, ''.join(trs), page))
+
+
 def actives_html(c):
+    if (c.get('rebuild') or {}).get('rows'):
+        return rebuild_html(c)
     acts = [a for a in (c.get('actives') or []) if isinstance(a, dict)]
     if not acts:
         return '<h4>المواد الفعالة</h4><p class="am-none">%s</p>' % esc(c.get('actives_none') or 'مفيش مستحضر مسجّل في الأدلة.')
