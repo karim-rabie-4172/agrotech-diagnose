@@ -1,0 +1,32 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: pages-deploy-main
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare deployment folder
+        run: |
+          mkdir -p "$RUNNER_TEMP/dist"
+          rsync -a --exclude='.git' --exclude='.github' --exclude='*.py' --exclude='node_modules' ./ "$RUNNER_TEMP/dist/"
+          test -f "$RUNNER_TEMP/dist/functions/api/chat.js"
+          test -f "$RUNNER_TEMP/dist/lib/ai-index.js"
+          echo "files to deploy: $(find "$RUNNER_TEMP/dist" -type f | wc -l)"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy "${{ runner.temp }}/dist" --project-name=${{ secrets.CLOUDFLARE_PROJECT_NAME }} --branch=main
