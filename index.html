@@ -352,6 +352,17 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   .hg-ic{width:36px;height:36px}
 }
 @media(max-width:420px){.hg-ln i{display:none}.hg-ln b{font-size:13px}}</style>
+<style>
+/* TASK1+2 */
+.qd-btn{background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.55)!important;color:#fff!important;-webkit-backdrop-filter:blur(14px) saturate(120%)!important;backdrop-filter:blur(14px) saturate(120%)!important;box-shadow:0 8px 22px rgba(6,32,24,.18),inset 0 1px 0 rgba(255,255,255,.45)!important}
+.qd-btn svg{stroke:#fff!important;color:#fff!important}
+.qd-btn span{color:#fff!important}
+nav.pro-links{display:none!important}
+.pro-chips{position:relative;z-index:6;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:0 10px 10px;margin:-6px 0 0}
+.pro-chips a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:14px;font-size:13.5px;font-weight:900;color:#fff;text-decoration:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);box-shadow:0 8px 22px rgba(6,32,24,.18),inset 0 1px 0 rgba(255,255,255,.45)}
+.pro-chips a:last-child{background:linear-gradient(180deg,#F3DCA4,#C8A24A 52%,#9E7A2B);color:#241A06;border-color:rgba(255,255,255,.45)}
+@media(max-width:640px){.pro-chips a{font-size:12.5px;padding:0 12px;min-height:40px}}
+</style>
 </head>
 <body>
 
@@ -546,5 +557,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <script src="js/hdr-order.js?v=1" defer></script>
 <script src="js/hit.js?v=1" defer></script>
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
+<script src="js/hg-mini.js?v=1" defer></script>
+<script id="prochips">(function(){function go(){var bar=document.querySelector(".qd-bar")||document.querySelector("header.hg");if(!bar||document.querySelector(".pro-chips"))return;var n=document.createElement("div");n.className="pro-chips";n.innerHTML="<a href=\"crops-pro.html\">دليل المحاصيل</a><a href=\"amrad-pro.html\">الأمراض والآفات</a><a href=\"library-pro.html\">النسخة الاحترافية</a>";bar.parentNode.insertBefore(n,bar.nextSibling);}document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300);setTimeout(go,1000)});})();</script>
 </body>
 </html>
