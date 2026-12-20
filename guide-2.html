@@ -196,6 +196,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -285,38 +310,17 @@ section,div.wrap{background:transparent!important}
 <div class="warn"><b>لو مش متأكد، مترشش.</b> الرش العشوائي بيعمل مقاومة وبيحرق فلوس، والانتظار يوم واحد بيساوي كتير أقل من رشة غلط. خد صورة، واسأل، وارجع بعد ٢٤ ساعة تشوف التطور.</div></section>
 <section class="sec"><h1>أول أربع احتمالات</h1>
 <p class="lead">اقرا الصف اللي يشبه اللي شايفه. لو لقيت صفين، المشكلة ممكن تكون مختلطة: مرض ومعاه نقص تغذية.</p>
-<table>
-<tr><th style="width:15%">النوع</th><th style="width:23%">أول علامة تشوفها</th><th style="width:22%">مكانها</th><th style="width:24%">اللي بيفرقها</th><th style="width:16%">مثال</th></tr>
-<tr><td class="k">فطري</td><td>بقع بحدود، أو مسحوق وزغب</td><td>بيبدأ من ورق قديم أو من نقطة وينتشر</td><td>هالة حول البقعة، حلقات جوه بعض، ومسحوق بيتلمس</td><td>لفحة مبكرة ومتأخرة، بياض دقيقي وزغبي، صدأ</td></tr>
-<tr><td class="k">بكتيري</td><td>بقعة مائية أو زاوية، ورق بيدبل بسرعة</td><td>بيتبع خطوط الري والرش والجروح</td><td>إفراز لزج أو ريحة كريهة، ومفيش زغب</td><td>عفن طري، لفحة بكتيرية، تبقع بكتيري</td></tr>
-<tr><td class="k">فيروسي</td><td>تبقيع أصفر وأخضر، التفاف، تقزيم</td><td>نباتات متجاورة، وبيتبع الحشرة الناقلة</td><td>الورق والثمرة مشوهين والنبات سليم من تحت</td><td>موازيك، تجعد الأوراق، التفاف</td></tr>
-<tr><td class="k">حشري</td><td>ثقوب، أنسجة مأكولة، إفرازات عسلية</td><td>حسب الحشرة: تحت الورقة، القمة، البراعم، الثمرة</td><td>لما تشوف الحشرة نفسها أو أثر تغذيتها أو الندوة السوداء</td><td>توتا، من، ذبابة بيضاء، تريبس، دودة لوز</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فطري</b><i>بقع بحدود، أو مسحوق وزغب · هالة حول البقعة، حلقات جوه بعض، ومسحوق بيتلمس</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>بيبدأ من ورق قديم أو من نقطة وينتشر</span></div><div class="ct-f"><b>مثال</b><span>لفحة مبكرة ومتأخرة، بياض دقيقي وزغبي، صدأ</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بكتيري</b><i>بقعة مائية أو زاوية، ورق بيدبل بسرعة · إفراز لزج أو ريحة كريهة، ومفيش زغب</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>بيتبع خطوط الري والرش والجروح</span></div><div class="ct-f"><b>مثال</b><span>عفن طري، لفحة بكتيرية، تبقع بكتيري</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فيروسي</b><i>تبقيع أصفر وأخضر، التفاف، تقزيم · الورق والثمرة مشوهين والنبات سليم من تحت</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>نباتات متجاورة، وبيتبع الحشرة الناقلة</span></div><div class="ct-f"><b>مثال</b><span>موازيك، تجعد الأوراق، التفاف</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>حشري</b><i>ثقوب، أنسجة مأكولة، إفرازات عسلية · لما تشوف الحشرة نفسها أو أثر تغذيتها أو الندوة السوداء</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>حسب الحشرة: تحت الورقة، القمة، البراعم، الثمرة</span></div><div class="ct-f"><b>مثال</b><span>توتا، من، ذبابة بيضاء، تريبس، دودة لوز</span></div></div></details></div>
 <div class="src">المصدر: أوصاف الأعراض من أدلة الإرشاد الزراعي (AHDB، UC IPM، EPPO) — التفاصيل في الملاحق.</div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«الفطري بيرسم دايرة. البكتيري بيقصّ زاوية. الفيروس بيرسم فسيفساء. والحشرة بتسيب أثر أكل.»</p></div></section>
 <section class="sec"><h1>أربع احتمالات بتتلخبط مع المرض</h1>
 <p class="lead">دول اللي بيتعالجوا بمبيد من غير ما يحتاجوا مبيد، أو محتاجين حاجة تانية خالص.</p>
-<table>
-<tr><th style="width:15%">النوع</th><th style="width:23%">أول علامة تشوفها</th><th style="width:22%">مكانها</th><th style="width:24%">اللي بيفرقها</th><th style="width:16%">مثال</th></tr>
-<tr><td class="k">أكاروس</td><td>نقط صفراء دقيقة، تلون برونزي، شبكة حرير</td><td>تحت الورقة، بيبدأ من الحواف، وبيحب الجو الناشف</td><td>الحشرة صغيرة جدًا، بتتحرك، والشبكة على السطح السفلي</td><td>عنكبوت أحمر، أكاروس عريض، أكاروس صدأ</td></tr>
-<tr><td class="k">نيماتودا</td><td>تقزيم، ذبول في عز النهار، بقع مجمعة</td><td>الجذور: تعقد وانتفاخ أو تقرحات</td><td>الدليل في الجذر مش في الورقة، والنباتات في بقع</td><td>نيماتودا تعقد الجذور، نيماتودا التقرح</td></tr>
-<tr><td class="k">نقص عنصري</td><td>اصفرار أو تلون منتظم، والعروق ساعات تفضل خضرا</td><td>ورق قديم أو جديد حسب العنصر</td><td>مفيش بقع ولا زغب، وبيظهر على نباتات كتير في نفس الوقت</td><td>حديد، مغنيسيوم، زنك، نيتروجين، كالسيوم</td></tr>
-<tr><td class="k">ضرر رش أو ملوحة</td><td>حرق على الحواف أو تبقع موحد</td><td>بعد الرش أو ري مالح، وعلى الأوراق المكشوفة</td><td>بيمشي مع اتجاه الرش أو خط الري، ومش بينتشر لبره</td><td>خلط غلط، رش في شمس، جرعة زيادة، ملوحة</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أكاروس</b><i>نقط صفراء دقيقة، تلون برونزي، شبكة حرير · الحشرة صغيرة جدًا، بتتحرك، والشبكة على السطح السفلي</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>تحت الورقة، بيبدأ من الحواف، وبيحب الجو الناشف</span></div><div class="ct-f"><b>مثال</b><span>عنكبوت أحمر، أكاروس عريض، أكاروس صدأ</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>نيماتودا</b><i>تقزيم، ذبول في عز النهار، بقع مجمعة · الدليل في الجذر مش في الورقة، والنباتات في بقع</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>الجذور: تعقد وانتفاخ أو تقرحات</span></div><div class="ct-f"><b>مثال</b><span>نيماتودا تعقد الجذور، نيماتودا التقرح</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>نقص عنصري</b><i>اصفرار أو تلون منتظم، والعروق ساعات تفضل خضرا · مفيش بقع ولا زغب، وبيظهر على نباتات كتير في نفس الوقت</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>ورق قديم أو جديد حسب العنصر</span></div><div class="ct-f"><b>مثال</b><span>حديد، مغنيسيوم، زنك، نيتروجين، كالسيوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ضرر رش أو ملوحة</b><i>حرق على الحواف أو تبقع موحد · بيمشي مع اتجاه الرش أو خط الري، ومش بينتشر لبره</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مكانها</b><span>بعد الرش أو ري مالح، وعلى الأوراق المكشوفة</span></div><div class="ct-f"><b>مثال</b><span>خلط غلط، رش في شمس، جرعة زيادة، ملوحة</span></div></div></details></div>
 <div class="src">المصدر: أدلة أضرار المبيدات والنقص العنصري (Purdue، NSW DPI، UC IPM) — التفاصيل في الملاحق.</div>
 <div class="warn"><b>علامة مهمة:</b> لو النباتات المصابة كلها في بقعة واحدة والأرض حواليها غدقة أو مالحة، ابدأ من التربة والجذر، مش من الورقة.</div></section>
 <section class="sec"><h1>فطري ولا بكتيري؟</h1>
 <p class="lead">أهم تفريق في الحقل، لأنه بيحدد المبيد. الفطري ليه مجموعات وعائلات معروفة، والبكتيري خياراته أقل والوقاية فيه أهم.</p>
-<table>
-<tr><th style="width:20%">السؤال</th><th style="width:40%">فطري</th><th style="width:40%">بكتيري</th></tr>
-<tr><td class="k">الحدود</td><td>دايرة أو غير منتظمة، وبيبان عليها هالة</td><td>زاوية، حدودها حادة مع عروق الورقة</td></tr>
-<tr><td class="k">السطح</td><td>زغب أو مسحوق أو حلقات جوه بعض</td><td>لامع في الأول، وبعد كده جاف وورقي</td></tr>
-<tr><td class="k">الإفراز</td><td>نادر</td><td>إفراز لزج أو صديدي على حد البقعة</td></tr>
-<tr><td class="k">الريحة</td><td>ترابية أو عادية</td><td>كريهة، خصوصًا في العفن الطري</td></tr>
-<tr><td class="k">السرعة</td><td>أيام</td><td>ساعات، والورق بيدبل في يوم</td></tr>
-<tr><td class="k">الانتشار</td><td>هوا ومية وتراب وأدوات</td><td>مية ورش وجروح وأدوات وشتلات</td></tr>
-<tr><td class="k">العلاج</td><td>مبيد فطري بتبديل مجاميع، والوقاية قبل الإصابة</td><td>خيارات أقل، والوقاية وتقليل الرطوبة وتعقيم الأدوات هي الأساس</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الحدود</b><i>دايرة أو غير منتظمة، وبيبان عليها هالة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>زاوية، حدودها حادة مع عروق الورقة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>السطح</b><i>زغب أو مسحوق أو حلقات جوه بعض</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>لامع في الأول، وبعد كده جاف وورقي</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الإفراز</b><i>نادر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>إفراز لزج أو صديدي على حد البقعة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الريحة</b><i>ترابية أو عادية</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>كريهة، خصوصًا في العفن الطري</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>السرعة</b><i>أيام</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>ساعات، والورق بيدبل في يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الانتشار</b><i>هوا ومية وتراب وأدوات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>مية ورش وجروح وأدوات وشتلات</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>العلاج</b><i>مبيد فطري بتبديل مجاميع، والوقاية قبل الإصابة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>بكتيري</b><span>خيارات أقل، والوقاية وتقليل الرطوبة وتعقيم الأدوات هي الأساس</span></div></div></details></div>
 <div class="src">المصدر: أوصاف التشخيص في أدلة EPPO وAHDB، وقواعد المكافحة في توصيات لجنة المبيدات ٢٠٢٦.</div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«لو البقعة زاوية ولامعة وفيها صديد، متجربش مبيد فطري وتستنى النتيجة. اتعامل معاها بكتيري من أول يوم.»</p></div></section>
 <section class="sec"><h1>تعمل إيه في كل نوع</h1>
@@ -337,21 +341,7 @@ section,div.wrap{background:transparent!important}
 <div class="pair"><b>٥ — ضرر مبيد حشائش ولا مرض؟</b><p>الضرر بيمشي مع اتجاه الرش أو خطوط السمادة، وبيظهر على نباتات نفس العمر، وبيبدأ بعد الرشة بأيام. المرض بيبدأ من نقطة وينتشر للجيران، وبيفضّل صنف أو عمر معين.</p></div></section>
 <section class="sec"><h1>شيت التشخيص</h1>
 <p class="lead">اطبع الصفحة دي، وخدها معاك. ١٢ سؤال، وإجابتهم هي التشخيص.</p>
-<table>
-<tr><th style="width:6%">#</th><th style="width:52%">السؤال</th><th style="width:42%">الإجابة</th></tr>
-<tr><td>١</td><td>المحصول والصنف</td><td></td></tr>
-<tr><td>٢</td><td>العمر والحالة (نمو خضري، تزهير، إثمار)</td><td></td></tr>
-<tr><td>٣</td><td>المساحة المصابة من إجمالي المساحة</td><td></td></tr>
-<tr><td>٤</td><td>التوزيع: عشوائي / بقع / حواف / خطوط</td><td></td></tr>
-<tr><td>٥</td><td>الورق القديم ولا الجديد؟</td><td></td></tr>
-<tr><td>٦</td><td>فوق الورقة ولا تحتها؟</td><td></td></tr>
-<tr><td>٧</td><td>شكل العلامة (دايرة، زاوية، مسحوق، زغب، تبقيع)</td><td></td></tr>
-<tr><td>٨</td><td>الجذر والساق: سليم / تعقد / اسوداد / طراوة</td><td></td></tr>
-<tr><td>٩</td><td>آخر ٣ رشات: إيه وإمتى وبكام</td><td></td></tr>
-<tr><td>١٠</td><td>التسميد والري آخر أسبوعين</td><td></td></tr>
-<tr><td>١١</td><td>الطقس: حرارة، رطوبة، ندوة، رياح</td><td></td></tr>
-<tr><td>١٢</td><td>حشرات شوفتها أو أثر تغذية أو ندوة سوداء</td><td></td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١</b><i>المحصول والصنف</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٢</b><i>العمر والحالة (نمو خضري، تزهير، إثمار)</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٣</b><i>المساحة المصابة من إجمالي المساحة</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٤</b><i>التوزيع: عشوائي / بقع / حواف / خطوط</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٥</b><i>الورق القديم ولا الجديد؟</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٦</b><i>فوق الورقة ولا تحتها؟</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٧</b><i>شكل العلامة (دايرة، زاوية، مسحوق، زغب، تبقيع)</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٨</b><i>الجذر والساق: سليم / تعقد / اسوداد / طراوة</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٩</b><i>آخر ٣ رشات: إيه وإمتى وبكام</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١٠</b><i>التسميد والري آخر أسبوعين</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١١</b><i>الطقس: حرارة، رطوبة، ندوة، رياح</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١٢</b><i>حشرات شوفتها أو أثر تغذية أو ندوة سوداء</i></span></div></div></div>
 <div class="box"><div class="t">قرار الشيت</div>
 <ol style="font-size:8.4pt">
 <li><b>نوع المشكلة:</b> فطري / بكتيري / فيروسي / حشري / أكاروس / نيماتودا / نقص / ضرر رش.</li>

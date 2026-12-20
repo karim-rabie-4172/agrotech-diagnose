@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -231,7 +256,7 @@ section,div.wrap{background:transparent!important}
 <p class="art-p">العسر المؤقت ناتج عن بيكربونات وكربونات الكالسيوم والمغنيسيوم، ويمكن تقليله بالغليان أو المعالجة. والعسر الدائم ناتج عن كبريتات أو كلوريدات أو نترات الكالسيوم والمغنيسيوم، وما بيزولش بالغليان وبيحتاج وسائل معالجة مناسبة.</p>
 <h2 class="art-h">إزاي تحسبه</h2>
 <p class="art-p">العسر الكلي (ككربونات كالسيوم) بوحدة ppm = 2.5 × Ca + 4.1 × Mg، حيث Ca وMg هما تركيز الكالسيوم والمغنيسيوم في الماء بوحدة ppm أو mg/L.</p>
-<div class="art-tblwrap"><table class="art-tbl"><caption>تقييم درجة العسر</caption><thead><tr><th>الحالة</th><th>درجة العسر (ppm)</th></tr></thead><tbody><tr><td>مياه لينة</td><td>أقل من ٦٠</td></tr><tr><td>عسر متوسط</td><td>٦١–١٢٠</td></tr><tr><td>عسر مرتفع نسبيًا</td><td>١٢١–١٨٠</td></tr><tr><td>شديد العسر</td><td>أكثر من ١٨٠</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>مياه لينة</b><i>أقل من ٦٠</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>عسر متوسط</b><i>٦١–١٢٠</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>عسر مرتفع نسبيًا</b><i>١٢١–١٨٠</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>شديد العسر</b><i>أكثر من ١٨٠</i></span></div></div></div></div>
 <p class="art-p">مثال عملي: Ca = 80 ppm وMg = 30 ppm. يبقى 2.5 × 80 = 200، و4.1 × 30 = 123، والمجموع 323 ppm. يعني المياه شديدة العسر، حتى لو الملوحة الكلية شكلها مقبول.</p>
 <h2 class="art-h">ليه يهمنا في الرش</h2>
 <p class="art-p">المبيدات والمغذيات: كفاءتها بتقل لأن المواد الفعالة بتتفاعل مع أيونات الكالسيوم والمغنيسيوم. والجليفوسات مثال معروف: بيتفاعل مع الكالسيوم والمغنيسيوم فتقل كفاءة الرش الورقي.</p>
@@ -239,7 +264,7 @@ section,div.wrap{background:transparent!important}
 <p class="art-p">وفي التربة والشبكة: ترسيبات كربونات الكالسيوم والمغنيسيوم جوه خطوط الري والنقاطات والفلاتر بتسد الشبكة وتضعف توزيع المياه والأسمدة. والعسر بيأثر على التبادلات الأيونية في التربة، وارتفاع الـ pH مع العسر بيقلل جاهزية الحديد والزنك والمنجنيز والنحاس.</p>
 <p class="art-p">والعسر مش هو الملوحة. العسر مرتبط بالكالسيوم والمغنيسيوم، وممكن تكون المياه قليلة الملوحة لكن شديدة العسر. والملوحة مرتبطة بإجمالي الأملاح الذائبة، وممكن تكون شديدة الملوحة وقليلة العسر. ومهم جدًا: مفيش مادة بتزيل الكالسيوم والمغنيسيوم بالكامل وقت الرش، لكن خفض الـ pH وتقليل البيكربونات بيمنع الترسيب ويحافظ على كفاءة المواد الفعالة.</p>
 <h2 class="art-h">حدود مياه الرش الموصى بها</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>حدود إرشادية</caption><thead><tr><th>العنصر</th><th>الحد الموصى به</th></tr></thead><tbody><tr><td>الأملاح الكلية الذائبة</td><td>أقل من ٥٠٠ جزء في المليون</td></tr><tr><td>البيكربونات</td><td>أقل من ١.٥ ملي مكافئ/لتر</td></tr><tr><td>الصوديوم أو الكلوريد</td><td>أقل من ٣ ملي مكافئ/لتر</td></tr><tr><td>البورون</td><td>أقل من ٠.٥ جزء في المليون</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الأملاح الكلية الذائبة</b><i>أقل من ٥٠٠ جزء في المليون</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>البيكربونات</b><i>أقل من ١.٥ ملي مكافئ/لتر</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الصوديوم أو الكلوريد</b><i>أقل من ٣ ملي مكافئ/لتر</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>البورون</b><i>أقل من ٠.٥ جزء في المليون</i></span></div></div></div></div>
 <p class="art-p">وهي حدود إرشادية وليست قاعدة ثابتة لكل المبيدات والمياه. والمياه غير المناسبة بتعمل احتراق للأوراق بسبب الصوديوم والكلوريد خاصة في الصيف، وترسب أملاح على سطح الورقة مع الرياح والحرارة، وطبقة بيضاء على الأوراق والثمار عند زيادة البيكربونات.</p>
 <h2 class="art-h">الحلول العملية</h2>
 <ul class="art-ul"><li>تحليل مياه الري بشكل دوري: العسر والبيكربونات والـ pH والملوحة.</li><li>إضافة الأحماض المناسبة لتقليل الـ pH ومنع الترسيب.</li><li>غسيل شبكة الري والخطوط والنقاطات بانتظام.</li><li>تقسيم التسميد وتجنب خلط الأسمدة المسببة للترسيب.</li><li>محسنات المياه أو منظمات pH في الرش عند الحاجة، وناشر لاصق عند الحاجة.</li><li>مياه البئر: متملأش تانك الرش فور تشغيل البئر، استنى من نص ساعة لساعة.</li><li>مياه الترع والمستنقعات والصرف لا تصلح للرش، والمياه الراكدة بتتلوث ميكروبيًا.</li></ul><h2 class="art-h">صفحات مرتبطة على الموقع</h2><div class="art-links"><a href="tank.html?v=567">تانك الرش</a><a href="mix.html?v=567">حاسبة الخلط</a><a href="water-hardness.html?v=567">عسر المياه</a><a href="program.html?v=567">برنامج الرش</a><a href="spray-calc.html?v=567">حاسبة الرش</a><a href="water-hardness.html?v=567">عسر المياه (الحاسبة)</a></div><p class="art-note">إعداد: م. كريم ربيع. أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول.</p></div><div class="art-more"><h2 class="art-h">مقالات تانية من نفس السلسلة</h2><a href="article-spray-conscience.html?v=568">الضمير المهني في المكافحة: قبل ما تختار المبيد أصلًا<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-success-factors.html?v=568">إيه اللي بيحدد نجاح الرشة؟ عشر عوامل غير المبيد نفسه<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-ph-basics.html?v=568">pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-ph-tables.html?v=568">جداول pH: العناصر والمبيدات — الرقم اللي كل مادة بتحبه<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-mixing-order.html?v=568">ترتيب الخلط داخل تانك الرش: من المية لآخر السماد<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-absorption.html?v=568">امتصاص محلول الرش: إيه اللي بيخلي الورقة تاخد المادة فعلًا<small>تانك الرش ومحلول الرش</small></a><a href="article-fungicide-max.html?v=568">أقصى استفادة من المبيدات الفطرية: من التشخيص للبرنامج<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-checklist.html?v=568">تشيك ليست الرش: قبل وأثناء وبعد — ومعاها ١٦ معلومة عملية<small>تانك الرش ومحلول الرش</small></a></div></div></div></section>

@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -227,7 +252,7 @@ section,div.wrap{background:transparent!important}
 
 
 <section style="padding:22px 0 40px"><div class="wrap"><div id="art-wrap"><div class="art-card"><div class="art-date">نُشر في ١١ ديسمبر ٢٠٢٦</div><div class="art-chips"><span>أمراض النبات والآفات</span><span>آفات</span><span>حرشفيات الأجنحة</span></div><p class="art-lead">الديدان مش بتنفع معاها رشة عشوائية. هي بتشتغل ليلًا، وبتدخل الورقة من جوه، وبتعدي بأطوار مختلفة. القواعد دي بتحدد هل رشتك هتوصل ولا هتروح على الأرض.</p><h2 class="art-h">عشر قواعد</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>قواعد مكافحة حرشفيات الأجنحة</caption><thead><tr><th>#</th><th>القاعدة</th></tr></thead><tbody><tr><td>١</td><td>نشاطها ليلي، لذلك يتم الرش في المساء.</td></tr><tr><td>٢</td><td>يجب خلط مواد مانعة أو مسرعة للانسلاخ.</td></tr><tr><td>٣</td><td>يجب خلط مواد فعالة للقضاء على الحشرة الكاملة.</td></tr><tr><td>٤</td><td>الطور الضار هو البرقة (الدودة).</td></tr><tr><td>٥</td><td>يجب ضبط pH محلول الرش.</td></tr><tr><td>٦</td><td>يجب الرش بكفاءة وتغطية النبات بشكل عام، ويجب الرش على فترات متقاربة وذلك على حسب دورة حياة كل حشرة.</td></tr><tr><td>٧</td><td>يجب التنوع بين المواد الفعالة على حسب طريقة التأثير Mode of action وليس على حسب المجموعة الكيميائية.</td></tr><tr><td>٨</td><td>يجب عدم خلط مواد فعالة تتعارض في طريقة التأثير مع مواد أخرى.</td></tr><tr><td>٩</td><td>يجب استخدام جرعة المبيد الموصى بها والالتزام بها.</td></tr><tr><td>١٠</td><td>يجب التأكد من نظافة آلة الرش لضمان عدم وجود متبقيات أي مواد كيميائية أخرى.</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١</b><i>نشاطها ليلي، لذلك يتم الرش في المساء.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٢</b><i>يجب خلط مواد مانعة أو مسرعة للانسلاخ.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٣</b><i>يجب خلط مواد فعالة للقضاء على الحشرة الكاملة.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٤</b><i>الطور الضار هو البرقة (الدودة).</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٥</b><i>يجب ضبط pH محلول الرش.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٦</b><i>يجب الرش بكفاءة وتغطية النبات بشكل عام، ويجب الرش على فترات متقاربة وذلك على حسب دورة حياة كل حشرة.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٧</b><i>يجب التنوع بين المواد الفعالة على حسب طريقة التأثير Mode of action وليس على حسب المجموعة الكيميائية.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٨</b><i>يجب عدم خلط مواد فعالة تتعارض في طريقة التأثير مع مواد أخرى.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٩</b><i>يجب استخدام جرعة المبيد الموصى بها والالتزام بها.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١٠</b><i>يجب التأكد من نظافة آلة الرش لضمان عدم وجود متبقيات أي مواد كيميائية أخرى.</i></span></div></div></div></div>
 <h2 class="art-h">ليه منظمات النمو الحشرية IGR</h2>
 <p class="art-p">عند البدء في برنامج للمكافحة يُفضّل إدراج أحد منظمات النمو الحشرية IGR، سواء كان مانعًا للانسلاخ أو مسرعًا له، وخاصة في مكافحة حرشفيات الأجنحة وثنائيات الأجنحة، كما يُستحسن إدراج موانع التغذية ضمن برامج المكافحة.</p>
 <p class="art-p">معظم المبيدات السابقة بتأثر بصورة رئيسية في البرقات والحشرات الكاملة، بينما يكون تأثيرها محدودًا على البيض. في حين إن منظمات النمو الحشرية تستهدف الأطوار المبكرة وتشمل البيض في كثير من الحالات، مما يسهم في كسر دورة حياة الآفة والحد من تجدد الإصابة.</p>

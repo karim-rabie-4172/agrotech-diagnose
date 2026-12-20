@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -228,7 +253,7 @@ section,div.wrap{background:transparent!important}
 
 <section style="padding:22px 0 40px"><div class="wrap"><div id="art-wrap"><div class="art-card"><div class="art-date">نُشر في ١١ ديسمبر ٢٠٢٦</div><div class="art-chips"><span>التسميد</span><span>تسميد</span><span>محسنات ومخلبيات</span></div><p class="art-lead">كل الأحماض العضوية بتتحط في نفس الخانة على رف المخزن، لكن الفرق بينها في الحجم وعدد مجموعات الكربوكسيل هو اللي بيحدد هل هيخلّي العنصر متاح للنبات ولا لأ.</p><h2 class="art-h">المقياسين اللي يفرقوا بينهم</h2>
 <p class="art-p">أي حمض عضوي بيتقاس بحاجتين: وزنه الجزيئي، وعدد مجموعات الكربوكسيل (COOH) اللي فيه. الوزن بيحدد حركته، وعدد المجموعات بيحدد عدد الأماكن اللي يقدر يمسك فيها عنصر.</p>
-<div class="art-tblwrap"><table class="art-tbl"><caption>مقارنة الأحماض العضوية والمركبات المرتبطة بها</caption><thead><tr><th>المركب</th><th>الوزن الجزيئي (جم/مول)</th><th>مجموعات COOH</th><th>مواقع الارتباط</th><th>القدرة على الارتباط بالعناصر</th></tr></thead><tbody><tr><td>حمض الفورميك</td><td>٤٦.٠٣</td><td>١</td><td>١</td><td>ضعيفة إلى متوسطة، ارتباط بسيط من موقع واحد</td></tr><tr><td>حمض الأسيتيك</td><td>٦٠.٠٥</td><td>١</td><td>١</td><td>ضعيفة إلى متوسطة، ارتباط بسيط من موقع واحد</td></tr><tr><td>حمض الستريك</td><td>١٩٢.١٢</td><td>٣</td><td>٢–٦ (قد يكون مخلبيًا)</td><td>عالية جدًا، قادر على تكوين معقدات مخلبية قوية</td></tr><tr><td>الفولفيك</td><td>متغير (٥٠٠–١٠٠٠٠٠+)</td><td>متغير (كبير ومتعدد)</td><td>متعدد جدًا (١٠–٥٠+)</td><td>عالية بسبب كثرة المواقع وتنوعها الوظيفية</td></tr><tr><td>اللجنوسلفونيك</td><td>متغير (١٠٠٠–١٠٠٠٠+)</td><td>متغير (قليل إلى متعدد)</td><td>متعدد (٥–٢٠+)</td><td>متوسطة إلى عالية حسب التصنيع ودرجة pH</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>حمض الفورميك</b><i>٤٦.٠٣ · ١</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مجموعات COOH</b><span>١</span></div><div class="ct-f"><b>القدرة على الارتباط بالعناصر</b><span>ضعيفة إلى متوسطة، ارتباط بسيط من موقع واحد</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>حمض الأسيتيك</b><i>٦٠.٠٥ · ١</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مجموعات COOH</b><span>١</span></div><div class="ct-f"><b>القدرة على الارتباط بالعناصر</b><span>ضعيفة إلى متوسطة، ارتباط بسيط من موقع واحد</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>حمض الستريك</b><i>١٩٢.١٢ · ٢–٦ (قد يكون مخلبيًا)</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مجموعات COOH</b><span>٣</span></div><div class="ct-f"><b>القدرة على الارتباط بالعناصر</b><span>عالية جدًا، قادر على تكوين معقدات مخلبية قوية</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الفولفيك</b><i>متغير (٥٠٠–١٠٠٠٠٠+) · متعدد جدًا (١٠–٥٠+)</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مجموعات COOH</b><span>متغير (كبير ومتعدد)</span></div><div class="ct-f"><b>القدرة على الارتباط بالعناصر</b><span>عالية بسبب كثرة المواقع وتنوعها الوظيفية</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>اللجنوسلفونيك</b><i>متغير (١٠٠٠–١٠٠٠٠+) · متعدد (٥–٢٠+)</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>مجموعات COOH</b><span>متغير (قليل إلى متعدد)</span></div><div class="ct-f"><b>القدرة على الارتباط بالعناصر</b><span>متوسطة إلى عالية حسب التصنيع ودرجة pH</span></div></div></details></div></div>
 <h2 class="art-h">إزاي تقرا الجدول</h2>
 <p class="art-p">الفورميك والأسيتيك أصغر الأحماض، لكن فيهم مجموعة كربوكسيل واحدة وموقع ارتباط واحد. يعني مش بيقدروا يمسكوا عنصر من أكتر من ناحية، والارتباط بيبقى بسيط وسهل ينفك.</p>
 <p class="art-p">الستريك وزن جزيئي ١٩٢.١٢ وفيه ثلاث مجموعات كربوكسيل، فالمواقع اللي بيمسك منها العنصر بتوصل من ٢ لـ ٦، وده اللي بيخليه قادر على تكوين معقدات مخلبية قوية. الفولفيك واللجنوسلفونيك أوزانهم متغيرة ومواقعهم متعددة جدًا، لكن قدرتهم مش مرتبطة بالحجم لوحده.</p>

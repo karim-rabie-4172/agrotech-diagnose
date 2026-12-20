@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -227,11 +252,11 @@ section,div.wrap{background:transparent!important}
 
 
 <section style="padding:22px 0 40px"><div class="wrap"><div id="art-wrap"><div class="art-card"><div class="art-date">نُشر في ١١ ديسمبر ٢٠٢٦</div><div class="art-chips"><span>أمراض النبات والآفات</span><span>أمراض</span><span>أعفان الجذور</span></div><p class="art-lead">أعفان الجذور مش مرض واحد. فيه مسببات طريه وأخرى جافة، وكل واحدة بتحب حرارة مختلفة وبتدخل من مكان مختلف. التقسيم ده هو أول خطوة لاختيار الدوا.</p><h2 class="art-h">أولًا: طبيعة العفن</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>الطري والجاف</caption><thead><tr><th>طبيعة العفن</th><th>المسببات</th></tr></thead><tbody><tr><td>طري (رطب)</td><td>الفيوتوفثرا، البيثيوم</td></tr><tr><td>جاف</td><td>الفيوزاريوم، الريزكتونيا، الفرتسيليوم</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>طري (رطب)</b><i>الفيوتوفثرا، البيثيوم</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>جاف</b><i>الفيوزاريوم، الريزكتونيا، الفرتسيليوم</i></span></div></div></div></div>
 <h2 class="art-h">تانيًا: درجة الحرارة</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>المسببات حسب حرارة التربة</caption><thead><tr><th>الحرارة</th><th>المسببات</th></tr></thead><tbody><tr><td>مرتفعة</td><td>فيوزاريوم، ريزكتونيا</td></tr><tr><td>منخفضة</td><td>بيثيوم، فرتسيليوم، فيتوفثرا</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>مرتفعة</b><i>فيوزاريوم، ريزكتونيا</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>منخفضة</b><i>بيثيوم، فرتسيليوم، فيتوفثرا</i></span></div></div></div></div>
 <h2 class="art-h">تالتًا: مكان الإصابة</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>داخلي وخارجي</caption><thead><tr><th>مكان الإصابة</th><th>المسببات</th></tr></thead><tbody><tr><td>داخلي (في أوعية الخشب)</td><td>فيوزاريوم، فرتسيليوم</td></tr><tr><td>خارجي (على سطح الجذر)</td><td>بيثيوم، ريزكتونيا، فيتوفثرا</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>داخلي (في أوعية الخشب)</b><i>فيوزاريوم، فرتسيليوم</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>خارجي (على سطح الجذر)</b><i>بيثيوم، ريزكتونيا، فيتوفثرا</i></span></div></div></div></div>
 <h2 class="art-h">ليه التقسيم ده مفيد</h2>
 <p class="art-p">التقسيم بيمنعك من اختيار مبيد بالاسم من غير تشخيص. مسبب داخلي بيشتغل في أوعية الخشب محتاج مادة بتوصل للخشب، ومسبب خارجي على سطح الجذر محتاج مادة تغطي منطقة الجذور. وفي نفس الوقت، المسببات الطرية زي البيثيوم والفيتوفثرا من البيضيات، ومبيدات الإرغوستيرول زي التريازولات مش بتشتغل عليها.</p>
 <p class="art-p">درجة الحرارة كمان بتفرق في التوقيت: لما التربة تبرد، مسببات الحرارة المنخفضة بتنشط، والرش أو الحقن في التوقيت الغلط بيدي نتيجة ضعيفة.</p>

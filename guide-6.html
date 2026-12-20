@@ -196,6 +196,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -263,16 +288,7 @@ section,div.wrap{background:transparent!important}
 <div class="warn"><b>أخطر غلطة:</b> خلط بترتيب غلط بيسدّ البشبوري، والناس بتحاول تحلّه بزيادة المية أو المبيد، والنتيجة رشة بتركيز عشوائي.</div></section>
 <section class="sec"><h1>إيه ينفع مع إيه</h1>
 <p class="lead">التوافق مش رأي، هو نتيجة اختبار في لتر مية. القواعد دي بتقولك تختبر إيه، ومتخلطش إيه من الأصل.</p>
-<table>
-<tr><th style="width:34%">الخلطة</th><th style="width:22%">الحكم</th><th style="width:44%">السبب</th></tr>
-<tr><td class="k">مسحوق قابل للبلل + مستحلب (WP + EC)</td><td>اختبر الأول</td><td>المستحلب ممكن يفصل أو يعمل كريم على المسحوق لو الترتيب اتعكس.</td></tr>
-<tr><td class="k">مادة نحاسية + مادة حامضية</td><td>ممنوع</td><td>النحاس بيتفاعل وبيتحلل، وأحيانًا بيطلع غاز وحرق على الورق.</td></tr>
-<tr><td class="k">كبريت + زيت معدني أو بارافيني</td><td>ممنوع</td><td>حرق مؤكد على الورق، خصوصًا في الجو الحار.</td></tr>
-<tr><td class="k">مادة قلوية (بعض الأسمدة) + مستحلب</td><td>ممنوع</td><td>القلوية بتحلل المستحلب في التانك قبل الرش.</td></tr>
-<tr><td class="k">مبيد فطري + مبيد حشري</td><td>لو مكتوب على البطاقة</td><td>غير كده اختبر. الخلط بيزوّد فرصة الحرق على الورق الصغير.</td></tr>
-<tr><td class="k">مبيدين فطريين مع بعض</td><td>متعملهاش</td><td>مفيش داعي، وبيرفع المقاومة وبيلغي فايدة التبديل بين المجاميع.</td></tr>
-<tr><td class="k">٣ مواد أو أكتر في رشة واحدة</td><td>متعملهاش</td><td>كل مادة زيادة بترفع خطر التفاعل، ومش بتزوّد الفاعلية بنفس النسبة.</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>مسحوق قابل للبلل + مستحلب (WP + EC)</b><i>اختبر الأول</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>المستحلب ممكن يفصل أو يعمل كريم على المسحوق لو الترتيب اتعكس.</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>مادة نحاسية + مادة حامضية</b><i>ممنوع</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>النحاس بيتفاعل وبيتحلل، وأحيانًا بيطلع غاز وحرق على الورق.</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>كبريت + زيت معدني أو بارافيني</b><i>ممنوع</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>حرق مؤكد على الورق، خصوصًا في الجو الحار.</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>مادة قلوية (بعض الأسمدة) + مستحلب</b><i>ممنوع</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>القلوية بتحلل المستحلب في التانك قبل الرش.</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>مبيد فطري + مبيد حشري</b><i>لو مكتوب على البطاقة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>غير كده اختبر. الخلط بيزوّد فرصة الحرق على الورق الصغير.</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>مبيدين فطريين مع بعض</b><i>متعملهاش</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>مفيش داعي، وبيرفع المقاومة وبيلغي فايدة التبديل بين المجاميع.</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٣ مواد أو أكتر في رشة واحدة</b><i>متعملهاش</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>السبب</b><span>كل مادة زيادة بترفع خطر التفاعل، ومش بتزوّد الفاعلية بنفس النسبة.</span></div></div></details></div>
 <div class="warn"><b>الاختبار مش تصريح:</b> لو البطاقة بتمنع الخلط، نجاح اختبار اللتر مش بيخليه مسموح.</div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«اللي بيخلط تلات حاجات عشان يخلص في رشة واحدة، بيرجع يرش تاني بعد يومين لأن مفيش حاجة اشتغلت.»</p></div></section>
 <section class="sec"><h1>اختبار اللتر</h1>
@@ -291,25 +307,12 @@ section,div.wrap{background:transparent!important}
 <div class="pair"><b>pH المية</b><p>شريط قياس أو جهاز صغير، على المية اللي هتتحط في التانك قبل أي إضافة.</p></div>
 <div class="pair"><b>صلابة المية</b><p>الكالسيوم والماغنسيوم بيرتبطوا ببعض المواد ويمنعوا امتصاصها. ترسيب على البشبوري علامة على مية جيرية.</p></div>
 <div class="pair"><b>وقت التانك</b><p>لو الرش هياخد أكتر من ساعتين، اخلط على دفعات بدل ما تسيب التانك واقف مليان.</p></div>
-<table>
-<tr><th style="width:26%">قراءة المية</th><th style="width:38%">اللي بيحصل</th><th style="width:36%">التصرف</th></tr>
-<tr><td class="k">حامضية خفيفة</td><td>أنسب حالة لمعظم المستحضرات</td><td>كمّل عادي</td></tr>
-<tr><td class="k">قلوية</td><td>تحلل أسرع، خصوصًا في المستحلبات</td><td>عدّل الحموضة قبل الخلط</td></tr>
-<tr><td class="k">جيرية شديدة</td><td>ترسيب وانسداد بشبوري وضعف امتصاص</td><td>مادة معالجة للمية أو مصدر مية تاني</td></tr>
-<tr><td class="k">عالية الملوحة</td><td>حرق على الورق مع الحرارة</td><td>مترشش في عز الحر، واختبر على نباتين</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>حامضية خفيفة</b><i>أنسب حالة لمعظم المستحضرات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>التصرف</b><span>كمّل عادي</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>قلوية</b><i>تحلل أسرع، خصوصًا في المستحلبات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>التصرف</b><span>عدّل الحموضة قبل الخلط</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>جيرية شديدة</b><i>ترسيب وانسداد بشبوري وضعف امتصاص</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>التصرف</b><span>مادة معالجة للمية أو مصدر مية تاني</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>عالية الملوحة</b><i>حرق على الورق مع الحرارة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>التصرف</b><span>مترشش في عز الحر، واختبر على نباتين</span></div></div></details></div>
 <div class="warn"><b>الترتيب المهم:</b> تعديل الحموضة بيتم على المية لوحدها قبل أي مبيد. لو حطيت المبيد الأول وبعدين صحّحت، يكون التحلل بدأ. والمادة اللي بتعدّل الحموضة تتضاف بالتدريج مع القياس، مش بالعين.</div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«الناس بتقول المبيد مش شغال. وأنا بقول: قيس المية الأول، وبعدين اتكلم عن المبيد.»</p></div></section>
 <section class="sec"><h1>امتى ترش</h1>
 <p class="lead">نفس المبيد في نفس التانك بيشتغل مرة ويضيع مرة، والفرق في الجو وساعة الرش.</p>
-<table>
-<tr><th style="width:30%">الحالة</th><th style="width:34%">اللي بيحصل</th><th style="width:36%">القرار</th></tr>
-<tr><td class="k">رياح قوية</td><td>انجراف للقطرات على الجيران والمحاصيل الحساسة</td><td>وقّف الرش، استنى الهدوء</td></tr>
-<tr><td class="k">حرارة عالية</td><td>تبخير القطرة قبل ما تنزل، وحرق على الورق</td><td>رش الصبح بدري أو بعد العصر</td></tr>
-<tr><td class="k">رطوبة منخفضة</td><td>القطرة بتطير، والتغطية بتنقص</td><td>رش في الوقت اللي فيه ندوة خفيفة</td></tr>
-<tr><td class="k">رطوبة عالية وندوة</td><td>أفضل تغطية، وأسرع انتشار للأمراض</td><td>استنى الندوة تنشف لو المرض فطري</td></tr>
-<tr><td class="k">مطر متوقع</td><td>غسيل المبيد من على الورق</td><td>استنى، أو مادة لاصقة حسب البطاقة</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رياح قوية</b><i>انجراف للقطرات على الجيران والمحاصيل الحساسة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القرار</b><span>وقّف الرش، استنى الهدوء</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>حرارة عالية</b><i>تبخير القطرة قبل ما تنزل، وحرق على الورق</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القرار</b><span>رش الصبح بدري أو بعد العصر</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رطوبة منخفضة</b><i>القطرة بتطير، والتغطية بتنقص</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القرار</b><span>رش في الوقت اللي فيه ندوة خفيفة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رطوبة عالية وندوة</b><i>أفضل تغطية، وأسرع انتشار للأمراض</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القرار</b><span>استنى الندوة تنشف لو المرض فطري</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>مطر متوقع</b><i>غسيل المبيد من على الورق</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القرار</b><span>استنى، أو مادة لاصقة حسب البطاقة</span></div></div></details></div>
 <h2>حاجات مش في الجدول</h2>
 <ul>
 <li><b>وقت نشاط الحشرة:</b> الديدان وأغلب الحشرات الليلية بتترش آخر النهار. المن والذبابة البيضاء بيتابعوا الصبح.</li>

@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -233,7 +258,7 @@ section,div.wrap{background:transparent!important}
 <h2 class="art-h">تالتًا: اختار المادة الفعالة حسب موقع تأثيرها</h2>
 <p class="art-p">اختار المادة بناءً على موقع تأثيرها داخل المسبب: هل تؤثر على تكوين الغشاء الخلوي زي التريازولات، أم توقف إنتاج الطاقة في الميتوكوندريا زي الاستروبيلينات، أم تؤثر على التنفس الميتوكوندري مثل SDHI، أم ليها موقع تأثير مختلف؟ استخدام مبيد قوي في مكان غلط مش بيدي نتيجة، وممكن يسبب خسائر.</p>
 <h2 class="art-h">رابعًا: حدد نوع المبيد حسب مرحلة المرض</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>وقائي وعلاجي واستئصالي</caption><thead><tr><th>نوع المبيد</th><th>امتى تستخدمه</th><th>ملاحظات</th></tr></thead><tbody><tr><td>المبيد الوقائي</td><td>قبل حدوث الإصابة أو في بداية الظروف المناسبة للمرض</td><td>بيمنع إنبات الجراثيم ودخولها للنبات، وبيتميز بفاعلية عالية لو استخدمته في التوقيت المناسب، ومحتاج تغطية كاملة للبنات بكميات محلول أكبر لضمان الفعالية</td></tr><tr><td>المبيد العلاجي</td><td>بعد حدوث العدوى في المراحل الأولى</td><td>بيمتلك قدرة على إيقاف المسبب ومنع تطوره</td></tr><tr><td>المبيد الاستئصالي</td><td>للقضاء على النمو الموجود</td><td>فاعليته بتعتمد على شدة الإصابة ونوع المرض</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>المبيد الوقائي</b><i>قبل حدوث الإصابة أو في بداية الظروف المناسبة للمرض</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>ملاحظات</b><span>بيمنع إنبات الجراثيم ودخولها للنبات، وبيتميز بفاعلية عالية لو استخدمته في التوقيت المناسب، ومحتاج تغطية كاملة للبنات بكميات محلول أكبر لضمان الفعالية</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>المبيد العلاجي</b><i>بعد حدوث العدوى في المراحل الأولى</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>ملاحظات</b><span>بيمتلك قدرة على إيقاف المسبب ومنع تطوره</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>المبيد الاستئصالي</b><i>للقضاء على النمو الموجود</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>ملاحظات</b><span>فاعليته بتعتمد على شدة الإصابة ونوع المرض</span></div></div></details></div></div>
 <p class="art-p">والقاعدة اللي بتتنسى: لا تعتمد على مبيد وقائي بعد انتشار المرض، فالنتيجة بتكون ضعيفة.</p>
 <h2 class="art-h">خامسًا: طريقة التطبيق الصحيحة</h2>
 <p class="art-p">احسب الجرعة على أساس كمية الماء اللي بترشها، مش على أساس المساحة المزروعة. تقليل كمية الماء بيقلل تركيز المادة الفعالة، وبيقلل الكمية اللي بتوصل للنبات.</p>

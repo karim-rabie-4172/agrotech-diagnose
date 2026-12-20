@@ -196,6 +196,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -262,27 +287,12 @@ section,div.wrap{background:transparent!important}
 <div class="warn"><b>ترتيب القرار مش رفاهية:</b> لو اخترت المادة الأول وبعدين بصّيت على فترة الأمان، هتلاقي نفسك مرششت حاجة مش ينفع ترشها، أو مضطر تستنى والمحصول بيستوى.</div></section>
 <section class="sec"><h1>أمثلة مسجّلة</h1>
 <p class="lead">أربع أمثلة من توصيات لجنة المبيدات ٢٠٢٦، بالاسم التجاري والمعدل وفترة الأمان ورقم الصفحة.</p>
-<table>
-<tr><th style="width:20%">المحصول والمرض</th><th style="width:26%">المادة الفعالة</th><th style="width:18%">الاسم التجاري</th><th style="width:16%">المعدل</th><th style="width:10%">فترة الأمان</th><th style="width:10%">صفحة</th></tr>
-<tr><td class="k">طماطم — لفحة متأخرة</td><td>أزوكسيستروبين + ديفينوكونازول</td><td>أتامون SC ٣٢٫٥</td><td>٧٥ سم٣ / ١٠٠ لتر ماء</td><td>١٤ يوم</td><td>٨٨</td></tr>
-<tr><td class="k">طماطم — لفحة متأخرة</td><td>مانكوزيب</td><td>ترايدكس WP ٨٠</td><td>٢٥٠ جم / ١٠٠ لتر ماء</td><td>١٤ يوم</td><td>٨٧</td></tr>
-<tr><td class="k">طماطم — ندوة مبكرة</td><td>ديفينوكونازول</td><td>سكور EC ٢٥</td><td>٥٠ سم٣ / ١٠٠ لتر ماء</td><td>٢٠ يوم</td><td>٨٤</td></tr>
-<tr><td class="k">بطاطس — لفحة متأخرة</td><td>ديفينوكونازول + مانديبروباميد</td><td>ريفاس توب SC ٥٠</td><td>٢٠٠ سم٣ / فدان</td><td>٣ أيام</td><td>١١٠</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>طماطم — لفحة متأخرة</b><i>أزوكسيستروبين + ديفينوكونازول · ٧٥ سم٣ / ١٠٠ لتر ماء</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاسم التجاري</b><span>أتامون SC ٣٢٫٥</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٤ يوم</span></div><div class="ct-f"><b>صفحة</b><span>٨٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>طماطم — لفحة متأخرة</b><i>مانكوزيب · ٢٥٠ جم / ١٠٠ لتر ماء</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاسم التجاري</b><span>ترايدكس WP ٨٠</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٤ يوم</span></div><div class="ct-f"><b>صفحة</b><span>٨٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>طماطم — ندوة مبكرة</b><i>ديفينوكونازول · ٥٠ سم٣ / ١٠٠ لتر ماء</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاسم التجاري</b><span>سكور EC ٢٥</span></div><div class="ct-f"><b>فترة الأمان</b><span>٢٠ يوم</span></div><div class="ct-f"><b>صفحة</b><span>٨٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بطاطس — لفحة متأخرة</b><i>ديفينوكونازول + مانديبروباميد · ٢٠٠ سم٣ / فدان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاسم التجاري</b><span>ريفاس توب SC ٥٠</span></div><div class="ct-f"><b>فترة الأمان</b><span>٣ أيام</span></div><div class="ct-f"><b>صفحة</b><span>١١٠</span></div></div></details></div>
 <div class="src">المصدر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة، طبعة ٢٠٢٦ (٤١٧ صفحة). الأرقام منقولة كما هي، ورقم الصفحة مكتوب لكل صف.</div>
 <div class="warn"><b>الأمثلة للتوضيح مش للنسخ.</b> نفس المرض على محصول تاني ليه معدل تاني وفترة أمان مختلفة، والمستحضر نفسه ممكن يكون مسجّل على محصول ومش مسجّل على التاني.</div></section>
 <section class="sec"><h1>من الورقة للتانك</h1>
 <p class="lead">طماطم، لفحة متأخرة، والحصاد بعد ٣ أسابيع. القرار كامل بالحساب.</p>
-<table>
-<tr><th style="width:26%">القرار</th><th style="width:74%">التفصيل</th></tr>
-<tr><td class="k">المشكلة</td><td>لفحة متأخرة على الطماطم — فطري، مجموعة ١١ + ٣ (أتامون)</td></tr>
-<tr><td class="k">الاسم التجاري</td><td>أتامون SC ٣٢٫٥ — مسجّل على الطماطم، رقم تسجيل ٤٠١٤، صفحة ٨٨</td></tr>
-<tr><td class="k">المعدل</td><td>٧٥ سم٣ لكل ١٠٠ لتر ماء</td></tr>
-<tr><td class="k">حجم الماء</td><td>٢٠٠ لتر للفدان في الرشة دي</td></tr>
-<tr><td class="k">الحساب</td><td>٧٥ × ٢ = <b>١٥٠ سم٣ للفدان</b> — والتانك ٢٠ لتر: ٧٥ ÷ ٥ = <b>١٥ سم٣</b></td></tr>
-<tr><td class="k">فترة الأمان</td><td>١٤ يوم — والحصاد بعد ٢١ يوم، فالرشة مسموحة</td></tr>
-<tr><td class="k">المجموعة</td><td>١١ + ٣ — الرشة الجاية لازم تكون مجموعة تانية، مش ١١ ولا ٣</td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>المشكلة</b><i>لفحة متأخرة على الطماطم — فطري، مجموعة ١١ + ٣ (أتامون)</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الاسم التجاري</b><i>أتامون SC ٣٢٫٥ — مسجّل على الطماطم، رقم تسجيل ٤٠١٤، صفحة ٨٨</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>المعدل</b><i>٧٥ سم٣ لكل ١٠٠ لتر ماء</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>حجم الماء</b><i>٢٠٠ لتر للفدان في الرشة دي</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الحساب</b><i>٧٥ × ٢ = ١٥٠ سم٣ للفدان — والتانك ٢٠ لتر: ٧٥ ÷ ٥ = ١٥ سم٣</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>فترة الأمان</b><i>١٤ يوم — والحصاد بعد ٢١ يوم، فالرشة مسموحة</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>المجموعة</b><i>١١ + ٣ — الرشة الجاية لازم تكون مجموعة تانية، مش ١١ ولا ٣</i></span></div></div></div>
 <div class="warn"><b>لو الحصاد كان بعد ١٠ أيام،</b> الرشة دي كانت مش مسموحة أصلًا، وكان لازم تختار مادة فترة أمانها أقصر — أو متجازفش. الحساب ده هو الفرق بين قرار وقرار.</div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«الرقم اللي بتكتبه في الدفتر قبل الرش هو اللي بينقذك بعد الرش.»</p></div></section>
 <section class="sec"><h1>لو مفيش مادة مسجّلة على المحصول</h1>

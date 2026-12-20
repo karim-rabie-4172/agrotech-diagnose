@@ -174,6 +174,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-legacy hd-clear hd-dark"><div id="gx-bg" aria-hidden="true"></div>
 <div class="preview">معاينة تصميم — النسخة دي مش العدد الرسمي المنشور</div>
@@ -223,27 +248,12 @@ section,div.wrap{background:transparent!important}
 
   <h2>البياض الدقيقي: ٢٣ مستحضر</h2>
   <p>أكبر مجموعة على المحصول. فترات الأمان بتتراوح بين ٣ و١٥ يوم، وفيها مواد من مجاميع مختلفة — كبريت، وترايازولات، وستروبيلورينز.</p>
-  <table>
-    <thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th></tr></thead>
-    <tbody>
-      <tr><td>كريسلف WG%80</td><td><span dir="ltr">Sulfur · FRAC M02</span></td><td>250 مل/100 لتر ماء</td><td class="n">3</td></tr>
-      <tr><td>سيلاتينيل EC%25</td><td><span dir="ltr">Myclobutanil · FRAC 3</span></td><td>25 مل/100 لتر ماء</td><td class="n">7</td></tr>
-      <tr><td>ترايلنت WG%50</td><td><span dir="ltr">Trifloxystrobin · FRAC 11</span></td><td>20 جم/100 لتر ماء</td><td class="n">10</td></tr>
-    </tbody>
-  </table>
+  <div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>كريسلف WG%80</b><i>Sulfur · FRAC M02</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>250 مل/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>3</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سيلاتينيل EC%25</b><i>Myclobutanil · FRAC 3</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>25 مل/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>7</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ترايلنت WG%50</b><i>Trifloxystrobin · FRAC 11</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>20 جم/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>10</span></div></div></details></div>
   <p class="tnote">المعدلات زي ما هي في البيانات (سم3 = مل). راجع ملصق العبوة قبل الاستخدام.</p>
 
   <h2>أعفان الثمار: ٢٠ مستحضر</h2>
   <p>هنا فترة الأمان أقصر في المتوسط (٢–١٤ يوم)، لأن الثمرة نفسها هي اللي بتتاكل. وفي المجموعة حلول حيوية مسجّلة، مش كيماويات بس.</p>
-  <table>
-    <thead><tr><th>المستحضر</th><th>المادة الفعالة</th><th>المعدل</th><th>فترة الأمان</th></tr></thead>
-    <tbody>
-      <tr><td>رينجر SC%50</td><td><span dir="ltr">Fenhexamid · FRAC 17</span></td><td>150 مل/100 لتر ماء</td><td class="n">2</td></tr>
-      <tr><td>سيلف WG%62.5</td><td><span dir="ltr">Cyprodinil + Fludioxonil · FRAC 9 + 12</span></td><td>75 جم/100 لتر ماء</td><td class="n">7</td></tr>
-      <tr><td>زيماك سيف SC%30</td><td><span dir="ltr">Azoxystrobin + Cyazofamid · FRAC 11 + 21</span></td><td>120 مل/100 لتر ماء</td><td class="n">14</td></tr>
-      <tr><td>بيوأرت WP%6</td><td><span dir="ltr">Bacillus megaterium</span></td><td>250 جم/100 لتر ماء</td><td class="n">—</td></tr>
-    </tbody>
-  </table>
+  <div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رينجر SC%50</b><i>Fenhexamid · FRAC 17</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>150 مل/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>2</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سيلف WG%62.5</b><i>Cyprodinil + Fludioxonil · FRAC 9 + 12</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>75 جم/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>7</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>زيماك سيف SC%30</b><i>Azoxystrobin + Cyazofamid · FRAC 11 + 21</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>120 مل/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>14</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بيوأرت WP%6</b><i>Bacillus megaterium</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المعدل</b><span>250 جم/100 لتر ماء</span></div><div class="ct-f"><b>فترة الأمان</b><span>—</span></div></div></details></div>
   <p class="tnote">«—» معناها إن القيمة مش موجودة في البيانات، مش صفر.</p>
 
   <figure>

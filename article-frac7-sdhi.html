@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -236,7 +261,7 @@ section,div.wrap{background:transparent!important}
 <h2 class="art-h">المقاومة: هدف واحد = خطر أعلى</h2>
 <p class="art-p">لما الفطر يكون حساس، المبيد بيرتبط بقوة والإنزيم يتوقف. لكن بعد تغيرات في جينات SdhB أو SdhC أو SdhD، الارتباط يبقى أضعف والفطر يكمل نمو. يعني المجموعة بتستهدف موقع تأثير واحد، وأي تغيير في المكان ده بيقلل الحساسية. وده السبب إن إدارة المقاومة في المجموعة دي مش رفاهية.</p>
 <h2 class="art-h">المواد الفعالة في المجموعة</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>FRAC 7 — أمثلة مواد فعالة</caption><thead><tr><th>المادة</th><th>الاسم بالإنجليزي</th></tr></thead><tbody><tr><td>بوسكاليد</td><td>Boscalid</td></tr><tr><td>فلوبييرام</td><td>Fluopyram</td></tr><tr><td>فلوكسابيروكساد</td><td>Fluxapyroxad</td></tr><tr><td>بيكسافين</td><td>Bixafen</td></tr><tr><td>بنتيوبيراد</td><td>Penthiopyrad</td></tr><tr><td>إيزوبيرازام</td><td>Isopyrazam</td></tr><tr><td>سيداكسين</td><td>Sedaxane</td></tr><tr><td>بينفلوفين</td><td>Penflufen</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بوسكاليد</b><i>Boscalid</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>فلوبييرام</b><i>Fluopyram</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>فلوكسابيروكساد</b><i>Fluxapyroxad</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بيكسافين</b><i>Bixafen</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بنتيوبيراد</b><i>Penthiopyrad</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>إيزوبيرازام</b><i>Isopyrazam</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>سيداكسين</b><i>Sedaxane</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بينفلوفين</b><i>Penflufen</i></span></div></div></div></div>
 <h2 class="art-h">خلاصة عملية للمزارع</h2>
 <ul class="art-ul"><li>المجموعة قوية، وده بالظبط سبب إن الاستخدام المتكرر ليها بيبني مقاومة بسرعة.</li><li>متستخدمهاش لوحدها في برنامج طويل على نفس المرض. ناوب مع مجموعة بتشتغل على عملية مختلفة (غشاء، جدار، انقسام).</li><li>الرش الوقائي قبل ما الإصابة تتوغل بياخد منها أكتر، لأن الفطر محتاج طاقة عالية في أول مراحل العدوى.</li><li>أي رقم عن المعدل أو فترة الأمان: من ملصق المستحضر والجدول المسجل على المحصول.</li></ul><h2 class="art-h">صفحات مرتبطة على الموقع</h2><div class="art-links"><a href="actives.html?v=567">دليل المواد الفعالة</a><a href="program.html?v=567">برنامج الرش وتدوير المجموعات</a><a href="mix.html?v=567">حاسبة الخلط</a><a href="crops.html?v=567">فهرس المحاصيل</a></div><p class="art-note">إعداد: م. كريم ربيع. أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول.</p></div><div class="art-more"><h2 class="art-h">مقالات تانية من نفس السلسلة</h2><a href="article-frac1-benzimidazoles.html?v=568">مجاميع FRAC (1): البنزيميدازولات — مبيد بيوقف انقسام الفطر، ومقاومته بتيجي بسرعة<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-frac2-dicarboximides.html?v=568">مجاميع FRAC (2): الديكاربوكسيميدات — مبيد بيضرب حساسية الفطر للملوحة والجفاف<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-frac11-strobilurins.html?v=568">مجاميع FRAC (11): الستروبيلورينات — موقع Qo وحكاية الطاقة<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-frac17-fenhexamid.html?v=568">مجاميع FRAC (17): فينهيكساميد — ضربة في خط إنتاج الستيرولات<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-frac40-caa.html?v=568">مجاميع FRAC (40): مثبطات CAA — إزاي بتوقف جدار الأووميسيتات<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-cymoxanil-u27.html?v=568">سيموكسانيل (U27): الدوا اللي بيشتغل من جوه الورقة ٣–٥ أيام<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-resistance-rotation.html?v=568">المقاومة والتدوير: ليه تغيير اسم المبيد مش تغيير للمجموعة<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a><a href="article-hymexazol.html?v=568">هيمكسازول (FRAC 32): مبيد فطريات التربة اللي بيمشي مع الجذور<small>مجاميع FRAC — آليات التأثير والمقاومة</small></a></div></div></div></section>
 </main>

@@ -196,6 +196,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -252,99 +277,28 @@ section,div.wrap{background:transparent!important}
 </div></section>
 <section class="sec"><h1>المواد الفعالة: أ إلى ج</h1>
 <p class="lead">اسم تجاري واحد لكل مادة، وعدد المحاصيل المسجّلة عليها. الاسم هنا مثال، مش التوصية الوحيدة.</p>
-<table>
-<tr><th style="width:46%">المادة الفعالة</th><th style="width:32%">اسم تجاري</th><th style="width:22%">محاصيل مسجّلة</th></tr>
-<tr><td class="k">أبامكتين</td><td>فريتيميك</td><td>١٦</td></tr>
-<tr><td class="k">أزوكسيستروبين</td><td>أزوبولت</td><td>١٠</td></tr>
-<tr><td class="k">أزوكسيستروبين + ديفينوكونازول</td><td>أتامون</td><td>٨</td></tr>
-<tr><td class="k">أزوكسيستروبين + ميتالاكسيل-إم</td><td>يونيفورم</td><td>٤</td></tr>
-<tr><td class="k">أسيتامبريد</td><td>موسبيالن</td><td>٧</td></tr>
-<tr><td class="k">أسيتامبريد + بيفنثرين</td><td>روبيك</td><td>٥</td></tr>
-<tr><td class="k">إندوكساكارب</td><td>إييزو</td><td>٨</td></tr>
-<tr><td class="k">أوكسي فلورفين</td><td>أجروجول</td><td>٥</td></tr>
-<tr><td class="k">إيتوكسازول</td><td>أزيتيك</td><td>٦</td></tr>
-<tr><td class="k">إيمامكتين بنزوات</td><td>سبيدو</td><td>١٠</td></tr>
-<tr><td class="k">إيميداكلوبريد</td><td>أفينيو</td><td>٣</td></tr>
-<tr><td class="k">باسيلس ثورنجينسيس</td><td>زينتارى</td><td>٦</td></tr>
-<tr><td class="k">بروباموكارب هيدروكلوريد</td><td>أموكوالن</td><td>٤</td></tr>
-<tr><td class="k">بروبيكونازول</td><td>مونتورو</td><td>٨</td></tr>
-<tr><td class="k">بنتازون</td><td>دريبل 1</td><td>٥</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أبامكتين</b><i>فريتيميك</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>١٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أزوكسيستروبين</b><i>أزوبولت</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>١٠</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أزوكسيستروبين + ديفينوكونازول</b><i>أتامون</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أزوكسيستروبين + ميتالاكسيل-إم</b><i>يونيفورم</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أسيتامبريد</b><i>موسبيالن</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أسيتامبريد + بيفنثرين</b><i>روبيك</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٥</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>إندوكساكارب</b><i>إييزو</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أوكسي فلورفين</b><i>أجروجول</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٥</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>إيتوكسازول</b><i>أزيتيك</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>إيمامكتين بنزوات</b><i>سبيدو</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>١٠</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>إيميداكلوبريد</b><i>أفينيو</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٣</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>باسيلس ثورنجينسيس</b><i>زينتارى</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بروباموكارب هيدروكلوريد</b><i>أموكوالن</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بروبيكونازول</b><i>مونتورو</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بنتازون</b><i>دريبل 1</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٥</span></div></div></details></div>
 
 <div class="src">الفهرس مبني على أسماء المواد الفعالة في توصيات ٢٠٢٦.</div></section>
 <section class="sec"><h1>المواد الفعالة: ح إلى س</h1>
 <p class="lead">نفس الترتيب المكمّل. راجع اسم المادة الفعالة على البطاقة قبل ما تقارن.</p>
-<table>
-<tr><th style="width:46%">المادة الفعالة</th><th style="width:32%">اسم تجاري</th><th style="width:22%">محاصيل مسجّلة</th></tr>
-<tr><td class="k">بنديميثالين</td><td>أرتومب</td><td>١١</td></tr>
-<tr><td class="k">بوسكاليد + بيراكلوستروبين</td><td>باشفول</td><td>٧</td></tr>
-<tr><td class="k">بيراكلوستروبين</td><td>فاجنو إكسرتا</td><td>١٠</td></tr>
-<tr><td class="k">بيريبروكسيفين</td><td>أدمريال جولد</td><td>٤</td></tr>
-<tr><td class="k">بيريدابين</td><td>سامنيت</td><td>٧</td></tr>
-<tr><td class="k">بيفينازات</td><td>سولو</td><td>٧</td></tr>
-<tr><td class="k">بينكونازول</td><td>توباس</td><td>٧</td></tr>
-<tr><td class="k">بينوكسادين</td><td>أودى اكتل 2</td><td>٢</td></tr>
-<tr><td class="k">بيوبروفيزين</td><td>ران واى</td><td>٦</td></tr>
-<tr><td class="k">تيبوكونازول</td><td>كيني</td><td>٨</td></tr>
-<tr><td class="k">ثياميثوكسام</td><td>اكتارا</td><td>٥</td></tr>
-<tr><td class="k">ثيوفانات ميثيل</td><td>توبسني إم</td><td>٨</td></tr>
-<tr><td class="k">جلوفوسينات أمونيوم</td><td>آماليا</td><td>٣</td></tr>
-<tr><td class="k">جليفوسيت أيزو بروبيل أمونيوم</td><td>لرت فدان</td><td>٤</td></tr>
-<tr><td class="k">ديفلوبنزورون</td><td>دايلوبني</td><td>٥</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بنديميثالين</b><i>أرتومب</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>١١</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بوسكاليد + بيراكلوستروبين</b><i>باشفول</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بيراكلوستروبين</b><i>فاجنو إكسرتا</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>١٠</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بيريبروكسيفين</b><i>أدمريال جولد</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بيريدابين</b><i>سامنيت</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بيفينازات</b><i>سولو</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بينكونازول</b><i>توباس</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بينوكسادين</b><i>أودى اكتل 2</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٢</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بيوبروفيزين</b><i>ران واى</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>تيبوكونازول</b><i>كيني</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ثياميثوكسام</b><i>اكتارا</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٥</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ثيوفانات ميثيل</b><i>توبسني إم</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>جلوفوسينات أمونيوم</b><i>آماليا</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٣</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>جليفوسيت أيزو بروبيل أمونيوم</b><i>لرت فدان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ديفلوبنزورون</b><i>دايلوبني</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٥</span></div></div></details></div>
 
 <div class="src">الاسم التجاري المذكور هو الأشهر على المحصول، ومش الوحيد.</div></section>
 <section class="sec"><h1>المواد الفعالة: ش إلى ي</h1>
 <p class="lead">آخر صفحة في الفهرس.</p>
-<table>
-<tr><th style="width:46%">المادة الفعالة</th><th style="width:32%">اسم تجاري</th><th style="width:22%">محاصيل مسجّلة</th></tr>
-<tr><td class="k">ديفينوكونازول</td><td>سكور</td><td>١١</td></tr>
-<tr><td class="k">ديفينوكونازول + بروبيكونازول</td><td>بالتوة</td><td>٧</td></tr>
-<tr><td class="k">ديميثومورف</td><td>أودين إكس إل</td><td>٦</td></tr>
-<tr><td class="k">ديميثومورف + بيراكلوستروبين</td><td>ألوفينا</td><td>٦</td></tr>
-<tr><td class="k">دينوتيفوران</td><td>أشلى</td><td>٣</td></tr>
-<tr><td class="k">زيت معدني</td><td>كزد أويل</td><td>٩</td></tr>
-<tr><td class="k">سبيروديكلوفين</td><td>كونكور</td><td>٨</td></tr>
-<tr><td class="k">سبينوساد</td><td>تريسر</td><td>٩</td></tr>
-<tr><td class="k">سيموكسانيل</td><td>اميبوز دل</td><td>٣</td></tr>
-<tr><td class="k">سيموكسانيل + فاموكسادون</td><td>أورلونى</td><td>٤</td></tr>
-<tr><td class="k">فلوازيفوب بي بيوتيل</td><td>أرسينول 1</td><td>٩</td></tr>
-<tr><td class="k">فلونكاميد</td><td>كت داون</td><td>٤</td></tr>
-<tr><td class="k">فوستيازات</td><td>أبيوان سريف</td><td>٩</td></tr>
-<tr><td class="k">فوسيتيل ألومنيوم</td><td>التانو</td><td>٤</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ديفينوكونازول</b><i>سكور</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>١١</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ديفينوكونازول + بروبيكونازول</b><i>بالتوة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ديميثومورف</b><i>أودين إكس إل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>ديميثومورف + بيراكلوستروبين</b><i>ألوفينا</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>دينوتيفوران</b><i>أشلى</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٣</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>زيت معدني</b><i>كزد أويل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٩</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سبيروديكلوفين</b><i>كونكور</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سبينوساد</b><i>تريسر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٩</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سيموكسانيل</b><i>اميبوز دل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٣</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سيموكسانيل + فاموكسادون</b><i>أورلونى</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فلوازيفوب بي بيوتيل</b><i>أرسينول 1</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٩</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فلونكاميد</b><i>كت داون</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فوستيازات</b><i>أبيوان سريف</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٩</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فوسيتيل ألومنيوم</b><i>التانو</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>محاصيل مسجّلة</b><span>٤</span></div></div></details></div>
 <div class="warn"><b>الاسم التجاري مش دليل قوة:</b> مادة واحدة ممكن يكون لها عشرين اسمًا تجاريًا. اللي يهمك المادة الفعالة والتركيز والمجموعة.</div></section>
 <section class="sec"><h1>المحاصيل الأكتر تسجيلًا</h1>
 <p class="lead">عدد صفوف الاستخدام المسجّلة على كل محصول. الرقم بيعني مساحة اختيار، مش أهمية المحصول.</p>
-<table>
-<tr><th style="width:52%">المحصول</th><th style="width:48%">صفوف استخدام مسجّلة</th></tr>
-<tr><td class="k">الطماطم</td><td>٤٩٠</td></tr>
-<tr><td class="k">البطاطس</td><td>٣٣١</td></tr>
-<tr><td class="k">الخيار</td><td>٢٢٧</td></tr>
-<tr><td class="k">الموالح</td><td>٢٢٣</td></tr>
-<tr><td class="k">بنجر السكر</td><td>١٤٦</td></tr>
-<tr><td class="k">القمح</td><td>١١٧</td></tr>
-<tr><td class="k">الأرز</td><td>١٠٦</td></tr>
-<tr><td class="k">العنب</td><td>٨٤</td></tr>
-<tr><td class="k">الذرة الشامية</td><td>٨٢</td></tr>
-<tr><td class="k">الفراولة</td><td>٦٩</td></tr>
-<tr><td class="k">التفاح</td><td>٦٦</td></tr>
-<tr><td class="k">القطن</td><td>٦٣</td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الطماطم</b><i>٤٩٠</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>البطاطس</b><i>٣٣١</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الخيار</b><i>٢٢٧</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الموالح</b><i>٢٢٣</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بنجر السكر</b><i>١٤٦</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>القمح</b><i>١١٧</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الأرز</b><i>١٠٦</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>العنب</b><i>٨٤</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الذرة الشامية</b><i>٨٢</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الفراولة</b><i>٦٩</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>التفاح</b><i>٦٦</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>القطن</b><i>٦٣</i></span></div></div></div>
 <div class="box"><div class="t">إزاي تقرأ الجدول</div>
 <p>المحصول اللي ليه مئات الصفوف عنده بدائل كافية لتبديل المجموعة كل رشة. المحصول اللي صفوفه قليلة محتاج خطة أدق، لأن البدائل محدودة والمقاومة بتيجي أسرع.</p>
 </div>
 <div class="warn"><b>العدد مش ضمان:</b> صف الاستخدام معناه إن المستحضر مسجّل على المحصول، مش إنه متوفر في السوق أو سعره مناسب.</div></section>
 <section class="sec"><h1>المصادر وإزاي تستخدمها</h1>
 <p class="lead">الدليل ده ترتيب وشرح. الأرقام والمعدلات وفترات الأمان بتيجي من المصدر الرسمي، وهو المرجع الأخير.</p>
-<table>
-<tr><th style="width:34%">المصدر</th><th style="width:36%">اللي بياخد منه</th><th style="width:30%">الاستخدام</th></tr>
-<tr><td class="k">توصيات لجنة مبيدات الآفات الزراعية ٢٠٢٦</td><td>الأسماء التجارية، المواد الفعالة، المعدلات، فترات الأمان، أرقام التسجيل</td><td>المرجع الأول في كل قرار رش</td></tr>
-<tr><td class="k">بطاقة العبوة</td><td>المحاصيل المسجّلة، الجرعة، فترة الأمان، فئة السمية</td><td>المرجع النهائي قبل الاستخدام</td></tr>
-<tr><td class="k">تصنيفات FRAC · IRAC · HRAC</td><td>مجموعة كل مادة وطريقة عملها</td><td>تبديل المجاميع ومنع المقاومة</td></tr>
-<tr><td class="k">فئات منظمة الصحة العالمية</td><td>درجة خطر المستحضر على المستخدم</td><td>اختيار الاحتياطات</td></tr>
-<tr><td class="k">جهة الرقابة وسوق التصدير</td><td>الحد المسموح للمتبقيات</td><td>قرار الحصاد والبيع</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>توصيات لجنة مبيدات الآفات الزراعية ٢٠٢٦</b><i>الأسماء التجارية، المواد الفعالة، المعدلات، فترات الأمان، أرقام التسجيل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاستخدام</b><span>المرجع الأول في كل قرار رش</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بطاقة العبوة</b><i>المحاصيل المسجّلة، الجرعة، فترة الأمان، فئة السمية</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاستخدام</b><span>المرجع النهائي قبل الاستخدام</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>تصنيفات FRAC · IRAC · HRAC</b><i>مجموعة كل مادة وطريقة عملها</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاستخدام</b><span>تبديل المجاميع ومنع المقاومة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فئات منظمة الصحة العالمية</b><i>درجة خطر المستحضر على المستخدم</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاستخدام</b><span>اختيار الاحتياطات</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>جهة الرقابة وسوق التصدير</b><i>الحد المسموح للمتبقيات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الاستخدام</b><span>قرار الحصاد والبيع</span></div></div></details></div>
 <h2>ثلاث قواعد في التعامل مع المصدر</h2>
 <ul>
 <li>اللي في التوصيات بيتغيّر كل سنة، فالنسخة القديمة مش مرجع.</li>

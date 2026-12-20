@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -236,7 +261,7 @@ section,div.wrap{background:transparent!important}
 <p class="art-p">لما الإصابة بتتركز على جوانب الحقل، فالمسبب في الغالب حشري أو أكاروسي. الحشرات بتدخل من الحواف، والأكاروس بيبدأ من النباتات المعرضة للهوا والغبار.</p>
 <h2 class="art-h">٥. حالة أو حالتين فردية</h2>
 <p class="art-p">لو لقيت نبات أو نباتين بس مختلفين، فالاحتمال الأكبر إن دي كيميرا (طفرة وراثية) أو ما يسمى بفرط التصبغ، مش مرض معدٍ. ودي مش محتاجة رشة.</p>
-<div class="art-tblwrap"><table class="art-tbl"><caption>التوزيع والمسبب المتوقع</caption><thead><tr><th>شكل التوزيع</th><th>المسبب المتوقع</th></tr></thead><tbody><tr><td>عام في كل الحقل</td><td>فسيولوجي: ملوحة، نقص عناصر، ضرر أوزون، رياح، تسمم مبيد</td></tr><tr><td>عشوائي</td><td>أرضي هوائي: فطريات، بكتيريا، فيروسات تنتقل بالرياح أو الحشرات</td></tr><tr><td>بقعي (٥–٦ نباتات)</td><td>نيماتودا أو أعفان جذور</td></tr><tr><td>على جوانب الحقل</td><td>حشري أو أكاروسي</td></tr><tr><td>حالة أو حالتين فقط</td><td>كيميرا أو فرط تصبغ</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>عام في كل الحقل</b><i>فسيولوجي: ملوحة، نقص عناصر، ضرر أوزون، رياح، تسمم مبيد</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>عشوائي</b><i>أرضي هوائي: فطريات، بكتيريا، فيروسات تنتقل بالرياح أو الحشرات</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بقعي (٥–٦ نباتات)</b><i>نيماتودا أو أعفان جذور</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>على جوانب الحقل</b><i>حشري أو أكاروسي</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>حالة أو حالتين فقط</b><i>كيميرا أو فرط تصبغ</i></span></div></div></div></div>
 <h2 class="art-h">خلاصة عملية للمزارع</h2>
 <ul class="art-ul"><li>امشي الحقل وشوف شكل التوزيع قبل ما تحدد المبيد.</li><li>إصابة عامة في الحقل مش مرض معدٍ بالضرورة.</li><li>البقع المتجمعة على الجذور مؤشر على مشكلة أرضية.</li><li>الحالة الفردية مش محتاجة علاج، محتاجة متابعة.</li></ul><h2 class="art-h">صفحات مرتبطة على الموقع</h2><div class="art-links"><a href="diseases.html?v=569">الأمراض والآفات</a><a href="fert.html?v=569">التسميد</a><a href="nutrients.html?v=569">نقص العناصر</a></div><p class="art-note">إعداد: م. كريم ربيع. أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول.</p></div><div class="art-more"><h2 class="art-h">مقالات تانية من نفس السلسلة</h2><a href="article-fungi-taxonomy.html?v=568">تقسيم الفطريات واختيار المادة الفعالة: ليه نوع المسبب بيحدد المبيد<small>أمراض النبات والآفات</small></a><a href="article-fungal-cell-wall.html?v=568">جدار الفطر: أول خط دفاع وأول هدف للمبيد<small>أمراض النبات والآفات</small></a><a href="article-frac9-anilino-pyrimidines.html?v=568">FRAC 9: الأنيلينوبيريميدينات وإزاي بتوقف الفطر<small>أمراض النبات والآفات</small></a><a href="article-copper-compounds.html?v=568">مركبات النحاس: الفرق بين غير العضوية والمعقدة وامتى تستخدم كل واحدة<small>أمراض النبات والآفات</small></a><a href="article-downy-mildew-actives.html?v=568">البياض الزغبي: أقوى مجموعات المواد اللي بتشتغل عليه<small>أمراض النبات والآفات</small></a><a href="article-strobilurin-greening.html?v=568">التأثير الأخضر: ليه الورقة بتبقى أغمق بعد رشة استروبيلين<small>أمراض النبات والآفات</small></a><a href="article-insecticide-acaricide-groups.html?v=568">مبيدات الحشرات والأكاروس: جدول يفرق بين المجموعات قبل ما تشتري<small>أمراض النبات والآفات</small></a><a href="article-meti-respiration-inhibitors.html?v=568">مثبطات التنفس METI: المجموعة اللي بتوقف طاقة الأكاروس<small>أمراض النبات والآفات</small></a></div></div></div></section>
 </main>

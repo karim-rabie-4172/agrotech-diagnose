@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -233,7 +258,7 @@ section,div.wrap{background:transparent!important}
 <h2 class="art-h">توجيه الرش والتغطية</h2>
 <ul class="art-ul"><li>الرش اليدوي من أعلى لأسفل، والتوجيه الصحيح بيزود وصول المحلول للسطح السفلي للأوراق.</li><li>رش المغذيات: ركز على الأوراق الحديثة، وبعض العناصر بطيئة الحركة من أسفل لأعلى، فالتركيز على الأوراق الحديثة بيخلي الرش مفيد.</li><li>السطح السفلي للورقة: حاول وصول المحلول ليه، لأنه فيه الثغور، وبعيد عن تراكم الأتربة والندى.</li><li>رش الأشجار الكبيرة من الداخل للخارج مع حركة سريعة للعامل: تغطية كاملة وكمية مبيد أقل.</li></ul>
 <h2 class="art-h">لو حصلت مشكلة في الرش</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>إجراءات تصحيحية من المادة الأصلية</caption><thead><tr><th>الحالة</th><th>الإجراء</th></tr></thead><tbody><tr><td>اليوريا</td><td>لو نسبة البيوريت أعلى من ٢٥٪ والتركيز عالي، يمكن تقليل سرعة الامتصاص برش سلفات الزنك ٢٪ أو سكر قصب ٢٪</td></tr><tr><td>كبريتات النحاس والزنك والمنجنيز</td><td>يفضل رش محلول جير بسرعة، لأنه يرسب العناصر على سطح الورقة</td></tr><tr><td>الفوسفات</td><td>لزيادة اختراقها للأنسجة الداخلية يمكن إضافة جلوكوز أو فركتوز ٢٪</td></tr><tr><td>الحديد</td><td>لو النتيجة مش ظاهرة، يمكن إضافة سلفات المنجنيز للمساعدة على تنظيم امتصاص الحديد</td></tr><tr><td>العناصر الصغرى لعلاج النقص</td><td>يفضل إعادة الرش بعد ٥ أيام بنصف التركيز كرش وقائي</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>اليوريا</b><i>لو نسبة البيوريت أعلى من ٢٥٪ والتركيز عالي، يمكن تقليل سرعة الامتصاص برش سلفات الزنك ٢٪ أو سكر قصب ٢٪</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>كبريتات النحاس والزنك والمنجنيز</b><i>يفضل رش محلول جير بسرعة، لأنه يرسب العناصر على سطح الورقة</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الفوسفات</b><i>لزيادة اختراقها للأنسجة الداخلية يمكن إضافة جلوكوز أو فركتوز ٢٪</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الحديد</b><i>لو النتيجة مش ظاهرة، يمكن إضافة سلفات المنجنيز للمساعدة على تنظيم امتصاص الحديد</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>العناصر الصغرى لعلاج النقص</b><i>يفضل إعادة الرش بعد ٥ أيام بنصف التركيز كرش وقائي</i></span></div></div></div></div>
 <p class="art-p">ومع كل ده، فيه قواعد بسيطة بتفرق: المحلول المتبقي لا يعاد رشه لأنه بيعمل تركيز زائد وحرق للأوراق. ومتترشش بمياه مالحة. ومتخلطش أسمدة ورقية مع المبيدات، ومترشش سماد قبل ٣ أيام من المبيد. ومتستناش ظهور أعراض النقص، الرش الوقائي أنفع من التعويضي.</p>
 <h2 class="art-h">خلاصة عملية للمزارع</h2>
 <ul class="art-ul"><li>اضبط الـ pH حسب العنصر اللي بترشه، مش رقم واحد لكل الرشات.</li><li>اختار الناشر المناسب لسطح الورقة، مش أي ناشر.</li><li>السطح السفلي والأوراق الحديثة أولوية في رش المغذيات.</li><li>متعدش رش المحلول المتبقي، ومترشش في الظهيرة.</li></ul><h2 class="art-h">صفحات مرتبطة على الموقع</h2><div class="art-links"><a href="tank.html?v=567">تانك الرش</a><a href="mix.html?v=567">حاسبة الخلط</a><a href="water-hardness.html?v=567">عسر المياه</a><a href="program.html?v=567">برنامج الرش</a><a href="spray-calc.html?v=567">حاسبة الرش</a></div><p class="art-note">إعداد: م. كريم ربيع. أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول.</p></div><div class="art-more"><h2 class="art-h">مقالات تانية من نفس السلسلة</h2><a href="article-spray-conscience.html?v=568">الضمير المهني في المكافحة: قبل ما تختار المبيد أصلًا<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-success-factors.html?v=568">إيه اللي بيحدد نجاح الرشة؟ عشر عوامل غير المبيد نفسه<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-ph-basics.html?v=568">pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-ph-tables.html?v=568">جداول pH: العناصر والمبيدات — الرقم اللي كل مادة بتحبه<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-mixing-order.html?v=568">ترتيب الخلط داخل تانك الرش: من المية لآخر السماد<small>تانك الرش ومحلول الرش</small></a><a href="article-water-hardness.html?v=568">عسر المياه: العدو الخفي للرش والتسميد<small>تانك الرش ومحلول الرش</small></a><a href="article-fungicide-max.html?v=568">أقصى استفادة من المبيدات الفطرية: من التشخيص للبرنامج<small>تانك الرش ومحلول الرش</small></a><a href="article-spray-checklist.html?v=568">تشيك ليست الرش: قبل وأثناء وبعد — ومعاها ١٦ معلومة عملية<small>تانك الرش ومحلول الرش</small></a></div></div></div></section>

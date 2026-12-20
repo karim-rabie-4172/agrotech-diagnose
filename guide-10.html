@@ -196,6 +196,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -253,17 +278,7 @@ section,div.wrap{background:transparent!important}
 </div></section>
 <section class="sec"><h1>حلقاتك وأقسام الدليل</h1>
 <p class="lead">الحلقات بترتيب مجموعاتها، وجنب كل مجموعة القسم اللي بيكمّلها في الدليل.</p>
-<table>
-<tr><th style="width:24%">المجموعة</th><th style="width:46%">اللي فيها</th><th style="width:30%">القسم في الدليل</th></tr>
-<tr><td class="k">١ – ١٠</td><td>الأساسيات: يعني إيه مبيد، الفرق بينه وبين السماد، وأول مفاهيم المكافحة</td><td>القسم ١ و٣</td></tr>
-<tr><td class="k">١١ – ٢٠</td><td>أنواع الآفات والأمراض ومدخل التشخيص من أعراض الحقل</td><td>القسم ٢</td></tr>
-<tr><td class="k">٢١ – ٣٠</td><td>الشغل العملي: المتابعة، مية الرش، النحل، النيماتودا، آفات المخازن</td><td>القسم ٦ و٨</td></tr>
-<tr><td class="k">٣١ – ٤٣</td><td>التصنيف والمجاميع والتجهيزات: المستحضرات وأكوادها وطريقة عمل كل مجموعة</td><td>القسم ٣ و٤</td></tr>
-<tr><td class="k">٤٤ – ٥١</td><td>الأكاروسات، الفطريات، أمان الحشائش، المبيدات الحيوية، القوارض، الأمراض البكتيرية والفيروسية، أمراض الجذور</td><td>القسم ٢ و٥</td></tr>
-<tr><td class="k">٥٢ – ٥٥</td><td>مجموعات الحشرات بالتفصيل حسب تصنيف IRAC</td><td>القسم ٤</td></tr>
-<tr><td class="k">٥٦</td><td>تانك الرش والخلط</td><td>القسم ٦</td></tr>
-<tr><td class="k">٥٧</td><td>معايرة البشبوري</td><td>القسم ٦ و٩</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>١ – ١٠</b><i>الأساسيات: يعني إيه مبيد، الفرق بينه وبين السماد، وأول مفاهيم المكافحة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ١ و٣</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>١١ – ٢٠</b><i>أنواع الآفات والأمراض ومدخل التشخيص من أعراض الحقل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٢</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٢١ – ٣٠</b><i>الشغل العملي: المتابعة، مية الرش، النحل، النيماتودا، آفات المخازن</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٦ و٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٣١ – ٤٣</b><i>التصنيف والمجاميع والتجهيزات: المستحضرات وأكوادها وطريقة عمل كل مجموعة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٣ و٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٤٤ – ٥١</b><i>الأكاروسات، الفطريات، أمان الحشائش، المبيدات الحيوية، القوارض، الأمراض البكتيرية والفيروسية، أمراض الجذور</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٢ و٥</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٥٢ – ٥٥</b><i>مجموعات الحشرات بالتفصيل حسب تصنيف IRAC</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٥٦</b><i>تانك الرش والخلط</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٦</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٥٧</b><i>معايرة البشبوري</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>القسم في الدليل</b><span>القسم ٦ و٩</span></div></div></details></div>
 <div class="warn"><b>فرق مهم:</b> الحلقات فيها الشرح من غير معدلات. المعدل وفترة الأمان بيتاخدوا من توصيات السنة ومن البطاقة، مش من الفيديو.</div>
 <div class="box"><div class="t">اللي لسه محتاج حلقة</div>
 <p>المواضيع اللي في الدليل وملهاش حلقة لسه: خطة الموسم كاملة، المتبقيات والتصدير، وحساب المعدل من التركيز. دي أقرب ثلاث حلقات للجمهور اللي بيشتري منك.</p>
@@ -285,13 +300,7 @@ section,div.wrap{background:transparent!important}
 <div class="warn"><b>متطبّقش على الحقل كله من أول مرة:</b> البقعة الصغيرة بتوريك النتيجة بثمن صغير. الحقل كله بيوريك النتيجة بعد ما يكون الوقت فات.</div></section>
 <section class="sec"><h1>أسئلة بتتكرر وإزاي تجاوبها</h1>
 <p class="lead">أغلب الأسئلة اللي بتوصلك هي أربع أنواع. كل نوع ليه صفحة في الدليل بترد عليه.</p>
-<table>
-<tr><th style="width:32%">السؤال</th><th style="width:36%">الرد القصير</th><th style="width:32%">الصفحة</th></tr>
-<tr><td class="k">«إيه المرض ده؟»</td><td>بصمة الأعراض: البقع، الحواف، الاتجاه، والرائحة</td><td>القسم ٢</td></tr>
-<tr><td class="k">«أرش إيه؟»</td><td>من التوصيات بالاسم التجاري والمعدل، ومجموعة مختلفة عن آخر رشة</td><td>القسم ٥</td></tr>
-<tr><td class="k">«إمتى أرش؟»</td><td>وقت اليوم والجو، والفاصل بين الرشات، وفترة الأمان</td><td>القسم ٦ و٨</td></tr>
-<tr><td class="k">«ليه مش نافع؟»</td><td>مقاومة، تغطية ناقصة، معدل غلط، أو مية وpH</td><td>القسم ٤ و٦</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>«إيه المرض ده؟»</b><i>بصمة الأعراض: البقع، الحواف، الاتجاه، والرائحة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الصفحة</b><span>القسم ٢</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>«أرش إيه؟»</b><i>من التوصيات بالاسم التجاري والمعدل، ومجموعة مختلفة عن آخر رشة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الصفحة</b><span>القسم ٥</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>«إمتى أرش؟»</b><i>وقت اليوم والجو، والفاصل بين الرشات، وفترة الأمان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الصفحة</b><span>القسم ٦ و٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>«ليه مش نافع؟»</b><i>مقاومة، تغطية ناقصة، معدل غلط، أو مية وpH</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>الصفحة</b><span>القسم ٤ و٦</span></div></div></details></div>
 <h2>ثلاث قواعد في الرد</h2>
 <ul>
 <li><b>الرد بالمصدر:</b> «ده من توصيات ٢٠٢٦ ص كذا» بتخلي الرد ما يتجادلش فيه.</li>
@@ -301,12 +310,7 @@ section,div.wrap{background:transparent!important}
 <div class="warn"><b>الحالة اللي مش في الكتاب:</b> لما تشوف حالة غريبة، صوّرها واكتب تاريخها. بعد موسمين هتبقى عندك حالات ملهاش مصدر غير دفترك.</div></section>
 <section class="sec"><h1>دفترك</h1>
 <p class="lead">الورقة دي بتتكتب فيها الحالات اللي مش في أي كتاب. هي اللي بتخلي شرحك مختلف عن أي شرح تاني.</p>
-<table>
-<tr><th style="width:7%">#</th><th style="width:26%">الحالة</th><th style="width:18%">المحصول</th><th style="width:18%">التاريخ</th><th style="width:31%">اللي حصل بعد التصحيح</th></tr>
-<tr><td class="k">١</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٢</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٣</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٢</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٣</b><i></i></span></div></div></div>
 <h2>أفكار حلقات من الحقل</h2>
 <ul>
 <li>كل سؤال اتكرر عليك تلات مرات، اكتبه هنا كعنوان حلقة.</li>

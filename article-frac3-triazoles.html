@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -240,7 +265,7 @@ section,div.wrap{background:transparent!important}
 <p class="art-p">جهازية بدرجات مختلفة: كتير من مواد المجموعة بتنتقل داخل النبات، لكن الدرجة تختلف حسب المادة والتركيبة والمحصول وطريقة التطبيق، فمش كلها بتتحرك بنفس الطريقة.</p>
 <p class="art-p">التأثير الوقائي: المبيد موجود على النبات قبل العدوى أو مع بدايتها، فبيقل قدرة الفطر على بدء الإصابة والتطور. والتأثير العلاجي: بيتدخل بعد بدء العدوى ويقلل نمو الفطر، بشرط ألا يكون النسيج اتدمر، لأنه مش بيعيد بناء ورقة أو ثمرة تالفة. والوقائي مهم لأن الفطر في مراحله الأولى محتاج تصنيع مكونات خلوية جديدة لينمو.</p>
 <h2 class="art-h">المواد الفعالة</h2>
-<div class="art-tblwrap"><table class="art-tbl"><caption>FRAC 3 — أهم المواد الفعالة</caption><thead><tr><th>المادة</th><th>الاسم بالإنجليزي</th></tr></thead><tbody><tr><td>تيبوكونازول</td><td>Tebuconazole</td></tr><tr><td>بروبيكونازول</td><td>Propiconazole</td></tr><tr><td>هكساكونازول</td><td>Hexaconazole</td></tr><tr><td>مايكلوبوتانيل</td><td>Myclobutanil</td></tr><tr><td>ديفينوكونازول</td><td>Difenoconazole</td></tr><tr><td>بينكونازول</td><td>Penconazole</td></tr><tr><td>فلوتريافول</td><td>Flutriafol</td></tr><tr><td>تتراكونازول</td><td>Tetraconazole</td></tr><tr><td>إبوكسيكونازول</td><td>Epoxiconazole</td></tr><tr><td>سيبروكونازول</td><td>Cyproconazole</td></tr><tr><td>فينبوكونازول</td><td>Fenbuconazole</td></tr><tr><td>دينكونازول</td><td>Diniconazole</td></tr><tr><td>بروثيوكونازول</td><td>Prothioconazole</td></tr><tr><td>تراياديمينول</td><td>Triadimenol</td></tr><tr><td>تراياديميفون</td><td>Triadimefon</td></tr><tr><td>بيتيرتانول</td><td>Bitertanol</td></tr><tr><td>فلوسيلازول</td><td>Flusilazole</td></tr><tr><td>ميفينتريفلوكونازول</td><td>Mefentrifluconazole</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>تيبوكونازول</b><i>Tebuconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بروبيكونازول</b><i>Propiconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>هكساكونازول</b><i>Hexaconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>مايكلوبوتانيل</b><i>Myclobutanil</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>ديفينوكونازول</b><i>Difenoconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بينكونازول</b><i>Penconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>فلوتريافول</b><i>Flutriafol</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>تتراكونازول</b><i>Tetraconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>إبوكسيكونازول</b><i>Epoxiconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>سيبروكونازول</b><i>Cyproconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>فينبوكونازول</b><i>Fenbuconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>دينكونازول</b><i>Diniconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بروثيوكونازول</b><i>Prothioconazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>تراياديمينول</b><i>Triadimenol</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>تراياديميفون</b><i>Triadimefon</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بيتيرتانول</b><i>Bitertanol</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>فلوسيلازول</b><i>Flusilazole</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>ميفينتريفلوكونازول</b><i>Mefentrifluconazole</i></span></div></div></div></div>
 <p class="art-p">كلها بتثبط CYP51 وبتشترك في آلية التأثير نفسها، وبتتستخدم حسب المحصول والتسجيل.</p>
 <h2 class="art-h">انتبه: مش كل اسم مشابه معناه FRAC 3</h2>
 <ul class="art-ul"><li>إمازاليل (Imazalil): من الإيميدازولات ومش تريازول، لكنه مصنّف مع DMI لأن هدفه تثبيط CYP51.</li><li>باكلوبوترازول (Paclobutrazol): منظم نمو نباتي بيثبط تصنيع الجبرلين فيقلل استطالة السلاميات، ومش مبيد فطري.</li><li>يونيكونازول (Uniconazole): منظم نمو نباتي كمان، بيأثر أساسًا على تصنيع الجبرلين، ومش FRAC 3.</li><li>سيبرودينيل (Cyprodinil): بينتمي لـ FRAC 9 (أنيلينو بيريميدين) ومش تريازول، وآلية تأثيره مختلفة عن DMI.</li></ul>

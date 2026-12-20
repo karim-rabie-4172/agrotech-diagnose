@@ -184,6 +184,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -231,7 +256,7 @@ section,div.wrap{background:transparent!important}
 <p class="art-p">فترتهم قبل الحصاد ٠ يوم للخضر والفاكهة، والحركة تلامسية مع تحفيز المناعة الجهازية، ومقاومة الغسيل متوسطة. والمستهدف: البياض الدقيقي والزغبي والعفن الرمادي وألترناريا.</p>
 <h2 class="art-h">فينجيسين</h2>
 <p class="art-p">بيتفاعل مع الغشاء الخلوي للفطريات وبيأثر على نفاذيته ووظائفه، فتتثبط الهيفات. حركته تلامسية مع تأثير شبه جهازي غير مباشر من خلال تحفيز دفاعات النبات، ومقاومة الغسيل متوسطة، وفترة الأمان ٠ يوم، والمستهدف: فيوزاريوم وريزوكتونيا وسكليروتينيا.</p>
-<div class="art-tblwrap"><table class="art-tbl"><caption>مقارنة سريعة</caption><thead><tr><th>المركب</th><th>الفكرة</th><th>المستهدف</th><th>الغسيل</th></tr></thead><tbody><tr><td>إيتورين وسيرفاكتين</td><td>تخريب الغشاء + ISR</td><td>بياض دقيقي وزغبي، عفن رمادي، ألترناريا</td><td>متوسطة</td></tr><tr><td>فينجيسين</td><td>تأثير على الغشاء + تحفيز دفاعات</td><td>فيوزاريوم، ريزوكتونيا، سكليروتينيا</td><td>متوسطة</td></tr></tbody></table></div>
+<div class="art-tblwrap"><div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>إيتورين وسيرفاكتين</b><i>تخريب الغشاء + ISR</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستهدف</b><span>بياض دقيقي وزغبي، عفن رمادي، ألترناريا</span></div><div class="ct-f"><b>الغسيل</b><span>متوسطة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فينجيسين</b><i>تأثير على الغشاء + تحفيز دفاعات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستهدف</b><span>فيوزاريوم، ريزوكتونيا، سكليروتينيا</span></div><div class="ct-f"><b>الغسيل</b><span>متوسطة</span></div></div></details></div></div>
 <h2 class="art-h">خلاصة عملية للمزارع</h2>
 <ul class="art-ul"><li>التغطية الكاملة أساسية، لأن التأثير على الغشاء محتاج ملامسة.</li><li>رش بعد جفاف الندى، وتجنب مطر قريب لأن مقاومة الغسيل متوسطة.</li><li>التحفيز المناعي جزء من الفعل، فتأثيره بيبان مع الوقت، مش زي مبيد قاتل فوري.</li><li>المعدل من ملصق المستحضر.</li></ul><h2 class="art-h">صفحات مرتبطة على الموقع</h2><div class="art-links"><a href="biocontrol.html?v=567">المكافحة الحيوية</a><a href="enemies.html?v=567">الأعداء الطبيعية</a><a href="diseases-index.html?v=567">فهرس الأمراض</a><a href="program.html?v=567">برنامج الرش</a></div><p class="art-note">إعداد: م. كريم ربيع. أي رقم أو اسم مش موجود في البيانات المسجلة مش مكتوب هنا. المقال إرشادي ومش بديل عن استشارة مهندس أو الشركة المصنّعة، والمعدلات وفترات الأمان بترجع لملصق المستحضر والجدول المسجل على المحصول.</p></div><div class="art-more"><h2 class="art-h">مقالات تانية من نفس السلسلة</h2><a href="article-trichoderma.html?v=568">الترايكوديرما: فطر نافع في التربة — السلالات، الشغل، وأسباب الفشل<small>المكافحة الحيوية</small></a><a href="article-biocontrol-bacteria.html?v=568">البكتيريا النافعة في المكافحة الحيوية: باسيلس وبسيدوموناس وستربتوميسيس<small>المكافحة الحيوية</small></a><a href="article-bacillus-thuringiensis.html?v=568">Bacillus thuringiensis (Bt): السلالة والسم هي اللي بتحدد الحشرة<small>المكافحة الحيوية</small></a><a href="article-biopesticides-map.html?v=568">المبيدات الحيوية: خريطة المجموعات وإزاي تختار من بينها<small>المكافحة الحيوية</small></a><a href="article-biocontrol-fungi.html?v=568">الفطريات النافعة غير الترايكوديرما: خمسة فطريات بتشتغل بطرق مختلفة<small>المكافحة الحيوية</small></a><a href="article-fungal-antibiotics.html?v=568">المضادات الحيوية الفطرية: فاليدوكسيل أمين A وبلاستيسيدين A<small>المكافحة الحيوية</small></a><a href="article-natamycin.html?v=568">ناتاميسين: مبيد حيوي لما بعد الحصاد — إزاي بيضرب الغشاء<small>المكافحة الحيوية</small></a><a href="article-biocontrol-enzymes.html?v=568">الإنزيمات والنواتج الحيوية: كيتينيز وجلوكانيز ونواتج الخمائر والأحماض العضوية<small>المكافحة الحيوية</small></a></div></div></div></section>
 </main>

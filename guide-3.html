@@ -196,6 +196,31 @@ body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-tog:before,.ct-tog:after{background:#eef7b0!important}
 .ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
 section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
 </style></head>
 <body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -250,34 +275,12 @@ section,div.wrap{background:transparent!important}
 <p>نفس الجرعة من نفس المادة الفعالة، لو كانت في مستحضر بمذيب عضوي (EC)، بتخترق الورقة أسرع وبتحرق أكتر في الحر. ولو كانت في معلق مائي (SC)، بتفضل على السطح أطول وأخف على الورق الغض. الاختيار الصح بيوفر عليك رشة إضافية أو حرق.</p></section>
 <section class="sec"><h1>الكود اللي على العبوة</h1>
 <p class="lead">حرفين أو تلاتة بالإنجليزي، وبيفرقوا في التحضير والرش والحرق.</p>
-<table>
-<tr><th style="width:11%">الكود</th><th style="width:25%">اسمه</th><th style="width:32%">شكله وطبيعته</th><th style="width:32%">اللي لازم تعرفه</th></tr>
-<tr><td class="k">EC</td><td>مركز قابل للاستحلاب</td><td>سائل زيتي، بيتحول لباني مع المية</td><td>قوي على الورق، وبيرفع خطر الحرق في الحر وعلى الأوراق الغضة</td></tr>
-<tr><td class="k">SC</td><td>معلق مركز</td><td>سائل فيه حبيبات معلقة، لونه غالبًا أبيض</td><td>أخف على الورق، لازم رج العبوة قبل الاستخدام</td></tr>
-<tr><td class="k">WG / WDG</td><td>حبيبات قابلة للتشتت</td><td>حبيبات بتدوب في المية</td><td>أسهل في الوزن والتخزين، ومحتاج تحريك كويس</td></tr>
-<tr><td class="k">WP</td><td>مسحوق قابل للبلل</td><td>بودرة بتعمل معلق في المية</td><td>بيترك أثر أبيض على الثمرة، وبيحتاج خلط مستمر</td></tr>
-<tr><td class="k">SL</td><td>محلول سائل</td><td>سائل مذاب في المية تمامًا</td><td>أسهل نوع في الخلط، ومفيش حبيبات تسد البشابير</td></tr>
-<tr><td class="k">CS</td><td>كبسولات معلقة</td><td>حبيبات مغلفة، بتفرز المادة بالتدريج</td><td>بتطول في الأرض، مناسبة للتربة والوقاية الطويلة</td></tr>
-<tr><td class="k">EW / OD</td><td>مستحلب أو مشتت زيتي</td><td>زيت في المية أو زيت معلق</td><td>أخف من EC، ومحتاج رج كويس، وبيتأثر بالحرارة</td></tr>
-<tr><td class="k">GR</td><td>حبيبات</td><td>حبيبات جاهزة للتربة</td><td>للتربة والجذور، مش للرش الورقي، وبيحتاج رطوبة</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>EC</b><i>مركز قابل للاستحلاب</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>سائل زيتي، بيتحول لباني مع المية</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>قوي على الورق، وبيرفع خطر الحرق في الحر وعلى الأوراق الغضة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>SC</b><i>معلق مركز</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>سائل فيه حبيبات معلقة، لونه غالبًا أبيض</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>أخف على الورق، لازم رج العبوة قبل الاستخدام</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>WG / WDG</b><i>حبيبات قابلة للتشتت</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>حبيبات بتدوب في المية</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>أسهل في الوزن والتخزين، ومحتاج تحريك كويس</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>WP</b><i>مسحوق قابل للبلل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>بودرة بتعمل معلق في المية</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>بيترك أثر أبيض على الثمرة، وبيحتاج خلط مستمر</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>SL</b><i>محلول سائل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>سائل مذاب في المية تمامًا</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>أسهل نوع في الخلط، ومفيش حبيبات تسد البشابير</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>CS</b><i>كبسولات معلقة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>حبيبات مغلفة، بتفرز المادة بالتدريج</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>بتطول في الأرض، مناسبة للتربة والوقاية الطويلة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>EW / OD</b><i>مستحلب أو مشتت زيتي</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>زيت في المية أو زيت معلق</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>أخف من EC، ومحتاج رج كويس، وبيتأثر بالحرارة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>GR</b><i>حبيبات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>شكله وطبيعته</b><span>حبيبات جاهزة للتربة</span></div><div class="ct-f"><b>اللي لازم تعرفه</b><span>للتربة والجذور، مش للرش الورقي، وبيحتاج رطوبة</span></div></div></details></div>
 <div class="src">المصدر: أكواد المستحضرات حسب تصنيف منظمة الأغذية والزراعة (FAO) للمستحضرات، والمتداول في البطاقات المصرية.</div>
 <div class="warn"><b>قاعدة الحقل:</b> في الجو الحار وفوق الأوراق الغضة، اختار SC أو WG أو SL قبل EC، إلا لو البطاقة أو المهندس قال غير كده.</div></section>
 <section class="sec"><h1>عشرة حاجات على البطاقة</h1>
 <p class="lead">اقرا العبوة قبل ما تدفع، مش بعد ما ترش. العشرة دول بالترتيب.</p>
-<table>
-<tr><th style="width:6%">#</th><th style="width:30%">اللي بتدور عليه</th><th style="width:64%">إيه اللي تعمله بيه</th></tr>
-<tr><td>١</td><td>الاسم التجاري</td><td>الاسم اللي على العبوة، ومعه اسم الشركة المصنّعة أو الموزّع</td></tr>
-<tr><td>٢</td><td>المادة الفعالة وتركيزها</td><td>اسمها بالعربي والإنجليزي، والتركيز (جم/لتر أو %)</td></tr>
-<tr><td>٣</td><td>كود المستحضر</td><td>EC، SC، WP… بيقولك تتعامل معاه إزاي</td></tr>
-<tr><td>٤</td><td>رقم التسجيل</td><td>رقم تسجيل لجنة المبيدات. مفيش رقم = مفيش ضمان</td></tr>
-<tr><td>٥</td><td>المعدل</td><td>لكل فدان ولا لكل ١٠٠ لتر، وحسب المحصول والعمر</td></tr>
-<tr><td>٦</td><td>عدد الرشات</td><td>الحد الأقصى في الموسم، والمسافة بين الرشة واللي بعدها</td></tr>
-<tr><td>٧</td><td>فترة الأمان (PHI)</td><td>عدد الأيام بين آخر رشة والحصاد. رقم مش نصيحة</td></tr>
-<tr><td>٨</td><td>درجة السمية</td><td>الرمز واللون: خطر، تحذير، احتياط. بتحدد اللبس والمعدات</td></tr>
-<tr><td>٩</td><td>تاريخ الإنتاج والصلاحية</td><td>مستحضر منتهي بيفقد قوته وبيحرق</td></tr>
-<tr><td>١٠</td><td>مجموعة المقاومة</td><td>كود FRAC أو IRAC أو HRAC، عشان تعرف تبدّل إمتى</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>١</b><i>الاسم التجاري</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>الاسم اللي على العبوة، ومعه اسم الشركة المصنّعة أو الموزّع</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٢</b><i>المادة الفعالة وتركيزها</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>اسمها بالعربي والإنجليزي، والتركيز (جم/لتر أو %)</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٣</b><i>كود المستحضر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>EC، SC، WP… بيقولك تتعامل معاه إزاي</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٤</b><i>رقم التسجيل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>رقم تسجيل لجنة المبيدات. مفيش رقم = مفيش ضمان</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٥</b><i>المعدل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>لكل فدان ولا لكل ١٠٠ لتر، وحسب المحصول والعمر</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٦</b><i>عدد الرشات</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>الحد الأقصى في الموسم، والمسافة بين الرشة واللي بعدها</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٧</b><i>فترة الأمان (PHI)</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>عدد الأيام بين آخر رشة والحصاد. رقم مش نصيحة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٨</b><i>درجة السمية</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>الرمز واللون: خطر، تحذير، احتياط. بتحدد اللبس والمعدات</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٩</b><i>تاريخ الإنتاج والصلاحية</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>مستحضر منتهي بيفقد قوته وبيحرق</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>١٠</b><i>مجموعة المقاومة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>إيه اللي تعمله بيه</b><span>كود FRAC أو IRAC أو HRAC، عشان تعرف تبدّل إمتى</span></div></div></details></div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«اللي بيشتري بالاسم التجاري بس، بيشتري اللي البائع عايزه. اللي بيشتري بالمادة الفعالة، بيشتري اللي محتاجه.»</p></div></section>
 <section class="sec"><h1>التركيز مش المعدل</h1>
 <p class="lead">أكتر غلطة بتتكرر: واحد بيشوف ٥٠٪ على العبوة ويفتكر إن ده المعدل. التركيز وصف للمستحضر، والمعدل تعليمات للاستخدام.</p>
@@ -302,17 +305,7 @@ section,div.wrap{background:transparent!important}
 <div class="box"><div class="t">٦ — شراء عبوة ناقصة البيانات</div><p style="font-size:8.6pt;margin:0">عبوة بدون ملصق، أو مفتوحة، أو من غير تاريخ، أو بنفس الاسم التجاري ومادة فعالة مختلفة: دي علامات غش. اشتري من موزع مرخّص.</p></div></section>
 <section class="sec"><h1>قبل ما تدفع</h1>
 <p class="lead">ثمانية أسئلة للبائع، وإجابتهم على ورق أو في دفترك. اللي مش عارف يجاوب على سؤال منهم، مش هيعرف يبيعك الصح.</p>
-<table>
-<tr><th style="width:6%">#</th><th style="width:44%">السؤال</th><th style="width:50%">الإجابة</th></tr>
-<tr><td>١</td><td>الاسم التجاري والمادة الفعالة</td><td></td></tr>
-<tr><td>٢</td><td>التركيز وكود المستحضر</td><td></td></tr>
-<tr><td>٣</td><td>رقم التسجيل</td><td></td></tr>
-<tr><td>٤</td><td>المعدل على المحصول ده وفي المرحلة دي</td><td></td></tr>
-<tr><td>٥</td><td>عدد الرشات المسموح في الموسم</td><td></td></tr>
-<tr><td>٦</td><td>فترة الأمان قبل الحصاد</td><td></td></tr>
-<tr><td>٧</td><td>مجموعة المقاومة (FRAC / IRAC / HRAC)</td><td></td></tr>
-<tr><td>٨</td><td>تاريخ الصلاحية والعبوة مقفولة</td><td></td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١</b><i>الاسم التجاري والمادة الفعالة</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٢</b><i>التركيز وكود المستحضر</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٣</b><i>رقم التسجيل</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٤</b><i>المعدل على المحصول ده وفي المرحلة دي</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٥</b><i>عدد الرشات المسموح في الموسم</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٦</b><i>فترة الأمان قبل الحصاد</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٧</b><i>مجموعة المقاومة (FRAC / IRAC / HRAC)</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٨</b><i>تاريخ الصلاحية والعبوة مقفولة</i></span></div></div></div>
 <div class="warn"><b>اطلب بالمادة الفعالة مش بالاسم التجاري.</b> لو الاسم التجاري اللي متعود عليه مش موجود، البديل الصح هو نفس المادة الفعالة بنفس التركيز — مش أي عبوة شكلها شبهه.</div>
 <div class="field"><div class="t">كلام من الحقل</div><p>«أنا مش بسأل البائع: إيه أقوى مبيد؟ بسأله: إيه المادة الفعالة، وإيه معدلها على المحصول ده؟»</p></div></section><div class="nav2"><a href="guide.html">← كل الأقسام</a><a href="guide-4.html">القسم اللي بعده: المجاميع: الكود أهم من الاسم التجاري →</a></div>
 </div></main>
