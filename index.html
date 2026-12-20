@@ -406,6 +406,34 @@ section,div.wrap{background:transparent!important}
 .kmark b{color:#ffffff!important;text-shadow:0 1px 3px rgba(0,0,0,.5)}
 .hero h1,.hero h1 em{color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.5)}
 .hero .lead{color:#e6f0e8!important}
+</style><style id="qs-css">
+#quick-strip{padding:14px 14px 4px;background:transparent!important}
+#quick-strip .qs-in{max-width:1180px;margin:0 auto}
+#quick-strip .qs-card{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:18px!important;backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);padding:12px 14px}
+#quick-strip h4{margin:0 0 8px;color:#fff!important;font-size:15px!important;text-shadow:0 2px 6px rgba(0,0,0,.7)}
+#quick-strip .lks{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#quick-strip .lks a{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:999px!important;padding:9px 12px;color:#fff!important;font-size:13.5px!important;font-weight:800!important;text-decoration:none;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+#quick-strip .lks svg{width:15px;height:15px;stroke:#eef7b0;fill:none;stroke-width:2.4}
+@media(max-width:380px){#quick-strip .lks{grid-template-columns:1fr}}
+</style><style id="legib-css">
+p,li,span,.lead,.meta,.muted,.ct-t i{color:#f0f7f2!important;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+p,li{font-size:15px!important;line-height:1.95!important}
+h1,h2,h3,h4,b,strong,.ct-t b{color:#ffffff!important;text-shadow:0 2px 7px rgba(0,0,0,.75)}
+h2{font-size:23px!important}h3{font-size:19px!important}
+.hero .lead{font-size:16px!important}
+a{text-shadow:0 1px 3px rgba(0,0,0,.6)}
+</style><style id="pro-strip-glass">
+#pro-strip{background:transparent!important;border:0!important}
+#pro-strip *{color:#ffffff!important;text-shadow:0 2px 6px rgba(0,0,0,.75)}
+#pro-strip .ps-in>*{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+#pro-strip svg{stroke:#eef7b0!important}
+</style><style id="white-text-all">
+h1,h2,h3,h4,h5,b,strong,em,.ct-t b,.stat b,.svc-card b,.oc b,.lnk b{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.85),0 0 2px rgba(0,0,0,.55)!important}
+p,li,span,i,.lead,.meta,.muted,.ct-t i,.oc i,.stat i{color:#ffffff!important;text-shadow:0 1px 4px rgba(0,0,0,.85)!important}
+a{color:#ffffff!important;text-shadow:0 1px 4px rgba(0,0,0,.8)!important}
+.foot a,.foot span,.foot p{color:#eaf3ec!important}
+</style><style id="kmark-white">
+.kmark b,.kmark{background:none!important;background-image:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#ffffff!important;color:#ffffff!important;text-shadow:0 3px 10px rgba(0,0,0,.85)!important}
 </style></head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 
@@ -452,7 +480,16 @@ section,div.wrap{background:transparent!important}
 @media(max-width:760px){#pro-strip{padding:16px 12px}#pro-strip .ps-in{grid-template-columns:1fr 1fr;gap:10px}#pro-strip a{height:44px;font-size:13px}}
 </style>
 <div class="ps-in"><p class="ps-t">النسخ الاحترافية — بحث وصور وأرقام من نفس بيانات الموقع</p><a href="crops-pro.html">المحاصيل</a><a href="amrad-pro.html">الأمراض</a><a href="actives-pro.html">المستحضرات</a><a href="library-pro.html">المكتبة</a></div>
-</section>
+</section><section id="quick-strip" aria-label="أقسام سريعة"><div class="qs-in"><div class="qs-card">
+    <h4>أقسام سريعة</h4>
+    <div class="lks">
+      <a href="crops.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>دليل المحاصيل</a>
+      <a href="amrad.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>دليل الأمراض</a>
+      <a href="actives.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>المستحضرات والمواد الفعالة</a>
+      <a href="library.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>المكتبة والمقالات</a>
+      <a href="about.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>من نحن</a>
+    </div>
+  </div></div></section>
 
 <section class="stats"><div class="wrap">
   <div class="st"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><div><b><bdi class="n">68</bdi></b><span>محصولًا موثّقًا</span></div></div>
@@ -506,16 +543,7 @@ section,div.wrap{background:transparent!important}
     <div class="ph"><img src="images/hero-home2.webp" alt="حقل مصري" width="1200" height="675"></div>
     <p style="margin-top:9px">م. كريم ربيع — مهندس مكافحة آفات، الإسكندرية.</p>
   </div>
-  <div class="bx">
-    <h4>أقسام سريعة</h4>
-    <div class="lks">
-      <a href="crops.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>دليل المحاصيل</a>
-      <a href="amrad.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>دليل الأمراض</a>
-      <a href="actives.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>المستحضرات والمواد الفعالة</a>
-      <a href="library.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>المكتبة والمقالات</a>
-      <a href="about.html"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg>من نحن</a>
-    </div>
-  </div>
+  
 </div></div></section>
 
 <div class="tb tb-bot"><div class="wrap">
