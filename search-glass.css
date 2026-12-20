@@ -138,10 +138,3 @@ body:not(.hd-clear) :is(.hero,.page-hero,.v2-hero,.ir-hero,.cd-hero,.crop-hero){
 /* لينك الفيديوهات اللي بيتحقن في الشريط يطلع بره التقسيمة */
 .nv3 a[href="videos.html"]{display:none!important}
 
-/* ===== 2026-12-20: على الموبايل الهيدر بيسكرول مع الصفحة =====
-   كان position:fixed/ستيكي بارتفاع ٢٩٥–٣٦٠px على شاشة ٨١٢px، فكان بيفضل فوق المحتوى
-   وياكل نص الشاشة. الديسكتوب زي ما هو. */
-@media (max-width:860px){
-  .shell-top.no-hero{position:static !important}
-  header.hd{position:static !important}
-}

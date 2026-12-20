@@ -199,10 +199,3 @@ body.sr .wrap{width:min(1240px,100% - 44px); margin-inline:auto}
 .wa:hover{background:#064410}
 @media (max-width:820px){.wa{display:none}}
 
-/* ===== 2026-12-20: على الموبايل الهيدر بيسكرول مع الصفحة =====
-   كان position:fixed/ستيكي بارتفاع ٢٩٥–٣٦٠px على شاشة ٨١٢px، فكان بيفضل فوق المحتوى
-   وياكل نص الشاشة. الديسكتوب زي ما هو. */
-@media (max-width:860px){
-  .shell-top.no-hero{position:static !important}
-  header.hd{position:static !important}
-}

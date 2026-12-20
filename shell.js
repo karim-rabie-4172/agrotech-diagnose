@@ -26,6 +26,6 @@
   }
   moveOut(); measure(); stuck();
   window.addEventListener('resize', measure);
-  window.addEventListener('load', function(){ moveOut(); measure(); });
-  window.addEventListener('scroll', function(){ if(!el.classList.contains('no-hero')) stuck(); }, {passive:true});
+  window.addEventListener('load', function(){ moveOut(); measure(); setTimeout(measure,300); setTimeout(measure,1200); });
+  window.addEventListener('scroll', stuck, {passive:true});
 })();
