@@ -67,13 +67,13 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
 <script id="sp-js">
 (function(){{
  var D=JSON.parse(document.getElementById('sp-data').textContent);
+ var NOSPRAY=['نقص عنصري','اضطراب فيسيولوجي','اضطراب وراثي'];
  var CATS=[['أمراض',['مرض فطري','مرض بكتيري','فيروس','فيتوبلازما']],
            ['حشرات وأكاروس ونيماتودا',['حشرة','أكاروس','نيماتودا']],
            ['حشائش',['حشيشة']],
            ['نقص واضطرابات',['نقص عنصري','اضطراب فيسيولوجي','اضطراب وراثي']]];
  var catOf={{}}; CATS.forEach(function(c,i){{ c[1].forEach(function(k){{ catOf[k]=i; }}); }});
  D.items.forEach(function(it){{ it.cat = (it.kind in catOf) ? catOf[it.kind] : CATS.length; it.nospray = NOSPRAY.indexOf(it.kind)>-1; }});
- var NOSPRAY=['نقص عنصري','اضطراب فيسيولوجي','اضطراب وراثي'];
  var curCat=null;
  var openB=document.getElementById('sp-open'),body=document.getElementById('sp-body'),
      pick=document.getElementById('sp-pick'),list=document.getElementById('sp-list'),
