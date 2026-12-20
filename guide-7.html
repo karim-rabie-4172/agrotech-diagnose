@@ -181,8 +181,126 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
  .hero-credit{font-size:9px!important;line-height:1.35!important}
 }
 </style>
-</head>
-<body class="hd-clear hd-hero hd-legacy">
+<style id="site-glass-css">
+.card,.calc-card,.box,.sec,.sl-row,.gal-card,.lnk,.cal-prod,.am-tr,.faq-item,.step{background:rgba(255,255,255,.60)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);box-shadow:0 8px 22px rgba(6,26,19,.08)!important}
+.btn-link,.chip,.faq-link{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px!important}
+</style><style id="gx-max-glass">
+body{background:#04140e!important}
+#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/heroes/wheat.jpg') center/cover no-repeat;filter:none;transform:none}
+body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
+.ct-row,.ct-rows,.card,.lnk,.bk,.calc-card,.sl-row,.gal-card,.am-tr,.box,.sec,.calc-out,.stat,.svc-card,.band-in,.thumb{background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px) saturate(1.25)!important;-webkit-backdrop-filter:blur(12px) saturate(1.25)!important;box-shadow:none!important}
+.ct-row[open]{background:rgba(255,255,255,.075)!important;border-color:rgba(255,255,255,.24)!important}
+.ct-t b,.card b,.lnk b,.bk b,h1,h2,h3,h4,.stat b,.svc-card b{color:#ffffff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.ct-t i,.meta,.muted,p,li,span{color:#dbe9df!important}
+.ct-tog{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.28)!important}
+.ct-tog:before,.ct-tog:after{background:#eef7b0!important}
+.ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
+section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
+</style><style id="site-final-glass">
+.pg-card,.pg-btn,.pg-chip,.plan-row,.plan-n,.plan-sel,.res-warn-box,.cal-prod,.cal-note,.cal-empty,.pro-links a,.pro-links-t,.tb-wrap,.tbl-wrap,.table-wrap{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;color:#fff!important;box-shadow:none!important;backdrop-filter:blur(12px) saturate(1.2)!important;-webkit-backdrop-filter:blur(12px) saturate(1.2)!important}
+.pg-card h2,.pg-card h3,.pg-row,.pg-row b,.pg-mut,.pg-tbl,.pg-tbl th,.pg-tbl td,.plan-s,.cal-note,.cal-empty,.pro-links a,.pro-links-t,.sp-search input{color:#ffffff!important}
+.pg-row,.pg-mut,.cal-note,.muted,.plan-s,.pg-card p,.pg-card li,.pg-lead{color:#dbe9df!important}
+.pg-lead a,.pg-card a{color:#eef7b0!important}
+.pg-tbl th,.pg-tbl td,table td,table th{border-color:rgba(255,255,255,.18)!important}
+.pg-tbl th,table th{background:rgba(255,255,255,.10)!important;color:#fff!important}
+table,thead,tbody,tr,td,th{background:transparent!important;color:#ffffff!important}
+select,input[type=text],input[type=number],input[type=search],input[type=date],textarea{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.26)!important;color:#ffffff!important}
+select option{background:#0b2e22!important;color:#ffffff!important}
+
+.bd,.bd p,.bd div,.bd span,.calc-card p,.calc-card label,.calc-card div,.hd-dayblk .bd,.hd-dayblk .bd *,.lib-note,.src,.note{color:#dbe9df!important}
+.calc-card label b,.bd b{color:#ffffff!important}
+
+#dotd-body,#dotd-body p,#dotd-body .ld,#dayblk .bd,#dayblk .bd p{color:#dbe9df!important}
+
+/* site-light-text: no dark text on glass anywhere */
+.sl-meta,.faq-link,.t-kind,.t-cbody p,.t-cycle li p,.t-pest summary i,.t-mistakes span,.t-table td,.t-table th,
+.cal-head,.cal-head *,.cal-strip,.cal-strip *,.cal-list,.cal-list *,.cal-season,.cal-season *,.cal-det,.cal-det *,
+.cal-item,.cal-item *,.cal-chip,.cal-src,.group-count,.sub,.credit a,.note,.art-lead,.art-p,.art-ul,.art-links a,
+.hi,.mid,.lo,.ok,.cb p,.blk h2,.hot h2,.day-n,.day-t,.mon,.mon-n,.cell,.cell *{color:#e8f2ea!important}
+.ct-t i,.ct-t i *{color:#d6e6dc!important}
+.ct-body p,.ct-body li,.ct-body div,.ct-body span{color:#e8f2ea!important}
+.ct-f b{color:#cfe6d6!important}
+.ct-f span{color:#ffffff!important}
+
+.plan-body,.plan-meta,.plan-table,.plan-table *,.plan-row *,.act-row *,.act-main,.act-meta,.res-ok,.group-head,.wa-mini,.plan-s{color:#e8f2ea!important}
+details.hd-dayblk,.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;backdrop-filter:blur(14px) saturate(1.15)!important;-webkit-backdrop-filter:blur(14px) saturate(1.15)!important}
+.hd-dayblk .tx b,.hd-dayblk .tx i,.hd-dayblk summary,.hd-dayblk .more,.hd-dayblk .th{color:#ffffff!important}
+.ct-t i,.sl-meta,.ct-f b{color:#f0f7f2!important}
+
+.calc-card,.calc-card *{color:#e8f2ea!important}
+.calc-card b,.calc-card strong{color:#ffffff!important}
+.calc-card a{color:#eef7b0!important}
+[style*="color:#5d7a5d"],[style*="color:#31423a"],[style*="color:#16281a"],[style*="color:#0b2e22"],[style*="color:#28362e"],[style*="color:#22331F"],[style*="color:#3A4A40"],[style*="color:#14503a"],[style*="color:#4b6355"],[style*="color:#123B22"],[style*="color:#1b1405"]{color:#e8f2ea!important}
+
+.hd-dayblk>summary{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important;backdrop-filter:blur(14px) saturate(1.15)!important;-webkit-backdrop-filter:blur(14px) saturate(1.15)!important}
+.hd-dayblk .bd{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.18)!important;border-top:0!important}
+.hd-dayblk .tx i{color:#eef7b0!important}
+.hd-dayblk .tx b{color:#ffffff!important}
+.hd-dayblk .more{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;color:#ffffff!important}
+.hd-dayblk .th{border:1px solid rgba(255,255,255,.5)!important;box-shadow:none!important}
+
+.lib-card.lib-photo h3,.lib-card.lib-photo h4,.lib-card.lib-photo p,.lib-card.lib-ref h3,.lib-card.lib-ref h4,.lib-card.lib-ref p,.lib-card.lib-ref .count,.lib-more,.group-head .gh-ico,
+#am-nav .nv-title,#dl-libs h2,#dl-libs p.dl-sub,#dl-libs a,.am-viewhead h2,.fg-body h2,.fg-body h3,.hero h1,.hero .lead,
+.lib-h1,.lib-h2,.idx-h,.idx-t,.pg-h,.sec-h,.sec-ttl,.pest-h,.tbl-cap{color:#ffffff!important}
+.lib-card.lib-photo,.lib-card.lib-ref{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;backdrop-filter:blur(12px) saturate(1.2)!important}
+
+.hero,.lib-hero,.idx-hero,.pg-hero{box-shadow:inset 0 0 0 1000px rgba(4,20,14,.42)!important}
+.hero h1,.hero h2,.hero p,.hero .lead,.hero .kick,.lib-hero h1,.lib-hero h2,.idx-hero h1,.idx-hero h2,.lib-hd h1,.lib-hd h2,.sec-ttl,.sec-h,.idx-t,.idx-h{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.65)!important}
+.pest-h,.tbl-cap,.tbl-ttl,.dt-h,.pg-title,.pg-h1,.pg-h2{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.6)!important}
+
+.aghero,.ph-hero{box-shadow:inset 0 0 0 1000px rgba(4,20,14,.40)!important}
+.aghero-bg,.ph-hero--img{filter:none!important}
+.aghero-t,.aghero-p,.aghero-badge,.ph-kick,.ph-lead,.ph-hero h1{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.7)!important}
+.aghero-n,.aghero-num,.aghero-count,.aghero-k{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.7)!important}
+
+.aghero-n,.aghero-num,.aghero-count,.aghero-k{display:none!important}
+.aghero-copy{position:relative;z-index:3}
+.aghero-t{position:relative;z-index:4}
+.ct-t i,.sl-meta,.ct-f b{color:#ffffff!important;font-weight:700!important}
+.ct-t i{opacity:1!important}
+.cal-m,.cal-m *,.cal-strip .cal-m,.cal-cell,.cal-cell *{background-color:rgba(0,0,0,.38)!important;color:#ffffff!important;font-weight:700!important}
+.cal-m{border:1px solid rgba(255,255,255,.28)!important;border-radius:12px!important}
+@media(max-width:760px){.aghero-stats{display:none!important}}
+.agst-t b,.agst-t i,.agst{color:#ffffff!important}
+.aghero-stats,.agst,.agst-t{display:none!important}
+body .hd-dayblk>summary{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important}
+body .hd-dayblk .tx b,body .hd-dayblk .tx i,body .hd-dayblk .more{color:#ffffff!important}
+@media(max-width:760px){.aghero-bg img{object-position:12% 42%!important}}
+html body details.hd-dayblk>summary{background:rgba(255,255,255,.08)!important;background-image:none!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important}
+html body details.hd-dayblk>summary .tx i{color:#eef7b0!important}
+html body details.hd-dayblk>summary .tx b{color:#ffffff!important}
+html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;color:#ffffff!important}
+.lib-card,.lib-card *{color:#ffffff!important}
+.lib-card .tag,.lib-card .count,.lib-card .lib-more{color:#eef7b0!important}
+.dis-cta,.dis-cta b,.dis-cta span,.dis-cta *{color:#ffffff!important}
+.dis-cta{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;backdrop-filter:blur(12px)!important}
+</style></head>
+<body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"></a>
@@ -238,15 +356,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 </div></section>
 <section class="sec"><h1>خريطة الموسم</h1>
 <p class="lead">كل مرحلة ليها مشكلة متوقعة. الخطة بتبدأ من الجدول ده، وبعدها تختار المستحضر من كتاب التوصيات.</p>
-<table>
-<tr><th style="width:22%">المرحلة</th><th style="width:30%">اللي بتستهدفه</th><th style="width:26%">نوع المبيد</th><th style="width:22%">الفاصل</th></tr>
-<tr><td class="k">الشتل والنمو الخضري</td><td>أعفان الجذور، موت البادرات، الحشرات الماصة الأولى</td><td>وقائي ملامس + معاملة تربة عند اللزوم</td><td>١٠–١٤ يوم</td></tr>
-<tr><td class="k">قبل التزهير</td><td>الندوة، التبقع، المن، الذبابة البيضاء</td><td>وقائي ملامس وتبديل مع جهازي</td><td>٧–١٠ أيام</td></tr>
-<tr><td class="k">التزهير والعقد</td><td>أمراض الأزهار، الحشرات الثاقبة الماصة</td><td>مادة آمنة على النحل، ويفضل رش مسائي</td><td>٧–١٠ أيام</td></tr>
-<tr><td class="k">الإثمار ونمو الثمار</td><td>لفحة الثمار، ديدان الثمار، التوتا، الأكاروس</td><td>جهازي مع تبديل المجموعة كل رشة</td><td>٥–٧ أيام عند الإصابة</td></tr>
-<tr><td class="k">قبل الحصاد</td><td>حماية الثمرة مع احترام فترة الأمان</td><td>مادة قصيرة فترة الأمان فقط</td><td>حسب البطاقة</td></tr>
-<tr><td class="k">بعد آخر جمع</td><td>تنظيف الموسم وبقايا الإصابة</td><td>مش رش: إزالة بقايا وتشميس</td><td>—</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الشتل والنمو الخضري</b><i>أعفان الجذور، موت البادرات، الحشرات الماصة الأولى</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>نوع المبيد</b><span>وقائي ملامس + معاملة تربة عند اللزوم</span></div><div class="ct-f"><b>الفاصل</b><span>١٠–١٤ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>قبل التزهير</b><i>الندوة، التبقع، المن، الذبابة البيضاء</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>نوع المبيد</b><span>وقائي ملامس وتبديل مع جهازي</span></div><div class="ct-f"><b>الفاصل</b><span>٧–١٠ أيام</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>التزهير والعقد</b><i>أمراض الأزهار، الحشرات الثاقبة الماصة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>نوع المبيد</b><span>مادة آمنة على النحل، ويفضل رش مسائي</span></div><div class="ct-f"><b>الفاصل</b><span>٧–١٠ أيام</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>الإثمار ونمو الثمار</b><i>لفحة الثمار، ديدان الثمار، التوتا، الأكاروس</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>نوع المبيد</b><span>جهازي مع تبديل المجموعة كل رشة</span></div><div class="ct-f"><b>الفاصل</b><span>٥–٧ أيام عند الإصابة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>قبل الحصاد</b><i>حماية الثمرة مع احترام فترة الأمان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>نوع المبيد</b><span>مادة قصيرة فترة الأمان فقط</span></div><div class="ct-f"><b>الفاصل</b><span>حسب البطاقة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>بعد آخر جمع</b><i>تنظيف الموسم وبقايا الإصابة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>نوع المبيد</b><span>مش رش: إزالة بقايا وتشميس</span></div><div class="ct-f"><b>الفاصل</b><span>—</span></div></div></details></div>
 <div class="warn"><b>المرحلة مش التاريخ:</b> الجدول بيتحرك مع الزراعة والجو. اللي بيزرع متأخر بيمشي على نفس المراحل بتواريخ مختلفة.</div>
 <div class="src">الجدول ترتيب عملي للموسم. المستحضر نفسه ومعدله وفترة أمانه من توصيات لجنة المبيدات ٢٠٢٦، والأمثلة في صفحة ٤١.</div>
 <div class="box"><div class="t">نافذة المرحلة</div><p>كل مرحلة ليها وقتها. لو فاتتك، متعوّضهاش برشة أقوى — غيّر ترتيب الرشة اللي بعدها، وزوّد الفحص.</p></div></section>
@@ -265,27 +375,12 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <div class="warn"><b>علامة إن الفاصل غلط:</b> الإصابة بترجع بعد ٣–٤ أيام بنفس الشكل. المشكلة إما فاصل قصير، أو مادة مش مناسبة، أو تغطية ناقصة.</div></section>
 <section class="sec"><h1>برنامج طماطم نموذجي</h1>
 <p class="lead">ست رشات على الموسم، كل واحدة بمادة ومجموعة مختلفة، وكل الأرقام من توصيات ٢٠٢٦.</p>
-<table>
-<tr><th style="width:9%">الرشة</th><th style="width:20%">المشكلة</th><th style="width:24%">المستحضر</th><th style="width:20%">المعدل</th><th style="width:9%">المجموعة</th><th style="width:9%">فترة الأمان</th><th style="width:9%">صفحة</th></tr>
-<tr><td class="k">١</td><td>وقائي — لفحة</td><td>ترايدكس WP ٨٠ (مانكوزيب)</td><td>٢٥٠ جم / ١٠٠ لتر</td><td>M3</td><td>١٤ يوم</td><td>٨٧</td></tr>
-<tr><td class="k">٢</td><td>لفحة متأخرة</td><td>أتامون SC ٣٢٫٥ (أزوكسيستروبين + ديفينوكونازول)</td><td>٧٥ سم٣ / ١٠٠ لتر</td><td>11 + 3</td><td>١٤ يوم</td><td>٨٨</td></tr>
-<tr><td class="k">٣</td><td>توتا أبسليوتا</td><td>رادينت SC ١٢ (سبينيتورام)</td><td>١٠٠ سم / ٣ فدان</td><td>5</td><td>٥ أيام</td><td>٧٠</td></tr>
-<tr><td class="k">٤</td><td>ذبابة بيضاء</td><td>موسبيالن SP ٢٠ (أسيتامبريد)</td><td>٢٥ جم / ١٠٠ لتر</td><td>4A</td><td>يوم واحد</td><td>٦٧</td></tr>
-<tr><td class="k">٥</td><td>ندوة مبكرة</td><td>سكور EC ٢٥ (ديفينوكونازول)</td><td>٥٠ سم٣ / ١٠٠ لتر</td><td>3</td><td>٢٠ يوم</td><td>٨٤</td></tr>
-<tr><td class="k">٦</td><td>ديدان الثمار</td><td>كوراجن SC ٢٠ (كلورانترانيليبرول)</td><td>٦٠ سم / ٣ فدان</td><td>28</td><td>٧ أيام</td><td>٧٠</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>١</b><i>وقائي — لفحة · ٢٥٠ جم / ١٠٠ لتر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستحضر</b><span>ترايدكس WP ٨٠ (مانكوزيب)</span></div><div class="ct-f"><b>المجموعة</b><span>M3</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٤ يوم</span></div><div class="ct-f"><b>صفحة</b><span>٨٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٢</b><i>لفحة متأخرة · ٧٥ سم٣ / ١٠٠ لتر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستحضر</b><span>أتامون SC ٣٢٫٥ (أزوكسيستروبين + ديفينوكونازول)</span></div><div class="ct-f"><b>المجموعة</b><span>11 + 3</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٤ يوم</span></div><div class="ct-f"><b>صفحة</b><span>٨٨</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٣</b><i>توتا أبسليوتا · ١٠٠ سم / ٣ فدان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستحضر</b><span>رادينت SC ١٢ (سبينيتورام)</span></div><div class="ct-f"><b>المجموعة</b><span>5</span></div><div class="ct-f"><b>فترة الأمان</b><span>٥ أيام</span></div><div class="ct-f"><b>صفحة</b><span>٧٠</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٤</b><i>ذبابة بيضاء · ٢٥ جم / ١٠٠ لتر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستحضر</b><span>موسبيالن SP ٢٠ (أسيتامبريد)</span></div><div class="ct-f"><b>المجموعة</b><span>4A</span></div><div class="ct-f"><b>فترة الأمان</b><span>يوم واحد</span></div><div class="ct-f"><b>صفحة</b><span>٦٧</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٥</b><i>ندوة مبكرة · ٥٠ سم٣ / ١٠٠ لتر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستحضر</b><span>سكور EC ٢٥ (ديفينوكونازول)</span></div><div class="ct-f"><b>المجموعة</b><span>3</span></div><div class="ct-f"><b>فترة الأمان</b><span>٢٠ يوم</span></div><div class="ct-f"><b>صفحة</b><span>٨٤</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٦</b><i>ديدان الثمار · ٦٠ سم / ٣ فدان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المستحضر</b><span>كوراجن SC ٢٠ (كلورانترانيليبرول)</span></div><div class="ct-f"><b>المجموعة</b><span>28</span></div><div class="ct-f"><b>فترة الأمان</b><span>٧ أيام</span></div><div class="ct-f"><b>صفحة</b><span>٧٠</span></div></div></details></div>
 <div class="src">المصدر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة، طبعة ٢٠٢٦. الأرقام والمعدلات وفترات الأمان منقولة كما هي، ورقم الصفحة مكتوب لكل صف. أرقام المجموعات حسب تصنيف FRAC وIRAC.</div>
 <div class="warn"><b>البرنامج ده ترتيب، مش وصفة تتنسخ.</b> اللفحة المبكرة في الرشة ٥ بعد الرشة ٢ بمعنى إنك لو رششت ديفينوكونازول في ٢ مش ترشه تاني في ٥ — بدّله بمجموعة تانية من الكتاب. والرشة ٤ بفترة أمان يوم واحد تتحط قريب من الجمع، مش في نص الموسم.</div></section>
 <section class="sec"><h1>العد التنازلي</h1>
 <p class="lead">فترة الأمان مش رقم على العلبة، هي تاريخ. بتتحسب من يوم الحصاد اللي انت مخططه، للخلف.</p>
-<table>
-<tr><th style="width:26%">آخر رشة بفترة أمان</th><th style="width:37%">آخر يوم مسموح للرش قبل الحصاد</th><th style="width:37%">لو الحصاد اتقدّم</th></tr>
-<tr><td class="k">٢٠ يوم</td><td>قبل الحصاد بعشرين يوم كامل</td><td>الرشة دي اتلغت، والمحصول مش جاهز للجمع</td></tr>
-<tr><td class="k">١٤ يوم</td><td>قبل الحصاد بأسبوعين</td><td>متجمعش قبل ميعادها، مهما كان السعر</td></tr>
-<tr><td class="k">٧ أيام</td><td>قبل الحصاد بأسبوع</td><td>استنى الأسبوع، والبديل رشة أقصر فترة أمان</td></tr>
-<tr><td class="k">٣ أيام</td><td>قبل الحصاد بثلاثة أيام</td><td>ينفع، بشرط الحساب باليوم مش بالساعة</td></tr>
-<tr><td class="k">يوم واحد</td><td>قبل الحصاد بـ٢٤ ساعة</td><td>للضرورة، ومع متابعة المتبقيات</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٢٠ يوم</b><i>قبل الحصاد بعشرين يوم كامل</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو الحصاد اتقدّم</b><span>الرشة دي اتلغت، والمحصول مش جاهز للجمع</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>١٤ يوم</b><i>قبل الحصاد بأسبوعين</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو الحصاد اتقدّم</b><span>متجمعش قبل ميعادها، مهما كان السعر</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٧ أيام</b><i>قبل الحصاد بأسبوع</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو الحصاد اتقدّم</b><span>استنى الأسبوع، والبديل رشة أقصر فترة أمان</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>٣ أيام</b><i>قبل الحصاد بثلاثة أيام</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو الحصاد اتقدّم</b><span>ينفع، بشرط الحساب باليوم مش بالساعة</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>يوم واحد</b><i>قبل الحصاد بـ٢٤ ساعة</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو الحصاد اتقدّم</b><span>للضرورة، ومع متابعة المتبقيات</span></div></div></details></div>
 <h2>طريقة الحساب</h2>
 <ul>
 <li><b>اكتب تاريخ الحصاد المتوقع أول حاجة</b>، وبعده اطرح فترة أمان كل مادة هتستخدمها.</li>
@@ -296,15 +391,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <div class="field"><div class="t">كلام من الحقل</div><p>«الفلاح اللي بيحسب فترة الأمان بيكسب مرة واحدة. اللي بيستعجل بيكسب يوم ويخسر الموسم.»</p></div></section>
 <section class="sec"><h1>خطة مكتوبة</h1>
 <p class="lead">دي الورقة اللي تتكتب قبل الموسم. صف لكل رشة، والعمود الأخير هو اللي بيتكتب بعد الرش.</p>
-<table>
-<tr><th style="width:7%">#</th><th style="width:17%">التاريخ</th><th style="width:20%">المشكلة</th><th style="width:26%">المستحضر والمعدل</th><th style="width:13%">المجموعة</th><th style="width:17%">فترة الأمان</th></tr>
-<tr><td class="k">١</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٢</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٣</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٤</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٥</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٦</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٢</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٣</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٤</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٥</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٦</b><i></i></span></div></div></div>
 <h2>قبل ما تقفل الخطة</h2>
 <ul>
 <li>كل مادة اتكررت مرتين ورا بعض؟ بدّلها بمجموعة تانية.</li>
@@ -351,4 +438,30 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <script src="js/hit.js?v=1" defer></script>
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
 <script src="js/hg-mini.js?v=1" defer></script>
-</body></html>
+<script>(function(){
+function kill(){document.querySelectorAll('body *').forEach(function(el){
+ if(el.closest('.ct-body')||el.closest('.hg')||el.tagName==='IMG'||el.tagName==='SVG')return;
+ var bg=getComputedStyle(el).backgroundColor,m=bg.match(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/);
+ if(!m)return;var r=+m[1],g=+m[2],b=+m[3],a=m[4]===undefined?1:+m[4];
+ if(a>0.15&&r>195&&g>190&&b>175){el.style.setProperty('background-color','transparent','important');el.style.setProperty('background-image','none','important');}
+});}
+if(document.readyState!=='loading')kill();else document.addEventListener('DOMContentLoaded',kill);
+setTimeout(kill,700);setTimeout(kill,1800);})();</script><style id="fx-text-pass">
+.gal-card{background:rgba(0,0,0,.34)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important}
+.gal-card b,.gal-card span,.gal-card .t,.gal-card .t b,.gal-card .t span{color:#fff!important}
+.gal-chip{background:rgba(0,0,0,.30)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important}
+.gal-chip i{color:rgba(255,255,255,.85)!important}
+.gal-chip.on{background:rgba(255,255,255,.94)!important;border-color:#fff!important;color:#0b2e22!important}
+.gal-chip.on i{color:#20463a!important}
+#g-count{color:#fff!important}
+#g-q{background:rgba(0,0,0,.32)!important;border-color:rgba(255,255,255,.35)!important;color:#fff!important}
+#g-q::placeholder{color:rgba(255,255,255,.88)!important}
+.pl{background:rgba(0,0,0,.30)!important;border-color:rgba(255,255,255,.28)!important;color:#fff!important}
+.pl.on{background:rgba(255,255,255,.94)!important;border-color:#fff!important;color:#0b2e22!important}
+.ct-t i,.ct-sum i,.ct-t span i{color:#fff!important}
+select{background:rgba(0,0,0,.34)!important;color:#fff!important;border-color:rgba(255,255,255,.30)!important}
+option{background:#0b2e22!important;color:#fff!important}
+a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
+.tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
+</style>
+<script src="js/fx-text.js?v=16" defer></script></body></html>

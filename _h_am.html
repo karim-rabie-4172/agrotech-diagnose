@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
+
+<script src="js/pageface.js?v=567"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أمراض المحاصيل بالصور — الأعراض والمكافحة والمبيدات | اجرو تيك</title>
+<meta property="og:site_name" content="اجرو تيك جروب">
+<meta property="og:title" content="أمراض المحاصيل بالصور — الأعراض والمكافحة والمبيدات | اجرو تيك">
+
+<meta name="description" content="أمراض المحاصيل الفطرية والبكتيرية والفيروسية: صورة المرض، الأعراض، المكافحة، والمستحضر المسجّل بالجرعة وفترة الأمان — ٢٠٥٩ بطاقة تشخيص.">
+<link rel="canonical" href="https://agrotech-diagnose.pages.dev/amrad.html">
+<meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="اجرو تيك">
+<link rel="manifest" href="/manifest.json?v=570">
+<meta property="og:image" content="https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="اجرو تيك جروب">
+<meta name="twitter:image" content="https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg">
+<link rel="icon" href="/favicon-2026.ico?v=570" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/icons/agrotech-32-2026.png?v=570">
+<link rel="icon" type="image/svg+xml" href="/icons/agrotech-icon-2026.svg?v=570">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/agrotech-180-2026.png?v=570">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<script src="js/agro-search.js?v=567"></script>
+<script>
+(function(){
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function boot(){
+    var AS=window.AgroSearch; if(!AS) return setTimeout(boot,150);
+    AS.load().then(function(){
+      var box=document.getElementById('d-all'); if(!box) return;
+      var sp=new URLSearchParams(location.search);
+      if(sp.get('q')||sp.get('d')) { box.innerHTML=''; return; }
+      var list=AS.pestIndex().slice().sort(function(a,b){ return b.cropCount-a.cropCount||b.n-a.n });
+      var html='<div class="rate-head"><h3>كل الأمراض والآفات</h3><span>'+list.length+'</span></div><div class="prod-grid">';
+      list.forEach(function(e){
+        var img=e.img?'<img class="prod-img" src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" decoding="async">':'';
+        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(e.name)+'">'+img
+          +'<div class="prod-top"><b>'+esc(e.name)+'</b><span class="prod-use">'+e.n+' مبيد</span></div>'
+          +'<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+e.cropCount+' محصول</div>'
+          +'<div class="prod-active">'+esc(e.cropList.slice(0,4).map(function(c){return c.name}).join(' · '))+'</div>'
+          +'</a>';
+      });
+      html+='</div>';
+      box.innerHTML=html;
+      (function(){
+        var grid=box.querySelector('.prod-grid'); if(!grid) return;
+        var cards=grid.querySelectorAll('.prod');
+        if(cards.length<2) return;
+        for(var i=1;i<cards.length;i++) cards[i].style.display='none';
+        var btn=document.createElement('button');
+        btn.type='button'; btn.className='view';
+        btn.style.cssText='display:block;width:100%;margin:16px 0 0;padding:14px;font-size:15px;font-weight:800';
+        btn.textContent='عرض باقي الأمراض ('+(cards.length-1)+')';
+        btn.addEventListener('click',function(){
+          var open=cards[1].style.display==='none';
+          for(var i=1;i<cards.length;i++) cards[i].style.display = open?'':'none';
+          btn.textContent = open ? 'إخفاء باقي الأمراض' : 'عرض باقي الأمراض ('+(cards.length-1)+')';
+        });
+        grid.parentNode.insertBefore(btn, grid.nextSibling);
+      })();
+    });
+  }
+
+  boot();
+})();
+</script>
+
+<style id="am-nav-css">
+#am-nav{margin:14px 0 26px;font-family:inherit}
+#am-nav .nv-crumbs{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0 0 12px;font-size:13px;font-weight:800;color:#4a5b53}
+#am-nav .nv-crumbs button{border:0;background:#eef3ee;color:#14503a;font:inherit;font-weight:900;border-radius:999px;padding:5px 12px;cursor:pointer}
+#am-nav .nv-crumbs span.sep{color:#9aa8a1}
+#am-nav .nv-back{display:inline-flex;align-items:center;gap:6px;border:1.5px solid #dcd7c6;background:#fff;color:#0b2e22;font:inherit;font-weight:900;border-radius:12px;padding:8px 14px;cursor:pointer;margin:0 0 12px}
+#am-nav .nv-title{font-size:16px;font-weight:900;color:#0b2e22;margin:0 0 10px;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+#am-nav .nv-grid{display:grid;gap:10px}
+#am-nav .nv-grid.g1{grid-template-columns:repeat(2,minmax(0,1fr))}
+#am-nav .nv-grid.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+#am-nav .nv-grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#am-nav .nv-grid.g4{grid-template-columns:1fr}
+#am-nav .nv-b{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:56px;border:1.5px solid #dcd7c6;background:#fff;border-radius:14px;padding:10px 12px;font:inherit;font-size:14px;font-weight:900;color:#0b2e22;cursor:pointer;text-align:right;box-shadow:0 1px 2px rgba(11,46,34,.06)}
+#am-nav .nv-b:active{transform:scale(.99)}
+#am-nav .nv-b .nm{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#am-nav .nv-b .ct{font-size:12px;font-weight:800;color:#4a5b53;background:#f2f4ee;border-radius:999px;padding:2px 8px;flex:0 0 auto}
+#am-nav .nv-b.big{flex-direction:column;align-items:flex-start;justify-content:center;min-height:88px;font-size:16px}
+#am-nav .nv-b.big .ct{align-self:flex-end}
+#am-nav .nv-b.dz{justify-content:flex-start}
+#am-nav .nv-note{font-size:12.5px;color:#6b7a72;font-weight:800;margin:10px 0 0}
+@media(max-width:400px){#am-nav .nv-grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style>
+<style>
+.agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
+.agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
+.agback svg{width:13px;height:13px}
+.hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
+@media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
+</style><style>
+/* هيدر ثابت في كل الصفحات */
+header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
+.hd .wrap,.hd-top,.hd-nav,.row{position:relative}
+@media(max-width:600px){header.hd,header.hd-v3,.hd{position:sticky;top:0}}
+</style><style>
+/* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
+form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
+</style><link rel="stylesheet" href="search-glass.css?v=1">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-J0T9DHT8CJ');
+</script>
+<meta property="og:url" content="https://agrotech-diagnose.pages.dev/amrad.html">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index,follow,max-image-preview:large">
+
+<!--seo-ld-->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","@id":"https://agrotech-diagnose.pages.dev/amrad.html#collection","name":"أمراض المحاصيل بالصور — الأعراض والمكافحة والمبيدات | اجرو تيك","description":"أمراض المحاصيل الفطرية والبكتيرية والفيروسية: صورة المرض، الأعراض، المكافحة، والمستحضر المسجّل بالجرعة وفترة الأمان — ٢٠٥٩ بطاقة تشخيص.","url":"https://agrotech-diagnose.pages.dev/amrad.html","inLanguage":"ar","isPartOf":{"@id":"https://agrotech-diagnose.pages.dev/#website"},"mainEntity":{"@type":"ItemList","name":"أمراض المحاصيل","numberOfItems":175,"itemListElement":[{"@type":"ListItem","position":1,"name":"حفار ساق التفاح","url":"https://agrotech-diagnose.pages.dev/disease-apple-apple-stem-borer.html"},{"@type":"ListItem","position":2,"name":"(الأطوار المتحركة) الأكاروس الأحمر الأوروبى في التفاح","url":"https://agrotech-diagnose.pages.dev/disease-apple-european-red-mite-mobile.html"},{"@type":"ListItem","position":3,"name":"(البيض الشتوى) الأكاروس الأحمر الأوروبى في التفاح","url":"https://agrotech-diagnose.pages.dev/disease-apple-european-red-mite-winter-eggs.html"},{"@type":"ListItem","position":4,"name":"الجرب في التفاح","url":"https://agrotech-diagnose.pages.dev/disease-apple-scab.html"},{"@type":"ListItem","position":5,"name":"من التفاح الصوفى","url":"https://agrotech-diagnose.pages.dev/disease-apple-woolly-apple-aphid.html"},{"@type":"ListItem","position":6,"name":"نيماتودا تعقد الجذور في الموز","url":"https://agrotech-diagnose.pages.dev/disease-banana-root-knot-nematode.html"},{"@type":"ListItem","position":7,"name":"تبقع الأوراق في الفاصوليا","url":"https://agrotech-diagnose.pages.dev/disease-beans-leaf-spot.html"},{"@type":"ListItem","position":8,"name":"صانعات الأنفاق في الفاصوليا","url":"https://agrotech-diagnose.pages.dev/disease-beans-leafminer.html"},{"@type":"ListItem","position":9,"name":"الصدأ في الفاصوليا","url":"https://agrotech-diagnose.pages.dev/disease-beans-rust.html"},{"@type":"ListItem","position":10,"name":"ابو دقيق الكرنب في البروكلي","url":"https://agrotech-diagnose.pages.dev/disease-broccoli-cabbage-white.html"},{"@type":"ListItem","position":11,"name":"ابو دقيق الكرنب","url":"https://agrotech-diagnose.pages.dev/disease-cabbage-cabbage-white.html"},{"@type":"ListItem","position":12,"name":"الفراشه ذات الظهر الماسى في الكرنب","url":"https://agrotech-diagnose.pages.dev/disease-cabbage-diamondback-moth.html"},{"@type":"ListItem","position":13,"name":"البياض الزغبى في الكرنب","url":"https://agrotech-diagnose.pages.dev/disease-cabbage-downy-mildew.html"},{"@type":"ListItem","position":14,"name":"البياض الدقيقى في الكرنب","url":"https://agrotech-diagnose.pages.dev/disease-cabbage-powdery-mildew.html"},{"@type":"ListItem","position":15,"name":"اعفان الجذور وموت البادرات في الكرنب","url":"https://agrotech-diagnose.pages.dev/disease-cabbage-root-rot-damping-off.html"},{"@type":"ListItem","position":16,"name":"لفحة الساق الصمغية في الكنتالوب","url":"https://agrotech-diagnose.pages.dev/disease-cantaloupe-gummy-stem-blight.html"},{"@type":"ListItem","position":17,"name":"ذباب المقات في الكنتالوب","url":"https://agrotech-diagnose.pages.dev/disease-cantaloupe-pumpkin-fruit-fly.html"},{"@type":"ListItem","position":18,"name":"البياض الدقيقى في الجزر","url":"https://agrotech-diagnose.pages.dev/disease-carrot-powdery-mildew.html"},{"@type":"ListItem","position":19,"name":"نيماتودا تعقد الجذور في الجزر","url":"https://agrotech-diagnose.pages.dev/disease-carrot-root-knot-nematode.html"},{"@type":"ListItem","position":20,"name":"العفن الأبيض الاسكلروتينى في القرنبيط","url":"https://agrotech-diagnose.pages.dev/disease-cauliflower-sclerotinia-white-rot.html"},{"@type":"ListItem","position":21,"name":"الذبابة البيضاء في القرنبيط","url":"https://agrotech-diagnose.pages.dev/disease-cauliflower-whitefly.html"},{"@type":"ListItem","position":22,"name":"اكاروس الموالح الاحمر","url":"https://agrotech-diagnose.pages.dev/disease-citrus-citrus-red-mite.html"},{"@type":"ListItem","position":23,"name":"اكاروس صدأ الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-citrus-rust-mite.html"},{"@type":"ListItem","position":24,"name":"التصمغ في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-gummosis.html"},{"@type":"ListItem","position":25,"name":"صانعات الأنفاق في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-leafminer.html"},{"@type":"ListItem","position":26,"name":"الأشنشة في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-lichens.html"},{"@type":"ListItem","position":27,"name":"عفن السرة في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-navel-end-rot.html"},{"@type":"ListItem","position":28,"name":"صور من الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-photos.html"},{"@type":"ListItem","position":29,"name":"أعفان الثمار بعد الجمع في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-post-harvest-fruit-rot.html"},{"@type":"ListItem","position":30,"name":"نيماتودا التدهور البطئ (في الغرس الحديث) في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-slow-decline-nematode-new-planting.html"},{"@type":"ListItem","position":31,"name":"نيماتودا التدهور البطئ (في الأشجار المثمرة) في الموالح","url":"https://agrotech-diagnose.pages.dev/disease-citrus-slow-decline-nematode.html"},{"@type":"ListItem","position":32,"name":"ديدان اللوز في القطن","url":"https://agrotech-diagnose.pages.dev/disease-cotton-cotton-bollworms.html"},{"@type":"ListItem","position":33,"name":"دودة ورق القطن","url":"https://agrotech-diagnose.pages.dev/disease-cotton-cotton-leafworm.html"},{"@type":"ListItem","position":34,"name":"المن في اللوبيا","url":"https://agrotech-diagnose.pages.dev/disease-cowpea-aphids.html"},{"@type":"ListItem","position":35,"name":"دودة قرون اللوبيا","url":"https://agrotech-diagnose.pages.dev/disease-cowpea-cowpea-pod-borer.html"},{"@type":"ListItem","position":36,"name":"موت البادرات في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-1.html"},{"@type":"ListItem","position":37,"name":"فيروسات القرعيات في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-10.html"},{"@type":"ListItem","position":38,"name":"البياض الزغبي في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-2.html"},{"@type":"ListItem","position":39,"name":"البياض الدقيقي في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-3.html"},{"@type":"ListItem","position":40,"name":"اللفحة الصمغية للساق في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-4.html"},{"@type":"ListItem","position":41,"name":"أنثراكنوز الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-5.html"},{"@type":"ListItem","position":42,"name":"العفن الرمادي في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-6.html"},{"@type":"ListItem","position":43,"name":"التبقع الزاوي البكتيري في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-7.html"},{"@type":"ListItem","position":44,"name":"الذبول الفيوزاريومي في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-8.html"},{"@type":"ListItem","position":45,"name":"أعفان الجذور في الخيار","url":"https://agrotech-diagnose.pages.dev/disease-cucumber-9.html"},{"@type":"ListItem","position":46,"name":"ابو دقيق السايكس في نخيل السايكس","url":"https://agrotech-diagnose.pages.dev/disease-cycadpalm-cycad-butterfly.html"},{"@type":"ListItem","position":47,"name":"أكاروس غبار النخيل","url":"https://agrotech-diagnose.pages.dev/disease-datepalm-palm-dust-mite.html"},{"@type":"ListItem","position":48,"name":"سوسة النخيل الحمراء","url":"https://agrotech-diagnose.pages.dev/disease-datepalm-red-palm-weevil.html"},{"@type":"ListItem","position":49,"name":"موت البادرات في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-1.html"},{"@type":"ListItem","position":50,"name":"فيروسات الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-10.html"},{"@type":"ListItem","position":51,"name":"الذبول الفرتيسيليومي في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-2.html"},{"@type":"ListItem","position":52,"name":"الذبول الفيوزاريومي في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-3.html"},{"@type":"ListItem","position":53,"name":"لفحة الفوموبسيس في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-4.html"},{"@type":"ListItem","position":54,"name":"اللفحة المبكرة في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-5.html"},{"@type":"ListItem","position":55,"name":"البياض الدقيقي في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-6.html"},{"@type":"ListItem","position":56,"name":"العفن الرمادي في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-7.html"},{"@type":"ListItem","position":57,"name":"أعفان الجذور في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-8.html"},{"@type":"ListItem","position":58,"name":"الذبول البكتيري في الباذنجان","url":"https://agrotech-diagnose.pages.dev/disease-eggplant-9.html"},{"@type":"ListItem","position":59,"name":"التبقع البنى في الفول البلدي","url":"https://agrotech-diagnose.pages.dev/disease-faba-brown-leaf-spot.html"},{"@type":"ListItem","position":60,"name":"البياض الزغبى في الثوم","url":"https://agrotech-diagnose.pages.dev/disease-garlic-downy-mildew.html"},{"@type":"ListItem","position":61,"name":"اكاروس جفاف رؤوس الثوم","url":"https://agrotech-diagnose.pages.dev/disease-garlic-garlic-dry-bulb-mite.html"},{"@type":"ListItem","position":62,"name":"مرض الصدأ فى الثوم","url":"https://agrotech-diagnose.pages.dev/disease-garlic-garlic-rust.html"},{"@type":"ListItem","position":63,"name":"التربس في الثوم","url":"https://agrotech-diagnose.pages.dev/disease-garlic-thrips.html"},{"@type":"ListItem","position":64,"name":"البياض الزغبى في العنب","url":"https://agrotech-diagnose.pages.dev/disease-grape-downy-mildew.html"},{"@type":"ListItem","position":65,"name":"ذباب الفاكهة في العنب","url":"https://agrotech-diagnose.pages.dev/disease-grape-fruit-fly.html"},{"@type":"ListItem","position":66,"name":"أعفان الثمار في العنب","url":"https://agrotech-diagnose.pages.dev/disease-grape-fruit-rot.html"},{"@type":"ListItem","position":67,"name":"دودة ثمار العنب","url":"https://agrotech-diagnose.pages.dev/disease-grape-grape-berry-moth.html"},{"@type":"ListItem","position":68,"name":"البياض الدقيقى في العنب","url":"https://agrotech-diagnose.pages.dev/disease-grape-powdery-mildew.html"},{"@type":"ListItem","position":69,"name":"التربس في العنب","url":"https://agrotech-diagnose.pages.dev/disease-grape-thrips.html"},{"@type":"ListItem","position":70,"name":"الحلم المبطط على ثمار الجوافة","url":"https://agrotech-diagnose.pages.dev/disease-guava-guava-flat-mite.html"},{"@type":"ListItem","position":71,"name":"تبقع الأوراق في الجوافة","url":"https://agrotech-diagnose.pages.dev/disease-guava-leaf-spot.html"},{"@type":"ListItem","position":72,"name":"البياض الدقيقى في الكركديه","url":"https://agrotech-diagnose.pages.dev/disease-hibiscus-powdery-mildew.html"},{"@type":"ListItem","position":73,"name":"دودة ورق القطن في كوسة اللب","url":"https://agrotech-diagnose.pages.dev/disease-kousa-lub-cotton-leafworm.html"},{"@type":"ListItem","position":74,"name":"موت البادرات في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-1.html"},{"@type":"ListItem","position":75,"name":"حروف الأوراق المحروقة في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-10.html"},{"@type":"ListItem","position":76,"name":"البياض الزغبي في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-2.html"},{"@type":"ListItem","position":77,"name":"العفن الرمادي في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-3.html"},{"@type":"ListItem","position":78,"name":"التصلب الأبيض في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-4.html"},{"@type":"ListItem","position":79,"name":"أعفان الجذور في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-5.html"},{"@type":"ListItem","position":80,"name":"اللفحة السفلية في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-6.html"},{"@type":"ListItem","position":81,"name":"التبقع الورقي في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-7.html"},{"@type":"ListItem","position":82,"name":"العفن البكتيري الطري في الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-8.html"},{"@type":"ListItem","position":83,"name":"فيروسات الخس","url":"https://agrotech-diagnose.pages.dev/disease-lettuce-9.html"},{"@type":"ListItem","position":84,"name":"دودة الحشد الخريفية في الذرة","url":"https://agrotech-diagnose.pages.dev/disease-maize-fall-armyworm.html"},{"@type":"ListItem","position":85,"name":"ثاقبات الذرة","url":"https://agrotech-diagnose.pages.dev/disease-maize-maize-stem-borers.html"},{"@type":"ListItem","position":86,"name":"(الأنثراكنوز) لفحة الأزهار في المانجو","url":"https://agrotech-diagnose.pages.dev/disease-mango-anthracnose-blossom-blight.html"},{"@type":"ListItem","position":87,"name":"نقص الكالسيوم في المانجو","url":"https://agrotech-diagnose.pages.dev/disease-mango-calcium.html"},{"@type":"ListItem","position":88,"name":"البق الدقيقي في المانجو","url":"https://agrotech-diagnose.pages.dev/disease-mango-mealybug.html"},{"@type":"ListItem","position":89,"name":"البياض الدقيقي في المانجو","url":"https://agrotech-diagnose.pages.dev/disease-mango-powdery-mildew.html"},{"@type":"ListItem","position":90,"name":"الحشرات القشرية في المانجو","url":"https://agrotech-diagnose.pages.dev/disease-mango-scale-insects.html"},{"@type":"ListItem","position":91,"name":"العفن الهبابي في المانجو","url":"https://agrotech-diagnose.pages.dev/disease-mango-sooty-mold.html"},{"@type":"ListItem","position":92,"name":"البياض الدقيقي في البطيخ والشمام","url":"https://agrotech-diagnose.pages.dev/disease-melon-watermelon-powdery-mildew.html"},{"@type":"ListItem","position":93,"name":"نيماتودا تعقد الجذور في البامية","url":"https://agrotech-diagnose.pages.dev/disease-okra-root-knot-nematode.html"},{"@type":"ListItem","position":94,"name":"دودة اللوز الشوكية في البامية","url":"https://agrotech-diagnose.pages.dev/disease-okra-spiny-bollworm.html"},{"@type":"ListItem","position":95,"name":"تبقع الأوراق في الزيتون","url":"https://agrotech-diagnose.pages.dev/disease-olive-leaf-spot.html"},{"@type":"ListItem","position":96,"name":"دودة أوراق الزيتون","url":"https://agrotech-diagnose.pages.dev/disease-olive-olive-leaf-moth.html"},{"@type":"ListItem","position":97,"name":"الحشرات القشرية في الزيتون","url":"https://agrotech-diagnose.pages.dev/disease-olive-scale-insects.html"},{"@type":"ListItem","position":98,"name":"مرض الجذر القرنفلى في البصل","url":"https://agrotech-diagnose.pages.dev/disease-onion-clubroot.html"},{"@type":"ListItem","position":99,"name":"العفن الأبيض في الثوم والبصل","url":"https://agrotech-diagnose.pages.dev/disease-onion-garlic-white-rot.html"},{"@type":"ListItem","position":100,"name":"اللطعة الأرجوانية في البصل","url":"https://agrotech-diagnose.pages.dev/disease-onion-purple-blotch.html"},{"@type":"ListItem","position":101,"name":"العفن الأبيض في البصل","url":"https://agrotech-diagnose.pages.dev/disease-onion-white-rot.html"},{"@type":"ListItem","position":102,"name":"لفحة الأسكوكيتا في البسلة","url":"https://agrotech-diagnose.pages.dev/disease-pea-ascochyta-blight.html"},{"@type":"ListItem","position":103,"name":"البياض الدقيقي في البسلة","url":"https://agrotech-diagnose.pages.dev/disease-pea-powdery-mildew.html"},{"@type":"ListItem","position":104,"name":"الصدأ في البسلة","url":"https://agrotech-diagnose.pages.dev/disease-pea-rust.html"},{"@type":"ListItem","position":105,"name":"العفن البنى في الخوخ","url":"https://agrotech-diagnose.pages.dev/disease-peach-brown-rot.html"},{"@type":"ListItem","position":106,"name":"تجعد أوراق الخوخ","url":"https://agrotech-diagnose.pages.dev/disease-peach-peach-leaf-curl.html"},{"@type":"ListItem","position":107,"name":"صدأ الخوخ","url":"https://agrotech-diagnose.pages.dev/disease-peach-peach-rust.html"},{"@type":"ListItem","position":108,"name":"العنكبوت الأحمر في الخوخ","url":"https://agrotech-diagnose.pages.dev/disease-peach-spider-mite.html"},{"@type":"ListItem","position":109,"name":"أعفان الثمار في الفول السوداني","url":"https://agrotech-diagnose.pages.dev/disease-peanut-fruit-rot.html"},{"@type":"ListItem","position":110,"name":"تبقع الأوراق في الفول السوداني","url":"https://agrotech-diagnose.pages.dev/disease-peanut-leaf-spot.html"},{"@type":"ListItem","position":111,"name":"نيماتودا تعقد الجذور في الفول السوداني","url":"https://agrotech-diagnose.pages.dev/disease-peanut-root-knot-nematode.html"},{"@type":"ListItem","position":112,"name":"اللفحة النارية في الكمثرى","url":"https://agrotech-diagnose.pages.dev/disease-pear-fire-blight.html"},{"@type":"ListItem","position":113,"name":"الأشنات في الكمثرى","url":"https://agrotech-diagnose.pages.dev/disease-pear-lichens.html"},{"@type":"ListItem","position":114,"name":"الحشرات القشرية في الكمثرى","url":"https://agrotech-diagnose.pages.dev/disease-pear-scale-insects.html"},{"@type":"ListItem","position":115,"name":"البياض الدقيقي في الفلفل","url":"https://agrotech-diagnose.pages.dev/disease-pepper-powdery-mildew.html"},{"@type":"ListItem","position":116,"name":"التربس في الفلفل","url":"https://agrotech-diagnose.pages.dev/disease-pepper-thrips.html"},{"@type":"ListItem","position":117,"name":"الفلفل: الصدا الأبيض وحشرات","url":"https://agrotech-diagnose.pages.dev/disease-pepper-white-rust.html"},{"@type":"ListItem","position":118,"name":"البق الدقيقي في الرمان","url":"https://agrotech-diagnose.pages.dev/disease-pomegranate-mealybug.html"},{"@type":"ListItem","position":119,"name":"أبو دقيق الرمان","url":"https://agrotech-diagnose.pages.dev/disease-pomegranate-pomegranate-fruit-butterfly.html"},{"@type":"ListItem","position":120,"name":"الترناريا (التبقع البني) في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-alternaria.html"},{"@type":"ListItem","position":121,"name":"القشرة السوداء في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-black-scurf.html"},{"@type":"ListItem","position":122,"name":"الساق السوداء (البلاك ليج) في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-blackleg.html"},{"@type":"ListItem","position":123,"name":"الدودة القارضة في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-cutworm.html"},{"@type":"ListItem","position":124,"name":"اللفحة المبكرة في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-early-blight.html"},{"@type":"ListItem","position":125,"name":"صور من حقل البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-field-photos.html"},{"@type":"ListItem","position":126,"name":"اللفحة المتأخرة في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-late-blight.html"},{"@type":"ListItem","position":127,"name":"دودة درنات البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-potato-tuber-moth.html"},{"@type":"ListItem","position":128,"name":"العفن الأبيض الاسكلروتيني في البطاطس","url":"https://agrotech-diagnose.pages.dev/disease-potato-sclerotinia-white-rot.html"},{"@type":"ListItem","position":129,"name":"البياض الزغبى في القرع العسلي","url":"https://agrotech-diagnose.pages.dev/disease-pumpkin-downy-mildew.html"},{"@type":"ListItem","position":130,"name":"البياض الدقيقى في القرع العسلي","url":"https://agrotech-diagnose.pages.dev/disease-pumpkin-powdery-mildew.html"},{"@type":"ListItem","position":131,"name":"(الباكانا) عفن القدم واستطالة البادرات في الأرز","url":"https://agrotech-diagnose.pages.dev/disease-rice-bakanae.html"},{"@type":"ListItem","position":132,"name":"اللفحة في الأرز","url":"https://agrotech-diagnose.pages.dev/disease-rice-blight.html"},{"@type":"ListItem","position":133,"name":"التفخم الكاذب في الأرز","url":"https://agrotech-diagnose.pages.dev/disease-rice-false-smut.html"},{"@type":"ListItem","position":134,"name":"الديدان الدموية في الأرز الشتلى","url":"https://agrotech-diagnose.pages.dev/disease-rice-rice-blood-worm.html"},{"@type":"ListItem","position":135,"name":"ابيضاض القمه النيماتودي في الأرز","url":"https://agrotech-diagnose.pages.dev/disease-rice-white-tip-nematode.html"},{"@type":"ListItem","position":136,"name":"العفن الأبيض (الاسكلروتيني) في الطماطم والفول","url":"https://agrotech-diagnose.pages.dev/disease-sclerotinia-tomato-bean.html"},{"@type":"ListItem","position":137,"name":"المن في بطيخ اللب","url":"https://agrotech-diagnose.pages.dev/disease-seedmelon-aphids.html"},{"@type":"ListItem","position":138,"name":"العفن الفحمى في السمسم","url":"https://agrotech-diagnose.pages.dev/disease-sesame-charcoal-rot.html"},{"@type":"ListItem","position":139,"name":"أعفان الجذور وموت البادرات في السمسم","url":"https://agrotech-diagnose.pages.dev/disease-sesame-root-rot-damping-off.html"},{"@type":"ListItem","position":140,"name":"البياض الزغبي في الشهد","url":"https://agrotech-diagnose.pages.dev/disease-shahd-downy-mildew.html"},{"@type":"ListItem","position":141,"name":"دودة ورق القطن في الفراولة","url":"https://agrotech-diagnose.pages.dev/disease-strawberry-cotton-leafworm.html"},{"@type":"ListItem","position":142,"name":"أعفان الثمار في الفراولة","url":"https://agrotech-diagnose.pages.dev/disease-strawberry-fruit-rot.html"},{"@type":"ListItem","position":143,"name":"تبقع الأوراق في الفراولة","url":"https://agrotech-diagnose.pages.dev/disease-strawberry-leaf-spot.html"},{"@type":"ListItem","position":144,"name":"صور من الفراولة","url":"https://agrotech-diagnose.pages.dev/disease-strawberry-photos.html"},{"@type":"ListItem","position":145,"name":"البياض الدقيقى في الفراولة","url":"https://agrotech-diagnose.pages.dev/disease-strawberry-powdery-mildew.html"},{"@type":"ListItem","position":146,"name":"أعفان الجذور في الفراولة","url":"https://agrotech-diagnose.pages.dev/disease-strawberry-root-rot.html"},{"@type":"ListItem","position":147,"name":"ذبابة أوراق البنجر في بنجر السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarbeet-beet-leaf-miner-fly.html"},{"@type":"ListItem","position":148,"name":"خنفساء البنجر السلحفائية في بنجر السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarbeet-beet-tortoise-beetle.html"},{"@type":"ListItem","position":149,"name":"تبقع الأوراق في بنجر السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarbeet-leaf-spot.html"},{"@type":"ListItem","position":150,"name":"صانعات الأنفاق في بنجر السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarbeet-leafminer.html"},{"@type":"ListItem","position":151,"name":"نيماتودا تعقد الجذور في بنجر السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarbeet-root-knot-nematode.html"},{"@type":"ListItem","position":152,"name":"دودة القصب الكبرى في قصب السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarcane-sugarcane-giant-borer.html"},{"@type":"ListItem","position":153,"name":"عفن الجذور فى قصب السكر في قصب السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarcane-sugarcane-root-rot.html"},{"@type":"ListItem","position":154,"name":"التفحم السوطى في قصب السكر","url":"https://agrotech-diagnose.pages.dev/disease-sugarcane-whip-smut.html"},{"@type":"ListItem","position":155,"name":"أعفان الجذور في البطاطا","url":"https://agrotech-diagnose.pages.dev/disease-sweetpotato-root-rot.html"},{"@type":"ListItem","position":156,"name":"اللفحة المبكرة (البدرية) في الطماطم","url":"https://agrotech-diagnose.pages.dev/disease-tomato-early-blight.html"},{"@type":"ListItem","position":157,"name":"العفن الرمادي في الطماطم","url":"https://agrotech-diagnose.pages.dev/disease-tomato-gray-mold.html"},{"@type":"ListItem","position":158,"name":"اللفحة المتأخرة Late Blight","url":"https://agrotech-diagnose.pages.dev/disease-tomato-late-blight.html"},{"@type":"ListItem","position":159,"name":"أمراض التربة في الطماطم","url":"https://agrotech-diagnose.pages.dev/disease-tomato-soil-borne-diseases.html"},{"@type":"ListItem","position":160,"name":"ديدان ثمار الطماطم","url":"https://agrotech-diagnose.pages.dev/disease-tomato-tomato-fruit-worm.html"},{"@type":"ListItem","position":161,"name":"فيروس تبقع أوراق الطماطم TSWV","url":"https://agrotech-diagnose.pages.dev/disease-tomato-tswv-photo.html"},{"@type":"ListItem","position":162,"name":"توتا أبسليوتا في الطماطم","url":"https://agrotech-diagnose.pages.dev/disease-tomato-tuta-absoluta.html"},{"@type":"ListItem","position":163,"name":"أمراض الفيوزاريوم في القمح","url":"https://agrotech-diagnose.pages.dev/disease-wheat-fusarium.html"},{"@type":"ListItem","position":164,"name":"التفحم السائب في القمح","url":"https://agrotech-diagnose.pages.dev/disease-wheat-loose-smut.html"},{"@type":"ListItem","position":165,"name":"الصدأ الأصفر في القمح","url":"https://agrotech-diagnose.pages.dev/disease-wheat-yellow-rust.html"},{"@type":"ListItem","position":166,"name":"موت البادرات في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-1.html"},{"@type":"ListItem","position":167,"name":"عفن طرف الثمرة في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-10.html"},{"@type":"ListItem","position":168,"name":"البياض الدقيقي في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-2.html"},{"@type":"ListItem","position":169,"name":"البياض الزغبي في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-3.html"},{"@type":"ListItem","position":170,"name":"اللفحة الصمغية في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-4.html"},{"@type":"ListItem","position":171,"name":"أنثراكنوز الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-5.html"},{"@type":"ListItem","position":172,"name":"العفن الطري في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-6.html"},{"@type":"ListItem","position":173,"name":"التصلب الأبيض في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-7.html"},{"@type":"ListItem","position":174,"name":"أعفان الجذور في الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-8.html"},{"@type":"ListItem","position":175,"name":"فيروسات الكوسة","url":"https://agrotech-diagnose.pages.dev/disease-zucchini-9.html"}]},"headline":"أمراض المحاصيل بالصور — الأعراض والمكافحة والمبيدات | اجرو تيك"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://agrotech-diagnose.pages.dev/"},{"@type":"ListItem","position":2,"name":"أمراض المحاصيل","item":"https://agrotech-diagnose.pages.dev/amrad.html"}]}</script>
+<!--/seo-ld-->
+<style id="hg-css">header.hg{position:relative;z-index:5;padding:15px 0 0;font-family:'Cairo',system-ui,Tahoma,sans-serif;direction:rtl;background:transparent!important;box-shadow:none!important}
+.hg *{box-sizing:border-box}
+.hg a{text-decoration:none;display:inline-flex;align-items:center}
+.hg-bar{position:relative;z-index:1;width:87%;max-width:1560px;margin:0 auto;padding:0 28px;height:84px;display:flex;align-items:center;gap:18px;border-radius:42px;background:linear-gradient(180deg,rgba(255,255,255,.44),rgba(255,255,255,.29));border:1px solid rgba(255,255,255,.85);backdrop-filter:blur(22px) saturate(96%);-webkit-backdrop-filter:blur(22px) saturate(96%);box-shadow:0 12px 34px rgba(6,32,24,.18),inset 0 1px 0 rgba(255,255,255,.85)}
+.hg-logo{gap:12px;flex:0 0 auto}
+.hg-lm{height:60px!important;width:auto!important;max-height:none!important;display:block;flex:0 0 auto}
+
+.hg-ln{display:block;line-height:1.02}
+.hg-ln b{display:block;font-size:26px;font-weight:900;color:#0E2318;letter-spacing:.2px}
+.hg-ln b em{font-style:normal;color:#1E7A40}
+.hg-ln i{display:block;font-style:normal;font-size:11.5px;font-weight:800;color:#1B3A28;margin-top:3px}
+.hg-ln u{display:block;text-decoration:none;font-size:7px;letter-spacing:1.05px;font-weight:900;color:#3A5B47;margin-top:3px}
+.hg-nav{display:flex;align-items:center;gap:4px;margin-inline-start:22px}
+.hg-nav a{color:#14301F;font-size:15px;font-weight:700;padding:10px 20px;border-radius:10px;position:relative;white-space:nowrap;background:transparent!important;border:0!important;box-shadow:none!important}
+.hg-nav a:hover{background:rgba(30,122,64,.10)!important}
+.hg-nav a.on{color:#1E7A40!important;background-image:linear-gradient(#C8A24A,#C8A24A)!important;background-size:calc(100% - 32px) 3px!important;background-position:center bottom 4px!important;background-repeat:no-repeat!important}
+.hg-nav a.on:after{content:"";position:absolute;inset-inline:15px;bottom:2px;height:3px;border-radius:3px;background:#C8A24A}
+.hg-tools{margin-inline-start:auto;display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.hg-cta{height:44px;padding:0 24px;border-radius:999px;background:linear-gradient(180deg,#57C86B,#23823C 70%,#1B6B31);color:#fff;font-weight:900;font-size:14px;gap:8px;box-shadow:0 10px 24px rgba(20,90,45,.35);white-space:nowrap;border:1px solid rgba(255,255,255,.35)}
+.hg-cta svg{width:15px;height:15px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.hg-div{width:1px;height:24px;background:rgba(20,60,40,.30)}
+.hg-lang{color:#1B3B26;font-size:12.5px;font-weight:900;gap:5px;padding:0 2px}
+.hg-lang svg{width:16px;height:16px;fill:none;stroke:#1B3B26;stroke-width:1.7}
+.hg-ic{width:42px;height:42px;border-radius:50%;border:1px solid rgba(20,60,40,.20);background:rgba(255,255,255,.75);color:#1B3B26;display:inline-flex;align-items:center;justify-content:center}
+.hg-ic svg{width:17px;height:17px;fill:none;stroke:#1B3B26;stroke-width:2.1;stroke-linecap:round}
+.hg-menu{display:none;width:40px;height:40px;border-radius:12px;border:1px solid rgba(20,60,40,.22);background:rgba(255,255,255,.82);color:#12281A;align-items:center;justify-content:center;cursor:pointer}
+.hg-menu svg{width:19px;height:19px;fill:none;stroke:#12281A;stroke-width:2.3;stroke-linecap:round}
+.hg-drawer{display:none;position:fixed;inset:0;z-index:200;background:#06231A;padding:74px 22px 30px;overflow:auto}
+.hg-drawer.open{display:block}
+.hg-x{position:fixed;top:16px;inset-inline-start:18px;width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font-size:17px;cursor:pointer;z-index:210}
+.hg-dr-in{max-width:520px;margin:0 auto;display:grid;gap:8px}
+.hg-drawer a{color:#EAF1E7;font-size:16px;font-weight:800;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(200,162,74,.25);justify-content:space-between}
+.hg-drawer a.on{background:rgba(200,162,74,.22);color:#fff}
+.hg-drawer a svg{width:15px;height:15px;fill:none;stroke:#C8A24A;stroke-width:2.4}
+.hg-drawer .hg-dr-cta{margin-top:8px;background:linear-gradient(135deg,#3DBE63,#16602F);border:0;justify-content:center;color:#fff}
+.hg-drawer .hg-dr-tel{background:transparent;border:0;justify-content:center;color:#E7CE8F;font-size:14px;gap:8px}
+.hg-drawer .hg-dr-tel svg{stroke:#E7CE8F;width:16px;height:16px}
+@media(max-width:1120px){
+  .hg{padding:8px 0 4px}
+  .hg-bar{width:94%;height:66px;border-radius:18px;padding:0 12px;gap:10px}
+  .hg-nav,.hg-cta,.hg-div,.hg-lang{display:none!important}
+  .hg-menu{display:inline-flex}
+  .hg-lm{height:38px}
+  .hg-ln b{font-size:14px}
+  .hg-ln i{font-size:8.5px;margin-top:2px}
+  .hg-ln u{display:none}
+  .hg-tools{margin-inline-start:auto}
+  .hg-ic{width:36px;height:36px}
+}
+@media(max-width:420px){.hg-ln i{display:none}.hg-ln b{font-size:13px}}</style>
+<style id="hg-logo-up">
+@media(min-width:1121px){
+ .hg-bar{height:66px!important;gap:clamp(8px,.8vw,16px)!important}
+ .hg-lm{height:clamp(26px,2.55vw,38px)!important}
+ .hg-ln b{font-size:clamp(12.5px,1.1vw,17px)!important}
+ .hg-ln i{font-size:clamp(6.5px,.5vw,8px)!important;margin-top:1px!important}
+ .hg-ln u{font-size:clamp(4px,.3vw,5px)!important;letter-spacing:.8px!important}
+ .hg-nav a{padding:8px clamp(5px,.9vw,18px)!important;font-size:clamp(11.5px,.95vw,14px)!important}
+ .hg-nav{gap:0!important;margin-inline-start:clamp(6px,1vw,18px)!important}
+ .hg-cta{padding:0 clamp(8px,.9vw,14px)!important;font-size:clamp(11px,.85vw,13px)!important}
+}
+@media(max-width:1120px){.hg-bar{height:50px!important}.hg-lm{height:23px!important}.hg-ln b{font-size:11px!important}.hg-ln i{font-size:7px!important}.hg-mini{width:28px!important;height:28px!important;border-radius:9px!important}.hg-mini svg{width:14px!important;height:14px!important}.hg-mini.hg-temp{min-width:34px!important;font-size:10px!important}.hg-ic{width:30px!important;height:30px!important}.hg-menu{width:30px!important;height:30px!important}}
+</style>
+<style id="fix-mobile-ovf">
+.hero-credit{overflow-wrap:anywhere!important;word-break:break-word!important;max-width:100%!important}
+@media(max-width:640px){
+ .t-table{width:100%!important;max-width:100%!important;min-width:0!important;table-layout:fixed!important}
+ .t-table th,.t-table td{word-break:break-word;overflow-wrap:anywhere;white-space:normal!important}
+ img:not(.hg-lm){max-width:100%!important;height:auto!important}
+ .aghero-bg img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important}
+ .hero-credit{font-size:9px!important;line-height:1.35!important}
+}
+</style>
+<style id="ph-hero-css">
+.ph-hero{position:relative;background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;min-height:340px;display:flex;align-items:flex-end;padding:calc(var(--hd-h,120px) + 24px) 0 30px}
+.ph-hero .wrap{width:min(1100px,94vw);margin-inline:auto;position:relative;z-index:2;text-align:right}
+.ph-hero .bc{color:#fff!important;font-size:12.5px;font-weight:800;margin:0 0 10px;text-align:right;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.ph-hero .bc a{color:#fff!important;text-decoration:none}
+.ph-hero h1{color:#fff!important;font-size:34px;line-height:1.3;font-weight:900;margin:0 0 10px;text-align:right;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.ph-hero .ph-kick{display:inline-block;align-self:flex-start;margin:0 0 10px;font-size:12.5px;font-weight:800;color:#F4E6B8;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:4px 11px;border-radius:999px}
+.ph-hero .ph-lead{color:#E6F0E8!important;font-size:15px;line-height:1.9;margin:0;max-width:820px;text-align:right;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+@media(max-width:620px){.ph-hero{min-height:300px;padding:calc(var(--hd-h,110px) + 16px) 0 22px}.ph-hero h1{font-size:24px}.ph-hero .ph-lead{font-size:13px;line-height:1.85}}
+</style><style>.hg-drawer{display:none!important}</style></head>
+<body>
+<header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
+  <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"></a>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a href="crops.html">المحاصيل</a><a class="on" href="amrad.html">الأمراض</a><a href="actives.html">المستحضرات</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a><a href="contact.html">تواصل</a></nav>
+  <div class="hg-tools">
+    <a class="hg-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+    <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
+    <span class="hg-div"></span>
+    <a class="hg-ic" href="search.html" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></a>
+    <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div>
+<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
+</header>
+<div id="pro-banner"><div style="max-width:1180px;margin:12px auto 0;padding:0 14px"><a href="amrad-pro.html" style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0B2E22;color:#F4E4B6;text-decoration:none;border-radius:14px;padding:12px 16px;font-weight:900;font-size:14px"><span>شوف النسخة الاحترافية من دليل الأمراض والآفات</span><span style="color:#E8710A;font-weight:900;font-size:16px">←</span></a></div>
+</div>
+
+</div>
+<section class="ph-hero ph-hero--img" style="background-image:linear-gradient(180deg,rgba(10,30,18,.18),rgba(10,30,18,.66)),url('images/amrad/b2-tomato-2.webp');background-position:center 40%"><div class="wrap">
+  <div class="bc">الرئيسية/الأمراض</div>
+  <h1>دليل الأمراض والآفات</h1>
+  <div class="ph-kick">تشخيص بالصورة والعرض</div><p class="ph-lead"><span id="am-intro-total">٢٠٥٩</span> بطاقة: الأعراض، برنامج المكافحة، والمواد الفعالة المسجّلة لكل محصول.</p></div></section>
+<main class="pg"><div style="max-width:1100px;margin:0 auto;padding:10px 14px 0"><a href="amrad-index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:12.5px;font-weight:800;color:#0B2E22;background:#F4E4B6;border:1px solid #C8A24A;border-radius:999px;padding:6px 13px">فهرس كل الأمراض بالمحصول</a></div><div class="wrap">
+  <div class="pgh"><a class="back" href="index.html">العودة للرئيسية <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5l7 7-7 7"/></svg></a></div>
+</div>
+
+</div>
+
+<div class="am-wrap">
+  <div id="am-nav"></div>
+
+  <div id="am-view" hidden>
+    <button class="am-back" type="button" id="am-back">→ رجوع لكل المحاصيل</button>
+    <div class="am-viewhead"><h2 id="am-title"></h2><span class="am-count" id="am-count"></span></div>
+    <div class="am-tabs" role="tablist" aria-label="نوع المرض"><button class="am-tab" role="tab" data-sec="fungal" aria-selected="true"><b>الأمراض الفطرية</b><span>623</span></button><button class="am-tab" role="tab" data-sec="bacterial" aria-selected="false"><b>الأمراض البكتيرية</b><span>85</span></button><button class="am-tab" role="tab" data-sec="viral" aria-selected="false"><b>الأمراض الفيروسية</b><span>81</span></button><button class="am-tab" role="tab" data-sec="nematode" aria-selected="false"><b>النيماتودا</b><span>55</span></button><button class="am-tab" role="tab" data-sec="other" aria-selected="false"><b>أخرى</b><span>26</span></button><button class="am-tab" role="tab" data-sec="insects" aria-selected="false"><b>حشرات وآفات</b><span>31</span></button><button class="am-tab" role="tab" data-sec="deficiency" aria-selected="false"><b>نقص عناصر</b><span>10</span></button></div>
+    <div class="am-crops" id="am-crops"><button class="am-crop" data-key="potato" type="button" data-crop="البطاطس" aria-pressed="false"><i style="background:#9a6d47"></i>البطاطس</button><button class="am-crop" data-key="wheat" type="button" data-crop="القمح" aria-pressed="false"><i style="background:#946f10"></i>القمح</button><button class="am-crop" data-key="rice" type="button" data-crop="الأرز" aria-pressed="false"><i style="background:#59802f"></i>الأرز</button><button class="am-crop" data-key="maize" type="button" data-crop="الذرة" aria-pressed="false"><i style="background:#8c7000"></i>الذرة</button><button class="am-crop" data-key="citrus" type="button" data-crop="الموالح" aria-pressed="false"><i style="background:#b55b00"></i>الموالح</button><button class="am-crop" data-key="mango" type="button" data-crop="المانجو" aria-pressed="false"><i style="background:#936e00"></i>المانجو</button><button class="am-crop" data-key="grape" type="button" data-crop="العنب" aria-pressed="false"><i style="background:#7b1fa2"></i>العنب</button><button class="am-crop" data-key="pepper" type="button" data-crop="الفلفل" aria-pressed="false"><i style="background:#b71c1c"></i>الفلفل</button><button class="am-crop" data-key="eggplant" type="button" data-crop="الباذنجان" aria-pressed="false"><i style="background:#4a148c"></i>الباذنجان</button><button class="am-crop" data-key="cucumber" type="button" data-crop="الخيار" aria-pressed="false"><i style="background:#2e7d32"></i>الخيار</button><button class="am-crop" data-key="strawberry" type="button" data-crop="الفراولة" aria-pressed="false"><i style="background:#e41d61"></i>الفراولة</button><button class="am-crop" data-key="tomato" type="button" data-crop="الطماطم" aria-pressed="false"><i style="background:#d32f2f"></i>الطماطم</button><button class="am-crop" data-key="onion" type="button" data-crop="البصل" aria-pressed="false"><i style="background:#8d6e63"></i>البصل</button><button class="am-crop" data-key="garlic" type="button" data-crop="الثوم" aria-pressed="false"><i style="background:#7b7a1c"></i>الثوم</button><button class="am-crop" data-key="chickpea" type="button" data-crop="الحمص" aria-pressed="false"><i style="background:#8c7032"></i>الحمص</button><button class="am-crop" data-key="peanut" type="button" data-crop="الفول السوداني" aria-pressed="false"><i style="background:#8e244d"></i>الفول السوداني</button><button class="am-crop" data-key="sunflower" type="button" data-crop="دوار الشمس" aria-pressed="false"><i style="background:#ad1457"></i>دوار الشمس</button><button class="am-crop" data-key="cotton" type="button" data-crop="القطن" aria-pressed="false"><i style="background:#767676"></i>القطن</button><button class="am-crop" data-key="carrot" type="button" data-crop="الجزر" aria-pressed="false"><i style="background:#0d47a1"></i>الجزر</button><button class="am-crop" data-key="lettuce" type="button" data-crop="الخس" aria-pressed="false"><i style="background:#607f1f"></i>الخس</button><button class="am-crop" data-key="lentil" type="button" data-crop="العدس" aria-pressed="false"><i style="background:#7d6b3f"></i>العدس</button><button class="am-crop" data-key="broccoli" type="button" data-crop="البروكلي" aria-pressed="false"><i style="background:#8e244d"></i>البروكلي</button><button class="am-crop" data-key="cauliflower" type="button" data-crop="القرنبيط" aria-pressed="false"><i style="background:#2e7d32"></i>القرنبيط</button><button class="am-crop" data-key="berseem" type="button" data-crop="البرسيم" aria-pressed="false"><i style="background:#8e244d"></i>البرسيم</button><button class="am-crop" data-key="barley" type="button" data-crop="الشعير" aria-pressed="false"><i style="background:#00695c"></i>الشعير</button><button class="am-crop" data-key="pumpkin" type="button" data-crop="القرع العسلي" aria-pressed="false"><i style="background:#37474f"></i>القرع العسلي</button><button class="am-crop" data-key="zucchini" type="button" data-crop="الكوسة" aria-pressed="false"><i style="background:#0d47a1"></i>الكوسة</button><button class="am-crop" data-key="sesame" type="button" data-crop="السمسم" aria-pressed="false"><i style="background:#87726a"></i>السمسم</button><button class="am-crop" data-key="sugarcane" type="button" data-crop="قصب السكر" aria-pressed="false"><i style="background:#c62828"></i>قصب السكر</button><button class="am-crop" data-key="guava" type="button" data-crop="الجوافة" aria-pressed="false"><i style="background:#c2185b"></i>الجوافة</button><button class="am-crop" data-key="soybean" type="button" data-crop="فول الصويا" aria-pressed="false"><i style="background:#4527a0"></i>فول الصويا</button><button class="am-crop" data-key="plum" type="button" data-crop="البرقوق" aria-pressed="false"><i style="background:#37474f"></i>البرقوق</button><button class="am-crop" data-key="quince" type="button" data-crop="السفرجل" aria-pressed="false"><i style="background:#2e7d32"></i>السفرجل</button><button class="am-crop" data-key="cabbage" type="button" data-crop="الكرنب" aria-pressed="false"><i style="background:#5c7a1e"></i>الكرنب</button><button class="am-crop" data-key="cantaloupe" type="button" data-crop="الكنتالوب" aria-pressed="false"><i style="background:#4f822c"></i>الكنتالوب</button><button class="am-crop" data-key="turnip" type="button" data-crop="اللفت" aria-pressed="false"><i style="background:#ad5b1f"></i>اللفت</button><button class="am-crop" data-key="kousa-lub" type="button" data-crop="كوسة اللب" aria-pressed="false"><i style="background:#8e244d"></i>كوسة اللب</button><button class="am-crop" data-key="melon-watermelon" type="button" data-crop="البطيخ والشمام" aria-pressed="false"><i style="background:#c62828"></i>البطيخ والشمام</button><button class="am-crop" data-key="peach" type="button" data-crop="الخوخ" aria-pressed="false"><i style="background:#b25c5c"></i>الخوخ</button><button class="am-crop" data-key="cherimoya" type="button" data-crop="القشطة" aria-pressed="false"><i style="background:#bf360c"></i>القشطة</button><button class="am-crop" data-key="minor-fruits" type="button" data-crop="فاكهة محدودة الانتشار" aria-pressed="false"><i style="background:#4e7c33"></i>فاكهة محدودة الانتشار</button><button class="am-crop" data-key="papaya" type="button" data-crop="الباباظ" aria-pressed="false"><i style="background:#ad5b1f"></i>الباباظ</button><button class="am-crop" data-key="fig" type="button" data-crop="التين" aria-pressed="false"><i style="background:#c62828"></i>التين</button><button class="am-crop" data-key="olive" type="button" data-crop="الزيتون" aria-pressed="false"><i style="background:#556b2f"></i>الزيتون</button><button class="am-crop" data-key="almond" type="button" data-crop="اللوز" aria-pressed="false"><i style="background:#4527a0"></i>اللوز</button><button class="am-crop" data-key="apricot" type="button" data-crop="المشمش" aria-pressed="false"><i style="background:#ad5b1f"></i>المشمش</button><button class="am-crop" data-key="banana" type="button" data-crop="الموز" aria-pressed="false"><i style="background:#8c711b"></i>الموز</button><button class="am-crop" data-key="spinach" type="button" data-crop="السبانخ" aria-pressed="false"><i style="background:#4e7c33"></i>السبانخ</button><button class="am-crop" data-key="seedmelon" type="button" data-crop="بطيخ اللب" aria-pressed="false"><i style="background:#4527a0"></i>بطيخ اللب</button><button class="am-crop" data-key="apple" type="button" data-crop="التفاح" aria-pressed="false"><i style="background:#ba5761"></i>التفاح</button><button class="am-crop" data-key="pomegranate" type="button" data-crop="الرمان" aria-pressed="false"><i style="background:#9b1b30"></i>الرمان</button><button class="am-crop" data-key="okra" type="button" data-crop="البامية" aria-pressed="false"><i style="background:#4e7c33"></i>البامية</button><button class="am-crop" data-key="pea" type="button" data-crop="البسلة" aria-pressed="false"><i style="background:#ad5b1f"></i>البسلة</button><button class="am-crop" data-key="artichoke" type="button" data-crop="الخرشوف" aria-pressed="false"><i style="background:#1565c0"></i>الخرشوف</button><button class="am-crop" data-key="beans" type="button" data-crop="الفاصوليا" aria-pressed="false"><i style="background:#35786c"></i>الفاصوليا</button><button class="am-crop" data-key="faba" type="button" data-crop="الفول البلدي" aria-pressed="false"><i style="background:#1b5e20"></i>الفول البلدي</button><button class="am-crop" data-key="avocado" type="button" data-crop="الأفوكادو" aria-pressed="false"><i style="background:#827717"></i>الأفوكادو</button><button class="am-crop" data-key="persimmon" type="button" data-crop="الكاكا" aria-pressed="false"><i style="background:#4527a0"></i>الكاكا</button><button class="am-crop" data-key="pear" type="button" data-crop="الكمثرى" aria-pressed="false"><i style="background:#8f7329"></i>الكمثرى</button><button class="am-crop" data-key="kiwi" type="button" data-crop="الكيوي" aria-pressed="false"><i style="background:#1565c0"></i>الكيوي</button><button class="am-crop" data-key="flax" type="button" data-crop="الكتان" aria-pressed="false"><i style="background:#ad1457"></i>الكتان</button><button class="am-crop" data-key="sugarbeet" type="button" data-crop="بنجر السكر" aria-pressed="false"><i style="background:#6a1b9a"></i>بنجر السكر</button><button class="am-crop" data-key="hibiscus" type="button" data-crop="الكركديه" aria-pressed="false"><i style="background:#ad5b1f"></i>الكركديه</button><button class="am-crop" data-key="cowpea" type="button" data-crop="اللوبيا" aria-pressed="false"><i style="background:#00695c"></i>اللوبيا</button><button class="am-crop" data-key="pricklypear" type="button" data-crop="التين الشوكي" aria-pressed="false"><i style="background:#00695c"></i>التين الشوكي</button><button class="am-crop" data-key="cycadpalm" type="button" data-crop="نخيل السايكس" aria-pressed="false"><i style="background:#ad1457"></i>نخيل السايكس</button><button class="am-crop" data-key="sweetpotato" type="button" data-crop="البطاطا" aria-pressed="false"><i style="background:#1b5e20"></i>البطاطا</button><button class="am-crop" data-key="datepalm" type="button" data-crop="النخيل" aria-pressed="false"><i style="background:#7a5c2e"></i>النخيل</button><button class="am-crop" data-key="molokhia" type="button" data-crop="الملوخية" aria-pressed="false"><i style="background:#2e7d32"></i>الملوخية</button><button class="am-crop" data-key="taro" type="button" data-crop="القلقاس" aria-pressed="false"><i style="background:#6d4c41"></i>القلقاس</button><button class="am-crop" data-key="parsley" type="button" data-crop="البقدونس" aria-pressed="false"><i style="background:#33691e"></i>البقدونس</button><button class="am-crop" data-key="coriander" type="button" data-crop="الكسبرة" aria-pressed="false"><i style="background:#4e7c33"></i>الكسبرة</button><button class="am-crop" data-key="dill" type="button" data-crop="الشبت" aria-pressed="false"><i style="background:#6a8e2f"></i>الشبت</button><button class="am-crop" data-key="arugula" type="button" data-crop="الجرجير" aria-pressed="false"><i style="background:#1b5e20"></i>الجرجير</button><button class="am-crop" data-key="leek" type="button" data-crop="الكرات" aria-pressed="false"><i style="background:#558b2f"></i>الكرات</button><button class="am-crop" data-key="celery" type="button" data-crop="الكرفس" aria-pressed="false"><i style="background:#7cb342"></i>الكرفس</button><button class="am-crop" data-key="chard" type="button" data-crop="السلق" aria-pressed="false"><i style="background:#2e7d32"></i>السلق</button><button class="am-crop" data-key="mallow" type="button" data-crop="الخبازي" aria-pressed="false"><i style="background:#4e7c33"></i>الخبازي</button><button class="am-crop" data-key="radish" type="button" data-crop="الفجل" aria-pressed="false"><i style="background:#b71c1c"></i>الفجل</button><button class="am-crop" data-key="fenugreek" type="button" data-crop="الحلبة" aria-pressed="false"><i style="background:#8c7032"></i>الحلبة</button><button class="am-crop" data-key="lupin" type="button" data-crop="الترمس" aria-pressed="false"><i style="background:#8e244d"></i>الترمس</button><button class="am-crop" data-key="x00" type="button" data-crop="كل المحاصيل" aria-pressed="false"><i style="background:#7a5c00"></i>كل المحاصيل — نقص العناصر</button><button class="am-crop" data-key="sorghum" type="button" data-crop="الذرة الرفيعة" aria-pressed="false"><i style="background:#4e7c33"></i>الذرة الرفيعة</button></div>
+    <div class="am-tools"><input class="am-search" id="am-q" type="search" placeholder="ابحث باسم المرض…" aria-label="بحث باسم المرض"></div>
+    <p class="am-empty" id="am-empty" hidden>مفيش أمراض مطابقة للفلتر ده.</p>
+    <div id="am-host"></div>
+
+  </div>
+</div>
+
+<div class="fg-zoom" id="fg-zoom"><button type="button" id="fg-close">إغلاق ✕</button><img src="" alt="" loading="lazy" decoding="async"></div>
+</main>
+
+<section id="dl-libs" aria-label="مكتبات الأمراض والآفات">
+<style>
+#dl-libs{background:#F4F9EE;border-top:1px solid #E3E9DC;padding:26px 14px}
+#dl-libs .dl-in{max-width:1180px;margin:0 auto}
+#dl-libs h2{margin:0 0 6px;color:#1E4620;font-size:19px;font-weight:900;text-align:center}
+#dl-libs p.dl-sub{margin:0 0 16px;color:#5A6B55;font-size:13.5px;text-align:center}
+#dl-libs .dl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+#dl-libs a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:14px;background:#fff;border:1px solid #DDE8D2;color:#1E4620;font-weight:900;font-size:14px;text-decoration:none;text-align:center}
+#dl-libs a:hover,#dl-libs a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}
+@media(max-width:760px){#dl-libs .dl-grid{grid-template-columns:1fr 1fr;gap:9px}#dl-libs a{height:44px;font-size:12.5px}}
+</style>
+<div class="dl-in"><h2>مكتبات الأمراض والآفات بالتفصيل</h2><p class="dl-sub">مكتبة مستقلة لكل محصول: الأعراض بالصور، برنامج المكافحة، والمواد الفعالة المسجّلة.</p><div class="dl-grid"><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></div>
+</section>
+<div class="tb"><div class="wrap">
+  <span><b>دليل ٢٠٢٦</b> — ٢٤١٤ مستحضر معتمد — كل البيانات من توصيات لجنة المبيدات</span>
+  <a href="diagnose.html">تعرف أكثر</a>
+</div></div>
+<footer class="ft"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="brand" href="index.html"><img src="images/brand/logo-2026-group.jpg" alt="اجرو تيك جروب" width="800" height="800"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
+      <p class="slog">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
+    </div>
+    <div class="col"><h4>أقسام الموقع</h4><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="weeds.html">الحشائش</a><a href="deficiency.html">نقص العناصر</a></div>
+    <div class="col"><h4>المكتبة</h4><a href="library.html">المكتبة</a><a href="articles.html">المقالات</a><a href="books.html">الكتب والملفات</a><a href="actives.html">المستحضرات</a></div>
+    <div class="col"><h4>تواصل</h4><a href="https://wa.me/201101871185">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="about.html">م. كريم ربيع</a><a href="contact.html">تواصل معنا</a><a href="diagnose.html">خطوات التشخيص</a></div>
+  </div>
+  <div class="bar">
+    <span>اجرو تيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٦ المنشورة في مكتبة الموقع.</span>
+    <span class="links"><a href="about.html">عن أجروتك</a><a href="library.html">المكتبة</a></span>
+  </div>
+</div></footer>
+<style>
+.am-wrap{max-width:1180px;margin:0 auto;padding:0 14px}
+.am-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 8px}
+.am-noimg{width:100%;height:120px;display:flex;align-items:center;justify-content:center;background:#f2efe4;color:#7a4a12;font-weight:900;font-size:14px}
+@media(max-width:640px){.am-tabs{grid-template-columns:1fr}}
+.am-tab{display:flex;flex-direction:column;gap:4px;align-items:center;justify-content:center;text-align:center;
+  border:2px solid #0b2e22;background:#fff;color:#0b2e22;border-radius:18px;padding:20px 14px;font:inherit;cursor:pointer;
+  box-shadow:0 2px 0 rgba(11,46,34,.12);transition:transform .12s ease}
+.am-tab b{font-size:19px;line-height:1.35}
+.am-tab span{font-size:12.5px;color:#4a5b53;font-weight:700}
+.am-tab[aria-selected="true"]{background:#0b2e22;color:#fff;border-color:#0b2e22}
+.am-tab[aria-selected="true"] span{color:#cfe0d5}
+.am-tab:active{transform:scale(.99)}
+.am-pick-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:16px 0 30px}
+.am-pick{display:flex;align-items:center;gap:8px;justify-content:space-between;border:1.5px solid #dcd7c6;background:#fff;border-radius:14px;padding:12px;font:inherit;font-size:14px;font-weight:900;color:#0b2e22;cursor:pointer;box-shadow:0 1px 2px rgba(11,46,34,.06)}
+.am-pick:active{transform:scale(.99)}
+.am-pick .dot{width:12px;height:12px;border-radius:50%;flex:0 0 auto}
+.am-pick .nm{flex:1;text-align:right}
+.am-pick .ct{font-size:12px;font-weight:800;color:#4a5b53;background:#f2f4ee;border-radius:999px;padding:2px 8px}
+.am-back{border:1.5px solid #0b2e22;background:#fff;color:#0b2e22;border-radius:999px;padding:8px 16px;font:inherit;font-weight:900;font-size:13.5px;cursor:pointer;margin:10px 0 4px}
+.am-viewhead{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0 2px}
+.am-viewhead h2{font-size:21px;margin:0;color:#0b2e22}
+.am-sech{font-size:17px;color:#0b2e22;margin:16px 0 8px}
+.am-sech span{color:#6b7a70;font-weight:700;font-size:13px}
+.am-crops{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 2px}
+.am-crop{flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;border:1.5px solid #dcd7c6;background:#fff;border-radius:999px;
+  padding:6px 14px;font:inherit;font-size:13.5px;font-weight:800;color:#14503a;cursor:pointer;transition:background .12s ease}
+.am-crop i{width:12px;height:12px;border-radius:50%;display:inline-block;flex:0 0 auto}
+.am-crop[aria-pressed="true"]{background:#0b2e22;border-color:#0b2e22;color:#fff}
+.am-crop[aria-pressed="true"] i{box-shadow:0 0 0 2px rgba(255,255,255,.55)}
+.fg-badge.crop{color:#fff}
+.am-empty{color:#7a4a12;font-weight:800;font-size:14px;margin:0 0 18px}
+.am-tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0 6px}
+.am-search{flex:1;min-width:180px;border:1.5px solid #dcd7c6;border-radius:999px;padding:9px 14px;font:inherit;font-size:14px}
+.am-count{color:#4a5b53;font-weight:800;font-size:13.5px;margin:4px 0 14px}
+.am-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;margin-bottom:34px}
+.fg-card{background:#fff;border:1px solid #e3e0d3;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(11,46,34,.06);display:flex;flex-direction:column}
+.fg-media{display:flex;gap:4px;background:#0b2e22}
+.fg-media button{flex:1 1 0;min-width:0;height:200px;padding:0;border:0;background:#eef0e8;cursor:zoom-in;overflow:hidden}
+.fg-media img{display:block;width:100%;height:200px;object-fit:contain}
+.fg-body{padding:12px 14px 16px}
+.fg-body h2{font-size:19px;margin:0 0 6px;color:#0b2e22;line-height:1.3}
+.fg-meta{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
+.fg-badge{font-size:12px;font-weight:900;padding:3px 10px;border-radius:999px;background:#eef3ee;color:#14503a}
+.fg-badge.kind{background:#0b2e22;color:#fff}
+.fg-badge.shared{background:#fbf3dd;color:#7a4a12;border:1px solid #e8d9b0}
+.fg-body h3{font-size:13.5px;margin:12px 0 4px;color:#14503a}
+.fg-body p{font-size:14px;line-height:1.75;margin:0;color:#1f2a24}
+.fg-table{width:100%;border-collapse:collapse;margin-top:2px;font-size:12.8px;table-layout:fixed}
+.fg-table th:nth-child(1),.fg-table td:nth-child(1){width:34%}
+.fg-table th:nth-child(2),.fg-table td:nth-child(2){width:44%}
+.fg-table th:nth-child(3),.fg-table td:nth-child(3){width:22%}
+.fg-table td{word-break:break-word;overflow-wrap:anywhere}
+.fg-table th,.fg-table td{border:1px solid #e6e3d6;padding:5px 7px;text-align:right}
+.fg-table th{background:#f6f4ea;font-weight:900;color:#14503a}
+.fg-none{color:#7a4a12;font-weight:800;font-size:13px}
+.fg-note{color:#4a5b53;font-size:12.4px;line-height:1.7;margin:6px 0 0}
+.fg-illus{color:#6b7a70;font-size:11.6px;font-weight:700;margin:0 0 6px}
+.fg-src{font-size:11.5px;color:#6b7a71;font-weight:700;margin:6px 0 0}
+.fg-why{background:#fdf6e6;border-right:3px solid #c8a24a;color:#7a4a12;font-size:12.6px;font-weight:700;line-height:1.6;padding:6px 9px;border-radius:6px;margin:0 0 8px}
+.fg-zoom{position:fixed;inset:0;background:rgba(6,20,15,.92);display:none;align-items:center;justify-content:center;z-index:9999;padding:12px}
+.fg-zoom[open]{display:flex}
+.fg-zoom img{max-width:100%;max-height:92vh;border-radius:10px}
+.fg-zoom button{position:absolute;top:14px;left:14px;border:0;background:#fff;color:#0b2e22;font:inherit;font-weight:900;border-radius:999px;padding:8px 16px;cursor:pointer}
+@media(max-width:520px){.fg-media button{height:170px}.fg-media img{height:170px}.am-grid{grid-template-columns:1fr}}
+.am-noimg-btn{display:inline-flex;align-items:center;gap:8px;margin:8px 0 10px;padding:9px 16px;border-radius:999px;border:1px solid #cfd8d1;background:#fff;color:#0b2e22;font:inherit;font-weight:900;font-size:14px;cursor:pointer}.am-noimg-btn b{background:#0b2e22;color:#fff;border-radius:999px;padding:2px 9px;font-size:12px}.am-noimg-btn[aria-pressed="true"]{background:#0b2e22;color:#fff;border-color:#0b2e22}.am-noimg-btn[aria-pressed="true"] b{background:#c8a34a;color:#0b2e22}.am-noimg-why{display:inline-block;margin:6px 0 2px;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:900;border:1px solid transparent}.am-noimg-why.searching{background:#fff4d6;color:#7a5a00;border-color:#e8cf8a}.am-noimg-why.notfound{background:#f6e3e3;color:#8a2020;border-color:#e3b9b9}
+</style>
+<style id="am-t2-css">.am-t2 td.am-act-col{color:#14503a;font-weight:900}.am-t2 th:first-child{color:#14503a}.am-t2 td:nth-child(2),.am-t2 th:nth-child(2){width:34%}.am-t2 td:nth-child(3),.am-t2 th:nth-child(3){width:22%}.fg-table.am-t5 th:nth-child(1),.fg-table.am-t5 td:nth-child(1){width:46%}.fg-table.am-t5 th:nth-child(2),.fg-table.am-t5 td:nth-child(2){width:34%}.fg-table.am-t5 th:nth-child(3),.fg-table.am-t5 td:nth-child(3){width:20%}.fg-table.am-t5 td{vertical-align:top}.fg-table.am-t5 td:nth-child(1){color:#14503a;font-weight:800}</style>
+
+<script src="js/amrad-render.js" defer></script>
+<script src="js/img-zoom.js?v=1" defer></script>
+<script src="js/am-gal.js?v=1" defer></script>
+<script id="am-nav-js">
+(function(){
+  var box=document.getElementById('am-nav'); if(!box) return;
+  var state={g:null,c:null,t:null};
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.innerHTML=x;return e;}
+  function render(){
+    box.innerHTML='';
+    var g=state.g?DATA.groups.filter(function(x){return x.key===state.g})[0]:null;
+    var c=g&&state.c?g.crops.filter(function(x){return x.key===state.c})[0]:null;
+    var t=c&&state.t?c.types.filter(function(x){return x.sec===state.t})[0]:null;
+    var crumbs=el('div','nv-crumbs');
+    function crumb(label,fn,active){
+      if(active){crumbs.appendChild(el('b',null,label));}
+      else{var b=el('button',null,label);b.onclick=fn;crumbs.appendChild(b);}
+    }
+    crumb('كل المحاصيل',function(){state.g=state.c=state.t=null;render();},!g);
+    if(g){crumbs.appendChild(el('span','sep','‹'));crumb(g.title,function(){state.c=state.t=null;render();},!c);}
+    if(c){crumbs.appendChild(el('span','sep','‹'));crumb(c.ar,function(){state.t=null;render();},!t);}
+    if(t){crumbs.appendChild(el('span','sep','‹'));crumb(t.title,function(){render();},true);}
+    box.appendChild(crumbs);
+    if(g){
+      var back=el('button','nv-back','→ رجوع');
+      back.onclick=function(){ if(t){state.t=null;} else if(c){state.c=null;} else {state.g=null;} render(); };
+      box.appendChild(back);
+    }
+    var h=el('h3','nv-title');
+    h.textContent = !g ? 'اختار القسم' : !c ? 'اختار المحصول — ' + g.title : !t ? 'اختار نوع المشكلة — ' + c.ar : 'اختار المرض — ' + t.title;
+    box.appendChild(h);
+    var grid=el('div','nv-grid');
+    if(!g){
+      grid.className='nv-grid g1';
+      DATA.groups.forEach(function(gr){
+        var n=gr.crops.length, m=gr.crops.reduce(function(a,x){return a+x.n;},0);
+        var b=el('button','nv-b big','<span class="nm">'+gr.title+'</span><span class="ct">'+n+' محصول</span><span class="ct">'+m+' كارت</span>');
+        b.onclick=function(){state.g=gr.key;render();};grid.appendChild(b);
+      });
+    } else if(!c){
+      grid.className='nv-grid g2';
+      g.crops.forEach(function(cr){
+        var b=el('button','nv-b','<span class="nm">'+cr.ar+'</span><span class="ct">'+cr.n+'</span>');
+        b.onclick=function(){state.c=cr.key;render();};grid.appendChild(b);
+      });
+    } else if(!t){
+      grid.className='nv-grid g3';
+      c.types.forEach(function(ty){
+        var b=el('button','nv-b','<span class="nm">'+ty.title+'</span><span class="ct">'+ty.items.length+'</span>');
+        b.onclick=function(){state.t=ty.sec;render();};grid.appendChild(b);
+      });
+    } else {
+      grid.className='nv-grid g4';
+      t.items.forEach(function(it){
+        var b=el('button','nv-b dz','<span class="nm">'+it.n+'</span>');
+        b.onclick=function(){location.href='crop-'+c.key+'.html#'+it.a;};
+        grid.appendChild(b);
+      });
+    }
+    box.appendChild(grid);
+    if(!g) box.appendChild(el('p','nv-note','المستوى الأول: القسم. بعد كده المحصول، نوع المشكلة، اسم المرض، والكارت.'));
+  }
+  var DATA=null;
+  function nrm(s){return String(s||'').replace(/[\u064B-\u0652\u0640]/g,'').replace(/[\u0623\u0625\u0622]/g,'\u0627').replace(/\u0649/g,'\u064A').replace(/\u0629/g,'\u0647').replace(/\s+/g,' ').trim();}
+  Promise.all([
+    fetch('data/amrad-nav.json?v=2').then(function(r){return r.json();}),
+    fetch('data/amrad/index.json?v=2',{cache:'force-cache'}).then(function(r){return r.json();}).catch(function(){return {crops:[]};})
+  ]).then(function(res){
+    var d=res[0]||{}, idx=res[1]||{}, map={};
+    (idx.crops||[]).forEach(function(c){map[nrm(c.ar)]=c.n;});
+    (d.groups||[]).forEach(function(g){
+      (g.crops||[]).forEach(function(cr){
+        var n=map[nrm(cr.ar)];
+        if(typeof n==='number') cr.n=n;
+      });
+    });
+    DATA=d;render();
+  })
+    .catch(function(){box.innerHTML='<p class="nv-note">تعذّر تحميل بيانات التنقّل.</p>';});
+})();
+</script>
+<script src="shell.js?v=1"></script>
+<script src="js/hd-wx.js?v=3" defer></script>
+<script src="js/hd-day.js?v=3" defer></script>
+<script src="js/hd-stuck.js?v=1" defer></script>
+<style>
+:root{--g:#1E4620;--g2:#2A5C2C;--o:#E8710A;--o2:#F5842B;--ink:#1B231D;--mut:#5F6B62;--ln:#E6EAE4;--cream:#F7F6F1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+
+/* orange top bar */
+.tb{background:var(--o);color:#fff;font-size:12px}
+.tb .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:36px}
+.tb b{font-weight:700}
+.tb a{font-weight:800;white-space:nowrap;opacity:.95}
+.tb a:hover{opacity:1;text-decoration:underline}
+
+/* header */
+.hd{background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:40}
+.hd .row{display:flex;align-items:center;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.brand b{display:block;font-size:16px;line-height:1.15;color:var(--g);font-weight:800}
+.brand i{display:block;font-style:normal;font-size:9.5px;letter-spacing:1.4px;color:#8FA88C;font-weight:700}
+.hd .tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.icb{width:40px;height:40px;border-radius:50%;border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;color:var(--g);background:#fff}
+.icb:hover{background:#F3F6F1}
+.cta{height:42px;padding:0 18px;border-radius:999px;background:var(--o);color:#fff;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800}
+.cta:hover{background:#D9650A}
+
+/* nav */
+.nv{display:grid;grid-template-columns:repeat(8,auto);justify-content:start;gap:6px 22px;padding:0 0 10px;font-size:13.5px;font-weight:700;color:#33403A}
+.nv a{padding:6px 2px;border-bottom:2px solid transparent;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.nv a:hover{color:var(--g)}
+.nv a.on{color:var(--g);border-bottom-color:var(--o)}
+.nv .new{font-size:9.5px;font-weight:800;color:#fff;background:var(--o);border-radius:999px;padding:1px 6px}
+
+/* search */
+.srch{background:#fff;padding:0 0 14px}
+.srch form{display:flex;align-items:center;gap:8px;background:#F4F6F2;border:1px solid var(--ln);border-radius:999px;padding:6px 6px 6px 8px}
+.srch input{flex:1;border:0;background:transparent;font-family:inherit;font-size:13.5px;color:var(--ink);outline:none;padding:6px 4px}
+.srch button{width:38px;height:38px;border-radius:50%;border:0;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.srch button:hover{background:var(--g2)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#F1F6EC 0%,#F7F6F1 60%,#fff 100%)}
+.hero:before{content:"";position:absolute;inset-inline-start:-80px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(42,92,44,.13),rgba(42,92,44,0) 70%)}
+.hero .in{position:relative;padding:34px 0 30px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;color:#3B5B2E;background:#E9F2E0;border:1px solid #D7E6C8;padding:7px 14px;border-radius:999px}
+.hero h1{font-size:44px;line-height:1.28;font-weight:800;letter-spacing:-.6px;margin-top:16px;color:#16281A}
+.hero h1 em{font-style:normal;display:block;color:var(--o)}
+.hero .lead{font-size:15px;line-height:1.95;color:#4A554C;margin:14px auto 0;max-width:60ch}
+.hero .btns{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+.b1{height:48px;padding:0 24px;border-radius:999px;background:var(--g);color:#fff;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:800}
+.b1:hover{background:var(--g2)}
+.b2{height:48px;padding:0 22px;border-radius:999px;border:1.5px solid #CBD8C4;background:#fff;color:var(--g);display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:800}
+.b2:hover{background:#F3F7F0}
+
+/* stats */
+.stats{background:#fff;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.st{display:flex;align-items:center;justify-content:center;gap:11px;padding:18px 8px;border-inline-start:1px solid var(--ln)}
+.st:first-child{border:0}
+.st .ic{width:40px;height:40px;border-radius:50%;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.st b{display:block;font-size:20px;font-weight:800;line-height:1.2}
+.st span{display:block;font-size:11.5px;color:var(--mut)}
+
+/* diagnosis card */
+.dg{padding:26px 0 40px;background:#fff}
+.dcard{position:relative;display:block;border-radius:18px;overflow:hidden;border:1px solid var(--ln);box-shadow:0 12px 30px rgba(30,70,32,.08)}
+.dcard img{width:100%;height:260px;object-fit:cover;object-position:center 45%}
+.dcard .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(12,26,13,.55) 0%,rgba(12,26,13,.15) 45%,rgba(12,26,13,0) 75%)}
+.dcard .top{position:absolute;inset-inline-end:16px;top:16px;display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 8px 20px rgba(0,0,0,.14)}
+.dcard .top .ic{width:34px;height:34px;border-radius:9px;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center}
+.dcard .top b{display:block;font-size:13.5px;color:#16281A}
+.dcard .top span{display:block;font-size:11px;color:var(--mut)}
+.dcard .tag{position:absolute;inset-inline-start:16px;top:16px;background:var(--o);color:#fff;font-size:11.5px;font-weight:800;padding:6px 12px;border-radius:999px}
+
+/* footer */
+.ft{background:var(--g);color:#CFDCC9;padding:44px 0 0}
+.ft .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:26px}
+.ft .brand b{color:#fff}
+.ft .brand i{color:#8FA88C}
+.ft .slog{font-size:12.5px;line-height:1.9;color:#B9C9B5;margin-top:12px;max-width:34ch}
+.ft h4{font-size:13px;color:#fff;font-weight:800;margin-bottom:12px}
+.ft .col a{display:block;font-size:12.5px;color:#C6D3C2;padding:5px 0}
+.ft .col a:hover{color:#fff}
+.ft .bar{margin-top:30px;border-top:1px solid rgba(255,255,255,.14);padding:14px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:11.5px;color:#A9BCA5}
+.ft .bar .links{display:flex;gap:16px}
+
+@media (max-width:1080px){
+  .nv{grid-template-columns:repeat(4,auto);gap:4px 16px;font-size:13px}
+  .hero h1{font-size:36px}
+  .ft .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .tb{font-size:10.5px}
+  .tb .wrap{height:auto;padding:7px 20px;flex-wrap:wrap;gap:4px 10px;justify-content:center;text-align:center}
+  .hd .row{flex-wrap:wrap;gap:10px}
+  .brand b{font-size:14px}
+  .brand img{width:38px;height:38px}
+  .cta{height:38px;padding:0 14px;font-size:12px}
+  .icb{width:34px;height:34px}
+  .nv{grid-template-columns:repeat(3,1fr);gap:2px 10px;font-size:12.5px;padding-bottom:8px}
+  .nv a{border-bottom:0;padding:5px 0}
+  .nv a.on{color:var(--o)}
+  .hero .in{padding:24px 0 22px}
+  .hero h1{font-size:27px}
+  .hero .lead{font-size:13px;margin-top:10px}
+  .hero .btns{margin-top:18px;gap:8px;flex-direction:column;align-items:stretch}
+  .b1,.b2{height:44px;justify-content:center;font-size:13px}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .st{border-inline-start:0;justify-content:flex-start;padding:14px 10px}
+  .st:nth-child(even){border-inline-start:1px solid var(--ln)}
+  .st:nth-child(n+3){border-top:1px solid var(--ln)}
+  .st b{font-size:17px}
+  .dcard img{height:230px}
+  .ft .cols{grid-template-columns:1fr 1fr;gap:20px}
+  .ft .bar{flex-direction:column;align-items:flex-start}
+}
+</style>
+<style>
+.pg{padding:26px 0 0}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);margin-bottom:14px}
+.crumb a:hover{color:var(--g)}
+.pgh{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.pgh h1{font-size:36px;font-weight:800;color:var(--g);line-height:1.25}
+.pgh .sub{font-size:18px;font-weight:800;color:var(--o);margin-top:4px}
+.pgh p{font-size:13.5px;color:var(--mut);margin-top:8px;max-width:70ch;line-height:1.9}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;color:var(--g);white-space:nowrap;margin-top:6px}
+.def{display:grid;grid-template-columns:1fr 280px;gap:22px;border:1px solid var(--ln);border-radius:16px;padding:22px;background:#fff}
+.def h2{font-size:19px;font-weight:800;color:var(--g);margin-bottom:10px}
+.def p{font-size:13.5px;line-height:1.95;color:#3B4740}
+.pcard{border:1px solid var(--ln);border-radius:14px;padding:18px;text-align:center;background:#FBFCFA}
+.pcard img{width:140px;height:104px;border-radius:12px;object-fit:contain;background:#fff;border:1px solid var(--ln);padding:8px;margin:0 auto 10px}
+.pcard b{display:block;font-size:15px;color:var(--g)}
+.pcard span{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+.pcard .cv{display:inline-flex;margin-top:10px;font-size:12px;font-weight:800;color:var(--g);border:1px solid #DFEAD8;background:#F1F6EE;padding:6px 12px;border-radius:999px}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.mv .box{border:1px solid var(--ln);border-radius:14px;padding:18px;display:flex;gap:11px;background:#fff}
+.mv .ic{width:40px;height:40px;border-radius:50%;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.mv h3{font-size:15px;font-weight:800;margin-bottom:5px}
+.mv p{font-size:12.5px;line-height:1.9;color:var(--mut)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.scard{border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff;transition:.18s}
+.scard:hover{border-color:#CFDCC9;box-shadow:0 10px 24px rgba(30,70,32,.08);transform:translateY(-2px)}
+.scard>.ph{width:100%;height:150px;object-fit:cover}
+.scard .top{display:flex;align-items:center;gap:10px;padding:13px 16px 0}
+.scard .ic{width:40px;height:40px;border-radius:50%;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.scard h3{font-size:15px;font-weight:800}
+.scard .pill{font-size:11px;font-weight:800;color:#2A5C2C;background:#F1F6EE;border:1px solid #DFEAD8;padding:2px 9px;border-radius:999px;margin-inline-start:auto;white-space:nowrap}
+.scard p{font-size:12.5px;line-height:1.85;color:var(--mut);padding:7px 16px 0}
+.dbtn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px;border-radius:999px;background:var(--g);color:#fff;font-size:12px;font-weight:800;margin:11px 16px 15px}
+.dbtn:hover{background:var(--g2)}
+.cta-bar{background:var(--g);border-radius:14px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px;flex-wrap:wrap}
+.cta-bar b{color:#fff;font-size:16px;font-weight:800}
+.cta-bar .o{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;background:var(--o);color:#fff;font-size:13px;font-weight:800}
+.map{margin-top:14px;font-size:12px;color:var(--mut)}
+.map a{font-weight:800;color:var(--g)}
+@media (max-width:1080px){.def{grid-template-columns:1fr}.sgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+ .pgh h1{font-size:26px}.pgh .sub{font-size:15px}
+ .def{padding:16px}.mv{grid-template-columns:1fr}
+ .sgrid{grid-template-columns:1fr}.scard>.ph{height:165px}
+ .cta-bar{padding:16px;flex-direction:column;align-items:flex-start}
+}
+</style>
+<style>
+.am-wrap{margin-top:4px}
+.am-tab{border-width:1.5px!important;border-color:#E6EAE4!important;color:#1E4620!important;box-shadow:none!important;border-radius:14px!important;padding:14px 12px!important}
+.am-tab b{font-size:15px!important}
+.am-tab[aria-selected="true"]{background:#1E4620!important;border-color:#1E4620!important;color:#fff!important}
+.am-tab[aria-selected="true"] span{color:#D8E6D3!important}
+.am-back{border-color:#E6EAE4!important;color:#1E4620!important}
+.ft{margin-top:26px}
+</style>
+
+<script>
+(function(){
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('.agback'); if(!b) return;
+    e.preventDefault();
+    if(history.length>1){history.back();}
+    else{location.href='index.html';}
+  });
+})();
+</script>
+<!-- pro-links -->
+<style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:12px}.pro-links-in{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pro-links a{height:42px;font-size:11.5px;padding:0 6px;white-space:normal;line-height:1.25;text-align:center}}
+/* كروت نشرات وزارة الزراعة: الصورة بعرض الكارت كامل بدل صندوق ٢٠٠px */
+article.fg-card.bulletin .fg-media button{height:auto!important;flex:1 1 100%}
+article.fg-card.bulletin .fg-media img{height:auto!important;width:100%!important;max-height:none!important;object-fit:contain!important;background:#fff}
+article.fg-card.bulletin .fg-media{background:#fff}
+article.fg-card.bulletin .am-thumbs{background:#fff}
+</style>
+<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="new-pests.html">آفات جديدة</a><a href="residues.html">متبقيات التصدير</a><a href="partners.html">شركاء</a><a href="stats.html">إحصائيات المحتوى</a><a href="faq.html">أسئلة شائعة</a><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
+<script src="js/agro-chat.js?v=ai1" defer></script>
+<script src="js/mnav.js?v=1" defer></script>
+<script src="js/hdr-order.js?v=1" defer></script>
+<script src="js/hit.js?v=1" defer></script>
+<script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
+<script src="js/hg-mini.js?v=1" defer></script>
+<style id="fx-text-pass">
+.gal-card{background:rgba(0,0,0,.34)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important}
+.gal-card b,.gal-card span,.gal-card .t,.gal-card .t b,.gal-card .t span{color:#fff!important}
+.gal-chip{background:rgba(0,0,0,.30)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important}
+.gal-chip i{color:rgba(255,255,255,.85)!important}
+.gal-chip.on{background:rgba(255,255,255,.94)!important;border-color:#fff!important;color:#0b2e22!important}
+.gal-chip.on i{color:#20463a!important}
+#g-count{color:#fff!important}
+#g-q{background:rgba(0,0,0,.32)!important;border-color:rgba(255,255,255,.35)!important;color:#fff!important}
+#g-q::placeholder{color:rgba(255,255,255,.88)!important}
+.pl{background:rgba(0,0,0,.30)!important;border-color:rgba(255,255,255,.28)!important;color:#fff!important}
+.pl.on{background:rgba(255,255,255,.94)!important;border-color:#fff!important;color:#0b2e22!important}
+.ct-t i,.ct-sum i,.ct-t span i{color:#fff!important}
+select{background:rgba(0,0,0,.34)!important;color:#fff!important;border-color:rgba(255,255,255,.30)!important}
+option{background:#0b2e22!important;color:#fff!important}
+a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
+.tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
+</style>
+<script src="js/fx-text.js?v=16" defer></script></body></html>

@@ -181,8 +181,126 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
  .hero-credit{font-size:9px!important;line-height:1.35!important}
 }
 </style>
-</head>
-<body class="hd-clear hd-hero hd-legacy">
+<style id="site-glass-css">
+.card,.calc-card,.box,.sec,.sl-row,.gal-card,.lnk,.cal-prod,.am-tr,.faq-item,.step{background:rgba(255,255,255,.60)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);box-shadow:0 8px 22px rgba(6,26,19,.08)!important}
+.btn-link,.chip,.faq-link{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px!important}
+</style><style id="gx-max-glass">
+body{background:#04140e!important}
+#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/hero-home2.webp') center/cover no-repeat;filter:none;transform:none}
+body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
+.ct-row,.ct-rows,.card,.lnk,.bk,.calc-card,.sl-row,.gal-card,.am-tr,.box,.sec,.calc-out,.stat,.svc-card,.band-in,.thumb{background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px) saturate(1.25)!important;-webkit-backdrop-filter:blur(12px) saturate(1.25)!important;box-shadow:none!important}
+.ct-row[open]{background:rgba(255,255,255,.075)!important;border-color:rgba(255,255,255,.24)!important}
+.ct-t b,.card b,.lnk b,.bk b,h1,h2,h3,h4,.stat b,.svc-card b{color:#ffffff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)}
+.ct-t i,.meta,.muted,p,li,span{color:#dbe9df!important}
+.ct-tog{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.28)!important}
+.ct-tog:before,.ct-tog:after{background:#eef7b0!important}
+.ct-row .ct-body{background:rgba(255,255,255,.03)!important;border-top:1px solid rgba(255,255,255,.12)!important}
+section,div.wrap{background:transparent!important}
+</style><style id="tblrows-css">
+.refs-wrap,.pg-wrap,.tb-wrap,.tbl-wrap{background:transparent!important;border:0!important;border-radius:0!important;overflow:visible!important;padding:0!important}
+.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;border-radius:14px!important;backdrop-filter:blur(14px) saturate(1.15);-webkit-backdrop-filter:blur(14px) saturate(1.15)}
+.hd-dayblk summary,.hd-dayblk .tx b,.hd-dayblk .more{color:#fff!important}
+.hd-dayblk .tx i,.hd-dayblk .bd,.hd-dayblk .ld{color:#dbe9df!important}
+.ct-rows{display:grid;gap:8px;padding:2px;margin:12px 0}
+.ct-rows .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden;display:block;margin:0}
+.ct-rows .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.ct-rows .ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-rows .ct-sum::-webkit-details-marker{display:none}
+.ct-rows .ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:15px;color:#ffffff!important;font-weight:900;line-height:1.4}
+.ct-rows .ct-t i,.ct-rows .ct-t i *{font-size:11.5px;font-style:normal;color:#c6dccd!important;line-height:1.6}
+.ct-rows .ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-rows .ct-tog::before,.ct-rows .ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-rows .ct-tog::before{width:11px;height:2px}
+.ct-rows .ct-tog::after{width:2px;height:11px}
+.ct-rows .ct-row[open] .ct-tog::after{display:none}
+.ct-rows .ct-row.plain .ct-tog{display:none}
+.ct-rows .ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-rows .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.ct-rows .ct-body .ct-f:last-child{border-bottom:0}
+.ct-rows .ct-body .ct-f b{flex:0 0 auto;color:#c6dccd!important;font-weight:800}
+.ct-rows .ct-body .ct-f span,.ct-rows .ct-body .ct-f span *{flex:1 1 auto;color:#f0f8f2!important}
+@media(max-width:620px){.ct-rows .ct-t b,.ct-rows .ct-t b *{font-size:14px}}
+</style><style id="site-final-glass">
+.pg-card,.pg-btn,.pg-chip,.plan-row,.plan-n,.plan-sel,.res-warn-box,.cal-prod,.cal-note,.cal-empty,.pro-links a,.pro-links-t,.tb-wrap,.tbl-wrap,.table-wrap{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;color:#fff!important;box-shadow:none!important;backdrop-filter:blur(12px) saturate(1.2)!important;-webkit-backdrop-filter:blur(12px) saturate(1.2)!important}
+.pg-card h2,.pg-card h3,.pg-row,.pg-row b,.pg-mut,.pg-tbl,.pg-tbl th,.pg-tbl td,.plan-s,.cal-note,.cal-empty,.pro-links a,.pro-links-t,.sp-search input{color:#ffffff!important}
+.pg-row,.pg-mut,.cal-note,.muted,.plan-s,.pg-card p,.pg-card li,.pg-lead{color:#dbe9df!important}
+.pg-lead a,.pg-card a{color:#eef7b0!important}
+.pg-tbl th,.pg-tbl td,table td,table th{border-color:rgba(255,255,255,.18)!important}
+.pg-tbl th,table th{background:rgba(255,255,255,.10)!important;color:#fff!important}
+table,thead,tbody,tr,td,th{background:transparent!important;color:#ffffff!important}
+select,input[type=text],input[type=number],input[type=search],input[type=date],textarea{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.26)!important;color:#ffffff!important}
+select option{background:#0b2e22!important;color:#ffffff!important}
+
+.bd,.bd p,.bd div,.bd span,.calc-card p,.calc-card label,.calc-card div,.hd-dayblk .bd,.hd-dayblk .bd *,.lib-note,.src,.note{color:#dbe9df!important}
+.calc-card label b,.bd b{color:#ffffff!important}
+
+#dotd-body,#dotd-body p,#dotd-body .ld,#dayblk .bd,#dayblk .bd p{color:#dbe9df!important}
+
+/* site-light-text: no dark text on glass anywhere */
+.sl-meta,.faq-link,.t-kind,.t-cbody p,.t-cycle li p,.t-pest summary i,.t-mistakes span,.t-table td,.t-table th,
+.cal-head,.cal-head *,.cal-strip,.cal-strip *,.cal-list,.cal-list *,.cal-season,.cal-season *,.cal-det,.cal-det *,
+.cal-item,.cal-item *,.cal-chip,.cal-src,.group-count,.sub,.credit a,.note,.art-lead,.art-p,.art-ul,.art-links a,
+.hi,.mid,.lo,.ok,.cb p,.blk h2,.hot h2,.day-n,.day-t,.mon,.mon-n,.cell,.cell *{color:#e8f2ea!important}
+.ct-t i,.ct-t i *{color:#d6e6dc!important}
+.ct-body p,.ct-body li,.ct-body div,.ct-body span{color:#e8f2ea!important}
+.ct-f b{color:#cfe6d6!important}
+.ct-f span{color:#ffffff!important}
+
+.plan-body,.plan-meta,.plan-table,.plan-table *,.plan-row *,.act-row *,.act-main,.act-meta,.res-ok,.group-head,.wa-mini,.plan-s{color:#e8f2ea!important}
+details.hd-dayblk,.hd-dayblk{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.20)!important;backdrop-filter:blur(14px) saturate(1.15)!important;-webkit-backdrop-filter:blur(14px) saturate(1.15)!important}
+.hd-dayblk .tx b,.hd-dayblk .tx i,.hd-dayblk summary,.hd-dayblk .more,.hd-dayblk .th{color:#ffffff!important}
+.ct-t i,.sl-meta,.ct-f b{color:#f0f7f2!important}
+
+.calc-card,.calc-card *{color:#e8f2ea!important}
+.calc-card b,.calc-card strong{color:#ffffff!important}
+.calc-card a{color:#eef7b0!important}
+[style*="color:#5d7a5d"],[style*="color:#31423a"],[style*="color:#16281a"],[style*="color:#0b2e22"],[style*="color:#28362e"],[style*="color:#22331F"],[style*="color:#3A4A40"],[style*="color:#14503a"],[style*="color:#4b6355"],[style*="color:#123B22"],[style*="color:#1b1405"]{color:#e8f2ea!important}
+
+.hd-dayblk>summary{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important;backdrop-filter:blur(14px) saturate(1.15)!important;-webkit-backdrop-filter:blur(14px) saturate(1.15)!important}
+.hd-dayblk .bd{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.18)!important;border-top:0!important}
+.hd-dayblk .tx i{color:#eef7b0!important}
+.hd-dayblk .tx b{color:#ffffff!important}
+.hd-dayblk .more{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;color:#ffffff!important}
+.hd-dayblk .th{border:1px solid rgba(255,255,255,.5)!important;box-shadow:none!important}
+
+.lib-card.lib-photo h3,.lib-card.lib-photo h4,.lib-card.lib-photo p,.lib-card.lib-ref h3,.lib-card.lib-ref h4,.lib-card.lib-ref p,.lib-card.lib-ref .count,.lib-more,.group-head .gh-ico,
+#am-nav .nv-title,#dl-libs h2,#dl-libs p.dl-sub,#dl-libs a,.am-viewhead h2,.fg-body h2,.fg-body h3,.hero h1,.hero .lead,
+.lib-h1,.lib-h2,.idx-h,.idx-t,.pg-h,.sec-h,.sec-ttl,.pest-h,.tbl-cap{color:#ffffff!important}
+.lib-card.lib-photo,.lib-card.lib-ref{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;backdrop-filter:blur(12px) saturate(1.2)!important}
+
+.hero,.lib-hero,.idx-hero,.pg-hero{box-shadow:inset 0 0 0 1000px rgba(4,20,14,.42)!important}
+.hero h1,.hero h2,.hero p,.hero .lead,.hero .kick,.lib-hero h1,.lib-hero h2,.idx-hero h1,.idx-hero h2,.lib-hd h1,.lib-hd h2,.sec-ttl,.sec-h,.idx-t,.idx-h{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.65)!important}
+.pest-h,.tbl-cap,.tbl-ttl,.dt-h,.pg-title,.pg-h1,.pg-h2{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.6)!important}
+
+.aghero,.ph-hero{box-shadow:inset 0 0 0 1000px rgba(4,20,14,.40)!important}
+.aghero-bg,.ph-hero--img{filter:none!important}
+.aghero-t,.aghero-p,.aghero-badge,.ph-kick,.ph-lead,.ph-hero h1{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.7)!important}
+.aghero-n,.aghero-num,.aghero-count,.aghero-k{color:#ffffff!important;text-shadow:0 2px 8px rgba(0,0,0,.7)!important}
+
+.aghero-n,.aghero-num,.aghero-count,.aghero-k{display:none!important}
+.aghero-copy{position:relative;z-index:3}
+.aghero-t{position:relative;z-index:4}
+.ct-t i,.sl-meta,.ct-f b{color:#ffffff!important;font-weight:700!important}
+.ct-t i{opacity:1!important}
+.cal-m,.cal-m *,.cal-strip .cal-m,.cal-cell,.cal-cell *{background-color:rgba(0,0,0,.38)!important;color:#ffffff!important;font-weight:700!important}
+.cal-m{border:1px solid rgba(255,255,255,.28)!important;border-radius:12px!important}
+@media(max-width:760px){.aghero-stats{display:none!important}}
+.agst-t b,.agst-t i,.agst{color:#ffffff!important}
+.aghero-stats,.agst,.agst-t{display:none!important}
+body .hd-dayblk>summary{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important}
+body .hd-dayblk .tx b,body .hd-dayblk .tx i,body .hd-dayblk .more{color:#ffffff!important}
+@media(max-width:760px){.aghero-bg img{object-position:12% 42%!important}}
+html body details.hd-dayblk>summary{background:rgba(255,255,255,.08)!important;background-image:none!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important}
+html body details.hd-dayblk>summary .tx i{color:#eef7b0!important}
+html body details.hd-dayblk>summary .tx b{color:#ffffff!important}
+html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;color:#ffffff!important}
+.lib-card,.lib-card *{color:#ffffff!important}
+.lib-card .tag,.lib-card .count,.lib-card .lib-more{color:#eef7b0!important}
+.dis-cta,.dis-cta b,.dis-cta span,.dis-cta *{color:#ffffff!important}
+.dis-cta{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;backdrop-filter:blur(12px)!important}
+</style></head>
+<body class="hd-clear hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"></a>
@@ -239,17 +357,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <section class="sec"><h1>العد التنازلي قبل الحصاد</h1>
 <p class="lead">فترة الأمان هي أقل وقت بين آخر رشة والحصاد. مش توصية، هي شرط استخدام المستحضر على المحصول ده.</p>
 <p>الحساب بيتعمل بالعد التنازلي من يوم الحصاد المتوقع: تطرح الفترة من التاريخ اللي هتجمع فيه، واللي يفضل هو آخر يوم ترش فيه. لو الحصاد اتقدّم أو الجو عجّل النضج، الرشة اللي كانت مقبولة بقت مخالفة.</p>
-<table>
-<tr><th style="width:26%">المستحضر</th><th style="width:30%">المادة الفعالة</th><th style="width:20%">المحصول</th><th style="width:24%">فترة الأمان</th></tr>
-<tr><td class="k">سكور</td><td>ديفينوكونازول</td><td>الطماطم</td><td>٢٠ يوم</td></tr>
-<tr><td class="k">سكور</td><td>ديفينوكونازول</td><td>بنجر السكر</td><td>١٤ يوم</td></tr>
-<tr><td class="k">سكور</td><td>ديفينوكونازول</td><td>الفول السوداني</td><td>٢٢ يوم</td></tr>
-<tr><td class="k">رادينت</td><td>سبينيتورام</td><td>البصل</td><td>٧ أيام</td></tr>
-<tr><td class="k">رادينت</td><td>سبينيتورام</td><td>بنجر السكر</td><td>١٠ أيام</td></tr>
-<tr><td class="k">رادينت</td><td>سبينيتورام</td><td>الذرة الشامية</td><td>٢٨ يوم</td></tr>
-<tr><td class="k">موسبيالن</td><td>أسيتامبريد</td><td>الطماطم</td><td>يوم واحد</td></tr>
-<tr><td class="k">موسبيالن</td><td>أسيتامبريد</td><td>الخيار</td><td>٣ أيام</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سكور</b><i>ديفينوكونازول</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>الطماطم</span></div><div class="ct-f"><b>فترة الأمان</b><span>٢٠ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سكور</b><i>ديفينوكونازول</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>بنجر السكر</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٤ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سكور</b><i>ديفينوكونازول</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>الفول السوداني</span></div><div class="ct-f"><b>فترة الأمان</b><span>٢٢ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رادينت</b><i>سبينيتورام</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>البصل</span></div><div class="ct-f"><b>فترة الأمان</b><span>٧ أيام</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رادينت</b><i>سبينيتورام</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>بنجر السكر</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٠ أيام</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رادينت</b><i>سبينيتورام</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>الذرة الشامية</span></div><div class="ct-f"><b>فترة الأمان</b><span>٢٨ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>موسبيالن</b><i>أسيتامبريد</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>الطماطم</span></div><div class="ct-f"><b>فترة الأمان</b><span>يوم واحد</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>موسبيالن</b><i>أسيتامبريد</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المحصول</b><span>الخيار</span></div><div class="ct-f"><b>فترة الأمان</b><span>٣ أيام</span></div></div></details></div>
 <div class="warn"><b>نفس المستحضر، ثلاث فترات:</b> رادينت على البصل ٧ أيام وعلى الذرة ٢٨. اللي بياخد رقم من محصول ويستخدمه على محصول تاني بيغلط غلطة مش بتتصلح بعد الحصاد.</div>
 <div class="box"><div class="t">قاعدة الحساب</div>
 <p>اكتب تاريخ الحصاد المتوقع، اطرح منه فترة الأمان، واضرب خط أحمر على اليوم اللي قبله. من الخط الأحمر ده لآخر الموسم، الرش بمادة قصيرة الفترة فقط.</p>
@@ -257,20 +365,8 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <div class="src">الأمثلة من توصيات لجنة مبيدات الآفات الزراعية ٢٠٢٦: سكور ص ٨٤ و٢٦ و٥٨، رادينت ص ١٠ و٢٠ و٤٨، موسبيالن ص ٦٧ و١٢٩.</div></section>
 <section class="sec"><h1>أقصر الفترات وأطولها</h1>
 <p class="lead">في الكتاب فترات من يوم واحد لـ١٨٠ يوم. الفرق مش عبث، هو نوع الاستخدام والمحصول.</p>
-<table>
-<tr><th style="width:30%">أمثلة قصيرة</th><th style="width:26%">المحصول</th><th style="width:22%">المادة</th><th style="width:22%">فترة الأمان</th></tr>
-<tr><td class="k">أوشني</td><td>الطماطم</td><td>دينوتيفوران</td><td>يوم</td></tr>
-<tr><td class="k">أورتس سوبر</td><td>الباذنجان</td><td>فينبيروكسيميت</td><td>يوم</td></tr>
-<tr><td class="k">سيف أويل</td><td>الطماطم</td><td>أزاديراختين</td><td>يوم</td></tr>
-<tr><td class="k">اكتاميل</td><td>الخيار</td><td>ثيوفانات ميثيل</td><td>يوم</td></tr>
-</table>
-<table>
-<tr><th style="width:30%">أمثلة طويلة</th><th style="width:26%">المحصول</th><th style="width:22%">المادة</th><th style="width:22%">فترة الأمان</th></tr>
-<tr><td class="k">فلودو</td><td>القطن</td><td>فلوديوكسونيل + ميتالاكسيل-إم</td><td>١٨٠ يوم</td></tr>
-<tr><td class="k">هاتريك</td><td>القمح</td><td>تيبوكونازول</td><td>١٣٠ يوم</td></tr>
-<tr><td class="k">تكسريون</td><td>القمح</td><td>تريتيكونازول</td><td>١٣٠ يوم</td></tr>
-<tr><td class="k">فلوراسولام</td><td>القمح</td><td>فلوراسولام</td><td>١٢٠ يوم</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أوشني</b><i>الطماطم</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>دينوتيفوران</span></div><div class="ct-f"><b>فترة الأمان</b><span>يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>أورتس سوبر</b><i>الباذنجان</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>فينبيروكسيميت</span></div><div class="ct-f"><b>فترة الأمان</b><span>يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>سيف أويل</b><i>الطماطم</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>أزاديراختين</span></div><div class="ct-f"><b>فترة الأمان</b><span>يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>اكتاميل</b><i>الخيار</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>ثيوفانات ميثيل</span></div><div class="ct-f"><b>فترة الأمان</b><span>يوم</span></div></div></details></div>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فلودو</b><i>القطن</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>فلوديوكسونيل + ميتالاكسيل-إم</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٨٠ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>هاتريك</b><i>القمح</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>تيبوكونازول</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٣٠ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>تكسريون</b><i>القمح</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>تريتيكونازول</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٣٠ يوم</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فلوراسولام</b><i>القمح</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>المادة</b><span>فلوراسولام</span></div><div class="ct-f"><b>فترة الأمان</b><span>١٢٠ يوم</span></div></div></details></div>
 <div class="box"><div class="t">إيه الفرق؟</div>
 <p>الفترات الطويلة دي كلها معاملات تقاوي ومبيدات حشائش، مش رش ورقي على ثمرة. التقاوي بتتعامل قبل الزراعة فالفترة بتقيس من المعاملة للحصاد كله، والحشائش بتترش على التربة أو على النبات في أول الموسم.</p>
 </div>
@@ -299,14 +395,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <section class="sec"><h1>إزاي تعرف المستحضر مسجّل؟</h1>
 <p class="lead">التسجيل هو اللي بيفرق بين مستحضر بيتستخدم ومستحضر بيتحاسب عليه اللي بيستخدمه.</p>
 <p>المستحضر المسجّل بيبقى على بطاقته رقم تسجيل، والمحاصيل اللي مسجّل عليها، والمعدل، وفترة الأمان، وفئة السمية. لو رقم التسجيل مش موجود، أو البطاقة مطبوعة على ورق عادي من غير بيانات، يبقى المستحضر بره الحساب.</p>
-<table>
-<tr><th style="width:34%">اللي تشوفه على البطاقة</th><th style="width:33%">معناه</th><th style="width:33%">لو مش موجود</th></tr>
-<tr><td class="k">رقم التسجيل</td><td>المستحضر مسجّل في مصر</td><td>متشتريش</td></tr>
-<tr><td class="k">اسم المحصول</td><td>مسموح على المحصول ده تحديدًا</td><td>متستخدمهوش عليه</td></tr>
-<tr><td class="k">فئة السمية</td><td>درجة الخطر على اللي بيستخدمه</td><td>مفيش احتياط معروف</td></tr>
-<tr><td class="k">فترة الأمان</td><td>آخر يوم رش قبل الحصاد</td><td>مفيش خطة حصاد</td></tr>
-<tr><td class="k">تاريخ الإنتاج والانتهاء</td><td>المستحضر لسه فعّال</td><td>مش مضمون</td></tr>
-</table>
+<div class="ct-rows"><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>رقم التسجيل</b><i>المستحضر مسجّل في مصر</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو مش موجود</b><span>متشتريش</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>اسم المحصول</b><i>مسموح على المحصول ده تحديدًا</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو مش موجود</b><span>متستخدمهوش عليه</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فئة السمية</b><i>درجة الخطر على اللي بيستخدمه</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو مش موجود</b><span>مفيش احتياط معروف</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>فترة الأمان</b><i>آخر يوم رش قبل الحصاد</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو مش موجود</b><span>مفيش خطة حصاد</span></div></div></details><details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>تاريخ الإنتاج والانتهاء</b><i>المستحضر لسه فعّال</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="ct-f"><b>لو مش موجود</b><span>مش مضمون</span></div></div></details></div>
 <h2>فئات الخطر: أرقام من الكتاب نفسه</h2>
 <p>توصيات ٢٠٢٦ فيها ٢٧٢٠ صف استخدام. التوزيع على فئات منظمة الصحة العالمية: ١٥١٠ صف فئة «غير محتمل خطر حاد»، ٧٤٨ صف فئة «خطر متوسط» (II)، ٣٩٤ صف فئة «خطر خفيف» (III)، ومفيش صف واحد من الفئة الأولى (Ia وIb) الشديدة الخطر.</p>
 <div class="box"><div class="t">اللي ده معناه</div>
@@ -316,24 +405,10 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <div class="src">أرقام الفئات محسوبة من صفوف توصيات ٢٠٢٦ (٢٧٢٠ صف استخدام).</div></section>
 <section class="sec"><h1>سلامة الرشّاش وسجل الرشات</h1>
 <p class="lead">اللي بيرش هو أهم عنصر في العملية، وأكتر واحد بيتعرض. حمايته بتتعمل قبل ما التانك يتفتح.</p>
-<table>
-<tr><th style="width:30%">قبل الرش</th><th style="width:70%">اللي بيتعمل</th></tr>
-<tr><td class="k">الملابس</td><td>بنطلون وقميص طويل، جوانتي، كمامة، نظارة، بوت. الماسك القماش مش كفاية مع البودرة.</td></tr>
-<tr><td class="k">اتجاه الرياح</td><td>الرش مع اتجاه الرياح، والوقوف بحيث الرش ما يرجعش عليك.</td></tr>
-<tr><td class="k">الأكل والشرب</td><td>ممنوع أثناء الرش. المية بره منطقة الشغل وتتغسل الإيدين قبلها.</td></tr>
-<tr><td class="k">بعد الرش</td><td>تغيير الهدوم، الاستحمام، وغسل الهدوم لوحدها مش مع هدوم البيت.</td></tr>
-<tr><td class="k">إعادة الدخول</td><td>الحقل ما يتدخلش قبل ما الرش يجف والوقت المكتوب على البطاقة يعدي.</td></tr>
-<tr><td class="k">التخزين</td><td>مكان مقفول بعيد عن الأكل والعلف والأطفال، والعنبر بره بيت السكن.</td></tr>
-<tr><td class="k">العبوات الفاضية</td><td>تتشطف ثلاث مرات، مية الشطف تترش في الحقل، والعبوة تتثقب ولا تُستخدم تاني.</td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الملابس</b><i>بنطلون وقميص طويل، جوانتي، كمامة، نظارة، بوت. الماسك القماش مش كفاية مع البودرة.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>اتجاه الرياح</b><i>الرش مع اتجاه الرياح، والوقوف بحيث الرش ما يرجعش عليك.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>الأكل والشرب</b><i>ممنوع أثناء الرش. المية بره منطقة الشغل وتتغسل الإيدين قبلها.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>بعد الرش</b><i>تغيير الهدوم، الاستحمام، وغسل الهدوم لوحدها مش مع هدوم البيت.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>إعادة الدخول</b><i>الحقل ما يتدخلش قبل ما الرش يجف والوقت المكتوب على البطاقة يعدي.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>التخزين</b><i>مكان مقفول بعيد عن الأكل والعلف والأطفال، والعنبر بره بيت السكن.</i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>العبوات الفاضية</b><i>تتشطف ثلاث مرات، مية الشطف تترش في الحقل، والعبوة تتثقب ولا تُستخدم تاني.</i></span></div></div></div>
 <h2>سجل الرشات</h2>
 <p>كل رشة تتكتب في نفس الورقة. الورقة دي بتحميك لو حد سأل، وبتوريك آخر رشة إمتى.</p>
-<table>
-<tr><th style="width:7%">#</th><th style="width:17%">التاريخ</th><th style="width:22%">المستحضر</th><th style="width:18%">المحصول</th><th style="width:18%">فترة الأمان</th><th style="width:18%">آخر يوم رش</th></tr>
-<tr><td class="k">١</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٢</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-<tr><td class="k">٣</td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td><td style="height:9mm;border-bottom:0.7pt solid #a9bcb1"></td></tr>
-</table>
+<div class="ct-rows"><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>١</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٢</b><i></i></span></div></div><div class="ct-row plain"><div class="ct-sum"><span class="ct-t"><b>٣</b><i></i></span></div></div></div>
 <div class="warn"><b>آخر صف هو الأهم:</b> لو التاريخ لسه جوه فترة الأمان، الحصاد بيستنى مش الرش.</div></section><div class="nav2"><a href="guide.html">← كل الأقسام</a><a href="guide-9.html">القسم اللي بعده: أخطاء الحقل →</a></div>
 </div></main>
 <footer class="ft">
@@ -372,4 +447,30 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <script src="js/hit.js?v=1" defer></script>
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
 <script src="js/hg-mini.js?v=1" defer></script>
-</body></html>
+<script>(function(){
+function kill(){document.querySelectorAll('body *').forEach(function(el){
+ if(el.closest('.ct-body')||el.closest('.hg')||el.tagName==='IMG'||el.tagName==='SVG')return;
+ var bg=getComputedStyle(el).backgroundColor,m=bg.match(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/);
+ if(!m)return;var r=+m[1],g=+m[2],b=+m[3],a=m[4]===undefined?1:+m[4];
+ if(a>0.15&&r>195&&g>190&&b>175){el.style.setProperty('background-color','transparent','important');el.style.setProperty('background-image','none','important');}
+});}
+if(document.readyState!=='loading')kill();else document.addEventListener('DOMContentLoaded',kill);
+setTimeout(kill,700);setTimeout(kill,1800);})();</script><style id="fx-text-pass">
+.gal-card{background:rgba(0,0,0,.34)!important;border:1px solid rgba(255,255,255,.22)!important;color:#fff!important}
+.gal-card b,.gal-card span,.gal-card .t,.gal-card .t b,.gal-card .t span{color:#fff!important}
+.gal-chip{background:rgba(0,0,0,.30)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important}
+.gal-chip i{color:rgba(255,255,255,.85)!important}
+.gal-chip.on{background:rgba(255,255,255,.94)!important;border-color:#fff!important;color:#0b2e22!important}
+.gal-chip.on i{color:#20463a!important}
+#g-count{color:#fff!important}
+#g-q{background:rgba(0,0,0,.32)!important;border-color:rgba(255,255,255,.35)!important;color:#fff!important}
+#g-q::placeholder{color:rgba(255,255,255,.88)!important}
+.pl{background:rgba(0,0,0,.30)!important;border-color:rgba(255,255,255,.28)!important;color:#fff!important}
+.pl.on{background:rgba(255,255,255,.94)!important;border-color:#fff!important;color:#0b2e22!important}
+.ct-t i,.ct-sum i,.ct-t span i{color:#fff!important}
+select{background:rgba(0,0,0,.34)!important;color:#fff!important;border-color:rgba(255,255,255,.30)!important}
+option{background:#0b2e22!important;color:#fff!important}
+a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
+.tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
+</style>
+<script src="js/fx-text.js?v=16" defer></script></body></html>

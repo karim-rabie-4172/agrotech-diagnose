@@ -1,0 +1,51 @@
+/* ===== AgroTech floating glass shell (inner pages) ===== */
+:root{--sf-h:58px;--sf-top:12px}
+body{padding-top:0!important}
+
+/* the bar floats over the hero */
+header.hg{position:fixed!important;inset-inline:0!important;top:0!important;z-index:900!important;padding:var(--sf-top) 12px 0!important;background:transparent!important;box-shadow:none!important;border:0!important;height:auto!important}
+header.hg .hg-band{display:none!important}
+header.hg .hg-bar{
+  max-width:1240px;margin:0 auto;height:var(--sf-h)!important;display:flex!important;align-items:center;gap:10px!important;
+  padding:0 12px!important;border-radius:999px!important;
+  background:rgba(255,255,255,.58)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(150%)!important;backdrop-filter:blur(18px) saturate(150%)!important;
+  border:1px solid rgba(255,255,255,.65)!important;
+  box-shadow:0 10px 30px rgba(6,32,23,.18),inset 0 1px 0 rgba(255,255,255,.5)!important;
+  position:relative!important}
+header.hg .hg-bar:before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(180deg,rgba(11,46,34,.16),rgba(11,46,34,.28));pointer-events:none;z-index:-1}
+/* keep only: menu, pill, logo */
+header.hg .hg-nav,header.hg .hg-cta,header.hg .hg-lang,header.hg .hg-ic,header.hg .hg-div,header.hg .hg-tools>svg{display:none!important}
+header.hg .hg-tools{margin-inline-start:0!important;display:flex!important;align-items:center!important;gap:8px!important}
+header.hg .hg-menu{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:40px!important;height:40px!important;border-radius:12px!important;background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.7)!important;color:#0b2e22!important}
+header.hg .hg-menu svg{width:20px!important;height:20px!important;stroke:currentColor!important;fill:none!important;stroke-width:2!important}
+header.hg .hg-logo{margin-inline-start:auto!important;order:3!important}
+header.hg .hg-ln b{color:#0b2e22!important;text-shadow:0 1px 0 rgba(255,255,255,.5)}
+header.hg .hg-ln i,header.hg .hg-ln u{color:#1b3a28!important}
+/* the page-count pill */
+.sf-pill{order:2;display:inline-flex!important;align-items:center;gap:7px;height:40px;padding:0 16px;border-radius:999px;
+  background:rgba(255,255,255,.55);border:1px solid rgba(255,255,255,.75);color:#0b2e22;font-family:inherit;font-size:13.5px;font-weight:900;white-space:nowrap;text-decoration:none;cursor:pointer}
+.sf-pill:hover{background:rgba(255,255,255,.8)}
+.sf-pill svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2.4}
+@media(max-width:640px){
+  :root{--sf-h:52px;--sf-top:8px}
+  header.hg{padding:var(--sf-top) 8px 0!important}
+  header.hg .hg-bar{padding:0 8px!important;gap:7px!important}
+  header.hg .hg-menu{width:36px!important;height:36px!important;border-radius:11px!important}
+  .sf-pill{height:36px;padding:0 12px;font-size:12.5px;gap:5px}
+  header.hg .hg-lm{height:22px!important}
+  header.hg .hg-ln b{font-size:13.5px!important}
+  header.hg .hg-ln i{font-size:8px!important}
+}
+/* ===== unified dark photo hero ===== */
+.ph-hero{position:relative!important;background:#0b2e22!important;background-image:linear-gradient(180deg,rgba(6,32,23,.62),rgba(6,32,23,.84)),url(images/heroes/wheat.jpg)!important;background-size:cover!important;background-position:center!important;color:#fff!important;padding:calc(var(--sf-h) + var(--sf-top) + 34px) 0 34px!important;min-height:300px;display:flex;align-items:flex-end}
+.ph-hero .wrap,.ph-hero .pw{width:100%}
+.ph-hero h1{color:#fff!important;font-size:40px!important;font-weight:900!important;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.ph-hero p,.ph-hero .bc,.ph-hero .ph-lead,.ph-hero .ph-kick{color:#e6efe8!important}
+.aghero{padding-top:calc(var(--sf-h) + var(--sf-top) + 40px)!important;margin-top:0!important}
+.aghero h1,.aghero .aghero-copy p{color:#fff!important}
+@media(max-width:640px){
+  .ph-hero{padding:calc(var(--sf-h) + var(--sf-top) + 22px) 0 26px!important;min-height:230px}
+  .ph-hero h1{font-size:26px!important}
+  .aghero{padding-top:calc(var(--sf-h) + var(--sf-top) + 26px)!important}
+}
