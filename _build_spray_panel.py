@@ -46,6 +46,7 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
     <span class="sp-tx"><b id="sp-open-t">افتح جدول الرش</b><i id="sp-open-s">اختار المرض من أمراض الطماطم، وشوف جدوله هو بس</i></span>
     <span class="sp-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg></span>
    </button>
+   <p class="sp-demo" id="sp-demo" hidden>معاينة تصميم — أسماء الأمراض من قائمة المحصول نفسه، والمستحضرات والمعدلات والعدد <b>لسه تحت المراجعة مع المصدر</b> (مش أرقام نهائية).</p>
    <div class="sp-body" id="sp-body" hidden>
     <div class="sp-pick" id="sp-pick">
       <div class="sp-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input type="search" id="sp-q" placeholder="دوّر باسم المرض أو الحشرة…" autocomplete="off" aria-label="بحث في أمراض الطماطم"></div>
@@ -83,14 +84,32 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
      if(!it.rows.length) b.className='sp-item sp-item--none';
      var nm=el('span','sp-item-t'); nm.appendChild(el('b',null,it.name)); nm.appendChild(el('i',null,it.kind));
      b.appendChild(nm);
-     b.appendChild(el('span','sp-item-n', it.rows.length? ar(it.rows.length)+' مستحضر' : 'مفيش توصيات'));
+     b.appendChild(el('span','sp-item-n', D.ph? '—' : (it.rows.length? ar(it.rows.length)+' مستحضر' : 'مفيش توصيات')));
      b.addEventListener('click',function(){{show(it);}});
      list.appendChild(b);
    }});
    none.hidden = shown>0;
  }}
+ function phRow(n){{
+   var row=el('div','srow sp-ph');
+   var m=el('div','s-main'); m.appendChild(el('b',null,'اسم المستحضر '+ar(n)+' — مثال')); m.appendChild(el('span','s-act','المادة الفعالة'));
+   row.appendChild(m);
+   [['التركيبة','—'],['المعدل','قيد المراجعة'],['أمان','—']].forEach(function(p){{
+     var c=el('div','s-cell'); c.appendChild(el('span','lbl',p[0])); c.appendChild(el('span','val',p[1])); row.appendChild(c);
+   }});
+   return row;
+ }}
  function show(it){{
    pick.hidden=true; tbl.hidden=false;
+   if(D.ph){{
+     title.textContent=it.name; badge.textContent='مستحضرات مسجّلة — قيد المراجعة';
+     rowsB.innerHTML='';
+     for(var i=1;i<=3;i++) rowsB.appendChild(phRow(i));
+     var h0=document.getElementById('sp-hint');
+     h0.textContent='عدد المستحضرات والمعدلات هتظهر بعد المراجعة مع المصدر'; h0.hidden=false;
+     tbl.scrollIntoView({{block:'start',behavior:'smooth'}});
+     return;
+   }}
    title.textContent=it.name;
    badge.textContent = it.rows.length? ar(it.rows.length)+' مستحضر مسجّل على الطماطم' : 'مفيش مستحضر مسجّل';
    rowsB.innerHTML='';
@@ -120,6 +139,7 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
    var isOpen=!body.hidden;
    if(isOpen){{body.hidden=true;openB.setAttribute('aria-expanded','false');labels(false);return;}}
    body.hidden=false; openB.setAttribute('aria-expanded','true'); labels(true);
+   var dm=document.getElementById('sp-demo'); if(dm&&D.ph)dm.hidden=false;
    pick.hidden=false; tbl.hidden=true; renderList();
  }});
  back.addEventListener('click',function(){{tbl.hidden=true;pick.hidden=false;renderList();pick.scrollIntoView({{block:'start',behavior:'smooth'}});}});
@@ -158,6 +178,10 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
 .sp-back{{display:inline-flex;align-items:center;gap:4px;cursor:pointer;background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;border-radius:999px!important;padding:6px 11px!important;font:inherit;font-size:12px;font-weight:800;color:#eef7b0!important}}
 .sp-back svg{{width:14px;height:14px}}
 .sp-rows{{max-height:58vh;overflow:auto;padding:2px 2px 4px;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 26px),transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 26px),transparent 100%)}}
+.sp-demo{{font-size:11.5px;line-height:1.7;color:#ffe9a8!important;background:rgba(255,200,60,.13);border:1px solid rgba(255,200,60,.42);border-radius:12px;padding:9px 11px;margin:10px 0 0}}
+.sp-demo b{{color:#fff3c4!important}}
+.sp-ph{{border-style:dashed!important;opacity:.92}}
+.sp-ph .val{{color:#cfe0d4!important}}
 .sp-hint{{font-size:11.5px;font-weight:700;color:#b9cdbf!important;margin:2px 2px 8px;text-align:center}}
 .sp-open[aria-expanded="true"] .sp-go{{transform:rotate(90deg)}}
 .sp-empty{{font-size:13.5px;line-height:1.9;color:#e8f2ea!important;background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.24);border-radius:12px;padding:12px;margin:6px 0}}
@@ -167,10 +191,20 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
 </style>'''
 
 def main():
+    import os
+    preview = os.environ.get('SP_PREVIEW') == '1'
     items, total, withp, dropped = load()
-    data = json.dumps({'items': items}, ensure_ascii=False, separators=(',', ':'))
-    cnt = '{} مرض بمستحضرات مسجّلة · {} مستحضر — اختار المرض'.format(ar(withp), ar(total))
+    if preview:
+        items = [{'id': it['id'], 'name': it['name'], 'kind': it['kind'], 'rows': []} for it in items]
+        data = json.dumps({'ph': 1, 'items': items}, ensure_ascii=False, separators=(',', ':'))
+        cnt = 'معاينة تصميم — البيانات قيد المراجعة'
+    else:
+        data = json.dumps({'items': items}, ensure_ascii=False, separators=(',', ':'))
+        cnt = '{} مرض بمستحضرات مسجّلة · {} مستحضر — اختار المرض'.format(ar(withp), ar(total))
     block = MARKUP.format(cnt=cnt, data=data)
+    if preview:
+        block = block.replace('المعدلات من جداول توصيات لجنة المبيدات ٢٠٢٦ — راجع الملصق قبل الرش.',
+                              'الأرقام هنا للشكل بس — المعدلات النهائية هتتأكد من جداول توصيات لجنة المبيدات قبل النشر.')
     s = open(PAGE, encoding='utf-8').read()
     m = SECTION_RE.search(s)
     if m:
