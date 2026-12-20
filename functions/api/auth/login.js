@@ -14,7 +14,7 @@ export async function onRequestPost({ request, env }) {
     row = await env.DB.prepare('SELECT id, email, name, password_hash FROM users WHERE email = ?').bind(email).first();
     ok = row && row.password_hash ? await verifyPassword(password, row.password_hash) : false;
   } catch (e) {
-    return json({ ok: false, error: 'server_error', where: 'login', detail: String((e && e.message) || e).slice(0, 120) }, 500);
+    return json({ ok: false, error: 'server_error', where: 'login' }, 500);
   }
   if (!ok) {
     // Same answer whether the account is missing or the password is wrong.

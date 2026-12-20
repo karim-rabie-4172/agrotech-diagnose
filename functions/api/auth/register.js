@@ -21,7 +21,7 @@ export async function onRequestPost({ request, env }) {
   try {
     hash = await hashPassword(body.password);
   } catch (e) {
-    return json({ ok: false, error: 'server_error', where: 'hash', detail: String((e && e.message) || e).slice(0, 120) }, 500);
+    return json({ ok: false, error: 'server_error', where: 'hash' }, 500);
   }
   let userId;
   try {
@@ -38,7 +38,7 @@ export async function onRequestPost({ request, env }) {
       ).bind(userId, email, name, hash, now, now).run();
     }
   } catch (e) {
-    return json({ ok: false, error: 'server_error', where: 'db', detail: String((e && e.message) || e).slice(0, 120) }, 500);
+    return json({ ok: false, error: 'server_error', where: 'db' }, 500);
   }
 
   const token = await createSession(env, userId, request);
