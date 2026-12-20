@@ -227,6 +227,45 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     </p>
     <div id="al-out" style="font-size:13px;line-height:1.9"></div>
   </div>
+
+  <div class="group-head" style="margin-top:26px" id="farm"><h3>سجّل محصولك — تنبيهات باسمك</h3><span class="group-count" id="fm-count">٠ محصول</span></div>
+  <div class="calc-card" style="margin-bottom:10px;font-size:12.5px;line-height:1.8">
+    سجّل كل محصول عندك (الصنف، بداية الموسم، المساحة) والموقع يحسب لك <b>الخطوة الجاية</b> في البرنامج وتاريخها،
+    ويطلع لك تذكيرات تقويم لكل محاصيلك مرة واحدة، وملخص تنبعته على واتساب المهندس كريم.
+    التسجيل محفوظ على جهازك أنت (مفيش حساب ولا رفع بيانات) — فلو غيّرت الموبايل تسجّل تاني.
+  </div>
+  <div class="calc-card">
+    <label style="display:block">المحصول
+      <select id="fm-crop" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px"></select>
+    </label>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <label style="flex:1;min-width:150px">بداية الموسم
+        <input id="fm-start" type="date" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+      <label style="flex:1;min-width:110px">كل كام يوم
+        <input id="fm-gap" type="number" min="3" max="60" value="14" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <label style="flex:1;min-width:110px">المساحة (فدان)
+        <input id="fm-area" type="number" min="0" step="0.25" inputmode="decimal" placeholder="اختياري" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+      <label style="flex:1;min-width:130px">المحافظة / المركز
+        <input id="fm-gov" type="text" placeholder="اختياري" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+      <label style="flex:1;min-width:130px">رقم واتساب
+        <input id="fm-phone" type="tel" inputmode="tel" placeholder="اختياري" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+    </div>
+    <p style="margin:12px 0 6px;display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn btn-gold" id="fm-add">سجّل المحصول</button>
+      <button type="button" class="btn-link" id="fm-ics">تذكيرات كل محاصيلي (.ics)</button>
+      <button type="button" class="btn-link" id="fm-wa">ابعت التسجيل واتساب</button>
+      <button type="button" class="btn-link" id="fm-clear">امسح التسجيل</button>
+    </p>
+    <div id="fm-out" style="font-size:13px;line-height:1.9"></div>
+    <div id="fm-list" style="margin-top:10px"></div>
+  </div>
 </section>
 <footer class="ft">
   <div class="wrap">
@@ -710,7 +749,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
       S.innerHTML=state.crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.name)+'</option>'}).join('');
       var q=new URLSearchParams(location.search).get('c');
       if(q){ var idx=state.crops.findIndex(function(c){return c.key===q||c.name===q}); if(idx>=0) S.selectedIndex=idx; }
-      pick();
+      pick(); if(window.__fmFill) window.__fmFill();
     }).catch(function(){ OUT.textContent='مش قادر أحمّل بيانات البرنامج.'; });
   }
   function steps(c){
@@ -771,6 +810,111 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
       OUT.innerHTML='<b>اتحفظ على الجهاز.</b> اختياراتك: '+arr.map(function(x){return x.crop}).join(' · ');
     }catch(e){ OUT.innerHTML='<b>المتصفح مش سامح بالتخزين.</b>'; }
   });
+  /* ===== بند ١٧: تسجيل محصول المزارع ===== */
+  var FM={key:'agrotech-farm',list:[]};
+  var fmSel=document.getElementById('fm-crop'), fmOut=document.getElementById('fm-out'),
+      fmList=document.getElementById('fm-list'), fmCnt=document.getElementById('fm-count');
+  function ar(n){ return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[d]}) }
+  function fmRead(){ try{ return JSON.parse(localStorage.getItem(FM.key)||'[]')||[] }catch(e){ return [] } }
+  function fmWrite(a){ try{ localStorage.setItem(FM.key,JSON.stringify(a)) }catch(e){} }
+  function fmtD(d){ return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0') }
+  function fmtAr(d){ return d.getDate()+'/'+(d.getMonth()+1)+'/'+d.getFullYear() }
+  function cropByKey(k){ return state.crops.filter(function(c){return (c.key||c.name)===k})[0] }
+  function nextStep(rec){
+    var c=cropByKey(rec.key); if(!c) return null;
+    var st=steps(c); if(!st.length) return null;
+    var d0=new Date(rec.start+'T06:00:00'), gap=rec.gap||14, today=new Date(); today.setHours(0,0,0,0);
+    for(var i=0;i<st.length;i++){
+      var d=new Date(d0); d.setDate(d.getDate()+i*gap);
+      if(d>=today) return {i:i, total:st.length, date:d, step:st[i]};
+    }
+    return {i:st.length-1, total:st.length, date:new Date(d0), step:st[st.length-1], done:true};
+  }
+  function fmRender(){
+    var a=fmRead(); FM.list=a;
+    if(fmCnt) fmCnt.textContent=ar(a.length)+' محصول';
+    if(!a.length){ fmList.innerHTML='<div class="calc-out" style="font-size:12.5px">مفيش محاصيل مسجّلة على الجهاز ده لحد الآن.</div>'; return; }
+    fmList.innerHTML=a.map(function(r,idx){
+      var n=nextStep(r), c=cropByKey(r.key);
+      var line='<b>'+esc(r.name)+'</b>'+(r.area?' — '+esc(r.area)+' فدان':'')+(r.gov?' — '+esc(r.gov):'');
+      var s2='';
+      if(!c){ s2='<span style="color:#a15c00">البيانات اتغيّرت — اختار المحصول من جديد.</span>'; }
+      else if(!n){ s2='<span style="color:#a15c00">مفيش برنامج مسجّل للمحصول ده في البيانات.</span>'; }
+      else{
+        s2=(n.done?'آخر خطوة في البرنامج: ':'الخطوة الجاية ('+(n.i+1)+' من '+n.total+'): ')+'<b>'+esc(n.step.pest)+'</b> — '+fmtAr(n.date)
+          +' <span style="color:#5d7a5d">'+(n.step.active?('· '+esc(n.step.active)):'')+(n.step.rate?(' · '+esc(n.step.rate)):'')+'</span>';
+        if(!n.done){
+          var days=Math.round((n.date-new Date().setHours(0,0,0,0))/86400000);
+          s2+=' <span style="color:'+(days<=3?'#b3261e':'#1E4620')+';font-weight:900">('+(days===0?'النهاردة':'بعد '+ar(days)+' يوم')+')</span>';
+        }
+      }
+      return '<div class="calc-card" style="margin-bottom:8px;padding:10px 12px"><div style="font-size:13px">'+line
+        +' <button type="button" class="btn-link fm-del" data-i="'+idx+'" style="font-size:12px">مسح</button></div>'
+        +'<div style="font-size:12.5px;line-height:1.8;margin-top:4px">'+s2+'</div></div>';
+    }).join('');
+    Array.prototype.forEach.call(fmList.querySelectorAll('.fm-del'),function(b){
+      b.addEventListener('click',function(){ var a2=fmRead(); a2.splice(+b.getAttribute('data-i'),1); fmWrite(a2); fmRender(); fmOut.innerHTML='<b>اتمسح.</b>'; });
+    });
+  }
+  if(fmSel){
+    var fill=function(){ if(!fmSel.options.length){ fmSel.innerHTML=state.crops.map(function(c,i){return '<option value="'+esc(c.key||c.name)+'">'+esc(c.name)+'</option>'}).join(''); } fmRender(); };
+    window.__fmFill=fill;
+    if(state.crops.length) fill(); else setTimeout(fill,1500);
+    document.getElementById('fm-add').addEventListener('click',function(){
+      var key=fmSel.value, c=cropByKey(key);
+      var start=document.getElementById('fm-start').value;
+      if(!start){ fmOut.innerHTML='<b>حدّد بداية الموسم الأول.</b>'; return; }
+      var gap=parseInt(document.getElementById('fm-gap').value||'14',10); if(!(gap>=3&&gap<=60)) gap=14;
+      var rec={key:key,name:(c?c.name:key),start:start,gap:gap,
+        area:document.getElementById('fm-area').value.trim(),gov:document.getElementById('fm-gov').value.trim(),
+        phone:document.getElementById('fm-phone').value.trim()};
+      var a=fmRead(); a=a.filter(function(x){return x.key!==key}); a.push(rec); fmWrite(a); fmRender();
+      var n=nextStep(rec);
+      fmOut.innerHTML='<b>اتسجّل '+esc(rec.name)+' على الجهاز.</b>'+(n&&!n.done?(' أول خطوة جاية: '+esc(n.step.pest)+' — '+fmtAr(n.date)+'.'):'');
+    });
+    document.getElementById('fm-ics').addEventListener('click',function(){
+      var a=fmRead(); if(!a.length){ fmOut.innerHTML='<b>مفيش محاصيل مسجّلة.</b> سجّل محصول الأول.'; return; }
+      function f2(d){ return d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0') }
+      function nd(d){ var x=new Date(d); x.setDate(x.getDate()+1); return f2(x) }
+      var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AgroTech//Farm Alerts//AR','CALSCALE:GREGORIAN'], n0=0;
+      a.forEach(function(r){
+        var c=cropByKey(r.key); if(!c) return; var st=steps(c); if(!st.length) return;
+        var d0=new Date(r.start+'T06:00:00'), gap=r.gap||14;
+        st.forEach(function(s,i){
+          var d=new Date(d0); d.setDate(d.getDate()+i*gap); n0++;
+          var desc='المحصول: '+r.name+(r.area?' — '+r.area+' فدان':'')+(r.gov?' — '+r.gov:'')+'\\nالهدف: '+s.pest
+            +(s.when?('\\nالتوقيت في البيانات: '+s.when):'')+(s.active?('\\nالمادة الفعالة: '+s.active):'')
+            +(s.rate?('\\nالمعدل: '+s.rate):'')+(s.phi?('\\nفترة الأمان: '+s.phi+' يوم'):'')+'\\nراجع ملصق العبوة قبل الرش.';
+          L.push('BEGIN:VEVENT','UID:agrotech-farm-'+i+'-'+f2(d)+'-'+encodeURIComponent(r.key)+'@agrotech-diagnose.pages.dev',
+            'DTSTAMP:'+f2(new Date())+'T060000Z','DTSTART;VALUE=DATE:'+f2(d),'DTEND;VALUE=DATE:'+nd(d),
+            'SUMMARY:رش '+r.name+' — '+s.pest,'DESCRIPTION:'+desc.replace(/,/g,'\\,'),'END:VEVENT');
+        });
+      });
+      L.push('END:VCALENDAR');
+      if(!n0){ fmOut.innerHTML='<b>مفيش خطوات للتحويل.</b>'; return; }
+      var blob=new Blob([L.join('\r\n')],{type:'text/calendar;charset=utf-8'});
+      var el=document.createElement('a'); el.href=URL.createObjectURL(blob);
+      el.download='agrotech-my-farm-alerts.ics'; document.body.appendChild(el); el.click(); el.remove();
+      fmOut.innerHTML='<b>تم.</b> '+ar(n0)+' تذكير لكل محاصيلك في ملف واحد. افتحه على الموبايل واضغط «إضافة».';
+    });
+    document.getElementById('fm-wa').addEventListener('click',function(){
+      var a=fmRead(); if(!a.length){ fmOut.innerHTML='<b>مفيش محاصيل مسجّلة.</b>'; return; }
+      var t='تسجيل محصولي — أجروتك\n';
+      a.forEach(function(r,i){
+        var n=nextStep(r);
+        t+=(i+1)+') '+r.name+(r.area?' — '+r.area+' فدان':'')+(r.gov?' — '+r.gov:'')+' | بداية الموسم: '+r.start+' | كل '+r.gap+' يوم';
+        if(n&&!n.done) t+=' | الجاية: '+n.step.pest+' — '+fmtD(n.date);
+        t+='\n';
+      });
+      t+='\nمحتاج تنبيه قبل كل خطوة.';
+      window.open('https://wa.me/201101871185?text='+encodeURIComponent(t),'_blank');
+    });
+    document.getElementById('fm-clear').addEventListener('click',function(){
+      if(!confirm('تمسح كل المحاصيل المسجّلة على الجهاز؟')) return;
+      fmWrite([]); fmRender(); fmOut.innerHTML='<b>اتمسح التسجيل.</b>';
+    });
+  }
+
   load();
 })();
 </script>
