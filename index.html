@@ -391,7 +391,7 @@ nav.pro-links{display:none!important}
 .btn-link,.chip,.faq-link{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px!important}
 </style><style id="gx-max-glass">
 body{background:#04140e!important}
-#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.50) 0%,rgba(4,20,14,.66) 45%,rgba(4,20,14,.74) 100%),url('images/hero-home.webp') center/cover no-repeat;filter:blur(4px) saturate(1.08);transform:scale(1.05)}
+#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/hero-home.webp') center/cover no-repeat;filter:none;transform:none}
 body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-row,.ct-rows,.card,.lnk,.bk,.calc-card,.sl-row,.gal-card,.am-tr,.box,.sec,.calc-out,.stat,.svc-card,.band-in,.thumb{background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px) saturate(1.25)!important;-webkit-backdrop-filter:blur(12px) saturate(1.25)!important;box-shadow:none!important}
 .ct-row[open]{background:rgba(255,255,255,.075)!important;border-color:rgba(255,255,255,.24)!important}
@@ -436,6 +436,21 @@ a{color:#ffffff!important;text-shadow:0 1px 4px rgba(0,0,0,.8)!important}
 .kmark b,.kmark{background:none!important;background-image:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:#ffffff!important;color:#ffffff!important;text-shadow:0 3px 10px rgba(0,0,0,.85)!important}
 </style><style id="hero-em-orange">
 .hero h1 em,h1 em{color:#E8710A!important;-webkit-text-fill-color:#E8710A!important;text-shadow:0 2px 8px rgba(0,0,0,.65)!important}
+</style><style id="hero-photo-visible">
+.hero{background:transparent!important}
+.hero .shade{background:linear-gradient(180deg,rgba(4,20,14,.08) 0%,rgba(4,20,14,.30) 55%,rgba(4,20,14,.55) 100%)!important}
+.hero-ph img{filter:none!important;opacity:1!important}
+.hero-txt{background:radial-gradient(ellipse at 60% 45%,rgba(4,20,14,.42),rgba(4,20,14,0) 72%)!important;border:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.kmark{background:rgba(4,20,14,.22)!important;border:1px solid rgba(255,255,255,.22)!important;backdrop-filter:blur(6px)!important}
+</style><style id="hero-photo-strong">
+.hero-ph{min-height:300px!important;background-image:url('images/hero-home.webp')!important;background-size:cover!important;background-position:center 55%!important}
+.hero-ph .shade{background:linear-gradient(180deg,rgba(4,20,14,0) 0%,rgba(4,20,14,.18) 60%,rgba(4,20,14,.42) 100%)!important}
+.hero-txt{background:radial-gradient(ellipse at 55% 40%,rgba(4,20,14,.34),rgba(4,20,14,.10) 70%,rgba(4,20,14,0) 100%)!important}
+#gx-bg{background:linear-gradient(180deg,rgba(4,20,14,.10),rgba(4,20,14,.30))!important}
+</style><style id="hero-photo-strong2">
+.kmark b{background-image:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.62)),url('images/heroes/beans.jpg')!important;background-size:cover,cover!important;background-position:center,center!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;text-shadow:none!important}
+.hero-ph{min-height:300px!important;background:url('images/hero-home.webp') center 55%/cover no-repeat!important}
+#gx-bg{background:linear-gradient(180deg,rgba(4,20,14,.10),rgba(4,20,14,.30)),url('images/hero-home.webp') center/cover no-repeat!important}
 </style></head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 
@@ -637,7 +652,7 @@ function kill(){document.querySelectorAll('body *').forEach(function(el){
  if(el.closest('.ct-body')||el.closest('.hg')||el.tagName==='IMG'||el.tagName==='SVG')return;
  var bg=getComputedStyle(el).backgroundColor,m=bg.match(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/);
  if(!m)return;var r=+m[1],g=+m[2],b=+m[3],a=m[4]===undefined?1:+m[4];
- if(a>0.15&&r>195&&g>190&&b>175){el.style.setProperty('background-color','transparent','important');el.style.setProperty('background-image','none','important');}
+ if(a>0.15&&r>195&&g>190&&b>175&&getComputedStyle(el).backgroundImage==='none'){el.style.setProperty('background-color','transparent','important');}
 });}
 if(document.readyState!=='loading')kill();else document.addEventListener('DOMContentLoaded',kill);
 setTimeout(kill,700);setTimeout(kill,1800);})();</script></body>
