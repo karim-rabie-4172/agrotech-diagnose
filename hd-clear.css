@@ -219,12 +219,9 @@ body.hd-clear.hd-hero > .ph-hero.gh-hero{margin-top:-40px !important;padding:cal
   .gh-hero .gh-chip{margin:8px auto 14px}
 }
 
-/* 2026-12-20 (تعديل كريم): ☰ شمال · اللوجو في النص · الحرارة+الكاميرا يمين · «رجوع» جنب خانة البحث يمين */
+/* 2026-12-20 (تعديل كريم النهائي): اللوجو أقصى اليمين · الحرارة+الكاميرا جنبه · ☰ شمال · «رجوع» جنب خانة البحث يمين */
 .hd-top{justify-content:flex-start !important;gap:6px !important}
-.hd-top .hd-wx{order:1}
-.hd-top .hd-ic{order:2}
-.hd-top .hd-brand{order:3;margin-inline:auto !important}
-.hd-top #mn-btn{order:4;margin-inline-start:0 !important;margin-inline-end:0 !important}
+.hd-top #mn-btn{margin-inline-start:auto !important;margin-inline-end:0 !important}
 .hd .agback{order:0;flex:0 0 auto}
 @media(max-width:860px){
   .hd-v3 > .wrap{grid-template-areas:"top top top" "back search search" !important}
