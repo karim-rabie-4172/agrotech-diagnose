@@ -17,6 +17,7 @@
       '.fx-ph.fx-ph-h{font-size:23px!important;line-height:1.55!important;font-weight:900!important}',
       '.fx-ph.fx-ph-s{font-size:13.5px!important;line-height:1.85!important;font-weight:600!important}',
       '#amrad-teaser a{background:rgba(6,26,19,.58)!important;border-color:rgba(255,255,255,.26)!important}',
+      '.hg-temp,.hg-temp *,.hg-mini{color:#0b2e22!important;-webkit-text-fill-color:#0b2e22!important}',
       '#amrad-teaser a b,#amrad-teaser a span:not([style*="c8a24a"]){color:#fff!important;-webkit-text-fill-color:#fff!important}',
       'p,li{font-size:max(15.5px,1em)!important;line-height:1.9!important}',
       'small,.meta,.ph-kick{font-size:max(13.5px,1em)!important;line-height:1.8!important}',
@@ -58,7 +59,7 @@
   function sweep(){
     var D={r:34,g:58,b:46,a:1};
     Array.prototype.forEach.call(document.querySelectorAll('body *'),function(el){
-      if(el.closest('.hd,#hdr,header,.fx-skip,.fx-named'))return;
+      if(el.closest('.hd,#hdr,header,.fx-skip'))return;
       var t=Array.prototype.filter.call(el.childNodes,function(n){return n.nodeType===3&&n.textContent.trim()}).map(function(n){return n.textContent.trim()}).join(' ');
       if(!t)return;
       var r=el.getBoundingClientRect(); if(r.width<4||r.height<4)return;
@@ -68,6 +69,9 @@
       while(n&&n!==document.documentElement){var b=p(getComputedStyle(n).backgroundColor); if(b&&b.a>0.06){bg=over(b,bg);surfA=b.a;break} n=n.parentElement}
       var fg=over(col,bg),l1=L(fg),l2=L(bg);
       var ratio=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+      var own=p(cs.backgroundColor);
+      if(own&&own.a>0.8&&L(own)>0.45){el.style.setProperty('color','#0b2e22','important');el.style.setProperty('-webkit-text-fill-color','#0b2e22','important');return}
+      if(el.closest('.fx-named'))return;
       var mx=Math.max(col.r,col.g,col.b),mn=Math.min(col.r,col.g,col.b);
       var grey=(mx-mn)<34, midL=(l1>0.28&&l1<0.98);
       if(grey&&midL&&l2<0.45){el.style.setProperty('color','#fff','important');el.style.setProperty('-webkit-text-fill-color','#fff','important');return}
