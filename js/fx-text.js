@@ -35,7 +35,7 @@
       while(n&&n!==document.documentElement){var b=p(getComputedStyle(n).backgroundColor); if(b&&b.a>0.06){bg=over(b,bg);break} n=n.parentElement}
       var fg=over(col,bg),l1=L(fg),l2=L(bg);
       var ratio=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
-      if(ratio<3.0||parseFloat(cs.opacity)<0.85){el.style.setProperty('color','#fff','important');el.style.setProperty('-webkit-text-fill-color','#fff','important');if(parseFloat(cs.opacity)<0.85)el.style.setProperty('opacity','1','important')}
+      if(ratio<3.0||parseFloat(cs.opacity)<0.85){var lightbg=l2>0.32;var c=lightbg?'#0b2e22':'#fff';el.style.setProperty('color',c,'important');el.style.setProperty('-webkit-text-fill-color',c,'important');if(parseFloat(cs.opacity)<0.85)el.style.setProperty('opacity','1','important')}
     });
   }
   function all(){named();sweep()}
