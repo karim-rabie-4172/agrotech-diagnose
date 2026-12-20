@@ -74,8 +74,10 @@ panel = """<div class="sp-card">
  <div class="ct-rows sp-rows" id="ct-rows">%s</div>
 </div>""" % (len(rows), ''.join(rows))
 
-start = h.find('<input class="am-search" id="am-q-tomato"')
-assert start > 0
+start = h.find('<input class="am-search"')
+if start < 0:
+    start = h.find('<input class="am-search')
+assert start > 0, 'no search input'
 last_art = h.rfind('</article>')
 end = h.find('</div>', last_art) + len('</div>')
 print('replace', start, end, 'len', end - start)
