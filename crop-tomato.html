@@ -443,7 +443,7 @@ footer a{margin:0 6px}
  }
  function labels(open){
    document.getElementById('sp-open-t').textContent=open?'اقفل جدول الرش':'افتح جدول الرش';
-   document.getElementById('sp-open-s').textContent=open?'الجدول مفتوح — اختار المرض اللي تحبه':'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها';
+   document.getElementById('sp-open-s').textContent=open?'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها':'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها';
  }
  openB.addEventListener('click',function(){
    var isOpen=!body.hidden;
@@ -471,6 +471,7 @@ footer a{margin:0 6px}
 .sp-go svg{width:20px;height:20px}
 .sp-body{margin-top:12px}
 .sp-cats{display:grid;gap:9px}
+.sp-cats[hidden],.sp-pick[hidden],.sp-table[hidden],.sp-body[hidden]{display:none!important}
 .sp-cat{display:flex;align-items:center;gap:10px;width:100%;text-align:right;cursor:pointer;background:linear-gradient(145deg,rgba(6,32,22,.64),rgba(6,32,22,.42))!important;border:1px solid rgba(255,255,255,.26)!important;border-radius:14px!important;padding:15px 14px!important;color:#e8f2ea!important;box-shadow:0 10px 28px rgba(0,0,0,.26)}
 .sp-cat:active{transform:scale(.995)}
 .sp-cat-t{flex:1 1 auto;font-size:15.5px;font-weight:800;color:#fff!important}
