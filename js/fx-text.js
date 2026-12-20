@@ -17,6 +17,7 @@
     ap('#g-q',{'background':dark,'color':'#fff','border-color':bd});
     target('select',dark,'#fff',bd); ap('option',{'background':'#0b2e22','color':'#fff'});
     target('.allsec-btn,.secbtn,.tab,.tabs a,.tabs button',dark,'#fff',bd);
+    ap('.g5nav-a,.g5nav a,.g5nav-a *',{'color':'#fff'});
     target('.chip.g,.chip.o,.chip.d,.chip.h,.chip.n',dark,'#fff',bd);
     ap('.btn-gold,.btn.btn-gold',{'background':'rgba(255,255,255,.94)','color':'#3a2c00','border-color':'#fff'});
     ap('a[style*="F4E4B6"],a[style*="f4e4b6"]',{'color':'#0B2E22'});
