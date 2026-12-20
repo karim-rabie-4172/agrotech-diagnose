@@ -79,14 +79,14 @@ def rebuild_html(c):
         phi = r.get('phi') or '—'
         phi = (phi + ' يوم') if str(phi).isdigit() else phi
         comp = ('%s %s' % (r.get('form') or '', r.get('conc') or '')).strip()
-        trs.append('<tr><td class="rb-trade" data-l="المستحضر">%s</td><td data-l="التركيبة">%s</td>'
-                   '<td class="am-act-col" data-l="المادة الفعالة">%s</td><td data-l="المعدل">%s</td>'
-                   '<td data-l="فترة الأمان">%s</td><td data-l="رقم التسجيل">%s</td></tr>'
-                   % (esc(r.get('trade')), esc(comp), esc(r.get('actives_ar') or r.get('actives')),
+        trs.append('<tr><td class="am-act-col" data-l="المادة الفعالة">%s</td>'
+                   '<td class="rb-trade" data-l="المستحضر">%s</td><td data-l="التركيبة">%s</td>'
+                   '<td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td><td data-l="رقم التسجيل">%s</td></tr>'
+                   % (esc(r.get('actives_ar') or r.get('actives')), esc(r.get('trade')), esc(comp),
                       esc(r.get('rate')), esc(phi), esc(r.get('reg_no') or '—')))
     return ('<!--rb:start-->' + RB_CSS + '<h4>المواد الفعالة</h4>'
             '<span class="rb-count">%d مستحضر — منقولة من جدول الكتاب بالحرف (ص %s)</span>'
-            '<table class="rb-t"><thead><tr><th>المستحضر</th><th>التركيبة</th><th>المادة الفعالة</th>'
+            '<table class="rb-t"><thead><tr><th>المادة الفعالة</th><th>المستحضر</th><th>التركيبة</th>'
             '<th>المعدل</th><th>فترة الأمان</th><th>رقم التسجيل</th></tr></thead><tbody>%s</tbody></table>'
             '<p class="am-note">كل صف في الجدول ده منقول من جدول صفحة %s في «التوصيات المعتمدة لمكافحة الآفات '
             'الزراعية ٢٠٢٦» (لجنة المبيدات). نسب التركيز مكتوبة زي ما هي مطبوعة، ومفيش صف اتشال. فترة الأمان اللي '
