@@ -70,3 +70,5 @@
 })();
 
 /* نشر تلقائي: التغييرات بتتنشر على Cloudflare Pages من الـworkflow (deploy-pages.yml) — 2026-12-20 */
+
+/* CI check: النشر على Cloudflare Pages فقط — 2026-12-20 */
