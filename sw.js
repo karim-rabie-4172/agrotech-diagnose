@@ -11,8 +11,8 @@ self.addEventListener('install', function (e) {
   e.waitUntil(
     caches.open(HTML_CACHE).then(function (c) {
       return Promise.all([
-        c.add('/agrotech-diagnose/offline.html').catch(function () {}),
-        c.add('/agrotech-diagnose/search.html').catch(function () {})
+        c.add('/offline.html').catch(function () {}),
+        c.add('/search.html').catch(function () {})
       ]);
     })
   );
@@ -57,8 +57,8 @@ function networkFirst(req) {
     return res;
   }).catch(function () {
     return caches.match(req, { ignoreSearch: true }).then(function (hit) {
-      return hit || caches.match('/agrotech-diagnose/index.html', { ignoreSearch: true }).then(function (idx) {
-        return idx || caches.match('/agrotech-diagnose/offline.html').then(function (off) {
+      return hit || caches.match('/index.html', { ignoreSearch: true }).then(function (idx) {
+        return idx || caches.match('/offline.html').then(function (off) {
           return off || new Response('مفيش اتصال بالإنترنت، والصفحة مش محفوظة على الجهاز.', {
             status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' }
           });

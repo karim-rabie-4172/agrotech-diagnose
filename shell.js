@@ -11,7 +11,10 @@
   }
   moveOut();
   function measure(){
-    if(!document.querySelector('.v2-hero,.ir-hero,.cd-hero')){ document.body.style.paddingTop = el.offsetHeight+'px'; }
+    var fixed = getComputedStyle(el).position === 'fixed';
+    if(el.classList.contains('no-hero')){
+      document.body.style.paddingTop = fixed ? el.offsetHeight+'px' : '0px';
+    }
     root.style.setProperty('--shellH', el.offsetHeight+'px');
     root.style.setProperty('--shellH-neg', '-'+el.offsetHeight+'px');
   }

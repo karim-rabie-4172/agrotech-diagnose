@@ -1,6 +1,6 @@
 (function(){
   var WA='https://wa.me/?text=';
-  function url(){ return 'https://karim-rabie-4172.github.io/agrotech-diagnose/'+location.pathname.replace(/^\//,''); }
+  function url(){ return 'https://agrotech-diagnose.pages.dev/'+location.pathname.replace(/^\//,''); }
   function inject(){
     if(document.getElementById('ag-share')) return;
     var a=document.createElement('button');

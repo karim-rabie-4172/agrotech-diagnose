@@ -1713,3 +1713,11 @@ footer .foot-logo,.wrap.foot .foot-logo{width:64px !important;height:auto !impor
 .dis-thumb{flex:0 0 auto;width:130px;height:96px;border-radius:12px;overflow:hidden;border:1px solid rgba(0,0,0,.12);scroll-snap-align:start;background:#f3f4f6}
 .dis-thumb img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:480px){.dis-thumb{width:104px;height:78px}}
+
+/* ===== 2026-12-20: على الموبايل الهيدر بيسكرول مع الصفحة =====
+   كان position:fixed/ستيكي بارتفاع ٢٩٥–٣٦٠px على شاشة ٨١٢px، فكان بيفضل فوق المحتوى
+   وياكل نص الشاشة. الديسكتوب زي ما هو. */
+@media (max-width:860px){
+  .shell-top.no-hero{position:static !important}
+  header.hd{position:static !important}
+}

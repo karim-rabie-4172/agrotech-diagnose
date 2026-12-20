@@ -4,32 +4,32 @@
   "description": "مكتبة زراعية وتشخيص مبدئي لأمراض النبات، وبرامج رش من بيانات الموقع التوصيات",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "/agrotech-diagnose/index.html?v=570",
-  "scope": "/agrotech-diagnose/",
+  "start_url": "/index.html?v=570",
+  "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
   "theme_color": "#0b2e22",
   "background_color": "#f7f4ec",
   "icons": [
     {
-      "src": "/agrotech-diagnose/icons/agrotech-192-2026.png?v=570",
+      "src": "/icons/agrotech-192-2026.png?v=570",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/agrotech-diagnose/icons/agrotech-512-2026.png?v=570",
+      "src": "/icons/agrotech-512-2026.png?v=570",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/agrotech-diagnose/icons/agrotech-maskable-512-2026.png?v=570",
+      "src": "/icons/agrotech-maskable-512-2026.png?v=570",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
     }
   ],
   "prefer_related_applications": false,
-  "id": "/agrotech-diagnose/"
+  "id": "/"
 }

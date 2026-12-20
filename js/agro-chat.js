@@ -103,17 +103,18 @@
   var panel=document.createElement('section'); panel.id='ac-panel'; panel.hidden=true;
   panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد اجرو تيك جروب');
   panel.innerHTML=
-    '<div class="ac-head"><div class="ac-title"><b>مساعد اجرو تيك جروب</b><span>تشخيص ومبيدات من بيانات الموقع</span></div>'
+    '<div class="ac-head"><div class="ac-title"><b>مساعد اجرو تيك جروب</b><span>مساعد ذكي — يرد من مكتبة الموقع</span></div>'
     + '<button class="ac-close" type="button" aria-label="إغلاق">&times;</button></div>'
     + '<div class="ac-body" id="ac-body"></div>'
     + '<div class="ac-chips" id="ac-chips"></div>'
     + '<form class="ac-form" id="ac-form"><input id="ac-in" type="text" autocomplete="off" placeholder="اكتب سؤالك…" aria-label="رسالتك"><button type="submit" aria-label="إرسال">إرسال</button></form>'
-    + '<p class="ac-note">المحادثة محفوظة على جهازك بس · الإجابات من بيانات البيانات والمكتبة، مش تشخيص نهائي.</p>';
+    + '<p class="ac-note">المحادثة محفوظة على جهازك بس · المساعد الذكي بيرد من مكتبة الموقع، ومش تشخيص نهائي.</p>';
   root.appendChild(panel); root.appendChild(btn);
   document.body.appendChild(root);
 
   var style=document.createElement('style');
   style.textContent=''
+  +'#ac-panel[hidden]{display:none!important}'
   +'#ac-btn{position:fixed;bottom:16px;right:16px;z-index:9000;width:56px;height:56px;border-radius:50%;border:0;background:#0b2e22;color:#fff;box-shadow:0 8px 22px rgba(11,46,34,.35);display:flex;align-items:center;justify-content:center;cursor:pointer}'
   +'#ac-btn svg{width:26px;height:26px}'
   +'#ac-panel{position:fixed;bottom:16px;right:16px;padding:0;margin:0;z-index:9001;width:min(380px,calc(100vw - 24px));max-height:min(78vh,640px);background:#fff;border:1px solid #d7e6d9;border-radius:18px;box-shadow:0 18px 50px rgba(11,46,34,.28);display:flex;flex-direction:column;overflow:hidden;font-family:inherit;direction:rtl;box-sizing:border-box}'
@@ -323,12 +324,50 @@
     bot(links([['كلّم المهندس على واتساب',WA,'wa'],['صفحة الأمراض','diseases.html']]),true);
   }
 
+
+  /* ===== المساعد الذكي: إجابات من مكتبة الموقع عبر /api/chat ===== */
+  var NO_ECHO = false;
+  function fmt(t){
+    var s = esc(t);
+    s = s.replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>');
+    s = s.replace(/^\s*[-•]\s/gm, '• ');
+    return s;
+  }
+  function aiSources(list){
+    if(!list || !list.length) return '';
+    return links(list.map(function(x){ return [x.t, x.u]; }));
+  }
+  function aiAsk(text){
+    var wait = bot('بفكر…');
+    var done = false;
+    function clear(){ if(!done && wait && wait.parentNode) wait.parentNode.removeChild(wait); done = true; }
+    var ctl = null, timer = null;
+    try{ ctl = new AbortController(); timer = setTimeout(function(){ try{ ctl.abort(); }catch(e){} }, 25000); }catch(e){}
+    var opt = { method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({ q: text }) };
+    if(ctl) opt.signal = ctl.signal;
+    return fetch('/api/chat', opt).then(function(r){
+        if(timer) clearTimeout(timer);
+        return r.json();
+      }).then(function(j){
+        clear();
+        if(!j || !j.ok || !j.answer) return false;
+        bot(fmt(j.answer) + aiSources(j.sources), true);
+        if(j.mode === 'ai') chips(['فترة الأمان كام','أرش إمتى','عندي مشكلة في محصول','محصول تاني']);
+        else chips(['عندي مشكلة في محصول','أرش إمتى','المبيدات المسجّلة']);
+        return true;
+      }).catch(function(){
+        if(timer) clearTimeout(timer);
+        clear();
+        return false;
+      });
+  }
+
   function handle(text){
     text=String(text||'').trim();
     if(!text) return;
     if(text==='كلّم المهندس'||text==='مش عارف — كلّم المهندس'){ window.open(WA,'_blank'); return; }
-    if(!D.ready){ me(text); bot('ثانية واحدة… بجهّز البيانات.'); loadData().then(function(){ handle(text); }); return; }
-    me(text);
+    if(!D.ready){ if(!NO_ECHO) me(text); bot('ثانية واحدة… بجهّز البيانات.'); loadData().then(function(){ handle(text); }); return; }
+    if(!NO_ECHO) me(text);
     var it=intentOf(text);
 
     if(it==='done'){ S.step='greet'; S.done=true; save(); bot('تحت أمرك يا هندسة 🌱 لو احتجت حاجة تانية أنا هنا.'); chips(['عندي مشكلة في محصول','أرش إمتى؟']); return; }
@@ -423,7 +462,12 @@
     var v=input.value; input.value='';
     if(!v.trim()) return;
     if(S.resume && /نكمل/.test(v)){ me(v); resumeOrAsk(); return; }
-    handle(v);
+    me(v);
+    NO_ECHO = true;
+    aiAsk(v).then(function(ok){
+      NO_ECHO = false;
+      if(!ok) handle(v);
+    });
   });
   chipsEl.addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b) return;
@@ -435,5 +479,17 @@
   try{
     var acq=new URLSearchParams(location.search).get('ac');
     if(acq){ open(); loadData().then(function(){ acq.split(';').forEach(function(x){ if(x.trim()) handle(x.trim()) }) }); }
+    var aiq=new URLSearchParams(location.search).get('ai');
+    if(aiq){ open(); loadData().then(function(){
+      var list=aiq.split(';'), i=0;
+      function step(){
+        if(i>=list.length) return;
+        var t=list[i++].trim();
+        if(!t){ step(); return; }
+        me(t);
+        aiAsk(t).then(function(){ setTimeout(step, 700); });
+      }
+      step();
+    }); }
   }catch(e){}
 })();
