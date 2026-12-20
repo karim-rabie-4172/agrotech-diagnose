@@ -29,25 +29,25 @@ form.ag-srch, .ag-srch{display:none !important}
 /* الأدوات المحقونة بالجافاسكريبت: بنسيب اللينكات ونشيل بوكس البحث المكرر */
 /* 2026-12-20: كان هنا display:none بيخفي لوحة الشرايط كلها فالأزرار كانت ميتة — اتشال */
 .qd-bar{position:static !important}
-.qd-bar{background:#EEF5E3 !important; border-top:1px solid #E3E7DA !important; border-bottom:1px solid #E3E7DA !important}
-.qd-chip{color:#2B4433 !important; background:#fff !important; border:1px solid #E3E7DA !important; border-radius:999px !important; font-weight:800 !important}
+.qd-bar{background:rgba(255,255,255,.06) !important; border-top:1px solid rgba(255,255,255,.14) !important; border-bottom:1px solid rgba(255,255,255,.14) !important; backdrop-filter:blur(12px); -webkit-backdrop-filter:blur(12px)}
+.qd-chip{color:#fff !important; background:rgba(255,255,255,.10) !important; border:1px solid rgba(255,255,255,.22) !important; border-radius:999px !important; font-weight:800 !important}
 
 /* ===== شريط البحث العائم (agro-topsearch) — يطابق الهيدر الجديد ===== */
 body .ats-wrap{padding:9px 12px 5px !important}
-body .ats-wrap.stuck{background:rgba(251,250,246,.97) !important;border-bottom:1px solid #E3E7D8 !important;box-shadow:0 8px 22px -20px rgba(0,0,0,.35) !important}
-body .ats-card{background:#fff !important;border:1px solid #E3E7D8 !important;box-shadow:0 6px 18px -16px rgba(8,87,21,.5) !important;padding:6px 9px 5px !important}
-body .ats-wrap.stuck .ats-card{background:#fff !important}
-body .ats-lbl{color:#3A4A40 !important}
-body .ats-f{background:#F5F7EE !important;border:1px solid #DDE5CE !important}
-body .ats-ic{color:#085715 !important}
-body .ats-f input{color:#22331F !important}
-body .ats-f input::placeholder{color:#6B7A63 !important;opacity:1 !important}
-body .ats-x{background:#EEF2E4 !important;border-color:#DDE5CE !important;color:#123B22 !important}
+body .ats-wrap.stuck{background:rgba(4,20,14,.55) !important;border-bottom:1px solid rgba(255,255,255,.16) !important;box-shadow:none !important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2)}
+body .ats-card{background:rgba(255,255,255,.08) !important;border:1px solid rgba(255,255,255,.20) !important;box-shadow:none !important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);padding:6px 9px 5px !important}
+body .ats-wrap.stuck .ats-card{background:rgba(255,255,255,.10) !important}
+body .ats-lbl{color:#ffffff !important}
+body .ats-f{background:rgba(255,255,255,.10) !important;border:1px solid rgba(255,255,255,.24) !important}
+body .ats-ic{color:#eef7b0 !important}
+body .ats-f input{color:#ffffff !important}
+body .ats-f input::placeholder{color:rgba(255,255,255,.72) !important;opacity:1 !important}
+body .ats-x{background:rgba(255,255,255,.14) !important;border-color:rgba(255,255,255,.30) !important;color:#ffffff !important}
 body .ats-go{background:#FD6301 !important;color:#fff !important}
-body .ats-box{background:#fff !important;border:1px solid #E3E7D8 !important;box-shadow:0 12px 28px -22px rgba(0,0,0,.4) !important}
-body .ats-box *,body .ats-box a,body .ats-box b,body .ats-box strong{color:#22331F !important}
-body .ats-st{color:#5A6B52 !important}
-body .ats-wrap:focus-within .ats-card{border-color:#B9D08F !important;box-shadow:0 0 0 2px rgba(8,87,21,.12) !important}
+body .ats-box{background:rgba(6,26,19,.86) !important;border:1px solid rgba(255,255,255,.20) !important;box-shadow:none !important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+body .ats-box *,body .ats-box a,body .ats-box b,body .ats-box strong{color:#ffffff !important}
+body .ats-st{color:#dbe9df !important}
+body .ats-wrap:focus-within .ats-card{border-color:rgba(122,232,175,.9) !important;box-shadow:0 0 0 2px rgba(70,200,140,.2) !important}
 
 /* صفحات الدليل عندها header a{...pill...} — نلغيها على هيدر الموقع الموحّد */
 .hd .hd-brand, .hd a.hd-brand{border:0 !important;border-radius:0 !important;padding:0 !important;background:transparent !important}
