@@ -502,10 +502,11 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     }
   }
   function weedsSection(c){
+    var xesc=function(v){return String(v==null?"":v).replace(/[&<>"]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[ch]})};
     var w=WEEDS[c.key];
     var head='<div class="group-head" id="weeds"><h3>الحشائش</h3><span class="group-count">'+(w?'من جداول البيانات':'')+'</span></div>';
     if(!w){
-      return head+'<div class="calc-card"><p style="margin:0 0 8px"><b>مفيش مبيد حشاش مسجل على '+esc(c.name)+' في توصيات لجنة المبيدات.</b> المحصول مش موجود في جداول مبيدات الحشائش في بيانات الموقع — ومفيش مادة فعالة ولا معدل بنكتبهم من عندنا. مكافحة الحشائش هنا بالعزيق والدورة الزراعية والنظافة.</p>'
+      return head+'<div class="calc-card"><p style="margin:0 0 8px"><b>مفيش مبيد حشاش مسجل على '+xesc(c.name)+' في توصيات لجنة المبيدات.</b> المحصول مش موجود في جداول مبيدات الحشائش في بيانات الموقع — ومفيش مادة فعالة ولا معدل بنكتبهم من عندنا. مكافحة الحشائش هنا بالعزيق والدورة الزراعية والنظافة.</p>'
         +'<div class="card-actions"><a class="view" href="weeds.html"><span>الحشائش المسجّلة في البيانات</span></a></div></div>';
     }
     var ncat=0; w.groups.forEach(function(g){ncat+=g.cats.length});
@@ -515,18 +516,18 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
     (w.groups||[]).forEach(function(g){
       (g.cats||[]).forEach(function(cat){
         var rr=cat.rows||[]; if(!rr.length) return; trows+=rr.length;
-        tbl+='<div class="group-head" style="margin-top:14px"><h3>'+esc(cat.cat||g.table||'')+'</h3><span class="group-count">'+rr.length+' مستحضر</span></div>'
+        tbl+='<div class="group-head" style="margin-top:14px"><h3>'+xesc(cat.cat||g.table||'')+'</h3><span class="group-count">'+rr.length+' مستحضر</span></div>'
           +'<div style="overflow-x:auto"><table class="am-t am-t2" style="width:100%;border-collapse:collapse;font-size:13px"><thead><tr><th style="text-align:right;padding:7px">المادة الفعالة</th><th style="text-align:right;padding:7px">الاسم التجاري</th><th style="text-align:right;padding:7px">المعدل</th><th style="text-align:right;padding:7px">ص</th></tr></thead><tbody>'
-          +rr.map(function(r){return '<tr><td style="padding:7px;border-top:1px solid #e3ece3">'+esc(r.active||'—')+'</td><td style="padding:7px;border-top:1px solid #e3ece3">'+esc(r.trade||'—')+'</td><td style="padding:7px;border-top:1px solid #e3ece3">'+esc(r.rate||'—')+'</td><td style="padding:7px;border-top:1px solid #e3ece3">'+esc(r.page||'—')+'</td></tr>'}).join('')
+          +rr.map(function(r){return '<tr><td style="padding:7px;border-top:1px solid #e3ece3">'+xesc(r.active||'—')+'</td><td style="padding:7px;border-top:1px solid #e3ece3">'+xesc(r.trade||'—')+'</td><td style="padding:7px;border-top:1px solid #e3ece3">'+xesc(r.rate||'—')+'</td><td style="padding:7px;border-top:1px solid #e3ece3">'+xesc(r.page||'—')+'</td></tr>'}).join('')
           +'</tbody></table></div>';
       });
     });
     if(!trows){
-      return head+'<div class="calc-card"><p style="margin:0 0 8px"><b>مفيش مبيد حشاش مسجل على '+esc(c.name)+' في توصيات لجنة المبيدات.</b> الحشائش المسجّلة للمحصول موجودة، بس مفيش صف مستحضر مسجّل — ومش بنكتب مادة فعالة ولا معدل من عندنا.</p>'
+      return head+'<div class="calc-card"><p style="margin:0 0 8px"><b>مفيش مبيد حشاش مسجل على '+xesc(c.name)+' في توصيات لجنة المبيدات.</b> الحشائش المسجّلة للمحصول موجودة، بس مفيش صف مستحضر مسجّل — ومش بنكتب مادة فعالة ولا معدل من عندنا.</p>'
         +'<div class="card-actions"><a class="view" href="weeds.html"><span>الحشائش المسجّلة في البيانات</span></a></div></div>';
     }
     return head+'<div class="lib-grid">'+cardHtml(card)+'</div>'
-      +'<p class="calc-note" style="margin:8px 0 0;font-size:13px">جدول مبيدات الحشائش المسجّلة على '+esc(c.name)+' — <b>'+trows+' صف</b> (المادة الفعالة · الاسم التجاري · المعدل · صفحة التوصية).</p>'
+      +'<p class="calc-note" style="margin:8px 0 0;font-size:13px">جدول مبيدات الحشائش المسجّلة على '+xesc(c.name)+' — <b>'+trows+' صف</b> (المادة الفعالة · الاسم التجاري · المعدل · صفحة التوصية).</p>'
       +tbl
       +'<p class="calc-note" style="margin:10px 0 0;font-size:12.5px"><a href="weeds.html?crop='+encodeURIComponent(c.name)+'">كل صفوف الحشائش للمحصول ده في صفحة الحشائش</a> · راجع ملصق العبوة قبل الاستخدام.</p>';
   }
