@@ -228,6 +228,35 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   <div class="wrap" id="c-body"></div>
 </section>
 
+<section class="library-page" style="padding-top:0">
+  <div class="wrap">
+    <div class="calc-card" id="rt-wrap" style="padding:14px 16px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <b style="font-size:14px">الكارت ده فادك؟ قيّمه</b>
+        <span id="rt-count" style="font-size:12px;color:#5d7a5d"></span>
+      </div>
+      <div id="rt-stars" style="display:flex;gap:6px;margin:10px 0 4px;font-size:26px;line-height:1">
+        <button type="button" class="rt-s" data-v="1" aria-label="نجمة" style="background:none;border:0;padding:2px;cursor:pointer;color:#c9d6c9;font-size:26px">★</button>
+        <button type="button" class="rt-s" data-v="2" aria-label="نجمتين" style="background:none;border:0;padding:2px;cursor:pointer;color:#c9d6c9;font-size:26px">★</button>
+        <button type="button" class="rt-s" data-v="3" aria-label="٣ نجوم" style="background:none;border:0;padding:2px;cursor:pointer;color:#c9d6c9;font-size:26px">★</button>
+        <button type="button" class="rt-s" data-v="4" aria-label="٤ نجوم" style="background:none;border:0;padding:2px;cursor:pointer;color:#c9d6c9;font-size:26px">★</button>
+        <button type="button" class="rt-s" data-v="5" aria-label="٥ نجوم" style="background:none;border:0;padding:2px;cursor:pointer;color:#c9d6c9;font-size:26px">★</button>
+      </div>
+      <label style="display:block;margin-top:8px">ملاحظة (اختياري)
+        <textarea id="rt-note" rows="2" placeholder="مثال: الجرعة ناقصة، أو الأعراض مش واضحة" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px;resize:vertical"></textarea>
+      </label>
+      <p style="margin:10px 0 4px;display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="btn btn-gold" id="rt-save">احفظ التقييم</button>
+        <button type="button" class="btn-link" id="rt-wa">ابعت التقييم للمهندس كريم</button>
+      </p>
+      <div id="rt-out" style="font-size:12.5px;line-height:1.8;color:#1E4620"></div>
+      <p style="font-size:11.5px;color:#5d7a5d;line-height:1.7;margin:8px 0 0">
+        التقييم بيتحفظ على جهازك وبيظهر لك في كل مرة تفتح الكارت. مفيش تقييم بيتنشر للزوار تلقائيًا — لو حابب يوصلك رد، ابعته على واتساب.
+      </p>
+    </div>
+  </div>
+</section>
+
 <footer class="ft">
   <div class="wrap">
     <div class="brandcol">
@@ -671,5 +700,44 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
   });
 })();
 </script>
+<script>
+(function(){
+  var W=document.getElementById('rt-wrap'); if(!W) return;
+  var KEY='agrotech-ratings';
+  var slug=(new URLSearchParams(location.search).get('d')||'').trim()||'crop';
+  var title=(document.getElementById('c-title')||{}).textContent||'';
+  var stars=Array.prototype.slice.call(W.querySelectorAll('.rt-s'));
+  var out=document.getElementById('rt-out'), cnt=document.getElementById('rt-count');
+  function all(){ try{ return JSON.parse(localStorage.getItem(KEY)||'{}')||{} }catch(e){ return {} } }
+  function put(o){ try{ localStorage.setItem(KEY,JSON.stringify(o)) }catch(e){} }
+  function paint(v){ stars.forEach(function(b,i){ b.style.color=(i<v?'#E8710A':'#c9d6c9'); }); }
+  function refresh(){
+    var o=all(), r=o[slug]||null;
+    paint(r?r.stars:0);
+    if(r) out.innerHTML='تقييمك: '+r.stars+' من ٥'+(r.note?' — «'+r.note+'»':'')+' <span style="color:#5d7a5d">(محفوظ على الجهاز)</span>';
+    var n=Object.keys(o).length;
+    cnt.textContent=n?('قيّمت '+n+' كارت على الجهاز ده'):'';
+  }
+  stars.forEach(function(b){
+    b.addEventListener('click',function(){ paint(+b.getAttribute('data-v')); W.setAttribute('data-v',b.getAttribute('data-v')); });
+  });
+  document.getElementById('rt-save').addEventListener('click',function(){
+    var v=parseInt(W.getAttribute('data-v')||'0',10);
+    if(!v){ out.innerHTML='<b>اختار عدد النجوم الأول.</b>'; return; }
+    var o=all(); o[slug]={stars:v,note:document.getElementById('rt-note').value.trim(),ts:new Date().toISOString()};
+    put(o); refresh(); out.innerHTML='<b>تم حفظ تقييمك على الجهاز.</b>'+(o[slug].note?' ('+o[slug].note+')':'');
+  });
+  document.getElementById('rt-wa').addEventListener('click',function(){
+    var v=parseInt(W.getAttribute('data-v')||'0',10), o=all(), r=o[slug];
+    if(!v&&r) v=r.stars;
+    if(!v){ out.innerHTML='<b>اختار النجوم الأول.</b>'; return; }
+    var note=(document.getElementById('rt-note').value||(r?r.note:'')).trim();
+    var t='تقييم كارت — أجروتك\n'+(title?('الصفحة: '+title+'\n'):'')+'الكارت: '+slug+'\nالتقييم: '+v+' من ٥'+(note?('\nملاحظة: '+note):'');
+    window.open('https://wa.me/201101871185?text='+encodeURIComponent(t),'_blank');
+  });
+  refresh();
+})();
+</script>
+
 </body>
 </html>
