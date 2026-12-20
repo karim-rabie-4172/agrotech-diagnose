@@ -418,9 +418,11 @@ footer a{margin:0 6px}
      rowsB.innerHTML='';
      rowsB.appendChild(el('p','sp-empty','«'+it.name+'» مشكلة تغذية أو اضطراب نمو، مش مرض بيمشي عليه رش. العلاج والتسميد في الكارت بتاعها فوق في نفس الصفحة، ومفيش جدول مستحضرات ليها.'));
      var h1=document.getElementById('sp-hint'); h1.hidden=true;
+     var nt=tbl.querySelector('.note'); if(nt)nt.hidden=true;
      tbl.scrollIntoView({block:'start',behavior:'smooth'});
      return;
    }
+   var nt0=tbl.querySelector('.note'); if(nt0)nt0.hidden=false;
    if(D.ph){
      title.textContent=it.name; badge.textContent='مستحضرات مسجّلة — قيد المراجعة';
      rowsB.innerHTML='';
