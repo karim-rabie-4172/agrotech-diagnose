@@ -56,7 +56,7 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
       <p class="sp-none" id="sp-none" hidden>مفيش مرض بالاسم ده.</p>
     </div>
     <div class="sp-table" id="sp-table" hidden>
-      <div class="sp-head"><button type="button" class="sp-back" id="sp-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5l7 7-7 7"/></svg> كل الأمراض</button><b id="sp-title"></b><span class="sp-badge" id="sp-badge"></span></div>
+      <div class="sp-head"><button type="button" class="sp-back" id="sp-back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5l7 7-7 7"/></svg> رجوع للمجموعة</button><b id="sp-title"></b><span class="sp-badge" id="sp-badge"></span></div>
       <div class="sp-rows" id="sp-rows"></div>
       <p class="sp-hint" id="sp-hint" hidden></p>
       <p class="note">المعدلات من جداول توصيات لجنة المبيدات ٢٠٢٦ — راجع الملصق قبل الرش.</p>
