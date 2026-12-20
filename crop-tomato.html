@@ -468,5 +468,70 @@ footer a{margin:0 6px}
 <script src="js/hit.js?v=1" defer></script>
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
 <script src="js/hg-mini.js?v=1" defer></script>
+<style id="glass-1">
+/* ===== زجاج شفاف دخّاني: صورة الطماطم باينة ورا كل الكروت والنصوص ===== */
+body{background:
+  linear-gradient(180deg,rgba(5,26,18,.42) 0%,rgba(6,32,22,.50) 45%,rgba(4,20,14,.62) 100%),
+  url(images/heroes/tomato.jpg) center center/cover no-repeat fixed !important;}
+main,.pg,.wrap,section,.blk,.s1{background:transparent!important}
+
+.s1-card,.card,.calc,.wrow,.srow,.am-note,.s1-fold,details,.agst{
+  background:linear-gradient(145deg,rgba(6,32,22,.62),rgba(6,32,22,.42))!important;
+  backdrop-filter:blur(20px) saturate(130%);
+  -webkit-backdrop-filter:blur(20px) saturate(130%);
+  border:1px solid rgba(255,255,255,.28)!important;
+  border-radius:18px!important;
+  box-shadow:0 16px 44px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.30)!important;
+}
+.card,.s1-card,.calc{padding:16px 16px 14px!important;margin:12px 0!important}
+.wrow,.srow{background:rgba(255,255,255,.06)!important;box-shadow:none!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:14px!important;margin:8px 0!important;padding:12px 14px!important}
+.srow.warn{background:rgba(255,170,80,.13)!important;border-color:rgba(255,170,80,.38)!important}
+.s-cell{background:rgba(255,255,255,.05)!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:10px!important}
+.chip{background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.24)!important;color:#f2f8f3!important}
+
+.card *,.s1-card *,.calc *,.wrow *,.srow *,.am-note *,.s1-fold *,.agst *{color:#e8f2ea}
+.card h3,.card h4,.card-t,.s1-card h3,.s1-card h4,.s1-card b,.s1-card strong,.card b,.card strong,.w-n b,.s-main b,.agst-t{color:#fff!important}
+.blk-h h2,section>h2,section h2,.s1 h1,.s1 h2{color:#fff!important;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.blk-h .cnt,.cnt{color:#cfe0d4!important}
+.card .more-link,.card a,.s1-card a,.wrow a{color:#eef7b0!important}
+.lbl,.w-e{color:#c2d6c8!important}
+
+table{background:rgba(6,32,22,.55)!important;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:14px!important;overflow:hidden}
+table td,table th{border-color:rgba(255,255,255,.16)!important;color:#eaf3ec!important}
+
+.calc input,.calc select{background:rgba(255,255,255,.92)!important;color:#0b2e22!important;border:1px solid rgba(255,255,255,.5)!important;border-radius:10px!important}
+.calc button{background:rgba(255,255,255,.94)!important;color:#0b2e22!important;border-radius:10px!important}
+
+footer{background:rgba(4,20,14,.55)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(255,255,255,.16)!important;margin-top:18px}
+footer,footer div{color:#dbe8df!important}
+footer a{color:#e6ef9c!important}
+
+@media(max-width:700px){
+  body{background-attachment:scroll!important}
+  .card,.s1-card,.calc{padding:13px 13px 12px!important}
+}
+</style>
+<style id="glass-2">
+/* تكميل: الحاسبة + الفولدرز + كروت قسم كل الأمراض */
+.calc *,.wrow *,.srow *,.am-note *,.s1-fold *,.agst *{color:#e8f2ea!important}
+.calc .fld span,.calc .o-l,.calc .note,.calc .out{color:#dbe9df!important}
+.calc select option{color:#0b2e22!important;background:#fff!important}
+.t-fold{background:linear-gradient(145deg,rgba(6,32,22,.62),rgba(6,32,22,.42))!important;border:1px solid rgba(255,255,255,.26)!important;border-radius:18px!important}
+.t-fold>summary{color:#fff!important}
+.t-fold>summary:after{color:#cfe0d4!important}
+.t-fold[open]>summary{background:rgba(255,255,255,.12)!important;color:#eef7b0!important}
+.t-fold-in,.t-fold-in *{color:#e8f2ea!important}
+.t-fold-in{background:transparent!important}
+/* قسم كل أمراض الطماطم */
+#amrad-crop-tomato .am-card{background:linear-gradient(145deg,rgba(6,32,22,.62),rgba(6,32,22,.42))!important;border:1px solid rgba(255,255,255,.26)!important;border-radius:16px!important;box-shadow:0 14px 40px rgba(0,0,0,.30)!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+#amrad-crop-tomato .am-body,#amrad-crop-tomato .am-main{background:transparent!important}
+#amrad-crop-tomato .am-card *{color:#e8f2ea!important}
+#amrad-crop-tomato .am-card h4,#amrad-crop-tomato .am-card b,#amrad-crop-tomato .am-card strong{color:#fff!important}
+#amrad-crop-tomato .am-b{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:10px!important;margin:6px 0!important;padding:8px 10px!important}
+#amrad-crop-tomato .am-th{background:rgba(255,255,255,.10)!important;border-color:rgba(255,255,255,.18)!important;color:#fff!important}
+#amrad-crop-tomato .am-z,#amrad-crop-tomato .am-meta,#amrad-crop-tomato .am-src{color:#c9dccf!important}
+#amrad-crop-tomato .am-note{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:12px!important}
+#amrad-crop-tomato .am-none{color:#e8f2ea!important}
+</style>
 </body>
 </html>
