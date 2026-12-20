@@ -5,7 +5,7 @@
   if (!m) return;
   var key = m[1].toLowerCase();
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
-  fetch('data/crop-varieties.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+  fetch('data/crop-varieties.json?v=4',{cache:'reload'}).then(function(r){return r.json();}).then(function(d){
     var e=d[key]; if(!e||!e.items||!e.items.length) return;
     if(document.getElementById('varieties')) return;
     var sec=document.createElement('section');
