@@ -22,12 +22,16 @@ def load():
         V = json.load(open('data/tomato-verified.json', encoding='utf-8'))['verified']
     except Exception:
         V = {}
+    try:
+        AL = json.load(open('data/tomato-verified.json', encoding='utf-8')).get('aliases', {})
+    except Exception:
+        AL = {}
     items, dropped = [], 0
     for x in e:
         rows = []
         for q in (x.get('products') or []):
             trade = (q.get('trade') or '').strip()
-            v = V.get(normk(trade))
+            v = V.get(normk(trade)) or V.get(normk(AL.get(trade, '')))
             if not trade or trade in ('—', '-', '–'):
                 # قاعدة كريم: مفيش صف بيتشال — الصف بيفضل واسمه بيتعلّم لحد ما يتراجع مع المصدر
                 dropped += 1
