@@ -193,7 +193,9 @@ main{background:var(--cream);padding-bottom:8px}
     document.getElementById('ucreated').textContent = fmt(u.created_at);
     var s = u.subscription;
     var active = s && s.status === 'active' && (!s.expires_at || new Date(s.expires_at) > new Date());
-    document.getElementById('uplan').innerHTML = active ? ('<b style="color:#1E5B22">' + (s.plan || 'مشترك') + '</b>') : '<span class="badge free">مجاني</span>';
+    var planNames = {monthly:'شهري', yearly:'سنوي', free:'مجاني', manual:'مشترك'};
+    var planLabel = planNames[s && s.plan] || (s && s.plan) || 'مشترك';
+    document.getElementById('uplan').innerHTML = active ? ('<b style="color:#1E5B22">' + planLabel + '</b>') : '<span class="badge free">مجاني</span>';
     document.getElementById('ustatus').innerHTML = active
       ? '<span class="badge on">مفعّل' + (s.expires_at ? ' حتى ' + fmt(s.expires_at) : '') + '</span>'
       : '<span class="badge off">مش مشترك</span>';
