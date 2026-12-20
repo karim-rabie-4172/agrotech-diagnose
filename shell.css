@@ -80,3 +80,8 @@
 @media(max-width:1400px){.shell-top .hd .hd-search{flex:0 1 210px !important;min-width:150px !important}}
 body .shell-top.no-hero{background:rgba(6,26,14,.92) !important;z-index:9999 !important}
 
+
+/* الطباعة: زرار المحادثة العائم والأدوات التفاعلية مش جزء من الورقة */
+@media print{
+  [class^="ac-"],[class*=" ac-"],#ac-btn,#ac-panel,.ac-panel{display:none !important}
+}
