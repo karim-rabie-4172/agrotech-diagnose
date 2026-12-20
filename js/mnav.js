@@ -68,3 +68,5 @@
 
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 })();
+
+/* نشر تلقائي: التغييرات بتتنشر على Cloudflare Pages من الـworkflow (deploy-pages.yml) — 2026-12-20 */
