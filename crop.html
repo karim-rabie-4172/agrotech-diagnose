@@ -114,6 +114,22 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   .library-page details>summary{list-style:none}
   @page{margin:12mm}
 }
+#pdf-print{display:none}
+#pdf-print{display:none}
+#pdf-print .pf-head{display:flex;align-items:center;gap:10px;border-bottom:2px solid #0b2e22;padding-bottom:8px;margin-bottom:10px}
+#pdf-print .pf-head img{width:38px;height:38px;border-radius:8px}
+#pdf-print .pf-head b{display:block;font-size:15px}
+#pdf-print .pf-head span{font-size:11.5px;color:#5b6b62}
+#pdf-print .pf-foot{margin-top:12px;border-top:1px solid #cfd8d0;padding-top:8px;font-size:11px;color:#5b6b62;line-height:1.7}
+@media print{
+  body.pdf-mode>*:not(#pdf-print){display:none!important}
+  body.pdf-mode #pdf-print{display:block!important}
+  #pdf-print details{display:block!important}
+  #pdf-print summary{list-style:none}
+  #pdf-print img{max-width:100%!important;height:auto!important}
+  #pdf-print table{page-break-inside:avoid;width:100%}
+  @page{margin:12mm}
+}
 </style>
 </head>
 <body class="hd-clear hd-hero" data-share="1">
@@ -632,21 +648,27 @@ function esc(s){return (s||'').replace(/[&<>]/g,function(c){return {'&':'&amp;',
 (function(){
   var b=document.getElementById('pdf-btn'); if(!b) return;
   var q=new URLSearchParams(location.search);
-  function refresh(){
-    var has=q.get('d');
-    b.classList.toggle('show',!!has);
-    b.title = has? 'احفظ كارت المرض كـ PDF من قائمة الطباعة' : '';
-  }
-  refresh();
+  var slug=null; try{ slug=decodeURIComponent(q.get('d')||''); }catch(e){ slug=q.get('d'); }
+  if(slug) b.classList.add('show');
   b.addEventListener('click',function(){
-    // اسم الملف المقترح في نافذة الطباعة
-    var crop=q.get('c')||'', d=q.get('d')||'';
-    var t=document.title;
-    try{ document.title='كارت '+decodeURIComponent(d)+' — أجروتك'; }catch(e){}
-    setTimeout(function(){ window.print(); },120);
-    window.addEventListener('afterprint',function(){ document.title=t; },{once:true});
+    var row=null;
+    try{ row=document.getElementById('d-'+slug) || document.getElementById('d-'+CSS.escape(slug)); }catch(e){}
+    if(!row){ window.print(); return; }
+    var cropName=(document.querySelector('h1,h2')||{}).textContent||'';
+    var d=new Date(); var ds=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+    var box=document.createElement('div'); box.id='pdf-print';
+    box.innerHTML='<div class="pf-head"><img src="images/brand/logo-2026-group.jpg" alt=""><div><b>'+document.title.split('|')[0].trim()+'</b><span>أجروتك — كارت تشخيص ومكافحة · '+ds+'</span></div></div>'
+      + row.innerHTML
+      + '<div class="pf-foot">المصدر: توصيات لجنة مبيدات الآفات الزراعية — وزارة الزراعة، وأرقام الصفحات مذكورة مع كل مستحضر. '
+      + 'المعدلات كما وردت في البيانات. راجع ملصق العبوة قبل الاستخدام، والتزم بفترة الأمان.<br>agrotech-diagnose.pages.dev</div>';
+    box.querySelectorAll('details').forEach(function(x){ x.open=true; });
+    document.body.appendChild(box);
+    document.body.classList.add('pdf-mode');
+    setTimeout(function(){
+      window.print();
+      setTimeout(function(){ box.remove(); document.body.classList.remove('pdf-mode'); },400);
+    },150);
   });
-  window.addEventListener('popstate',refresh);
 })();
 </script>
 </body>
