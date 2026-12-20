@@ -48,7 +48,9 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
    </button>
    <p class="sp-demo" id="sp-demo" hidden>معاينة تصميم — أسماء الأمراض من قائمة المحصول نفسه، والمستحضرات والمعدلات والعدد <b>لسه تحت المراجعة مع المصدر</b> (مش أرقام نهائية).</p>
    <div class="sp-body" id="sp-body" hidden>
-    <div class="sp-pick" id="sp-pick">
+    <div class="sp-cats" id="sp-cats"></div>
+    <div class="sp-pick" id="sp-pick" hidden>
+      <div class="sp-catrow"><button type="button" class="sp-back" id="sp-catback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5l7 7-7 7"/></svg> كل المجموعات</button><b id="sp-cat-title"></b></div>
       <div class="sp-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input type="search" id="sp-q" placeholder="دوّر باسم المرض أو الحشرة…" autocomplete="off" aria-label="بحث في أمراض الطماطم"></div>
       <div class="sp-list" id="sp-list"></div>
       <p class="sp-none" id="sp-none" hidden>مفيش مرض بالاسم ده.</p>
@@ -65,19 +67,45 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
 <script id="sp-js">
 (function(){{
  var D=JSON.parse(document.getElementById('sp-data').textContent);
+ var CATS=[['أمراض',['مرض فطري','مرض بكتيري','فيروس','فيتوبلازما']],
+           ['حشرات وأكاروس',['حشرة','أكاروس','نيماتودا']],
+           ['حشائش',['حشيشة']],
+           ['نقص واضطرابات',['نقص عنصري','اضطراب فيسيولوجي','اضطراب وراثي']]];
+ var catOf={{}}; CATS.forEach(function(c,i){{ c[1].forEach(function(k){{ catOf[k]=i; }}); }});
+ D.items.forEach(function(it){{ it.cat = (it.kind in catOf) ? catOf[it.kind] : CATS.length; }});
+ var curCat=null;
  var openB=document.getElementById('sp-open'),body=document.getElementById('sp-body'),
      pick=document.getElementById('sp-pick'),list=document.getElementById('sp-list'),
      tbl=document.getElementById('sp-table'),rowsB=document.getElementById('sp-rows'),
      title=document.getElementById('sp-title'),badge=document.getElementById('sp-badge'),
      back=document.getElementById('sp-back'),q=document.getElementById('sp-q'),
-     none=document.getElementById('sp-none');
+     none=document.getElementById('sp-none'),
+     catsB=document.getElementById('sp-cats'), catTitle=document.getElementById('sp-cat-title');
  function ar(n){{return String(n).replace(/[0-9]/g,function(d){{return '٠١٢٣٤٥٦٧٨٩'[+d]}});}}
  function norm(s){{return (s||'').replace(/[\\u064B-\\u0652\\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/\\s+/g,' ').trim();}}
  function el(t,c,x){{var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}}
  function fmt(v){{var m=(v||'').match(/^([A-Za-z.]+)([\d.]+)$/);return m?m[1]+' '+m[2]+'%':(v||'');}}
+ function renderCats(){{
+   catsB.innerHTML='';
+   CATS.forEach(function(c,i){{
+     var n=D.items.filter(function(it){{return it.cat===i;}}).length;
+     var b=el('button','sp-cat'); b.type='button';
+     b.appendChild(el('span','sp-cat-t',c[0]));
+     b.appendChild(el('span','sp-cat-n', ar(n)+' إصابة'));
+     var g=el('span','sp-cat-go'); g.innerHTML='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg>';
+     b.appendChild(g);
+     b.addEventListener('click',function(){{ openCat(i); }});
+     catsB.appendChild(b);
+   }});
+ }}
+ function openCat(i){{
+   curCat=i; catTitle.textContent=CATS[i][0];
+   catsB.hidden=true; pick.hidden=false; tbl.hidden=true; q.value=''; renderList();
+ }}
  function renderList(){{
    var f=norm(q.value), shown=0; list.innerHTML='';
    D.items.forEach(function(it){{
+     if(!f && curCat!==null && it.cat!==curCat) return;
      if(f && norm(it.name).indexOf(f)<0 && norm(it.kind).indexOf(f)<0) return;
      shown++;
      var b=el('button','sp-item'); b.type='button';
@@ -133,16 +161,17 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
  }}
  function labels(open){{
    document.getElementById('sp-open-t').textContent=open?'اقفل جدول الرش':'افتح جدول الرش';
-   document.getElementById('sp-open-s').textContent=open?'الجدول مفتوح — اختار المرض اللي تحبه':'اختار المرض من أمراض الطماطم، وشوف جدوله هو بس';
+   document.getElementById('sp-open-s').textContent=open?'الجدول مفتوح — اختار المرض اللي تحبه':'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها';
  }}
  openB.addEventListener('click',function(){{
    var isOpen=!body.hidden;
    if(isOpen){{body.hidden=true;openB.setAttribute('aria-expanded','false');labels(false);return;}}
    body.hidden=false; openB.setAttribute('aria-expanded','true'); labels(true);
    var dm=document.getElementById('sp-demo'); if(dm&&D.ph)dm.hidden=false;
-   pick.hidden=false; tbl.hidden=true; renderList();
+   catsB.hidden=false; pick.hidden=true; tbl.hidden=true; curCat=null; renderCats();
  }});
  back.addEventListener('click',function(){{tbl.hidden=true;pick.hidden=false;renderList();pick.scrollIntoView({{block:'start',behavior:'smooth'}});}});
+ document.getElementById('sp-catback').addEventListener('click',function(){{pick.hidden=true;tbl.hidden=true;catsB.hidden=false;curCat=null;renderCats();catsB.scrollIntoView({{block:'start',behavior:'smooth'}});}});
  q.addEventListener('input',renderList);
 }})();
 </script>
@@ -159,6 +188,14 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
 .sp-go{{flex:0 0 auto;color:#cfe0d4;transform:rotate(-90deg)}}
 .sp-go svg{{width:20px;height:20px}}
 .sp-body{{margin-top:12px}}
+.sp-cats{{display:grid;gap:9px}}
+.sp-cat{{display:flex;align-items:center;gap:10px;width:100%;text-align:right;cursor:pointer;background:linear-gradient(145deg,rgba(6,32,22,.64),rgba(6,32,22,.42))!important;border:1px solid rgba(255,255,255,.26)!important;border-radius:14px!important;padding:15px 14px!important;color:#e8f2ea!important;box-shadow:0 10px 28px rgba(0,0,0,.26)}}
+.sp-cat:active{{transform:scale(.995)}}
+.sp-cat-t{{flex:1 1 auto;font-size:15.5px;font-weight:800;color:#fff!important}}
+.sp-cat-n{{flex:0 0 auto;font-size:11.5px;font-weight:800;color:#0b2e22!important;background:#eef7b0;border-radius:999px;padding:4px 10px;white-space:nowrap}}
+.sp-cat-go{{flex:0 0 auto;color:#cfe0d4;display:inline-flex}}
+.sp-catrow{{display:flex;align-items:center;gap:10px;margin:0 0 10px}}
+.sp-catrow b{{flex:1 1 auto;font-size:15px;color:#fff!important;min-width:0}}
 .sp-search{{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:9px 11px;margin-bottom:10px}}
 .sp-search svg{{width:17px;height:17px;color:#cfe0d4;flex:0 0 auto}}
 .sp-search input{{flex:1 1 auto;border:0;background:transparent;outline:none;font:inherit;font-size:13.5px;color:#fff!important}}
