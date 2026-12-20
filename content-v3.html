@@ -107,7 +107,22 @@ a{color:var(--t-green)}
 .t-pdfs a:hover{background:#fdece2}
 footer{padding:20px 0 36px;font-size:12.5px;font-weight:700;color:var(--t-muted);text-align:center}
 footer a{margin:0 6px}
-.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style>
+.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}
+
+/* fixed-ratio media: beat the site's global img{height:auto!important} */
+.rec-img{height:190px;overflow:hidden}
+.rec-img img{height:100%!important;width:100%!important;object-fit:cover!important;max-width:none!important}
+.v2c .ph{height:172px;overflow:hidden}
+.v2c .ph img{height:100%!important;width:100%!important;object-fit:cover!important;max-width:none!important}
+.wcard img{height:120px!important;width:100%!important;object-fit:cover!important;max-width:none!important}
+.v3-w img{height:110px!important;width:100%!important;object-fit:cover!important;max-width:none!important}
+.v3-row img{height:44px!important;width:56px!important;object-fit:cover!important;max-width:none!important}
+.v3-detail .ph{height:200px;overflow:hidden}
+.v3-detail .ph img{height:100%!important;width:100%!important;object-fit:cover!important;max-width:none!important}
+.v1-hero .v1-bg img,.v2-top .v2-bg img,.v3-band .v3-bg img{height:100%!important;width:100%!important;object-fit:cover!important;max-width:none!important}
+@media(max-width:720px){.rec-img{height:200px}}
+
+</style>
 <style id="hg-css">header.hg{position:relative;z-index:5;padding:15px 0 0;font-family:'Cairo',system-ui,Tahoma,sans-serif;direction:rtl;background:transparent!important;box-shadow:none!important}
 .hg *{box-sizing:border-box}
 .hg a{text-decoration:none;display:inline-flex;align-items:center}
@@ -324,6 +339,45 @@ table.v3t{width:100%;border-collapse:collapse;font-size:13px}
  .v3t thead{display:none}.v3t tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}
  .v3t td{display:grid;grid-template-columns:92px minmax(0,1fr);gap:8px;border:0;padding:4px 11px;font-size:12.5px}
  .v3t td:before{content:attr(data-l);font-weight:900;color:var(--g2);font-size:11px}}
+
+body{font-size:16px}
+.v3-band{position:relative;overflow:hidden;background:#0b2e22}
+.v3-band .v3-bg{position:absolute;inset:0}
+.v3-band .v3-bg img{width:100%;height:100%;object-fit:cover}
+.v3-band .v3-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(6,32,23,.96),rgba(6,32,23,.82) 55%,rgba(6,32,23,.6))}
+.v3-band .wrap{position:relative;z-index:1}
+.v3-band h1{font-size:38px}
+.v3-band p{font-size:16px;color:#dfe9e1;line-height:1.75}
+.v3-k b{font-size:27px}.v3-k i{font-size:12.5px;color:#bcd2c2}
+.v3-tabs button{font-size:14px}
+.v3-row .nm{font-size:15.5px}.v3-row .tp{font-size:11.5px}
+.v3-detail h3{font-size:22px}
+.v3-detail p{font-size:14.5px;color:#26332c;line-height:1.75}
+.v3-detail .lb{font-size:12px}
+.v3t{font-size:14px}.v3t td{color:#26332c}
+.v3-w h4{font-size:15px}.v3-w p{font-size:12.5px;color:#33463b}
+@media(max-width:640px){.v3-band h1{font-size:27px}.v3-band p{font-size:15px}}
+
+body{font-size:16px;color:#16211c}
+.v1-hero{position:relative;overflow:hidden;padding:44px 0 34px;border-bottom:0}
+.v1-hero .v1-bg{position:absolute;inset:0;z-index:0}
+.v1-hero .v1-bg img{width:100%;height:100%;object-fit:cover}
+.v1-hero .v1-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(6,32,23,.93) 0%,rgba(6,32,23,.86) 45%,rgba(6,32,23,.62) 100%)}
+.v1-hero .wrap{position:relative;z-index:1}
+.v1-crumb{color:#a9c3b2;font-size:13.5px}
+.v1-hero h1{font-size:42px;color:#fff;letter-spacing:-.5px}
+.v1-sub{font-size:17px;color:#dfe9e1;max-width:64ch;line-height:1.75}
+.kpi{background:rgba(255,255,255,.96);border:0;padding:14px 16px}
+.kpi b{font-size:27px}.kpi i{font-size:12.5px;color:#3d4b43}
+.rec-body h3{font-size:19px}
+.rec-sym{font-size:15px;color:#26332c;line-height:1.7}
+.rec-cols h4{font-size:12.5px}
+.rec-cols p{font-size:13.5px;color:#33463b;line-height:1.65}
+.v1t{font-size:14px}.v1t th{font-size:12.5px}
+.v1t td{color:#26332c;line-height:1.6}
+.wcard h4{font-size:15.5px}.wcard p{font-size:13px;color:#33463b}
+.side-nav a{font-size:14.5px}
+@media(max-width:720px){.v1-hero h1{font-size:29px}.v1-sub{font-size:15.5px}.v1-hero{padding:30px 0 24px}}
 </style>
 </head><body>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
@@ -340,7 +394,7 @@ table.v3t{width:100%;border-collapse:collapse;font-size:13px}
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
 
-<section class="v3-band"><div class="wrap">
+<section class="v3-band"><div class="v3-bg" aria-hidden="true"><img src="images/heroes/tomato.jpg" alt=""></div><div class="wrap">
 <div class="top"><div><h1>لوحة الطماطم</h1>
 <p>شاشة واحدة تدير بيها المحصول: عدّاد سريع فوق، قائمة على اليمين، وتفصيل كامل على الشمال — بدون ما تسيب الصفحة.</p></div>
 <span class="v2-badge">موسم ٢٠٢٦</span></div>
@@ -376,17 +430,7 @@ table.v3t{width:100%;border-collapse:collapse;font-size:13px}
 <div class="lb">الأعراض</div><p id="v3ds">الشتلات المصابة ممكن تموت أو تطلع متقزمة ومشوهة، أو تفضل من غير أعراض لحد الشتل. في النباتات الكبيرة أول ما…</p>
 <div class="lb">المكافحة</div><p id="v3dc">أصناف مقاومة أو شتلات سليمة من مشتل موثوق؛ دورة زراعية مع محصول غير عائل؛ إزالة النباتات المصابة وحرقها خارج الحقل فوراً؛ تعقيم الأدوات والسكاكين بين النباتات؛ ري بالتنقي…</p>
 <div class="lb">مواد فعالة</div><p id="v3da">مفيش مستحضر مسجّل على المرض ده في كتاب اللجنة على أي محصول، فالأساس المكافحة الزراعية والحيوية المكتوبة فوق، وأي مادة من محصول تاني لازم تتأكد من تسجيلها على محصولك في الملصق.</p></div></div>
-<button type="button" class="v3-row on" data-i="0"><img src="images/disease-crops/tomato-التقرح-البكتيري-2.jpg" alt="" loading="lazy">
-<span><span class="nm">التقرح البكتيري</span><br><span class="tp">مرض بكتيري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="1"><img src="images/disease-crops/tomato-anthracnose-cornell.jpg" alt="" loading="lazy">
-<span><span class="nm">أنثراكنوز الطماطم</span><br><span class="tp">مرض فطري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="2"><img src="images/disease-crops/tomato-عفن-الأوراق.jpg" alt="" loading="lazy">
-<span><span class="nm">عفن الأوراق</span><br><span class="tp">مرض فطري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="3"><img src="images/disease-crops/tomato-green_stink_bug.jpg" alt="" loading="lazy">
-<span><span class="nm">البق الأخضر</span><br><span class="tp">حشرة</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="4"><img src="images/disease-crops/tomato-الندوه-المبكره-البدريه.jpg" alt="" loading="lazy">
-<span><span class="nm">اللفحة المبكرة (البدرية)</span><br><span class="tp">مرض فطري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="5"><img src="images/disease-crops/tomato-big-bud.jpg" alt="" loading="lazy">
-<span><span class="nm">التضخم (البراعم المتضخمة)</span><br><span class="tp">فيتوبلازما</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="6"><img src="images/disease-crops/tomato-blossom-end-rot.jpg" alt="" loading="lazy">
-<span><span class="nm">عفن الطرف الزهري</span><br><span class="tp">نقص عنصري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="7"><img src="images/disease-crops/tomato-bacterial_wilt.jpg" alt="" loading="lazy">
-<span><span class="nm">الذبول البكتيري</span><br><span class="tp">مرض بكتيري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="8"><img src="images/disease-crops/tomato-verticillium_wilt.jpg" alt="" loading="lazy">
-<span><span class="nm">ذبول الفرتيسيليوم</span><br><span class="tp">مرض فطري</span></span><span class="go">‹</span></button><button type="button" class="v3-row" data-i="9"><img src="images/tomato/التبقع-الرمادي.jpg" alt="" loading="lazy">
-<span><span class="nm">التبقع الرمادي</span><br><span class="tp">مرض فطري</span></span><span class="go">‹</span></button></div>
+</div>
 </div></section>
 
 <section class="v3-panel" id="p2">
@@ -468,5 +512,4 @@ var DATA=[{"n": "التقرح البكتيري", "t": "مرض بكتيري", "s"
 
 <script src="js/hg-mini.js?v=1"></script>
 <script src="js/hdr-order.js?v=1"></script>
-<script>var _l=document.querySelectorAll('.v3-list');for(var i=1;i<_l.length;i++){_l[i].remove();}</script>
 </body></html>
