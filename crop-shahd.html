@@ -95,8 +95,9 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 .hg-ic svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:2.1;stroke-linecap:round}
 .hg-menu{display:none;width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.18);color:#fff;align-items:center;justify-content:center;cursor:pointer}
 .hg-menu svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2.3;stroke-linecap:round}
-.hg-drawer{display:none;position:fixed;inset:0;z-index:200;background:rgba(5,26,20,.96);padding:70px 22px 30px;overflow:auto}
+.hg-drawer{display:none;position:fixed;inset:0;z-index:200;background:#06231A;padding:74px 22px 30px;overflow:auto}
 .hg-drawer.open{display:block}
+.hg-x{position:fixed;top:16px;inset-inline-start:18px;width:40px;height:40px;border-radius:12px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;font-size:17px;cursor:pointer;z-index:210}
 .hg-dr-in{max-width:520px;margin:0 auto;display:grid;gap:8px}
 .hg-drawer a{color:#EAF1E7;font-size:16px;font-weight:800;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(200,162,74,.25);justify-content:space-between}
 .hg-drawer a.on{background:rgba(200,162,74,.22);color:#fff}
@@ -132,7 +133,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
     <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div>
-<div class="hg-drawer" id="hg-drawer"><div class="hg-dr-in"><a href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
+<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
 </div>
 
@@ -198,6 +199,6 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <script src="js/hdr-order.js?v=1" defer></script>
 <script src="js/crop-varieties.js?v=4" defer></script>
 <script src="js/hit.js?v=1" defer></script>
-<script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
+<script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
 </body>
 </html>
