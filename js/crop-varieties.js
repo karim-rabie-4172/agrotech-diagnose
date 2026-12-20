@@ -1,7 +1,7 @@
 /* اجرو تيك — قسم «أصناف مشهورة في مصر» على صفحة المحصول، من data/crop-varieties.json */
 (function () {
   'use strict';
-  var m = location.pathname.match(/crop-([a-z0-9\-]+)\.html$/i);
+  var m = location.pathname.match(/\/crop-([a-z0-9\-]+)(?:\.html)?\/?$/i);
   if (!m) return;
   var key = m[1].toLowerCase();
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
