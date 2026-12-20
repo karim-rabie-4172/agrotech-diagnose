@@ -193,6 +193,11 @@ out = s[:he] + '\n' + NEW + '\n' + s[old_start:]
 # تعديل الهيد فقط
 out = out.replace('<title>أمراض النبات والآفات — تشخيص بالصور وبرنامج رش | اجرو تيك</title>',
                   '<title>أجرو تيك — عينة الصفحة الأولى (home-sample)</title>')
+
+# ٥) شيل وردمارك AGROTECH الكبير من الهيرو (طلب: مفيش وردمارك كبير تحت الهيدر)
+out = re.sub(r'\s*<div class="kmark" role="img" aria-label="AGROTECH">.*?</div>\s*', '\n', out, count=1, flags=re.S)
+print('kmark removed:', 'kmark' not in out)
+
 io.open('home-sample.html', 'w', encoding='utf-8').write(out)
 print('written', len(out), 'crops', crops_n, 'prod', prod_n, 'book_year', book_year)
 print('links', {t: u for c, t, u, p in TILES})
