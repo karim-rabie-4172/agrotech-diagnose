@@ -433,59 +433,108 @@ nav.pro-links{display:none!important}
     </a>
   </div>
 </section>
-<section id="pro-strip" aria-label="النسخ الاحترافية">
-<style>
-#pro-strip{background:#F4F9EE;border-top:1px solid #E3E9DC;border-bottom:1px solid #E3E9DC;padding:18px 14px;margin:0}
-#pro-strip .ps-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-#pro-strip .ps-t{grid-column:1/-1;text-align:center;color:#1E4620;font-weight:900;font-size:13.5px;margin:0 0 4px}
-#pro-strip a{display:flex;align-items:center;justify-content:center;height:42px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13.5px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}
-#pro-strip a:hover,#pro-strip a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}
-@media(max-width:760px){#pro-strip{padding:16px 12px}#pro-strip .ps-in{grid-template-columns:1fr 1fr;gap:10px}#pro-strip a{height:44px;font-size:13px}}
+<style id="hx-css">
+.hx{--g:#0b2e22;--g2:#14503a;--gold:#c8a24a;--ink:#16211c;--cream:#fbf9f3;font-family:inherit;color:var(--ink);background:#fffdf8}
+.hx *{box-sizing:border-box}
+.hx .hx-in{max-width:1180px;margin:0 auto;padding:0 18px}
+.hx-tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:0;background:#fff}
+.hx-tile{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:18px 10px;min-height:96px;text-decoration:none;color:#123;font-weight:900;font-size:15px;text-align:center;line-height:1.4;border-inline-end:1px solid rgba(0,0,0,.06)}
+.hx-tile svg{width:26px;height:26px;stroke:#1c3a2a;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hx-tile.t1{background:#e6e483}.hx-tile.t2{background:#cfe3f2}.hx-tile.t3{background:#dfeecb}.hx-tile.t4{background:#f6e2c8}.hx-tile.t5{background:#e9dff2}
+.hx-tile:hover{filter:brightness(.96)}
+.hx-src{background:#fff;padding:14px 0 22px;border-bottom:1px solid #eee}
+.hx-src .hx-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 26px}
+.hx-src b{font-size:13px;color:#6b7a70;font-weight:800}
+.hx-src span{font-size:14px;font-weight:900;color:#1c3a2a;background:#f4f1e6;border:1px solid #e6e0cf;border-radius:999px;padding:6px 14px}
+.hx-band{background:#efeeea;padding:34px 0}
+.hx-band .hx-in{position:relative}
+.hx-slider{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 8px;scrollbar-width:none}
+.hx-slider::-webkit-scrollbar{display:none}
+.hx-sld{flex:0 0 340px;scroll-snap-align:start;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 22px rgba(11,46,34,.08);text-decoration:none;color:inherit}
+.hx-sld img{width:100%!important;height:170px!important;object-fit:cover!important;max-width:none!important;display:block}
+.hx-sld div{padding:14px 16px}
+.hx-sld b{display:block;font-size:17px;font-weight:900;color:var(--g);margin-bottom:4px}
+.hx-sld small{font-size:13px;color:#5b6b62;font-weight:700}
+.hx-h2{font-size:26px;font-weight:900;color:var(--g);margin:0 0 4px;text-align:center}
+.hx-sub{text-align:center;color:#5b6b62;font-weight:700;font-size:14px;margin:0 0 22px}
+.hx-about{background:#fff;padding:46px 0}
+.hx-about p{max-width:900px;margin:0 auto;text-align:center;font-size:19px;line-height:2;color:#22302a;font-weight:600}
+.hx-about p b{color:var(--g);font-weight:900}
+.hx-icons{background:#fff;padding:10px 0 40px}
+.hx-ic-row{display:flex;gap:8px;justify-content:space-between;align-items:flex-start;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.hx-ic-row::-webkit-scrollbar{display:none}
+.hx-ic{flex:0 0 128px;text-align:center;text-decoration:none;color:inherit}
+.hx-ic span.av{display:flex;align-items:center;justify-content:center;width:74px;height:74px;margin:0 auto 10px;border-radius:50%;background:#f4f1e6;border:1px solid #e6e0cf;font-size:26px;font-weight:900;color:var(--g2)}
+.hx-ic b{display:block;font-size:14.5px;font-weight:900;color:#1c3a2a}
+.hx-ic small{display:block;font-size:12px;color:#7a8a80;font-weight:700;margin-top:2px}
+.hx-grid{background:#fff;padding:0 0 46px}
+.hx-gg{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+.hx-cell{background:#fff;border:1px solid #eee9db;border-radius:20px;padding:22px}
+.hx-cell.photo{padding:0;overflow:hidden;border:none;min-height:280px}
+.hx-cell.photo img{width:100%!important;height:100%!important;min-height:280px;object-fit:cover!important;max-width:none!important;display:block}
+.hx-feats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.hx-feat{text-align:center;padding:6px}
+.hx-feat i{display:flex;align-items:center;justify-content:center;width:62px;height:62px;margin:0 auto 10px;border-radius:16px;background:#f4f1e6;border:1px solid #e6e0cf}
+.hx-feat i svg{width:30px;height:30px;stroke:var(--g2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.hx-feat b{display:block;font-size:15.5px;font-weight:900;color:#1c3a2a}
+.hx-feat small{font-size:12.5px;color:#7a8a80;font-weight:700;line-height:1.6}
+.hx-serv{background:#3d6350;padding:26px 0}
+.hx-serv .hx-in{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.hx-serv a{text-align:center;text-decoration:none;color:#eaf2ec;font-size:13px;font-weight:900;display:flex;flex-direction:column;align-items:center;gap:8px}
+.hx-serv svg{width:30px;height:30px;stroke:#cfe3d4;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){
+ .hx-tiles{grid-template-columns:1fr}
+ .hx-tile{min-height:0;padding:14px 16px;flex-direction:row;justify-content:flex-start;font-size:15px;border-inline-end:none;border-bottom:1px solid rgba(0,0,0,.06);border-radius:999px;margin:8px 14px}
+ .hx-tiles{background:#fff;padding:6px 0 12px}
+ .hx-gg{grid-template-columns:1fr}
+ .hx-serv .hx-in{grid-template-columns:repeat(3,1fr);gap:18px 8px}
+ .hx-about p{font-size:16px;line-height:1.95}
+ .hx-h2{font-size:21px}
+ .hx-sld{flex:0 0 78%}
+ .hx-ic{flex:0 0 104px}
+ .hx-ic span.av{width:60px;height:60px;font-size:21px}
+}
 </style>
-<div class="ps-in"><p class="ps-t">النسخ الاحترافية — بحث وصور وأرقام من نفس بيانات الموقع</p><a href="crops-pro.html">المحاصيل</a><a href="amrad-pro.html">الأمراض</a><a href="actives-pro.html">المستحضرات</a><a href="library-pro.html">المكتبة</a></div>
-</section>
+<div class="hx">
 
-<section class="stats"><div class="wrap">
-  <div class="st"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg></span><div><b><bdi class="n">68</bdi></b><span>محصولًا موثّقًا</span></div></div>
-  <div class="st"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18"/></svg></span><div><b><bdi class="n">2,059</bdi></b><span>بطاقة تشخيص</span></div></div>
-  <div class="st"><span class="ic"><svg viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-4 8a2 2 0 0 0 1.8 3h8.4A2 2 0 0 0 18 17l-4-8V3"/></svg></span><div><b><bdi class="n">233</bdi></b><span>مادة فعالة</span></div></div>
-  <div class="st"><span class="ic"><svg viewBox="0 0 24 24"><path d="m12 3 8 4v6c0 4-3.5 7-8 8-4.5-1-8-4-8-8V7Z"/></svg></span><div><b><bdi class="n">2,414</bdi></b><span>مستحضرًا مسجّلًا</span></div></div>
-</div></section>
+  <nav class="hx-tiles" aria-label="أقسام الموقع"><a class="hx-tile t1" href="actives.html"><svg viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 0-3 3V4Z"/><path d="M8 9h6M8 13h6"/></svg><span>توصيات المبيدات 2026</span></a><a class="hx-tile t2" href="amrad.html"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg><span>دليل أمراض النبات</span></a><a class="hx-tile t3" href="crops.html"><svg viewBox="0 0 24 24"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/></svg><span>ملفات المحاصيل</span></a><a class="hx-tile t4" href="actives.html"><svg viewBox="0 0 24 24"><path d="M9 3h6v4l4 8a4 4 0 0 1-3.6 5.8H8.6A4 4 0 0 1 5 15l4-8V3Z"/><path d="M7.5 14h9"/></svg><span>المستحضرات والمواد الفعالة</span></a><a class="hx-tile t5" href="library.html"><svg viewBox="0 0 24 24"><path d="M4 5h6v15H4zM14 5h6v15h-6z"/><path d="M10 8h4v12h-4z"/></svg><span>المكتبة والمقالات</span></a></nav>
 
-<section class="svc"><div class="wrap">
-  <a class="allb" href="sections.html">عرض كل الأقسام <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-  <div class="head">
-    <span class="lbl">أقسام الموقع</span>
-    <h2>محتوى متكامل… وتشخيص أدق</h2>
-    <p class="sub">كل ما يحتاجه المهندس في الحقل: بطاقات محاصيل، أمراض بالصور، مستحضرات مسجّلة، ومقالات تطبيقية.</p>
-  </div>
-  <div class="cards">
-    <a class="card" href="crops.html">
-      <div class="top"><img class="thumb" src="images/heroes/tomato.jpg" alt="محاصيل" width="1000" height="450"><span class="badge g"><bdi class="n">68</bdi> محصولًا</span></div>
-      <h3>دليل المحاصيل</h3>
-      <p>بطاقة لكل محصول: أمراضه، آفاته، أعشابه، ونقص العناصر.</p>
-      <div class="foot"><span>مفتوح للجميع</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
-    </a>
-    <a class="card" href="amrad.html">
-      <div class="top"><img class="thumb" src="images/heroes/mango.jpg" alt="أمراض" width="1200" height="1800"><span class="badge"><bdi class="n">2,059</bdi> بطاقة</span></div>
-      <h3>دليل الأمراض</h3>
-      <p>أعراض بالصور، المادة الفعالة، والجرعة لكل مرض.</p>
-      <div class="foot"><span>ابحث بالعَرَض</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
-    </a>
-    <a class="card" href="actives.html">
-      <div class="top"><img class="thumb" src="images/heroes/citrus.jpg" alt="مستحضرات" width="1800" height="1200"><span class="badge"><bdi class="n">2,414</bdi> مستحضرًا</span></div>
-      <h3>المستحضرات</h3>
-      <p>مستحضرات مسجّلة بمادتها الفعالة ومجموعة مقاومتها.</p>
-      <div class="foot"><span>٢٣٣ مادة فعالة</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
-    </a>
-    <a class="card" href="library.html">
-      <div class="top"><img class="thumb" src="images/heroes/cucumber.jpg" alt="مكتبة" width="1000" height="666"><span class="badge"><bdi class="n">85</bdi> مقالة</span></div>
-      <h3>المكتبة</h3>
-      <p>مقالات تطبيقية في المكافحة والتسميد وبرامج الرش.</p>
-      <div class="foot"><span>اقرأ المقالات</span><span class="go"><svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></span></div>
-    </a>
-  </div>
-</div></section>
+  <section class="hx-src"><div class="hx-in">
+    <b>مصادر نبني عليها:</b>
+    <span>لجنة المبيدات — وزارة الزراعة</span>
+    <span>مركز البحوث الزراعية — VERCON</span>
+    <span>كتاب التوصيات 2026</span>
+  </div></section>
+
+  <section class="hx-band">
+    <div class="hx-in">
+      <h2 class="hx-h2">استكشف محصولك</h2>
+      <p class="hx-sub">ملف كامل لكل محصول: الأعراض، المكافحة، والمستحضر المسجّل بمعدله وفترة أمانه</p>
+      <div class="hx-slider"><a class="hx-sld" href="crop-tomato.html"><img src="images/heroes/tomato.jpg" alt="الطماطم" loading="lazy"><div><b>الطماطم</b><small>أمراض وأفات وبرنامج رش</small></div></a><a class="hx-sld" href="crop-pepper.html"><img src="images/heroes/pepper.jpg" alt="الفلفل" loading="lazy"><div><b>الفلفل</b><small>٢١ مدخل وأهم المستحضرات</small></div></a><a class="hx-sld" href="crop-chili.html"><img src="images/heroes/chili.jpg" alt="الشطة" loading="lazy"><div><b>الشطة</b><small>زراعة ومكافحة زراعية</small></div></a></div>
+    </div>
+  </section>
+
+  <section class="hx-about"><div class="hx-in">
+    <p><b>أجرو تيك</b> دليل مصري عملي لأمراض النبات والآفات ونقص العناصر: صورة العَرَض، وصف اللي بتشوفه في الحقل، والمكافحة الزراعية، والمستحضر المسجّل بمعدله وفترة أمانه ورقم صفحة التوصية. المحتوى مبني على مصادر رسمية — توصيات لجنة المبيدات ومركز البحوث الزراعية — وكل رقم في الموقع مربوط بمصدره.</p>
+  </div></section>
+
+  <section class="hx-icons"><div class="hx-in">
+    <h2 class="hx-h2">محاصيل عليها شغل جاهز</h2>
+    <p class="hx-sub">افتح المحصول تلاقي الأمراض والآفات وبرنامج الرش في صفحة واحدة</p>
+    <div class="hx-ic-row"><a class="hx-ic" href="crop-tomato.html"><span class="av">ط</span><b>طماطم</b><small>٧١ مدخل</small></a><a class="hx-ic" href="crop-pepper.html"><span class="av">ف</span><b>فلفل</b><small>٢١ مدخل</small></a><a class="hx-ic" href="crop-chili.html"><span class="av">ش</span><b>شطة</b><small>ملف جديد</small></a><a class="hx-ic" href="crop-cucumber.html"><span class="av">خ</span><b>خيار</b><small>ملف المحصول</small></a><a class="hx-ic" href="crop-watermelon.html"><span class="av">ب</span><b>بطيخ</b><small>ملف المحصول</small></a><a class="hx-ic" href="crop-grape.html"><span class="av">ع</span><b>عنب</b><small>ملف المحصول</small></a></div>
+  </div></section>
+
+  <section class="hx-grid"><div class="hx-in">
+    <div class="hx-gg">
+      <div class="hx-cell"><div class="hx-feats"><a class="hx-feat" href="#" style="text-decoration:none"><i><svg viewBox="0 0 24 24"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/></svg></i><b>ملفات المحاصيل</b><small>85 محصول</small></a><a class="hx-feat" href="#" style="text-decoration:none"><i><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg></i><b>دليل الأمراض</b><small>أعراض بالصور</small></a><a class="hx-feat" href="#" style="text-decoration:none"><i><svg viewBox="0 0 24 24"><path d="M9 3h6v4l4 8a4 4 0 0 1-3.6 5.8H8.6A4 4 0 0 1 5 15l4-8V3Z"/></svg></i><b>المستحضرات</b><small>2414 مستحضر</small></a></div>
+        <p style="margin:18px 0 0;font-size:14px;line-height:1.9;color:#5b6b62;font-weight:700">كل قسم مبني على مصدر: أعراض موثّقة، مستحضرات مسجّلة، وأرقام من كتاب التوصيات.</p>
+      </div>
+      <div class="hx-cell photo"><img src="images/heroes/tomato.jpg" alt="نبات طماطم في الحقل" loading="lazy"></div>
+    </div>
+  </div></section>
+
+  <section class="hx-serv"><div class="hx-in"><a href="#"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.2-4.2"/></svg><span>تشخيص بالصور</span></a><a href="#"><svg viewBox="0 0 24 24"><path d="M5 8h9l3 4H5z"/><path d="M8 8V5h6v3"/></svg><span>برنامج رش</span></a><a href="#"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h3M13 11h3M8 15h3M13 15h3"/></svg><span>حاسبة المبيد</span></a><a href="#"><svg viewBox="0 0 24 24"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/></svg><span>ملفات المحاصيل</span></a><a href="#"><svg viewBox="0 0 24 24"><path d="M4 4h11a3 3 0 0 1 3 3v13H7a3 3 0 0 0-3 3V4Z"/></svg><span>توصيات 2026</span></a><a href="#"><svg viewBox="0 0 24 24"><path d="M4 5h6v15H4zM14 5h6v15h-6z"/></svg><span>المكتبة</span></a></div></section>
+</div>
 
 <section class="band" id="contact"><div class="wrap"><div class="in">
   <div class="bx">
