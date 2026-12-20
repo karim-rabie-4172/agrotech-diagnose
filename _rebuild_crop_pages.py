@@ -53,7 +53,7 @@ RB_CSS = ('<style>.am-card table.rb-t{width:100%;border-collapse:collapse;backgr
           'border-bottom:1px solid rgba(255,255,255,.12);font-weight:700;text-align:right}'
           '.am-card table.rb-t td{color:#EAF0E8;font-size:13.5px;padding:9px 8px;'
           'border-bottom:1px solid rgba(255,255,255,.10);vertical-align:top;text-align:right}'
-          '.am-card table.rb-t td.am-act-col{color:#FF5A4D;font-weight:900}'
+          '.am-card table.rb-t td.am-act-col{color:#5EEA8A;font-weight:900}'
           '.am-card table.rb-t td.rb-trade{font-weight:800;color:#fff}'
           '.am-card .rb-count{display:inline-block;background:rgba(255,255,255,.10);color:#F4F0E4;border-radius:999px;'
           'padding:4px 12px;font-size:12.5px;font-weight:700;margin:0 0 10px}'
