@@ -3,11 +3,11 @@ import glob, re
 
 TABLE = re.compile(r'<table class="am-t[^"]*">(.*?)</table>', re.S)
 CSS = """<style id="amt-rows-css">
-.ct-row .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(11,46,34,.12)}
+.ct-row .ct-body .ct-f{display:flex;gap:8px;font-size:12.5px;line-height:1.9;padding:3px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
 .ct-row .ct-body .ct-f:last-child{border-bottom:0}
-.ct-row .ct-body .ct-f b{flex:0 0 auto;color:#4b6355!important;font-weight:800}
-.ct-row .ct-body .ct-f span{flex:1 1 auto;color:#16281a!important}
-.ct-row .ct-body .am-act{display:block;color:#2f9e5f!important;font-weight:800;font-size:11.5px}
+.ct-row .ct-body .ct-f b{flex:0 0 auto;color:#cfe6d6!important;font-weight:800}
+.ct-row .ct-body .ct-f span{flex:1 1 auto;color:#ffffff!important}
+.ct-row .ct-body .am-act{display:block;color:#eef7b0!important;font-weight:800;font-size:11.5px}
 </style>"""
 
 def conv(m):
@@ -35,6 +35,8 @@ def conv(m):
         return m.group(0)
     return '<div class="ct-rows">' + ''.join(out) + '</div>'
 
+import sys
+DRY = '--dry' in sys.argv
 files = 0; tables = 0
 for f in sorted(glob.glob('*.html')):
     if f.startswith('_') or f.startswith('sample'):
@@ -47,6 +49,6 @@ for f in sorted(glob.glob('*.html')):
         continue
     if 'amt-rows-css' not in h2:
         h2 = h2.replace('</head>', CSS + '</head>', 1)
-    open(f, 'w', encoding='utf-8').write(h2)
+    if not DRY: open(f, 'w', encoding='utf-8').write(h2)
     files += 1; tables += n
-print('files', files, 'tables', tables)
+print(('DRY ' if DRY else '')+'files', files, 'tables', tables)
