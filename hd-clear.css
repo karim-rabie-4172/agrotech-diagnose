@@ -219,3 +219,14 @@ body.hd-clear.hd-hero > .ph-hero.gh-hero{margin-top:-40px !important;padding:cal
   .gh-hero .gh-chip{margin:8px auto 14px}
 }
 
+
+/* 2026-12-20 — ترتيب الهيدر: اللوجو و«رجوع» يمين، الحرارة والكاميرا جنب بعض، والمنيو ☰ شمال */
+.hd-top{justify-content:flex-start !important;gap:6px !important}
+.hd-top #mn-btn{margin-inline-start:auto !important;margin-inline-end:0 !important}
+.hd-top .hd-ic{grid-area:auto !important;justify-self:auto !important;flex:0 0 30px !important;width:30px !important;height:30px !important;border-radius:50% !important;margin:0 4px 0 0 !important;order:0 !important}
+.hd-top .hd-ic svg{width:16px !important;height:16px !important}
+@media(max-width:860px){
+  .hd-top .hd-ic{flex:0 0 32px !important;width:32px !important;height:32px !important}
+  .hd-top{gap:5px !important}
+  body.mn-ready #mn-btn{margin-inline-start:auto !important;margin-inline-end:0 !important}
+}

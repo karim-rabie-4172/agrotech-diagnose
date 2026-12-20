@@ -56,7 +56,7 @@
       return;
     }
     document.body.classList.add('mn-ready');
-    if(!btn.parentNode){ if(top) top.insertBefore(btn, top.firstChild); else nav.parentNode.insertBefore(btn, nav); }
+    if(!btn.parentNode){ if(top) top.appendChild(btn); else nav.parentNode.appendChild(btn); }
     if(!x.parentNode) nav.appendChild(x);
   }
 
