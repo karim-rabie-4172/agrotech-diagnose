@@ -291,6 +291,23 @@ nav.pro-links{display:none!important}
 .ct-body{border-top:1px solid #e9e6d9!important;padding:10px 13px 12px!important}
 .ct-body .lib-cover{max-height:180px;object-fit:cover;border-radius:10px}
 .ct-body p{color:#31423a!important;font-size:13px;line-height:1.8;margin:6px 0 8px}
+</style><style id="sp-ref-css">
+.sp-open .sp-go{flex:0 0 auto;width:34px;height:34px;border-radius:50%!important;display:grid;place-items:center;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.34)!important;transform:none!important}
+.sp-open .sp-go svg{width:17px;height:17px;transform:rotate(-90deg)}
+.sp-open[aria-expanded="true"] .sp-go svg{transform:rotate(90deg)}
+.sp-item{gap:12px!important;padding:12px 13px!important;border-radius:14px!important}
+.sp-item-n{display:none!important}
+.sp-tog{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);position:relative;display:block}
+.sp-tog:before,.sp-tog:after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;border-radius:2px;background:#eef7b0;transform:translate(-50%,-50%)}
+.sp-tog:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .18s}
+.sp-item.is-open .sp-tog:after{transform:translate(-50%,-50%) rotate(0deg)}
+.sp-demo{display:block!important}
+</style><style id="glass-rows-css">
+.ct-row{background:rgba(255,255,255,.14)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);border:1px solid rgba(255,255,255,.42)!important;box-shadow:0 10px 26px rgba(6,26,19,.12)!important}
+.ct-row[open]{background:rgba(255,255,255,.22)!important;border-color:rgba(255,255,255,.55)!important}
+.ct-row .ct-body{background:rgba(255,255,255,.10)!important;border-top:1px solid rgba(255,255,255,.35)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.ct-tog{background:rgba(255,255,255,.22)!important;border-color:rgba(255,255,255,.45)!important}
+.ct-row.sp-item,.sp-item{background:rgba(255,255,255,.10)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);border:1px solid rgba(255,255,255,.30)!important}
 </style></head>
 <body>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
@@ -799,5 +816,12 @@ img{display:block;max-width:100%}
 <script src="js/hg-mini.js?v=1" defer></script>
 <script>(function(){var q=document.getElementById('lib-q');if(!q)return;var nq=q.cloneNode(true);q.parentNode.replaceChild(nq,q);
 var rows=[].slice.call(document.querySelectorAll('.ct-row'));
-nq.addEventListener('input',function(){var v=nq.value.trim(),n=0;rows.forEach(function(r){var m=!v||(r.dataset.name||'').indexOf(v)>-1;r.classList.toggle('ct-hide',!m);if(m)n++;});});})();</script></body>
+nq.addEventListener('input',function(){var v=nq.value.trim(),n=0;rows.forEach(function(r){var m=!v||(r.dataset.name||'').indexOf(v)>-1;r.classList.toggle('ct-hide',!m);if(m)n++;});});})();</script><script>(function(){
+function dec(){var ls=document.querySelectorAll('.sp-item');
+ for(var i=0;i<ls.length;i++){var el=ls[i];if(el.querySelector('.sp-tog'))continue;
+  var t=document.createElement('span');t.className='sp-tog';t.setAttribute('aria-hidden','true');
+  el.insertBefore(t,el.firstChild);}}
+document.addEventListener('click',function(){setTimeout(dec,40);},true);
+if(document.readyState!=='loading')dec();else document.addEventListener('DOMContentLoaded',dec);
+setInterval(dec,900);})();</script></body>
                                                                                                                                                                                                                                                                                                                    </html>

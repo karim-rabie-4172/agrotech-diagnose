@@ -143,7 +143,14 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
  .hero-credit{font-size:9px!important;line-height:1.35!important}
 }
 </style>
-</head>
+<style id="dz-glass-css">
+section.library-page>.wrap,section.library-page .wrap{background:rgba(255,255,255,.16)!important;backdrop-filter:blur(18px) saturate(1.1);-webkit-backdrop-filter:blur(18px) saturate(1.1);border:1px solid rgba(255,255,255,.45)!important;border-radius:20px!important;box-shadow:0 18px 44px rgba(6,26,19,.14)!important;padding:14px 14px 18px!important;margin-top:14px!important}
+section.library-page .refs-wrap{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:14px!important}
+section.library-page .sl-row{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:14px!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+section.library-page .crop-index a{background:rgba(255,255,255,.18)!important;border:1px solid rgba(255,255,255,.42)!important;backdrop-filter:blur(12px)}
+.refs-table thead th:first-child,.refs-table tbody td:first-child{color:#2f9e5f!important;font-weight:900!important}
+.refs-table tbody td:first-child{background:rgba(47,158,95,.10)!important}
+</style></head>
 <body class="hd-clear hd-hero" data-share="1">
 
 <div class="shell-top">
@@ -282,5 +289,16 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <script src="js/hit.js?v=1" defer></script>
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
 <script src="js/hg-mini.js?v=1" defer></script>
-</body>
+<script>(function(){
+function fix(){var ts=document.querySelectorAll('table.refs-table');
+ for(var t=0;t<ts.length;t++){var tb=ts[t];
+  var ths=tb.querySelectorAll('thead tr th');
+  var idx=-1;for(var i=0;i<ths.length;i++){if(ths[i].textContent.indexOf('المادة الفعالة')>-1){idx=i;break;}}
+  if(idx>0){tb.querySelectorAll('tr').forEach(function(tr){
+    var cells=tr.children; if(cells.length<=idx)return;
+    var c=cells[idx]; tr.insertBefore(c,tr.children[0]);
+  });}
+ }}
+if(document.readyState!=='loading')fix();else document.addEventListener('DOMContentLoaded',fix);
+setTimeout(fix,600);})();</script></body>
 </html>
