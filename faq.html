@@ -147,18 +147,17 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <script>
 (function(){
   var q=document.getElementById('faq-q'), hint=document.getElementById('faq-hint');
-  var items=[].slice.call(document.querySelectorAll('details.faq, details'));
-  items=items.filter(function(d){return d.querySelector('.faq-a')});
+  function items(){ return [].slice.call(document.querySelectorAll('details')).filter(function(d){return d.querySelector('.faq-a')}); }
   function run(){
     var t=(q.value||'').trim();
-    var shown=0;
-    items.forEach(function(d){
+    var shown=0, list=items();
+    list.forEach(function(d){
       var ok=!t||d.textContent.indexOf(t)>-1;
       d.style.display=ok?'':'none'; if(ok) shown++;
     });
-    hint.textContent = t ? (shown+' سؤال فيه «'+t+'»') : (items.length+' سؤال');
+    hint.textContent = t ? (shown+' سؤال فيه «'+t+'» من '+list.length) : (list.length+' سؤال');
   }
-  q.addEventListener('input',run); run();
+  q.addEventListener('input',run); run(); window.addEventListener('DOMContentLoaded',run);
 })();
 </script>
 
