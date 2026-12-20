@@ -26,6 +26,23 @@ for cid, name, inner in arts:
 t5 = open('_t5.html', encoding='utf-8').read()
 css = ''.join(re.findall(r'\.sp-(?:card|open|ic|tx|go|demo|search|rows|hint|badge|head|back)(?:[^{}]*)\{[^}]*\}', t5))
 css += """
+.ct-row{background:#fff!important;border:1px solid #e3e0d3!important;border-radius:14px!important}
+.ct-row[open]{background:#fbfdf8!important;border-color:#cfe0c6!important}
+.ct-t b{color:#0b2e22!important}
+.ct-t i{color:#5b6b60!important}
+.ct-tog{background:#eef3ea!important;border-color:#cfdcc9!important}
+.ct-tog::before,.ct-tog::after{background:#14503a!important}
+.ct-body{border-top:1px solid #e9e6d9!important}
+.ct-body .am-body h3,.ct-body .am-body h4,.ct-body .bd b{color:#0b2e22!important}
+.ct-body .am-body p,.ct-body .am-body li,.ct-body .bd p{color:#31423a!important}
+.sp-card .ct-row{background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.18)!important}
+.sp-card .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.sp-card .ct-t b{color:#fff!important}
+.sp-card .ct-t i{color:#b9cdbf!important}
+.sp-card .ct-tog{background:rgba(255,255,255,.13)!important;border-color:rgba(255,255,255,.3)!important}
+.sp-card .ct-tog::before,.sp-card .ct-tog::after{background:#eef7b0!important}
+.sp-card .ct-body{border-top-color:rgba(255,255,255,.12)!important}
+
 .sp-card{background:linear-gradient(180deg,rgba(12,44,26,.94),rgba(6,26,16,.96))!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:20px!important;padding:14px 14px 16px!important;box-shadow:0 18px 50px rgba(0,0,0,.35)!important;position:relative;overflow:hidden}
 .ct-rows{display:grid;gap:8px;padding:2px}
 .ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden}
@@ -52,6 +69,21 @@ css += """
 .ct-hide{display:none!important}
 .sp-card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#7fd3d8,#a8e6a0)}
 @media(max-width:620px){.ct-t b{font-size:14px}.sp-card{padding:11px 11px 13px!important}}
+"""
+css += """.ct-row{background:#fff!important;border:1px solid #e3e0d3!important;border-radius:14px!important}
+.ct-row[open]{background:#fbfdf8!important;border-color:#cfe0c6!important}
+.ct-t b{color:#0b2e22!important}
+.ct-t i{color:#5b6b60!important}
+.ct-tog{background:#eef3ea!important;border-color:#cfdcc9!important}
+.ct-tog::before,.ct-tog::after{background:#14503a!important}
+.ct-body{border-top:1px solid #e9e6d9!important}
+.sp-card .ct-row{background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.18)!important}
+.sp-card .ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.sp-card .ct-t b{color:#fff!important}
+.sp-card .ct-t i{color:#b9cdbf!important}
+.sp-card .ct-tog{background:rgba(255,255,255,.13)!important;border-color:rgba(255,255,255,.3)!important}
+.sp-card .ct-tog::before,.sp-card .ct-tog::after{background:#eef7b0!important}
+.sp-card .ct-body{border-top-color:rgba(255,255,255,.12)!important}
 """
 script = """<script id="ct-js">(function(){
 var q=document.getElementById('ct-q'),rows=[].slice.call(document.querySelectorAll('.ct-row'));
