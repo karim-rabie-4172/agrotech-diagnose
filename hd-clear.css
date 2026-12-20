@@ -230,3 +230,6 @@ body.hd-clear.hd-hero > .ph-hero.gh-hero{margin-top:-40px !important;padding:cal
   .hd-top{gap:5px !important}
   .hd-top .hd-ic{flex:0 0 32px !important;width:32px !important;height:32px !important}
 }
+.hd .row{justify-content:flex-start !important;gap:8px !important}
+.hd .row #mn-btn{margin-inline-start:auto !important;margin-inline-end:0 !important}
+.hd .row .brand{margin:0 !important}
