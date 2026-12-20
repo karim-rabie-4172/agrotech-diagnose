@@ -147,7 +147,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 
 </header>
 </div>
-<section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.58),rgba(4,22,13,.76)),url(images/heroes/maize.jpg)"><div class="pw"><p class="ph-kick">أجروتك</p><h1>برنامج الرش الموسمي</h1><p class="ph-lead">12 محصول · 39 آفة · 103 مستحضر — لكل آفة توقيت المكافحة كما في التوصيات، ولكل مستحضر الاسم التجاري والمادة الفعالة والمعدل وفترة الأمان ورقم الصفحة.</p></div></section>
+<section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.58),rgba(4,22,13,.76)),url(images/heroes/maize.jpg)"><div class="pw"><p class="ph-kick">أجروتك</p><h1>برنامج الرش الموسمي والتنبيهات</h1><p class="ph-lead">12 محصول · 39 آفة · 103 مستحضر — لكل آفة توقيت المكافحة كما في التوصيات، ولكل مستحضر الاسم التجاري والمادة الفعالة والمعدل وفترة الأمان ورقم الصفحة.</p></div></section>
 <details class="hd-dayblk" id="dayblk">
   <summary>
     <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
@@ -200,6 +200,32 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   <div id="res-warn"></div>
   <div id="plan-out"></div>
     <p class="calc-disclaimer">التوقيتات والمعدلات وفترات الأمان منقولة من «بيانات الموقع — بيانات الموقع 2025». راجع ملصق العبوة قبل الاستخدام.</p>
+  </div>
+
+  <div class="group-head" style="margin-top:26px" id="alerts"><h3>تنبيهات الموسم — واتساب وتقويم الموبايل</h3><span class="group-count" id="al-count">—</span></div>
+  <div class="calc-card" style="margin-bottom:10px;font-size:12.5px;line-height:1.8">
+    اختار المحصول، وحدّد تاريخ بداية الموسم وكل كام يوم تحب تفتكر. الموقع يبني لك ملف تقويم (.ics) فيه خطوات البرنامج من البيانات،
+    تفتحه على الموبايل فيضيف التذكيرات للتقويم — والتقويم هو اللي ينبهك. مفيش توقيت من عندنا: الخطوات والمواد والمعدلات من توصيات اللجنة،
+    وأنت بس اللي بتحدد بداية الموسم وعدد أيام الفاصل.
+  </div>
+  <div class="calc-card">
+    <label style="display:block">المحصول
+      <select id="al-crop" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px"></select>
+    </label>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <label style="flex:1;min-width:150px">بداية الموسم
+        <input id="al-start" type="date" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+      <label style="flex:1;min-width:120px">كل كام يوم
+        <input id="al-gap" type="number" min="3" max="60" value="14" style="width:100%;padding:10px;border-radius:10px;border:1px solid #cfe0d0;font:inherit;margin-top:6px">
+      </label>
+    </div>
+    <p style="margin:12px 0 6px;display:flex;gap:8px;flex-wrap:wrap">
+      <button type="button" class="btn btn-gold" id="al-ics">نزّل تذكيرات التقويم (.ics)</button>
+      <button type="button" class="btn-link" id="al-wa">ابعت الخطة واتساب</button>
+      <button type="button" class="btn-link" id="al-save">احفظ اختياري</button>
+    </p>
+    <div id="al-out" style="font-size:13px;line-height:1.9"></div>
   </div>
 </section>
 <footer class="ft">
@@ -665,5 +691,89 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>
 <nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
 <script src="js/mnav.js?v=1" defer></script>
+
+<script>
+(function(){
+  var S=document.getElementById('al-crop'); if(!S) return;
+  var OUT=document.getElementById('al-out'), CNT=document.getElementById('al-count');
+  var state={crops:[],cur:null};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function load(){
+    return Promise.all([
+      fetch('data/spray-program.json?v=1').then(function(r){return r.json()}),
+      fetch('data/crop-content.json?v=1').then(function(r){return r.json()})
+    ]).then(function(res){
+      var sp=res[0].crops||[], cc=res[1]||{};
+      var byName={};
+      Object.keys(cc).forEach(function(k){ if(cc[k]&&cc[k].name_ar) byName[cc[k].name_ar]=k; });
+      state.crops=sp.map(function(c){ return {name:c.crop_ar, key:byName[c.crop_ar]||'', data:c}; });
+      S.innerHTML=state.crops.map(function(c,i){return '<option value="'+i+'">'+esc(c.name)+'</option>'}).join('');
+      var q=new URLSearchParams(location.search).get('c');
+      if(q){ var idx=state.crops.findIndex(function(c){return c.key===q||c.name===q}); if(idx>=0) S.selectedIndex=idx; }
+      pick();
+    }).catch(function(){ OUT.textContent='مش قادر أحمّل بيانات البرنامج.'; });
+  }
+  function steps(c){
+    var out=[];
+    (c.data.pests||[]).forEach(function(p){
+      var pr=(p.products||[])[0]||{};
+      out.push({pest:p.pest_ar, when:p.timing||'', trade:pr.trade_name||'', active:pr.active_ingredient||'', rate:pr.rate||'', phi:pr.phi_days, page:pr.page});
+    });
+    return out;
+  }
+  function pick(){
+    var c=state.crops[S.selectedIndex]; if(!c) return;
+    state.cur=c; var st=steps(c);
+    CNT.textContent=st.length+' خطوة';
+    var line='<b>'+esc(c.name)+'</b> — '+st.length+' آفة/مرض في البرنامج.';
+    if(st.length){ line+=' أول خطوة: '+esc(st[0].pest)+' — '+esc(st[0].when||'بدون توقيت مكتوب')+'.'; }
+    OUT.innerHTML=line;
+    try{ localStorage.setItem('agrotech-alert-crop', c.key||c.name); }catch(e){}
+  }
+  S.addEventListener('change', pick);
+  document.getElementById('al-wa').addEventListener('click', function(){
+    var c=state.cur; if(!c) return; var st=steps(c);
+    var t='برنامج رش '+c.name+' (من توصيات لجنة المبيدات):\n';
+    st.forEach(function(s,i){ t+=(i+1)+') '+s.pest+(s.when?' — '+s.when:'')+' | '+(s.active||'—')+(s.rate?' | '+s.rate:'')+(s.phi?' | أمان '+s.phi+' يوم':'')+'\n'; });
+    t+='\nالمصدر: أجروتك — راجع ملصق العبوة قبل الاستخدام.';
+    window.open('https://wa.me/?text='+encodeURIComponent(t),'_blank');
+  });
+  document.getElementById('al-ics').addEventListener('click', function(){
+    var c=state.cur; if(!c) return; var st=steps(c);
+    var start=document.getElementById('al-start').value;
+    var gap=parseInt(document.getElementById('al-gap').value||'14',10);
+    if(!start){ OUT.innerHTML='<b>اختار تاريخ بداية الموسم الأول.</b>'; return; }
+    if(!st.length){ OUT.innerHTML='<b>المحصول ده مفيش له برنامج مسجّل في البيانات.</b>'; return; }
+    var d0=new Date(start+'T06:00:00');
+    function fmt(d){ return d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0'); }
+    function nextDay(d){ var x=new Date(d); x.setDate(x.getDate()+1); return fmt(x); }
+    var L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//AgroTech//Season Alerts//AR','CALSCALE:GREGORIAN'];
+    st.forEach(function(s,i){
+      var d=new Date(d0); d.setDate(d.getDate()+i*gap);
+      var desc='الهدف: '+s.pest+'\\n'+(s.when?('التوقيت في البيانات: '+s.when+'\\n'):'')+(s.active?('المادة الفعالة: '+s.active+'\\n'):'')+(s.rate?('المعدل: '+s.rate+'\\n'):'')+(s.phi?('فترة الأمان: '+s.phi+' يوم\\n'):'')+(s.page?('صفحة البيانات: '+s.page+'\\n'):'')+'راجع ملصق العبوة قبل الرش.';
+      L.push('BEGIN:VEVENT','UID:agrotech-'+i+'-'+fmt(d)+'@agrotech-diagnose.pages.dev','DTSTAMP:'+fmt(new Date())+'T060000Z',
+        'DTSTART;VALUE=DATE:'+fmt(d),'DTEND;VALUE=DATE:'+nextDay(d),
+        'SUMMARY:'+'رش '+c.name+' — '+s.pest,'DESCRIPTION:'+desc.replace(/,/g,'\\,'),'END:VEVENT');
+    });
+    L.push('END:VCALENDAR');
+    var blob=new Blob([L.join('\r\n')],{type:'text/calendar;charset=utf-8'});
+    var a=document.createElement('a'); a.href=URL.createObjectURL(blob);
+    a.download='agrotech-'+ (c.key||'crop') +'-alerts.ics'; document.body.appendChild(a); a.click(); a.remove();
+    OUT.innerHTML='<b>تم.</b> نزّل الملف ('+st.length+' تذكير، كل '+gap+' يوم من '+start+'). افتحه على الموبايل واضغط «إضافة» — التقويم هو اللي هينبهك.';
+  });
+  document.getElementById('al-save').addEventListener('click', function(){
+    var c=state.cur; if(!c) return;
+    try{
+      var arr=JSON.parse(localStorage.getItem('agrotech-alerts')||'[]');
+      var rec={crop:c.name,key:c.key,start:document.getElementById('al-start').value,gap:document.getElementById('al-gap').value};
+      arr=arr.filter(function(x){return x.key!==rec.key}); arr.push(rec);
+      localStorage.setItem('agrotech-alerts',JSON.stringify(arr));
+      OUT.innerHTML='<b>اتحفظ على الجهاز.</b> اختياراتك: '+arr.map(function(x){return x.crop}).join(' · ');
+    }catch(e){ OUT.innerHTML='<b>المتصفح مش سامح بالتخزين.</b>'; }
+  });
+  load();
+})();
+</script>
+
 </body>
 </html>
