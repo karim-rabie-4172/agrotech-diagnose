@@ -138,10 +138,86 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
  .hero-credit{font-size:9px!important;line-height:1.35!important}
 }
 </style>
-</head>
-<body data-share="1" class="hd-clear hd-dark">
+<style id="aghero-css">
+/* ===== هيرو بصورة زي المرجع (IMG_5586) — بدل البلوك الأخضر السادة ===== */
+.hg-band{display:none!important}
+/*AGHERO-BG-UP*/
+.aghero{overflow:visible}
+.aghero-bg{top:-160px}
+.aghero-shade{top:-160px}
+.aghero{position:relative;margin-top:-99px;box-sizing:border-box;min-height:clamp(560px,40.3vw,720px);padding:150px 0 92px;overflow:hidden;display:flex;align-items:flex-end;background:#07281b;isolation:isolate}
+.aghero-bg{position:absolute;inset:0;z-index:0}
+.aghero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.aghero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(3,22,15,.82) 0%,rgba(3,22,15,.56) 33%,rgba(3,22,15,.20) 62%,rgba(3,22,15,.06) 100%),linear-gradient(0deg,rgba(3,22,15,.60) 0%,rgba(3,22,15,.10) 40%,rgba(3,22,15,.16) 100%)}
+.aghero-in{position:relative;z-index:2;width:87%;max-width:1560px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;gap:44px;flex-wrap:wrap}
+.aghero-copy{max-width:660px;text-align:right}
+.aghero-badge{display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.46);backdrop-filter:blur(12px) saturate(120%);-webkit-backdrop-filter:blur(12px) saturate(120%);color:#fff;font-size:13.5px;font-weight:800}
+.aghero-badge svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.aghero-t{margin:0 0 16px;font-size:clamp(30px,3.15vw,56px);line-height:1.18;font-weight:900;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.35)}
+.aghero-t em{font-style:normal;position:relative;display:inline-block;padding:0 2px;background:linear-gradient(180deg,#A6EC63,#3FB53A);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.aghero-ul{position:absolute;right:-6px;bottom:-4px;width:calc(100% + 12px);height:10px;overflow:visible;pointer-events:none}
+.aghero-p{margin:0 0 24px;font-size:16.5px;line-height:1.85;color:rgba(255,255,255,.95);max-width:560px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.aghero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.aghero-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:900;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.aghero-btn:hover{transform:translateY(-1px)}
+.aghero-btn.go{background:linear-gradient(180deg,#F3DCA4,#C8A24A 52%,#9E7A2B);color:#241A06;box-shadow:0 12px 26px rgba(70,50,5,.34),inset 0 1px 0 rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.45)}
+.aghero-btn.go svg{width:15px;height:15px;fill:none;stroke:#241A06;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.aghero-btn.glass{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.aghero-btn.glass .pl{width:23px;height:23px;border-radius:50%;border:1.6px solid rgba(255,255,255,.92);display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.aghero-btn.glass .pl svg{width:9px;height:9px;fill:#fff;stroke:none;margin-inline-start:1px}
+.aghero-stats{display:flex;gap:14px;flex-wrap:wrap}
+.agst{display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.40);backdrop-filter:blur(16px) saturate(125%);-webkit-backdrop-filter:blur(16px) saturate(125%);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.agst-t{display:flex;flex-direction:column;gap:2px;text-align:right}
+.agst-t b{font-size:26px;font-weight:900;color:#fff;line-height:1.1}
+.agst-t i{font-style:normal;font-size:12px;font-weight:700;color:rgba(255,255,255,.93)}
+.agst-ic{width:38px;height:38px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center}
+.agst-ic svg{width:34px;height:34px}
+.aghero-wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;line-height:0;pointer-events:none}
+.aghero-wave svg{width:100%;height:76px;display:block}
+@media(max-width:1120px){
+  .aghero{margin-top:-78px;min-height:0;padding:110px 0 80px}
+  .aghero-in{width:92%;gap:24px}
+  .aghero-t{font-size:30px}
+  .aghero-p{font-size:14.5px;margin-bottom:18px}
+  .aghero-btn{height:44px;padding:0 20px;font-size:13.5px}
+  .aghero-stats{gap:10px}
+  .agst{padding:12px 14px;border-radius:16px;gap:10px}
+  .agst-t b{font-size:20px}
+  .agst-t i{font-size:11px}
+  .agst-ic svg{width:26px;height:26px}
+  .aghero-wave svg{height:44px}
+}
 
-<div class="shell-top">
+@media(max-width:640px){
+  .aghero{margin-top:0!important;padding:104px 0 112px!important;overflow:visible!important}
+  .aghero-bg{top:-150px!important}
+  .aghero-shade{top:-150px!important}
+  .qd-bar{position:relative;z-index:6}
+  body .qd-bar{background:transparent!important;border:0!important;box-shadow:none!important}
+  .aghero-in{z-index:3}
+  .aghero-in{flex-direction:column;align-items:stretch;gap:16px;width:94%}
+  .aghero-copy{max-width:100%}
+  .aghero-t{font-size:clamp(23px,7vw,30px)}
+  .aghero-p{max-width:100%;font-size:13.6px;line-height:1.85;margin:0 0 26px!important}
+  .aghero-btns{margin:0 0 4px}
+  .aghero-stats{margin-top:10px}
+  .aghero-t{margin-bottom:14px}
+  .aghero-badge{font-size:12px;padding:6px 14px;margin-bottom:12px}
+  .aghero-stats{flex-wrap:wrap;gap:8px;width:100%}
+  .agst{flex:1 1 calc(50% - 8px);min-width:0;padding:10px 12px;gap:8px;border-radius:14px}
+  .agst-t b{font-size:18px}
+  .agst-t i{font-size:10.5px}
+  .agst-ic{width:26px;height:26px}
+  .agst-ic svg{width:24px;height:24px}
+  .aghero-btn{height:42px;padding:0 16px;font-size:12.5px}
+}
+</style>
+<style id="shahd-hero-offset">
+@media(min-width:1121px){.aghero{margin-top:-164px!important}}
+</style>
+</head>
+<body data-share="1" class="hd-clear hd-hero">
+
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"></a>
   <nav class="hg-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a class="on" href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="actives.html">المستحضرات</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a><a href="contact.html">تواصل</a></nav>
@@ -155,9 +231,21 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 </div>
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
-</div>
 
-<div class="page-hero"><div class="wrap"><p class="kicker"></p><h1>الشهد — دليل الزراعة والأمراض والمبيدات</h1><p>دليل الشهد: 1 مرض مسجل و11 مستحضر في بيانات الموقع بالمعدل وفترة الأمان، مع بطاقات PDF وبرنامج الرش الموسمي وحاسبات الخلط.</p></div></div>
+<section class="aghero" aria-labelledby="aghero-t">
+  <div class="aghero-bg"><img src="images/heroes/shahd.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
+  <div class="aghero-shade" aria-hidden="true"></div>
+  <div class="aghero-in">
+    <div class="aghero-copy">
+      <p class="aghero-badge"><span>ملف المحصول</span><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/><path d="M12 15c0-2.6 1.9-4.7 4.7-4.7 0 2.6-1.9 4.7-4.7 4.7z"/><path d="M12 15c0-2.6-1.9-4.7-4.7-4.7 0 2.6 1.9 4.7 4.7 4.7z"/></svg></p>
+      <h1 class="aghero-t" id="aghero-t">الشهد</h1>
+      <p class="aghero-p">دليل الشهد: المرض المسجّل وأعراضه، والمستحضرات المسجّلة بمعدلها وفترة أمانها من بيانات الموقع، مع برنامج الرش الموسمي وحاسبات الخلط.</p>
+      <div class="aghero-btns"><a class="aghero-btn go" href="#diseases">الأمراض والمكافحة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a></div>
+    </div>
+    <div class="aghero-stats"><div class="agst"><span class="agst-t"><b>١</b><i>مرض مسجّل</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span></div><div class="agst"><span class="agst-t"><b>١١</b><i>مستحضر</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.8 18a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 14h9"/></svg></span></div><div class="agst"><span class="agst-t"><b>—</b><i>آفة مسجّلة</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="5"/><path d="M12 8V5M8.5 6.5 7 5M15.5 6.5 17 5M7 13H4M20 13h-3M8.5 18 7 20M15.5 18 17 20"/></svg></span></div><div class="agst"><span class="agst-t"><b>—</b><i>فترة أمان (يوم)</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span></div></div>
+  </div>
+  <div class="aghero-wave" aria-hidden="true"><svg viewBox="0 0 1440 76" preserveAspectRatio="none"><path d="M0 74C210 34 470 10 760 16c230 5 470 26 680 44v16H0z" fill="#f7f4ec"/><path d="M0 74C210 34 470 10 760 16c230 5 470 26 680 44" fill="none" stroke="#D9B65A" stroke-width="2.2" opacity=".85"/></svg></div>
+</section>
 <details class="hd-dayblk" id="dayblk">
   <summary>
     <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
