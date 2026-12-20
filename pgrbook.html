@@ -350,23 +350,24 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
       var colsAll=s.cols||[], wide=colsAll.length>2;
       var inner;
       if(wide){
-        inner='<div class="gb-cards">'+(s.rows||[]).map(function(r){
-          var t='<b class="gb-ct">'+esc(r[0])+(r[1]?' <span class="gb-ce">'+esc(r[1])+'</span>':'')+'</b>';
-          var rest=r.slice(2).map(function(c,j){
+        inner='<div class="ct-rows">'+(s.rows||[]).map(function(r){
+          var body=r.slice(2).map(function(c,j){
             if(!c||c==='—'||c==='-') return '';
-            return '<span class="gb-cl">'+esc(colsAll[j+2])+'</span><span class="gb-cv">'+esc(c)+'</span>';
+            return '<div class="ct-f"><b>'+esc(colsAll[j+2])+':</b> '+esc(c)+'</div>';
           }).join('');
-          return '<div class="gb-card">'+t+rest+'</div>';
+          return '<details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>'+esc(r[0])+'</b><i>'+esc(r[1]||'')+'</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body">'+body+'</div></details>';
         }).join('')+'</div>';
       }else{
-        var rows=(s.rows||[]).map(function(r){
-          return '<tr>'+r.map(function(c){return '<td>'+esc(c)+'</td>'}).join('')+'</tr>';
-        }).join('');
-        var cols=colsAll.map(function(c){return '<th>'+esc(c)+'</th>'}).join('');
-        inner='<div class="gb-wrap"><table class="gb-tbl"><thead><tr>'+cols+'</tr></thead><tbody>'+rows+'</tbody></table></div>';
+        inner='<div class="ct-rows">'+(s.rows||[]).map(function(r){
+          var body=r.slice(2).map(function(c,j){
+            if(!c||c==='—'||c==='-') return '';
+            return '<div class="ct-f"><b>'+esc(colsAll[j+2])+':</b> '+esc(c)+'</div>';
+          }).join('');
+          return '<details class="ct-row"><summary class="ct-sum"><span class="ct-t"><b>'+esc(r[0])+'</b><i>'+esc(r[1]||'')+'</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body">'+body+'</div></details>';
+        }).join('')+'</div>';
       }
-      return '<details class="gb-sec"><summary><span>'+esc(s.title)+'</span><span class="gb-n">'+((s.rows||[]).length)+' سطر</span></summary>'
-        +'<div class="gb-body">'+inner
+      return '<details class="ct-row gb-sec" open><summary class="ct-sum"><span class="ct-t"><b>'+esc(s.title)+'</b><i>'+((s.rows||[]).length)+' سطر</i></span><span class="ct-tog" aria-hidden="true"></span></summary>'
+        +'<div class="ct-body gb-body">'+inner
         +(s.note?'<p class="gb-note">'+esc(s.note)+'</p>':'')+'</div></details>';
     }).join('');
     document.getElementById('gb-list').innerHTML=out||'<p class="lib-search-status">مفيش بيانات.</p>';
