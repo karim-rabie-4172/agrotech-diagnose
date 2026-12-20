@@ -26,6 +26,9 @@ def load():
         AL = json.load(open('data/tomato-verified.json', encoding='utf-8')).get('aliases', {})
     except Exception:
         AL = {}
+    # صفوف مش منقولة من الكتاب: بتفضل موجودة ومعلّمة، ومادتها الفعالة من مواد صفحة ٨١ المتحققة
+    FLAG = {'الزراعة.البنى': {'actives': 'ميتالاكسيل-إم (Metalaxyl-M)',
+                              'note': 'الصف ده مش منقول من كتاب ٢٠٢٦ — المادة الفعالة مأخوذة من مواد صفحة ٨١ المتحققة، من غير مستحضر أو معدل.'}}
     items, dropped = [], 0
     for x in e:
         rows = []
@@ -40,6 +43,10 @@ def load():
                              ((q.get('form') or '') + (q.get('conc') or '')).strip(),
                              (q.get('rate') or '').strip(),
                              '' if q.get('phi') in (None, '', 0) else str(q.get('phi')), ''])
+                continue
+            fl = FLAG.get(trade)
+            if fl:
+                rows.append([trade, fl['actives'], 'قيد المراجعة', 'قيد المراجعة', '', '', fl['note']])
                 continue
             if v:
                 # صف متحقق من الصفحة المطبوعة: كل مواد الملصق زي ما هي مطبوعة
@@ -186,7 +193,8 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
        if(!p[1])return;
        var c=el('div','s-cell'); c.appendChild(el('span','lbl',p[0])); c.appendChild(el('span','val',p[1])); row.appendChild(c);
      }});
-     rowsB.appendChild(row);
+     if(r[6]){{ var fn=el('p','sp-hint',r[6]); rowsB.appendChild(row); rowsB.appendChild(fn); }}
+     else rowsB.appendChild(row);
    }});
    var hint=document.getElementById('sp-hint');
    if(it.rows.length>6){{hint.textContent='في '+ar(it.rows.length)+' مستحضر — اسحب جوه الجدول تشوف الباقي';hint.hidden=false;}}
