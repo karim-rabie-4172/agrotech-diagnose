@@ -71,6 +71,7 @@ def rebuild_html(c):
     """جدول معاد بناؤه من كتاب التوصيات — ٦ أعمدة زي الكتاب، نسب التركيز والمادة الفعالة كاملة."""
     rb = c.get('rebuild') or {}
     rows, page = rb.get('rows') or [], rb.get('page')
+    plabel = rb.get('pages') or page
     if not rows:
         return ''
     trs = []
@@ -90,7 +91,7 @@ def rebuild_html(c):
             '<p class="am-note">كل صف في الجدول ده منقول من جدول صفحة %s في «التوصيات المعتمدة لمكافحة الآفات '
             'الزراعية ٢٠٢٦» (لجنة المبيدات). نسب التركيز مكتوبة زي ما هي مطبوعة، ومفيش صف اتشال. فترة الأمان اللي '
             'الكتاب سايبها فاضية مكتوب جنبها «غير مذكور في الصفحة».</p><!--rb:end-->'
-            % (len(rows), page, ''.join(trs), page))
+            % (len(rows), plabel, ''.join(trs), plabel))
 
 
 def actives_html(c):
