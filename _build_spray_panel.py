@@ -43,7 +43,7 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
   <div class="card sp-card"><div class="bar ac-blue"></div>
    <button type="button" class="sp-open" id="sp-open" aria-expanded="false" aria-controls="sp-body">
     <span class="sp-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v5.2a6 6 0 0 0-.9 1.6L7.4 14A6 6 0 0 0 13 22h0a6 6 0 0 0 5.4-8.7l-1.8-4.1a6 6 0 0 0-1.1-1.7V3"/><path d="M7.6 15h8.8"/></svg></span>
-    <span class="sp-tx"><b id="sp-open-t">افتح جدول الرش</b><i id="sp-open-s">اختار المرض من أمراض الطماطم، وشوف جدوله هو بس</i></span>
+    <span class="sp-tx"><b id="sp-open-t">آفات وإصابات المحصول</b><i id="sp-open-s">اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها (لو لها توصيات متحققة)</i></span>
     <span class="sp-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg></span>
    </button>
    <p class="sp-demo" id="sp-demo" hidden>معاينة تصميم — أسماء الأمراض من قائمة المحصول نفسه، والمستحضرات والمعدلات والعدد <b>لسه تحت المراجعة مع المصدر</b> (مش أرقام نهائية).</p>
@@ -68,11 +68,12 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
 (function(){{
  var D=JSON.parse(document.getElementById('sp-data').textContent);
  var CATS=[['أمراض',['مرض فطري','مرض بكتيري','فيروس','فيتوبلازما']],
-           ['حشرات وأكاروس',['حشرة','أكاروس','نيماتودا']],
+           ['حشرات وأكاروس ونيماتودا',['حشرة','أكاروس','نيماتودا']],
            ['حشائش',['حشيشة']],
            ['نقص واضطرابات',['نقص عنصري','اضطراب فيسيولوجي','اضطراب وراثي']]];
  var catOf={{}}; CATS.forEach(function(c,i){{ c[1].forEach(function(k){{ catOf[k]=i; }}); }});
- D.items.forEach(function(it){{ it.cat = (it.kind in catOf) ? catOf[it.kind] : CATS.length; }});
+ D.items.forEach(function(it){{ it.cat = (it.kind in catOf) ? catOf[it.kind] : CATS.length; it.nospray = NOSPRAY.indexOf(it.kind)>-1; }});
+ var NOSPRAY=['نقص عنصري','اضطراب فيسيولوجي','اضطراب وراثي'];
  var curCat=null;
  var openB=document.getElementById('sp-open'),body=document.getElementById('sp-body'),
      pick=document.getElementById('sp-pick'),list=document.getElementById('sp-list'),
@@ -112,7 +113,7 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
      if(!it.rows.length) b.className='sp-item sp-item--none';
      var nm=el('span','sp-item-t'); nm.appendChild(el('b',null,it.name)); nm.appendChild(el('i',null,it.kind));
      b.appendChild(nm);
-     b.appendChild(el('span','sp-item-n', D.ph? '—' : (it.rows.length? ar(it.rows.length)+' مستحضر' : 'مفيش توصيات')));
+     b.appendChild(el('span','sp-item-n', it.nospray? 'ملوش جدول رش' : (D.ph? '—' : (it.rows.length? ar(it.rows.length)+' مستحضر' : 'مفيش توصيات'))));
      b.addEventListener('click',function(){{show(it);}});
      list.appendChild(b);
    }});
@@ -129,6 +130,15 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
  }}
  function show(it){{
    pick.hidden=true; tbl.hidden=false;
+   if(it.nospray){{
+     title.textContent=it.name;
+     badge.textContent='مشكلة مش بترش — مفيش جدول مستحضرات';
+     rowsB.innerHTML='';
+     rowsB.appendChild(el('p','sp-empty','«'+it.name+'» مشكلة تغذية أو اضطراب نمو، مش مرض بيمشي عليه رش. العلاج والتسميد في الكارت بتاعها فوق في نفس الصفحة، ومفيش جدول مستحضرات ليها.'));
+     var h1=document.getElementById('sp-hint'); h1.hidden=true;
+     tbl.scrollIntoView({{block:'start',behavior:'smooth'}});
+     return;
+   }}
    if(D.ph){{
      title.textContent=it.name; badge.textContent='مستحضرات مسجّلة — قيد المراجعة';
      rowsB.innerHTML='';
@@ -160,8 +170,8 @@ MARKUP = '''<section class="blk" id="spray-panel"><div class="blk-h"><h2>جدو�
    tbl.scrollIntoView({{block:'start',behavior:'smooth'}});
  }}
  function labels(open){{
-   document.getElementById('sp-open-t').textContent=open?'اقفل جدول الرش':'افتح جدول الرش';
-   document.getElementById('sp-open-s').textContent=open?'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها':'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها';
+   document.getElementById('sp-open-t').textContent='آفات وإصابات المحصول';
+   document.getElementById('sp-open-s').textContent=open?'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها (لو لها توصيات متحققة)':'اختار المجموعة، وبعدها الإصابة، وتشوف جدول الرش بتاعها جواها (لو لها توصيات متحققة)';
  }}
  openB.addEventListener('click',function(){{
    var isOpen=!body.hidden;
