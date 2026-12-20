@@ -85,7 +85,7 @@ h1{font-size:20px;color:#1E4620;margin:0 0 10px}p{font-size:14px;line-height:1.9
 a.btn{display:inline-block;background:#E8710A;color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:12px 22px;border-radius:999px}
 a.alt{display:block;margin-top:12px;color:#1E4620;font-weight:700;font-size:13px;text-decoration:none}</style></head>
 <body><div class="card"><h1>${title}</h1><p>${body}</p>
-<a class="btn" href="/plans">شوف الباقات</a><a class="alt" href="/account">تسجيل الدخول</a></div></body></html>`;
+<a class="btn" href="/account">تسجيل الدخول</a></div></body></html>`;
   return new Response(html, { status, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
 }
 
