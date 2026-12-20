@@ -138,6 +138,30 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 </header>
 </div>
 <section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.58),rgba(4,22,13,.76)),url(images/heroes/wheat.jpg)"><div class="pw"><p class="ph-kick">أجروتك</p><h1>أسئلة بتتكرر كل يوم في الحقل</h1><p class="ph-lead">إجابات قصيرة من توصيات بيانات الموقع ومكتبة الموقع — وكل إجابة معاها لينك الصفحة اللي فيها التفاصيل والأرقام.</p></div></section>
+<section class="library-page" style="padding-top:6px"><div class="wrap">
+  <label style="display:block;margin:0 0 12px">
+    <input id="faq-q" type="search" placeholder="دوّر على سؤالك… مثال: فترة الأمان، الجرعة، التقويم" style="width:100%;padding:12px 14px;border-radius:12px;border:1.5px solid #cfe0d0;font:inherit">
+  </label>
+  <p id="faq-hint" style="font-size:12.5px;color:#5b6b62;margin:0 0 10px">—</p>
+</div></section>
+<script>
+(function(){
+  var q=document.getElementById('faq-q'), hint=document.getElementById('faq-hint');
+  var items=[].slice.call(document.querySelectorAll('details.faq, details'));
+  items=items.filter(function(d){return d.querySelector('.faq-a')});
+  function run(){
+    var t=(q.value||'').trim();
+    var shown=0;
+    items.forEach(function(d){
+      var ok=!t||d.textContent.indexOf(t)>-1;
+      d.style.display=ok?'':'none'; if(ok) shown++;
+    });
+    hint.textContent = t ? (shown+' سؤال فيه «'+t+'»') : (items.length+' سؤال');
+  }
+  q.addEventListener('input',run); run();
+})();
+</script>
+
 <details class="hd-dayblk" id="dayblk">
   <summary>
     <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
@@ -236,7 +260,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 </script>
 <!-- pro-links -->
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:14px}.pro-links-in{grid-template-columns:1fr 1fr;gap:10px}.pro-links a{height:44px;font-size:13px}}</style>
-<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
+<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="faq.html">أسئلة شائعة</a><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
 <script src="js/mnav.js?v=1" defer></script>
 </body>
 </html>
