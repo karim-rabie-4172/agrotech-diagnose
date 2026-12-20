@@ -29,14 +29,30 @@ def rebuild_cards():
     return out
 
 
-def patch_page(path, cards):
+def crop_keys():
+    import json as _j
+    fp = os.path.join(ROOT, 'data', 'crops.json')
+    if not os.path.exists(fp):
+        return {}
+    idx = _j.load(io.open(fp, encoding='utf-8'))
+    crops = idx if isinstance(idx, list) else (idx.get('crops') or [])
+    return {c.get('name'): c.get('key') for c in crops if c.get('name') and c.get('key')}
+
+
+def patch_page(path, cards, key_of=None):
     s = io.open(path, encoding='utf-8').read()
     orig = s
     changed = []
+    base = os.path.basename(path)
     for c in cards:
         name = c.get('name') or ''
         if not name:
             continue
+        # الصفحة لازم تكون بتاعة نفس المحصول — عشان مرض بنفس الاسم في محصول تاني ما يتلمسش
+        if key_of:
+            k = key_of.get(c.get('crop') or '')
+            if k and base not in ('crop-%s.html' % k, 'amrad-crop-%s.html' % k):
+                continue
         i = s.find('data-name="%s"' % name)
         if i < 0:
             continue
@@ -78,9 +94,10 @@ def main():
         return 0
     pages = sorted(set(glob.glob(os.path.join(ROOT, 'crop-*.html')) +
                        glob.glob(os.path.join(ROOT, 'amrad-crop-*.html'))))
+    key_of = crop_keys()
     dirty = 0
     for p in pages:
-        ch = patch_page(p, cards)
+        ch = patch_page(p, cards, key_of)
         if ch:
             dirty += 1
             print('%s: %s' % (os.path.basename(p), ' | '.join(ch)))
