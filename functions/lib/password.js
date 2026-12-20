@@ -1,7 +1,7 @@
 // Password hashing for the email+password sign-in.
 // PBKDF2-SHA256 with a random per-user salt. Nothing reversible is stored.
 
-const ITERATIONS = 210000;
+const ITERATIONS = 100000;
 const KEYLEN = 32;
 
 function b64(bytes) {
@@ -22,11 +22,11 @@ async function derive(password, salt, iterations) {
   return new Uint8Array(bits);
 }
 
-export async function hashPassword(password) {
+export async function hashPassword(password, iterations = ITERATIONS) {
   const salt = new Uint8Array(16);
   crypto.getRandomValues(salt);
-  const hash = await derive(password, salt, ITERATIONS);
-  return `pbkdf2$${ITERATIONS}$${b64(salt)}$${b64(hash)}`;
+  const hash = await derive(password, salt, iterations);
+  return `pbkdf2$${iterations}$${b64(salt)}$${b64(hash)}`;
 }
 
 export async function verifyPassword(password, stored) {

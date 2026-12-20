@@ -9,8 +9,13 @@ export async function onRequestPost({ request, env }) {
   const password = typeof body.password === 'string' ? body.password : '';
   if (!email || !password) return json({ ok: false, error: 'invalid_credentials' }, 400);
 
-  const row = await env.DB.prepare('SELECT id, email, name, password_hash FROM users WHERE email = ?').bind(email).first();
-  const ok = row && row.password_hash ? await verifyPassword(password, row.password_hash) : false;
+  let row = null, ok = false;
+  try {
+    row = await env.DB.prepare('SELECT id, email, name, password_hash FROM users WHERE email = ?').bind(email).first();
+    ok = row && row.password_hash ? await verifyPassword(password, row.password_hash) : false;
+  } catch (e) {
+    return json({ ok: false, error: 'server_error', where: 'login', detail: String((e && e.message) || e).slice(0, 120) }, 500);
+  }
   if (!ok) {
     // Same answer whether the account is missing or the password is wrong.
     return json({ ok: false, error: 'invalid_credentials' }, 401);

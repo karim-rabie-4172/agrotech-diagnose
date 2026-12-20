@@ -17,19 +17,28 @@ export async function onRequestPost({ request, env }) {
   }
 
   const now = new Date().toISOString();
-  const hash = await hashPassword(body.password);
+  let hash;
+  try {
+    hash = await hashPassword(body.password);
+  } catch (e) {
+    return json({ ok: false, error: 'server_error', where: 'hash', detail: String((e && e.message) || e).slice(0, 120) }, 500);
+  }
   let userId;
-  if (existing) {
-    // Account created earlier through Google: add a password to it.
-    userId = existing.id;
-    await env.DB.prepare('UPDATE users SET password_hash = ?, name = COALESCE(name, ?), last_login_at = ? WHERE id = ?')
-      .bind(hash, name, now, userId).run();
-  } else {
-    userId = 'usr_' + randomToken(12);
-    await env.DB.prepare(
-      `INSERT INTO users (id, email, name, password_hash, email_verified, role, created_at, last_login_at)
-       VALUES (?, ?, ?, ?, 0, 'user', ?, ?)`
-    ).bind(userId, email, name, hash, now, now).run();
+  try {
+    if (existing) {
+      // Account created earlier through Google: add a password to it.
+      userId = existing.id;
+      await env.DB.prepare('UPDATE users SET password_hash = ?, name = COALESCE(name, ?), last_login_at = ? WHERE id = ?')
+        .bind(hash, name, now, userId).run();
+    } else {
+      userId = 'usr_' + randomToken(12);
+      await env.DB.prepare(
+        `INSERT INTO users (id, email, name, password_hash, email_verified, role, created_at, last_login_at)
+         VALUES (?, ?, ?, ?, 0, 'user', ?, ?)`
+      ).bind(userId, email, name, hash, now, now).run();
+    }
+  } catch (e) {
+    return json({ ok: false, error: 'server_error', where: 'db', detail: String((e && e.message) || e).slice(0, 120) }, 500);
   }
 
   const token = await createSession(env, userId, request);
