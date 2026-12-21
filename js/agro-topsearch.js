@@ -1,31 +1,78 @@
-/* شريط بحث موحّد: زجاج شفاف + ثابت أعلى الصفحة، في كل صفحات الموقع */
+/* شريط بحث موحّد: زجاج شفاف + ثابت تحت الهيدر، في كل صفحات الموقع
+   - لو الصفحة عندها شريط بحث في الهيرو (زي صفحة المحاصيل) بنثبّت هو نفسه
+   - لو مفيش، بنعمل شريط بحث موحّد بعد الهيدر */
 (function(){
   if(window.__agroTopSearch) return; window.__agroTopSearch=1;
+
   function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded',fn); }
+
   var CSS=''
-   +'.ats-wrap{position:sticky;top:0;z-index:60;padding:8px 12px 10px;margin:0 0 4px;transition:background .2s,box-shadow .2s}'
-   +'.ats-wrap.stuck{background:rgba(9,38,27,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 8px 22px -16px rgba(0,0,0,.8)}'
-   +'.ats-card{position:relative;max-width:760px;margin:0 auto;border-radius:14px;background:rgba(11,46,34,.86);-webkit-backdrop-filter:blur(8px) saturate(120%);backdrop-filter:blur(8px) saturate(120%);border:1px solid rgba(255,255,255,.32);box-shadow:0 8px 20px -16px rgba(0,0,0,.55);padding:7px 9px 6px}'
-   +'.ats-wrap.stuck .ats-card{background:rgba(11,46,34,.94)}'
-   +'.ats-lbl{margin:0 2px 4px;font-size:11px;font-weight:800;color:rgba(255,255,255,.82)}'
+   +'.ats-wrap{position:relative;z-index:880;padding:6px 12px 8px;margin:0 0 2px;transition:background .2s,box-shadow .2s}'
+   +'.ats-wrap.fixed{position:fixed!important;inset-inline:0!important;top:var(--ats-top,0px)!important;margin:0!important;z-index:880!important;background:rgba(6,26,19,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 24px -18px rgba(0,0,0,.85)}'
+   +'.ats-ph{display:none}'
+   +'.ats-card{position:relative;display:block!important;max-width:760px;margin:0 auto;border-radius:14px;background:rgba(4,20,14,.42);-webkit-backdrop-filter:blur(12px) saturate(120%);backdrop-filter:blur(12px) saturate(120%);border:1px solid rgba(255,255,255,.24);box-shadow:0 10px 26px -20px rgba(0,0,0,.7);padding:6px 9px 6px}'
+   +'.ats-wrap.fixed .ats-card{background:rgba(4,20,14,.58)}'
+   +'.ats-lbl{display:block!important;margin:0 2px 4px!important;padding:0!important;background:none!important;border:0!important;font-size:11px!important;font-weight:800!important;line-height:1.4!important;color:rgba(255,255,255,.85)!important}'
    +'.ats-f{display:flex;align-items:center;gap:5px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:2px 8px 2px 4px}'
    +'.ats-ic{flex:0 0 auto;color:#e3c469;font-size:15px;line-height:1;display:inline-flex}'
    +'.ats-f input{flex:1;min-width:0;border:0;outline:0;background:transparent !important;box-shadow:none !important;font-family:inherit;font-size:14.5px;padding:8px 4px;color:#fff}'
-   +'.ats-f input::placeholder{color:rgba(255,255,255,.7);opacity:1}'
+   +'.ats-f input::placeholder{color:rgba(255,255,255,.75);opacity:1}'
    +'.ats-f input::-webkit-search-cancel-button{display:none}'
    +'.ats-x{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.16);color:#fff;font-size:13px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center;font-family:inherit}'
    +'.ats-x.on{display:inline-flex}'
    +'.ats-go{flex:0 0 auto;background:#c9a227;color:#1b1405;font-weight:900;font-size:12.5px;padding:8px 13px;border-radius:9px;text-decoration:none;display:inline-flex;align-items:center}'
    +'.ats-box{max-width:760px;margin:6px auto 0;background:rgba(20,60,44,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:6px 4px;max-height:60vh;overflow:auto}'
    +'.ats-box[hidden]{display:none}'
-   +'.ats-box a,.ats-box b,.ats-box strong{color:#fff}'
-   +'.ats-box *{color:#fff}'
+   +'.ats-box a,.ats-box b,.ats-box strong,.ats-box *{color:#fff}'
    +'.ats-wrap:focus-within .ats-card{border-color:rgba(122,232,175,.9);box-shadow:0 0 0 2px rgba(70,200,140,.2)}'
-   +'@media(max-width:420px){.ats-lbl{font-size:10.5px}.ats-f input{font-size:14px}}';
+   +'@media(max-width:560px){.ats-wrap{padding:3px 8px 5px}.ats-lbl{display:none!important}.ats-card{padding:3px 6px;border-radius:12px}.ats-f{padding:1px 6px 1px 2px;border-radius:10px}.ats-f input{font-size:14px;padding:7px 3px}.ats-go{font-size:12px;padding:6px 11px;border-radius:8px}.ats-ic{font-size:14px}}';
+
+  var hd=null;
+  function topOffset(gap){
+    gap=gap||0;
+    if(!hd) return gap;
+    var b=hd.getBoundingClientRect().bottom;
+    return b>4?Math.round(b)+4:gap;
+  }
+
+  /* تثبيت عنصر موجود (شريط بحث الصفحة نفسه) */
+  function stickExisting(el){
+    var ph=document.createElement('div'); ph.className='ats-ph';
+    el.parentNode.insertBefore(ph,el);
+    var base=el.getAttribute('style')||'';
+    var fixed=false;
+    function run(){
+      var top=topOffset(6);
+      document.documentElement.style.setProperty('--ats-top',top+'px');
+      var nat=fixed?ph.getBoundingClientRect().top:el.getBoundingClientRect().top;
+      if(!fixed && nat<top){
+        ph.style.height=el.offsetHeight+'px'; ph.style.display='block';
+        el.setAttribute('data-ats','1');
+        el.style.cssText=base+';position:fixed!important;top:'+top+'px!important;left:12px!important;right:12px!important;width:auto!important;max-width:560px!important;margin:0 auto!important;z-index:880!important;box-shadow:0 12px 28px -18px rgba(0,0,0,.85)!important';
+        fixed=true;
+      } else if(fixed && nat>=top){
+        el.style.cssText=base; ph.style.display='none'; ph.style.height='0px';
+        fixed=false;
+      } else if(fixed){
+        el.style.top=top+'px';
+      }
+    }
+    var tick=false;
+    function onScroll(){ if(!tick){ tick=true; (window.requestAnimationFrame||function(f){setTimeout(f,16)})(function(){tick=false;run();}); } }
+    window.addEventListener('scroll',onScroll,{passive:true});
+    window.addEventListener('resize',onScroll);
+    window.addEventListener('load',run);
+    setTimeout(run,60);
+  }
+
   function inject(){
     if(document.querySelector('.ats-wrap')) return;
-    // لو الصفحة فيها شريط بحث خاص بيها، منعملش تكرار
-    if(document.querySelector('.hp-searchwrap, .cc-topwrap')) return;
+    hd=document.querySelector('header.hg');
+
+    /* لو الصفحة فيها شريط بحث في الهيرو، نثبّته هو بدل ما نكرّر */
+    var existing=document.querySelector('.cp-search, .hp-searchwrap, .cc-topwrap');
+    if(existing){ stickExisting(existing); return; }
+
     var host=document.querySelector('.aghero')||document.querySelector('.ph-hero')||document.querySelector('.page-hero')||document.querySelector('header')||document.querySelector('.topbar')||document.querySelector('main')||document.body;
     var style=document.createElement('style'); style.textContent=CSS; document.head.appendChild(style);
     var wrap=document.createElement('div'); wrap.className='ats-wrap';
@@ -36,6 +83,29 @@
       +'<a class="ats-go" id="ats-go" href="library.html">ابحث</a></div></div>'
       +'<div class="ats-box" id="ats-box" hidden><div id="ats-res"></div><p class="ats-st" id="ats-st" style="margin:6px 8px;font-size:12px">اكتب حرفين على الأقل — عربي أو إنجليزي.</p></div>';
     if(host.parentNode) host.parentNode.insertBefore(wrap,host.nextSibling); else document.body.insertBefore(wrap,document.body.firstChild);
+
+    var ph=document.createElement('div'); ph.className='ats-ph';
+    if(wrap.parentNode) wrap.parentNode.insertBefore(ph,wrap);
+
+    var fixed=false;
+    function run(){
+      var top=topOffset();
+      document.documentElement.style.setProperty('--ats-top',top+'px');
+      var nat=fixed?ph.getBoundingClientRect().top:wrap.getBoundingClientRect().top;
+      if(!fixed && nat<top){
+        ph.style.height=(wrap.offsetHeight||52)+'px'; ph.style.display='block';
+        wrap.classList.add('fixed'); fixed=true;
+      } else if(fixed && nat>=top){
+        wrap.classList.remove('fixed'); ph.style.display='none'; ph.style.height='0px'; fixed=false;
+      }
+    }
+    var tick=false;
+    function onScroll(){ if(!tick){ tick=true; (window.requestAnimationFrame||function(f){setTimeout(f,16)})(function(){tick=false;run();}); } }
+    window.addEventListener('scroll',onScroll,{passive:true});
+    window.addEventListener('resize',onScroll);
+    window.addEventListener('load',run);
+    setTimeout(run,60);
+
     var q=document.getElementById('ats-q'), box=document.getElementById('ats-box'), res=document.getElementById('ats-res'),
         st=document.getElementById('ats-st'), go=document.getElementById('ats-go'), clr=document.getElementById('ats-x');
     function sync(){ if(clr) clr.className='ats-x'+(q.value.trim()?' on':''); }
@@ -46,11 +116,8 @@
     go.addEventListener('click',submit);
     q.addEventListener('keydown',function(e){ if(e.key==='Enter') submit(e); });
     if(window.AgroSearch){ try{ window.AgroSearch.bindSearch({input:q,status:st,results:res,box:box,hint:'اكتب حرفين على الأقل — عربي أو إنجليزي.',prefill:''}); }catch(e){} }
-    if('IntersectionObserver' in window){
-      var io=new IntersectionObserver(function(es){ wrap.classList.toggle('stuck', es[0].intersectionRatio<1); },{threshold:[1]});
-      io.observe(wrap);
-    }
   }
+
   ready(inject);
 })();
 
@@ -63,5 +130,5 @@
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){window.dataLayer.push(arguments);};
   gtag('js', new Date());
-  gtag('config','G-J0T9DHT8CJ');
+  gtag('config', 'G-J0T9DHT8CJ');
 })();

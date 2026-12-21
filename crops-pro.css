@@ -101,3 +101,15 @@
 .cp-page .cp-list .cp-row .cp-txt b{color:#14301f!important;text-shadow:none!important;opacity:1!important}
 .cp-page .cp-list .cp-row .cp-txt i{color:#1f3d29!important;text-shadow:none!important;opacity:1!important}
 .cp-page .cp-list .cp-row .cp-num{color:#1d4a2e!important;text-shadow:none!important;opacity:1!important}
+/* glass rows for the numbered crop list */
+.cp-page .cp-row{background:rgba(4,20,14,.38)!important;border:1px solid rgba(255,255,255,.22)!important;backdrop-filter:blur(12px) saturate(1.2);-webkit-backdrop-filter:blur(12px) saturate(1.2);box-shadow:0 6px 18px rgba(0,0,0,.20)!important}
+.cp-page .cp-row:hover{background:rgba(4,20,14,.48)!important;border-color:rgba(255,255,255,.40)!important}
+.cp-page .cp-list .cp-row .cp-txt b{color:#ffffff!important;text-shadow:0 1px 3px rgba(0,0,0,.60)!important}
+.cp-page .cp-list .cp-row .cp-txt i{color:#dcecdc!important;text-shadow:0 1px 2px rgba(0,0,0,.55)!important}
+.cp-page .cp-list .cp-row .cp-num{color:#f2f7b8!important;text-shadow:0 1px 2px rgba(0,0,0,.55)!important}
+.cp-page .cp-row .cp-go{background:rgba(255,255,255,.14)!important;color:#ffffff!important;border:1px solid rgba(255,255,255,.26)}
+.cp-page .cp-row .cp-thumb{border:1px solid rgba(255,255,255,.30);background:rgba(255,255,255,.10)}
+
+/* أرقام القايمة المرقّمة: أكبر وأوضح على الزجاج */
+.cp-page .cp-list .cp-row .cp-num{color:#fdf9d2!important;font-size:16px!important;font-weight:900!important;min-width:2em!important;opacity:1!important;text-shadow:0 1px 4px rgba(0,0,0,.75)!important}
+@media(max-width:560px){.cp-page .cp-list .cp-row .cp-num{font-size:15.5px!important;min-width:1.9em!important}}
