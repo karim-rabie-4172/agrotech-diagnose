@@ -1,44 +1,27 @@
-import json, subprocess, tempfile, time, urllib.request, sys
-import websocket
+import subprocess, re, sys, time, functools, threading, os, collections
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
-PORT = 9782
-prof = tempfile.mkdtemp()
-p = subprocess.Popen(['google-chrome', '--headless=new', '--disable-gpu',
-                      '--remote-debugging-port=%d' % PORT, '--remote-allow-origins=*',
-                      '--user-data-dir=' + prof, 'about:blank'],
-                     stdout=open('/tmp/chrK.log', 'w'), stderr=subprocess.STDOUT)
-d = None
-for _ in range(200):
-    try:
-        d = json.load(urllib.request.urlopen('http://127.0.0.1:%d/json/list' % PORT, timeout=1))
-        break
-    except Exception:
-        time.sleep(.1)
-ws = websocket.create_connection(d[0]['webSocketDebuggerUrl'], timeout=90)
-st = {'id': 0}
+PORT = 8955
+hd = functools.partial(SimpleHTTPRequestHandler, directory='/tmp/agro')
+srv = ThreadingHTTPServer(('127.0.0.1', PORT), hd)
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+time.sleep(0.5)
 
-
-def run(m, **kw):
-    st['id'] += 1
-    i = st['id']
-    ws.send(json.dumps(dict(id=i, method=m, params=kw)))
-    while True:
-        g = json.loads(ws.recv())
-        if g.get('id') == i:
-            return g['result']
-
-
-def ev(e):
-    return run('Runtime.evaluate', expression=e, returnByValue=True, awaitPromise=True)['result'].get('value')
-
-
-run('Runtime.enable')
-run('Page.enable')
-run('Emulation.setDeviceMetricsOverride', width=390, height=1400, deviceScaleFactor=1, mobile=True)
-run('Page.navigate', url=sys.argv[1])
-time.sleep(3)
-print('at 390,700 ->', ev("(()=>{const e=document.elementFromPoint(390,700);return e?[e.tagName,e.id,(e.className||'').toString().slice(0,50)].join('|'):'none'})()"))
-print('chain:', ev("""(()=>{let e=document.elementFromPoint(390,700),out=[];while(e&&out.length<8){out.push(e.tagName+'.'+(e.className||'').toString().slice(0,30));e=e.parentElement}return out.join(' < ')})()"""))
-print('title:', ev('document.title'))
-print('bodyTextHead:', (ev('document.body.innerText') or '')[:200].replace('\n', ' / '))
-p.kill()
+page = sys.argv[1]
+url = 'http://127.0.0.1:%d/%s' % (PORT, page)
+out = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox',
+                      '--virtual-time-budget=5000', '--dump-dom', url],
+                     capture_output=True, text=True, timeout=100).stdout
+open('/tmp/agro/_dom.html', 'w', encoding='utf-8').write(out)
+print(page, 'dom len', len(out))
+c = collections.Counter(re.findall(r'<(\w+)[^>]*class="([^"]*(?:am-card|t-cycle|ac-)[^"]*)"', out))
+for k, v in c.most_common(8):
+    print('  ', k, v)
+print('total am-card:', len(re.findall(r'class="am-card', out)))
+print('total t-cycle:', len(re.findall(r'class="t-cycle', out)))
+i = out.find('id="amrad-crop-tomato"')
+if i > 0:
+    seg = out[i:i + 900000]
+    print('in-block am-card:', len(re.findall(r'class="am-card', seg)))
+    print('in-block articles:', len(re.findall(r'<article', seg)))
+srv.shutdown()

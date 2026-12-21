@@ -113,3 +113,51 @@
 /* أرقام القايمة المرقّمة: أكبر وأوضح على الزجاج */
 .cp-page .cp-list .cp-row .cp-num{color:#fdf9d2!important;font-size:16px!important;font-weight:900!important;min-width:2em!important;opacity:1!important;text-shadow:0 1px 4px rgba(0,0,0,.75)!important}
 @media(max-width:560px){.cp-page .cp-list .cp-row .cp-num{font-size:15.5px!important;min-width:1.9em!important}}
+
+/* الصفوف كأزرار حقيقية: حدود وحيّز دوس وحالة ضغط وسهم يفتح المحصول */
+.cp-page .cp-row{grid-template-columns:auto minmax(0,1fr) auto auto auto!important;
+  appearance:none!important;-webkit-appearance:none!important;font:inherit!important;
+  width:100%!important;text-align:start!important;cursor:pointer!important;
+  min-height:64px!important;border-radius:14px!important;
+  transition:background .16s,border-color .16s,transform .12s,box-shadow .16s!important}
+.cp-page .cp-row:hover{border-color:rgba(255,255,255,.42)!important;background:rgba(4,20,14,.50)!important;transform:translateY(-1px)}
+.cp-page .cp-row:active{background:rgba(4,20,14,.62)!important;border-color:rgba(253,249,210,.65)!important;
+  transform:translateY(0) scale(.995);box-shadow:inset 0 2px 10px rgba(0,0,0,.40)!important}
+.cp-page .cp-row:focus-visible{outline:2px solid #fdf9d2!important;outline-offset:3px}
+.cp-page .cp-chev{width:32px;height:32px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.14);color:#fff;flex:none}
+.cp-page .cp-chev svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.cp-page .cp-row:hover .cp-chev{background:rgba(255,255,255,.24);border-color:rgba(255,255,255,.55)}
+@media(max-width:560px){
+  .cp-page .cp-row{min-height:58px!important}
+  .cp-page .cp-chev{width:28px;height:28px}
+  .cp-page .cp-chev svg{width:14px;height:14px}
+}
+
+/* القايمة متثبتة في سيكشن بخلفية صلبة — مش كروت عايمة فوق الصورة */
+.cp-page .cp-directory{
+  background:#0b2e22!important;
+  margin-left:calc(50% - 50vw)!important;
+  margin-right:calc(50% - 50vw)!important;
+  padding:26px calc(50vw - 50% + 16px) 34px!important;
+  border-top:1px solid rgba(255,255,255,.10);
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.cp-page .cp-directory-head h2{color:#ffffff!important;text-shadow:0 1px 3px rgba(0,0,0,.5)!important}
+.cp-page .cp-list{gap:6px!important}
+.cp-page .cp-row{
+  background:#123a2b!important;
+  border:1px solid rgba(255,255,255,.12)!important;
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important;
+  box-shadow:0 1px 0 rgba(0,0,0,.25)!important;
+}
+.cp-page .cp-row:hover{background:#17492f!important;border-color:rgba(255,255,255,.30)!important}
+.cp-page .cp-row:active{background:#0e2f22!important;border-color:rgba(253,249,210,.60)!important;box-shadow:inset 0 2px 8px rgba(0,0,0,.45)!important}
+.cp-page .cp-list .cp-row .cp-txt b{color:#ffffff!important}
+.cp-page .cp-list .cp-row .cp-txt i{color:#cfe6d4!important}
+.cp-page .cp-row .cp-thumb{border:1px solid rgba(255,255,255,.20)!important;background:#0b2e22!important}
+.cp-page .cp-row .cp-go{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.20)!important}
+@media(max-width:560px){
+  .cp-page .cp-directory{padding:20px calc(50vw - 50% + 12px) 26px!important}
+  .cp-page .cp-list{gap:5px!important}
+}
