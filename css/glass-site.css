@@ -125,9 +125,12 @@ header.hg{position:relative!important;z-index:60!important}
 @media(max-width:640px){
   .hg-bar{flex-wrap:nowrap!important;height:42px!important;min-height:42px!important;
     padding:4px 7px!important;gap:4px!important;row-gap:0!important;border-radius:15px!important}
-  .hg-logo{order:1!important;flex:0 0 auto!important;margin:0 0 0 auto!important;gap:0!important}
-  .hg-ln{display:none!important}
-  .hg-lm{height:30px!important}
+  .hg-logo{order:1!important;flex:0 0 auto!important;margin:0 0 0 auto!important;gap:5px!important}
+  .hg-ln{display:block!important;line-height:1!important;margin:0!important}
+  .hg-ln b{display:block!important;font-size:12.5px!important;line-height:1!important;white-space:nowrap!important;letter-spacing:0!important}
+  .hg-ln b em{color:#F3DCA4!important}
+  .hg-ln i,.hg-ln u{display:none!important}
+  .hg-lm{height:28px!important}
   .hg-nav{display:none!important}
   .hg-tools{order:2!important;gap:3px!important;margin:0!important;flex:0 0 auto!important}
   .hg-tools .hg-cta,.hg-tools .hg-lang,.hg-tools .hg-div{display:none!important}
