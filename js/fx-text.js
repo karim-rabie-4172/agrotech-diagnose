@@ -10,7 +10,8 @@
     var st=document.createElement('style');st.id='fx-css';
     st.textContent=[
       'input::placeholder,textarea::placeholder{color:rgba(255,255,255,.92)!important;opacity:1!important;font-weight:600!important}',
-      'input[type=text],input[type=number],input[type=search],input[type=date],input[type=email],textarea,select{background:rgba(6,26,19,.55)!important;color:#fff!important;border:1px solid rgba(255,255,255,.34)!important;font-weight:600!important}',
+      'input[type=text],input[type=number],input[type=search]:not(#ats-q),input[type=date],input[type=email],textarea,select{background:rgba(6,26,19,.55)!important;color:#fff!important;border:1px solid rgba(255,255,255,.34)!important;font-weight:600!important}',
+      '#ats-q,#ats-q:focus{background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;font-weight:600!important}',
       'select option{background:#0b2e22!important;color:#fff!important}',
       '.fx-ph{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.92),0 2px 14px rgba(0,0,0,.75)!important}',
       '.fx-ph.fx-ph-p{font-size:15.5px!important;line-height:1.95!important;font-weight:600!important}',

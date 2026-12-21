@@ -1,0 +1,17 @@
+<style id="ats-glass">
+/* شريط البحث بنفس زجاج الهيدر بالظبط: نفس التنت ونفس الحد ونفس البلور */
+.ats-wrap.fixed{background:rgba(255,255,255,.55)!important;
+ -webkit-backdrop-filter:blur(22px) saturate(.96)!important;backdrop-filter:blur(22px) saturate(.96)!important;
+ border-bottom:1px solid rgba(255,255,255,.55)!important;box-shadow:0 10px 24px -20px rgba(0,0,0,.45)!important}
+.ats-card,.ats-wrap.fixed .ats-card{background:linear-gradient(180deg,rgba(250,253,249,.94),rgba(242,248,239,.86))!important;
+ border:1px solid rgba(255,255,255,.85)!important;border-radius:16px!important;
+ -webkit-backdrop-filter:blur(22px) saturate(.96)!important;backdrop-filter:blur(22px) saturate(.96)!important;
+ box-shadow:0 12px 34px rgba(6,32,24,.18),inset 0 1px 0 rgba(255,255,255,.6)!important}
+.ats-lbl{color:#1B231D!important}
+.ats-f{background:rgba(255,255,255,.82)!important;border:1px solid rgba(20,60,40,.14)!important;border-radius:11px!important}
+.ats-f input,.ats-wrap .ats-f input,.ats-card .ats-f input,.ats-wrap.fixed .ats-card .ats-f input{color:#143726!important;background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+
+.ats-f input::placeholder,.ats-wrap .ats-f input::placeholder{color:rgba(20,55,38,.62)!important}
+.ats-ic{color:#1B5B3A!important}
+.ats-x{background:rgba(255,255,255,.55)!important;border:1px solid rgba(20,60,40,.22)!important;color:#143726!important}
+</style>

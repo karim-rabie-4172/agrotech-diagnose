@@ -127,7 +127,7 @@ header.hg{position:relative!important;z-index:60!important}
     padding:4px 7px!important;gap:4px!important;row-gap:0!important;border-radius:15px!important}
   .hg-logo{order:1!important;flex:0 0 auto!important;margin:0 0 0 auto!important;gap:5px!important}
   .hg-ln{display:block!important;line-height:1!important;margin:0!important}
-  .hg-ln b{display:block!important;font-size:12.5px!important;line-height:1!important;white-space:nowrap!important;letter-spacing:0!important}
+  .hg-ln b{display:block!important;font-size:11px!important;line-height:1!important;white-space:nowrap!important;letter-spacing:0!important}
   .hg-ln b em{color:#F3DCA4!important}
   .hg-ln i,.hg-ln u{display:none!important}
   .hg-lm{height:28px!important}
@@ -135,6 +135,9 @@ header.hg{position:relative!important;z-index:60!important}
   .hg-tools{order:2!important;gap:3px!important;margin:0!important;flex:0 0 auto!important}
   .hg-tools .hg-cta,.hg-tools .hg-lang,.hg-tools .hg-div{display:none!important}
   .hg-mini,.hg-ic,.hg-menu{width:32px!important;height:32px!important;border-radius:9px!important}
+  .hg-bar>.hg-temp{order:2!important;min-width:40px!important;height:26px!important;padding:0 7px!important;
+    font-size:11px!important;border-radius:8px!important;margin:0!important;flex:0 0 auto!important}
+  .hg-tools{order:3!important}
   .hg-mini svg,.hg-ic svg,.hg-menu svg{width:15px!important;height:15px!important}
   .ats-wrap{padding:2px 7px 3px!important;gap:5px!important}
   .ats-card{height:34px!important;min-height:34px!important;border-radius:9px!important}
@@ -192,3 +195,29 @@ header.hg .hg-ln b{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.70),0 
 header.hg .hg-ln i,header.hg .hg-ln u{color:rgba(255,255,255,.92)!important;text-shadow:0 1px 3px rgba(0,0,0,.65)!important}
 header.hg .sf-pill{background:rgba(255,255,255,.13)!important;border-color:rgba(255,255,255,.30)!important;color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)}
 header.hg .hg-logo img{filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
+
+/* ---------- 8) درجة الحرارة جوه صف الهيدر (قاعدة ثابتة) ---------- */
+header.hg .hg-bar>.hg-temp{
+  display:inline-flex!important;align-items:center;justify-content:center;
+  min-width:46px!important;height:28px!important;padding:0 9px!important;margin:0!important;
+  font-family:inherit!important;font-size:11.5px!important;font-weight:900!important;line-height:1!important;
+  text-decoration:none!important;color:#fff!important;text-shadow:none!important;
+  background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.30)!important;
+  border-radius:9px!important;box-shadow:0 2px 8px rgba(0,0,0,.30)!important;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
+  flex:0 0 auto!important;
+}
+
+/* ---------- 9) شريط البحث شفاف على الآخر ---------- */
+.ats-card{
+  background:rgba(6,26,19,.05)!important;
+  -webkit-backdrop-filter:blur(2px) saturate(105%)!important;
+  backdrop-filter:blur(2px) saturate(105%)!important;
+  border:1px solid rgba(255,255,255,.34)!important;
+  box-shadow:none!important;
+}
+.ats-card .ats-f{background:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.ats-card #ats-q,.ats-card .ats-f input{background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important}
+.ats-card .ats-f input{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
+.ats-card .ats-f input::placeholder{color:rgba(255,255,255,.92)!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
+.ats-card .ats-ic{color:#F3DCA4!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}

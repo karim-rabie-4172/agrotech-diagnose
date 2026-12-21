@@ -1,0 +1,36 @@
+<style id="hg-swap">
+header.hg{position:relative;z-index:50!important}
+
+/* تبديل: الشرائط التلاتة في السطر اللي فوق على الشمال مكان درجة الحرارة، ودرجة الحرارة تحت مكان الشرائط */
+.hg-bar{flex-wrap:wrap!important;height:auto!important;min-height:0!important;
+  padding:8px 16px!important;gap:12px!important;row-gap:6px!important}
+.hg-logo{order:1}.hg-nav{order:2}.hg-dirs{order:3}
+.hg-sub{order:4;flex:1 1 100%;display:flex;align-items:center;justify-content:flex-end;gap:6px;padding:0;margin:0}
+.hg-sub .hg-tools{margin:0!important;order:1}
+.hg-sub .hg-temp{order:2}
+.hg-sub .hg-logo{order:0}
+.hg-dirs{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;margin:0;margin-inline-start:auto!important}
+.hg-dirs a{height:32px;padding:0 10px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;
+  font-family:inherit;font-size:11.5px;font-weight:900;line-height:1;text-decoration:none;color:#fff!important;text-shadow:0 1px 3px rgba(6,32,24,.45);white-space:nowrap;
+  background:rgba(255,255,255,.60);border:1px solid rgba(20,60,40,.22);
+  -webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);
+  box-shadow:0 6px 16px rgba(6,32,24,.14),inset 0 1px 0 rgba(255,255,255,.7)}
+.hg-dirs a.gold{border-color:rgba(200,162,74,.9);background:linear-gradient(180deg,rgba(255,255,255,.74),rgba(243,220,164,.58))}
+@media(max-width:1400px){.hg-dirs a{height:30px;font-size:10.5px;padding:0 8px}
+  .hg-nav{gap:2px!important;margin-inline-start:10px!important}
+  .hg-nav a{font-size:12.5px!important;padding:9px 10px!important}
+  .hg-tools{gap:7px!important}}
+@media(max-width:1280px){.hg-dirs a{font-size:9.5px;padding:0 6px}
+  .hg-nav a{font-size:12px!important;padding:9px 7px!important}}
+@media(max-width:1180px){.hg-bar{gap:8px!important;padding:8px 10px!important}
+  .hg-dirs a{font-size:9px;padding:0 5px}
+  .hg-nav a{font-size:11.5px!important;padding:9px 6px!important}}
+@media(max-width:760px){
+  .hg-bar{width:94%!important;max-width:none!important;border-radius:18px!important;
+    padding:7px 10px!important;row-gap:4px!important;gap:5px!important}
+  .hg-dirs{gap:4px!important;flex:1 1 100%!important;justify-content:flex-end!important}
+  .hg-dirs a{height:26px;font-size:9.5px;padding:0 5px;border-radius:8px}
+  .hg-sub{padding:1px 0 2px;justify-content:space-between!important}
+  
+}
+</style>
