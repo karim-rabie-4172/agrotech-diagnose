@@ -71,7 +71,7 @@ header.hg{position:relative!important;z-index:60!important}
 }
 .hg-dirs a.gold{background:linear-gradient(180deg,#F3DCA4,#C8A24A 55%,#9E7A2B)!important;color:#241A06!important;border-color:rgba(255,255,255,.45)!important}
 @media(max-width:1560px){
-  .hg-bar{flex-wrap:wrap!important;height:auto!important;min-height:56px!important;row-gap:6px!important;padding:7px 14px!important}
+  .hg-bar{flex-wrap:wrap!important;height:auto!important;min-height:56px!important;row-gap:5px!important;padding:6px 14px 9px!important;align-items:center!important}
   .hg-logo{order:1!important}.hg-nav{order:2!important}.hg-tools{order:3!important}
   .hg-dirs{order:4!important;flex:1 1 100%!important;justify-content:flex-end!important;margin:0!important}
   .hg-dirs a{height:27px!important;font-size:10.5px!important;padding:0 9px!important}
@@ -149,7 +149,7 @@ header.hg{position:relative!important;z-index:60!important}
   .hg-mini svg,.hg-ic svg,.hg-menu svg{width:15px!important;height:15px!important}
   .ats-wrap{padding:2px 7px 3px!important;gap:5px!important}
   .ats-card{height:34px!important;min-height:34px!important;border-radius:9px!important}
-  .ats-card .hg-temp{min-width:38px!important;height:26px!important;font-size:10.5px!important;padding:0 5px!important}
+  .ats-card .hg-temp{min-width:46px!important;height:26px!important;font-size:10.5px!important;padding:0 6px!important;overflow:visible!important;flex:0 0 auto!important}
   .ats-f input{font-size:12.5px!important;padding:4px 2px!important}
   .ats-go{padding:5px 9px!important;font-size:11px!important}
 }
@@ -164,4 +164,13 @@ header.hg{position:relative!important;z-index:60!important}
   .hg-ln b{font-size:13px!important}
   .hg-ln i{font-size:8px!important}
   .hg-ln u{font-size:6.5px!important}
+}
+
+/* شريحة درجة الحرارة: نص أبيض واضح جوه سطر البحث */
+header.hg .ats-card .hg-temp,
+.ats-wrap .ats-card .hg-temp,
+.ats-card a.hg-temp{
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  font-size:11.5px!important;font-weight:900!important;letter-spacing:0!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.5)!important;
 }
