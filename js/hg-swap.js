@@ -27,6 +27,21 @@
     if(old){ document.head.appendChild(old); return; }
     var st=document.createElement('style'); st.id='gx-ats-css'; st.textContent=CSS; document.head.appendChild(st); }
 
+
+  /* الشرائط تتزق على الشمال وتتحاذى مع حد شريط البحث */
+  function alignDirs(dirs){
+    var card=document.querySelector('.ats-card');
+    if(!card){ return; }
+    if(window.innerWidth>=700){
+      var cr=card.getBoundingClientRect(), dr=dirs.getBoundingClientRect();
+      var off=Math.max(0,Math.round(cr.left-dr.left));
+      dirs.style.paddingLeft=off+'px'; dirs.style.paddingRight='0';
+    } else {
+      dirs.style.paddingLeft=''; dirs.style.paddingRight='';
+    }
+  }
+  var rt=null;
+  window.addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(function(){ var d=document.querySelector('.hg-dirs'); if(d) alignDirs(d); },150); });
   function go(){
     ensureCSS();
     var hg=document.querySelector('header.hg');
@@ -47,6 +62,7 @@
     if(dirs.previousElementSibling!==anchor){
       anchor.parentNode.insertBefore(dirs,anchor.nextSibling);
     }
+    alignDirs(dirs);
     var pc=document.querySelector('.pro-chips');
     if(pc&&pc.parentNode) pc.parentNode.removeChild(pc);
 
