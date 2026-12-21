@@ -179,7 +179,62 @@
       el.style.setProperty('text-shadow','none','important');
     });
   }
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix();surfaceText()}
+  function glassAll(){
+    /* مفيش كارت أبيض مصمت: كل سطح فاتح يبقى زجاج غامق والنص أبيض */
+    var GLASS='rgba(6,26,19,.58)', BRD='rgba(255,255,255,.26)';
+    Array.prototype.forEach.call(document.querySelectorAll('body *'),function(el){
+      if(el.closest('header,.hd,.hg,#hg-drawer'))return;
+      var tag=el.tagName;
+      if(tag==='IMG'||tag==='SVG'||tag==='PATH')return;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden')return;
+      if(el.checkVisibility&&!el.checkVisibility({checkOpacity:true,checkVisibilityCSS:true}))return;
+      var b=p(cs.backgroundColor);
+      if(!b||b.a<0.8||L(b)<0.45)return;
+      var r=el.getBoundingClientRect();
+      if(r.width<8||r.height<8)return;
+      el.style.setProperty('background-color',GLASS,'important');
+      el.style.setProperty('background-image','none','important');
+      el.style.setProperty('border-color',BRD,'important');
+      Array.prototype.forEach.call(el.querySelectorAll('*'),function(ch){
+        var t=ch.tagName;
+        if(t==='IMG'||t==='SVG'||t==='PATH')return;
+        var c=p(getComputedStyle(ch).color);
+        if(c&&L(c)<0.55){
+          ch.style.setProperty('color','#fff','important');
+          ch.style.setProperty('-webkit-text-fill-color','#fff','important');
+        }
+      });
+    });
+  }
+  function proLinks(){
+    /* بلوكات آخر الصفحة (النسخ الاحترافية + مكتبات الأمراض) تتشال وتنزل في قايمة المنيو */
+    var navs=document.querySelectorAll('nav.pro-links');
+    if(!navs.length)return;
+    var groups=[];
+    Array.prototype.forEach.call(navs,function(nav){
+      Array.prototype.forEach.call(nav.querySelectorAll('.pro-links-in'),function(b){
+        var t=b.querySelector('.pro-links-t');
+        var links=[].slice.call(b.querySelectorAll('a')).map(function(a){return {t:a.textContent.trim(),h:a.getAttribute('href')};});
+        if(links.length)groups.push({t:t?t.textContent.trim():'',links:links});
+      });
+      if(nav.parentNode)nav.parentNode.removeChild(nav);
+    });
+    var dr=document.querySelector('#hg-drawer .hg-dr-in');
+    if(!dr||dr.querySelector('.hg-grp'))return;
+    if(!document.getElementById('hg-grp-css')){
+      var st=document.createElement('style'); st.id='hg-grp-css';
+      st.textContent='.hg-grp{margin:6px 0 2px;padding-top:6px;border-top:1px solid rgba(255,255,255,.14)}.hg-grp-t{display:block;font-size:11.5px;font-weight:800;color:#c8a24a;margin:4px 2px 6px}.hg-dr-in .hg-grp a{font-size:13.5px}';
+      document.head.appendChild(st);
+    }
+    groups.forEach(function(g){
+      var box=document.createElement('div'); box.className='hg-grp';
+      if(g.t){var h=document.createElement('span'); h.className='hg-grp-t'; h.textContent=g.t; box.appendChild(h);}
+      g.links.forEach(function(l){var a=document.createElement('a'); a.href=l.h; a.textContent=l.t; box.appendChild(a);});
+      dr.appendChild(box);
+    });
+  }
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();surfaceText()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
