@@ -31,10 +31,20 @@
       '#am-nav .nv-note{color:rgba(255,255,255,.72)!important}',
       '.am-note,.am-note *{color:#e8f2ea!important;-webkit-text-fill-color:#e8f2ea!important;text-shadow:none!important}',
       '#am-nav .nv-back{max-width:100%!important;box-sizing:border-box!important;white-space:nowrap!important}',
+      /* زرار «رجوع» كان بيتغطى بفقاعة الشات الثابتة (تداخل ٥٦×٤٦px) */
+      '#am-nav .nv-back{display:flex!important;width:max-content!important;margin-right:auto!important;margin-left:0!important;position:relative!important;z-index:9500!important}',
       '#am-nav{overflow:visible!important}',
       'a[style*="F4E4B6"],a[style*="f4e4b6"],a[style*="f4e4b6" i],a[style*="F4E4B6" i]{background:#F4E4B6!important;color:#0B2E22!important;-webkit-text-fill-color:#0B2E22!important;border-color:#C8A24A!important}',
       '.chip.g,.chip.o,.chip.d,.chip.h,.chip.n{background:rgba(6,26,19,.78)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:rgba(255,255,255,.26)!important}',
       '.hg-temp,.hg-temp *,.hg-mini{color:#0b2e22!important;-webkit-text-fill-color:#0b2e22!important}',
+      /* شارات الإحصائيات: خلفية أغمق شوية + نص أبيض (التباين كان ٢.٣٦ على البرتقالي) */
+      '.badge{background-color:#B85E1E!important}',
+      '.badge.g{background-color:#47692F!important}',
+      '.badge,.badge *{color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      'bdi.n,.stat bdi,.stat-n{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important}',
+      /* كارت «مرض النهارده» في guide و book2026: النص أبيض على خلفية بيضا (تباين ١) */
+      'body .hd-dayblk,body .hd-dayblk>summary,body .hd-dayblk .bd,body #dotd-body,body #dayblk .bd,body #dotd-body>summary{background:rgba(6,26,19,.80)!important}',
+      '.hd-dayblk .bd *,#dotd-body *,#dotd-name{color:#eaf3ec!important;-webkit-text-fill-color:#eaf3ec!important}',
       '#amrad-teaser a b,#amrad-teaser a span:not([style*="c8a24a"]){color:#fff!important;-webkit-text-fill-color:#fff!important}',
       'p,li{font-size:max(15.5px,1em)!important;line-height:1.9!important}',
       'small,.meta,.ph-kick{font-size:max(13.5px,1em)!important;line-height:1.8!important}',
@@ -86,12 +96,7 @@
       el.style.setProperty('border-color','#C8A24A','important');
       el.style.setProperty('text-shadow','0 1px 3px rgba(0,0,0,.7)','important');
     });
-    /* أرقام الإحصائيات على البرتقالي */
-    Array.prototype.forEach.call(document.querySelectorAll('bdi.n,.stat bdi,.stat-n'),function(el){
-      el.style.setProperty('color','#0b2e22','important');
-      el.style.setProperty('-webkit-text-fill-color','#0b2e22','important');
-      el.style.setProperty('text-shadow','none','important');
-    });
+
   }
   function sweep(){
     var D={r:34,g:58,b:46,a:1};
