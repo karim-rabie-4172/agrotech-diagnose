@@ -1,0 +1,145 @@
+/* ==========================================================================
+   AgroTech — طبقة الزجاج والوضوح (v1)
+   ملف واحد بيتحمّل في آخر الهيدر في كل الصفحات، فبيلغي أي قاعدة صلبة قبلها.
+   1) لوح زجاج ورا كلام الهيرو  2) ظل خفيف على النص فوق الصور
+   3) الأسطح الصلبة تبقى زجاج    4) شرائط الهيدر التلاتة + درجة الحرارة
+   5) شريط البحث الرفيع          6) مقاس اللوجو
+   ========================================================================== */
+
+:root{
+  --gx-g1:rgba(6,26,19,.46);      /* زجاج الهيرو */
+  --gx-g2:rgba(6,26,19,.40);      /* زجاج الكروت */
+  --gx-g3:rgba(6,26,19,.30);      /* زجاج خفيف */
+  --gx-ln:rgba(255,255,255,.20);  /* حد الزجاج */
+  --gx-hi:inset 0 1px 0 rgba(255,255,255,.16);
+}
+
+/* ---------- 1) لوح زجاج ورا كلام الهيرو ---------- */
+.aghero-copy,
+.ph-hero>.wrap,
+.ph-hero .wrap{
+  background:var(--gx-g1)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(125%)!important;
+  backdrop-filter:blur(18px) saturate(125%)!important;
+  border:1px solid var(--gx-ln)!important;
+  border-radius:20px!important;
+  padding:16px 18px!important;
+  box-shadow:0 22px 54px -32px rgba(0,0,0,.85),var(--gx-hi)!important;
+  max-width:min(780px,100%);
+}
+.aghero-shade{background:linear-gradient(180deg,rgba(4,20,14,.22),rgba(4,20,14,.54))!important}
+.ph-hero{background-blend-mode:normal}
+
+/* ---------- 2) النص يبان فوق أي صورة ---------- */
+h1,h2,h3,h4,h5,h6,p,li,td,th,dt,dd,span,b,strong,em,i,u,small,label,summary,figcaption,a{
+  text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 12px rgba(0,0,0,.28);
+}
+/* اللي على خلفية فاتحة أو ذهبية: من غير ظل */
+.pl,.pl.on,.pl.on *,.chip,.chip *,.badge,.badge *,.tag,.gold,.pro-links a,.aghero-btn,
+.lib-card.lib-ref,.lib-card.lib-ref *,.ats-go,.hg-dirs a.gold,.hg-dirs a.gold *,
+.hg-ic,.hg-menu,.hg-mini,.hg-mini *{text-shadow:none!important}
+
+/* ---------- 3) الأسطح الصلبة تبقى زجاج ---------- */
+.card,.blk,.t-card,.t-calc,.cc,.ct-rows,.chips,.t-sub,.t-pdfs,.art-tbl,.pcard,.def,
+.pills,.tools,.sec-card,.d-card,.p-card,.lib-card,.tile,.panel,.box-soft{
+  background:var(--gx-g2)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(120%)!important;
+  backdrop-filter:blur(16px) saturate(120%)!important;
+  border:1px solid var(--gx-ln)!important;
+  box-shadow:0 16px 40px -30px rgba(0,0,0,.8),var(--gx-hi)!important;
+}
+/* أزرار الفلاتر: زجاج، والمختار أبيض بنص غامق */
+.pl,.pills .pl{
+  background:rgba(6,26,19,.42)!important;color:#fff!important;
+  border:1px solid rgba(255,255,255,.24)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);
+}
+.pl.on,.pills .pl.on{background:#fff!important;color:#0B2E22!important;border-color:#fff!important}
+
+/* ---------- 4) الهيدر: الشرائط التلاتة جوه + درجة الحرارة بره ---------- */
+.hg-dirs{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;margin-inline-start:auto;direction:rtl}
+.hg-dirs a{
+  height:30px;padding:0 10px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;
+  font-family:inherit;font-size:11px;font-weight:900;line-height:1;white-space:nowrap;text-decoration:none;
+  color:#fff!important;text-shadow:none!important;
+  background:var(--gx-g1)!important;border:1px solid rgba(255,255,255,.30)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);
+  box-shadow:0 6px 16px rgba(6,32,24,.20),inset 0 1px 0 rgba(255,255,255,.28);
+}
+.hg-dirs a.gold{background:linear-gradient(180deg,#F3DCA4,#C8A24A 55%,#9E7A2B)!important;color:#241A06!important;border-color:rgba(255,255,255,.45)!important}
+@media(max-width:1560px){
+  .hg-bar{flex-wrap:wrap!important;height:auto!important;min-height:56px!important;row-gap:6px!important;padding:7px 14px!important}
+  .hg-logo{order:1!important}.hg-nav{order:2!important}.hg-tools{order:3!important}
+  .hg-dirs{order:4!important;flex:1 1 100%!important;justify-content:flex-end!important;margin:0!important}
+  .hg-dirs a{height:27px!important;font-size:10.5px!important;padding:0 9px!important}
+  .hg-nav a{font-size:12.5px!important;padding:8px 8px!important}
+}
+@media(max-width:1180px){.hg-dirs a{height:26px;font-size:9.5px;padding:0 6px}}
+
+/* صف تحت الهيدر: درجة الحرارة (مكان الشرائط) */
+.hg-sub{
+  position:relative;z-index:879;display:flex;align-items:center;gap:8px;
+  max-width:1180px;margin:0 auto;padding:4px 12px 0;
+}
+.hg-sub .hg-temp{
+  display:inline-flex;align-items:center;justify-content:center;min-width:52px;height:30px;padding:0 10px;
+  border-radius:10px;font-family:inherit;font-size:12px;font-weight:900;line-height:1;text-decoration:none;
+  color:#fff!important;text-shadow:none!important;
+  background:var(--gx-g1)!important;border:1px solid rgba(255,255,255,.30)!important;
+  -webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);
+  box-shadow:0 6px 16px rgba(6,32,24,.20),inset 0 1px 0 rgba(255,255,255,.28);
+}
+
+/* ---------- 5) شريط البحث: سطر رفيع ---------- */
+.ats-wrap{padding:4px 12px 6px!important;margin:0!important;display:flex;align-items:center;gap:8px}
+.ats-wrap .hg-sub{padding:0!important;margin:0!important;max-width:none!important;flex:0 0 auto}
+.ats-card{
+  display:flex!important;align-items:center;gap:6px!important;
+  min-height:36px!important;max-width:980px!important;margin:0 auto!important;
+  padding:2px 8px 2px 4px!important;border-radius:11px!important;
+  background:var(--gx-g1)!important;border:1px solid rgba(255,255,255,.24)!important;
+  -webkit-backdrop-filter:blur(16px) saturate(120%)!important;backdrop-filter:blur(16px) saturate(120%)!important;
+  box-shadow:0 12px 30px -24px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.18)!important;
+}
+.ats-lbl{display:none!important}
+.ats-f{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:5px;background:transparent!important;border:0!important;padding:0!important;box-shadow:none!important}
+.ats-f input{padding:6px 3px!important;font-size:13.5px!important;line-height:1.2!important;color:#fff!important;background:transparent!important}
+.ats-f input::placeholder{color:rgba(255,255,255,.80)!important}
+.ats-ic{color:#F3DCA4!important;font-size:14px!important}
+.ats-go{padding:6px 13px!important;font-size:12px!important;border-radius:8px!important;text-shadow:none!important}
+.ats-x{width:20px!important;height:20px!important}
+@media(max-width:560px){
+  .ats-wrap{padding:3px 8px 4px!important;gap:6px}
+  .ats-card{min-height:34px!important;border-radius:10px!important}
+  .ats-f input{font-size:13px!important;padding:5px 2px!important}
+  .ats-go{padding:5px 10px!important;font-size:11.5px!important}
+}
+
+/* ---------- 5b) ترتيب الموبايل: سطر للهيدر، سطر للشرائط ---------- */
+@media(max-width:900px){
+  .hg-bar{flex-wrap:wrap!important;height:auto!important;min-height:54px!important;
+    padding:7px 9px!important;row-gap:6px!important;gap:6px!important}
+  .hg-logo{order:1!important;margin-inline-end:auto!important}
+  .hg-nav{display:none!important}
+  .hg-tools{order:2!important;margin-inline-start:0!important}
+  .hg-dirs{order:3!important;flex:1 1 100%!important;justify-content:center!important;gap:5px!important;margin:0!important}
+  .hg-dirs a{height:26px!important;font-size:10px!important;padding:0 7px!important;border-radius:8px!important}
+  .hg-sub{padding:2px 10px 0!important;justify-content:flex-end!important}
+  .ats-wrap{padding:2px 8px 4px!important}
+}
+/* درجة الحرارة جوه سطر البحث الرفيع */
+.ats-card .hg-temp,.ats-card .hg-sub .hg-temp{
+  display:inline-flex;align-items:center;justify-content:center;min-width:48px;height:28px;padding:0 9px;
+  border-radius:9px;font-family:inherit;font-size:11.5px;font-weight:900;line-height:1;text-decoration:none;
+  color:#fff!important;text-shadow:none!important;flex:0 0 auto;
+  background:rgba(6,26,19,.55)!important;border:1px solid rgba(255,255,255,.26)!important;
+}
+@media(max-width:560px){.ats-card .hg-temp{min-width:42px;height:26px;font-size:11px;padding:0 7px}}
+
+/* ---------- 6) اللوجو ---------- */
+@media(max-width:1120px){
+  .hg-lm{height:34px!important}
+  .hg-ln b{font-size:13px!important}
+  .hg-ln i{font-size:8px!important}
+  .hg-ln u{font-size:6.5px!important}
+}

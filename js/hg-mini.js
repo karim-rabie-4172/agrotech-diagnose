@@ -31,6 +31,9 @@
     w.setAttribute('aria-label','درجة الحرارة الآن'); w.title='درجة الحرارة الآن'; w.textContent='—°';
     frag.appendChild(w);
     t.appendChild(frag);
+    /* زرار الرجوع جنب زرار البحث بالظبط */
+    var _s=t.querySelector('.hg-ic[href*="search"]'), _b=t.querySelector('.hg-back');
+    if(_s&&_b) t.insertBefore(_b,_s);
     var K='agrotech.mini.temp', TTL=30*60*1000;
     try{
       var raw=localStorage.getItem(K), o=raw?JSON.parse(raw):null;
