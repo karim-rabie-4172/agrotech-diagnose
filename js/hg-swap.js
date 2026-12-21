@@ -35,17 +35,17 @@
     var tools=bar.querySelector('.hg-tools');
 
     /* 1) الشرائط جوه الهيدر */
-    var dirs=bar.querySelector('.hg-dirs');
+    var dirs=document.querySelector('.hg-dirs')||bar.querySelector('.hg-dirs');
     if(!dirs){
       dirs=document.createElement('div');
       dirs.className='hg-dirs';
       dirs.setAttribute('aria-label','الأقسام الرئيسية');
       dirs.innerHTML=CHIPS;
     }
-    if(dirs.parentNode!==bar){
-      var nav=bar.querySelector('.hg-nav');
-      if(nav&&nav.parentNode===bar) bar.insertBefore(dirs,nav.nextSibling);
-      else bar.appendChild(dirs);
+    /* الشرائط تحت شريط البحث بالظبط، مش جوه الهيدر */
+    var anchor=document.querySelector('.ats-wrap')||document.querySelector('.hg-sub')||hg;
+    if(dirs.previousElementSibling!==anchor){
+      anchor.parentNode.insertBefore(dirs,anchor.nextSibling);
     }
     var pc=document.querySelector('.pro-chips');
     if(pc&&pc.parentNode) pc.parentNode.removeChild(pc);
