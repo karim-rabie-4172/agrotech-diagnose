@@ -18,6 +18,18 @@
       '.fx-ph.fx-ph-h{font-size:23px!important;line-height:1.55!important;font-weight:900!important}',
       '.fx-ph.fx-ph-s{font-size:13.5px!important;line-height:1.85!important;font-weight:600!important}',
       '#amrad-teaser a{background:rgba(6,26,19,.58)!important;border-color:rgba(255,255,255,.26)!important}',
+      /* توحيد لون النص فوق الأسطح الفاتحة اللي جاية من CSS الصفحات نفسها
+         (كروت اختيار المحصول في amrad، وملاحظات الجداول في صفحات المحاصيل) */
+      '#am-nav .nv-b,#am-nav .nv-b .nm,#am-nav .nv-b .ct{color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      '#am-nav .nv-b{background:rgba(6,26,19,.55)!important;border:1.5px solid rgba(255,255,255,.22)!important}',
+      '#am-nav .nv-b .ct{background:rgba(255,255,255,.14)!important}',
+      '#am-nav .nv-crumbs button{background:rgba(255,255,255,.10)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22)!important}',
+      '#am-nav .nv-crumbs,#am-nav .nv-crumbs b{color:#fff!important}',
+      '#am-nav .nv-crumbs span.sep{color:rgba(255,255,255,.55)!important}',
+      '#am-nav .nv-back{background:rgba(255,255,255,.10)!important;color:#fff!important;border-color:rgba(255,255,255,.22)!important}',
+      '#am-nav .nv-title{color:#fff!important}',
+      '#am-nav .nv-note{color:rgba(255,255,255,.72)!important}',
+      '.am-note,.am-note *{color:#e8f2ea!important;-webkit-text-fill-color:#e8f2ea!important;text-shadow:none!important}',
       '.hg-temp,.hg-temp *,.hg-mini{color:#0b2e22!important;-webkit-text-fill-color:#0b2e22!important}',
       '#amrad-teaser a b,#amrad-teaser a span:not([style*="c8a24a"]){color:#fff!important;-webkit-text-fill-color:#fff!important}',
       'p,li{font-size:max(15.5px,1em)!important;line-height:1.9!important}',
