@@ -159,7 +159,27 @@
     ap('.ct-body,.ct-body p,.ct-body li,.ct-f,.ct-f span',{'font-size':'14px','color':'#fff','line-height':'1.8'});
     ap('.ct-f b,.ct-body b,.ct-body h4,.ct-body h3',{'font-size':'14px','font-weight':'900','color':'#fff','line-height':'1.6'});
   }
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix()}
+  function surfaceText(){
+    /* أي نص تباينه أقل من 3 مع الخلفية اللي وراه فعلاً: يتحول للأفتح أو الأغمق حسب الخلفية */
+    Array.prototype.forEach.call(document.querySelectorAll('section *, .pg *, .wrap *'),function(el){
+      if(el.closest('header,.hd,.hg'))return;
+      var dt=Array.prototype.some.call(el.childNodes,function(n){return n.nodeType===3&&n.textContent.trim()});
+      if(!dt)return;
+      var cs=getComputedStyle(el); if(cs.visibility==='hidden'||parseFloat(cs.opacity)<0.2)return;
+      var col=p(cs.color); if(!col||col.a<0.4)return;
+      var n=el.parentElement,bg=null;
+      while(n&&n!==document.documentElement){var b=p(getComputedStyle(n).backgroundColor); if(b&&b.a>0.8){bg=b;break} n=n.parentElement}
+      if(!bg)return;
+      var l1=L(col),l2=L(bg);
+      var ratio=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+      if(ratio>=3)return;
+      var c=l2>0.5?'#0b2e22':'#fff';
+      el.style.setProperty('color',c,'important');
+      el.style.setProperty('-webkit-text-fill-color',c,'important');
+      el.style.setProperty('text-shadow','none','important');
+    });
+  }
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();surfaceText()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
