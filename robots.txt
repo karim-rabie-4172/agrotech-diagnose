@@ -1,5 +1,12 @@
 User-agent: *
 Allow: /
 
+# صفحات تطوير وعينات — مش للفهرسة
+Disallow: /preview/
+Disallow: /pro/
+Disallow: /sample-
+Disallow: /voicetest
+Disallow: /image-credits
+
 Sitemap: https://agrotech-diagnose.pages.dev/sitemap.xml
 Sitemap: https://agrotech-diagnose.pages.dev/sitemap-images.xml
