@@ -30,6 +30,10 @@
       '#am-nav .nv-title{color:#fff!important}',
       '#am-nav .nv-note{color:rgba(255,255,255,.72)!important}',
       '.am-note,.am-note *{color:#e8f2ea!important;-webkit-text-fill-color:#e8f2ea!important;text-shadow:none!important}',
+      '#am-nav .nv-back{max-width:100%!important;box-sizing:border-box!important;white-space:nowrap!important}',
+      '#am-nav{overflow:visible!important}',
+      'a[style*="F4E4B6"],a[style*="f4e4b6"],a[style*="f4e4b6" i],a[style*="F4E4B6" i]{background:#F4E4B6!important;color:#0B2E22!important;-webkit-text-fill-color:#0B2E22!important;border-color:#C8A24A!important}',
+      '.chip.g,.chip.o,.chip.d,.chip.h,.chip.n{background:rgba(6,26,19,.78)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:rgba(255,255,255,.26)!important}',
       '.hg-temp,.hg-temp *,.hg-mini{color:#0b2e22!important;-webkit-text-fill-color:#0b2e22!important}',
       '#amrad-teaser a b,#amrad-teaser a span:not([style*="c8a24a"]){color:#fff!important;-webkit-text-fill-color:#fff!important}',
       'p,li{font-size:max(15.5px,1em)!important;line-height:1.9!important}',
@@ -62,11 +66,31 @@
     var D0={r:34,g:58,b:46,a:1};
     Array.prototype.forEach.call(document.querySelectorAll('a[style*="F4E4B6"],a[style*="f4e4b6"],span[style*="C8A24A"],span[style*="c8a24a"],a[style*="C8A24A"],a[style*="c8a24a"],b[style*="C8A24A"]'),function(el){
       var b=p(getComputedStyle(el).backgroundColor);
-      var l2=b&&b.a>0.06?L(over(b,D0)):0;
-      var c=(l2>0.32)?'#0b2e22':'#fff';
+      var eff=b&&b.a>0.06?L(over(b,D0)):0;      /* لون الخلفية الفعلي بعد أي تجاوز */
+      var c=(eff>0.42)?'#0b2e22':'#fff';
       el.style.setProperty('color',c,'important');
       el.style.setProperty('-webkit-text-fill-color',c,'important');
+      if(eff<=0.42){                            /* الخلفية الفاتحة بتتشال بقاعدة عامة → نص أبيض */
+        el.style.setProperty('text-shadow','0 1px 3px rgba(0,0,0,.7)','important');
+      }
       el.classList.add('fx-named');
+    });
+  }
+  function hardFix(){
+    /* زرار فهرس الأمراض الدهبي: الصفحة بتلغي خلفيته، فبنخليه شريحة غامقة ونصه أبيض */
+    Array.prototype.forEach.call(document.querySelectorAll('a[href*="amrad-index"]'),function(el){
+      el.style.setProperty('background','rgba(6,26,19,.55)','important');
+      el.style.setProperty('background-color','rgba(6,26,19,.55)','important');
+      el.style.setProperty('color','#ffffff','important');
+      el.style.setProperty('-webkit-text-fill-color','#ffffff','important');
+      el.style.setProperty('border-color','#C8A24A','important');
+      el.style.setProperty('text-shadow','0 1px 3px rgba(0,0,0,.7)','important');
+    });
+    /* أرقام الإحصائيات على البرتقالي */
+    Array.prototype.forEach.call(document.querySelectorAll('bdi.n,.stat bdi,.stat-n'),function(el){
+      el.style.setProperty('color','#0b2e22','important');
+      el.style.setProperty('-webkit-text-fill-color','#0b2e22','important');
+      el.style.setProperty('text-shadow','none','important');
     });
   }
   function sweep(){
@@ -130,7 +154,7 @@
     ap('.ct-body,.ct-body p,.ct-body li,.ct-f,.ct-f span',{'font-size':'14px','color':'#fff','line-height':'1.8'});
     ap('.ct-f b,.ct-body b,.ct-body h4,.ct-body h3',{'font-size':'14px','font-weight':'900','color':'#fff','line-height':'1.6'});
   }
-  function all(){inject();photoSections();named();big();sweep();photo()}
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
