@@ -199,11 +199,11 @@
       Array.prototype.forEach.call(el.querySelectorAll('*'),function(ch){
         var t=ch.tagName;
         if(t==='IMG'||t==='SVG'||t==='PATH')return;
-        var c=p(getComputedStyle(ch).color);
-        if(c&&L(c)<0.55){
-          ch.style.setProperty('color','#fff','important');
-          ch.style.setProperty('-webkit-text-fill-color','#fff','important');
-        }
+        var cs2=getComputedStyle(ch);
+        /* كل نص الكروت أبيض، والوصف/الأرقام الثانوية أبيض بشفافية 80% */
+        var secondary=ch.matches('small,i,em,.ct,.sub,.meta,.ct-sub,.ct-meta')||parseFloat(cs2.fontSize)<13;
+        ch.style.setProperty('color',secondary?'rgba(255,255,255,.82)':'#fff','important');
+        ch.style.setProperty('-webkit-text-fill-color',secondary?'rgba(255,255,255,.82)':'#fff','important');
       });
     });
   }
