@@ -59,7 +59,14 @@
   }
   function named(){
     var dark='rgba(0,0,0,.32)', lite='rgba(255,255,255,.94)', bd='rgba(255,255,255,.30)';
-    target('.pl',dark,'#fff',bd); target('.pl.on',lite,'#0b2e22','#fff');
+    /* أزرار الأقسام: شفافة، والمختار بحد دهبي */
+    target('.pl','rgba(255,255,255,.10)','#fff','rgba(255,255,255,.34)');
+    target('.pl.on','rgba(255,255,255,.20)','#fff','#C8A24A');
+    /* أشرطة البحث: شفافة */
+    Array.prototype.forEach.call(document.querySelectorAll('.csearch,.page-search,.qsearch,.dsearch,.lib-search,.ats-card'),function(el){
+      el.style.setProperty('background','rgba(255,255,255,.10)','important');
+      el.style.setProperty('border-color','rgba(255,255,255,.34)','important');
+    });
     target('.gal-chip',dark,'#fff',bd); target('.gal-chip.on',lite,'#0b2e22','#fff');
     target('.gal-card',dark,'#fff','rgba(255,255,255,.22)');
     ap('.gal-card b,.gal-card span,.gal-card .t,.gal-card .t b,.gal-card .t span',{'color':'#fff'});
