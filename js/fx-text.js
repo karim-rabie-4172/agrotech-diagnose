@@ -488,7 +488,7 @@
       /* زرار دهبي متدرج = زجاج بحد دهبي، والنص أبيض */
       '.aghero-btn.go,.aghero-btn,.go.aghero-btn{background:rgba(200,162,74,.20)!important;background-image:none!important;border:1px solid rgba(200,162,74,.70)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;box-shadow:none!important;backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important}',
       /* لينكات فوق صورة بنص أخضر غامق = تباين وحش */
-      'a.fx-named,span.fx-named,em.fx-named,.fx-named a{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.5)!important}'
+      'a.fx-named,span.fx-named,em.fx-named,.fx-named a,a.fx-named *,a.fx-named b,a.fx-named strong,.fx-named a *{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.5)!important}'
     ].join('\n');
     document.head.appendChild(st);
   }
