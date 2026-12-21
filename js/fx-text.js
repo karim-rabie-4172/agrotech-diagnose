@@ -457,7 +457,38 @@
       '.hero .b1,.hero .b2{flex:1 1 0!important;min-width:0!important;justify-content:center!important;white-space:nowrap!important;height:44px!important;padding:0 10px!important;font-size:12.5px!important}'
     ].join('\n');
   }
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();surfaceText()}
+  function solidFix(){
+    /* ١) أي طبقة ديكور مسطحة تتشال من الضغطات + شريط صورة الهيدر يبقى شفاف */
+    /* ٢) أي زرار/لينك بخلفية دهبية مصمتة يتحول زجاج بحد دهبي */
+    Array.prototype.forEach.call(document.querySelectorAll('a,button'),function(e){
+      var c=getComputedStyle(e).backgroundColor; var m=c.match(/[\d.]+/g);
+      if(!m||m.length<3)return; var a=m[3]!==undefined?parseFloat(m[3]):1; if(a<0.85)return;
+      var r=+m[0],g=+m[1],b=+m[2];
+      var gold=(r>170&&r<225&&g>140&&g<185&&b<100);
+      if(!gold)return;
+      e.style.setProperty('background','rgba(200,162,74,.18)','important');
+      e.style.setProperty('background-color','rgba(200,162,74,.18)','important');
+      e.style.setProperty('border','1px solid rgba(200,162,74,.65)','important');
+      e.style.setProperty('box-shadow','none','important');
+      var col=getComputedStyle(e).color;
+      if(!/255,\s*255,\s*255/.test(col)){e.style.setProperty('color','#fff','important');e.style.setProperty('-webkit-text-fill-color','#fff','important');}
+    });
+    if(document.getElementById('fx-solid-fix'))return;
+    var st=document.createElement('style'); st.id='fx-solid-fix';
+    st.textContent=[
+      '.hg-band,.hd-band{background:transparent!important;background-color:transparent!important}',
+      '.aghero-shade,.aghero-bg,.hero-ph .shade,.shade,.fx-bg,#gx-bg,.hg-band,.aghero-bg img{pointer-events:none!important}',
+      'select,input[type=search],input[type=text]{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.24)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      'select option{background:#08281e!important;color:#fff!important}',
+      '.filters,.filterbar,.fbar{background:transparent!important;background-color:transparent!important;box-shadow:none!important}',
+      /* بلوك «مرض النهارده» وهو مقفول: جسمه كان لسه بيتحسب فوق صف الفلاتر وياكل ضغطات اللينكات */
+      'details.hd-dayblk:not([open])>.bd,details:not([open])>.bd{display:none!important}',
+      /* نص غامق فوق صورة = تباين وحش: يبقى أبيض */
+      '.agback,.agback *,.bc,.bc *,.hd-back,.crumbs,.crumbs *{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 8px rgba(0,0,0,.55)!important}'
+    ].join('\n');
+    document.head.appendChild(st);
+  }
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();surfaceText()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
