@@ -322,6 +322,31 @@
     });
   }
 
+  function footerFix(){
+    /* الفوتر شفاف والنص أبيض */
+    Array.prototype.forEach.call(document.querySelectorAll('footer,.ft,.foot'),function(f){
+      f.style.setProperty('background','transparent','important');
+      f.style.setProperty('background-image','none','important');
+      Array.prototype.forEach.call(f.querySelectorAll('*'),function(e){
+        var cs=getComputedStyle(e);
+        if(cs.backgroundColor&&cs.backgroundColor!=='rgba(0, 0, 0, 0)')e.style.setProperty('background-color','transparent','important');
+        var hasText=false; for(var i=0;i<e.childNodes.length;i++){if(e.childNodes[i].nodeType===3&&e.childNodes[i].textContent.trim()){hasText=true;break}}
+        if(!hasText)return;
+        var t=e.tagName.toLowerCase();
+        var c=(t==='b'||t==='strong'||/^h[1-4]$/.test(t))?'#fff':'rgba(255,255,255,.85)';
+        e.style.setProperty('color',c,'important');
+        e.style.setProperty('-webkit-text-fill-color',c,'important');
+      });
+    });
+    /* مفيش زرار أبيض مصمت */
+    Array.prototype.forEach.call(document.querySelectorAll('a,button'),function(e){
+      var c=getComputedStyle(e).backgroundColor; var m=c.match(/[\d.]+/g);
+      if(!m||m.length<3)return; var a=m[3]!==undefined?parseFloat(m[3]):1;
+      var l=(0.2126*+m[0]+0.7152*+m[1]+0.0722*+m[2])/255;
+      if(l>0.8&&a>0.6){e.style.setProperty('background-color','rgba(255,255,255,.06)','important');
+        e.style.setProperty('border-color','rgba(255,255,255,.35)','important');}
+    });
+  }
   function headerFix(){
     /* المنيو مكان الكاميرا والكاميرا مكان المنيو */
     var cam=document.querySelector('.hg-cam'), menu=document.querySelector('.hg-menu');
@@ -349,7 +374,7 @@
       document.head.appendChild(st);
     }
   }
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();headerFix();surfaceText()}
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headerFix();surfaceText()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
