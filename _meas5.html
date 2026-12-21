@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="f" src="library.html" style="width:375px;height:800px;border:0"></iframe>
+<script>
+document.getElementById('f').addEventListener('load',function(){
+ setTimeout(function(){
+  var w=document.getElementById('f').contentWindow;
+  document.title='PR'+JSON.stringify({y:w.scrollY,active:(w.document.activeElement||{}).tagName+'/'+((w.document.activeElement||{}).className||'')});
+ },1600);
+});
+</script>

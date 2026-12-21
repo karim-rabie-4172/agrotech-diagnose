@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="f" src="library.html" style="width:375px;height:800px;border:0"></iframe>
+<script>
+document.getElementById('f').addEventListener('load',function(){
+ setTimeout(function(){
+  var w=document.getElementById('f').contentWindow, d=w.document;
+  var e=d.elementFromPoint(187,50);
+  var hg=d.querySelector('header.hg');
+  var chain=[]; var p=e;
+  while(p&&chain.length<6){ chain.push(p.tagName+'.'+(p.className||'')); p=p.parentElement; }
+  var cs=hg?getComputedStyle(hg):null;
+  document.title='PR'+JSON.stringify({top:chain, hgCS:cs?{pos:cs.position,z:cs.zIndex,bg:cs.backgroundColor,iso:cs.isolation,op:cs.opacity,tr:cs.transform}:null,
+   firstBodyKids:[].slice.call(d.body.children,0,6).map(function(x){var b=x.getBoundingClientRect();return x.tagName+'.'+(x.className||'')+'@'+Math.round(b.top)+'h'+Math.round(b.height);})});
+ },1600);
+});
+</script>

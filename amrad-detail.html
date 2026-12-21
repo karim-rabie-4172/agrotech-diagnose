@@ -244,57 +244,6 @@ nav.pro-links{display:none!important}
 .pro-chips a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:14px;font-size:13.5px;font-weight:900;color:#fff;text-decoration:none;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);-webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);box-shadow:0 8px 22px rgba(6,32,24,.18),inset 0 1px 0 rgba(255,255,255,.45)}
 .pro-chips a:last-child{background:linear-gradient(180deg,#F3DCA4,#C8A24A 52%,#9E7A2B);color:#241A06;border-color:rgba(255,255,255,.45)}
 @media(max-width:640px){.pro-chips a{font-size:12.5px;padding:0 12px;min-height:40px}}
-</style><style>/* صف الأشرطة: على الشمال وترتيبه من الشمال: دليل المحاصيل، الأمراض والآفات، النسخة الاحترافية */.pro-chips{justify-content:flex-start!important;direction:ltr!important;padding-left:max(12px,calc(50vw - 620px))!important;padding-right:12px!important}.pro-chips a{direction:rtl!important}@media(max-width:900px){.pro-chips{padding-left:12px!important}}</style><style>@media(max-width:430px){.pro-chips{gap:6px!important;padding:0 10px 8px!important}.pro-chips a{font-size:11.5px!important;padding:0 9px!important;min-height:38px!important;border-radius:11px!important}}</style><style id="hg-swap">
-header.hg{position:relative;z-index:50!important}
-
-/* تبديل: الشرائط التلاتة في السطر اللي فوق على الشمال مكان درجة الحرارة، ودرجة الحرارة تحت مكان الشرائط */
-.hg-bar{flex-wrap:wrap!important;height:auto!important;min-height:0!important;
-  padding:8px 16px!important;gap:12px!important;row-gap:6px!important}
-.hg-logo{order:1}.hg-nav{order:2}.hg-dirs{order:3}
-.hg-sub{order:4;flex:1 1 100%;display:flex;align-items:center;justify-content:flex-end;gap:6px;padding:0;margin:0}
-.hg-sub .hg-tools{margin:0!important;order:1}
-.hg-sub .hg-temp{order:2}
-.hg-sub .hg-logo{order:0}
-.hg-dirs{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;margin:0;margin-inline-start:auto!important}
-.hg-dirs a{height:32px;padding:0 10px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;
-  font-family:inherit;font-size:11.5px;font-weight:900;line-height:1;text-decoration:none;color:#fff!important;text-shadow:0 1px 3px rgba(6,32,24,.45);white-space:nowrap;
-  background:rgba(255,255,255,.60);border:1px solid rgba(20,60,40,.22);
-  -webkit-backdrop-filter:blur(14px) saturate(120%);backdrop-filter:blur(14px) saturate(120%);
-  box-shadow:0 6px 16px rgba(6,32,24,.14),inset 0 1px 0 rgba(255,255,255,.7)}
-.hg-dirs a.gold{border-color:rgba(200,162,74,.9);background:linear-gradient(180deg,rgba(255,255,255,.74),rgba(243,220,164,.58))}
-@media(max-width:1400px){.hg-dirs a{height:30px;font-size:10.5px;padding:0 8px}
-  .hg-nav{gap:2px!important;margin-inline-start:10px!important}
-  .hg-nav a{font-size:12.5px!important;padding:9px 10px!important}
-  .hg-tools{gap:7px!important}}
-@media(max-width:1280px){.hg-dirs a{font-size:9.5px;padding:0 6px}
-  .hg-nav a{font-size:12px!important;padding:9px 7px!important}}
-@media(max-width:1180px){.hg-bar{gap:8px!important;padding:8px 10px!important}
-  .hg-dirs a{font-size:9px;padding:0 5px}
-  .hg-nav a{font-size:11.5px!important;padding:9px 6px!important}}
-@media(max-width:760px){
-  .hg-bar{width:94%!important;max-width:none!important;border-radius:18px!important;
-    padding:7px 10px!important;row-gap:4px!important;gap:5px!important}
-  .hg-dirs{gap:4px!important;flex:1 1 100%!important;justify-content:flex-end!important}
-  .hg-dirs a{height:26px;font-size:9.5px;padding:0 5px;border-radius:8px}
-  .hg-sub{padding:1px 0 2px;justify-content:space-between!important}
-  
-}
-</style><style id="ats-glass">
-/* شريط البحث بنفس زجاج الهيدر بالظبط: نفس التنت ونفس الحد ونفس البلور */
-.ats-wrap.fixed{background:rgba(255,255,255,.55)!important;
- -webkit-backdrop-filter:blur(22px) saturate(.96)!important;backdrop-filter:blur(22px) saturate(.96)!important;
- border-bottom:1px solid rgba(255,255,255,.55)!important;box-shadow:0 10px 24px -20px rgba(0,0,0,.45)!important}
-.ats-card,.ats-wrap.fixed .ats-card{background:linear-gradient(180deg,rgba(250,253,249,.94),rgba(242,248,239,.86))!important;
- border:1px solid rgba(255,255,255,.85)!important;border-radius:16px!important;
- -webkit-backdrop-filter:blur(22px) saturate(.96)!important;backdrop-filter:blur(22px) saturate(.96)!important;
- box-shadow:0 12px 34px rgba(6,32,24,.18),inset 0 1px 0 rgba(255,255,255,.6)!important}
-.ats-lbl{color:#1B231D!important}
-.ats-f{background:rgba(255,255,255,.82)!important;border:1px solid rgba(20,60,40,.14)!important;border-radius:11px!important}
-.ats-f input,.ats-wrap .ats-f input,.ats-card .ats-f input,.ats-wrap.fixed .ats-card .ats-f input{color:#143726!important;background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
-
-.ats-f input::placeholder,.ats-wrap .ats-f input::placeholder{color:rgba(20,55,38,.62)!important}
-.ats-ic{color:#1B5B3A!important}
-.ats-x{background:rgba(255,255,255,.55)!important;border:1px solid rgba(20,60,40,.22)!important;color:#143726!important}
 </style></head>
 <body class="sr hd-legacy hd-clear hd-dark"><div id="gx-bg" aria-hidden="true"></div>
 
@@ -533,6 +482,6 @@ option{background:#0b2e22!important;color:#fff!important}
 a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 .tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
 </style>
-<script src="js/fx-text.js?v=16" defer></script><script src="js/agro-topsearch.js" defer></script>
-<script src="js/hg-swap.js?v=1" defer></script></body>
+<script src="js/fx-text.js?v=16" defer></script>
+<script id="prochips">(function(){function go(){var bar=document.querySelector(".qd-bar")||document.querySelector("header.hg");if(!bar||document.querySelector(".pro-chips"))return;var n=document.createElement("div");n.className="pro-chips";n.innerHTML="<a href=\"crops-pro.html\">دليل المحاصيل</a><a href=\"amrad-pro.html\">الأمراض والآفات</a><a href=\"library-pro.html\">النسخة الاحترافية</a>";bar.parentNode.insertBefore(n,bar.nextSibling);}document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300);setTimeout(go,1000)});})();</script></body>
 </html>

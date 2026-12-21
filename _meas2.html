@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="f" src="_k10.html" style="width:375px;height:900px;border:0"></iframe>
+<script>
+var parts=(location.hash.slice(1)||'375,0').split(',');
+var W=parseInt(parts[0],10), FS=parseFloat(parts[1]||'0'), LF=parseFloat(parts[2]||'0');
+document.getElementById('f').style.width=W+'px';
+document.getElementById('f').addEventListener('load',function(){
+ setTimeout(function(){
+  var d=document.getElementById('f').contentDocument;
+  if(FS>0){ [].forEach.call(d.querySelectorAll('.hg-dirs a'),function(x){x.style.setProperty('font-size',FS+'px','important');x.style.setProperty('padding','0 4px','important');}); }
+  if(LF>0){ var b=d.querySelector('.hg-ln b'); if(b) b.style.setProperty('font-size',LF+'px','important'); }
+  var bar=d.querySelector('.hg-bar');
+  function r(sel){var e=d.querySelector(sel);if(!e)return null;var b=e.getBoundingClientRect();
+   return [Math.round(b.left),Math.round(b.top),Math.round(b.width),Math.round(b.height)];}
+  document.title='PR'+JSON.stringify({W:W,FS:FS,LF:LF,inner:bar.clientWidth,scroll:bar.scrollWidth,barH:Math.round(bar.getBoundingClientRect().height),
+   logo:r('.hg-logo'),dirs:r('.hg-dirs'),sub:r('.hg-sub'),tools:r('.hg-tools'),temp:r('.hg-temp'),nav:r('.hg-nav'),ats:r('.ats-wrap')});
+ },1500);
+});
+</script>

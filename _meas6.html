@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0">
+<iframe id="a" src="library.html" style="width:375px;height:700px;border:0"></iframe>
+<iframe id="b" src="_lib_old.html" style="width:375px;height:700px;border:0"></iframe>
+<script>
+function rep(fr){
+ var d=fr.contentDocument;
+ function st(sel){var e=d.querySelector(sel); if(!e) return null; var c=getComputedStyle(e), b=e.getBoundingClientRect();
+   return {pos:c.position,z:c.zIndex,disp:c.display,op:c.opacity,vis:c.visibility,t:Math.round(b.top),h:Math.round(b.height)};}
+ return {fx:st('.fx-ps'),hg:st('header.hg'),bar:st('.hg-bar')};
+}
+window.addEventListener('load',function(){ setTimeout(function(){
+  document.title='PR'+JSON.stringify({n:rep(document.getElementById('a')),o:rep(document.getElementById('b'))});
+ },2200); });
+</script>
