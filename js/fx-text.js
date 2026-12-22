@@ -586,12 +586,16 @@
   }
   function clickFix(){
     /* ١) شريط الحرارة في الهيدر كان بيروح على weather.html — الصفحة دي مش موجودة، فبيقع على صفحة الأمراض. بنشيل اللينك ونسيب الرقم */
-    Array.prototype.forEach.call(document.querySelectorAll('a[href$="weather.html"]'),function(a){
-      a.removeAttribute('href');
-      a.setAttribute('role','text');
-      a.setAttribute('aria-disabled','true');
-      a.style.setProperty('cursor','default','important');
-    });
+    function fixWx(){
+      Array.prototype.forEach.call(document.querySelectorAll('a[href$="weather.html"]'),function(a){
+        a.setAttribute('href','spray-weather.html');
+        a.setAttribute('title','الطقس والرش');
+        a.removeAttribute('aria-disabled');
+        a.removeAttribute('role');
+        a.style.setProperty('cursor','pointer','important');
+      });
+    }
+    fixWx(); setTimeout(fixWx,400); setTimeout(fixWx,1200); setTimeout(fixWx,2600);
     /* ٢) زرار تكبير الصورة .am-z كان ميت — بنفتح الصورة الكبيرة في طبقة */
     if(!document.getElementById('fx-zoom')){
       var ov=document.createElement('div'); ov.id='fx-zoom';
