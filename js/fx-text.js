@@ -534,9 +534,9 @@
     st.textContent=[
       '@media(max-width:1120px){',
         'header.hg,.hd,.hdr{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:900!important;margin:0!important}',
-        'body{padding-top:104px!important}',
-        '.ats-wrap.fixed{top:96px!important}',
-        '.hg-band{height:104px!important}',
+        'body{padding-top:calc(var(--fxh,56px) + var(--fxb,78px) + 10px)!important}',
+        '.ats-wrap.fixed{top:calc(var(--fxh,56px) + var(--fxb,78px) + 6px)!important}',
+        '.hg-band,.hd-band{height:var(--fxh,56px)!important}',
       '}',
       'html body>#fx-secbar{position:fixed!important;left:0!important;right:0!important;top:56px!important;z-index:899!important;display:flex!important;direction:rtl!important;flex-wrap:wrap!important;justify-content:flex-start!important;gap:5px;align-items:center;padding:6px 10px;overflow:visible;white-space:normal;background:rgba(4,20,14,.55)!important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.14);scrollbar-width:none}',
       'html body>#fx-secbar::-webkit-scrollbar{display:none}',
@@ -559,7 +559,15 @@
     if(act){try{bar.scrollLeft=-Math.max(0,act.offsetLeft-70);}catch(e){}}
     var hdr=document.querySelector('header.hg,.hd,.hdr');
     if(hdr){
-      var pad=function(){var bh=bar.offsetHeight||48;document.body.style.setProperty('padding-top',(hdr.offsetHeight+bh+10)+'px','important');};
+      var pad=function(){
+        var hh=hdr.offsetHeight||56, bh=bar.offsetHeight||48;
+        var de=document.documentElement;
+        de.style.setProperty('--fxh',hh+'px');
+        de.style.setProperty('--fxb',bh+'px');
+        /* الشريط بيبدأ من آخر الهيدر بالظبط — قبل كده صورة الهيدر (104px) كانت بتغطي نص البيلز */
+        bar.style.setProperty('top',hh+'px','important');
+        document.body.style.setProperty('padding-top',(hh+bh+10)+'px','important');
+      };
       pad(); setTimeout(pad,600); setTimeout(pad,1600);
     }
   }

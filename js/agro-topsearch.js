@@ -32,7 +32,10 @@
     gap=gap||0;
     if(!hd) return gap;
     var b=hd.getBoundingClientRect().bottom;
-    return b>0?Math.round(b):gap;
+    var sb=document.getElementById('fx-secbar');
+    var extra=0;
+    if(sb && window.innerWidth<=1120 && getComputedStyle(sb).display!=='none') extra=sb.offsetHeight||0;
+    return b>0?Math.round(b+extra):gap;
   }
 
   /* تثبيت عنصر موجود (شريط بحث الصفحة نفسه) */
