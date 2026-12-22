@@ -612,30 +612,46 @@
     });
   }
   function homeSlim(){
-    /* الرئيسية: الهيدر + الهيرو + البحث بس. أقسام الموقع والكروت بتتنقل جوه درج المنيو */
+    /* الرئيسية: الهيدر + الهيرو + البحث بس. أقسام الموقع والبيلز بتتنقل جوه درج المنيو */
     var isHome=(location.pathname==='/'||/index\.html$/.test(location.pathname));
     if(!isHome)return;
-    var svc=document.querySelector('section.svc');
-    if(!svc||svc.dataset.fxSlim)return;
     var dr=document.querySelector('#hg-drawer .hg-dr-in');
     if(!dr)return;
-    svc.dataset.fxSlim='1';
-    var grp=document.createElement('div'); grp.className='hg-grp';
-    var t=document.createElement('span'); t.className='hg-grp-t'; t.textContent='أقسام الموقع'; grp.appendChild(t);
     var have={};
     Array.prototype.forEach.call(dr.querySelectorAll('a'),function(x){have[(x.getAttribute('href')||'').trim()]=1;});
-    Array.prototype.forEach.call(svc.querySelectorAll('a.card,a.allb'),function(a){
-      var hr=(a.getAttribute('href')||'').trim();
-      if(have[hr])return; have[hr]=1;
-      var h=a.querySelector('h3,h2,b,strong');
-      var label=(h?h.textContent:a.textContent)||'';
-      label=label.replace(/\s+/g,' ').trim();
-      if(!label)return;
-      var c=document.createElement('a'); c.href=a.getAttribute('href')||'#'; c.textContent=label;
-      grp.appendChild(c);
-    });
-    dr.insertBefore(grp, dr.firstChild);
-    svc.style.setProperty('display','none','important');
+    function mkGroup(title,anchors,label){
+      var grp=document.createElement('div'); grp.className='hg-grp';
+      var t=document.createElement('span'); t.className='hg-grp-t'; t.textContent=title; grp.appendChild(t);
+      Array.prototype.forEach.call(anchors,function(a){
+        var hr=(a.getAttribute('href')||'').trim();
+        if(!hr||have[hr])return; have[hr]=1;
+        var lb=label?label(a):((a.querySelector('h3,h2,b,strong')||a).textContent||'');
+        lb=lb.replace(/\s+/g,' ').trim();
+        if(!lb)return;
+        var c=document.createElement('a'); c.href=hr; c.textContent=lb;
+        grp.appendChild(c);
+      });
+      return grp.children.length>1?grp:null;
+    }
+    var svc=document.querySelector('section.svc');
+    if(svc && !svc.dataset.fxSlim){
+      svc.dataset.fxSlim='1';
+      var g=mkGroup('أقسام الموقع', svc.querySelectorAll('a.card,a.allb'));
+      if(g) dr.insertBefore(g, dr.firstChild);
+      svc.style.setProperty('display','none','important');
+    }
+    /* البيلز اللي تحت شريط البحث في الرئيسية (دليل المحاصيل/الأمراض/النسخة الاحترافية...) بتتنقل جوه المنيو */
+    var pc=document.querySelector('.hg-dirs')||document.querySelector('.pro-chips');
+    if(pc && !pc.dataset.fxSlim){
+      pc.dataset.fxSlim='1';
+      var g2=mkGroup('روابط سريعة', pc.querySelectorAll('a'));
+      if(g2){
+        var firstGrp=dr.querySelector('.hg-grp');
+        if(firstGrp&&firstGrp.nextSibling) dr.insertBefore(g2, firstGrp.nextSibling);
+        else dr.insertBefore(g2, dr.firstChild);
+      }
+      pc.style.setProperty('display','none','important');
+    }
   }
   function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();homeSlim();surfaceText()}
   all();
