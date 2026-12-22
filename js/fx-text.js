@@ -728,3 +728,6 @@
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
 })();
+
+/* header nav row removed: links live in the hamburger drawer only */
+(function(){function kill(){var s=document.getElementById('fx-secbar');if(s){s.style.setProperty('display','none','important');s.remove();}var d=document.querySelector('.hg-drawer');if(d){d.style.setProperty('background','rgba(6,26,19,.94)','important');}}kill();document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,300);setTimeout(kill,1200);setTimeout(kill,2500);})();
