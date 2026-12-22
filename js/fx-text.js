@@ -494,7 +494,11 @@
       /* لينكات فوق صورة بنص أخضر غامق = تباين وحش */
       'a.fx-named,span.fx-named,em.fx-named,.fx-named a,a.fx-named *,a.fx-named b,a.fx-named strong,.fx-named a *{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.5)!important}',
       /* شريط البرومو فوق الصور: نص أبيض على صورة فاتحة — خلفية أغمق شوية عشان يفضل مقروء */
-      'a.fx-named{background:rgba(6,26,19,.34)!important}'
+      'a.fx-named{background:rgba(6,26,19,.34)!important}',
+      /* نتايج البحث تحت شريط البحث على طول، مش فوقه */
+      '.ats-wrap{flex-wrap:wrap!important;align-items:flex-start!important}',
+      '.ats-card,.ats-lbl,.ats-f{order:1!important}',
+      '.ats-box{order:2!important;flex:0 0 100%!important;width:100%!important;max-width:100%!important;margin:6px 0 0!important;max-height:52vh!important;overflow:auto!important;position:relative!important;z-index:1200!important}'
     ].join('\n');
     document.head.appendChild(st);
   }
