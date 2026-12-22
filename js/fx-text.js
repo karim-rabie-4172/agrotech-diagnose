@@ -653,7 +653,20 @@
       pc.style.setProperty('display','none','important');
     }
   }
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();homeSlim();surfaceText()}
+  function drawerGlass(){
+    /* عناصر المنيو تبقى زجاج شفاف زي باقي الموقع، مش مربعات غامقة مصمتة */
+    if(document.getElementById('fx-drawer-glass'))return;
+    var st=document.createElement('style'); st.id='fx-drawer-glass';
+    st.textContent=[
+      '#hg-drawer .hg-dr-in a{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.30)!important;',
+      'backdrop-filter:blur(16px) saturate(1.25)!important;-webkit-backdrop-filter:blur(16px) saturate(1.25)!important;box-shadow:none!important}',
+      '#hg-drawer .hg-dr-in a.on{background:rgba(200,162,74,.22)!important;border-color:rgba(200,162,74,.62)!important}',
+      '#hg-drawer .hg-dr-in .hg-grp a{background:rgba(255,255,255,.08)!important}',
+      '#hg-drawer .hg-dr-in a.hg-dr-cta{background:rgba(37,180,110,.22)!important;border-color:rgba(37,180,110,.55)!important}'
+    ].join('');
+    document.head.appendChild(st);
+  }
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();homeSlim();drawerGlass();surfaceText()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
