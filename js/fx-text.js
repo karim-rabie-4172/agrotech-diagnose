@@ -388,7 +388,7 @@
     /* القايمة المفتوحة تغطي أي شريط بحث عائم */
     if(!document.getElementById('fx-dr-fix')){
       var s2=document.createElement('style'); s2.id='fx-dr-fix';
-      s2.textContent='#hg-drawer,.hg-dr{position:fixed!important;inset:0!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;overflow:auto!important;z-index:3000!important}#hg-drawer.open,.hg-dr.open{background:rgba(4,20,14,.70)!important;-webkit-backdrop-filter:blur(20px) saturate(1.25)!important;backdrop-filter:blur(20px) saturate(1.25)!important}body.fx-dr-open .page-search,body.fx-dr-open .csearch,body.fx-dr-open .qsearch,body.fx-dr-open .dsearch,body.fx-dr-open .lib-search,body.fx-dr-open .ats-card,body.fx-dr-open .ats-f{display:none!important}';
+      s2.textContent='#hg-drawer,.hg-dr{position:fixed!important;inset:0!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;overflow:auto!important;z-index:3000!important}#hg-drawer.open,.hg-dr.open{background:rgba(4,20,14,.42)!important;-webkit-backdrop-filter:blur(28px) saturate(1.3)!important;backdrop-filter:blur(28px) saturate(1.3)!important}body.fx-dr-open .page-search,body.fx-dr-open .csearch,body.fx-dr-open .qsearch,body.fx-dr-open .dsearch,body.fx-dr-open .lib-search,body.fx-dr-open .ats-card,body.fx-dr-open .ats-f{display:none!important}';
       document.head.appendChild(s2);
     }
     /* شريط صورة الهيدر (.hg-band) ديكور بس — كان واخد الضغطات فوق تبويبات التنقل */
@@ -658,7 +658,7 @@
     if(document.getElementById('fx-drawer-glass'))return;
     var st=document.createElement('style'); st.id='fx-drawer-glass';
     st.textContent=[
-      '#hg-drawer,#hg-drawer.open{background:rgba(4,20,14,.70)!important;backdrop-filter:blur(20px) saturate(1.25)!important;-webkit-backdrop-filter:blur(20px) saturate(1.25)!important}',
+      '#hg-drawer,#hg-drawer.open{background:rgba(4,20,14,.42)!important;backdrop-filter:blur(28px) saturate(1.3)!important;-webkit-backdrop-filter:blur(28px) saturate(1.3)!important}',
       '#hg-drawer .hg-dr-in a{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.30)!important;',
       'backdrop-filter:blur(16px) saturate(1.25)!important;-webkit-backdrop-filter:blur(16px) saturate(1.25)!important;box-shadow:none!important}',
       '#hg-drawer .hg-dr-in a.on{background:rgba(200,162,74,.22)!important;border-color:rgba(200,162,74,.62)!important}',
