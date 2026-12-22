@@ -21,13 +21,13 @@ body.hd-clear .hd.hd-v3 .hd-wx .c{color:#C6D8B6 !important}
 body.hd-clear .hd.hd-v3 .hd-ic{background:rgba(255,255,255,.12) !important; border-color:rgba(255,255,255,.26) !important; color:#fff !important}
 
 /* لما الهيدر يثبت مع الاسكرول: خلفية غامقة + بلور */
-body.hd-clear .shell-top.is-stuck{background:rgba(6,26,14,.78) !important;
+body.hd-clear .shell-top.is-stuck{background:rgba(6,26,14,.16) !important;
   -webkit-backdrop-filter:blur(12px) saturate(1.1) !important; backdrop-filter:blur(12px) saturate(1.1) !important;
   border-bottom:1px solid rgba(255,255,255,.10) !important; box-shadow:0 12px 32px -22px rgba(0,0,0,.85) !important}
 
 /* الصفحات اللي ملهاش صورة هيرو: سكريم غامق بلون القسم عشان الكلام الأبيض يبان */
-body.hd-clear.hd-scrim .shell-top{background:linear-gradient(180deg,#0A3F26 0%,#0A3F26 78%,rgba(10,63,38,0) 100%) !important}
-body.hd-clear.hd-scrim .shell-top.is-stuck{background:rgba(6,26,14,.86) !important}
+body.hd-clear.hd-scrim .shell-top{background:rgba(10,63,38,.18) !important;backdrop-filter:blur(30px) saturate(1.4) !important;-webkit-backdrop-filter:blur(30px) saturate(1.4) !important}
+body.hd-clear.hd-scrim .shell-top.is-stuck{background:rgba(6,26,14,.16) !important}
 
 /* سكريم الهيرو يبقى خفيف جدًا عشان الصورة تبان من ورا الهيدر */
 body.hd-clear .t-hero .scrim{background:linear-gradient(180deg,rgba(0,0,0,.46) 0%,rgba(0,0,0,.20) 55%,rgba(0,0,0,0) 100%) !important}
@@ -47,7 +47,7 @@ body.hd-clear .hd.hd-v3 .hd-nav a .hot{position:static !important; top:auto !imp
 body.hd-clear.hd-hero .t-hero{padding-top:var(--hd-h,120px) !important}
 /* صفحات الهيرو الفاتح: الهيدر على شريط غامق مقروء */
 body.hd-clear.hd-dark .shell-top{background:#0A3F26 !important}
-body.hd-clear.hd-dark .shell-top.is-stuck{background:rgba(6,26,14,.9) !important}
+body.hd-clear.hd-dark .shell-top.is-stuck{background:rgba(6,26,14,.18) !important}
 
 /* البحث اللاصق في الصفحات (sticky) يتحرك مع ارتفاع الهيدر الفعلي بدل 64px ثابت */
 body.hd-clear{--hdr-h:var(--hd-h,130px)}
@@ -63,14 +63,14 @@ body.hd-clear{--hdr-h:var(--hd-h,130px)}
 }
 
 /* الشريط اللي فوق الهيدر: غامق زي الهيدر عشان الصفحة تبقى قطعة واحدة */
-body.hd-clear .shell-top .bar{background:rgba(6,26,14,.92) !important;color:#fff !important;border:0 !important}
+body.hd-clear .shell-top .bar{background:rgba(6,26,14,.22) !important;color:#fff !important;border:0 !important}
 body.hd-clear .shell-top .bar .l a{color:#EAF2E1 !important}
 body.hd-clear .shell-top .bar .l a:hover{color:#fff !important}
 
 /* صفحات page-hero: الهيدر غامق ثابت فوق المحتوى، والمحتوى كله (البحث + المسار + الهيرو) يبدأ تحته */
 body.hd-clear.hd-dark{padding-top:var(--hd-h,130px) !important}
 body.hd-clear.hd-dark .page-hero{padding-top:0 !important}
-body.hd-clear.hd-dark .shell-top{background:#0A3F26 !important;position:fixed !important;top:0 !important;left:0;right:0}
+body.hd-clear.hd-dark .shell-top{background:rgba(10,63,38,.18) !important;backdrop-filter:blur(30px) saturate(1.4) !important;-webkit-backdrop-filter:blur(30px) saturate(1.4) !important;position:fixed !important;top:0 !important;left:0;right:0}
 body.hd-clear.hd-dark .page-hero .kicker,body.hd-clear.hd-dark .page-hero h1,body.hd-clear.hd-dark .page-hero p{color:#fff !important}
 body.hd-clear.hd-dark .page-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,26,14,.80),rgba(6,26,14,.58));pointer-events:none}
 body.hd-clear.hd-dark .page-hero{position:relative;isolation:isolate}
