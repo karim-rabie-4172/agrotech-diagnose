@@ -481,6 +481,10 @@
       'select,input[type=search],input[type=text]{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.24)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}',
       'select option{background:#08281e!important;color:#fff!important}',
       '.filters,.filterbar,.fbar{background:transparent!important;background-color:transparent!important;box-shadow:none!important}',
+      /* شيبس الفلاتر: زجاج غامق ونص أبيض بدل أبيض على أبيض */
+      '.t-cats-row button,.t-kf,.chip,.pl{background:rgba(6,26,19,.22)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      '.t-cats-row button[aria-pressed="true"],.t-kf.on,.chip.on,.pl.on{background:rgba(200,162,74,.26)!important;border-color:rgba(200,162,74,.70)!important;color:#fff!important}',
+      '.t-cats-row button i,.t-kf b{background:rgba(255,255,255,.18)!important;color:#fff!important}',
       /* بلوك «مرض النهارده» وهو مقفول: جسمه كان لسه بيتحسب فوق صف الفلاتر وياكل ضغطات اللينكات */
       'details.hd-dayblk:not([open])>.bd,details:not([open])>.bd{display:none!important}',
       /* نص غامق فوق صورة = تباين وحش: يبقى أبيض */
@@ -555,7 +559,47 @@
       pad(); setTimeout(pad,600); setTimeout(pad,1600);
     }
   }
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();surfaceText()}
+  function cropCats(){
+    /* زرار «الكل» في «أقسام المحصول» كان بيطلع دايرة بيضا فاضية — بنشيله وبنخلي الضغط على القسم يلغي الفلتر */
+    var row=document.querySelector('.t-cats-row');
+    if(!row||row.dataset.fxCats)return;
+    row.dataset.fxCats='1';
+    var all=row.querySelector('button[data-k="all"]');
+    if(all){all.style.setProperty('display','none','important');all.style.setProperty('visibility','hidden','important');}
+    row.addEventListener('click',function(e){
+      var b=e.target.closest&&e.target.closest('button');
+      if(!b||b===all)return;
+      if(b.getAttribute('aria-pressed')==='true'&&all)setTimeout(function(){try{all.click();}catch(x){}},0);
+    },true);
+  }
+  function clickFix(){
+    /* ١) شريط الحرارة في الهيدر كان بيروح على weather.html — الصفحة دي مش موجودة، فبيقع على صفحة الأمراض. بنشيل اللينك ونسيب الرقم */
+    Array.prototype.forEach.call(document.querySelectorAll('a[href$="weather.html"]'),function(a){
+      a.removeAttribute('href');
+      a.setAttribute('role','text');
+      a.setAttribute('aria-disabled','true');
+      a.style.setProperty('cursor','default','important');
+    });
+    /* ٢) زرار تكبير الصورة .am-z كان ميت — بنفتح الصورة الكبيرة في طبقة */
+    if(!document.getElementById('fx-zoom')){
+      var ov=document.createElement('div'); ov.id='fx-zoom';
+      ov.style.cssText='position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(2,10,7,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px;cursor:zoom-out';
+      var im=document.createElement('img'); im.alt='';
+      im.style.cssText='max-width:100%;max-height:100%;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.6)';
+      ov.appendChild(im); document.body.appendChild(ov);
+      ov.addEventListener('click',function(){ov.style.display='none';im.removeAttribute('src');});
+      var openZoom=function(b){var src=b.getAttribute('data-full');if(!src)return;im.src=src;ov.style.display='flex';};
+      Array.prototype.forEach.call(document.querySelectorAll('.am-z,[data-full]'),function(b){
+        if(b.dataset.fxZoom)return; b.dataset.fxZoom='1';
+        b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();openZoom(b);},true);
+      });
+    }
+    /* ٣) لينكات فاضية href="#" من غير أي محتوى */
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="#"]'),function(a){
+      if(!(a.textContent||'').trim()&&!a.querySelector('svg,img'))a.style.setProperty('display','none','important');
+    });
+  }
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();surfaceText()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
