@@ -261,3 +261,7 @@ header.hg .hg-bar>.hg-temp{
 /* جوه سكشن الأمراض: البانل والطبقات اللي شايلة الكروت تبقى شفافة عشان الصورة تبان ورا الزجاج */
 #all-amrad .sp-card,#all-amrad .t-fold,#all-amrad .t-fold-in{background:transparent !important;background-image:none !important;box-shadow:none !important;border-color:transparent !important}
 #all-amrad .ct-rows.sp-rows{background:transparent !important}
+
+/* ما يغطّيش الهيدر الثابت عنوان الكارت (الهيدر ٥٧ + شريط البحث ٣٩ + ١٢ مسافة) */
+#all-amrad,.ct-row,#all-amrad .blk-h{scroll-margin-top:108px !important}
+#all-amrad{padding-top:14px}
