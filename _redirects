@@ -1,2 +1,5 @@
 # retired test sitemap: never serve it again
 /sitemap-test.xml /sitemap.xml 301
+
+# dev/scratch pages (files starting with _) are not part of the public site
+/_*  /  301
