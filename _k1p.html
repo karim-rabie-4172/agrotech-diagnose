@@ -730,5 +730,6 @@ var out={vw:innerWidth,bar:Math.round(bar.getBoundingClientRect().width),kids:{}
 [].forEach.call(bar.querySelectorAll(':scope > *'),function(c){var r=c.getBoundingClientRect();out.kids['B:'+(c.className||c.tagName)]=Math.round(r.width);});
 [].forEach.call(t.children,function(c){var r=c.getBoundingClientRect();out.kids['T:'+(c.className||c.tagName)]=Math.round(r.width)+'@'+Math.round(r.x);});
 document.title='PROBE'+JSON.stringify(out);
-},1500);});</script></body>
+},1500);});</script><script src="js/dis-read.js?v=1" defer></script>
+</body>
 </html>

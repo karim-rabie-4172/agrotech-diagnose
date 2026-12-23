@@ -360,5 +360,6 @@ var all=[].slice.call(document.querySelectorAll("b,p,span,div"));
 var el=all.filter(function(e){return e.children.length===0&&e.textContent.indexOf("Chordotonal")>=0;})[0];
 var tgt=el; while(tgt&&tgt.parentElement&&tgt.getBoundingClientRect().height<40){tgt=tgt.parentElement;}
 if(tgt){window.scrollTo(0,tgt.getBoundingClientRect().top+window.scrollY-150);}
-var d=document.createElement("div");d.textContent="scrolled to: "+(tgt?tgt.tagName+" h="+Math.round(tgt.getBoundingClientRect().height):"none");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#000;color:#0f0;font:12px monospace;padding:5px;z-index:999999";document.body.appendChild(d);},1000);});</script></body>
+var d=document.createElement("div");d.textContent="scrolled to: "+(tgt?tgt.tagName+" h="+Math.round(tgt.getBoundingClientRect().height):"none");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#000;color:#0f0;font:12px monospace;padding:5px;z-index:999999";document.body.appendChild(d);},1000);});</script><script src="js/dis-read.js?v=1" defer></script>
+</body>
 </html>

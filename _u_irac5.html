@@ -360,5 +360,6 @@ var all=[].slice.call(document.querySelectorAll("b,p,span,div"));
 var el=all.filter(function(e){return e.children.length===0&&e.textContent.indexOf("organ modulators")>=0;})[0];
 var tgt=el; while(tgt&&tgt.parentElement&&tgt.getBoundingClientRect().height<40){tgt=tgt.parentElement;}
 if(tgt){window.scrollTo(0,tgt.getBoundingClientRect().top+window.scrollY-150);}
-},1000);});</script></body>
+},1000);});</script><script src="js/dis-read.js?v=1" defer></script>
+</body>
 </html>

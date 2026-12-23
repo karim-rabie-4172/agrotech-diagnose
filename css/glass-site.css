@@ -221,3 +221,17 @@ header.hg .hg-bar>.hg-temp{
 .ats-card .ats-f input{color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
 .ats-card .ats-f input::placeholder{color:rgba(255,255,255,.92)!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
 .ats-card .ats-ic{color:#F3DCA4!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5))}
+
+
+/* == قراية أوضح لكروت الأمراض على صفحات المحاصيل == */
+.ct-rows .ct-body h3{font-size:19px !important;line-height:1.6 !important;font-weight:900 !important;color:#fff !important;margin:12px 0 8px !important}
+.ct-rows .ct-body h4{font-size:15px !important;line-height:1.9 !important;font-weight:900 !important;color:#f6e6b8 !important;margin:18px 0 6px !important;letter-spacing:0}
+.ct-rows .ct-body p:not(.am-src){font-size:17px !important;line-height:1.9 !important;color:#fff !important;font-weight:500 !important;margin:10px 0 !important}
+.ct-rows .ct-body p:not(.am-src) b{font-weight:900 !important;color:#fff !important}
+.ct-rows .ct-body b{font-size:17px !important;line-height:1.9 !important;font-weight:900 !important;color:#fff !important}
+.ct-rows .ct-body span{font-size:15px !important;line-height:1.9 !important;color:#eef7f0 !important}
+.ct-rows .ct-body .am-src{font-size:12.5px !important;line-height:1.8 !important;color:#c9dccf !important}
+.ct-rows .ct-body .dis-lines{list-style:none;margin:12px 0 4px;padding:0}
+.ct-rows .ct-body .dis-lines li{font-size:17px;line-height:1.9;color:#fff;font-weight:500;padding:2px 20px 2px 0;position:relative}
+.ct-rows .ct-body .dis-lines li:before{content:"";position:absolute;right:2px;top:15px;width:6px;height:6px;border-radius:50%;background:#c8a34a}
+.ct-rows .ct-body > * + *{margin-top:10px}
