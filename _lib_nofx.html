@@ -537,7 +537,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </div></footer>
 
 <script>
-  document.getElementById('y').textContent = new Date().getFullYear();
+  var __y=document.getElementById('y');if(__y)__y.textContent=new Date().getFullYear();
 </script>
 <script>window.addEventListener("load",function(){if(window.AgroSearch)window.AgroSearch.syncHeaderOffset()});</script>
 <script src="js/agro-search.js?v=567"></script>

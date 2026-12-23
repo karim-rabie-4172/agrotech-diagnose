@@ -367,7 +367,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </footer>
 
 <script>
-  document.getElementById('y').textContent = new Date().getFullYear();
+  var __y=document.getElementById('y');if(__y)__y.textContent=new Date().getFullYear();
 
   /* عنوان سيرفر التشخيص — يتحدد بعد نشر الـWorker */
   const DIAG_ENDPOINT = "https://agrotech-diagnose.07b4tt.workers.dev";
@@ -716,7 +716,7 @@ option{background:#0b2e22!important;color:#fff!important}
 a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 .tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
 </style>
-<script src="js/fx-text.js?v=43" defer></script><script src="js/agro-topsearch.js?v=579" defer></script>
+<script src="js/fx-text.js?v=fix1" defer></script><script src="js/agro-topsearch.js?v=579" defer></script>
 <script>window.addEventListener("load",function(){setTimeout(function(){var im=document.getElementById("preview");if(im){im.removeAttribute("hidden");im.style.width="300px";im.style.height="220px";im.style.display="block";im.scrollIntoView({block:"center"});}var d=document.createElement("div");d.textContent="preview img: src=["+(im?im.getAttribute("src"):"none")+"] hidden="+(im?im.hasAttribute("hidden"):"n/a");d.style.cssText="position:fixed;top:0;left:0;right:0;background:#000;color:#0f0;font:12px monospace;padding:5px;z-index:999999";document.body.appendChild(d);},900);});</script><script src="js/dis-read.js?v=1" defer></script>
 </body>
 </html>
