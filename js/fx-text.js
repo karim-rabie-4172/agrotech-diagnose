@@ -180,6 +180,8 @@
     ap('.ct-body,.ct-body p,.ct-body li,.ct-f,.ct-f span',{'font-size':'14px','color':'#fff','line-height':'1.8'});
     ap('.ct-f b,.ct-body b,.ct-body h4,.ct-body h3',{'font-size':'14px','font-weight':'900','color':'#fff','line-height':'1.6'});
   }
+  /* الهيدر الجديد (pill): بيدير نفسه من css/hdr-pill.css — كل تعديلات fx-text على الهيدر تتوقف */
+  function pillHdr(){return !!document.querySelector('link[href*="hdr-pill.css"]');}
   function surfaceText(){
     /* أي نص تباينه أقل من 3 مع الخلفية اللي وراه فعلاً: يتحول للأفتح أو الأغمق حسب الخلفية */
     var KEEPCARD='.fx-named,.fx-g30,.ct-row,.ct-rows,.gal-card,.card,.lnk,.pg-card,.step,.stp-step,.calc-card,.sl-row,.t-fold,.sec,.box,.thumb,.faq-item,.plan-row,.cal-prod,.am-tr';
@@ -344,6 +346,7 @@
     });
     /* مفيش زرار أبيض مصمت */
     Array.prototype.forEach.call(document.querySelectorAll('a,button'),function(e){
+      if(pillHdr()&&e.closest('header.hg'))return;
       var c=getComputedStyle(e).backgroundColor; var m=c.match(/[\d.]+/g);
       if(!m||m.length<3)return; var a=m[3]!==undefined?parseFloat(m[3]):1;
       var l=(0.2126*+m[0]+0.7152*+m[1]+0.0722*+m[2])/255;
@@ -352,6 +355,7 @@
     });
   }
   function headGlass(){
+    if(pillHdr())return;
     /* الهيدر شفاف — البلور على الشريط الداخلي بس.
        مهم: ممنوع backdrop-filter على header نفسه لأنه بيحوّل أي عنصر fixed جواه
        (زي قايمة المنيو) لصندوق الهيدر فينهار طولها وتتلغي الضغطات. */
@@ -530,6 +534,7 @@
     },true);
   }
   function stickyNav(){
+    if(pillHdr())return;
     /* هيدر ثابت على الموبايل + شريط أزرار ظاهر لكل قسم (مش درج مخفي) */
     if(document.getElementById('fx-sticky-nav'))return;
     var st=document.createElement('style'); st.id='fx-sticky-nav';
@@ -701,7 +706,7 @@
       var e=all[i], t=e.tagName;
       if(e.dataset&&e.dataset.fxGlass==='1')continue;
       if(t==='IMG'||t==='SVG'||t==='VIDEO'||t==='CANVAS'||t==='INPUT'||t==='SELECT'||t==='TEXTAREA'||t==='BR'||t==='HR'||t==='OPTION')continue;
-      if(e.closest&&(e.closest('.shell-top')||e.closest('#hg-drawer')||e.closest('#fx-secbar')||e.closest('.ats-wrap')||e.closest('.ct-rows')||e.closest('.fx-skip')))continue;
+      if(e.closest&&(e.closest('.shell-top')||e.closest('#hg-drawer')||e.closest('#fx-secbar')||e.closest('.ats-wrap')||e.closest('.ct-rows')||e.closest('.fx-skip')||(pillHdr()&&e.closest('header.hg'))))continue;
       var sig=((e.id||'')+' '+(e.className||'').toString());
       if(/(fx-ps|gx-bg|ag-bg|hg-band|hd-band|aghero|hero-bg|hero-shade|\bscrim\b|\bshade\b|\bveil\b)/.test(sig))continue;
       var c=getComputedStyle(e); if(c.display==='none'||c.visibility==='hidden'||c.opacity==='0')continue;
@@ -775,6 +780,7 @@
 
   /* مربع الطقس في الهيدر: نفس مقاس وشكل زرار المنيو والكاميرا بالظبط */
   function hdrTemp(){
+    if(pillHdr())return;
     var tp=document.querySelector('header.hg .hg-temp,.hg-bar>.hg-temp'); if(!tp)return;
     var st={'width':'36px','min-width':'36px','height':'36px','border-radius':'11px','padding':'0','flex':'0 0 36px',
       'font-size':'12.5px','font-weight':'900','line-height':'1','background-color':'rgba(255,255,255,.13)',

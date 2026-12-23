@@ -1,0 +1,190 @@
+/* ===== أشكال هيدر بديلة (٣ تخطيطات) — للمعاينة والاختيار =====
+   التفعيل: <html data-hgv="a"> أو "b" أو "c"
+   اللوجو: logo-2026-light-800.png (حروف فاتحة تقرأ على الأخضر الغامق)
+   الهوية: أخضر غامق زجاجي + لمسة دهبي (#C8A24A / #F3DCA4). مفيش زينة زيادة.
+*/
+
+/* ---------- مشترك: أزرار الأدوات على الزجاج الغامق ---------- */
+html[data-hgv] header.hg .hg-bar{position:relative!important}
+html[data-hgv] header.hg .hg-bar .hg-menu,
+html[data-hgv] header.hg .hg-bar .hg-cam,
+html[data-hgv] header.hg .hg-bar .hg-temp{
+  width:34px!important;height:34px!important;min-width:34px!important;flex:0 0 34px!important;
+  padding:0!important;border-radius:10px!important;
+  background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.30)!important;
+  color:#fff!important;-webkit-text-fill-color:#fff!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  text-shadow:none!important;box-shadow:none!important}
+html[data-hgv] header.hg .hg-bar .hg-temp{
+  min-width:44px!important;flex:0 0 auto!important;font-size:11.5px!important;font-weight:900!important;
+  letter-spacing:.3px!important;text-shadow:0 1px 3px rgba(0,0,0,.5)!important}
+html[data-hgv] header.hg .hg-bar .hg-menu svg,
+html[data-hgv] header.hg .hg-bar .hg-cam svg{
+  width:16px!important;height:16px!important;stroke:#fff!important;fill:none!important}
+html[data-hgv] header.hg .hg-bar .hg-lang{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;
+  height:34px!important;padding:0 10px!important;border-radius:10px!important;flex:0 0 auto!important;
+  background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.30)!important;
+  color:#fff!important;font-size:11.5px!important;font-weight:900!important;letter-spacing:.6px!important;
+  text-decoration:none!important;text-shadow:none!important}
+html[data-hgv] header.hg .hg-bar .hg-lang svg{width:14px!important;height:14px!important;stroke:#fff!important;fill:none!important;stroke-width:1.7!important}
+html[data-hgv] header.hg .hg-bar .hg-lang b{color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:11.5px!important;font-weight:900!important}
+html[data-hgv] header.hg .hg-bar .hg-cta{display:none!important}
+html[data-hgv] header.hg .hg-bar .hg-div{display:none!important}
+html[data-hgv] header.hg .hg-bar .hg-ic{display:none!important}
+html[data-hgv] header.hg .hg-bar .hg-back{display:none!important}
+html[data-hgv] header.hg .hg-nav{display:none!important}
+html[data-hgv] header.hg .hg-logo .hg-ln i,
+html[data-hgv] header.hg .hg-logo .hg-ln u{display:none!important}
+html[data-hgv] header.hg .hg-logo img.hg-lm{filter:none!important;box-shadow:none!important;background:transparent!important;border:0!important;padding:0!important;border-radius:0!important}
+
+@media(max-width:640px){
+  html[data-hgv] header.hg .hg-bar .hg-menu,
+  html[data-hgv] header.hg .hg-bar .hg-cam{width:30px!important;height:30px!important;min-width:30px!important;flex-basis:30px!important;border-radius:9px!important}
+  html[data-hgv] header.hg .hg-bar .hg-menu svg,
+  html[data-hgv] header.hg .hg-bar .hg-cam svg{width:15px!important;height:15px!important}
+  html[data-hgv] header.hg .hg-bar .hg-temp{min-width:38px!important;height:30px!important;font-size:10.5px!important;border-radius:9px!important}
+  html[data-hgv] header.hg .hg-bar .hg-lang{height:30px!important;padding:0 8px!important;font-size:10.5px!important;border-radius:9px!important}
+  html[data-hgv] header.hg .hg-bar .hg-lang svg{width:13px!important;height:13px!important}
+  html[data-hgv] header.hg .hg-bar .hg-lang b{font-size:10.5px!important}
+}
+
+/* =====================================================================
+   (أ) سطر واحد: اللوجو أقصى اليمين وتحته سطر صغير «أجرو تيك جروب»،
+       والأدوات (منيو/طقس/كاميرا/EN) على الشمال في نفس الشريط.
+   ===================================================================== */
+html[data-hgv="a"] header.hg .hg-bar{
+  height:100px!important;min-height:100px!important;padding:8px 20px!important;
+  gap:8px!important;flex-wrap:nowrap!important;align-items:center!important}
+html[data-hgv="a"] header.hg .hg-bar .hg-menu{order:1!important}
+html[data-hgv="a"] header.hg .hg-bar .hg-temp{order:2!important}
+html[data-hgv="a"] header.hg .hg-bar .hg-cam{order:3!important}
+html[data-hgv="a"] header.hg .hg-bar .hg-lang{order:4!important}
+html[data-hgv="a"] header.hg .hg-logo{
+  order:20!important;margin:0 0 0 auto!important;flex:0 0 auto!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:4px!important;direction:ltr!important}
+html[data-hgv="a"] header.hg .hg-logo img.hg-lm{order:-1!important;height:62px!important;width:auto!important;align-self:center!important}
+html[data-hgv="a"] header.hg .hg-logo .hg-ln{order:2!important;display:block!important;align-self:center!important;text-align:center!important}
+html[data-hgv="a"] header.hg .hg-logo .hg-ln b{
+  font-family:'CairoBrand',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif!important;
+  font-size:13px!important;font-weight:700!important;letter-spacing:.1px!important;line-height:1.1!important;
+  color:#F7F5EE!important;-webkit-text-fill-color:#F7F5EE!important;text-shadow:0 1px 3px rgba(0,0,0,.7)!important}
+@media(max-width:900px){
+  html[data-hgv="a"] header.hg .hg-bar{height:86px!important;min-height:86px!important;padding:6px 12px!important}
+  html[data-hgv="a"] header.hg .hg-logo img.hg-lm{height:56px!important}
+  html[data-hgv="a"] header.hg .hg-logo .hg-ln b{font-size:12px!important}
+}
+@media(max-width:640px){
+  html[data-hgv="a"] header.hg .hg-bar{height:78px!important;min-height:78px!important;padding:5px 9px!important;gap:5px!important}
+  html[data-hgv="a"] header.hg .hg-logo img.hg-lm{height:50px!important}
+  html[data-hgv="a"] header.hg .hg-logo .hg-ln b{font-size:10.5px!important}
+  html[data-hgv="a"] header.hg .hg-logo{gap:3px!important}
+}
+
+/* =====================================================================
+   (ب) هيدر طبقتين: فوق اللوجو يمين و«أجرو تيك جروب» بخط عربي كبير شمال،
+       وتحت شريط رفيع فيه المنيو والأدوات. الطبقة العليا بتفضل مع السكرول.
+   ===================================================================== */
+html[data-hgv="b"] header.hg .hg-bar{
+  width:100%!important;max-width:none!important;margin:0!important;border-radius:0!important;
+  height:auto!important;min-height:0!important;
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;
+  padding:0 22px 10px!important;row-gap:0!important;
+  background:linear-gradient(180deg,rgba(9,42,31,.96) 0%,rgba(6,30,22,.94) 100%)!important;
+  border:0!important;border-bottom:1px solid rgba(200,162,74,.30)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.2)!important;backdrop-filter:blur(18px) saturate(1.2)!important;
+  box-shadow:0 16px 36px -26px rgba(0,0,0,.9)!important}
+html[data-hgv="b"] header.hg .hg-logo{
+  order:1!important;flex:1 1 100%!important;width:100%!important;
+  display:flex!important;justify-content:space-between!important;align-items:center!important;
+  margin:0!important;padding:12px 0 10px!important;gap:16px!important;direction:ltr!important}
+html[data-hgv="b"] header.hg .hg-logo .hg-ln{order:1!important;display:block!important;text-align:right!important}
+html[data-hgv="b"] header.hg .hg-logo img.hg-lm{order:2!important;height:74px!important;width:auto!important}
+html[data-hgv="b"] header.hg .hg-logo .hg-ln b{
+  font-family:'CairoBrand',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif!important;
+  font-size:34px!important;font-weight:700!important;line-height:1.15!important;white-space:nowrap!important;
+  color:#F7F5EE!important;-webkit-text-fill-color:#F7F5EE!important;text-shadow:0 2px 8px rgba(0,0,0,.55)!important}
+html[data-hgv="b"] header.hg .hg-bar .hg-menu{order:10!important}
+html[data-hgv="b"] header.hg .hg-bar .hg-temp{order:11!important}
+html[data-hgv="b"] header.hg .hg-bar .hg-cam{order:12!important}
+html[data-hgv="b"] header.hg .hg-bar .hg-lang{order:13!important}
+html[data-hgv="b"] header.hg .hg-bar::before{
+  content:""!important;display:block!important;position:absolute!important;
+  left:0!important;right:0!important;bottom:44px!important;height:1px!important;
+  background:linear-gradient(90deg,rgba(200,162,74,0),rgba(200,162,74,.55) 30%,rgba(200,162,74,.55) 70%,rgba(200,162,74,0))!important;
+  pointer-events:none!important}
+@media(max-width:900px){
+  html[data-hgv="b"] header.hg .hg-logo{padding:10px 0 8px!important}
+  html[data-hgv="b"] header.hg .hg-logo img.hg-lm{height:58px!important}
+  html[data-hgv="b"] header.hg .hg-logo .hg-ln b{font-size:24px!important}
+}
+@media(max-width:640px){
+  html[data-hgv="b"] header.hg .hg-bar{padding:0 12px 8px!important}
+  html[data-hgv="b"] header.hg .hg-logo{padding:8px 0 7px!important;gap:8px!important}
+  html[data-hgv="b"] header.hg .hg-logo img.hg-lm{height:48px!important}
+  html[data-hgv="b"] header.hg .hg-logo .hg-ln b{font-size:17px!important}
+  html[data-hgv="b"] header.hg .hg-bar::before{bottom:38px!important}
+}
+
+/* =====================================================================
+   (ج) اللوجو والاسم في نص الهيدر، الأدوات على الجنبين،
+       والمنيو في سطر تحته — أوسع وأفخم.
+   ===================================================================== */
+html[data-hgv="c"] header.hg .hg-bar{
+  width:100%!important;max-width:none!important;margin:0!important;border-radius:0!important;
+  height:auto!important;min-height:0!important;
+  display:flex!important;flex-wrap:wrap!important;align-items:center!important;justify-content:flex-start!important;
+  padding:0 26px!important;row-gap:0!important;
+  background:linear-gradient(180deg,rgba(8,38,28,.95) 0%,rgba(5,26,19,.93) 100%)!important;
+  border:0!important;border-bottom:1px solid rgba(200,162,74,.26)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.2)!important;backdrop-filter:blur(18px) saturate(1.2)!important;
+  box-shadow:0 16px 36px -26px rgba(0,0,0,.9)!important}
+html[data-hgv="c"] header.hg .hg-bar::before{
+  content:""!important;display:block!important;order:4!important;width:0!important;height:104px!important;flex:0 0 auto!important}
+html[data-hgv="c"] header.hg .hg-bar .hg-menu{order:1!important}
+html[data-hgv="c"] header.hg .hg-bar .hg-temp{order:2!important}
+html[data-hgv="c"] header.hg .hg-bar .hg-cam{order:3!important}
+html[data-hgv="c"] header.hg .hg-bar .hg-lang{order:9!important;margin-left:auto!important}
+html[data-hgv="c"] header.hg .hg-logo{
+  order:5!important;position:absolute!important;left:50%!important;top:52px!important;
+  transform:translate(-50%,-50%)!important;margin:0!important;
+  display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+  gap:6px!important;direction:ltr!important}
+html[data-hgv="c"] header.hg .hg-logo img.hg-lm{order:-1!important;height:70px!important;width:auto!important;align-self:center!important}
+html[data-hgv="c"] header.hg .hg-logo .hg-ln{order:2!important;display:block!important;align-self:center!important;text-align:center!important}
+html[data-hgv="c"] header.hg .hg-logo .hg-ln b{
+  font-family:'CairoBrand',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif!important;
+  font-size:15px!important;font-weight:700!important;line-height:1.1!important;letter-spacing:.2px!important;
+  color:#F7F5EE!important;-webkit-text-fill-color:#F7F5EE!important;text-shadow:0 1px 4px rgba(0,0,0,.7)!important}
+html[data-hgv="c"] header.hg .hg-nav{
+  display:flex!important;order:20!important;flex:1 1 100%!important;width:100%!important;
+  justify-content:center!important;align-items:center!important;gap:2px!important;margin:0!important;
+  height:44px!important;border-top:1px solid rgba(255,255,255,.10)!important}
+html[data-hgv="c"] header.hg .hg-nav a{
+  color:rgba(255,255,255,.92)!important;-webkit-text-fill-color:rgba(255,255,255,.92)!important;
+  font-size:13px!important;font-weight:700!important;padding:7px 15px!important;border-radius:8px!important;
+  background:transparent!important;text-shadow:0 1px 3px rgba(0,0,0,.5)!important;white-space:nowrap!important}
+html[data-hgv="c"] header.hg .hg-nav a:hover{background:rgba(255,255,255,.10)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+html[data-hgv="c"] header.hg .hg-nav a.on{
+  color:#F3DCA4!important;-webkit-text-fill-color:#F3DCA4!important;background-image:none!important}
+html[data-hgv="c"] header.hg .hg-nav a.on:after{
+  content:""!important;position:absolute!important;inset-inline:14px!important;bottom:1px!important;
+  height:2px!important;border-radius:2px!important;background:#C8A24A!important}
+@media(max-width:900px){
+  html[data-hgv="c"] header.hg .hg-bar{padding:0 16px!important}
+  html[data-hgv="c"] header.hg .hg-bar::before{height:86px!important}
+  html[data-hgv="c"] header.hg .hg-logo{top:43px!important}
+  html[data-hgv="c"] header.hg .hg-logo img.hg-lm{height:58px!important}
+  html[data-hgv="c"] header.hg .hg-logo .hg-ln b{font-size:13px!important}
+  html[data-hgv="c"] header.hg .hg-nav a{font-size:12px!important;padding:6px 10px!important}
+}
+@media(max-width:640px){
+  html[data-hgv="c"] header.hg .hg-bar{padding:0 10px!important}
+  html[data-hgv="c"] header.hg .hg-bar::before{height:78px!important}
+  html[data-hgv="c"] header.hg .hg-logo{top:39px!important;gap:4px!important}
+  html[data-hgv="c"] header.hg .hg-logo img.hg-lm{height:50px!important}
+  html[data-hgv="c"] header.hg .hg-logo .hg-ln b{font-size:11px!important}
+  html[data-hgv="c"] header.hg .hg-nav{height:40px!important;justify-content:flex-start!important;flex-wrap:nowrap!important;overflow-x:auto!important;-webkit-overflow-scrolling:touch!important;padding:0 2px!important}
+  html[data-hgv="c"] header.hg .hg-nav a{font-size:11.5px!important;padding:6px 9px!important}
+}

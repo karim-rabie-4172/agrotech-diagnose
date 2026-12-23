@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="g1" cx="22%" cy="18%" r="75%">
+      <stop offset="0%" stop-color="#124a34"/><stop offset="55%" stop-color="#0a2a1e"/><stop offset="100%" stop-color="#04120c"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="82%" cy="72%" r="60%">
+      <stop offset="0%" stop-color="#1b5c3f" stop-opacity=".85"/><stop offset="100%" stop-color="#04120c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f3dca4" stop-opacity=".95"/><stop offset="100%" stop-color="#c9a227" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hex" width="86" height="74.5" patternUnits="userSpaceOnUse" patternTransform="rotate(8)">
+      <path d="M43 0 L86 24.8 L86 49.7 L43 74.5 L0 49.7 L0 24.8 Z" fill="none" stroke="#7fe0b0" stroke-opacity=".10" stroke-width="1.2"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04120c" stop-opacity=".15"/><stop offset="100%" stop-color="#04120c" stop-opacity=".85"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#g1)"/>
+  <rect width="1600" height="900" fill="url(#g2)"/>
+  <rect width="1600" height="900" fill="url(#hex)"/>
+
+  <!-- شبكة جزيئات -->
+  <g stroke="#9df0c6" stroke-opacity=".22" stroke-width="1.6" fill="none">
+    <path d="M210 300 L330 232 L450 300 L450 436 L330 504 L210 436 Z"/>
+    <path d="M330 232 L330 168"/>
+    <path d="M450 300 L560 236"/>
+    <path d="M1240 610 L1360 542 L1480 610 L1480 746 L1360 814 L1240 746 Z"/>
+    <path d="M1240 610 L1130 546"/>
+    <path d="M960 210 L1060 268 L1060 384 L960 442 L860 384 L860 268 Z"/>
+    <path d="M960 442 L960 520"/>
+    <path d="M1060 384 L1160 330"/>
+  </g>
+
+  <!-- عُقد -->
+  <g>
+    <circle cx="330" cy="232" r="9" fill="#c9a227" fill-opacity=".9"/>
+    <circle cx="450" cy="300" r="7" fill="#9df0c6" fill-opacity=".8"/>
+    <circle cx="210" cy="436" r="7" fill="#9df0c6" fill-opacity=".65"/>
+    <circle cx="1360" cy="542" r="10" fill="#c9a227" fill-opacity=".9"/>
+    <circle cx="1480" cy="746" r="7" fill="#9df0c6" fill-opacity=".7"/>
+    <circle cx="960" cy="210" r="8" fill="#9df0c6" fill-opacity=".85"/>
+    <circle cx="860" cy="384" r="7" fill="#c9a227" fill-opacity=".75"/>
+    <circle cx="1060" cy="384" r="6" fill="#9df0c6" fill-opacity=".6"/>
+  </g>
+
+  <!-- توهجات -->
+  <circle cx="330" cy="300" r="190" fill="url(#gold)" opacity=".18"/>
+  <circle cx="1330" cy="640" r="230" fill="url(#gold)" opacity=".14"/>
+  <circle cx="980" cy="300" r="150" fill="#7fe0b0" opacity=".07"/>
+
+  <!-- فقاعات -->
+  <g fill="#bff5d8" fill-opacity=".10">
+    <circle cx="180" cy="700" r="26"/><circle cx="250" cy="760" r="14"/>
+    <circle cx="700" cy="150" r="18"/><circle cx="760" cy="205" r="9"/>
+    <circle cx="1180" cy="180" r="22"/><circle cx="1230" cy="240" r="11"/>
+    <circle cx="560" cy="640" r="16"/><circle cx="1420" cy="330" r="13"/>
+  </g>
+
+  <rect width="1600" height="900" fill="url(#fade)"/>
+</svg>
