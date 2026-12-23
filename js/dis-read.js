@@ -20,8 +20,6 @@
         break;
       }
       body.setAttribute('data-dis','1');
-      var p=body.parentElement;
-      while(p && p!==document.body){ if(p.classList && (p.classList.contains('sp-card')||p.classList.contains('t-fold'))) p.classList.add('dis-glass'); p=p.parentElement; }
     }
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();

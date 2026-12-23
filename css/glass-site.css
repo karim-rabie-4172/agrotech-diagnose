@@ -240,20 +240,13 @@ header.hg .hg-bar>.hg-temp{
 .ct-rows.sp-rows{max-height:none !important;overflow:visible !important;-webkit-mask-image:none !important;mask-image:none !important}
 
 
-/* == كارت الأمراض زجاج شفاف زي باقي الموقع == */
-.ct-rows.sp-rows{background:linear-gradient(160deg,rgba(255,255,255,.13),rgba(255,255,255,.05)) !important;
- border:1px solid rgba(255,255,255,.34) !important;
- -webkit-backdrop-filter:blur(30px) saturate(1.35) !important;backdrop-filter:blur(30px) saturate(1.35) !important;
- box-shadow:inset 0 1px 0 rgba(255,255,255,.32),0 12px 34px rgba(0,0,0,.16) !important}
-.ct-rows.sp-rows .ct-row{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.035)) !important;
- border:1px solid rgba(255,255,255,.30) !important;
+/* == كارت المرض بنفس زجاج كارت الهيرو (aghero-copy) بالحرف == */
+.ct-rows.sp-rows .ct-row{background-color:rgba(6,26,19,.46) !important;background-image:none !important;
  -webkit-backdrop-filter:blur(18px) saturate(1.25) !important;backdrop-filter:blur(18px) saturate(1.25) !important;
- box-shadow:inset 0 1px 0 rgba(255,255,255,.24) !important}
-.ct-rows.sp-rows .ct-body{background:rgba(255,255,255,.04) !important;-webkit-backdrop-filter:blur(12px) !important;backdrop-filter:blur(12px) !important}
-.ct-rows.sp-rows .am-media{background:rgba(255,255,255,.07) !important}
-.ct-rows.sp-rows .ct-f{background:rgba(255,255,255,.07) !important;border:1px solid rgba(255,255,255,.22) !important}
-.ct-rows.sp-rows .ct-body{text-shadow:0 1px 4px rgba(0,0,0,.75)}
-.ct-rows.sp-rows .ct-t b{color:#fff !important;text-shadow:0 1px 3px rgba(0,0,0,.6)}
-.sp-card.dis-glass{background:rgba(255,255,255,.06) !important;border:1px solid rgba(255,255,255,.26) !important;
- -webkit-backdrop-filter:blur(26px) saturate(1.25) !important;backdrop-filter:blur(26px) saturate(1.25) !important}
-.t-fold.dis-glass{background:rgba(255,255,255,.03) !important}
+ border:1px solid rgba(255,255,255,.20) !important;border-radius:20px !important;
+ box-shadow:0 22px 54px -32px rgba(0,0,0,.85),inset 0 1px 0 rgba(255,255,255,.16) !important}
+/* الكروت الداخلية (المواد الفعالة) نفس عائلة الزجاج بدرجة أهدى */
+.ct-rows.sp-rows .ct-rows .ct-row{background-color:rgba(6,26,19,.34) !important;
+ -webkit-backdrop-filter:blur(14px) saturate(1.2) !important;backdrop-filter:blur(14px) saturate(1.2) !important;
+ border:1px solid rgba(255,255,255,.16) !important;border-radius:16px !important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.12) !important}
