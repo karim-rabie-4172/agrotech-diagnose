@@ -1,0 +1,41 @@
+/* ===== ترتيب الهيدر: منيو → طقس → كاميرا → لوجو أقصى اليمين ===== */
+.hg-bar{direction:ltr!important;display:flex!important;align-items:center!important;gap:10px!important;flex-wrap:nowrap!important}
+.hg-bar>.hg-tools{display:contents!important}
+.hg-bar .hg-menu{order:1!important}
+.hg-bar>.hg-temp{order:2!important;margin:0!important;width:36px!important;min-width:36px!important;height:36px!important;
+ padding:0!important;border-radius:11px!important;flex:0 0 36px!important;
+ display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ background:rgba(255,255,255,.13)!important;border:1px solid rgba(255,255,255,.3)!important;
+ color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:12.5px!important;font-weight:900!important;
+ line-height:1!important;text-shadow:0 1px 4px rgba(0,0,0,.6)!important;
+ -webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.hg-bar .hg-cam{order:3!important}
+.hg-bar .hg-cta{order:4!important}
+.hg-bar .hg-lang{order:5!important}
+.hg-bar .hg-div{order:6!important}
+.hg-bar>.hg-logo{order:9!important;margin-inline-start:auto!important;margin-inline-end:0!important}
+.hg-bar .hg-menu,.hg-bar .hg-cam,.hg-bar .hg-mini{width:36px!important;height:36px!important;flex:0 0 36px!important;border-radius:11px!important}
+.hg-bar .hg-menu svg,.hg-bar .hg-cam svg{width:17px!important;height:17px!important}
+/* البحث مش في صف الهيدر خالص، والسهم بينزل لصف البحث */
+.hg-bar .hg-ic{display:none!important}
+.hg-bar .hg-back{display:none!important}
+
+/* ===== صف البحث: شريط البحث + زر الرجوع على يمينه ===== */
+.ats-card{display:flex!important;align-items:center!important;gap:8px!important}
+.ats-card>.ats-lbl{flex:1 1 auto!important;margin:0!important}
+.ats-card>.ats-back{order:-1!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;
+ width:38px!important;height:38px!important;flex:0 0 38px!important;border-radius:12px!important;
+ background:rgba(6,26,19,.30)!important;border:1px solid rgba(255,255,255,.26)!important;color:#fff!important;
+ -webkit-backdrop-filter:blur(26px) saturate(1.3)!important;backdrop-filter:blur(26px) saturate(1.3)!important}
+.ats-card>.ats-back svg{width:16px!important;height:16px!important;stroke:#fff!important}
+
+/* ===== شريط البحث في آخر الهيرو، متمركز على حده السفلي ===== */
+.ats-wrap.ats-inhero{position:absolute!important;left:50%!important;right:auto!important;top:auto!important;bottom:0!important;
+ width:min(1180px,94vw)!important;max-width:min(1180px,94vw)!important;margin:0!important;padding:0!important;
+ transform:translate(-50%,50%)!important;z-index:880!important;background:transparent!important;box-shadow:none!important}
+.ats-wrap.ats-inhero .ats-card{border-radius:16px!important;background:rgba(6,26,19,.42)!important;
+ -webkit-backdrop-filter:blur(26px) saturate(1.3)!important;backdrop-filter:blur(26px) saturate(1.3)!important;
+ border:1px solid rgba(255,255,255,.26)!important;box-shadow:0 18px 44px -30px rgba(0,0,0,.85)!important;
+ padding:8px 10px!important}
+.aghero,.hero{padding-bottom:56px!important;margin-bottom:16px!important}
+.hero{position:relative!important}

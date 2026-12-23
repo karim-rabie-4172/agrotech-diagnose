@@ -87,6 +87,13 @@
       +'<div class="ats-box" id="ats-box" hidden><div id="ats-res"></div><p class="ats-st" id="ats-st" style="margin:6px 8px;font-size:12px">اكتب حرفين على الأقل — عربي أو إنجليزي.</p></div>';
     if(host.parentNode) host.parentNode.insertBefore(wrap,host.nextSibling); else document.body.insertBefore(wrap,document.body.firstChild);
 
+    /* البحث في آخر الهيرو، متمركز على حده السفلي */
+    var heroEl=document.querySelector('.aghero,.ph-hero,.page-hero,.hero'), inHero=false;
+    if(heroEl){ wrap.classList.add('ats-inhero'); heroEl.appendChild(wrap); inHero=true; }
+    /* زر الرجوع على يمين شريط البحث */
+    var bk=document.querySelector('.hg-back');
+    if(bk){ bk.classList.add('ats-back'); var card0=wrap.querySelector('.ats-card'); if(card0) card0.insertBefore(bk,card0.firstChild); }
+
     var ph=document.createElement('div'); ph.className='ats-ph';
     if(wrap.parentNode) wrap.parentNode.insertBefore(ph,wrap);
     function hoist(){
@@ -99,6 +106,7 @@
 
     var fixed=false;
     function run(){
+      if(inHero){ ph.style.display='none'; ph.style.height='0px'; wrap.classList.remove('fixed'); return; }
       var top=topOffset();
       document.documentElement.style.setProperty('--ats-top',top+'px');
       var nat=fixed?ph.getBoundingClientRect().top:wrap.getBoundingClientRect().top;

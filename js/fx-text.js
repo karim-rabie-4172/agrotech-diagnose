@@ -772,7 +772,19 @@
     });
   }
 
-  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();homeSlim();drawerGlass();surfaceText();stuckBar();brightSolid();finalGlass()}
+
+  /* مربع الطقس في الهيدر: نفس مقاس وشكل زرار المنيو والكاميرا بالظبط */
+  function hdrTemp(){
+    var tp=document.querySelector('header.hg .hg-temp,.hg-bar>.hg-temp'); if(!tp)return;
+    var st={'width':'36px','min-width':'36px','height':'36px','border-radius':'11px','padding':'0','flex':'0 0 36px',
+      'font-size':'12.5px','font-weight':'900','line-height':'1','background-color':'rgba(255,255,255,.13)',
+      'border':'1px solid rgba(255,255,255,.3)','color':'#fff','-webkit-text-fill-color':'#fff',
+      'text-shadow':'0 1px 4px rgba(0,0,0,.6)','display':'inline-flex','align-items':'center','justify-content':'center',
+      'backdrop-filter':'none','-webkit-backdrop-filter':'none'};
+    for(var k in st) tp.style.setProperty(k,st[k],'important');
+  }
+
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();homeSlim();drawerGlass();surfaceText();stuckBar();brightSolid();finalGlass();hdrTemp()}
   all();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
   setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);

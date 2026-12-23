@@ -31,6 +31,9 @@
     w.setAttribute('aria-label','درجة الحرارة الآن'); w.title='درجة الحرارة الآن'; w.textContent='—°';
     frag.appendChild(w);
     t.appendChild(frag);
+    /* زرار الرجوع بينزل جنب شريط البحث على اليمين */
+    var _card=document.querySelector('.ats-card'), _bk2=t.querySelector('.hg-back');
+    if(_card&&_bk2){ _bk2.classList.add('ats-back'); _card.insertBefore(_bk2,_card.firstChild); }
     /* زرار الرجوع جنب زرار البحث بالظبط */
     var _s=t.querySelector('.hg-ic[href*="search"]'), _b=t.querySelector('.hg-back');
     if(_s&&_b) t.insertBefore(_b,_s);
@@ -47,3 +50,6 @@
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
 })();
+/* زرار الرجوع: يتنقل لصف البحث على اليمين (بعد ما الصف يتعمل) */
+(function(){function place(){var c=document.querySelector('.ats-card'),b=document.querySelector('.hg-back');if(!c||!b||c.contains(b))return;b.classList.add('ats-back');c.insertBefore(b,c.firstChild);}
+[200,700,1500,2600,4000].forEach(function(t){setTimeout(place,t)});})();
