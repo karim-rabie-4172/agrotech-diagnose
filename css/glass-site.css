@@ -265,3 +265,16 @@ header.hg .hg-bar>.hg-temp{
 /* ما يغطّيش الهيدر الثابت عنوان الكارت (الهيدر ٥٧ + شريط البحث ٣٩ + ١٢ مسافة) */
 #all-amrad,.ct-row,#all-amrad .blk-h{scroll-margin-top:108px !important}
 #all-amrad{padding-top:14px}
+
+/* == قسم الأصناف: كارت زجاج زي باقي الكروت (سواء اللي جاي من الداتا أو الملفات) == */
+#varieties{background-color:rgba(6,26,19,.30) !important;background-image:none !important;
+ -webkit-backdrop-filter:blur(26px) saturate(1.3) !important;backdrop-filter:blur(26px) saturate(1.3) !important;
+ border:1px solid rgba(255,255,255,.26) !important;border-radius:18px !important;
+ padding:16px 18px !important;margin:14px 0 !important;box-shadow:0 18px 44px -30px rgba(0,0,0,.8) !important;
+ scroll-margin-top:108px !important}
+#varieties .v-h,#varieties .vrs-head h2{color:#fff !important;font-size:19px !important;font-weight:900 !important;margin:0 0 8px !important}
+#varieties .v-src,#varieties .vrs-note{color:#cfe3d6 !important;font-size:12.5px !important;line-height:1.8 !important}
+#varieties .v-src a{color:#f3dca4 !important}
+#varieties .v-list li,#varieties .vrs-list li{color:#fff !important;font-size:15px !important;line-height:1.9 !important;
+ margin:0 0 8px !important;text-shadow:0 1px 3px rgba(0,0,0,.65) !important}
+#varieties .vrs-cnt{background:rgba(255,255,255,.12) !important;color:#fff !important;border:1px solid rgba(255,255,255,.28) !important}
