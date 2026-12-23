@@ -701,7 +701,7 @@
       var e=all[i], t=e.tagName;
       if(e.dataset&&e.dataset.fxGlass==='1')continue;
       if(t==='IMG'||t==='SVG'||t==='VIDEO'||t==='CANVAS'||t==='INPUT'||t==='SELECT'||t==='TEXTAREA'||t==='BR'||t==='HR'||t==='OPTION')continue;
-      if(e.closest&&(e.closest('.shell-top')||e.closest('#hg-drawer')||e.closest('#fx-secbar')||e.closest('.ats-wrap')||e.closest('.ct-rows')))continue;
+      if(e.closest&&(e.closest('.shell-top')||e.closest('#hg-drawer')||e.closest('#fx-secbar')||e.closest('.ats-wrap')||e.closest('.ct-rows')||e.closest('.fx-skip')))continue;
       var sig=((e.id||'')+' '+(e.className||'').toString());
       if(/(fx-ps|gx-bg|ag-bg|hg-band|hd-band|aghero|hero-bg|hero-shade|\bscrim\b|\bshade\b|\bveil\b)/.test(sig))continue;
       var c=getComputedStyle(e); if(c.display==='none'||c.visibility==='hidden'||c.opacity==='0')continue;

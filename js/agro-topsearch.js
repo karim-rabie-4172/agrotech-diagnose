@@ -88,7 +88,7 @@
     if(host.parentNode) host.parentNode.insertBefore(wrap,host.nextSibling); else document.body.insertBefore(wrap,document.body.firstChild);
 
     /* البحث في آخر الهيرو، متمركز على حده السفلي */
-    var heroEl=document.querySelector('.aghero,.ph-hero,.page-hero,.hero'), inHero=false;
+    var heroEl=document.querySelector('.aghero,.ph-hero,.page-hero,.hero,.gt-hero'), inHero=false;
     if(heroEl){ wrap.classList.add('ats-inhero'); heroEl.appendChild(wrap); inHero=true; }
     /* زر الرجوع على يمين شريط البحث */
     var bk=document.querySelector('.hg-back');
