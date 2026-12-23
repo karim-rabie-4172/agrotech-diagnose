@@ -42,7 +42,14 @@
 .nut-more-wrap{text-align:center;margin:2px 0 22px}
 .nut-more{background:#0b2e22;color:#fff;border:0;border-radius:999px;padding:13px 28px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 10px 24px -18px rgba(11,46,34,.9)}
 .nut-more:active{transform:translateY(1px)}
-.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style>
+.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}
+/* إصلاح هيرو صفحة نقص العناصر: هوامش جانبية زي باقي الصفحات بدل ما النص يلزق في حرف الشاشة */
+.ph-hero{height:auto!important;min-height:calc(var(--ph-h) + 110px)!important;padding-bottom:120px!important;box-sizing:border-box!important}
+.ph-hero .pw{max-width:1180px!important;margin-inline:auto!important;padding-inline:30px!important;box-sizing:border-box!important;padding-bottom:0!important}
+.ph-hero .ph-lead,.ph-hero h1{max-width:100%!important}
+@media(max-width:860px){.ph-hero .pw{padding-inline:18px!important}}
+@media(max-width:420px){.ph-hero .pw{padding-inline:14px!important}}
+</style>
 <link rel="stylesheet" href="shop.css">
 <link rel="stylesheet" href="shell-fix.css">
 <link rel="stylesheet" href="shell.css?v=2">
@@ -310,7 +317,8 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   function esc(s){return (s||'').toString().replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   fetch('data/nutrients.json?v=567').then(function(r){return r.json()}).then(function(list){
     list.sort(function(a,b){return a.order-b.order});
-    document.getElementById('nut-index').innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
+    var _ix=document.getElementById('nut-index');
+    if(_ix) _ix.innerHTML=list.map(function(n){return '<a href="#n-'+n.key+'">'+esc(n.name)+'</a>'}).join('');
     document.getElementById('nut-list').innerHTML=list.map(function(n){
       var imgs=(n.images||[]).map(function(im){
         return '<figure class="nut-fig"><img src="'+esc(im.src)+'" alt="'+esc(im.alt||('أعراض نقص '+n.name))+'" loading="lazy" decoding="async">'
