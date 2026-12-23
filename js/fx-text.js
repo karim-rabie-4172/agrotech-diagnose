@@ -733,7 +733,7 @@
 
   /* == آخر باس: كروت الموقع كلها زجاج غامق ٣٠٪ + blur 26 + نص أبيض (مع استثناءات البرتقالي والذهبي) == */
   function finalGlass(){
-    var SEL='.fx-named,.fx-g30,.gal-card,.card,.lnk,.pg-card,.step,.stp-step,.calc-card,.sl-row,.t-fold,.sec,.box,.thumb,.faq-item,.plan-row,.cal-prod,.am-tr';
+    var SEL='.fx-named,.fx-g30,.gal-card,.card,.lnk,.pg-card,.step,.stp-step,.calc-card,.sl-row,.t-fold,.sec,.box,.thumb,.faq-item,.plan-row,.cal-prod,.am-tr,.nv-b';
     var SKIP='header,.hd,.hg,#hg-drawer,.hg-band,.aghero-shade,.fx-ps,.fr-badge,.frac,.chip,.g-chip,.gold,.gold-chip,.btn-o,.btn-orange,.actives-badge,.k-badge';
     function warm(el){ /* برتقالي/ذهبي مصمت: نسيبه زي ما هو */
       var m=getComputedStyle(el).backgroundColor.match(/[\d.]+/g); if(!m||m.length<3) return false;
