@@ -14,7 +14,9 @@
     +'.hg-mini.hg-temp{width:auto;min-width:46px;padding:0 8px;font-size:12px}'
     +'@media(max-width:1120px){.hg-mini{width:34px;height:34px;border-radius:10px}.hg-mini svg{width:16px;height:16px}'
     +'.hg-mini.hg-temp{min-width:42px;padding:0 6px;font-size:11px}}'
-    +'@media(max-width:420px){.hg-mini{width:29px;height:29px;border-radius:9px}.hg-mini svg{width:14px;height:14px}.hg-mini.hg-temp{min-width:34px;padding:0 4px;font-size:10px}.hg-tools{gap:4px!important}}';
+    +'@media(max-width:420px){.hg-mini{width:29px;height:29px;border-radius:9px}.hg-mini svg{width:14px;height:14px}.hg-mini.hg-temp{min-width:34px;padding:0 4px;font-size:10px}.hg-tools{gap:4px!important}}'
+    /* واتساب والمساعد جوّه مجموعة المنيو/الكاميرا/الحرارة — بين الكاميرا والحرارة */
+    +'body header.hg .hg-wa{order:7!important}body header.hg .hg-ai{order:7!important}';
   function add(){
     var t=document.querySelector('header.hg .hg-tools'); if(!t||t.querySelector('.hg-mini')) return;
     var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
@@ -70,6 +72,15 @@
     /* زرار الرجوع جنب زرار البحث بالظبط */
     var _s=t.querySelector('.hg-ic[href*="search"]'), _b=t.querySelector('.hg-back');
     if(_s&&_b) t.insertBefore(_b,_s);
+    /* حط واتساب والمساعد في نفس مجموعة المنيو والكاميرا والحرارة (شمال)، مش جنب اللوجو */
+    try{
+      var _tmp=t.querySelector('.hg-temp')||document.querySelector('header.hg .hg-temp');
+      if(_tmp&&_tmp.parentElement){ var _par=_tmp.parentElement;
+        _par.insertBefore(ai,_tmp.nextSibling); _par.insertBefore(wa,ai); }
+      /* الترتيب المرئي في الهيدر بيجي من CSS order: نحطهم بين الكاميرا والحرارة */
+      wa.style.setProperty('order','7.7','important');
+      ai.style.setProperty('order','7.4','important');
+    }catch(e){}
     var K='agrotech.mini.temp', TTL=30*60*1000;
     try{
       var raw=localStorage.getItem(K), o=raw?JSON.parse(raw):null;
