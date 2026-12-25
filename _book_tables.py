@@ -31,6 +31,9 @@ CSS = ('<style class="rb-css">'
        '</style>')
 
 
+NA = 'غير مذكور في الكتاب'
+
+
 def esc(s):
     return (s or '').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 
@@ -44,14 +47,20 @@ def block(card):
     LIMIT = 8
     for n, r in enumerate(rows):
         phi = r.get('phi')
-        phi = ('%s يوم' % phi) if str(phi).isdigit() else (phi or 'غير مذكور في الصفحة')
+        phi = ('%s يوم' % phi) if str(phi).isdigit() else (phi or NA)
+        rate = (r.get('rate') or '').strip() or NA
+        trade = (r.get('trade') or '').strip()
+        trade = NA if trade in ('', '—') else trade
+        reg = str(r.get('reg_no') or '').strip() or NA
+        act = (r.get('actives_ar') or r.get('actives') or '').strip()
+        act = NA if act in ('', '—') else act
         trs.append('<tr%s><td class="rb-a" data-l="المادة الفعالة">%s</td>'
                    '<td class="rb-trade" data-l="المستحضر">%s</td><td data-l="التركيبة">%s</td>'
                    '<td data-l="المعدل">%s</td><td data-l="فترة الأمان">%s</td>'
                    '<td data-l="رقم التسجيل">%s</td></tr>'
                    % (' class="rb-more" style="display:none"' if n >= LIMIT else '',
-                      esc(r.get('actives_ar') or r.get('actives')), esc(r.get('trade')),
-                      esc(r.get('form')), esc(r.get('rate')), esc(phi), esc(r.get('reg_no') or '—')))
+                      esc(act), esc(trade),
+                      esc(r.get('form') or NA), esc(rate), esc(phi), esc(reg)))
     exp = ''
     if len(rows) > LIMIT:
         exp = ('<button type="button" class="rb-exp" onclick="var t=this.previousElementSibling;'
@@ -83,6 +92,10 @@ def end_of_div(s, start):
 def patch(path, cards):
     """يحط جدول الكتاب قبل الجدول القديم ويسمّي القديم «جداول سابقة» — إدخال بس، مفيش أي حذف."""
     s = io.open(path, encoding='utf-8').read()
+    # نظافة: نشيل أي بلوك اتحط قبل كده ونرجّع العنوان القديم
+    s = re.sub(r'<h4>المواد الفعالة — توصيات لجنة المبيدات ٢٠٢٦</h4>.*?</p>', '', s, flags=re.S)
+    s = s.replace('<h4 class="rb-oldh">المواد الفعالة — جداول سابقة (محفوظة زي ما هي للمراجعة)</h4>',
+                  '<h4>المواد الفعالة</h4>')
     orig = s
     done = []
     for c in cards:
