@@ -410,3 +410,16 @@ html body .ats-wrap .ats-go{
   border-inline-start:1px solid rgba(255,255,255,.36)!important;
   flex:0 0 auto!important;
 }
+
+/* == لوجو أوضح وأكبر سنة صغيرة (كريم ٢٥ ديسمبر ٩:٣٣ م) == */
+html body header.hg .hg-logo img.hg-lm{
+  height:90px!important;width:auto!important;max-height:none!important;max-width:none!important;
+  filter:drop-shadow(0 2px 4px rgba(0,0,0,.55)) drop-shadow(0 0 1px rgba(255,255,255,.40)) contrast(1.07) saturate(1.06)!important;
+  opacity:1!important;
+}
+@media(max-width:760px){
+  html body header.hg .hg-logo img.hg-lm{
+    height:36px!important;width:auto!important;max-width:none!important;max-height:none!important;
+    filter:drop-shadow(0 2px 3px rgba(0,0,0,.6)) drop-shadow(0 0 1px rgba(255,255,255,.45)) contrast(1.08) saturate(1.06)!important;
+  }
+}
