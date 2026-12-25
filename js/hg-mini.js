@@ -3,7 +3,9 @@
   if(window.__hgMini) return; window.__hgMini=1;
   var IC={
     back:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>',
-    cam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.4"/></svg>'
+    cam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.4"/></svg>',
+    wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.6 20.4l1.4-4.5A8.4 8.4 0 1 1 20.5 11.6z"/><path d="M8.8 8.2c.3-.6.6-.6.9-.6h.6c.2 0 .5 0 .7.5l.7 1.6c.1.3 0 .5-.1.7l-.5.6c-.1.2-.2.3 0 .6.5.8 1.2 1.5 2.1 1.9.3.1.4.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.4.3.4.5 0 .7-.4 1.4-.9 1.7-.4.3-1 .4-1.6.3-1.1-.2-2.6-.9-3.8-2-1-1-1.7-2.2-1.9-3.1-.1-.7 0-1.6.4-2.1z"/></svg>',
+    ai:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.2l1.6 3.9 3.9 1.6-3.9 1.6L12 14.2l-1.6-3.9L6.5 8.7l3.9-1.6z"/><path d="M18 14.5l.8 1.9 1.9.8-1.9.8-.8 1.9-.8-1.9-1.9-.8 1.9-.8z"/><path d="M5.6 15.4l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/></svg>'
   };
   var CSS='.hg-mini{width:40px;height:40px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;'
     +'background:rgba(255,255,255,.72);border:1px solid rgba(20,60,40,.20);color:#1B3B26;text-decoration:none;font-family:inherit;'
@@ -12,7 +14,7 @@
     +'.hg-mini.hg-temp{width:auto;min-width:46px;padding:0 8px;font-size:12px}'
     +'@media(max-width:1120px){.hg-mini{width:34px;height:34px;border-radius:10px}.hg-mini svg{width:16px;height:16px}'
     +'.hg-mini.hg-temp{min-width:42px;padding:0 6px;font-size:11px}}'
-    +'@media(max-width:420px){.hg-mini{width:30px;height:30px}.hg-mini.hg-temp{min-width:38px;font-size:10.5px}}';
+    +'@media(max-width:420px){.hg-mini{width:29px;height:29px;border-radius:9px}.hg-mini svg{width:14px;height:14px}.hg-mini.hg-temp{min-width:34px;padding:0 4px;font-size:10px}.hg-tools{gap:4px!important}}';
   function add(){
     var t=document.querySelector('header.hg .hg-tools'); if(!t||t.querySelector('.hg-mini')) return;
     var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
@@ -32,6 +34,35 @@
     var w=document.createElement('a'); w.className='hg-mini hg-temp'; w.href='weather.html';
     w.setAttribute('aria-label','درجة الحرارة الآن'); w.title='درجة الحرارة الآن'; w.textContent=''; w.style.display='none';
     frag.appendChild(w);
+    /* واتساب + المساعد الذكي (كريم ٢٥ ديسمبر) */
+    var wa=document.createElement('a'); wa.className='hg-mini hg-wa'; wa.href='https://wa.me/201101871185';
+    wa.target='_blank'; wa.rel='noopener'; wa.setAttribute('aria-label','واتساب'); wa.title='واتساب'; wa.innerHTML=IC.wa;
+    frag.appendChild(wa);
+    var ai=document.createElement('a'); ai.className='hg-mini hg-ai'; ai.href='#';
+    ai.setAttribute('aria-label','المساعد الذكي'); ai.title='المساعد الذكي'; ai.innerHTML=IC.ai;
+    ai.addEventListener('click',function(e){e.preventDefault();
+      var b=document.getElementById('ac-btn'); if(b){ b.click(); return; }
+      if(window.__agroChatOpen){ window.__agroChatOpen(); return; }
+      location.href='diagnose.html';});
+    frag.appendChild(ai);
+    /* نفس مقاس وشكل أيقونات الهيدر بالظبط */
+    function syncMini(){
+      var c=t.querySelector('.hg-cam'); if(!c) return;
+      var cs=getComputedStyle(c);
+      [wa,ai].forEach(function(e){
+        e.style.setProperty('width',cs.width,'important');
+        e.style.setProperty('height',cs.height,'important');
+        e.style.setProperty('min-width',cs.width,'important');
+        e.style.setProperty('border-radius',cs.borderRadius,'important');
+        e.style.setProperty('background',cs.backgroundColor,'important');
+        e.style.setProperty('border','1px solid '+cs.borderTopColor,'important');
+        e.style.setProperty('color',cs.color,'important');
+        e.style.setProperty('flex','0 0 auto','important');
+      });
+      var svg=c.querySelector('svg'); if(svg){var ss=getComputedStyle(svg);
+        [wa,ai].forEach(function(e){var k=e.querySelector('svg'); if(k){k.style.setProperty('width',ss.width,'important');k.style.setProperty('height',ss.height,'important');}});}
+    }
+    syncMini(); window.addEventListener('resize',syncMini); setTimeout(syncMini,600);
     t.appendChild(frag);
     /* زرار الرجوع بينزل جنب شريط البحث على اليمين */
     var _card=document.querySelector('.ats-card'), _bk2=t.querySelector('.hg-back');
