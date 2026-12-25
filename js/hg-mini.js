@@ -56,12 +56,17 @@
 
 /* شريط البحث: زجاج أبيض زي الهيدر — تثبيت ألوان النص بعد مسح التباين */
 (function(){function fix(){var c=document.querySelector('.ats-card');if(!c)return;
- c.style.setProperty('background','rgba(255,255,255,.26)','important');
- c.style.setProperty('background-image','linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.05) 100%)','important');
- c.style.setProperty('border-color','rgba(255,255,255,.58)','important');
- c.style.setProperty('-webkit-backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
- c.style.setProperty('backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
- c.style.setProperty('box-shadow','0 12px 26px -20px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.60)','important');
+ var _mob=window.innerWidth<=860;
+ c.style.setProperty('background',_mob?'rgba(255,255,255,.28)':'rgba(255,255,255,.26)','important');
+ c.style.setProperty('background-image',_mob
+   ?'linear-gradient(112deg,rgba(255,255,255,.52) 0%,rgba(255,255,255,.24) 34%,rgba(255,255,255,.20) 62%,rgba(255,255,255,.44) 100%)'
+   :'linear-gradient(112deg,rgba(255,255,255,.50) 0%,rgba(255,255,255,.22) 34%,rgba(255,255,255,.18) 62%,rgba(255,255,255,.42) 100%)','important');
+ c.style.setProperty('border-color','rgba(255,255,255,.62)','important');
+ c.style.setProperty('-webkit-backdrop-filter',_mob?'blur(26px) saturate(180%) contrast(1.04)':'blur(30px) saturate(180%) contrast(1.04)','important');
+ c.style.setProperty('backdrop-filter',_mob?'blur(26px) saturate(180%) contrast(1.04)':'blur(30px) saturate(180%) contrast(1.04)','important');
+ c.style.setProperty('box-shadow',_mob
+   ?'0 20px 40px -22px rgba(6,32,22,.55),0 2px 8px -5px rgba(6,32,22,.22),inset 0 1px 0 rgba(255,255,255,.85)'
+   :'0 26px 52px -26px rgba(6,32,22,.55),0 4px 10px -6px rgba(6,32,22,.20),inset 0 1px 0 rgba(255,255,255,.80),inset 0 -1px 0 rgba(255,255,255,.35)','important');
  var ic=c.querySelector('.ats-ic');
  if(ic){ic.style.setProperty('color','#0E4A33','important');ic.style.setProperty('-webkit-text-fill-color','#0E4A33','important');ic.style.setProperty('text-shadow','none','important');ic.style.setProperty('filter','none','important');}
  var inp=c.querySelector('#ats-q')||c.querySelector('input');

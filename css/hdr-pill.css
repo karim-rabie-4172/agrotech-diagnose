@@ -299,13 +299,24 @@ html body .ats-wrap{
   box-shadow:none!important;
 }
 html body .ats-wrap .ats-card{
+  /* نفس زجاج الهيدر بالظبط (hdr-pill .hg-bar) */
   background-color:rgba(255,255,255,.26)!important;
-  background-image:linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.05) 100%)!important;
-  border:1px solid rgba(255,255,255,.58)!important;
+  background-image:linear-gradient(112deg,rgba(255,255,255,.50) 0%,rgba(255,255,255,.22) 34%,rgba(255,255,255,.18) 62%,rgba(255,255,255,.42) 100%)!important;
+  border:1px solid rgba(255,255,255,.62)!important;
   border-radius:999px!important;
   -webkit-backdrop-filter:blur(30px) saturate(180%) contrast(1.04)!important;
   backdrop-filter:blur(30px) saturate(180%) contrast(1.04)!important;
-  box-shadow:0 12px 26px -20px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.60)!important;
+  box-shadow:0 26px 52px -26px rgba(6,32,22,.55),0 4px 10px -6px rgba(6,32,22,.20),inset 0 1px 0 rgba(255,255,255,.80),inset 0 -1px 0 rgba(255,255,255,.35)!important;
+}
+@media(max-width:860px){
+  html body .ats-wrap .ats-card{
+    background-color:rgba(255,255,255,.28)!important;
+    background-image:linear-gradient(112deg,rgba(255,255,255,.52) 0%,rgba(255,255,255,.24) 34%,rgba(255,255,255,.20) 62%,rgba(255,255,255,.44) 100%)!important;
+    border:1px solid rgba(255,255,255,.62)!important;
+    -webkit-backdrop-filter:blur(26px) saturate(180%) contrast(1.04)!important;
+    backdrop-filter:blur(26px) saturate(180%) contrast(1.04)!important;
+    box-shadow:0 20px 40px -22px rgba(6,32,22,.55),0 2px 8px -5px rgba(6,32,22,.22),inset 0 1px 0 rgba(255,255,255,.85)!important;
+  }
 }
 html body .ats-wrap .ats-card .ats-f,
 html body .ats-wrap .ats-card .ats-lbl{

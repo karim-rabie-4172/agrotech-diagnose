@@ -83,12 +83,17 @@
     });
     /* شريط البحث تحت الهيدر: نفس زجاج الهيدر الأبيض (مش غامق) */
     Array.prototype.forEach.call(document.querySelectorAll('.ats-card'),function(el){
-      el.style.setProperty('background','rgba(255,255,255,.26)','important');
-      el.style.setProperty('background-image','linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.05) 100%)','important');
-      el.style.setProperty('border-color','rgba(255,255,255,.58)','important');
-      el.style.setProperty('-webkit-backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
-      el.style.setProperty('backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
-      el.style.setProperty('box-shadow','0 12px 26px -20px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.60)','important');
+      var _mob=window.innerWidth<=860;
+      el.style.setProperty('background',_mob?'rgba(255,255,255,.28)':'rgba(255,255,255,.26)','important');
+      el.style.setProperty('background-image',_mob
+        ?'linear-gradient(112deg,rgba(255,255,255,.52) 0%,rgba(255,255,255,.24) 34%,rgba(255,255,255,.20) 62%,rgba(255,255,255,.44) 100%)'
+        :'linear-gradient(112deg,rgba(255,255,255,.50) 0%,rgba(255,255,255,.22) 34%,rgba(255,255,255,.18) 62%,rgba(255,255,255,.42) 100%)','important');
+      el.style.setProperty('border-color','rgba(255,255,255,.62)','important');
+      el.style.setProperty('-webkit-backdrop-filter',_mob?'blur(26px) saturate(180%) contrast(1.04)':'blur(30px) saturate(180%) contrast(1.04)','important');
+      el.style.setProperty('backdrop-filter',_mob?'blur(26px) saturate(180%) contrast(1.04)':'blur(30px) saturate(180%) contrast(1.04)','important');
+      el.style.setProperty('box-shadow',_mob
+        ?'0 20px 40px -22px rgba(6,32,22,.55),0 2px 8px -5px rgba(6,32,22,.22),inset 0 1px 0 rgba(255,255,255,.85)'
+        :'0 26px 52px -26px rgba(6,32,22,.55),0 4px 10px -6px rgba(6,32,22,.20),inset 0 1px 0 rgba(255,255,255,.80),inset 0 -1px 0 rgba(255,255,255,.35)','important');
     });
     target('.gal-chip',dark,'#fff',bd); target('.gal-chip.on',lite,'#0b2e22','#fff');
     target('.gal-card',dark,'#fff','rgba(255,255,255,.22)');
