@@ -1,4 +1,4 @@
-/* اجرو تيك — قسم «أصناف مشهورة في مصر» على صفحة المحصول، من data/crop-varieties.json */
+/* اجروتيك — قسم «أصناف مشهورة في مصر» على صفحة المحصول، من data/crop-varieties.json */
 (function () {
   'use strict';
   var m = location.pathname.match(/\/crop-([a-z0-9\-]+)(?:\.html)?\/?$/i);

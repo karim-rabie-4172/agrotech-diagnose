@@ -125,7 +125,7 @@
     sec.className='t-sec crop-videos';
     sec.innerHTML='<div class="w">'
       +'<div class="cv-h"><span class="num">▶</span> فيديوهات عن المحصول ده</div>'
-      +'<p class="cv-lead">'+countLabel(videos.length)+' عن آفات وأمراض '+(name?esc(name):'المحصول ده')+' — من حلقات اجرو تيك.</p>'
+      +'<p class="cv-lead">'+countLabel(videos.length)+' عن آفات وأمراض '+(name?esc(name):'المحصول ده')+' — من حلقات اجروتيك.</p>'
       +'<div class="cv-grid">'+cards+'</div>'
       +'<p class="cv-all"><a href="videos.html">كل الفيديوهات ←</a></p>'
       +'</div>';

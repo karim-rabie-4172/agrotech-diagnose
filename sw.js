@@ -1,4 +1,4 @@
-/* اجرو تيك جروب — service worker
+/* اجروتيك جروب — service worker
    النسخة مرتبطة برقم الموقع (v). لما الرقم يتغير، الكاش القديم بيتمسح بالكامل. */
 const VER = '574';
 const STATIC_CACHE = 'agro-static-' + VER;

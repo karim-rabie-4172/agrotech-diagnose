@@ -30,7 +30,7 @@
   var el=document.createElement('div');
   el.id='ag-splash';
   el.innerHTML='<div class="ag-bg"></div><div class="ag-veil"></div>'
-    +'<div class="ag-brand">'+'<img class="ag-corner" src="images/brand/logo-corner-120.png" alt="اجرو تيك جروب" width="58" height="58"><span>اجرو تيك جروب</span></div>'
+    +'<div class="ag-brand">'+'<img class="ag-corner" src="images/brand/logo-corner-120.png" alt="اجروتيك جروب" width="58" height="58"><span>اجروتيك جروب</span></div>'
     +'<div class="ag-in">'
     +'<div class="ag-row ag-bism">بسم الله الرحمن الرحيم</div>'
     +'<div class="ag-row"><img class="ag-photo" src="images/brand/kareem-portrait-2026e.webp" alt="م. كريم ربيع" width="196" height="196"></div>'

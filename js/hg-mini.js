@@ -28,7 +28,7 @@
     c.setAttribute('aria-label','شخّص نباتك'); c.title='شخّص نباتك'; c.innerHTML=IC.cam;
     frag.appendChild(c);
     var w=document.createElement('a'); w.className='hg-mini hg-temp'; w.href='weather.html';
-    w.setAttribute('aria-label','درجة الحرارة الآن'); w.title='درجة الحرارة الآن'; w.textContent='—°';
+    w.setAttribute('aria-label','درجة الحرارة الآن'); w.title='درجة الحرارة الآن'; w.textContent=''; w.style.display='none';
     frag.appendChild(w);
     t.appendChild(frag);
     /* زرار الرجوع بينزل جنب شريط البحث على اليمين */
@@ -40,12 +40,12 @@
     var K='agrotech.mini.temp', TTL=30*60*1000;
     try{
       var raw=localStorage.getItem(K), o=raw?JSON.parse(raw):null;
-      if(o && (Date.now()-o.t)<TTL && typeof o.v==='number'){ w.textContent=Math.round(o.v)+'°'; return; }
+      if(o && (Date.now()-o.t)<TTL && typeof o.v==='number'){ w.textContent=Math.round(o.v)+'°'; w.style.display=''; return; }
     }catch(e){}
     fetch('https://api.open-meteo.com/v1/forecast?latitude=31.20&longitude=29.92&current=temperature_2m&timezone=Africa%2FCairo')
       .then(function(r){return r.json()})
       .then(function(d){ var v=d&&d.current&&d.current.temperature_2m;
-        if(typeof v==='number'){ w.textContent=Math.round(v)+'°'; try{localStorage.setItem(K,JSON.stringify({v:v,t:Date.now()}))}catch(e){} }
+        if(typeof v==='number'){ w.textContent=Math.round(v)+'°'; w.style.display=''; try{localStorage.setItem(K,JSON.stringify({v:v,t:Date.now()}))}catch(e){} }
       }).catch(function(){});
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
