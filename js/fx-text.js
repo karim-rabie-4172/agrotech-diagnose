@@ -9,9 +9,9 @@
     if(document.getElementById('fx-css'))return;
     var st=document.createElement('style');st.id='fx-css';
     st.textContent=[
-      'input::placeholder,textarea::placeholder{color:rgba(255,255,255,.92)!important;opacity:1!important;font-weight:600!important}',
+      'input::placeholder,textarea::placeholder{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;font-weight:600!important}',
       'input[type=text],input[type=number],input[type=search]:not(#ats-q),input[type=date],input[type=email],textarea,select{background:rgba(6,26,19,.14)!important;color:#fff!important;border:1px solid rgba(255,255,255,.34)!important;font-weight:600!important}',
-      '#ats-q,#ats-q:focus{background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;font-weight:600!important}',
+      '#ats-q,#ats-q:focus{background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:700!important;text-shadow:0 1px 2px rgba(0,0,0,.55),0 0 10px rgba(0,0,0,.30)!important}',
       'select option{background:#0b2e22!important;color:#fff!important}',
       '.fx-ph{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.92),0 2px 14px rgba(0,0,0,.75)!important}',
       '.fx-ph.fx-ph-p{font-size:15.5px!important;line-height:1.95!important;font-weight:600!important}',
@@ -75,11 +75,20 @@
       el.style.setProperty('border-width','1.5px','important');
     });
     /* أشرطة البحث: شفافة */
-    Array.prototype.forEach.call(document.querySelectorAll('.csearch,.page-search,.qsearch,.dsearch,.lib-search,.ats-card'),function(el){
+    Array.prototype.forEach.call(document.querySelectorAll('.csearch,.page-search,.qsearch,.dsearch,.lib-search'),function(el){
       el.style.setProperty('background','transparent','important');
       el.style.setProperty('border-color','rgba(255,255,255,.40)','important');
       el.style.setProperty('-webkit-backdrop-filter','blur(10px)','important');
       el.style.setProperty('backdrop-filter','blur(10px)','important');
+    });
+    /* شريط البحث تحت الهيدر: نفس زجاج الهيدر الأبيض (مش غامق) */
+    Array.prototype.forEach.call(document.querySelectorAll('.ats-card'),function(el){
+      el.style.setProperty('background','rgba(255,255,255,.26)','important');
+      el.style.setProperty('background-image','linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.05) 100%)','important');
+      el.style.setProperty('border-color','rgba(255,255,255,.58)','important');
+      el.style.setProperty('-webkit-backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
+      el.style.setProperty('backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
+      el.style.setProperty('box-shadow','0 12px 26px -20px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.60)','important');
     });
     target('.gal-chip',dark,'#fff',bd); target('.gal-chip.on',lite,'#0b2e22','#fff');
     target('.gal-card',dark,'#fff','rgba(255,255,255,.22)');
@@ -690,8 +699,8 @@
         'html body .hg-band:not(#fxmax) img,html body .hd-band:not(#fxmax) img{opacity:0!important}',
         'html body .hg-band:not(#fxmax):after,html body .hd-band:not(#fxmax):after{background:transparent!important}',
         'html body>#fx-secbar a{text-shadow:0 1px 6px rgba(0,0,0,.55)!important}','html body>#fx-secbar{background:rgba(6,26,14,.16)!important;backdrop-filter:blur(120px) saturate(1.45)!important;-webkit-backdrop-filter:blur(120px) saturate(1.45)!important;border-bottom:1px solid rgba(255,255,255,.16)!important}',
-        'html body .ats-wrap.fixed:not(#fxmax) .ats-card{background:rgba(6,26,19,.55)!important;backdrop-filter:blur(20px) saturate(1.2)!important;-webkit-backdrop-filter:blur(20px) saturate(1.2)!important;border-color:rgba(255,255,255,.24)!important}',
-        'html body .ats-wrap.fixed:not(#fxmax){background:rgba(6,26,14,.55)!important;backdrop-filter:blur(120px) saturate(1.45)!important;-webkit-backdrop-filter:blur(120px) saturate(1.45)!important;border:1px solid rgba(255,255,255,.20)!important;box-shadow:none!important}'
+        'html body .ats-wrap.fixed:not(#fxmax) .ats-card{background:rgba(255,255,255,.26)!important;backdrop-filter:blur(30px) saturate(1.8) contrast(1.04)!important;-webkit-backdrop-filter:blur(30px) saturate(1.8) contrast(1.04)!important;border-color:rgba(255,255,255,.58)!important}',
+        'html body .ats-wrap.fixed:not(#fxmax){background:transparent!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important;box-shadow:none!important}'
       ].join('');
       document.head.appendChild(st);
     }

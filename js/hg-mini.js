@@ -18,7 +18,7 @@
     var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
     var here=(location.pathname.split('/').pop()||'index.html').toLowerCase();
     var frag=document.createDocumentFragment();
-    if(here!=='index.html' && here!==''){
+    {
       var b=document.createElement('a'); b.className='hg-mini hg-back'; b.href='#';
       b.setAttribute('aria-label','رجوع'); b.title='رجوع'; b.innerHTML=IC.back;
       b.addEventListener('click',function(e){e.preventDefault(); if(history.length>1) history.back(); else location.href='index.html';});
@@ -33,7 +33,7 @@
     t.appendChild(frag);
     /* زرار الرجوع بينزل جنب شريط البحث على اليمين */
     var _card=document.querySelector('.ats-card'), _bk2=t.querySelector('.hg-back');
-    if(_card&&_bk2){ _bk2.classList.add('ats-back'); _card.insertBefore(_bk2,_card.firstChild); }
+    if(_bk2){ _bk2.classList.add('ats-back'); var _w=document.querySelector('.ats-wrap'); if(_w){ _w.insertBefore(_bk2,_w.firstChild); } else if(_card){ _card.insertBefore(_bk2,_card.firstChild); } }
     /* زرار الرجوع جنب زرار البحث بالظبط */
     var _s=t.querySelector('.hg-ic[href*="search"]'), _b=t.querySelector('.hg-back');
     if(_s&&_b) t.insertBefore(_b,_s);
@@ -51,5 +51,27 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
 })();
 /* زرار الرجوع: يتنقل لصف البحث على اليمين (بعد ما الصف يتعمل) */
-(function(){function place(){var c=document.querySelector('.ats-card'),b=document.querySelector('.hg-back');if(!c||!b||c.contains(b))return;b.classList.add('ats-back');c.insertBefore(b,c.firstChild);}
+(function(){function place(){var c=document.querySelector('.ats-card'),w=document.querySelector('.ats-wrap'),b=document.querySelector('.hg-back');if(!b)return;b.classList.add('ats-back');if(w){if(w.contains(b))return;w.insertBefore(b,w.firstChild);return;}if(!c||c.contains(b))return;c.insertBefore(b,c.firstChild);}
 [200,700,1500,2600,4000].forEach(function(t){setTimeout(place,t)});})();
+
+/* شريط البحث: زجاج أبيض زي الهيدر — تثبيت ألوان النص بعد مسح التباين */
+(function(){function fix(){var c=document.querySelector('.ats-card');if(!c)return;
+ c.style.setProperty('background','rgba(255,255,255,.26)','important');
+ c.style.setProperty('background-image','linear-gradient(180deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.05) 100%)','important');
+ c.style.setProperty('border-color','rgba(255,255,255,.58)','important');
+ c.style.setProperty('-webkit-backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
+ c.style.setProperty('backdrop-filter','blur(30px) saturate(180%) contrast(1.04)','important');
+ c.style.setProperty('box-shadow','0 12px 26px -20px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.60)','important');
+ var ic=c.querySelector('.ats-ic');
+ if(ic){ic.style.setProperty('color','#0E4A33','important');ic.style.setProperty('-webkit-text-fill-color','#0E4A33','important');ic.style.setProperty('text-shadow','none','important');ic.style.setProperty('filter','none','important');}
+ var inp=c.querySelector('#ats-q')||c.querySelector('input');
+ if(inp){inp.style.setProperty('-webkit-appearance','none','important');inp.style.setProperty('appearance','none','important');inp.style.setProperty('box-shadow','none','important');inp.style.setProperty('-webkit-backdrop-filter','none','important');inp.style.setProperty('backdrop-filter','none','important');inp.style.setProperty('color','#fff','important');inp.style.setProperty('-webkit-text-fill-color','#fff','important');inp.style.setProperty('background','transparent','important');inp.style.setProperty('border','0','important');inp.style.setProperty('text-shadow','0 1px 2px rgba(0,0,0,.55),0 0 10px rgba(0,0,0,.30)','important');}
+ var go=c.querySelector('.ats-go');
+ if(go){go.style.setProperty('background','#F5720B','important');go.style.setProperty('background-image','linear-gradient(180deg,#FB811E 0%,#F5720B 55%,#E05F00 100%)','important');go.style.setProperty('color','#fff','important');go.style.setProperty('-webkit-text-fill-color','#fff','important');go.style.setProperty('font-weight','900','important');go.style.setProperty('border','1px solid rgba(255,255,255,.36)','important');go.style.setProperty('opacity','1','important');go.style.setProperty('text-shadow','0 1px 2px rgba(90,35,0,.35)','important');}
+ var bk=document.querySelector('.ats-back');
+ if(bk){bk.style.setProperty('background','rgba(255,255,255,.26)','important');bk.style.setProperty('border-color','rgba(255,255,255,.58)','important');
+   var sv=bk.querySelector('svg')||bk.querySelector('path'); if(sv){sv.style.setProperty('stroke','#0B3A28','important');}}
+}
+[150,500,1200,2200,3600,5200].forEach(function(t){setTimeout(fix,t)});
+window.addEventListener('scroll',function(){setTimeout(fix,60)},{passive:true});
+})();
