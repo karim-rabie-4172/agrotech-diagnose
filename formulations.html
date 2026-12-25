@@ -434,6 +434,27 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 .tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
 </style>
 <script src="js/fx-text.js?v=g36" defer></script>
-<script src="js/hg-swap.js?v=4" defer></script><script src="js/agro-topsearch.js?v=580" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script src="js/hg-swap.js?v=4" defer></script><script src="js/agro-topsearch.js?v=581" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script src="js/stray-card.js?v=1" defer></script>
+<script id="fg-expand">(function(){
+function boot(){
+  var cards=document.querySelectorAll('.fg-cards .fg-card');
+  for(var i=0;i<cards.length;i++){(function(c){
+    if(c.querySelector('.fg-more'))return;
+    var m=document.createElement('span'); m.className='fg-more'; m.textContent='التفاصيل';
+    var go=c.querySelector('.go'); if(go&&go.parentNode) go.parentNode.insertBefore(m,go); else c.appendChild(m);
+    c.setAttribute('role','button'); c.setAttribute('tabindex','0'); c.setAttribute('aria-expanded','false');
+    function toggle(e){
+      if(e&&e.target&&e.target.closest&&e.target.closest('a')) return;
+      if(e&&e.type==='keydown'&&e.key!=='Enter'&&e.key!==' ') return;
+      if(e&&e.type==='keydown') e.preventDefault();
+      var on=c.classList.toggle('open'); c.setAttribute('aria-expanded',on?'true':'false');
+    }
+    c.addEventListener('click',toggle);
+    c.addEventListener('keydown',toggle);
+  })(cards[i]);}
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot); else boot();
+})();</script>
 </body>
 </html>

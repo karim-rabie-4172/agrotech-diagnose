@@ -526,22 +526,64 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 .lib-card .tag,.lib-card .count,.lib-card .lib-more{color:#eef7b0!important}
 .dis-cta,.dis-cta b,.dis-cta span,.dis-cta *{color:#ffffff!important}
 .dis-cta{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;backdrop-filter:blur(12px)!important}
-</style><link rel="stylesheet" href="css/glass-site.css?v=var5"><link rel="stylesheet" href="css/top-glass.css?v=1"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
-<link rel="stylesheet" href="css/hdr-clean.css?v=9">
-<link rel="stylesheet" href="css/hdr-pill.css?v=2">
+</style><link rel="stylesheet" href="css/glass-home.css?v=1"><link rel="stylesheet" href="css/top-glass.css?v=1"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
+<link rel="stylesheet" href="css/hdr-clean-home.css?v=1">
+
+<style id="home-hdr">
+html body header.hg .hg-lnm{display:none!important}
+/* ===== 1) الهيدر القديم: شفاف + رفيع + ملزوق أعلى الشاشة ===== */
+html body header.hg{padding:calc(3px + env(safe-area-inset-top,0px)) 12px 0!important}
+html body header.hg .hg-bar{height:38px!important;min-height:38px!important;padding:0 5px!important}
+html body header.hg .hg-bar .hg-logo img{width:26px!important;height:26px!important}
+html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic,html body header.hg .hg-bar .hg-mini{width:30px!important;height:30px!important;flex:0 0 30px!important}
+html body header.hg .hg-bar .hg-temp{height:22px!important;font-size:10.5px!important;padding:0 8px!important}
+html body header.hg .hg-cta{display:none!important}
+@media(max-width:1120px){
+ html body{padding-top:calc(40px + env(safe-area-inset-top,0px))!important}
+ html body header.hg .hg-bar{height:34px!important;min-height:34px!important}
+ html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-cam,html body header.hg .hg-bar .hg-mini{width:28px!important;height:28px!important;flex:0 0 28px!important}
+ html body header.hg .hg-bar .hg-logo img{width:24px!important;height:24px!important}
+ html body header.hg .hg-bar .hg-temp{height:20px!important;font-size:10px!important;padding:0 7px!important}
+ html body header.hg .hg-ln{display:none!important}
+ html body header.hg .hg-bar .hg-lnm{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:1px!important;margin-inline-start:7px!important;white-space:nowrap!important;line-height:1!important}
+ html body header.hg .hg-bar .hg-lnm b{font-size:12.5px!important;font-weight:900!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
+ html body header.hg .hg-bar .hg-lnm i{font-style:normal!important;font-size:8.5px!important;font-weight:800!important;letter-spacing:.06em!important;color:rgba(255,255,255,.88)!important;-webkit-text-fill-color:rgba(255,255,255,.88)!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
+ html body header.hg .hg-bar .hg-logo{order:2!important;margin:0!important;flex:0 0 auto!important;gap:0!important}
+ html body header.hg .hg-bar>.hg-temp{order:3!important;margin-inline-start:auto!important}
+ html body header.hg .hg-bar .hg-cam{order:4!important}
+ html body header.hg .hg-tools a.hg-free-cta{order:5!important}
+}
+/* ===== 2) الأقسام + البحث + المنيو على الديسكتوب ===== */
+@media(min-width:1200px){
+ html body header.hg .hg-bar .hg-menu{display:inline-flex!important;order:1!important;align-items:center!important;justify-content:center!important}
+ html body header.hg .hg-bar .hg-ic{display:inline-flex!important;order:7!important;align-items:center!important;justify-content:center!important}
+ html body header.hg .hg-bar>.hg-nav{display:flex!important;order:8!important;direction:rtl!important;align-items:center!important;gap:2px!important;margin-inline-end:8px!important;position:static!important;transform:none!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;max-width:none!important;overflow:visible!important}
+ html body header.hg .hg-bar>.hg-nav a{display:inline-flex!important;align-items:center!important;white-space:nowrap!important;padding:0 8px!important;font-size:12.5px!important}
+}
+/* ===== 3) زر استشارة مجانية برتقاني ===== */
+html body header.hg .hg-tools a.hg-free-cta{display:inline-flex!important;align-items:center!important;gap:8px!important;order:4!important;height:30px!important;padding:0 14px 0 16px!important;border-radius:999px!important;background:#F5720B!important;background-image:linear-gradient(180deg,#FB811E 0%,#F5720B 55%,#E05F00 100%)!important;color:#fff!important;font-weight:900!important;font-size:12.5px!important;text-decoration:none!important;white-space:nowrap!important;border:1px solid rgba(255,255,255,.30)!important;box-shadow:0 8px 20px rgba(220,90,10,.32),inset 0 1px 0 rgba(255,255,255,.35)!important;opacity:1!important;filter:none!important}
+html body header.hg .hg-tools a.hg-free-cta *{color:#fff!important}
+html body header.hg .hg-tools a.hg-free-cta svg{width:13px!important;height:13px!important;fill:none!important;stroke:#fff!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:1120px){
+ html body header.hg .hg-tools a.hg-free-cta{height:26px!important;padding:0 10px!important;font-size:10.5px!important;gap:0!important;flex:0 0 auto!important;order:0!important;box-shadow:0 6px 14px rgba(220,90,10,.3)!important}
+ html body header.hg .hg-tools a.hg-free-cta svg{display:none!important}
+}
+/* ===== 4) شريط البحث تحت الهيدر على طول ===== */
+html body .ats-wrap.ats-inhero{position:static!important;transform:none!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;max-width:1240px!important;margin:0 auto!important;padding:4px 12px 6px!important;z-index:auto!important;box-shadow:none!important;background:transparent!important}
+</style>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
-  <a class="hg-logo" href="index.html"><span class="hg-ln"><b>أجرو تيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-800.png" alt="AgroTech Group"></a>
-  <nav class="hg-nav" aria-label="أقسام الموقع"><a class="on" href="index.html">الرئيسية</a><a href="amrad.html">أمراض النبات</a><a href="pesticides.html">مكافحة الآفات</a><a href="crops.html">دليل المحاصيل</a><a href="programs.html">البرامج</a><a href="group-today.html">مجموعة اليوم</a></nav>
+  <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"><span class="hg-lnm"><b>اجرو تيك</b><i>AgroTech</i></span></a>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a class="on" href="index.html">الرئيسية</a><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="actives.html">المستحضرات</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a><a href="contact.html">تواصل</a></nav>
   <div class="hg-tools">
-    <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+    <a class="hg-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
     <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
     <span class="hg-div"></span>
     <a class="hg-ic" href="search.html" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></a>
     <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  </div>
+  <a class="hg-free-cta" href="https://wa.me/201101871185">استشارة مجانية <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a></div>
 </div>
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a class="on" href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="disease-today.html">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="group-today.html">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="videos.html">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="faq.html">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
@@ -718,6 +760,16 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 @media(max-width:600px){.hero h1 em,.hero h1 em.fx-ph,.hero h1 em.fx-ph-s{font-size:30px!important;line-height:1.15!important;margin-top:3px}}
 </style>
 
-<script id="prochips">(function(){function go(){var bar=document.querySelector(".qd-bar")||document.querySelector("header.hg");if(!bar||document.querySelector(".pro-chips"))return;var n=document.createElement("div");n.className="pro-chips";n.innerHTML="<a href=\"crops-pro.html\">دليل المحاصيل</a><a href=\"amrad-pro.html\">الأمراض والآفات</a><a href=\"library-pro.html\">النسخة الاحترافية</a>";bar.parentNode.insertBefore(n,bar.nextSibling);}document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300);setTimeout(go,1000)});})();</script><script src="js/hg-swap.js?v=4" defer></script><script src="js/agro-topsearch.js?v=580" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script id="prochips">(function(){function go(){var bar=document.querySelector(".qd-bar")||document.querySelector("header.hg");if(!bar||document.querySelector(".pro-chips"))return;var n=document.createElement("div");n.className="pro-chips";n.innerHTML="<a href=\"crops-pro.html\">دليل المحاصيل</a><a href=\"amrad-pro.html\">الأمراض والآفات</a><a href=\"library-pro.html\">النسخة الاحترافية</a>";bar.parentNode.insertBefore(n,bar.nextSibling);}document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300);setTimeout(go,1000)});})();</script><script src="js/hg-swap.js?v=4" defer></script><script src="js/agro-topsearch.js?v=581" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script id="free-cta-js">(function(){var G='linear-gradient(180deg,#FB811E 0%,#F5720B 55%,#E05F00 100%)';
+function fix(){var f=document.querySelector('.hg-free-cta');if(!f)return;
+ f.style.setProperty('background',G,'important');f.style.setProperty('background-color','#F5720B','important');
+ f.style.setProperty('color','#fff','important');f.style.setProperty('opacity','1','important');}
+fix();
+function topfix(){if(innerWidth>1120)return;var h=document.querySelector('header.hg');if(!h)return;
+ var sb=document.getElementById('fx-secbar'); if(sb&&sb.offsetParent!==null)return;
+ var r=h.getBoundingClientRect(); document.body.style.setProperty('padding-top',Math.round(r.top+r.height+3)+'px','important');}
+topfix();[300,800,1600,3000].forEach(function(t){setTimeout(topfix,t)});
+window.addEventListener('load',topfix);window.addEventListener('resize',topfix);})();</script>
 </body>
 </html>

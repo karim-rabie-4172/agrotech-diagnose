@@ -130,7 +130,16 @@
 }
 @media(max-width:620px){
   .fg-wrap{padding:0 16px}
-  .fg-cards{grid-template-columns:1fr}
+  .fg-cards{grid-template-columns:1fr!important;gap:10px}
+  .fg-card{width:100%;max-width:330px;margin:0 auto;border-radius:13px}
+  .fg-cards .fg-card .hd{height:78px!important;min-height:78px!important}
+  .fg-cards .fg-card .hd img{width:100%;height:78px!important;object-fit:cover;display:block}
+  .fg-card .bd{padding:9px 11px 11px;gap:4px}
+  .fg-card b.nm{font-size:12.5px}
+  .fg-card span.d{font-size:11px;line-height:1.6}
+  .fg-card li{font-size:11px;line-height:1.55}
+  .fg-card .tags i{font-size:10px}
+  .fg-card .go{font-size:11px;padding-top:7px}
   .fg-hero h1{font-size:28px}
   .fg-feats{gap:14px}
   .fg-feats .f{padding-inline-end:14px}
@@ -167,4 +176,31 @@
 .fg-card .hd::after{background:linear-gradient(180deg,rgba(11,46,26,.16),transparent 42%,rgba(11,46,26,.10))}
 
 /* 3×2 بدل ٦×١ على أي عرض أقل من ١٢٨٠ */
-@media(max-width:1280px){.fg-cards{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:621px) and (max-width:1280px){.fg-cards{grid-template-columns:repeat(3,1fr)}}
+
+
+/* ===== كارت المستحضر: يتفتح بالضغط على الموبايل ===== */
+.fg-card{cursor:pointer}
+.fg-card .fg-more{display:none}
+@media(max-width:620px){
+  .fg-card .fg-more{display:inline-flex;align-items:center;gap:5px;margin-top:6px;font-size:11px;font-weight:900;color:var(--fg-green)}
+  .fg-card .fg-more::after{content:"⌄";font-size:13px;line-height:1;transition:transform .18s}
+  .fg-card.open .fg-more::after{transform:rotate(180deg)}
+  .fg-card:not(.open) ul,
+  .fg-card:not(.open) .tags,
+  .fg-card:not(.open) .go{display:none!important}
+  .fg-card.open{box-shadow:0 18px 34px -24px rgba(8,87,21,.55);border-color:#D3E1BE}
+}
+@media(min-width:621px){.fg-card .fg-more{display:none!important}}
+
+
+/* ===== كارت المستحضر: زجاج غامق زي باقي كروت الموقع + نص فاتح ===== */
+.fg-cards .fg-card{background:rgba(6,26,19,.30)!important;border:1px solid rgba(255,255,255,.26)!important;
+  -webkit-backdrop-filter:blur(26px) saturate(1.3)!important;backdrop-filter:blur(26px) saturate(1.3)!important}
+.fg-cards .fg-card b.nm{color:#ffffff!important}
+.fg-cards .fg-card span.d{color:rgba(255,255,255,.86)!important}
+.fg-cards .fg-card li{color:#e8f2ea!important}
+.fg-cards .fg-card .code{background:rgba(255,255,255,.16)!important;color:#fff!important;border:1px solid rgba(255,255,255,.28)}
+.fg-cards .fg-card .tags i{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.22)!important;color:#e8f2ea!important}
+.fg-cards .fg-card .go{color:#eef7b0!important}
+.fg-cards .fg-card .fg-more{color:#eef7b0!important}
