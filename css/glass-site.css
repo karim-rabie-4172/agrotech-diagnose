@@ -281,3 +281,8 @@ header.hg .hg-bar>.hg-temp{
 
 
 /* (اللوجو بقى في hdr-clean.css) */
+
+/* == IMG-FULL-V1: صور البطاقات تبان كاملة مش مقصوصة (قاعدة img{height:auto!important} كانت بتلغي ارتفاع الصندوق) == */
+.am-media button,.am-media .am-z{height:auto!important;min-height:0!important;overflow:visible!important}
+.am-media img,.am-media .am-main{height:auto!important;max-height:none!important;object-fit:contain!important;width:100%!important}
+.am-media{height:auto!important}
