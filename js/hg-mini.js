@@ -123,4 +123,15 @@
 }
 [150,500,1200,2200,3600,5200].forEach(function(t){setTimeout(fix,t)});
 window.addEventListener('scroll',function(){setTimeout(fix,60)},{passive:true});
+/* صور مكسورة: بدل أيقونة الصورة المكسورة نحط ورقة محايدة — مفيش مربع مكسور يظهر للزائر */
+(function(){
+  var PH="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23EAF1E2'/%3E%3Cpath d='M47 15C30 15 19 24 19 37c0 4 1 7 3 9 11 0 25-7 25-22 0-4 0-9 0-9Z' fill='none' stroke='%235b8a4a' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M22 45c3-8 9-15 18-19' fill='none' stroke='%235b8a4a' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E";
+  function fixImg(t){ if(!t||t.tagName!=='IMG'||t.__ph)return; t.__ph=1;
+    t.removeAttribute('srcset'); t.src=PH; t.style.setProperty('object-fit','contain','important');
+    t.setAttribute('data-ph','1'); t.alt=t.alt||''; }
+  document.addEventListener('error',function(e){ var t=e.target; if(t&&t.tagName==='IMG') fixImg(t); },true);
+  function sweep(){ var im=document.images; for(var i=0;i<im.length;i++){ var x=im[i]; if(x.complete&&x.naturalWidth===0&&x.currentSrc!==PH) fixImg(x); } }
+  window.addEventListener('load',function(){setTimeout(sweep,1200)});
+  [1500,4000,8000].forEach(function(t){setTimeout(sweep,t)});
+})();
 })();
