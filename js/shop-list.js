@@ -150,7 +150,7 @@
   var fb = document.getElementById('ls-fbtn');
   if (fb) fb.addEventListener('click', function(){
     document.body.classList.toggle('showf');
-    fb.textContent = document.body.classList.contains('showf') ? '✕ قفل الفلترة' : '☰ فلترة';
+    fb.textContent = document.body.classList.contains('showf') ? '✕ قفل الفلترة' : ' فلترة';
   });
 
   render();

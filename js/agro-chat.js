@@ -370,7 +370,7 @@
     if(!NO_ECHO) me(text);
     var it=intentOf(text);
 
-    if(it==='done'){ S.step='greet'; S.done=true; save(); bot('تحت أمرك يا هندسة 🌱 لو احتجت حاجة تانية أنا هنا.'); chips(['عندي مشكلة في محصول','أرش إمتى؟']); return; }
+    if(it==='done'){ S.step='greet'; S.done=true; save(); bot('تحت أمرك يا هندسة  لو احتجت حاجة تانية أنا هنا.'); chips(['عندي مشكلة في محصول','أرش إمتى؟']); return; }
     if(it==='start'||it==='crop'){ askCrop(); return; }
     if(it==='when'){
       bot('أفضل وقت للرش: بعد ما الندى يطير (الصبح بدري) أو قبل المغرب، بعيد عن الظهيرة. ماترشّش والرياح قوية، ولا قبل مطر، ولا على أرض رطبة زيادة.'
@@ -441,7 +441,7 @@
   function open(){
     panel.hidden=false; btn.style.display='none';
     if(!body.childElementCount){
-      bot('أهلاً 🌱 أنا مساعد اجروتيك جروب. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
+      bot('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-inline-end:6px"><path d="M12 21V9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg>أهلاً، أنا مساعد اجروتيك جروب. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
       if(S.crop && S.step!=='greet'){
         bot('كنا واقفين عند: '+esc(S.crop)+(S.pest?' — '+esc(S.pest):'')+'. تحب نكمل؟');
         chips(['نكمل','محصول تاني','خلاص']);
