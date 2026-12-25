@@ -18,7 +18,9 @@
     var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
     var here=(location.pathname.split('/').pop()||'index.html').toLowerCase();
     var frag=document.createDocumentFragment();
-    {
+    /* الرئيسية من غير زرار رجوع — الزرار ثابت في باقي الصفحات */
+    var _isHome=/(^|\/)(index\.html)?$/.test(location.pathname);
+    if(!_isHome){
       var b=document.createElement('a'); b.className='hg-mini hg-back'; b.href='#';
       b.setAttribute('aria-label','رجوع'); b.title='رجوع'; b.innerHTML=IC.back;
       b.addEventListener('click',function(e){e.preventDefault(); if(history.length>1) history.back(); else location.href='index.html';});
