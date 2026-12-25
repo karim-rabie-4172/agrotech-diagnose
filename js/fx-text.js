@@ -761,6 +761,8 @@
     }
     Array.prototype.forEach.call(document.querySelectorAll(SEL),function(el){
       if(el.closest(SKIP)||warm(el))return;
+      /* عناصر نصية جوه صفوف الكروت: متاخدش خلفية زجاج — كانت بتطلع «بار» فاضي مكان الرقم */
+      if(/^(B|I|EM|STRONG|SMALL|U|MARK)$/.test(el.tagName)||el.closest('.ct-sum,.ct-t,.gal-card .t'))return;
       var cs=getComputedStyle(el);
       if(cs.display==='none'||cs.visibility==='hidden')return;
       var q=el.getBoundingClientRect(); if(q.width<60||q.height<18)return;
