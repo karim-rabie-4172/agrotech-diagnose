@@ -77,7 +77,7 @@ def rebuild_html(c):
     trs = []
     for r in rows:
         phi = r.get('phi') or '—'
-        phi = (phi + ' يوم') if str(phi).isdigit() else phi
+        phi = ('%s يوم' % phi) if str(phi).isdigit() else phi
         comp = ('%s %s' % (r.get('form') or '', r.get('conc') or '')).strip()
         trs.append('<tr><td class="am-act-col" data-l="المادة الفعالة">%s</td>'
                    '<td class="rb-trade" data-l="المستحضر">%s</td><td data-l="التركيبة">%s</td>'
