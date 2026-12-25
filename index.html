@@ -530,28 +530,16 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <link rel="stylesheet" href="css/hdr-clean-home.css?v=1">
 
 <style id="home-hdr">
-html body header.hg .hg-lnm{display:none!important}
-/* ===== 1) الهيدر القديم: شفاف + رفيع + ملزوق أعلى الشاشة ===== */
-html body header.hg{padding:calc(3px + env(safe-area-inset-top,0px)) 12px 0!important}
-html body header.hg .hg-bar{height:38px!important;min-height:38px!important;padding:0 5px!important}
-html body header.hg .hg-bar .hg-logo img{width:26px!important;height:26px!important}
-html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic,html body header.hg .hg-bar .hg-mini{width:30px!important;height:30px!important;flex:0 0 30px!important}
-html body header.hg .hg-bar .hg-temp{height:22px!important;font-size:10.5px!important;padding:0 8px!important}
+/* ===== 1) زر استشارة مجانية برتقاني (زيادة على الهيدر القديم) ===== */
+html body header.hg .hg-tools a.hg-free-cta{display:inline-flex!important;align-items:center!important;gap:8px!important;order:4!important;height:40px!important;padding:0 18px 0 20px!important;border-radius:999px!important;background:#F5720B!important;background-image:linear-gradient(180deg,#FB811E 0%,#F5720B 55%,#E05F00 100%)!important;color:#fff!important;font-weight:900!important;font-size:13.5px!important;text-decoration:none!important;white-space:nowrap!important;border:1px solid rgba(255,255,255,.30)!important;box-shadow:0 8px 20px rgba(220,90,10,.32),inset 0 1px 0 rgba(255,255,255,.35)!important;opacity:1!important;filter:none!important}
+html body header.hg .hg-tools a.hg-free-cta *{color:#fff!important}
+html body header.hg .hg-tools a.hg-free-cta svg{width:14px!important;height:14px!important;fill:none!important;stroke:#fff!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 html body header.hg .hg-cta{display:none!important}
 @media(max-width:1120px){
- html body{padding-top:calc(40px + env(safe-area-inset-top,0px))!important}
- html body header.hg .hg-bar{height:34px!important;min-height:34px!important}
- html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-cam,html body header.hg .hg-bar .hg-mini{width:28px!important;height:28px!important;flex:0 0 28px!important}
- html body header.hg .hg-bar .hg-logo img{width:24px!important;height:24px!important}
- html body header.hg .hg-bar .hg-temp{height:20px!important;font-size:10px!important;padding:0 7px!important}
+ html body header.hg .hg-tools a.hg-free-cta{height:32px!important;padding:0 11px!important;font-size:11px!important;gap:0!important;flex:0 0 auto!important;order:0!important;box-shadow:0 6px 14px rgba(220,90,10,.3)!important}
+ html body header.hg .hg-tools a.hg-free-cta svg{display:none!important}
  html body header.hg .hg-ln{display:none!important}
- html body header.hg .hg-bar .hg-lnm{display:flex!important;flex-direction:column!important;align-items:flex-start!important;gap:1px!important;margin-inline-start:7px!important;white-space:nowrap!important;line-height:1!important}
- html body header.hg .hg-bar .hg-lnm b{font-size:12.5px!important;font-weight:900!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
- html body header.hg .hg-bar .hg-lnm i{font-style:normal!important;font-size:8.5px!important;font-weight:800!important;letter-spacing:.06em!important;color:rgba(255,255,255,.88)!important;-webkit-text-fill-color:rgba(255,255,255,.88)!important;text-shadow:0 1px 3px rgba(0,0,0,.55)!important}
- html body header.hg .hg-bar .hg-logo{order:2!important;margin:0!important;flex:0 0 auto!important;gap:0!important}
- html body header.hg .hg-bar>.hg-temp{order:3!important;margin-inline-start:auto!important}
- html body header.hg .hg-bar .hg-cam{order:4!important}
- html body header.hg .hg-tools a.hg-free-cta{order:5!important}
+ html body header.hg .hg-lm{height:30px!important}
 }
 /* ===== 2) الأقسام + البحث + المنيو على الديسكتوب ===== */
 @media(min-width:1200px){
@@ -560,22 +548,14 @@ html body header.hg .hg-cta{display:none!important}
  html body header.hg .hg-bar>.hg-nav{display:flex!important;order:8!important;direction:rtl!important;align-items:center!important;gap:2px!important;margin-inline-end:8px!important;position:static!important;transform:none!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;max-width:none!important;overflow:visible!important}
  html body header.hg .hg-bar>.hg-nav a{display:inline-flex!important;align-items:center!important;white-space:nowrap!important;padding:0 8px!important;font-size:12.5px!important}
 }
-/* ===== 3) زر استشارة مجانية برتقاني ===== */
-html body header.hg .hg-tools a.hg-free-cta{display:inline-flex!important;align-items:center!important;gap:8px!important;order:4!important;height:30px!important;padding:0 14px 0 16px!important;border-radius:999px!important;background:#F5720B!important;background-image:linear-gradient(180deg,#FB811E 0%,#F5720B 55%,#E05F00 100%)!important;color:#fff!important;font-weight:900!important;font-size:12.5px!important;text-decoration:none!important;white-space:nowrap!important;border:1px solid rgba(255,255,255,.30)!important;box-shadow:0 8px 20px rgba(220,90,10,.32),inset 0 1px 0 rgba(255,255,255,.35)!important;opacity:1!important;filter:none!important}
-html body header.hg .hg-tools a.hg-free-cta *{color:#fff!important}
-html body header.hg .hg-tools a.hg-free-cta svg{width:13px!important;height:13px!important;fill:none!important;stroke:#fff!important;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:1120px){
- html body header.hg .hg-tools a.hg-free-cta{height:26px!important;padding:0 10px!important;font-size:10.5px!important;gap:0!important;flex:0 0 auto!important;order:0!important;box-shadow:0 6px 14px rgba(220,90,10,.3)!important}
- html body header.hg .hg-tools a.hg-free-cta svg{display:none!important}
-}
-/* ===== 4) شريط البحث تحت الهيدر على طول ===== */
+/* ===== 3) شريط البحث تحت الهيدر على طول ===== */
 html body .ats-wrap.ats-inhero{position:static!important;transform:none!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;max-width:1240px!important;margin:0 auto!important;padding:4px 12px 6px!important;z-index:auto!important;box-shadow:none!important;background:transparent!important}
 </style>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat.jpg" alt=""></div><div class="hg-bar">
-  <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"><span class="hg-lnm"><b>اجرو تيك</b><i>AgroTech</i></span></a>
+  <a class="hg-logo" href="index.html"><span class="hg-ln"><b>AgroTech <em>Group</em></b><i>مجموعة أجروتك —</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-emblem.png" alt="AgroTech Group"></a>
   <nav class="hg-nav" aria-label="أقسام الموقع"><a class="on" href="index.html">الرئيسية</a><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="actives.html">المستحضرات</a><a href="library.html">المكتبة</a><a href="about.html">عن أجروتك</a><a href="contact.html">تواصل</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
@@ -766,6 +746,8 @@ function fix(){var f=document.querySelector('.hg-free-cta');if(!f)return;
  f.style.setProperty('background',G,'important');f.style.setProperty('background-color','#F5720B','important');
  f.style.setProperty('color','#fff','important');f.style.setProperty('opacity','1','important');}
 fix();
+[200,600,1200,2000,3200,5000,8000].forEach(function(t){setTimeout(fix,t)});setInterval(fix,1200);
+window.addEventListener('scroll',fix,{passive:true});window.addEventListener('load',fix);
 function topfix(){if(innerWidth>1120)return;var h=document.querySelector('header.hg');if(!h)return;
  var sb=document.getElementById('fx-secbar'); if(sb&&sb.offsetParent!==null)return;
  var r=h.getBoundingClientRect(); document.body.style.setProperty('padding-top',Math.round(r.top+r.height+3)+'px','important');}
