@@ -1,0 +1,9 @@
+.grid[hidden], .dz-carousel[hidden], .dz-carousel-empty[hidden]{display:none!important}
+.dz-carousel .bigcar-track{box-sizing:border-box;padding-inline:27px!important}
+.dz-carousel .bigcard{flex-basis:100%!important;max-width:100%!important}
+.dz-carousel .bigcar-arrow{top:134px!important}
+.dz-carousel-detail{margin-top:18px}
+.dz-carousel-detail .dz-carousel-enlarge{background:rgba(6,26,19,.24)!important;border:1px solid rgba(255,255,255,.33)!important;border-radius:999px;color:#fff!important;padding:7px 14px;font:inherit;cursor:pointer}
+.dz-carousel-detail .dz-carousel-line{margin:0 0 6px;color:#fff!important;font-size:13px;line-height:1.65}
+.dz-carousel-detail .dz-carousel-info,.dz-carousel-detail .dz-carousel-line{background:transparent!important;box-shadow:none!important;border:0!important}
+.dz-carousel-detail .dz-carousel-enlarge{display:inline-block;min-height:38px;margin-top:5px}
