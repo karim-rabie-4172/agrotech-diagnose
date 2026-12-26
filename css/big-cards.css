@@ -5,9 +5,9 @@
 .bigcard{flex:0 0 calc(100% - 54px)!important;max-width:calc(100% - 54px)!important;min-width:0!important;scroll-snap-align:center!important;position:relative!important;overflow:hidden!important;border-radius:20px!important;min-height:268px!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;padding:12px!important;background:rgba(6,26,19,.55)!important;border:1px solid rgba(255,255,255,.24)!important;cursor:pointer!important;font-family:inherit!important;text-align:right!important;box-shadow:0 18px 38px -26px rgba(0,0,0,.9)!important}
 .bigcard.hide{display:none!important}
 .bigcard>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;z-index:0;display:block!important;max-width:none!important;border-radius:0!important}
-.bigcard:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,20,14,.05) 0%,rgba(4,20,14,.24) 40%,rgba(4,20,14,.62) 100%);pointer-events:none}
-.bigcard-b{position:relative;z-index:2;background:rgba(4,20,14,.76)!important;box-shadow:inset 0 0 0 999px rgba(4,20,14,.62)!important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.26)!important;border-radius:14px!important;padding:11px 13px!important;transition:opacity .18s;align-self:stretch!important;min-width:0!important}
-.bigcard h3{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:19px!important;font-weight:900!important;line-height:1.35!important;text-shadow:0 2px 10px rgba(0,0,0,.55)!important;word-break:normal!important;overflow-wrap:break-word!important}
+.bigcard:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,20,14,.02) 0%,rgba(4,20,14,.14) 40%,rgba(4,20,14,.42) 100%);pointer-events:none}
+.bigcard-b{position:relative;z-index:2;background:rgba(6,26,19,.20)!important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.26)!important;border-radius:14px!important;padding:11px 13px!important;transition:opacity .18s;align-self:stretch!important;min-width:0!important}
+.bigcard h3{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:19px!important;font-weight:900!important;line-height:1.35!important;text-shadow:0 1px 2px rgba(0,0,0,.85),0 2px 14px rgba(0,0,0,.65)!important;word-break:normal!important;overflow-wrap:break-word!important}
 .bigcard i{display:block;font-style:normal!important;color:rgba(255,255,255,.92)!important;-webkit-text-fill-color:rgba(255,255,255,.92)!important;font-size:12.5px!important;font-weight:700!important;margin-top:4px!important;line-height:1.6!important;word-break:normal!important;overflow-wrap:break-word!important}
 .bigcard .bigcard-more{display:inline-flex!important;align-items:center!important;gap:6px!important;margin-top:9px!important;padding:8px 16px!important;border-radius:999px!important;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.36)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:12.5px!important;font-weight:900!important}
 .bigcar-track.ready>.bigcard:not(.on) .bigcard-b{opacity:0!important;pointer-events:none!important}
@@ -20,7 +20,7 @@
 .bigcar-pager button.on{background:#C8A24A!important;border-color:#C8A24A!important;color:#1d1503!important;-webkit-text-fill-color:#1d1503!important}
 .bigcar-body{margin-top:18px}
 .bigcard-panel[hidden]{display:none!important}
-.bigcard-panel{border-radius:16px!important;box-shadow:inset 0 0 0 999px rgba(4,20,14,.58)!important;background:rgba(6,26,19,.62)!important;border:1px solid rgba(255,255,255,.22)!important;padding:14px!important}
+.bigcard-panel{border-radius:16px!important;background:rgba(6,26,19,.22)!important;border:1px solid rgba(255,255,255,.22)!important;padding:14px!important}
 .bigcard-panel-top{margin-bottom:10px!important}
 .bigcard-panel-top h3{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:19px!important;font-weight:900!important}
 .bigcard-panel-top i{display:block;font-style:normal!important;color:#C8A24A!important;-webkit-text-fill-color:#C8A24A!important;font-size:12px!important;font-weight:800!important;margin-top:3px!important}
@@ -44,9 +44,12 @@
 .bigcard-panel .ct-body .src{font-size:12px!important;opacity:.85}
 .bigcard-panel .ct-body .en{font-size:13px!important;letter-spacing:.2px}
 
-.bigcard.noimg{background:linear-gradient(160deg,rgba(12,44,26,.92),rgba(6,26,16,.96))!important}
+.bigcard.noimg{background:rgba(6,26,19,.20)!important;backdrop-filter:blur(14px) saturate(1.25)!important;-webkit-backdrop-filter:blur(14px) saturate(1.25)!important}
 .bigcard.noimg:after{background:linear-gradient(180deg,rgba(4,20,14,.10),rgba(4,20,14,.30))!important}
 .bigcard-soon{position:absolute!important;top:12px!important;left:12px!important;z-index:3;background:rgba(200,162,74,.92)!important;color:#1d1503!important;-webkit-text-fill-color:#1d1503!important;font-weight:900!important;font-size:11.5px!important;padding:5px 11px!important;border-radius:999px!important}
 .bigcard-lead{margin:2px 0 8px!important;font-size:13px!important;color:rgba(255,255,255,.9)!important;-webkit-text-fill-color:rgba(255,255,255,.9)!important;line-height:1.8!important}
 .bigcard-chips{display:flex!important;flex-wrap:wrap!important;gap:7px!important}
 .bigcard-chips span{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.24)!important;border-radius:999px!important;padding:6px 12px!important;font-size:12.5px!important;font-weight:800!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+
+.bigcard-b,.bigcard-panel{border-color:rgba(255,255,255,.40)!important;backdrop-filter:blur(14px) saturate(1.25)!important;-webkit-backdrop-filter:blur(14px) saturate(1.25)!important}
+.bigcard i,.bigcard-panel-top i,.bigcard-lead,.bigcard-chips span,.bigcard-panel .ct-body,.bigcard-panel .ct-body *{text-shadow:0 1px 2px rgba(0,0,0,.8),0 1px 8px rgba(0,0,0,.55)}
