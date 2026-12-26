@@ -304,6 +304,127 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
 <link rel="stylesheet" href="css/amrad-hero.css?v=1">
+<style id="amcard-css">
+#am-nav .nv-grid.car{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;gap:12px!important;scroll-snap-type:x mandatory!important;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;padding:2px 2px 6px!important;scrollbar-width:none}
+#am-nav .nv-grid.car::-webkit-scrollbar{display:none}
+#am-nav .nv-grid.car>*{flex:0 0 86%!important;max-width:86%!important;min-width:0!important;scroll-snap-align:center!important}
+.nv-pager{display:flex;gap:8px;justify-content:center;align-items:center;margin:14px 0 0;flex-wrap:wrap}
+.nv-pager button{width:32px;height:32px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.38);background:rgba(8,26,19,.42);color:#fff;font-weight:900;font-size:12.5px;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.nv-pager button.on{background:#C8A24A;border-color:#C8A24A;color:#1d1503}
+.am-crops{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;overflow-y:hidden!important;gap:8px!important;scroll-snap-type:x mandatory!important;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;padding:2px 2px 6px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 12px,#000 calc(100% - 12px),transparent 100%)}
+.am-crops::-webkit-scrollbar{display:none}
+.am-crops>.am-crop{flex:0 0 auto!important;scroll-snap-align:start!important}
+.am-grid{gap:14px!important}
+.fg-card{position:relative!important;border-radius:16px!important;overflow:hidden!important;background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px) saturate(1.25)!important;-webkit-backdrop-filter:blur(12px) saturate(1.25)!important;min-height:230px!important;display:flex!important;flex-direction:column!important;justify-content:flex-end!important;padding:0!important;cursor:pointer!important;box-shadow:0 14px 30px -24px rgba(0,0,0,.9)!important}
+.fg-card>.fg-media{position:absolute!important;inset:0!important;z-index:0!important;margin:0!important;padding:0!important;border:0!important;background:none!important}
+.fg-card>.fg-media button{display:block!important;width:100%!important;height:100%!important;padding:0!important;border:0!important;background:none!important;cursor:pointer!important}
+.fg-card>.fg-media img.am-main{width:100%!important;height:100%!important;object-fit:cover!important;border-radius:0!important;display:block!important;opacity:.30}
+.fg-card>.fg-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,20,14,0) 45%,rgba(4,20,14,.24) 72%,rgba(4,20,14,.44) 100%);pointer-events:none}
+.fg-card>.am-thumbs{position:absolute!important;top:8px!important;inset-inline-start:8px!important;z-index:3!important;display:flex!important;gap:4px!important;margin:0!important;background:none!important;padding:0!important}
+.fg-card>.am-thumbs .am-th{width:26px!important;height:26px!important;border-radius:7px!important;overflow:hidden!important;border:1px solid rgba(255,255,255,.5)!important;padding:0!important;background:rgba(4,20,14,.4)!important}
+.fg-card>.am-thumbs .am-th img{width:100%!important;height:100%!important;object-fit:cover!important}
+.fg-card>.fg-body{position:relative!important;z-index:2!important;padding:14px!important;margin:0!important;color:#fff!important;background:linear-gradient(180deg,rgba(4,20,14,0) 0%,rgba(4,20,14,.16) 30%,rgba(4,20,14,.34) 100%)!important}
+.fg-card>.fg-body>h2{color:#fff!important;font-size:17.5px!important;font-weight:900!important;margin:0 0 8px!important;text-shadow:0 2px 10px rgba(0,0,0,.6)!important}
+.fg-card>.fg-body .fg-meta{margin:0!important;display:flex!important;gap:6px!important;flex-wrap:wrap!important}
+.fg-card>.fg-body .fg-badge{background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.32)!important;color:#fff!important;border-radius:999px!important;padding:3px 10px!important;font-size:11.5px!important;font-weight:800!important}
+.fg-card>.fg-body>*:not(h2):not(.fg-meta){display:none!important}
+.fg-card>.fg-body:after{content:"اضغط لعرض الأعراض والمكافحة";display:block;margin-top:10px;font-size:11.5px;font-weight:800;color:rgba(255,255,255,.85);border-top:1px solid rgba(255,255,255,.22);padding-top:9px}
+.fg-card.cap>.fg-body{background:linear-gradient(180deg,rgba(4,20,14,0) 0%,rgba(4,20,14,.12) 40%,rgba(4,20,14,.26) 100%)!important}
+.fg-card.cap>.fg-media{inset:0 0 30% 0!important}
+.fg-card.cap>.fg-media img.am-main{-webkit-mask-image:linear-gradient(180deg,#000 76%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,#000 76%,rgba(0,0,0,0) 100%)}
+.fg-card.cap>.fg-media:after{background:linear-gradient(180deg,rgba(4,20,14,0) 55%,rgba(4,20,14,.16) 100%)!important}
+.fg-card.open{grid-column:1/-1!important;min-height:0!important;justify-content:flex-start!important;background:rgba(8,26,19,.42)!important}
+.fg-card.open>.fg-media{position:relative!important;inset:auto!important;height:190px!important;flex:0 0 190px!important}
+.fg-card.open>.fg-media:after{background:linear-gradient(180deg,rgba(4,20,14,0) 55%,rgba(4,20,14,.55) 100%)}
+.fg-card.open>.fg-body{padding:14px 16px 18px!important;background:rgba(8,26,19,.40)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.fg-card.open>.fg-body>*:not(h2):not(.fg-meta){display:revert!important}
+.fg-card.open>.fg-body:after{content:"اضغط للإغلاق"}
+.fg-card.open>.fg-body h3{color:#fff!important;font-size:14.5px!important;margin:14px 0 6px!important}
+.fg-card.open>.fg-body p,.fg-card.open>.fg-body li{color:rgba(255,255,255,.9)!important;font-size:13px!important;line-height:1.9!important}
+.fg-card.open>.fg-body .fg-table{width:100%!important;border-collapse:collapse!important;margin:8px 0!important}
+.fg-card.open>.fg-body .fg-table th,.fg-card.open>.fg-body .fg-table td{color:#fff!important;border:1px solid rgba(255,255,255,.22)!important;padding:6px 8px!important;font-size:12px!important}
+.fg-card.open>.fg-body .fg-note,.fg-card.open>.fg-body .fg-src,.fg-card.open>.fg-body .am-src{color:rgba(255,255,255,.85)!important}
+@media(max-width:520px){.fg-card{min-height:210px!important}}
+</style>
+<script id="amcard-js">
+(function(){
+  function openCard(card,scroll){
+    card.classList.add('open');
+    if(scroll){try{card.scrollIntoView({block:'start',behavior:'smooth'});}catch(e){}}
+  }
+  function toggle(e){
+    var t=e.target;
+    if(t.closest('a,button,table,.am-share,.am-thumbs,.fg-table')) return;
+    var card=t.closest('.fg-card');
+    if(!card) return;
+    if(card.classList.contains('open')) card.classList.remove('open'); else openCard(card,false);
+  }
+  document.addEventListener('click',toggle,false);
+  function byHash(){
+    if(!location.hash) return;
+    var el=document.getElementById(location.hash.slice(1));
+    if(el&&el.classList.contains('fg-card')) openCard(el,true);
+  }
+  window.addEventListener('hashchange',byHash);
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(byHash,600);setTimeout(byHash,1600);});
+  /* كشف الصور اللي فيها كابتن إنجليزي مطبوع (شريط فاتح تحت) → تدرج أقوى تحت النص للكارت ده بس */
+  var cv=document.createElement('canvas'); cv.width=48; cv.height=48;
+  function hasCaption(img){
+    try{
+      var ctx=cv.getContext('2d',{willReadFrequently:true});
+      ctx.clearRect(0,0,48,48);
+      ctx.drawImage(img,0,0,48,48);
+      var d=ctx.getImageData(0,40,48,8).data, sum=0, sum2=0, n=0;
+      for(var i=0;i<d.length;i+=4){var l=0.299*d[i]+0.587*d[i+1]+0.114*d[i+2]; sum+=l; sum2+=l*l; n++;}
+      var mean=sum/n, sd=Math.sqrt(Math.max(0,sum2/n-mean*mean));
+      return (mean>175 && sd>18) || mean>205;
+    }catch(e){ return false; }
+  }
+  function scan(root){
+    var cards=(root.matches&&root.matches('.fg-card'))?[root]:(root.querySelectorAll?root.querySelectorAll('.fg-card'):[]);
+    Array.prototype.forEach.call(cards,function(c){
+      if(c.dataset.capChk) return;
+      var img=c.querySelector('img.am-main'); if(!img) return;
+      c.dataset.capChk='1';
+      var run=function(){ if(hasCaption(img)) c.classList.add('cap'); };
+      if(img.complete && img.naturalWidth) run(); else img.addEventListener('load',run,{once:true});
+    });
+  }
+
+  /* كاروسيل كروت الأقسام اللي فوق (#am-nav .nv-grid) بالترقيم */
+  function buildNavCar(){
+    var g=document.querySelector('#am-nav .nv-grid');
+    if(!g||g.dataset.car) return;
+    var items=[].slice.call(g.children).filter(function(e){return e.nodeType===1});
+    if(items.length<2) return;
+    g.dataset.car='1'; g.classList.add('car');
+    var pager=document.createElement('div'); pager.className='nv-pager';
+    var AR='٠١٢٣٤٥٦٧٨٩';
+    function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d]});}
+    var btns=[];
+    items.forEach(function(_,i){
+      var b=document.createElement('button'); b.type='button'; b.textContent=ar(i+1);
+      b.setAttribute('aria-label','قسم '+(i+1));
+      b.addEventListener('click',function(){ g.scrollTo({left:items[i].offsetLeft-g.offsetLeft-(g.clientWidth-items[i].offsetWidth)/2,behavior:'smooth'}); });
+      pager.appendChild(b); btns.push(b);
+    });
+    g.parentNode.insertBefore(pager,g.nextSibling);
+    function sync(){
+      var c=g.scrollLeft+g.clientWidth/2, best=0, bd=1e9;
+      items.forEach(function(it,i){var d=Math.abs(it.offsetLeft-g.offsetLeft+it.offsetWidth/2-c); if(d<bd){bd=d;best=i;}});
+      btns.forEach(function(b,i){b.classList.toggle('on',i===best);});
+    }
+    g.addEventListener('scroll',function(){requestAnimationFrame(sync);},{passive:true});
+    window.addEventListener('resize',sync);
+    sync();
+  }
+  document.addEventListener('DOMContentLoaded',function(){setTimeout(buildNavCar,300);setTimeout(buildNavCar,1200);setTimeout(buildNavCar,2500);});
+  new MutationObserver(function(){buildNavCar();}).observe(document.documentElement,{childList:true,subtree:true});
+  document.addEventListener('DOMContentLoaded',function(){scan(document);});
+  new MutationObserver(function(ms){ms.forEach(function(m){Array.prototype.forEach.call(m.addedNodes||[],function(n){if(n.nodeType===1)scan(n);});});})
+    .observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
@@ -326,7 +447,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <section class="ph-hero ph-hero--img" style="background-image:linear-gradient(180deg,rgba(10,30,18,.18),rgba(10,30,18,.66)),url('images/amrad/b2-tomato-2.webp');background-position:center 40%"><div class="wrap">
   <div class="bc">الرئيسية/الأمراض</div>
   <h1>دليل الأمراض والآفات</h1>
-  <div class="ph-kick">تشخيص بالصورة والعرض</div><p class="ph-lead"><span id="am-intro-total">٢٢٦٩</span> بطاقة: الأعراض، برنامج المكافحة، والمواد الفعالة المسجّلة لكل محصول.</p></div></section>
+  <div class="ph-kick">تشخيص بالصورة والعرض</div><p class="ph-lead">بطاقات كاملة لكل محصول: الأعراض، برنامج المكافحة، والمواد الفعالة المسجّلة.</p></div></section>
 <main class="pg"><div style="max-width:1100px;margin:0 auto;padding:10px 14px 0"><a href="amrad-index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:12.5px;font-weight:800;color:#0B2E22;background:#F4E4B6;border:1px solid #C8A24A;border-radius:999px;padding:6px 13px">فهرس كل الأمراض بالمحصول</a></div><div class="wrap">
   <div class="pgh"><a class="back" href="index.html">العودة للرئيسية <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5l7 7-7 7"/></svg></a></div>
 </div>
@@ -352,7 +473,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </main>
 
 <div class="tb"><div class="wrap">
-  <span><b>دليل ٢٠٢٦</b> — ٢٤١٤ مستحضر معتمد — كل البيانات من توصيات لجنة المبيدات</span>
+  <span><b>دليل ٢٠٢٦</b> — مستحضرات معتمدة من توصيات لجنة المبيدات</span>
   <a href="diagnose.html">تعرف أكثر</a>
 </div></div>
 <footer class="ft"><div class="wrap">
@@ -474,20 +595,20 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
       grid.className='nv-grid g1';
       DATA.groups.forEach(function(gr){
         var n=gr.crops.length, m=gr.crops.reduce(function(a,x){return a+x.n;},0);
-        var b=el('button','nv-b big','<span class="nm">'+gr.title+'</span>'+((gr.key==='nutr')?'':'<span class="ct">'+n+' محصول</span>')+'<span class="ct">'+m+' كارت</span>');
+        var b=el('button','nv-b big','<span class="nm">'+gr.title+'</span>');
         b.onclick=function(){state.g=gr.key;render();};grid.appendChild(b);
       });
     } else if(!c){
       grid.className='nv-grid g2';
       g.crops.forEach(function(cr){
-        var b=el('button','nv-b','<span class="nm">'+cr.ar+'</span><span class="ct">'+cr.n+'</span>');
+        var b=el('button','nv-b','<span class="nm">'+cr.ar+'</span>');
         b.onclick=function(){ if(cr.key==='x00'){location.href='nutrients.html';return;} state.c=cr.key;render();};
         grid.appendChild(b);
       });
     } else if(!t){
       grid.className='nv-grid g3';
       c.types.forEach(function(ty){
-        var b=el('button','nv-b','<span class="nm">'+ty.title+'</span><span class="ct">'+ty.items.length+'</span>');
+        var b=el('button','nv-b','<span class="nm">'+ty.title+'</span>');
         b.onclick=function(){state.t=ty.sec;render();};grid.appendChild(b);
       });
     } else {
