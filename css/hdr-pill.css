@@ -423,3 +423,12 @@ html body header.hg .hg-logo img.hg-lm{
     filter:drop-shadow(0 2px 3px rgba(0,0,0,.6)) drop-shadow(0 0 1px rgba(255,255,255,.45)) contrast(1.08) saturate(1.06)!important;
   }
 }
+
+/* == SB-FIXED-BAR-V1 == شريط البحث لما يتثبّت فوق المحتوى: خلفية معتمة تمنع الكروت والنصوص إنها تبان تحته */
+html body .ats-wrap.fixed{
+  background:linear-gradient(180deg,rgba(6,26,14,.96),rgba(6,26,14,.92))!important;
+  border-bottom:1px solid rgba(255,255,255,.16)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.2)!important;
+  backdrop-filter:blur(18px) saturate(1.2)!important;
+  box-shadow:0 12px 26px -20px rgba(0,0,0,.8)!important;
+}
