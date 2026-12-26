@@ -17,6 +17,29 @@
     }
   }
 
+
+  /* الصفحة فيها سكربت زجاج قديم بيفرض ستايل inline على أي عنصر شايل كلاس fx-*،
+     فبنشيل الكلاسات دي من نسخة اللوح ونرجّع الصفوف زجاج واحد متسق. */
+  function flat(node) {
+    var all = [node].concat([].slice.call(node.querySelectorAll('*')));
+    all.forEach(function (n) {
+      if (!n.classList) return;
+      [].slice.call(n.classList).forEach(function (c) { if (/^fx-/.test(c)) n.classList.remove(c); });
+      n.style.setProperty('background', 'transparent', 'important');
+      n.style.setProperty('background-image', 'none', 'important');
+      n.style.setProperty('box-shadow', 'none', 'important');
+      n.style.setProperty('backdrop-filter', 'none', 'important');
+      n.style.setProperty('-webkit-backdrop-filter', 'none', 'important');
+    });
+    [].slice.call(node.querySelectorAll('.mi')).forEach(function (n) { n.style.setProperty('background', 'rgba(255,255,255,.14)', 'important'); });
+  }
+  function watch(node) {
+    if (!window.MutationObserver) return;
+    var mo = new MutationObserver(function () { if (node.querySelector('[class*="fx-"]')) flat(node); });
+    mo.observe(node, { subtree: true, attributes: true, attributeFilter: ['class', 'style'] });
+    setTimeout(function () { mo.disconnect(); }, 8000);
+  }
+
   window.BIGCARDS = function (cfg) {
     var root = document.querySelector(cfg.root);
     if (!root) return;
@@ -69,14 +92,8 @@
         var cl = cb.cloneNode(true);
         [].slice.call(cl.querySelectorAll('img')).forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
         stripNums(cl);
-        [].slice.call(cl.querySelectorAll('*')).concat([cl]).forEach(function (n) {
-          n.style.setProperty('background', 'transparent', 'important');
-          n.style.setProperty('background-image', 'none', 'important');
-          n.style.setProperty('box-shadow', 'none', 'important');
-          n.style.setProperty('backdrop-filter', 'none', 'important');
-          n.style.setProperty('-webkit-backdrop-filter', 'none', 'important');
-        });
-        [].slice.call(cl.querySelectorAll('.mi')).forEach(function (n) { n.style.setProperty('background', 'rgba(255,255,255,.14)', 'important'); });
+        flat(cl);
+        watch(cl);
         panel.appendChild(cl);
       }
       body.appendChild(panel); panels.push(panel);

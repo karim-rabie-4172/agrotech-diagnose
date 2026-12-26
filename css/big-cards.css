@@ -20,7 +20,7 @@
 .bigcar-pager button.on{background:#C8A24A!important;border-color:#C8A24A!important;color:#1d1503!important;-webkit-text-fill-color:#1d1503!important}
 .bigcar-body{margin-top:18px}
 .bigcard-panel[hidden]{display:none!important}
-.bigcard-panel{border-radius:16px!important;background:rgba(6,26,19,.22)!important;border:1px solid rgba(255,255,255,.22)!important;padding:14px!important}
+.bigcard-panel{border-radius:16px!important;background:rgba(6,26,19,.30)!important;border:1px solid rgba(255,255,255,.22)!important;padding:14px!important}
 .bigcard-panel-top{margin-bottom:10px!important}
 .bigcard-panel-top h3{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:19px!important;font-weight:900!important}
 .bigcard-panel-top i{display:block;font-style:normal!important;color:#C8A24A!important;-webkit-text-fill-color:#C8A24A!important;font-size:12px!important;font-weight:800!important;margin-top:3px!important}
@@ -60,3 +60,7 @@
 .bigcard-panel *{background-color:transparent!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
 .bigcard-panel .mi{background:rgba(255,255,255,.14)!important}
 .bigcard-panel .bigcard-chips span{background:rgba(255,255,255,.10)!important}
+
+.bigcard-panel .ct-body>*{border-top:1px solid rgba(255,255,255,.14)!important;padding-top:8px!important;margin-top:8px!important}
+.bigcard-panel .ct-body>*:first-child{border-top:0!important;margin-top:0!important;padding-top:0!important}
+.bigcard-panel .ct-body .src,.bigcard-panel .ct-body .en{background:transparent!important;border-top:0!important;margin-top:2px!important;padding-top:0!important}
