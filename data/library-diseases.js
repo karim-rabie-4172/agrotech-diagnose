@@ -78,7 +78,7 @@ fbar.addEventListener('click', function(e){
 });
 sel.addEventListener('change', apply);
 var fnoimg = document.getElementById('fnoimg');
-fnoimg.textContent = 'أمراض من غير صورة (' + NODATA.length + ')';
+if(NODATA.length){ fnoimg.textContent = 'أمراض من غير صورة (' + NODATA.length + ')'; } else { fnoimg.style.display='none'; }
 fnoimg.addEventListener('click', function(){
   mode = (mode === 'noimg') ? 'img' : 'noimg';
   fnoimg.classList.toggle('on', mode === 'noimg');
@@ -107,7 +107,7 @@ function __apply0(){
       if (nq && norm(d.n + ' ' + d.c + ' ' + d.k + ' ' + (d.sy || '')).indexOf(nq) === -1) return false;
       return true;
     });
-    document.getElementById('count').textContent = 'أمراض من غير صورة: ' + Math.min(PAGE, list.length) + ' من ' + list.length;
+    document.getElementById('count').textContent = list.length ? ('أمراض من غير صورة: ' + Math.min(PAGE, list.length) + ' من ' + list.length) : 'مفيش أمراض من غير صورة في الاختيار ده.';
     document.getElementById('grid').innerHTML = '';
     shown = 0;
     more();
