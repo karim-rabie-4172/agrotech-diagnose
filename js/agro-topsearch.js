@@ -153,12 +153,15 @@
 
 /* ===== إحصاءات Google (GA4) — مجانية بدون إعلانات: بتعدّ الزوار والزيارات ===== */
 (function(){
-  if(window.__agroGA) return; window.__agroGA=1;
-  var s=document.createElement('script');
-  s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ';
-  document.head.appendChild(s);
   window.dataLayer=window.dataLayer||[];
-  window.gtag=function(){window.dataLayer.push(arguments);};
-  gtag('js', new Date());
-  gtag('config', 'G-J0T9DHT8CJ');
+  window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};
+  function L(){ if(window.__agroGA) return; window.__agroGA=1;
+    var s=document.createElement('script');
+    s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-J0T9DHT8CJ');
+  }
+  ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,L,{once:true,passive:true});});
+  setTimeout(L,4000);
 })();
