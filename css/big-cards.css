@@ -43,3 +43,10 @@
 .bigcard-panel .ct-body .en,.bigcard-panel .ct-body .src{background:transparent!important;color:rgba(255,255,255,.72)!important;-webkit-text-fill-color:rgba(255,255,255,.72)!important;font-style:normal!important;display:block!important;margin:2px 0!important}
 .bigcard-panel .ct-body .src{font-size:12px!important;opacity:.85}
 .bigcard-panel .ct-body .en{font-size:13px!important;letter-spacing:.2px}
+
+.bigcard.noimg{background:linear-gradient(160deg,rgba(12,44,26,.92),rgba(6,26,16,.96))!important}
+.bigcard.noimg:after{background:linear-gradient(180deg,rgba(4,20,14,.10),rgba(4,20,14,.30))!important}
+.bigcard-soon{position:absolute!important;top:12px!important;left:12px!important;z-index:3;background:rgba(200,162,74,.92)!important;color:#1d1503!important;-webkit-text-fill-color:#1d1503!important;font-weight:900!important;font-size:11.5px!important;padding:5px 11px!important;border-radius:999px!important}
+.bigcard-lead{margin:2px 0 8px!important;font-size:13px!important;color:rgba(255,255,255,.9)!important;-webkit-text-fill-color:rgba(255,255,255,.9)!important;line-height:1.8!important}
+.bigcard-chips{display:flex!important;flex-wrap:wrap!important;gap:7px!important}
+.bigcard-chips span{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.24)!important;border-radius:999px!important;padding:6px 12px!important;font-size:12.5px!important;font-weight:800!important;color:#fff!important;-webkit-text-fill-color:#fff!important}

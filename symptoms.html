@@ -232,6 +232,8 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </style><link rel="stylesheet" href="css/glass-site.css?v=var5b"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
+<link rel="stylesheet" href="css/big-cards.css?v=5">
+<script src="js/sym-cards.js?v=1" defer></script>
 </head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -275,6 +277,13 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 
 
 
+<section id="symcards-sec"><div class="wrap">
+  <h2 style="margin:0 0 6px;color:#fff;font-size:22px;font-weight:900">دليل الأعراض — كارت لكل عَرَض</h2>
+  <p class="art-lead" style="margin:0 0 10px">كل كارت واخد صورة المرض المسجّل في بيانات الموقع إنه بيعمل العرض ده. اللي مكتوب عليه «تحت الإعداد» لسه مفيش له صورة مؤكدة، ومااتحطّتش مكانها صورة تانية.</p>
+  <div id="symcards"></div>
+</div></section>
+<script>window.SYMCARDS=[{"k": "yellow", "l": "اصفرار", "img": "", "d": "", "n": ["الذبول البكتيري", "الذبول الفرتيسيليومي", "الصدأ الأصفر", "الصدأ الأصفر المخطط"]}, {"k": "spots", "l": "تبقع", "img": "images/gallery/faba-b9.webp", "d": "التبقع البني", "n": ["التبقع البكتيري", "تبقع السيركوسبورا", "التبقع الزاوي البكتيري", "تبقع الأوراق", "اكاروس صدأ الموالح", "التبقع البنى", "اللطعة الأرجوانية", "تبقع البوتريتس"]}, {"k": "powder", "l": "بياض", "img": "images/gallery/pea-b171.webp", "d": "البياض الدقيقي", "n": ["البياض الدقيقي", "البياض الزغبى", "البياض الدقيقى", "البياض الزغبي", "مسحوقيه سوداء من جراثيم الفطر الداكنة .وعادة تطرد السنابل المصابة قبل السليمة"]}, {"k": "wilt", "l": "ذبول", "img": "images/dz/dz-130.webp", "d": "ذبول الفرتيسيليوم", "n": ["الذبول البكتيري", "الذبول الفيرتيسيليومي", "الذبول الفيوزاريومي", "الذبول الفرتيسيليومي", "ثاقبات الذرة"]}, {"k": "holes", "l": "ثقوب", "img": "", "d": "", "n": ["صانعات الأنفاق", "ديدان اللوز", "ثاقبات الذرة"]}, {"k": "rot", "l": "تعفن", "img": "images/gallery/onion-b13.webp", "d": "العفن الأبيض", "n": ["عفن الأوراق", "الذبول البكتيري", "العفن الجنوبي", "عفن الطرف الزهري", "العفن الأبيض الاسكلروتيني", "العفن الأسود القشور", "الساق السوداء والعفن", "العفن البني"]}, {"k": "curl", "l": "تجعد", "img": "images/gallery/peach-b260.webp", "d": "تجعد أوراق الخوخ", "n": ["فيروس تجعد الأوراق", "اكاروس صدأ الموالح", "تجعد أوراق الخوخ"]}, {"k": "tip", "l": "موت القمة", "img": "", "d": "", "n": ["ثاقبات الذرة"]}, {"k": "mosaic", "l": "تبرقش", "img": "images/dz/dz-188.webp", "d": "فيروسات الموزايك", "n": ["فيروس الموزاييك"]}, {"k": "mites", "l": "أكاروس", "img": "images/gallery/apple-b247.webp", "d": "الأكاروس الأحمر الأوروبي", "n": ["العنكبوت الأحمر", "العنكبوت الأحمر الآفة الأآاروسات", "اكاروس الموالح البنى", "اكاروس الموالح الاحمر", "اكاروس صدأ الموالح", "اكاروس صدأ", "اكاروس البنى", "اكاروس الاحمر"]}, {"k": "nema", "l": "نيماتودا", "img": "images/gallery/okra-b177.webp", "d": "نيماتودا تعقد الجذور", "n": ["نيماتودا تعقد الجذور", "نيماتودا التدهور البطئ (في الأشجار المثمرة)", "النيماتودانيماتودا التدهور البطئ (فى الأشجار المثمرة) الآفة", "نيماتودا التدهور البطيء )في الأشجار المثمرة(", "نيماتودا التقرح"]}, {"k": "root", "l": "تعقد الجذور", "img": "images/gallery/okra-b177.webp", "d": "نيماتودا تعقد الجذور", "n": ["أعفان الجذور وموت البادرات", "نيماتودا تعقد الجذور", "أعفان الجذور", "عفن الجذور فى قصب السكر", "نيماتودا التقرح", "اعفان الجذور وموت البادرات", "الجذور الهرمية", "التقرح الأسود"]}, {"k": "insects", "l": "حشرات ماصة", "img": "images/gallery/apple-b246-1.webp", "d": "من التفاح الصوفي", "n": ["الذبابة البيضاء", "السعد", "الذبول البكتيري", "التربس", "الذبول الفرتيسيليومي", "ذباب الفاكهة", "البق الدقيقي", "الحشرات القشرية"]}, {"k": "chew", "l": "ديدان ويرقات", "img": "images/gallery/okra-b173.webp", "d": "دودة اللوز الشوكية", "n": ["دودة ورق القطن", "دودة اللوز الأمريكية", "ديدان ثمار الطماطم", "دودة ورق", "ديدان ثمار", "الدودة القارضة", "دودة درنات البطاطس", ")دودة درنات (فى الحقل"]}, {"k": "deform", "l": "تشوه", "img": "", "d": "", "n": ["أكاروس غبار النخيل"]}, {"k": "drop", "l": "تساقط", "img": "", "d": "", "n": ["ذباب الفاكهة", "اكاروس جفاف رؤوس الثوم", "اكاروس جفاف ر ؤوس"]}, {"k": "burn", "l": "لفحة", "img": "images/dz/dz-063.webp", "d": "اللفحة المبكرة", "n": ["اللفحة المبكرة", "لفحة الفيتوفثورا", "لفحة الفوموبسيس", "اللفحة الصمغية للساق", "اللفحة الصمغية", "لفحة الأزهار (الأنثراكنوز)", "لفحة الساق الصمغية", "اللفحة"]}, {"k": "rust", "l": "صدأ", "img": "images/gallery/pea-b171-12.webp", "d": "الصدأ", "n": ["اكاروس صدأ الموالح", "اكاروس صدأ", "الصدأ الأصفر", "الصدأ الأصفر المخطط", "صدأ الأوراق", "صدأ الساق", "صدأ البصل", "مرض الصدأ فى الثوم"]}];</script>
+
 <section><div class="wrap">
   <div class="calc-card" style="max-width:700px">
     <p style="margin:0 0 8px"><label for="sy-crop" style="font-weight:800">١) المحصول</label><br>
@@ -297,7 +306,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
     D.symptoms.forEach(function(s){
       var n=(by[s.key]||[]).length;
       if(!n) return;                       // مفيش نتايج = مفيش زرار
-      html+='<button type="button" class="btn" data-s="'+s.key+'" style="padding:9px 13px;font-size:13.5px;'+(curSym===s.key?'background:#0b2e22;color:#fff;border-color:#0b2e22':'')+'">'+esc(s.label)+' ('+n+')</button>';
+      html+='<button type="button" class="btn" data-s="'+s.key+'" style="padding:9px 13px;font-size:13.5px;'+(curSym===s.key?'background:#0b2e22;color:#fff;border-color:#0b2e22':'')+'">'+esc(s.label)+'</button>';
     });
     symBox.innerHTML=html||'<span style="font-size:13px;color:#5c6f63">مفيش أعراض مسجّلة للمحصول ده في البيانات.</span>';
     [].forEach.call(symBox.querySelectorAll('button'),function(b){b.addEventListener('click',function(){curSym=b.getAttribute('data-s');renderSyms();renderOut();})});
@@ -306,7 +315,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
     var ck=cropSel.value, by=(D.byCrop||{})[ck]||{}, list=by[curSym]||[];
     if(!curSym){ out.innerHTML=''; msg.textContent=''; return; }
     var label=(D.symptoms.filter(function(s){return s.key===curSym})[0]||{}).label||'';
-    msg.textContent=list.length+' نتيجة للعَرَض «'+label+'» في '+(CROPS[ck]||'المحصول');
+    msg.textContent='نتايج العَرَض «'+label+'» في '+(CROPS[ck]||'المحصول');
     var seen={};
     list=list.filter(function(r){ var k=r.name; if(seen[k]) return false; seen[k]=1; return true; });
     out.innerHTML=list.map(function(r){
