@@ -195,7 +195,7 @@
     ap('.ct-f b,.ct-body b,.ct-body h4,.ct-body h3',{'font-size':'14px','font-weight':'900','color':'#fff','line-height':'1.6'});
   }
   /* الهيدر الجديد (pill): بيدير نفسه من css/hdr-pill.css — كل تعديلات fx-text على الهيدر تتوقف */
-  function pillHdr(){return !!document.querySelector('link[href*="hdr-pill.css"]');}
+  function pillHdr(){return !!document.querySelector('link[href*="hdr-pill.css"],link[href*="bundle-crop-2.css"]');}
   function surfaceText(){
     /* أي نص تباينه أقل من 3 مع الخلفية اللي وراه فعلاً: يتحول للأفتح أو الأغمق حسب الخلفية */
     var KEEPCARD='.fx-named,.fx-g30,.ct-row,.ct-rows,.gal-card,.card,.lnk,.pg-card,.step,.stp-step,.calc-card,.sl-row,.t-fold,.sec,.box,.thumb,.faq-item,.plan-row,.cal-prod,.am-tr';
