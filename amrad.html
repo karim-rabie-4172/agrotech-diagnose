@@ -334,9 +334,14 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 .fg-card.cap>.fg-media img.am-main{-webkit-mask-image:linear-gradient(180deg,#000 76%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,#000 76%,rgba(0,0,0,0) 100%)}
 .fg-card.cap>.fg-media:after{background:linear-gradient(180deg,rgba(4,20,14,0) 55%,rgba(4,20,14,.16) 100%)!important}
 .fg-card.open{grid-column:1/-1!important;min-height:0!important;justify-content:flex-start!important;background:rgba(8,26,19,.42)!important}
-.fg-card.open>.fg-media{position:relative!important;inset:auto!important;height:190px!important;flex:0 0 190px!important}
-.fg-card.open>.fg-media:after{background:linear-gradient(180deg,rgba(4,20,14,0) 55%,rgba(4,20,14,.55) 100%)}
-.fg-card.open>.fg-body{padding:14px 16px 18px!important;background:rgba(8,26,19,.40)!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.fg-card.open>.fg-media{position:relative!important;inset:auto!important;height:230px!important;flex:0 0 230px!important;background:rgba(6,26,19,.55)!important;border-radius:0!important;overflow:hidden!important}
+.fg-card.open>.fg-media img.am-main{opacity:1!important;filter:none!important;mix-blend-mode:normal!important;object-fit:contain!important;height:100%!important;width:100%!important}
+.fg-card.open>.fg-media button{background:none!important}
+.fg-card.open>.fg-media:after{display:none!important;content:none!important;background:none!important}
+.fg-card.open>.fg-body{padding:14px 16px 18px!important;background:rgba(8,26,19,.42)!important;backdrop-filter:blur(12px) saturate(1.2)!important;-webkit-backdrop-filter:blur(12px) saturate(1.2)!important;border-top:1px solid rgba(255,255,255,.14)!important}
+.fg-card.open>.am-thumbs{top:10px!important;opacity:1!important}
+.fg-card.open>.am-thumbs .am-th{border:1px solid rgba(255,255,255,.65)!important;background:rgba(4,20,14,.55)!important;box-shadow:0 2px 8px rgba(0,0,0,.45)!important}
+.fg-card.open>.am-thumbs .am-th img{opacity:1!important}
 .fg-card.open>.fg-body>*:not(h2):not(.fg-meta){display:revert!important}
 .fg-card.open>.fg-body:after{content:"اضغط للإغلاق"}
 .fg-card.open>.fg-body h3{color:#fff!important;font-size:14.5px!important;margin:14px 0 6px!important}
