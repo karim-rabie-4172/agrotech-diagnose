@@ -1,7 +1,7 @@
 /* ===== صفحة مجموعة كيميائية اليوم: هيرو زجاجي + عبوات على اليمين ===== */
 body.gt-page #gx-bg{background-image:none!important;background:#04140e!important}
 body.gt-page #gx-bg::after{content:"";position:absolute;inset:-26px;pointer-events:none;
- background:linear-gradient(180deg,rgba(4,20,14,.54) 0%,rgba(4,20,14,.40) 38%,rgba(4,20,14,.58) 100%),url(../images/heroes/chem-lab.jpg) center center/cover no-repeat;
+ background:linear-gradient(180deg,rgba(4,20,14,.54) 0%,rgba(4,20,14,.40) 38%,rgba(4,20,14,.58) 100%),url(../images/heroes/chem-lab-opt.jpg) center center/cover no-repeat;
  filter:blur(7px) saturate(1.14) brightness(1.06)}
 body.gt-page .bc-bar,body.gt-page .pro-chips,body.gt-page .hg-dirs,body.gt-page .qd-bar{display:none!important}
 
@@ -121,7 +121,7 @@ body.gt-page .gt-grid{gap:10px!important}
 
 
 /* ===== زجاج حقيقي: خلفية شبه معدومة + بلور خفيف + الصورة تبان من جوه ===== */
-body.gt-page #gx-bg::after{background:linear-gradient(180deg,rgba(4,20,14,.34) 0%,rgba(4,20,14,.16) 40%,rgba(4,20,14,.30) 100%),url(../images/heroes/chem-lab.jpg) center center/cover no-repeat!important;
+body.gt-page #gx-bg::after{background:linear-gradient(180deg,rgba(4,20,14,.34) 0%,rgba(4,20,14,.16) 40%,rgba(4,20,14,.30) 100%),url(../images/heroes/chem-lab-opt.jpg) center center/cover no-repeat!important;
  filter:blur(3.5px) saturate(1.28) brightness(1.12)!important}
 body.gt-page .gt-copy{background:linear-gradient(180deg,rgba(255,255,255,.10) 0%,rgba(255,255,255,.04) 45%,rgba(6,34,24,.09) 100%)!important;
  border:1px solid rgba(255,255,255,.55)!important;

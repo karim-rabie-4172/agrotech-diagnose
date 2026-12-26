@@ -4,16 +4,16 @@
 /* هيدر شفاف بصورة محصول/مرض: نفس النمط على كل الصفحات */
 (function(){
   var MAP={
-    "crops.html":["images/heroes/tomato.jpg","images/heroes/maize.jpg","images/heroes/citrus.jpg","images/heroes/potato.jpg","images/heroes/grape.jpg"],
+    "crops.html":["images/heroes/tomato.jpg","images/heroes/maize-opt.jpg","images/heroes/citrus-opt.jpg","images/heroes/potato-opt.jpg","images/heroes/grape-opt.jpg"],
     "diseases-index.html":["images/cards/cucumber--disease-cucumber-2.jpg","images/cards/cucumber--disease-cucumber-4.jpg","images/cards/cucumber--disease-cucumber-1.jpg"],
     "actives.html":["images/heroes/tomato.jpg","images/cards/cucumber--disease-cucumber-2.jpg"],
     "nutrients.html":["images/nutrients/n.jpg","images/nutrients/fe.jpg","images/nutrients/mg.jpg","images/nutrients/k.jpg"],
     "spray.html":["images/heroes/tomato.jpg","images/heroes/cucumber.jpg"],
     "spray-calc.html":["images/heroes/tomato.jpg"],
     "tank.html":["images/heroes/cucumber.jpg","images/heroes/pepper.jpg"],
-    "mix.html":["images/heroes/tomato.jpg","images/heroes/potato.jpg"],
-    "density.html":["images/heroes/wheat.jpg","images/heroes/maize.jpg"],
-    "fert.html":["images/heroes/wheat.jpg","images/heroes/tomato.jpg","images/heroes/citrus.jpg"],
+    "mix.html":["images/heroes/tomato.jpg","images/heroes/potato-opt.jpg"],
+    "density.html":["images/heroes/wheat-opt.jpg","images/heroes/maize-opt.jpg"],
+    "fert.html":["images/heroes/wheat-opt.jpg","images/heroes/tomato.jpg","images/heroes/citrus-opt.jpg"],
     "library.html":["images/heroes/library-hero.webp"],
     "about.html":["images/heroes/library-hero.webp"]
   };

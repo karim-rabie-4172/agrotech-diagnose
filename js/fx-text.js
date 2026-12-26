@@ -278,7 +278,7 @@
     /* صورة حقل ثابتة ورا كل حاجة في الموقع، وأي حاوية غامقة مصمتة تبقى شفافة */
     if(!document.querySelector('.fx-bg')){
       var d=document.createElement('div'); d.className='fx-bg';
-      d.style.cssText='position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(rgba(4,20,14,.16),rgba(4,20,14,.34)),url("images/heroes/wheat.jpg") center/cover no-repeat';
+      d.style.cssText='position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(rgba(4,20,14,.16),rgba(4,20,14,.34)),url("images/heroes/wheat-opt.jpg") center/cover no-repeat';
       document.documentElement.style.setProperty('background','#04140e','important');
       document.body.appendChild(d);
     }
@@ -446,7 +446,7 @@
       if(fb)fb.style.setProperty('display','none','important');
     }else{
       var fb2=document.querySelector('.fx-bg');
-      if(fb2)fb2.style.setProperty('background-image','linear-gradient(180deg,rgba(4,20,14,.02) 0%,rgba(4,20,14,.10) 45%,rgba(4,20,14,.26) 100%),url("images/heroes/wheat.jpg")','important');
+      if(fb2)fb2.style.setProperty('background-image','linear-gradient(180deg,rgba(4,20,14,.02) 0%,rgba(4,20,14,.10) 45%,rgba(4,20,14,.26) 100%),url("images/heroes/wheat-opt.jpg")','important');
     }
     var st=document.getElementById('fx-hero-clean');
     if(!st){st=document.createElement('style');st.id='fx-hero-clean';document.head.appendChild(st);}

@@ -7,7 +7,7 @@
 
 /* ---------- hero ---------- */
 .ir-hero{position:relative;background:#0B2E1A;color:#fff;overflow:hidden;isolation:isolate}
-.ir-hero::before{content:"";position:absolute;inset:0;background:url(images/heroes/cotton.jpg) center/cover;opacity:.30;z-index:-2}
+.ir-hero::before{content:"";position:absolute;inset:0;background:url(images/heroes/cotton-opt.jpg) center/cover;opacity:.30;z-index:-2}
 .ir-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#08240F 0%,rgba(8,45,20,.92) 42%,rgba(8,87,21,.55) 100%);z-index:-1}
 .ir-hero-in{display:grid;grid-template-columns:1fr 300px;gap:26px;align-items:center;padding:26px 0 30px}
 .ir-badge{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(201,162,39,.55);background:rgba(201,162,39,.10);color:#E8C56A;font-size:12px;font-weight:800;border-radius:999px;padding:6px 13px}
@@ -121,7 +121,7 @@ table.ir-t tr:hover td{background:#FBFCF7}
 
 /* ---------- help banner ---------- */
 .ir-help{position:relative;border-radius:16px;overflow:hidden;background:#0B2E1A;color:#fff;display:grid;grid-template-columns:1fr 300px;align-items:center;gap:16px;margin-top:18px;isolation:isolate}
-.ir-help::before{content:"";position:absolute;inset:0;background:url(images/heroes/potato.jpg) center/cover;opacity:.22;z-index:-1}
+.ir-help::before{content:"";position:absolute;inset:0;background:url(images/heroes/potato-opt.jpg) center/cover;opacity:.22;z-index:-1}
 .ir-help-in{padding:16px 18px}
 .ir-help b{display:block;font-size:17px;font-family:var(--serif);line-height:1.4}
 .ir-help span{display:block;font-size:12px;color:#DDE9D3;margin-top:5px;line-height:1.7}
