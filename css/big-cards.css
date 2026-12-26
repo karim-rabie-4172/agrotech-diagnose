@@ -6,7 +6,7 @@
 .bigcard.hide{display:none!important}
 .bigcard>img{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;z-index:0;display:block!important;max-width:none!important;border-radius:0!important}
 .bigcard:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(4,20,14,.05) 0%,rgba(4,20,14,.24) 40%,rgba(4,20,14,.62) 100%);pointer-events:none}
-.bigcard-b{position:relative;z-index:2;background:rgba(6,26,19,.58)!important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.26)!important;border-radius:14px!important;padding:11px 13px!important;transition:opacity .18s;align-self:stretch!important;min-width:0!important}
+.bigcard-b{position:relative;z-index:2;background:rgba(4,20,14,.76)!important;box-shadow:inset 0 0 0 999px rgba(4,20,14,.62)!important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border:1px solid rgba(255,255,255,.26)!important;border-radius:14px!important;padding:11px 13px!important;transition:opacity .18s;align-self:stretch!important;min-width:0!important}
 .bigcard h3{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:19px!important;font-weight:900!important;line-height:1.35!important;text-shadow:0 2px 10px rgba(0,0,0,.55)!important;word-break:normal!important;overflow-wrap:break-word!important}
 .bigcard i{display:block;font-style:normal!important;color:rgba(255,255,255,.92)!important;-webkit-text-fill-color:rgba(255,255,255,.92)!important;font-size:12.5px!important;font-weight:700!important;margin-top:4px!important;line-height:1.6!important;word-break:normal!important;overflow-wrap:break-word!important}
 .bigcard .bigcard-more{display:inline-flex!important;align-items:center!important;gap:6px!important;margin-top:9px!important;padding:8px 16px!important;border-radius:999px!important;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.36)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:12.5px!important;font-weight:900!important}
@@ -20,7 +20,7 @@
 .bigcar-pager button.on{background:#C8A24A!important;border-color:#C8A24A!important;color:#1d1503!important;-webkit-text-fill-color:#1d1503!important}
 .bigcar-body{margin-top:18px}
 .bigcard-panel[hidden]{display:none!important}
-.bigcard-panel{border-radius:16px!important;background:rgba(6,26,19,.62)!important;border:1px solid rgba(255,255,255,.22)!important;padding:14px!important}
+.bigcard-panel{border-radius:16px!important;box-shadow:inset 0 0 0 999px rgba(4,20,14,.58)!important;background:rgba(6,26,19,.62)!important;border:1px solid rgba(255,255,255,.22)!important;padding:14px!important}
 .bigcard-panel-top{margin-bottom:10px!important}
 .bigcard-panel-top h3{margin:0!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:19px!important;font-weight:900!important}
 .bigcard-panel-top i{display:block;font-style:normal!important;color:#C8A24A!important;-webkit-text-fill-color:#C8A24A!important;font-size:12px!important;font-weight:800!important;margin-top:3px!important}
@@ -38,3 +38,8 @@
 .bigcard-panel .ct-body b,.bigcard-panel .ct-body strong{color:#fff!important;-webkit-text-fill-color:#fff!important}
 .bigcard-panel .ct-body a{color:#C8A24A!important;-webkit-text-fill-color:#C8A24A!important;text-decoration:underline!important}
 .bigcard-panel .ct-body img{display:none!important}
+
+.bigcard-panel .ct-body>*{background:transparent!important;background-image:none!important;border:0!important;box-shadow:none!important;padding-left:0!important;padding-right:0!important}
+.bigcard-panel .ct-body .en,.bigcard-panel .ct-body .src{background:transparent!important;color:rgba(255,255,255,.72)!important;-webkit-text-fill-color:rgba(255,255,255,.72)!important;font-style:normal!important;display:block!important;margin:2px 0!important}
+.bigcard-panel .ct-body .src{font-size:12px!important;opacity:.85}
+.bigcard-panel .ct-body .en{font-size:13px!important;letter-spacing:.2px}
