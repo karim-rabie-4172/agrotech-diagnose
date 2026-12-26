@@ -637,7 +637,7 @@
     });
   }
   function homeSlim(){
-    /* الرئيسية: الهيدر + الهيرو + البحث بس. أقسام الموقع والبيلز بتتنقل جوه درج المنيو */
+    /* الرئيسية: لينكات الأقسام والبيلز بتتضاف جوه درج المنيو كمان، من غير ما تخفي حاجة في الصفحة */
     var isHome=(location.pathname==='/'||/index\.html$/.test(location.pathname));
     if(!isHome)return;
     var dr=document.querySelector('#hg-drawer .hg-dr-in');
@@ -663,7 +663,7 @@
       svc.dataset.fxSlim='1';
       var g=mkGroup('أقسام الموقع', svc.querySelectorAll('a.card,a.allb'));
       if(g) dr.insertBefore(g, dr.firstChild);
-      svc.style.setProperty('display','none','important');
+      /* 26/12: القسم بقى ظاهر — بنسيب لينكاته في المنيو بس من غير ما نخفيه */
     }
     /* البيلز اللي تحت شريط البحث في الرئيسية (دليل المحاصيل/الأمراض/النسخة الاحترافية...) بتتنقل جوه المنيو */
     var pc=document.querySelector('.hg-dirs')||document.querySelector('.pro-chips');
@@ -675,7 +675,7 @@
         if(firstGrp&&firstGrp.nextSibling) dr.insertBefore(g2, firstGrp.nextSibling);
         else dr.insertBefore(g2, dr.firstChild);
       }
-      pc.style.setProperty('display','none','important');
+      /* 26/12: شريط البيلز بقى ظاهر */
     }
   }
   function drawerGlass(){

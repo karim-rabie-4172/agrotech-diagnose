@@ -1353,7 +1353,7 @@ window.addEventListener('scroll',function(){setTimeout(fix,60)},{passive:true});
       svc.dataset.fxSlim='1';
       var g=mkGroup('أقسام الموقع', svc.querySelectorAll('a.card,a.allb'));
       if(g) dr.insertBefore(g, dr.firstChild);
-      svc.style.setProperty('display','none','important');
+      /* 26/12: القسم بقى ظاهر */
     }
     /* البيلز اللي تحت شريط البحث في الرئيسية (دليل المحاصيل/الأمراض/النسخة الاحترافية...) بتتنقل جوه المنيو */
     var pc=document.querySelector('.hg-dirs')||document.querySelector('.pro-chips');
@@ -1365,7 +1365,7 @@ window.addEventListener('scroll',function(){setTimeout(fix,60)},{passive:true});
         if(firstGrp&&firstGrp.nextSibling) dr.insertBefore(g2, firstGrp.nextSibling);
         else dr.insertBefore(g2, dr.firstChild);
       }
-      pc.style.setProperty('display','none','important');
+      /* 26/12: شريط البيلز بقى ظاهر */
     }
   }
   function drawerGlass(){
