@@ -69,6 +69,14 @@
         var cl = cb.cloneNode(true);
         [].slice.call(cl.querySelectorAll('img')).forEach(function (n) { if (n.parentNode) n.parentNode.removeChild(n); });
         stripNums(cl);
+        [].slice.call(cl.querySelectorAll('*')).concat([cl]).forEach(function (n) {
+          n.style.setProperty('background', 'transparent', 'important');
+          n.style.setProperty('background-image', 'none', 'important');
+          n.style.setProperty('box-shadow', 'none', 'important');
+          n.style.setProperty('backdrop-filter', 'none', 'important');
+          n.style.setProperty('-webkit-backdrop-filter', 'none', 'important');
+        });
+        [].slice.call(cl.querySelectorAll('.mi')).forEach(function (n) { n.style.setProperty('background', 'rgba(255,255,255,.14)', 'important'); });
         panel.appendChild(cl);
       }
       body.appendChild(panel); panels.push(panel);

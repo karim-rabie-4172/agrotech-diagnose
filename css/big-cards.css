@@ -53,3 +53,10 @@
 
 .bigcard-b,.bigcard-panel{border-color:rgba(255,255,255,.40)!important;backdrop-filter:blur(14px) saturate(1.25)!important;-webkit-backdrop-filter:blur(14px) saturate(1.25)!important}
 .bigcard i,.bigcard-panel-top i,.bigcard-lead,.bigcard-chips span,.bigcard-panel .ct-body,.bigcard-panel .ct-body *{text-shadow:0 1px 2px rgba(0,0,0,.8),0 1px 8px rgba(0,0,0,.55)}
+
+.bigcard-panel .meta li,.bigcard-panel .ct-body li,.bigcard-panel .ct-body ul,.bigcard-panel .ct-body .meta{background:transparent!important;background-image:none!important;border-color:transparent!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.bigcard-panel .ct-body .mi{background:rgba(255,255,255,.14)!important;border:1px solid rgba(255,255,255,.30)!important}
+
+.bigcard-panel *{background-color:transparent!important;background-image:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.bigcard-panel .mi{background:rgba(255,255,255,.14)!important}
+.bigcard-panel .bigcard-chips span{background:rgba(255,255,255,.10)!important}
