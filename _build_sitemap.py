@@ -19,6 +19,8 @@ BASE = 'https://karim-rabie-4172.github.io/agrotech-diagnose/'
 SKIP_DIRS = {'.git', '_site', 'node_modules', '_queue', 'preview', 'guide-src', 'scripts', 'en'}
 
 # الصفحات الرئيسية بتاخد أولوية أعلى
+ROBOTS_BLOCKED = {'image-credits.html', 'voicetest.html'}  # ممنوعة في robots.txt — مينفعش تتحط في الخريطة
+
 INTERNAL = {'missing-images.html', 'qr.html', 'control.html', 'banned.html', 'crop-preview.html',
             'prev-broccoli.html', 'prev-cauliflower.html', 'gallery-old.html', 'amrad-list.html', 'stats.html',
             'voicetest.html', 'index-v2.html'}
@@ -63,7 +65,7 @@ def collect(root):
             if '</head>' not in html.lower():
                 continue  # جزء متحقن في صفحة تانية، مش صفحة
             rel = os.path.relpath(path, root).replace(os.sep, '/')
-            if rel == 'sitemap.html' or rel in INTERNAL:
+            if rel == 'sitemap.html' or rel in INTERNAL or rel in ROBOTS_BLOCKED:
                 continue
             pages.append(rel)
     return pages
