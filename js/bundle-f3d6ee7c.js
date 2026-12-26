@@ -1,0 +1,1005 @@
+/* js/hit.js */
+/* عدّاد الزوار — بيبعت زيارة واحدة لكل صفحة في الجلسة (بدون كوكيز) */
+(function(){
+  try{
+    if(location.protocol!=='https:'&&location.hostname!=='localhost') return;
+    var KEY='ag-hit';
+    var p=location.pathname.split('/').pop()||'index.html';
+    var seen={};
+    try{ seen=JSON.parse(sessionStorage.getItem(KEY)||'{}'); }catch(e){}
+    if(seen[p]) return;
+    seen[p]=1;
+    try{ sessionStorage.setItem(KEY,JSON.stringify(seen)); }catch(e){}
+    var body=JSON.stringify({p:p});
+    if(navigator.sendBeacon){
+      try{ navigator.sendBeacon('/api/hit', new Blob([body],{type:'application/json'})); return; }catch(e){}
+    }
+    fetch('/api/hit',{method:'POST',headers:{'content-type':'application/json'},body:body,keepalive:true}).catch(function(){});
+  }catch(e){}
+})();
+
+;
+/* js/fx-text.js */
+/* fx-text: force readable text on glass and over photos — white on dark, dark on light */
+(function(){
+  function ap(sel,st){try{document.querySelectorAll(sel).forEach(function(el){for(var k in st)el.style.setProperty(k,st[k],'important');if(st.color)el.classList.add('fx-named')})}catch(e){}}
+  function p(c){var m=c&&c.match(/rgba?\(([^)]+)\)/);if(!m)return null;var a=m[1].split(',').map(Number);return{r:a[0],g:a[1],b:a[2],a:a.length>3?a[3]:1}}
+  function L(c){var f=function(v){v/=255;return v<=0.03928?v/12.92:Math.pow((v+0.055)/1.055,2.4)};return 0.2126*f(c.r)+0.7152*f(c.g)+0.0722*f(c.b)}
+  function over(f,b){var a=f.a;return{r:f.r*a+b.r*(1-a),g:f.g*a+b.g*(1-a),b:f.b*a+b.b*(1-a),a:1}}
+  function target(sel,bg,fg,bd){ap(sel,{'background':bg,'color':fg,'border-color':bd})}
+  function inject(){
+    if(document.getElementById('fx-css'))return;
+    var st=document.createElement('style');st.id='fx-css';
+    st.textContent=[
+      'input::placeholder,textarea::placeholder{color:#fff!important;-webkit-text-fill-color:#fff!important;opacity:1!important;font-weight:600!important}',
+      'input[type=text],input[type=number],input[type=search]:not(#ats-q),input[type=date],input[type=email],textarea,select{background:rgba(6,26,19,.14)!important;color:#fff!important;border:1px solid rgba(255,255,255,.34)!important;font-weight:600!important}',
+      '#ats-q,#ats-q:focus{background:transparent!important;background-color:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-weight:700!important;text-shadow:0 1px 2px rgba(0,0,0,.55),0 0 10px rgba(0,0,0,.30)!important}',
+      'select option{background:#0b2e22!important;color:#fff!important}',
+      '.fx-ph{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.92),0 2px 14px rgba(0,0,0,.75)!important}',
+      '.fx-ph.fx-ph-p{font-size:15.5px!important;line-height:1.95!important;font-weight:600!important}',
+      '.fx-ph.fx-ph-h{font-size:23px!important;line-height:1.55!important;font-weight:900!important}',
+      '.fx-ph.fx-ph-s{font-size:13.5px!important;line-height:1.85!important;font-weight:600!important}',
+      '#amrad-teaser a{background:rgba(6,26,19,.14)!important;border-color:rgba(255,255,255,.26)!important}',
+      /* توحيد لون النص فوق الأسطح الفاتحة اللي جاية من CSS الصفحات نفسها
+         (كروت اختيار المحصول في amrad، وملاحظات الجداول في صفحات المحاصيل) */
+      '#am-nav .nv-b,#am-nav .nv-b .nm,#am-nav .nv-b .ct{color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      '#am-nav .nv-b{background:rgba(6,26,19,.14)!important;border:1.5px solid rgba(255,255,255,.22)!important}',
+      '#am-nav .nv-b .ct{background:rgba(255,255,255,.14)!important}',
+      '#am-nav .nv-crumbs button{background:rgba(255,255,255,.10)!important;color:#fff!important;border:1px solid rgba(255,255,255,.22)!important}',
+      '#am-nav .nv-crumbs,#am-nav .nv-crumbs b{color:#fff!important}',
+      '#am-nav .nv-crumbs span.sep{color:rgba(255,255,255,.55)!important}',
+      '#am-nav .nv-back{background:rgba(255,255,255,.10)!important;color:#fff!important;border-color:rgba(255,255,255,.22)!important}',
+      '#am-nav .nv-title{color:#fff!important}',
+      '#am-nav .nv-note{color:rgba(255,255,255,.72)!important}',
+      '.am-note,.am-note *{color:#e8f2ea!important;-webkit-text-fill-color:#e8f2ea!important;text-shadow:none!important}',
+      '#am-nav .nv-back{max-width:100%!important;box-sizing:border-box!important;white-space:nowrap!important}',
+      /* زرار «رجوع» كان بيتغطى بفقاعة الشات الثابتة (تداخل ٥٦×٤٦px) */
+      '#am-nav .nv-back{display:flex!important;width:max-content!important;margin-right:auto!important;margin-left:0!important;position:relative!important;z-index:9500!important}',
+      '#am-nav{overflow:visible!important}',
+      'a[style*="F4E4B6"],a[style*="f4e4b6"],a[style*="f4e4b6" i],a[style*="F4E4B6" i]{background:#F4E4B6!important;color:#0B2E22!important;-webkit-text-fill-color:#0B2E22!important;border-color:#C8A24A!important}',
+      '.chip.g,.chip.o,.chip.d,.chip.h,.chip.n{background:rgba(6,26,19,.14)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:rgba(255,255,255,.26)!important}',
+      '.hg-temp,.hg-temp *,.hg-mini{color:#0b2e22!important;-webkit-text-fill-color:#0b2e22!important}',
+      /* شارات الإحصائيات: خلفية أغمق شوية + نص أبيض (التباين كان ٢.٣٦ على البرتقالي) */
+      '.badge{background-color:#B85E1E!important}',
+      '.badge.g{background-color:#47692F!important}',
+      '.badge,.badge *{color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      'bdi.n,.stat bdi,.stat-n{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:none!important}',
+      /* كارت «مرض النهارده» في guide و book2026: النص أبيض على خلفية بيضا (تباين ١) */
+      'body .hd-dayblk,body .hd-dayblk>summary,body .hd-dayblk .bd,body #dotd-body,body #dayblk .bd,body #dotd-body>summary{background:rgba(6,26,19,.55)!important}',
+      '.hd-dayblk .bd *,#dotd-body *,#dotd-name{color:#eaf3ec!important;-webkit-text-fill-color:#eaf3ec!important}',
+      '#amrad-teaser a b,#amrad-teaser a span:not([style*="c8a24a"]){color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      'p,li{font-size:max(15.5px,1em)!important;line-height:1.9!important}',
+      'small,.meta,.ph-kick{font-size:max(13.5px,1em)!important;line-height:1.8!important}',
+      'p:not(.btn):not(.gold),li:not(.btn),td:not(.gold),th{text-shadow:0 1px 2px rgba(0,0,0,.85),0 2px 10px rgba(0,0,0,.55)!important}',
+      '.fx-ps p,.fx-ps li,.fx-ps .lead,.fx-ps .ph-lead,.fx-ps .ph-kick,.fx-ps h1,.fx-ps h2,.fx-ps h3,.fx-ps h4,.fx-ps small,.fx-ps em{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 2px rgba(0,0,0,.92),0 2px 12px rgba(0,0,0,.7)!important}',
+      '.fx-ps .lead,.fx-ps .ph-lead,.fx-ps .hero-sub{font-size:16px!important;line-height:1.95!important;font-weight:600!important}',
+      '.fx-ps h2{font-size:23px!important;line-height:1.55!important;font-weight:900!important}',
+      '.fx-ps .ph-kick{font-size:13px!important;font-weight:800!important;letter-spacing:.04em!important}',
+      '.fx-ps small,.fx-ps .meta{font-size:13.5px!important;line-height:1.85!important;font-weight:600!important}'
+    ].join('\n');
+    (document.body||document.head||document.documentElement).appendChild(st);
+  }
+  function named(){
+    var dark='rgba(0,0,0,.32)', lite='rgba(255,255,255,.94)', bd='rgba(255,255,255,.30)';
+    /* أزرار الأقسام: شفافة، والمختار بحد دهبي */
+    target('.pl','transparent','#fff','rgba(255,255,255,.5)');
+    target('.pl.on','rgba(255,255,255,.07)','#fff','#C8A24A');
+    Array.prototype.forEach.call(document.querySelectorAll('.pl'),function(el){
+      el.style.setProperty('background','transparent','important');
+      el.style.setProperty('-webkit-backdrop-filter','blur(6px)','important');
+      el.style.setProperty('backdrop-filter','blur(6px)','important');
+      el.style.setProperty('box-shadow','none','important');
+      el.style.setProperty('text-shadow','0 1px 3px rgba(0,0,0,.55)','important');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.pl.on'),function(el){
+      el.style.setProperty('background','rgba(255,255,255,.07)','important');
+      el.style.setProperty('border-color','#C8A24A','important');
+      el.style.setProperty('border-width','1.5px','important');
+    });
+    /* أشرطة البحث: شفافة */
+    Array.prototype.forEach.call(document.querySelectorAll('.csearch,.page-search,.qsearch,.dsearch,.lib-search'),function(el){
+      el.style.setProperty('background','transparent','important');
+      el.style.setProperty('border-color','rgba(255,255,255,.40)','important');
+      el.style.setProperty('-webkit-backdrop-filter','blur(10px)','important');
+      el.style.setProperty('backdrop-filter','blur(10px)','important');
+    });
+    /* شريط البحث تحت الهيدر: نفس زجاج الهيدر الأبيض (مش غامق) */
+    Array.prototype.forEach.call(document.querySelectorAll('.ats-card'),function(el){
+      var _mob=window.innerWidth<=860;
+      el.style.setProperty('background',_mob?'rgba(255,255,255,.28)':'rgba(255,255,255,.26)','important');
+      el.style.setProperty('background-image',_mob
+        ?'linear-gradient(112deg,rgba(255,255,255,.52) 0%,rgba(255,255,255,.24) 34%,rgba(255,255,255,.20) 62%,rgba(255,255,255,.44) 100%)'
+        :'linear-gradient(112deg,rgba(255,255,255,.50) 0%,rgba(255,255,255,.22) 34%,rgba(255,255,255,.18) 62%,rgba(255,255,255,.42) 100%)','important');
+      el.style.setProperty('border-color','rgba(255,255,255,.62)','important');
+      el.style.setProperty('-webkit-backdrop-filter',_mob?'blur(26px) saturate(180%) contrast(1.04)':'blur(30px) saturate(180%) contrast(1.04)','important');
+      el.style.setProperty('backdrop-filter',_mob?'blur(26px) saturate(180%) contrast(1.04)':'blur(30px) saturate(180%) contrast(1.04)','important');
+      el.style.setProperty('box-shadow',_mob
+        ?'0 20px 40px -22px rgba(6,32,22,.55),0 2px 8px -5px rgba(6,32,22,.22),inset 0 1px 0 rgba(255,255,255,.85)'
+        :'0 26px 52px -26px rgba(6,32,22,.55),0 4px 10px -6px rgba(6,32,22,.20),inset 0 1px 0 rgba(255,255,255,.80),inset 0 -1px 0 rgba(255,255,255,.35)','important');
+    });
+    target('.gal-chip',dark,'#fff',bd); target('.gal-chip.on',lite,'#0b2e22','#fff');
+    target('.gal-card',dark,'#fff','rgba(255,255,255,.22)');
+    ap('.gal-card b,.gal-card span,.gal-card .t,.gal-card .t b,.gal-card .t span',{'color':'#fff'});
+    ap('.gal-chip i',{'color':'rgba(255,255,255,.88)'});
+    ap('.gal-chip.on i',{'color':'#20463a'});
+    ap('#g-count,.ct-t i,.ct-sum i,.ct-t span i,.ct-sub,.ct-meta,.sl-meta',{'color':'#fff','opacity':'1','-webkit-text-fill-color':'#fff'});
+    ap('#g-q',{'background':'rgba(6,26,19,.14)','color':'#fff','border-color':'rgba(255,255,255,.34)'});
+    target('select',dark,'#fff',bd); ap('option',{'background':'#0b2e22','color':'#fff'});
+    target('.allsec-btn,.secbtn,.tab,.tabs a,.tabs button',dark,'#fff',bd);
+    ap('.g5nav-a,.g5nav a,.g5nav-a *',{'color':'#fff'});
+    target('.chip.g,.chip.o,.chip.d,.chip.h,.chip.n',dark,'#fff',bd);
+    ap('.btn-gold,.btn.btn-gold',{'background':'rgba(255,255,255,.94)','color':'#3a2c00','border-color':'#fff'});
+    /* light-gold text/chips: dark text only when the surface itself is light */
+    var D0={r:34,g:58,b:46,a:1};
+    Array.prototype.forEach.call(document.querySelectorAll('a[style*="F4E4B6"],a[style*="f4e4b6"],span[style*="C8A24A"],span[style*="c8a24a"],a[style*="C8A24A"],a[style*="c8a24a"],b[style*="C8A24A"]'),function(el){
+      var b=p(getComputedStyle(el).backgroundColor);
+      var eff=b&&b.a>0.06?L(over(b,D0)):0;      /* لون الخلفية الفعلي بعد أي تجاوز */
+      var c=(eff>0.42)?'#0b2e22':'#fff';
+      el.style.setProperty('color',c,'important');
+      el.style.setProperty('-webkit-text-fill-color',c,'important');
+      if(eff<=0.42){                            /* الخلفية الفاتحة بتتشال بقاعدة عامة → نص أبيض */
+        el.style.setProperty('text-shadow','0 1px 3px rgba(0,0,0,.7)','important');
+      }
+      el.classList.add('fx-named');
+    });
+  }
+  function hardFix(){
+    /* زرار فهرس الأمراض الدهبي: الصفحة بتلغي خلفيته، فبنخليه شريحة غامقة ونصه أبيض */
+    Array.prototype.forEach.call(document.querySelectorAll('a[href*="amrad-index"]'),function(el){
+      el.style.setProperty('background','rgba(6,26,19,.14)','important');
+      el.style.setProperty('background-color','rgba(6,26,19,.14)','important');
+      el.style.setProperty('color','#ffffff','important');
+      el.style.setProperty('-webkit-text-fill-color','#ffffff','important');
+      el.style.setProperty('border-color','#C8A24A','important');
+      el.style.setProperty('text-shadow','0 1px 3px rgba(0,0,0,.7)','important');
+    });
+
+  }
+  function sweep(){
+    var D={r:34,g:58,b:46,a:1};
+    Array.prototype.forEach.call(document.querySelectorAll('body *'),function(el){
+      if(el.closest('.hd,#hdr,header,.fx-skip'))return;
+      var t=Array.prototype.filter.call(el.childNodes,function(n){return n.nodeType===3&&n.textContent.trim()}).map(function(n){return n.textContent.trim()}).join(' ');
+      if(!t)return;
+      var r=el.getBoundingClientRect(); if(r.width<4||r.height<4)return;
+      var cs=getComputedStyle(el); if(cs.visibility==='hidden'||parseFloat(cs.opacity)<0.15)return;
+      var col=p(cs.color); if(!col)return;
+      var bg=D,n=el,surfA=0;
+      while(n&&n!==document.documentElement){var b=p(getComputedStyle(n).backgroundColor); if(b&&b.a>0.06){bg=over(b,bg);surfA=b.a;break} n=n.parentElement}
+      var fg=over(col,bg),l1=L(fg),l2=L(bg);
+      var ratio=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+      var own=p(cs.backgroundColor);
+      if(own&&own.a>0.8&&L(own)>0.45){el.style.setProperty('color','#0b2e22','important');el.style.setProperty('-webkit-text-fill-color','#0b2e22','important');return}
+      if(el.closest('.fx-named'))return;
+      var mx=Math.max(col.r,col.g,col.b),mn=Math.min(col.r,col.g,col.b);
+      var grey=(mx-mn)<34, midL=(l1>0.28&&l1<0.98);
+      if(grey&&midL&&l2<0.45){el.style.setProperty('color','#fff','important');el.style.setProperty('-webkit-text-fill-color','#fff','important');return}
+      if(ratio<3.0||parseFloat(cs.opacity)<0.85){var lightbg=(l2>0.45&&surfA>0.8);var c=lightbg?'#0b2e22':'#fff';el.style.setProperty('color',c,'important');el.style.setProperty('-webkit-text-fill-color',c,'important');if(parseFloat(cs.opacity)<0.85)el.style.setProperty('opacity','1','important')}
+    });
+  }
+  function photo(){
+    /* text with no glass behind it sits on the page photo: white + shadow + bigger */
+    Array.prototype.forEach.call(document.querySelectorAll('p,li,small,span,div,h1,h2,h3,h4,figcaption,em,td,th'),function(el){
+      if(el.closest('.hd,#hdr,header,.fx-skip,.ct-row,.gal-card,.card,.lnk,.pg-card,.ct-body'))return;
+      var t=Array.prototype.filter.call(el.childNodes,function(n){return n.nodeType===3&&n.textContent.trim().length>12}).map(function(n){return n.textContent.trim()}).join(' ');
+      if(!t)return;
+      var r=el.getBoundingClientRect(); if(r.width<40||r.height<8)return;
+      var cs=getComputedStyle(el); if(cs.visibility==='hidden'||parseFloat(cs.opacity)<0.2)return;
+      if(el.children.length>2)return;
+      var glass=false,n=el;
+      while(n&&n!==document.body&&n!==document.documentElement){
+        var b=p(getComputedStyle(n).backgroundColor);
+        if(b&&b.a>0.06){glass=true;break}
+        n=n.parentElement;
+      }
+      if(glass)return;
+      el.classList.add('fx-ph');
+      var tag=el.tagName.toLowerCase();
+      if(tag==='h1'||tag==='h2'||tag==='h3'||tag==='h4')el.classList.add('fx-ph-h');
+      else if(tag==='p'||tag==='li')el.classList.add('fx-ph-p');
+      else el.classList.add('fx-ph-s');
+    });
+  }
+  function photoSections(){
+    Array.prototype.forEach.call(document.querySelectorAll('section,header,div'),function(el){
+      if(el.closest('.hd,#hdr,.fx-skip'))return;
+      var bi=getComputedStyle(el).backgroundImage;
+      if(!bi||bi==='none'||bi.indexOf('url(')===-1)return;
+      el.classList.add('fx-ps');
+    });
+  }
+  function big(){
+    var darkbg='rgba(6,26,19,.14)';
+    ap('.gal-card,.card,.lnk,.pg-card,.plan-row,.cal-prod,.am-tr,.faq-item,.step,.box,.sec,.thumb,.calc-card,.sl-row,.t-fold',{'background':darkbg,'border-color':'rgba(255,255,255,.22)'});
+    ap('.ct-t b,.ct-t b *,.ct-sum b,.gal-card b,.gal-card .t b,.gb-ct',{'font-size':'17px','font-weight':'900','color':'#fff','line-height':'1.45','letter-spacing':'0'});
+    ap('.ct-t i,.ct-sum i,.gal-card span,.gal-card .t span,.ct-sub,.ct-meta,.sl-meta',{'font-size':'14px','font-weight':'700','color':'#fff','line-height':'1.7','opacity':'1'});
+    ap('.ct-body,.ct-body p,.ct-body li,.ct-f,.ct-f span',{'font-size':'14px','color':'#fff','line-height':'1.8'});
+    ap('.ct-f b,.ct-body b,.ct-body h4,.ct-body h3',{'font-size':'14px','font-weight':'900','color':'#fff','line-height':'1.6'});
+  }
+  /* الهيدر الجديد (pill): بيدير نفسه من css/hdr-pill.css — كل تعديلات fx-text على الهيدر تتوقف */
+  function pillHdr(){return !!document.querySelector('link[href*="hdr-pill.css"],link[href*="bundle-crop-2.css"]');}
+  function surfaceText(){
+    /* أي نص تباينه أقل من 3 مع الخلفية اللي وراه فعلاً: يتحول للأفتح أو الأغمق حسب الخلفية */
+    var KEEPCARD='.fx-named,.fx-g30,.ct-row,.ct-rows,.gal-card,.card,.lnk,.pg-card,.step,.stp-step,.calc-card,.sl-row,.t-fold,.sec,.box,.thumb,.faq-item,.plan-row,.cal-prod,.am-tr';
+    Array.prototype.forEach.call(document.querySelectorAll('section *, .pg *, .wrap *'),function(el){
+      if(el.closest('header,.hd,.hg'))return;
+      if(el.closest(KEEPCARD))return;
+      var dt=Array.prototype.some.call(el.childNodes,function(n){return n.nodeType===3&&n.textContent.trim()});
+      if(!dt)return;
+      var cs=getComputedStyle(el); if(cs.visibility==='hidden'||parseFloat(cs.opacity)<0.2)return;
+      var col=p(cs.color); if(!col||col.a<0.4)return;
+      var n=el.parentElement,bg=null;
+      while(n&&n!==document.documentElement){var b=p(getComputedStyle(n).backgroundColor); if(b&&b.a>0.8){bg=b;break} n=n.parentElement}
+      if(!bg)return;
+      var l1=L(col),l2=L(bg);
+      var ratio=(Math.max(l1,l2)+0.05)/(Math.min(l1,l2)+0.05);
+      if(ratio>=3)return;
+      var c=l2>0.5?'#0b2e22':'#fff';
+      el.style.setProperty('color',c,'important');
+      el.style.setProperty('-webkit-text-fill-color',c,'important');
+      el.style.setProperty('text-shadow','none','important');
+    });
+  }
+  function glassAll(){
+    /* مفيش كارت أبيض مصمت: كل سطح فاتح يبقى زجاج غامق والنص أبيض */
+    var GLASS='rgba(6,26,19,.14)', BRD='rgba(255,255,255,.26)';
+    Array.prototype.forEach.call(document.querySelectorAll('body *'),function(el){
+      if(el.closest('header,.hd,.hg,#hg-drawer'))return;
+      var tag=el.tagName;
+      if(tag==='IMG'||tag==='SVG'||tag==='PATH')return;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden')return;
+      if(el.checkVisibility&&!el.checkVisibility({checkOpacity:true,checkVisibilityCSS:true}))return;
+      var b=p(cs.backgroundColor);
+      if(!b||b.a<0.8||L(b)<0.45)return;
+      var r=el.getBoundingClientRect();
+      if(r.width<8||r.height<8)return;
+      el.style.setProperty('background-color',GLASS,'important');
+      el.style.setProperty('background-image','none','important');
+      el.style.setProperty('border-color',BRD,'important');
+      Array.prototype.forEach.call(el.querySelectorAll('*'),function(ch){
+        var t=ch.tagName;
+        if(t==='IMG'||t==='SVG'||t==='PATH')return;
+        var cs2=getComputedStyle(ch);
+        /* كل نص الكروت أبيض، والوصف/الأرقام الثانوية أبيض بشفافية 80% */
+        var secondary=ch.matches('small,i,em,.ct,.sub,.meta,.ct-sub,.ct-meta')||parseFloat(cs2.fontSize)<13;
+        ch.style.setProperty('color',secondary?'rgba(255,255,255,.82)':'#fff','important');
+        ch.style.setProperty('-webkit-text-fill-color',secondary?'rgba(255,255,255,.82)':'#fff','important');
+      });
+    });
+  }
+  function proLinks(){
+    /* بلوكات آخر الصفحة (النسخ الاحترافية + مكتبات الأمراض) تتشال وتنزل في قايمة المنيو */
+    var navs=document.querySelectorAll('nav.pro-links');
+    if(!navs.length)return;
+    var groups=[];
+    Array.prototype.forEach.call(navs,function(nav){
+      Array.prototype.forEach.call(nav.querySelectorAll('.pro-links-in'),function(b){
+        var t=b.querySelector('.pro-links-t');
+        var links=[].slice.call(b.querySelectorAll('a')).map(function(a){return {t:a.textContent.trim(),h:a.getAttribute('href')};});
+        if(links.length)groups.push({t:t?t.textContent.trim():'',links:links});
+      });
+      if(nav.parentNode)nav.parentNode.removeChild(nav);
+    });
+    var dr=document.querySelector('#hg-drawer .hg-dr-in');
+    if(!dr||dr.querySelector('.hg-grp'))return;
+    if(!document.getElementById('hg-grp-css')){
+      var st=document.createElement('style'); st.id='hg-grp-css';
+      st.textContent='.hg-grp{display:grid!important;gap:8px!important;margin:6px 0 2px!important;padding-top:8px!important;border-top:1px solid rgba(255,255,255,.14)!important}.hg-grp-t{display:block;font-size:11.5px;font-weight:800;color:#c8a24a;margin:4px 2px 6px}.hg-dr-in .hg-grp a{display:flex!important;align-items:center!important;justify-content:space-between!important;font-size:13.5px!important;padding:11px 14px!important;width:100%!important;box-sizing:border-box!important}';
+      document.head.appendChild(st);
+    }
+    groups.forEach(function(g){
+      var box=document.createElement('div'); box.className='hg-grp';
+      if(g.t){var h=document.createElement('span'); h.className='hg-grp-t'; h.textContent=g.t; box.appendChild(h);}
+      g.links.forEach(function(l){var a=document.createElement('a'); a.href=l.h; a.textContent=l.t; box.appendChild(a);});
+      dr.appendChild(box);
+    });
+  }
+
+  function pageBackdrop(){
+    /* صورة حقل ثابتة ورا كل حاجة في الموقع، وأي حاوية غامقة مصمتة تبقى شفافة */
+    if(!document.querySelector('.fx-bg')){
+      var d=document.createElement('div'); d.className='fx-bg';
+      d.style.cssText='position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(rgba(4,20,14,.16),rgba(4,20,14,.34)),url("images/heroes/wheat-opt.jpg") center/cover no-repeat';
+      document.documentElement.style.setProperty('background','#04140e','important');
+      document.body.appendChild(d);
+    }
+    var bs=getComputedStyle(document.body);
+    var m=bs.backgroundColor.match(/[\d.]+/g);
+    if(m&&m.length>=3){
+      var lum=(0.2126*+m[0]+0.7152*+m[1]+0.0722*+m[2])/255;
+      var a=m[3]!==undefined?parseFloat(m[3]):1;
+      if(lum<0.3&&a>0.5)document.body.style.setProperty('background-color','transparent','important');
+    }
+    if(bs.backgroundImage&&bs.backgroundImage!=='none')document.body.style.setProperty('background-image','none','important');
+    Array.prototype.forEach.call(document.querySelectorAll('main,section,.wrap,.w,.pg,.sec,.shell,.page,.content,.fx-ps,div'),function(el){
+      if(el.closest('header,.hd,.hg,#hg-drawer,.hg-dr,footer,.ft,.fx-skip,.fx-bg'))return;
+      var cs=getComputedStyle(el); var b=cs.backgroundColor;
+      if(!b||b==='rgba(0, 0, 0, 0)'||/,\s*0\)$/.test(b))return;
+      var q=el.getBoundingClientRect(); if(q.width<240||q.height<120)return;
+      var mm=b.match(/[\d.]+/g); if(!mm||mm.length<3)return;
+      var al=mm[3]!==undefined?parseFloat(mm[3]):1; if(al<0.85)return;
+      var l=(0.2126*+mm[0]+0.7152*+mm[1]+0.0722*+mm[2])/255; if(l>0.28)return;
+      el.style.setProperty('background-color','transparent','important');
+      el.style.setProperty('background-image','none','important');
+    });
+  }
+  function glassify(){
+    /* أي عنصر بخلفية مصمتة (غامقة أو بيضا) وحجم كارت/زرار: يبقى زجاج شفاف */
+    var skip='header,.hd,.hg,#hg-drawer,.hg-dr,.hg-burger,footer,.ft,.fx-skip,.fx-bg';
+    Array.prototype.forEach.call(document.querySelectorAll('div,section,article,a,button,span,li,aside,figure,details,summary,form,input,td,th'),function(el){
+      if(el.closest(skip))return;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden')return;
+      var b=cs.backgroundColor; if(!b||b==='rgba(0, 0, 0, 0)'||b==='transparent')return;
+      var m=b.match(/[\d.]+/g); if(!m||m.length<3)return;
+      var a=m[3]!==undefined?parseFloat(m[3]):1; if(a<0.85)return;
+      var q=el.getBoundingClientRect();
+      if(q.width<70||q.width>1500||q.height<26||q.height>1400)return;
+      var lum=(0.2126*+m[0]+0.7152*+m[1]+0.0722*+m[2])/255;
+      var isDark=lum<0.34, isWhite=lum>0.82;
+      if(!isDark&&!isWhite)return;
+      var bg='rgba(6,26,19,.30)';
+      el.style.setProperty('background-color',bg,'important');
+      el.style.setProperty('background-image','none','important');
+      el.style.setProperty('-webkit-backdrop-filter','blur(26px) saturate(1.3)','important');
+      el.style.setProperty('backdrop-filter','blur(26px) saturate(1.3)','important');
+      if(cs.borderTopWidth==='0px'||parseFloat(cs.borderTopWidth)<1)el.style.setProperty('border','1px solid rgba(255,255,255,.22)','important');
+      else el.style.setProperty('border-color','rgba(255,255,255,.24)','important');
+      if(el.tagName==='INPUT'||el.tagName==='TEXTAREA'){el.style.setProperty('color','#fff','important');}
+    });
+    /* نص أي كارت: أبيض صريح، والسطر الثانوي ٨٥٪ */
+    Array.prototype.forEach.call(document.querySelectorAll('h1,h2,h3,h4,b,strong,p,span,i,em,li,small,label'),function(el){
+      if(el.closest(skip))return;
+      var hasText=false; for(var i=0;i<el.childNodes.length;i++){if(el.childNodes[i].nodeType===3&&el.childNodes[i].textContent.trim()){hasText=true;break}}
+      if(!hasText)return;
+      var cs=getComputedStyle(el); if(cs.display==='none')return;
+      var c=cs.color.match(/[\d.]+/g); if(!c)return;
+      var lum=(0.2126*+c[0]+0.7152*+c[1]+0.0722*+c[2])/255;
+      var tag=el.tagName.toLowerCase();
+      var isTitle=(tag==='h1'||tag==='h2'||tag==='h3'||tag==='h4'||tag==='b'||tag==='strong');
+      if(isTitle){ if(lum<0.95){el.style.setProperty('color','#fff','important');el.style.setProperty('-webkit-text-fill-color','#fff','important');} }
+      else { if(lum<0.7){el.style.setProperty('color','rgba(255,255,255,.85)','important');el.style.setProperty('-webkit-text-fill-color','rgba(255,255,255,.85)','important');} }
+      el.style.setProperty('text-shadow','none','important');
+    });
+  }
+
+  function footerFix(){
+    /* الفوتر شفاف والنص أبيض */
+    Array.prototype.forEach.call(document.querySelectorAll('footer,.ft,.foot'),function(f){
+      f.style.setProperty('background','transparent','important');
+      f.style.setProperty('background-image','none','important');
+      Array.prototype.forEach.call(f.querySelectorAll('*'),function(e){
+        var cs=getComputedStyle(e);
+        if(cs.backgroundColor&&cs.backgroundColor!=='rgba(0, 0, 0, 0)')e.style.setProperty('background-color','transparent','important');
+        var hasText=false; for(var i=0;i<e.childNodes.length;i++){if(e.childNodes[i].nodeType===3&&e.childNodes[i].textContent.trim()){hasText=true;break}}
+        if(!hasText)return;
+        var t=e.tagName.toLowerCase();
+        var c=(t==='b'||t==='strong'||/^h[1-4]$/.test(t))?'#fff':'rgba(255,255,255,.85)';
+        e.style.setProperty('color',c,'important');
+        e.style.setProperty('-webkit-text-fill-color',c,'important');
+      });
+    });
+    /* مفيش زرار أبيض مصمت */
+    Array.prototype.forEach.call(document.querySelectorAll('a,button'),function(e){
+      if(pillHdr()&&e.closest('header.hg'))return;
+      var c=getComputedStyle(e).backgroundColor; var m=c.match(/[\d.]+/g);
+      if(!m||m.length<3)return; var a=m[3]!==undefined?parseFloat(m[3]):1;
+      var l=(0.2126*+m[0]+0.7152*+m[1]+0.0722*+m[2])/255;
+      if(l>0.8&&a>0.6){e.style.setProperty('background-color','rgba(255,255,255,.06)','important');
+        e.style.setProperty('border-color','rgba(255,255,255,.35)','important');}
+    });
+  }
+  function headGlass(){
+    if(pillHdr())return;
+    /* الهيدر شفاف — البلور على الشريط الداخلي بس.
+       مهم: ممنوع backdrop-filter على header نفسه لأنه بيحوّل أي عنصر fixed جواه
+       (زي قايمة المنيو) لصندوق الهيدر فينهار طولها وتتلغي الضغطات. */
+    Array.prototype.forEach.call(document.querySelectorAll('.hg,.hd,.hdr,header'),function(h){
+      if(h.closest('#hg-drawer,.hg-dr'))return;
+      h.style.setProperty('background','rgba(4,20,14,.08)','important');
+      h.style.setProperty('-webkit-backdrop-filter','none','important');
+      h.style.setProperty('backdrop-filter','none','important');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.hg-bar,.hd-bar,.hd-in,.hdr-in'),function(h){
+      if(h.closest('#hg-drawer,.hg-dr'))return;
+      h.style.setProperty('background','rgba(4,20,14,.12)','important');
+      h.style.setProperty('-webkit-backdrop-filter','blur(14px) saturate(1.2)','important');
+      h.style.setProperty('backdrop-filter','blur(14px) saturate(1.2)','important');
+    });
+  }
+  function stripBands(){
+    /* شرايط الأقسام والبحث: الحاوية نفسها شفافة، الزجاج على العناصر بس */
+    Array.prototype.forEach.call(document.querySelectorAll('.pills,.tools,.filters,.bar,.fbar,.tabs,.cats,.cat-bar'),function(e){
+      e.style.setProperty('background','transparent','important');
+      e.style.setProperty('background-color','transparent','important');
+      e.style.setProperty('box-shadow','none','important');
+    });
+  }
+  function headerFix(){
+    /* المنيو مكان الكاميرا والكاميرا مكان المنيو */
+    var cam=document.querySelector('.hg-cam'), menu=document.querySelector('.hg-menu');
+    if(cam&&menu&&cam.parentElement&&cam.parentElement===menu.parentElement){
+      if(menu.compareDocumentPosition(cam)&Node.DOCUMENT_POSITION_FOLLOWING){
+        cam.parentElement.insertBefore(cam,menu);
+      }
+    }
+    /* القايمة تتنقل تحت body عشان متتحبسش جوه الهيدر */
+    var dr=document.querySelector('#hg-drawer,.hg-dr');
+    if(dr&&dr.parentElement!==document.body)document.body.appendChild(dr);
+    /* القايمة المفتوحة تغطي أي شريط بحث عائم */
+    if(!document.getElementById('fx-dr-fix')){
+      var s2=document.createElement('style'); s2.id='fx-dr-fix';
+      s2.textContent='#hg-drawer,.hg-dr{position:fixed!important;inset:0!important;top:0!important;left:0!important;right:0!important;bottom:0!important;width:100vw!important;height:100vh!important;height:100dvh!important;overflow:auto!important;z-index:3000!important}#hg-drawer.open,.hg-dr.open{background:rgba(4,20,14,.42)!important;-webkit-backdrop-filter:blur(28px) saturate(1.3)!important;backdrop-filter:blur(28px) saturate(1.3)!important}body.fx-dr-open .page-search,body.fx-dr-open .csearch,body.fx-dr-open .qsearch,body.fx-dr-open .dsearch,body.fx-dr-open .lib-search,body.fx-dr-open .ats-card,body.fx-dr-open .ats-f{display:none!important}';
+      document.head.appendChild(s2);
+    }
+    /* شريط صورة الهيدر (.hg-band) ديكور بس — كان واخد الضغطات فوق تبويبات التنقل */
+    if(!document.getElementById('fx-nav-fix')){
+      var s3=document.createElement('style'); s3.id='fx-nav-fix';
+      s3.textContent='.hg-band,.hd-band{pointer-events:none!important;z-index:0!important}.hg-dirs,.hg-dirs a,.hg-nav,.hg-nav a{position:relative!important;z-index:5!important;pointer-events:auto!important}';
+      document.head.appendChild(s3);
+    }
+    /* قفل شرائط البحث العائمة وقت فتح القايمة */
+    (function(){
+      function sync(){var d=document.querySelector('#hg-drawer');var open=d&&d.classList.contains('open');document.body.classList.toggle('fx-dr-open',!!open);}
+      document.addEventListener('click',function(){setTimeout(sync,40);},true);
+      sync();
+    })();
+    /* شريط واتساب ميبقاش فوق آخر الصفحة على الموبايل */
+    if(innerWidth<=640&&!document.getElementById('fx-wa-fix')){
+      var st=document.createElement('style'); st.id='fx-wa-fix';
+      st.textContent='@media(max-width:640px){body{padding-bottom:104px!important}.wa{position:fixed!important;bottom:96px!important;inset-inline-end:12px!important;width:46px!important;height:46px!important;z-index:60!important}.wa svg{width:22px!important;height:22px!important}}';
+      document.head.appendChild(st);
+    }
+  }
+  function heroClean(){
+    /* الخلفية: صورة واضحة + غمامة خفيفة متدرجة، ومن غير طبقتين فوق بعض */
+    var g=document.querySelector('#gx-bg');
+    if(g){
+      var bi=getComputedStyle(g).backgroundImage;
+      var m=bi.match(/url\(["']?([^"')]+)["']?\)/);
+      if(m){
+        g.style.setProperty('background-image','linear-gradient(180deg,rgba(4,20,14,.02) 0%,rgba(4,20,14,.08) 45%,rgba(4,20,14,.24) 100%),url("'+m[1]+'")','important');
+        g.style.setProperty('background-size','cover','important');
+        g.style.setProperty('background-position','center','important');
+        g.style.setProperty('background-repeat','no-repeat','important');
+      }
+      var fb=document.querySelector('.fx-bg');
+      if(fb)fb.style.setProperty('display','none','important');
+    }else{
+      var fb2=document.querySelector('.fx-bg');
+      if(fb2)fb2.style.setProperty('background-image','linear-gradient(180deg,rgba(4,20,14,.02) 0%,rgba(4,20,14,.10) 45%,rgba(4,20,14,.26) 100%),url("images/heroes/wheat-opt.jpg")','important');
+    }
+    var st=document.getElementById('fx-hero-clean');
+    if(!st){st=document.createElement('style');st.id='fx-hero-clean';document.head.appendChild(st);}
+    st.textContent=[
+      /* مفيش غمامة مسطحة على الهيرو */
+      '.hero,.hero-in,.hero-copy,.kmark{box-shadow:none!important}',
+      '.hero-in{background:transparent!important;background-image:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border:0!important}',
+      /* بلوك النص زجاج نضيف */
+      '.hero .hero-txt{background:rgba(255,255,255,.05)!important;background-image:none!important;backdrop-filter:blur(12px) saturate(1.3)!important;-webkit-backdrop-filter:blur(12px) saturate(1.3)!important;border:1px solid rgba(255,255,255,.2)!important;border-radius:22px!important;box-shadow:0 18px 44px -28px rgba(0,0,0,.65)!important;box-sizing:border-box!important}',
+      /* عنوان أبيض حاد */
+      '.hero h1,.hero-txt h1,.hero .lead,.hero-txt .lead,.hero-sub{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 16px rgba(4,20,14,.6),0 1px 2px rgba(4,20,14,.45)!important}',
+      '.hero .lead,.hero-txt .lead,.hero-sub{color:rgba(255,255,255,.9)!important;-webkit-text-fill-color:rgba(255,255,255,.9)!important;text-shadow:0 1px 10px rgba(4,20,14,.55)!important}',
+      /* الصورة نفسها واضحة */
+      '.hero-ph .shade{background:linear-gradient(180deg,rgba(4,20,14,0) 40%,rgba(4,20,14,.26) 100%)!important;background-image:linear-gradient(180deg,rgba(4,20,14,0) 40%,rgba(4,20,14,.26) 100%)!important}',
+      /* البادج والزرارين زجاج */
+      '.hero .pill{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important}',
+      '@media(max-width:640px){.hero .hero-txt{padding:12px 11px!important;margin-bottom:10px!important}}',
+      /* هيرو الصفحات الداخلية: شيل الغمامة المسطحة وسيب الصورة تبان */
+      '.aghero,.ph-hero,.cd-hero,.cp-hero,.lib-hero,.hxhero,.v1-hero,.v2-hero{box-shadow:none!important}',
+      '.ph-hero,.cd-hero,.cp-hero,.lib-hero{background:linear-gradient(180deg,rgba(4,20,14,.02) 0%,rgba(4,20,14,.06) 45%,rgba(4,20,14,.20) 100%)!important}',
+      '.ph-hero>.wrap,.cd-hero>.wrap,.cp-hero>.wrap,.lib-hero>.wrap,.ph-hero>.ph-in{background:rgba(255,255,255,.06)!important;backdrop-filter:blur(14px) saturate(1.3)!important;-webkit-backdrop-filter:blur(14px) saturate(1.3)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:20px!important;padding:16px 14px!important;box-sizing:border-box!important}',
+      '.ph-hero h1,.ph-hero p,.ph-hero .ph-lead,.ph-hero .ph-kick,.aghero-t,.aghero-p,.aghero-badge{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 12px rgba(4,20,14,.55)!important}',
+      '.ph-hero .bc,.ph-hero p,.ph-hero .ph-lead,.aghero-p{color:rgba(255,255,255,.88)!important;-webkit-text-fill-color:rgba(255,255,255,.88)!important}',
+      '.aghero-shade{background:linear-gradient(270deg,rgba(3,22,15,.45) 0%,rgba(3,22,15,.22) 33%,rgba(3,22,15,.06) 62%,rgba(3,22,15,0) 100%),linear-gradient(0deg,rgba(3,22,15,.30) 0%,rgba(3,22,15,.03) 40%,rgba(3,22,15,.05) 100%)!important}',
+      '.aghero-copy{background:rgba(255,255,255,.06)!important;backdrop-filter:blur(14px) saturate(1.3)!important;-webkit-backdrop-filter:blur(14px) saturate(1.3)!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:20px!important;padding:16px 14px!important;box-sizing:border-box!important}',
+      /* الزرارين في سطر واحد */
+      '.hero .btns{flex-wrap:nowrap!important;gap:8px!important}',
+      '.hero .b1,.hero .b2{flex:1 1 0!important;min-width:0!important;justify-content:center!important;white-space:nowrap!important;height:44px!important;padding:0 10px!important;font-size:12.5px!important}'
+    ].join('\n');
+  }
+  function solidFix(){
+    /* ١) أي طبقة ديكور مسطحة تتشال من الضغطات + شريط صورة الهيدر يبقى شفاف */
+    /* ٢) أي زرار/لينك بخلفية دهبية مصمتة يتحول زجاج بحد دهبي */
+    Array.prototype.forEach.call(document.querySelectorAll('a,button'),function(e){
+      var c=getComputedStyle(e).backgroundColor; var m=c.match(/[\d.]+/g);
+      if(!m||m.length<3)return; var a=m[3]!==undefined?parseFloat(m[3]):1; if(a<0.85)return;
+      var r=+m[0],g=+m[1],b=+m[2];
+      var gold=(r>170&&r<225&&g>140&&g<185&&b<100);
+      if(!gold)return;
+      e.style.setProperty('background','rgba(200,162,74,.18)','important');
+      e.style.setProperty('background-color','rgba(200,162,74,.18)','important');
+      e.style.setProperty('border','1px solid rgba(200,162,74,.65)','important');
+      e.style.setProperty('box-shadow','none','important');
+      var col=getComputedStyle(e).color;
+      if(!/255,\s*255,\s*255/.test(col)){e.style.setProperty('color','#fff','important');e.style.setProperty('-webkit-text-fill-color','#fff','important');}
+    });
+    if(document.getElementById('fx-solid-fix'))return;
+    var st=document.createElement('style'); st.id='fx-solid-fix';
+    st.textContent=[
+      '.hg-band,.hd-band{background:transparent!important;background-color:transparent!important}',
+      '.aghero-shade,.aghero-bg,.hero-ph .shade,.shade,.fx-bg,#gx-bg,.hg-band,.aghero-bg img{pointer-events:none!important}',
+      'select,input[type=search],input[type=text]{background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.24)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      'select option{background:#08281e!important;color:#fff!important}',
+      '.filters,.filterbar,.fbar{background:transparent!important;background-color:transparent!important;box-shadow:none!important}',
+      /* شيبس الفلاتر: زجاج غامق ونص أبيض بدل أبيض على أبيض */
+      '.t-cats-row button,.t-kf,.chip,.pl{background:rgba(6,26,19,.22)!important;border:1px solid rgba(255,255,255,.28)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}',
+      '.t-cats-row button[aria-pressed="true"],.t-kf.on,.chip.on,.pl.on{background:rgba(200,162,74,.26)!important;border-color:rgba(200,162,74,.70)!important;color:#fff!important}',
+      '.t-cats-row button i,.t-kf b{background:rgba(255,255,255,.18)!important;color:#fff!important}',
+      /* بلوك «مرض النهارده» وهو مقفول: جسمه كان لسه بيتحسب فوق صف الفلاتر وياكل ضغطات اللينكات */
+      'details.hd-dayblk:not([open])>.bd,details:not([open])>.bd{display:none!important}',
+      /* نص غامق فوق صورة = تباين وحش: يبقى أبيض */
+      '.agback,.agback *,.bc,.bc *,.hd-back,.crumbs,.crumbs *{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 8px rgba(0,0,0,.55)!important}',
+      /* زرار دهبي متدرج = زجاج بحد دهبي، والنص أبيض */
+      '.aghero-btn.go,.aghero-btn,.go.aghero-btn{background:rgba(200,162,74,.10)!important;background-image:none!important;border:1px solid rgba(200,162,74,.55)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;box-shadow:none!important;backdrop-filter:blur(8px)!important;-webkit-backdrop-filter:blur(8px)!important}',
+      /* لينكات فوق صورة بنص أخضر غامق = تباين وحش */
+      'a.fx-named,span.fx-named,em.fx-named,.fx-named a,a.fx-named *,a.fx-named b,a.fx-named strong,.fx-named a *{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.5)!important}',
+      /* شريط البرومو فوق الصور: نص أبيض على صورة فاتحة — خلفية أغمق شوية عشان يفضل مقروء */
+      'a.fx-named{background:rgba(6,26,19,.34)!important}',
+      /* نتايج البحث تحت شريط البحث على طول، مش فوقه */
+      '.ats-wrap{flex-wrap:wrap!important;align-items:flex-start!important}',
+      '.ats-card,.ats-lbl,.ats-f{order:1!important}',
+      '.ats-box{order:2!important;flex:0 0 100%!important;width:100%!important;max-width:100%!important;margin:6px 0 0!important;max-height:52vh!important;overflow:auto!important;position:relative!important;z-index:1200!important}'
+    ].join('\n');
+    document.head.appendChild(st);
+  }
+  function menuGuard(){
+    /* شبكة أمان لزرار المنيو: بيشتغل حتى لو سكربت الصفحة نفسه ماسكش الكليك */
+    if(document.getElementById('fx-menu-guard'))return;
+    var s=document.createElement('style'); s.id='fx-menu-guard';
+    s.textContent='.hg-menu,.hg-burger{position:relative!important;z-index:95!important;pointer-events:auto!important;touch-action:manipulation!important;cursor:pointer!important}.hg-menu svg,.hg-burger svg{pointer-events:none!important}';
+    document.head.appendChild(s);
+    var last=0, swallow=false;
+    function hit(t){return t&&t.closest&&t.closest('.hg-menu,.hg-burger');}
+    function toggle(e){
+      var b=hit(e.target); if(!b)return;
+      var d=document.querySelector('#hg-drawer,.hg-dr'); if(!d)return;
+      var now=Date.now(); if(now-last<350)return; last=now;
+      var open=!d.classList.contains('open');
+      d.classList.toggle('open',open);
+      b.setAttribute('aria-expanded',open?'true':'false');
+      document.body.classList.toggle('fx-dr-open',open);
+      document.documentElement.style.overflow=open?'hidden':'';
+      swallow=true; setTimeout(function(){swallow=false;},450);
+    }
+    document.addEventListener('pointerdown',toggle,true);
+    document.addEventListener('click',function(e){
+      if(!swallow)return; if(!hit(e.target))return;
+      e.stopPropagation(); e.preventDefault();
+    },true);
+  }
+  function stickyNav(){
+    if(pillHdr())return;
+    /* هيدر ثابت على الموبايل + شريط أزرار ظاهر لكل قسم (مش درج مخفي) */
+    if(document.getElementById('fx-sticky-nav'))return;
+    var st=document.createElement('style'); st.id='fx-sticky-nav';
+    st.textContent=[
+      '@media(max-width:1120px){',
+        'header.hg,.hd,.hdr{position:fixed!important;top:0!important;left:0!important;right:0!important;z-index:900!important;margin:0!important}',
+        'body{padding-top:calc(var(--fxh,56px) + var(--fxb,78px) + 10px)!important}',
+        '.ats-wrap.fixed{top:calc(var(--fxh,56px) + var(--fxb,78px) + 6px)!important}',
+        '.hg-band,.hd-band{height:var(--fxh,56px)!important}',
+      '}',
+      'html body>#fx-secbar{position:fixed!important;left:0!important;right:0!important;top:56px!important;z-index:899!important;display:flex!important;direction:rtl!important;flex-wrap:wrap!important;justify-content:flex-start!important;gap:5px;align-items:center;padding:6px 10px;overflow:visible;white-space:normal;background:rgba(4,20,14,.55)!important;backdrop-filter:blur(14px) saturate(1.2);-webkit-backdrop-filter:blur(14px) saturate(1.2);border-bottom:1px solid rgba(255,255,255,.14);scrollbar-width:none}',
+      'html body>#fx-secbar::-webkit-scrollbar{display:none}',
+      'html body>#fx-secbar a{flex:0 0 auto;display:inline-flex!important;align-items:center;height:30px;padding:0 9px;border-radius:999px;background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.30)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:11.5px;font-weight:800;text-decoration:none;text-shadow:0 1px 3px rgba(0,0,0,.45)}',
+      'html body>#fx-secbar a.on{background:rgba(200,162,74,.22)!important;border-color:rgba(200,162,74,.65)!important}',
+      '@media(min-width:1121px){html body>#fx-secbar{display:none!important}body{padding-top:0!important}}'
+    ].join('');
+    document.head.appendChild(st);
+    if(innerWidth>1120)return;
+    var bar=document.createElement('div'); bar.id='fx-secbar';
+    var here=(location.pathname.split('/').pop()||'index.html').toLowerCase();
+    var items=[['index.html','الرئيسية'],['crops.html','المحاصيل'],['amrad.html','الأمراض'],['actives.html','المستحضرات'],['library.html','المكتبة'],['videos.html','الفيديوهات'],['faq.html','أسئلة']];
+    items.forEach(function(it){
+      var a=document.createElement('a'); a.href=it[0]; a.textContent=it[1];
+      if(here===it[0]||(here===''&&it[0]==='index.html'))a.className='on';
+      bar.appendChild(a);
+    });
+    document.body.appendChild(bar);
+    var act=bar.querySelector('a.on');
+    if(act){try{bar.scrollLeft=-Math.max(0,act.offsetLeft-70);}catch(e){}}
+    var hdr=document.querySelector('header.hg,.hd,.hdr');
+    if(hdr){
+      var pad=function(){
+        var hh=hdr.offsetHeight||56, bh=bar.offsetHeight||48;
+        var de=document.documentElement;
+        de.style.setProperty('--fxh',hh+'px');
+        de.style.setProperty('--fxb',bh+'px');
+        /* الشريط بيبدأ من آخر الهيدر بالظبط — قبل كده صورة الهيدر (104px) كانت بتغطي نص البيلز */
+        bar.style.setProperty('top',hh+'px','important');
+        document.body.style.setProperty('padding-top',(hh+bh+10)+'px','important');
+      };
+      pad(); setTimeout(pad,600); setTimeout(pad,1600);
+    }
+  }
+  function cropCats(){
+    /* زرار «الكل» في «أقسام المحصول» كان بيطلع دايرة بيضا فاضية — بنشيله وبنخلي الضغط على القسم يلغي الفلتر */
+    var row=document.querySelector('.t-cats-row');
+    if(!row||row.dataset.fxCats)return;
+    row.dataset.fxCats='1';
+    var all=row.querySelector('button[data-k="all"]');
+    if(all){all.style.setProperty('display','none','important');all.style.setProperty('visibility','hidden','important');}
+    row.addEventListener('click',function(e){
+      var b=e.target.closest&&e.target.closest('button');
+      if(!b||b===all)return;
+      if(b.getAttribute('aria-pressed')==='true'&&all)setTimeout(function(){try{all.click();}catch(x){}},0);
+    },true);
+  }
+  function clickFix(){
+    /* ١) شريط الحرارة في الهيدر كان بيروح على weather.html — الصفحة دي مش موجودة، فبيقع على صفحة الأمراض. بنشيل اللينك ونسيب الرقم */
+    function fixWx(){
+      Array.prototype.forEach.call(document.querySelectorAll('a[href$="weather.html"]'),function(a){
+        a.setAttribute('href','spray-weather.html');
+        a.setAttribute('title','الطقس والرش');
+        a.removeAttribute('aria-disabled');
+        a.removeAttribute('role');
+        a.style.setProperty('cursor','pointer','important');
+      });
+    }
+    fixWx(); setTimeout(fixWx,400); setTimeout(fixWx,1200); setTimeout(fixWx,2600);
+    /* ٢) زرار تكبير الصورة .am-z كان ميت — بنفتح الصورة الكبيرة في طبقة */
+    if(!document.getElementById('fx-zoom')){
+      var ov=document.createElement('div'); ov.id='fx-zoom';
+      ov.style.cssText='position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(2,10,7,.92);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px;cursor:zoom-out';
+      var im=document.createElement('img'); im.alt='';
+      im.style.cssText='max-width:100%;max-height:100%;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.6)';
+      ov.appendChild(im); document.body.appendChild(ov);
+      ov.addEventListener('click',function(){ov.style.display='none';im.removeAttribute('src');});
+      var openZoom=function(b){var src=b.getAttribute('data-full');if(!src)return;im.src=src;ov.style.display='flex';};
+      Array.prototype.forEach.call(document.querySelectorAll('.am-z,[data-full]'),function(b){
+        if(b.dataset.fxZoom)return; b.dataset.fxZoom='1';
+        b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();openZoom(b);},true);
+      });
+    }
+    /* ٣) لينكات فاضية href="#" من غير أي محتوى */
+    Array.prototype.forEach.call(document.querySelectorAll('a[href="#"]'),function(a){
+      if(!(a.textContent||'').trim()&&!a.querySelector('svg,img'))a.style.setProperty('display','none','important');
+    });
+  }
+  function homeSlim(){
+    /* الرئيسية: الهيدر + الهيرو + البحث بس. أقسام الموقع والبيلز بتتنقل جوه درج المنيو */
+    var isHome=(location.pathname==='/'||/index\.html$/.test(location.pathname));
+    if(!isHome)return;
+    var dr=document.querySelector('#hg-drawer .hg-dr-in');
+    if(!dr)return;
+    var have={};
+    Array.prototype.forEach.call(dr.querySelectorAll('a'),function(x){have[(x.getAttribute('href')||'').trim()]=1;});
+    function mkGroup(title,anchors,label){
+      var grp=document.createElement('div'); grp.className='hg-grp';
+      var t=document.createElement('span'); t.className='hg-grp-t'; t.textContent=title; grp.appendChild(t);
+      Array.prototype.forEach.call(anchors,function(a){
+        var hr=(a.getAttribute('href')||'').trim();
+        if(!hr||have[hr])return; have[hr]=1;
+        var lb=label?label(a):((a.querySelector('h3,h2,b,strong')||a).textContent||'');
+        lb=lb.replace(/\s+/g,' ').trim();
+        if(!lb)return;
+        var c=document.createElement('a'); c.href=hr; c.textContent=lb;
+        grp.appendChild(c);
+      });
+      return grp.children.length>1?grp:null;
+    }
+    var svc=document.querySelector('section.svc');
+    if(svc && !svc.dataset.fxSlim){
+      svc.dataset.fxSlim='1';
+      var g=mkGroup('أقسام الموقع', svc.querySelectorAll('a.card,a.allb'));
+      if(g) dr.insertBefore(g, dr.firstChild);
+      svc.style.setProperty('display','none','important');
+    }
+    /* البيلز اللي تحت شريط البحث في الرئيسية (دليل المحاصيل/الأمراض/النسخة الاحترافية...) بتتنقل جوه المنيو */
+    var pc=document.querySelector('.hg-dirs')||document.querySelector('.pro-chips');
+    if(pc && !pc.dataset.fxSlim){
+      pc.dataset.fxSlim='1';
+      var g2=mkGroup('روابط سريعة', pc.querySelectorAll('a'));
+      if(g2){
+        var firstGrp=dr.querySelector('.hg-grp');
+        if(firstGrp&&firstGrp.nextSibling) dr.insertBefore(g2, firstGrp.nextSibling);
+        else dr.insertBefore(g2, dr.firstChild);
+      }
+      pc.style.setProperty('display','none','important');
+    }
+  }
+  function drawerGlass(){
+    /* عناصر المنيو تبقى زجاج شفاف زي باقي الموقع، مش مربعات غامقة مصمتة */
+    if(document.getElementById('fx-drawer-glass'))return;
+    var st=document.createElement('style'); st.id='fx-drawer-glass';
+    st.textContent=[
+      '#hg-drawer,#hg-drawer.open{background:rgba(4,20,14,.30)!important;backdrop-filter:blur(64px) saturate(1.4)!important;-webkit-backdrop-filter:blur(64px) saturate(1.4)!important}',
+      '#hg-drawer .hg-dr-in a{background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.30)!important;',
+      'backdrop-filter:blur(16px) saturate(1.25)!important;-webkit-backdrop-filter:blur(16px) saturate(1.25)!important;box-shadow:none!important}',
+      '#hg-drawer .hg-dr-in a.on{background:rgba(200,162,74,.22)!important;border-color:rgba(200,162,74,.62)!important}',
+      '#hg-drawer .hg-dr-in .hg-grp a{background:rgba(255,255,255,.08)!important}',
+      '#hg-drawer .hg-dr-in a.hg-dr-cta{background:rgba(37,180,110,.22)!important;border-color:rgba(37,180,110,.55)!important}'
+    ].join('');
+    document.head.appendChild(st);
+  }
+  function stuckBar(){
+    /* زجاج على أقصى شفافية: الخلفية شبه شفافة تمامًا والوضوح من البلور مش من العتامة */
+    if(!document.getElementById('fx-glass-max')){
+      var st=document.createElement('style'); st.id='fx-glass-max';
+      st.textContent=[
+        'html body header.hg:not(#fxmax),html body header.hd:not(#fxmax),html body header.hd-v3:not(#fxmax){background:rgba(6,26,14,.16)!important;backdrop-filter:blur(120px) saturate(1.45)!important;-webkit-backdrop-filter:blur(120px) saturate(1.45)!important;border:0!important;box-shadow:none!important}',
+        'html body .shell-top:not(#fxmax){background:rgba(6,26,14,.16)!important;backdrop-filter:blur(120px) saturate(1.45)!important;-webkit-backdrop-filter:blur(120px) saturate(1.45)!important;border:0!important;box-shadow:none!important}',
+        'html body .shell-top:not(#fxmax) .bar{background:rgba(6,26,14,.14)!important;border:0!important}',
+        'html body .hg-band:not(#fxmax),html body .hd-band:not(#fxmax){background:transparent!important;-webkit-mask-image:none!important;mask-image:none!important}',
+        'html body .hg-band:not(#fxmax) img,html body .hd-band:not(#fxmax) img{opacity:0!important}',
+        'html body .hg-band:not(#fxmax):after,html body .hd-band:not(#fxmax):after{background:transparent!important}',
+        'html body>#fx-secbar a{text-shadow:0 1px 6px rgba(0,0,0,.55)!important}','html body>#fx-secbar{background:rgba(6,26,14,.16)!important;backdrop-filter:blur(120px) saturate(1.45)!important;-webkit-backdrop-filter:blur(120px) saturate(1.45)!important;border-bottom:1px solid rgba(255,255,255,.16)!important}',
+        'html body .ats-wrap.fixed:not(#fxmax) .ats-card{background:rgba(255,255,255,.26)!important;backdrop-filter:blur(30px) saturate(1.8) contrast(1.04)!important;-webkit-backdrop-filter:blur(30px) saturate(1.8) contrast(1.04)!important;border-color:rgba(255,255,255,.58)!important}',
+        'html body .ats-wrap.fixed:not(#fxmax){background:linear-gradient(180deg,rgba(6,26,14,.96),rgba(6,26,14,.92))!important;backdrop-filter:blur(18px) saturate(1.2)!important;-webkit-backdrop-filter:blur(18px) saturate(1.2)!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.16)!important;box-shadow:0 12px 26px -20px rgba(0,0,0,.8)!important}'
+      ].join('');
+      document.head.appendChild(st);
+    }
+    if(window.__fxStuckWired)return; window.__fxStuckWired=1;
+    var upd=function(){document.body.classList.toggle('fx-stuck',(window.scrollY||document.documentElement.scrollTop||0)>40)};
+    upd(); window.addEventListener('scroll',upd,{passive:true});
+  }
+  function brightSolid(){
+    /* مسح شامل: أي بلوك/زر/شيب/بادج لسه بخلفية مصمتة يتحول زجاج شفاف بنفس لونه */
+    var all=document.querySelectorAll('body *');
+    for(var i=0;i<all.length;i++){
+      var e=all[i], t=e.tagName;
+      if(e.dataset&&e.dataset.fxGlass==='1')continue;
+      if(t==='IMG'||t==='SVG'||t==='VIDEO'||t==='CANVAS'||t==='INPUT'||t==='SELECT'||t==='TEXTAREA'||t==='BR'||t==='HR'||t==='OPTION')continue;
+      if(e.closest&&(e.closest('.shell-top')||e.closest('#hg-drawer')||e.closest('#fx-secbar')||e.closest('.ats-wrap')||e.closest('.ct-rows')||e.closest('.fx-skip')||e.closest('.noimg')||(pillHdr()&&e.closest('header.hg'))))continue;
+      var sig=((e.id||'')+' '+(e.className||'').toString());
+      if(/(fx-ps|gx-bg|ag-bg|hg-band|hd-band|aghero|hero-bg|hero-shade|\bscrim\b|\bshade\b|\bveil\b)/.test(sig))continue;
+      var c=getComputedStyle(e); if(c.display==='none'||c.visibility==='hidden'||c.opacity==='0')continue;
+      var r=e.getBoundingClientRect(); if(r.width<36||r.height<18)continue;
+      if(c.position==='fixed'&&r.width>=innerWidth*0.85&&r.height>=innerHeight*0.5)continue;   /* طبقات الخلفية الثابتة */
+      var bg=(c.backgroundColor||''), m=bg.match(/rgba?\(([^)]+)\)/);
+      var q=m?m[1].split(',').map(Number):[0,0,0,0]; var al=q.length>3?q[3]:1;
+      var hasGrad=(c.backgroundImage&&c.backgroundImage.indexOf('gradient')>-1);
+      var solid=(al>=0.55 && !(q[0]===0&&q[1]===0&&q[2]===0)) || hasGrad;
+      if(!solid)continue;
+      var orange=(q[0]>=200&&q[1]>=60&&q[1]<=150&&q[2]<=70);
+      if(orange && !hasGrad)continue;
+      var col = hasGrad ? 'rgba(6,26,14,.42)' : 'rgba('+q[0]+','+q[1]+','+q[2]+',.18)';
+      e.style.setProperty('background',col,'important');
+      e.style.setProperty('background-image','none','important');
+      e.style.setProperty('border','1px solid rgba(255,255,255,.26)','important');
+      e.style.setProperty('backdrop-filter','blur(14px) saturate(1.25)','important');
+      e.style.setProperty('-webkit-backdrop-filter','blur(14px) saturate(1.25)','important');
+      if(e.dataset)e.dataset.fxGlass='1';
+      var light=(!hasGrad && (q[0]+q[1]+q[2])/3>150);
+      var group=[e].concat([].slice.call(e.querySelectorAll('*')));
+      group.forEach(function(k){
+        var km=(getComputedStyle(k).color||'').match(/rgba?\(([^)]+)\)/); if(!km)return;
+        var z=km[1].split(',').map(Number); var lum=(z[0]+z[1]+z[2])/3;
+        if(light ? lum<200 : lum<170){ k.style.setProperty('color','#fff','important'); k.style.setProperty('-webkit-text-fill-color','#fff','important'); }
+      });
+    }
+  }
+
+  /* == آخر باس: كروت الموقع كلها زجاج غامق ٣٠٪ + blur 26 + نص أبيض (مع استثناءات البرتقالي والذهبي) == */
+  function finalGlass(){
+    var SEL='.fx-named,.fx-g30,.gal-card,.card,.lnk,.pg-card,.step,.stp-step,.calc-card,.sl-row,.t-fold,.sec,.box,.thumb,.faq-item,.plan-row,.cal-prod,.am-tr,.nv-b';
+    var SKIP='header,.hd,.hg,#hg-drawer,.hg-band,.aghero-shade,.fx-ps,.fr-badge,.frac,.chip,.g-chip,.gold,.gold-chip,.btn-o,.btn-orange,.actives-badge,.k-badge';
+    function warm(el){ /* برتقالي/ذهبي مصمت: نسيبه زي ما هو */
+      var m=getComputedStyle(el).backgroundColor.match(/[\d.]+/g); if(!m||m.length<3) return false;
+      var a=m[3]!==undefined?parseFloat(m[3]):1, r=+m[0], g=+m[1], b=+m[2];
+      return a>0.5 && r>170 && g>60 && g<205 && b<120;
+    }
+    Array.prototype.forEach.call(document.querySelectorAll(SEL),function(el){
+      if(el.closest(SKIP)||warm(el))return;
+      /* عناصر نصية جوه صفوف الكروت: متاخدش خلفية زجاج — كانت بتطلع «بار» فاضي مكان الرقم */
+      if(/^(B|I|EM|STRONG|SMALL|U|MARK)$/.test(el.tagName)||el.closest('.ct-sum,.ct-t,.gal-card .t'))return;
+      var cs=getComputedStyle(el);
+      if(cs.display==='none'||cs.visibility==='hidden')return;
+      var q=el.getBoundingClientRect(); if(q.width<60||q.height<18)return;
+      el.classList.add('fx-g30');
+      el.style.setProperty('background-color','rgba(6,26,19,.30)','important');
+      el.style.setProperty('background-image','none','important');
+      el.style.setProperty('-webkit-backdrop-filter','blur(26px) saturate(1.3)','important');
+      el.style.setProperty('backdrop-filter','blur(26px) saturate(1.3)','important');
+      if(parseFloat(cs.borderTopWidth)>=1) el.style.setProperty('border-color','rgba(255,255,255,.26)','important');
+      el.style.setProperty('box-shadow','0 18px 44px -30px rgba(0,0,0,.8)','important');
+      el.style.setProperty('color','#fff','important');
+      el.style.setProperty('-webkit-text-fill-color','#fff','important');
+      el.style.setProperty('text-shadow','0 1px 4px rgba(0,0,0,.7)','important');
+      Array.prototype.forEach.call(el.querySelectorAll('h1,h2,h3,h4,h5,b,strong,em,label,.t,.t b,.ct-t b'),function(k){
+        if(k.closest(SKIP)||warm(k))return;
+        k.style.setProperty('color','#fff','important');
+        k.style.setProperty('-webkit-text-fill-color','#fff','important');
+        k.style.setProperty('text-shadow','0 1px 4px rgba(0,0,0,.7)','important');
+      });
+      Array.prototype.forEach.call(el.querySelectorAll('p,li,span,i,small,div'),function(k){
+        if(k.closest(SKIP)||warm(k))return;
+        var t=false; for(var i=0;i<k.childNodes.length;i++){if(k.childNodes[i].nodeType===3&&k.childNodes[i].textContent.trim()){t=true;break}}
+        if(!t)return;
+        k.style.setProperty('color','rgba(255,255,255,.9)','important');
+        k.style.setProperty('-webkit-text-fill-color','rgba(255,255,255,.9)','important');
+        k.style.setProperty('text-shadow','0 1px 4px rgba(0,0,0,.65)','important');
+      });
+    });
+  }
+
+
+  /* مربع الطقس في الهيدر: نفس مقاس وشكل زرار المنيو والكاميرا بالظبط */
+  function hdrTemp(){
+    if(pillHdr())return;
+    var tp=document.querySelector('header.hg .hg-temp,.hg-bar>.hg-temp'); if(!tp)return;
+    var st={'width':'36px','min-width':'36px','height':'36px','border-radius':'11px','padding':'0','flex':'0 0 36px',
+      'font-size':'12.5px','font-weight':'900','line-height':'1','background-color':'rgba(255,255,255,.13)',
+      'border':'1px solid rgba(255,255,255,.3)','color':'#fff','-webkit-text-fill-color':'#fff',
+      'text-shadow':'0 1px 4px rgba(0,0,0,.6)','display':'inline-flex','align-items':'center','justify-content':'center',
+      'backdrop-filter':'none','-webkit-backdrop-filter':'none'};
+    for(var k in st) tp.style.setProperty(k,st[k],'important');
+  }
+
+  function all(){inject();photoSections();named();big();sweep();photo();hardFix();glassAll();proLinks();pageBackdrop();glassify();footerFix();headGlass();stripBands();headerFix();heroClean();solidFix();menuGuard();stickyNav();cropCats();clickFix();homeSlim();drawerGlass();surfaceText();stuckBar();brightSolid();finalGlass();hdrTemp()}
+  all();
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',all);
+  setTimeout(all,500); setTimeout(all,1500); setTimeout(all,3000);
+})();
+
+/* header nav row removed: links live in the hamburger drawer only */
+(function(){function kill(){var s=document.getElementById('fx-secbar');if(s){s.style.setProperty('display','none','important');s.remove();}var d=document.querySelector('.hg-drawer');if(d){d.style.setProperty('background','rgba(6,26,19,.94)','important');}}kill();document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,300);setTimeout(kill,1200);setTimeout(kill,2500);})();
+
+;
+/* js/agro-topsearch.js */
+/* شريط بحث موحّد: زجاج شفاف + ثابت تحت الهيدر، في كل صفحات الموقع
+   - لو الصفحة عندها شريط بحث في الهيرو (زي صفحة المحاصيل) بنثبّت هو نفسه
+   - لو مفيش، بنعمل شريط بحث موحّد بعد الهيدر */
+(function(){
+  if(window.__agroTopSearch) return; window.__agroTopSearch=1;
+
+  function ready(fn){ if(document.readyState!=='loading') fn(); else document.addEventListener('DOMContentLoaded',fn); }
+
+  var CSS=''
+   +'.ats-wrap{position:relative;z-index:880;padding:6px 12px 8px;margin:0 0 2px;transition:background .2s,box-shadow .2s}'
+   +'.ats-wrap.fixed{position:fixed!important;inset-inline:0!important;top:var(--ats-top,0px)!important;margin:0!important;z-index:880!important;background:rgba(6,22,16,.90)!important;-webkit-backdrop-filter:blur(14px) saturate(1.1)!important;backdrop-filter:blur(14px) saturate(1.1)!important;border-bottom:1px solid rgba(255,255,255,.14)!important;box-shadow:0 10px 24px -20px rgba(0,0,0,.7)}'
+   +'.ats-ph{display:none}'
+   +'.ats-card{position:relative;display:block!important;max-width:760px;margin:0 auto;border-radius:14px;background:rgba(255,255,255,.12)!important;-webkit-backdrop-filter:blur(10px) saturate(1.15);backdrop-filter:blur(10px) saturate(1.15);border:1px solid rgba(255,255,255,.42)!important;box-shadow:0 6px 18px -14px rgba(0,0,0,.7)!important;padding:6px 9px 6px}'
+   +'.ats-wrap{background:rgba(6,22,16,.62)!important;-webkit-backdrop-filter:blur(14px) saturate(1.15)!important;backdrop-filter:blur(14px) saturate(1.15)!important;border-bottom:1px solid rgba(255,255,255,.18)!important;box-shadow:0 10px 22px -18px rgba(0,0,0,.8)!important}'
+   +'.ats-f{background:rgba(255,255,255,.18)!important;border:1px solid rgba(255,255,255,.45)!important}'
+   +'.ats-wrap .ats-card .ats-go,.ats-wrap .ats-go{background:#E8912A!important;background-image:none!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:9px!important;box-shadow:0 4px 12px -6px rgba(0,0,0,.5)!important;color:#20160a!important;-webkit-text-fill-color:#20160a!important;font-weight:900!important}'
+   +'.ats-wrap.fixed .ats-card{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.22)!important}'
+   +'.ats-lbl{display:block!important;margin:0 2px 4px!important;padding:0!important;background:none!important;border:0!important;font-size:11px!important;font-weight:800!important;line-height:1.4!important;color:rgba(255,255,255,.85)!important}'
+   +'.ats-f{display:flex;align-items:center;gap:5px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:2px 8px 2px 4px}'
+   +'.ats-ic{flex:0 0 auto;color:#e3c469;font-size:15px;line-height:1;display:inline-flex}'
+   +'.ats-f input{flex:1;min-width:0;border:0;outline:0;background:transparent !important;box-shadow:none !important;font-family:inherit;font-size:14.5px;padding:8px 4px;color:#fff}'
+   +'.ats-f input::placeholder{color:rgba(255,255,255,.75);opacity:1}'
+   +'.ats-f input::-webkit-search-cancel-button{display:none}'
+   +'.ats-x{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.16);color:#fff;font-size:13px;line-height:1;cursor:pointer;display:none;align-items:center;justify-content:center;font-family:inherit}'
+   +'.ats-x.on{display:inline-flex}'
+   +'.ats-go{flex:0 0 auto;background:#c9a227;color:#1b1405;font-weight:900;font-size:12.5px;padding:8px 13px;border-radius:9px;text-decoration:none;display:inline-flex;align-items:center}'
+   +'.ats-box{max-width:760px;margin:6px auto 0;background:rgba(20,60,44,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:6px 4px;max-height:60vh;overflow:auto}'
+   +'.ats-box[hidden]{display:none}'
+   +'.ats-box a,.ats-box b,.ats-box strong,.ats-box *{color:#fff}'
+   +'.ats-wrap:focus-within .ats-card{border-color:rgba(122,232,175,.9);box-shadow:0 0 0 2px rgba(70,200,140,.2)}'
+   +'.ats-wrap{display:flex!important;align-items:center!important;gap:8px!important}'
+   +'.ats-card{flex:1 1 auto!important;min-width:0!important}'
+   +'.ats-back{position:absolute!important;right:6px!important;left:auto!important;top:50%!important;transform:translateY(-50%)!important;order:0!important;width:36px!important;height:36px!important;min-width:36px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;border-radius:12px!important;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.42)!important;color:#fff!important;text-decoration:none!important;box-shadow:0 6px 16px -12px rgba(0,0,0,.7)!important;margin:0!important;padding:0!important}'
+   +'.ats-wrap{position:relative!important}'
+   +'.ats-wrap:has(.hg-back) .ats-card{margin-right:46px!important;margin-left:auto!important}'
+   +'.ats-back svg{width:16px!important;height:16px!important;stroke:#fff!important;fill:none!important}'
+   +'@media(max-width:560px){.ats-wrap{padding:3px 8px 5px}.ats-lbl{display:none!important}.ats-card{padding:3px 6px;border-radius:12px}.ats-f{padding:1px 6px 1px 2px;border-radius:10px}.ats-f input{font-size:14px;padding:7px 3px}.ats-go{font-size:12px;padding:6px 11px;border-radius:8px}.ats-ic{font-size:14px}}';
+
+  var hd=null;
+  function topOffset(gap){
+    gap=gap||0;
+    if(!hd) return gap;
+    var b=hd.getBoundingClientRect().bottom;
+    var sb=document.getElementById('fx-secbar');
+    var extra=0;
+    if(sb && window.innerWidth<=1120 && getComputedStyle(sb).display!=='none') extra=sb.offsetHeight||0;
+    return b>0?Math.round(b+extra):gap;
+  }
+
+  /* تثبيت عنصر موجود (شريط بحث الصفحة نفسه) */
+  function stickExisting(el){
+    var ph=document.createElement('div'); ph.className='ats-ph';
+    el.parentNode.insertBefore(ph,el);
+    var base=el.getAttribute('style')||'';
+    function placeBack(){var wrap=el.parentNode;if(!wrap)return;var bk=document.querySelector('.hg-back');if(!bk)return;if(wrap.contains(bk)&&!bk.parentNode.isSameNode(wrap)){wrap.insertBefore(bk,wrap.firstChild);}wrap.classList.toggle('has-back',wrap.contains(bk));}
+    [0,250,700,1400,2400,3800].forEach(function(t){setTimeout(placeBack,t)});
+    var fixed=false;
+    function run(){placeBack();
+      var top=topOffset(0);
+      document.documentElement.style.setProperty('--ats-top',top+'px');
+      var nat=fixed?ph.getBoundingClientRect().top:el.getBoundingClientRect().top;
+      if(!fixed && nat<top){
+        ph.style.height=el.offsetHeight+'px'; ph.style.display='block';
+        el.setAttribute('data-ats','1');
+        el.style.cssText=base+';position:fixed!important;top:'+top+'px!important;left:0!important;right:0!important;width:auto!important;max-width:none!important;margin:0!important;padding:6px 12px!important;border-radius:0!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.14)!important;background:rgba(6,22,16,.90)!important;-webkit-backdrop-filter:blur(14px) saturate(1.1)!important;backdrop-filter:blur(14px) saturate(1.1)!important;z-index:880!important;box-shadow:0 10px 24px -20px rgba(0,0,0,.7)!important';
+        fixed=true;
+      } else if(fixed && nat>=top){
+        el.style.cssText=base; ph.style.display='none'; ph.style.height='0px';
+        fixed=false;
+      } else if(fixed){
+        el.style.top=top+'px';
+      }
+    }
+    var tick=false;
+    function onScroll(){ if(!tick){ tick=true; (window.requestAnimationFrame||function(f){setTimeout(f,16)})(function(){tick=false;run();}); } }
+    window.addEventListener('scroll',onScroll,{passive:true});
+    window.addEventListener('resize',onScroll);
+    window.addEventListener('load',run);
+    setTimeout(run,60);
+  }
+
+  function inject(){
+    if(document.querySelector('.ats-wrap')) return;
+    hd=document.querySelector('header.hg');
+
+    /* لو الصفحة فيها شريط بحث في الهيرو، نثبّته هو بدل ما نكرّر */
+    var existing=document.querySelector('.cp-search, .hp-searchwrap, .cc-topwrap');
+    if(existing){ stickExisting(existing); return; }
+
+    var host=document.querySelector('.aghero')||document.querySelector('.ph-hero')||document.querySelector('.page-hero')||document.querySelector('header')||document.querySelector('.topbar')||document.querySelector('main')||document.body;
+    var style=document.createElement('style'); style.textContent=CSS; document.head.appendChild(style);
+    var wrap=document.createElement('div'); wrap.className='ats-wrap';
+    wrap.innerHTML='<div class="ats-card"><p class="ats-lbl">دوّر في مكتبة أجروتك</p><div class="ats-f">'
+      +'<span class="ats-ic" aria-hidden="true">⌕</span>'
+      +'<input id="ats-q" type="search" inputmode="search" autocomplete="off" spellcheck="false" placeholder="اسم محصول أو مرض أو حشرة" aria-label="بحث في المكتبة">'
+      +'<button type="button" class="ats-x" id="ats-x" aria-label="مسح">×</button>'
+      +'<a class="ats-go" id="ats-go" href="library.html">ابحث</a></div></div>'
+      +'<div class="ats-box" id="ats-box" hidden><div id="ats-res"></div><p class="ats-st" id="ats-st" style="margin:6px 8px;font-size:12px">اكتب حرفين على الأقل — عربي أو إنجليزي.</p></div>';
+    if(host.parentNode) host.parentNode.insertBefore(wrap,host.nextSibling); else document.body.insertBefore(wrap,document.body.firstChild);
+
+    /* شريط البحث تحت الهيدر على طول (مش جوه الهيرو) */
+    var heroEl=null, inHero=false;
+    if(hd){ var anchorEl=hd.closest('.shell-top')||hd;
+      if(anchorEl&&anchorEl.parentNode){ anchorEl.parentNode.insertBefore(wrap,anchorEl.nextSibling); } }
+    /* زر الرجوع على يمين شريط البحث */
+    var bk=document.querySelector('.hg-back');
+    if(bk){ bk.classList.add('ats-back'); wrap.insertBefore(bk,wrap.firstChild); }
+
+    var ph=document.createElement('div'); ph.className='ats-ph';
+    if(wrap.parentNode) wrap.parentNode.insertBefore(ph,wrap);
+    function hoist(){
+      var chips=document.querySelector('.pro-chips');
+      if(!chips||!wrap.parentNode||chips.parentNode!==wrap.parentNode) return;
+      var pos=chips.compareDocumentPosition(wrap);
+      if(pos & Node.DOCUMENT_POSITION_FOLLOWING){ wrap.parentNode.insertBefore(wrap,chips); wrap.parentNode.insertBefore(ph,chips); }
+    }
+    setTimeout(hoist,400); setTimeout(hoist,900); setTimeout(hoist,1600);
+
+    var fixed=false;
+    function run(){
+      if(inHero){ ph.style.display='none'; ph.style.height='0px'; wrap.classList.remove('fixed'); return; }
+      var top=topOffset();
+      document.documentElement.style.setProperty('--ats-top',top+'px');
+      var nat=fixed?ph.getBoundingClientRect().top:wrap.getBoundingClientRect().top;
+      if(!fixed && nat<top){
+        ph.style.height=(wrap.offsetHeight||52)+'px'; ph.style.display='block';
+        wrap.classList.add('fixed'); fixed=true;
+      } else if(fixed && nat>=top){
+        wrap.classList.remove('fixed'); ph.style.display='none'; ph.style.height='0px'; fixed=false;
+      }
+    }
+    var tick=false;
+    function onScroll(){ if(!tick){ tick=true; (window.requestAnimationFrame||function(f){setTimeout(f,16)})(function(){tick=false;run();}); } }
+    window.addEventListener('scroll',onScroll,{passive:true});
+    window.addEventListener('resize',onScroll);
+    window.addEventListener('load',run);
+    setTimeout(run,60);
+
+    var q=document.getElementById('ats-q'), box=document.getElementById('ats-box'), res=document.getElementById('ats-res'),
+        st=document.getElementById('ats-st'), go=document.getElementById('ats-go'), clr=document.getElementById('ats-x');
+    function sync(){ if(clr) clr.className='ats-x'+(q.value.trim()?' on':''); }
+    q.addEventListener('input',sync); sync();
+    clr.addEventListener('click',function(){ q.value=''; box.hidden=true; sync(); q.focus(); });
+    var TARGET=window.ATS_TARGET||'library.html?q=';
+    function submit(e){ var v=(q.value||'').trim(); if(!v){ if(e)e.preventDefault(); q.focus(); return; } go.href=TARGET+encodeURIComponent(v); if(e)e.preventDefault(); location.href=go.href; }
+    go.addEventListener('click',submit);
+    q.addEventListener('keydown',function(e){ if(e.key==='Enter') submit(e); });
+    if(window.AgroSearch){ try{ window.AgroSearch.bindSearch({input:q,status:st,results:res,box:box,hint:'اكتب حرفين على الأقل — عربي أو إنجليزي.',prefill:''}); }catch(e){} }
+  }
+
+  ready(inject);
+})();
+
+/* ===== إحصاءات Google (GA4) — مجانية بدون إعلانات: بتعدّ الزوار والزيارات ===== */
+(function(){
+  if(window.__agroGA) return; window.__agroGA=1;
+  var s=document.createElement('script');
+  s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ';
+  document.head.appendChild(s);
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=function(){window.dataLayer.push(arguments);};
+  gtag('js', new Date());
+  gtag('config', 'G-J0T9DHT8CJ');
+})();
