@@ -684,6 +684,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
  function esc(x){return String(x==null?'':x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
  function boot(){
  var AS=window.AgroSearch, grid=document.getElementById('pest-grid'), fil=document.getElementById('pest-filter');
+ if(!grid||!fil) return;
  if(!AS||!AS.pestIndex){ grid.innerHTML='<p class="pest-loading">تعذر تحميل الفهرس.</p>'; return; }
  AS.load().then(function(){
  var all=AS.pestIndex().slice().sort(function(a,b){ return b.cropCount-a.cropCount||b.n-a.n });
@@ -700,13 +701,11 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
  grid.innerHTML=list.map(function(e){
  var img=e.img?'<img src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" decoding="async">':'<span class="pest-noimg">صورة قريبًا</span>';
  var crops=(e.cropList||[]).slice(0,3).map(function(c){return c.name}).join(' · ');
- var more=(e.cropCount||0)>3?' +'+((e.cropCount||0)-3):'';
  return '<a class="pest-card" href="diseases.html?q='+encodeURIComponent(e.name)+'">'
  +'<span class="pest-img">'+img+'</span>'
  +'<span class="pest-body"><b>'+esc(e.name)+'</b>'
- +'<span class="pest-crops">في '+e.cropCount+' محصول: '+esc(crops)+more+'</span>'
- +'<span class="pest-n">'+e.n+' مبيد في المكتبة</span>'
- +'<span class="pest-open">افتح الصفحة ←</span></span></a>';
+ +'<span class="pest-crops">'+esc(crops)+'</span>'
+  +'<span class="pest-open">افتح الصفحة ←</span></span></a>';
  }).join('');
  }
  draw();
