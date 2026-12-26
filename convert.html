@@ -380,7 +380,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
       S.addEventListener('input',function(){ fill(S.value); });
       ['t-vol','t-area','t-unit'].forEach(function(id){ var el=document.getElementById(id); el.addEventListener('input',render); el.addEventListener('change',render); });
       fill('');
-    }).catch(function(){ document.getElementById('t-out').innerHTML='<div class="calc-card">مش قادر أحمّل بيانات المستحضرات دلوقتي. جرّب تحدّث الصفحة.</div>'; });
+    }).catch(function(){ (document.getElementById('t-out')||{}).innerHTML='<div class="calc-card">مش قادر أحمّل بيانات المستحضرات دلوقتي. جرّب تحدّث الصفحة.</div>'; });
   });
 })();
 </script>
@@ -461,7 +461,7 @@ option{background:#0b2e22!important;color:#fff!important}
 a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 .tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
 </style>
-<script src="js/fx-text.js?v=3" defer></script><script src="js/agro-topsearch.js?v=590" defer></script>
+<script src="js/fx-text.js?v=3" defer></script><script src="js/agro-topsearch.js?v=591" defer></script>
 <script src="js/hg-swap.js?v=4" defer></script><script src="js/dis-read.js?v=card2" defer></script>
 </body>
 </html>

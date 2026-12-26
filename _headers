@@ -11,3 +11,7 @@
   Cache-Control: public, max-age=0, must-revalidate
 /
   Cache-Control: public, max-age=0, must-revalidate
+
+# صفحات أجزاء (fragments) بتتحقن في amrad.html — مش صفحات مستقلة
+/amrad-crop-*
+  X-Robots-Tag: noindex, follow

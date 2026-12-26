@@ -52,7 +52,7 @@
     var ph=document.createElement('div'); ph.className='ats-ph';
     el.parentNode.insertBefore(ph,el);
     var base=el.getAttribute('style')||'';
-    function placeBack(){var bk=document.querySelector('.hg-back');if(!bk)return;if(wrap.contains(bk)&&!bk.parentNode.isSameNode(wrap)){wrap.insertBefore(bk,wrap.firstChild);}wrap.classList.toggle('has-back',wrap.contains(bk));}
+    function placeBack(){var wrap=el.parentNode;if(!wrap)return;var bk=document.querySelector('.hg-back');if(!bk)return;if(wrap.contains(bk)&&!bk.parentNode.isSameNode(wrap)){wrap.insertBefore(bk,wrap.firstChild);}wrap.classList.toggle('has-back',wrap.contains(bk));}
     [0,250,700,1400,2400,3800].forEach(function(t){setTimeout(placeBack,t)});
     var fixed=false;
     function run(){placeBack();
