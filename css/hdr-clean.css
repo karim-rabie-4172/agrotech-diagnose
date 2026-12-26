@@ -58,8 +58,8 @@
 }
 
 /* ===== اللوجو الأصلي 2026 بخلفية شفافة + «أجرو تيك جروب» جنبه على نفس السطر ===== */
-@font-face{font-family:'CairoBrand';src:url('../fonts/cairo-arabic.woff2') format('woff2');font-weight:200 1000;font-style:normal;font-display:swap}
-@font-face{font-family:'CairoBrand';src:url('../fonts/cairo-latin.woff2') format('woff2');font-weight:200 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'CairoBrand';src:url('../fonts/cairo/cairo-cQyyS4J0.woff2') format('woff2');font-weight:200 1000;font-style:normal;font-display:swap}
+@font-face{font-family:'CairoBrand';src:url('../fonts/cairo/cairo-kSscRiyS.woff2') format('woff2');font-weight:200 1000;font-style:normal;font-display:swap}
 body header.hg .hg-bar{height:104px!important;min-height:104px!important;padding:8px 16px!important}
 body header.hg .hg-logo{display:flex!important;align-items:center!important;justify-content:flex-start!important;
  direction:ltr!important;gap:16px!important;column-gap:16px!important;grid-template-columns:none!important;max-width:none!important}
