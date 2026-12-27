@@ -1,0 +1,25 @@
+name: SEO canonical one-off
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rewrite canonical links to the clean URLs
+        run: python3 _seo_fix_canonical.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "agrotech-bot"
+          git config user.email "agrotech-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "seo: canonical points to the clean URL instead of the redirecting .html URL"
+          git push
