@@ -12,17 +12,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Write the cover images and the books page
+      - name: Write the files from every bundle
         run: |
           python3 - <<'PYEOF'
-          import base64, json, os
-          items = json.load(open('bundle.json'))
-          for it in items:
-              path = it['path']
-              os.makedirs(os.path.dirname(path) or '.', exist_ok=True)
-              with open(path, 'wb') as f:
-                  f.write(base64.b64decode(it['b64']))
-              print('wrote', path, os.path.getsize(path))
+          import base64, glob, json, os
+          for fn in sorted(glob.glob('bundle*.json')):
+              items = json.load(open(fn))
+              print('bundle', fn, len(items))
+              for it in items:
+                  path = it['path']
+                  os.makedirs(os.path.dirname(path) or '.', exist_ok=True)
+                  with open(path, 'wb') as f:
+                      f.write(base64.b64decode(it['b64']))
+                  print('wrote', path, os.path.getsize(path))
           PYEOF
 
       - name: Commit and push
@@ -31,5 +33,5 @@ jobs:
           git config user.email "agrotech-bot@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "books: editorial covers on all 73 cards"
+          git commit -m "content: write the bundled page fixes"
           git push
