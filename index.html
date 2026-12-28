@@ -885,8 +885,9 @@ html body .fx-ps,html body #gx-bg{box-shadow:inset 0 0 0 100vmax rgba(6,35,26,.8
 html body .hero{display:none!important}
 html body .ghimg{background:transparent!important}
 html body .ghimg-stage>img{opacity:.90;
-  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 82%,rgba(0,0,0,0) 100%);
-  mask-image:linear-gradient(180deg,#000 0%,#000 82%,rgba(0,0,0,0) 100%)}
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 4%,#000 82%,rgba(0,0,0,0) 100%),linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 7%,#000 93%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 4%,#000 82%,rgba(0,0,0,0) 100%),linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 7%,#000 93%,rgba(0,0,0,0) 100%);
+  -webkit-mask-composite:source-in;mask-composite:intersect}
 .ghimg{position:relative;width:100%;margin:0;padding:0;background:#06231a;line-height:0;overflow:hidden;isolation:isolate;z-index:2}
 .ghimg-stage{position:relative;width:100%;aspect-ratio:2048/1152}
 .ghimg-stage>img{display:block;width:100%;height:100%;object-fit:fill;border:0}
