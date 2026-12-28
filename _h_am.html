@@ -41,7 +41,7 @@
       var html='<div class="rate-head"><h3>كل الأمراض والآفات</h3><span>'+list.length+'</span></div><div class="prod-grid">';
       list.forEach(function(e){
         var img=e.img?'<img class="prod-img" src="'+esc(e.img)+'" alt="'+esc(e.name)+'" loading="lazy" decoding="async">':'';
-        html+='<a class="prod prod-nut" href="diseases.html?q='+encodeURIComponent(e.name)+'">'+img
+        html+='<a class="prod prod-nut" href="/diseases?q='+encodeURIComponent(e.name)+'">'+img
           +'<div class="prod-top"><b>'+esc(e.name)+'</b><span class="prod-use">'+e.n+' مبيد</span></div>'
           +'<div class="prod-active" style="color:#2f6b3f;font-weight:700">موجودة في '+e.cropCount+' محصول</div>'
           +'<div class="prod-active">'+esc(e.cropList.slice(0,4).map(function(c){return c.name}).join(' · '))+'</div>'
@@ -213,19 +213,19 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 </head>
 <body>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
-  <a class="hg-logo" href="index.html"><span class="hg-ln"><b>أجرو تيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
-  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="index.html">الرئيسية</a><a class="on" href="amrad.html">أمراض النبات</a><a href="pesticides.html">مكافحة الآفات</a><a href="crops.html">دليل المحاصيل</a><a href="programs.html">البرامج</a><a href="group-today.html">مجموعة اليوم</a></nav>
+  <a class="hg-logo" href="/"><span class="hg-ln"><b>أجرو تيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a class="on" href="/amrad">أمراض النبات</a><a href="/pesticides">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="https://wa.me/201101871185">استشارة مجانية</a>
     <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
     <span class="hg-div"></span>
-    <a class="hg-ic" href="search.html" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></a>
+    <a class="hg-ic" href="/search" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></a>
     <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div>
-<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="index.html">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="crops.html">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="amrad.html">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="actives.html">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="library.html">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="videos.html">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="faq.html">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="about.html">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="contact.html">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
+<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="https://wa.me/201101871185">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
-<div id="pro-banner"><div style="max-width:1180px;margin:12px auto 0;padding:0 14px"><a href="amrad-pro.html" style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0B2E22;color:#F4E4B6;text-decoration:none;border-radius:14px;padding:12px 16px;font-weight:900;font-size:14px"><span>شوف النسخة الاحترافية من دليل الأمراض والآفات</span><span style="color:#E8710A;font-weight:900;font-size:16px">←</span></a></div>
+<div id="pro-banner"><div style="max-width:1180px;margin:12px auto 0;padding:0 14px"><a href="/amrad-pro" style="display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0B2E22;color:#F4E4B6;text-decoration:none;border-radius:14px;padding:12px 16px;font-weight:900;font-size:14px"><span>شوف النسخة الاحترافية من دليل الأمراض والآفات</span><span style="color:#E8710A;font-weight:900;font-size:16px">←</span></a></div>
 </div>
 
 </div>
@@ -233,8 +233,8 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   <div class="bc">الرئيسية/الأمراض</div>
   <h1>دليل الأمراض والآفات</h1>
   <div class="ph-kick">تشخيص بالصورة والعرض</div><p class="ph-lead"><span id="am-intro-total">٢٢٦٩</span> بطاقة: الأعراض، برنامج المكافحة، والمواد الفعالة المسجّلة لكل محصول.</p></div></section>
-<main class="pg"><div style="max-width:1100px;margin:0 auto;padding:10px 14px 0"><a href="amrad-index.html" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:12.5px;font-weight:800;color:#0B2E22;background:#F4E4B6;border:1px solid #C8A24A;border-radius:999px;padding:6px 13px">فهرس كل الأمراض بالمحصول</a></div><div class="wrap">
-  <div class="pgh"><a class="back" href="index.html">العودة للرئيسية <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5l7 7-7 7"/></svg></a></div>
+<main class="pg"><div style="max-width:1100px;margin:0 auto;padding:10px 14px 0"><a href="/amrad-index" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:12.5px;font-weight:800;color:#0B2E22;background:#F4E4B6;border:1px solid #C8A24A;border-radius:999px;padding:6px 13px">فهرس كل الأمراض بالمحصول</a></div><div class="wrap">
+  <div class="pgh"><a class="back" href="/">العودة للرئيسية <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5l7 7-7 7"/></svg></a></div>
 </div>
 
 </div>
@@ -268,25 +268,25 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
 #dl-libs a:hover,#dl-libs a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}
 @media(max-width:760px){#dl-libs .dl-grid{grid-template-columns:1fr 1fr;gap:9px}#dl-libs a{height:44px;font-size:12.5px}}
 </style>
-<div class="dl-in"><h2>مكتبات الأمراض والآفات بالتفصيل</h2><p class="dl-sub">مكتبة مستقلة لكل محصول: الأعراض بالصور، برنامج المكافحة، والمواد الفعالة المسجّلة.</p><div class="dl-grid"><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></div>
+<div class="dl-in"><h2>مكتبات الأمراض والآفات بالتفصيل</h2><p class="dl-sub">مكتبة مستقلة لكل محصول: الأعراض بالصور، برنامج المكافحة، والمواد الفعالة المسجّلة.</p><div class="dl-grid"><a href="/citrus-diseases">أمراض الموالح</a><a href="/grape-diseases">أمراض العنب</a><a href="/mango-diseases">أمراض المانجو</a><a href="/potato-diseases">أمراض البطاطس</a><a href="/wheat-diseases">أمراض القمح</a><a href="/cotton-pests">آفات القطن</a></div></div>
 </section>
 <div class="tb"><div class="wrap">
   <span><b>دليل ٢٠٢٦</b> — ٢٤١٤ مستحضر معتمد — كل البيانات من توصيات لجنة المبيدات</span>
-  <a href="diagnose.html">تعرف أكثر</a>
+  <a href="/diagnose">تعرف أكثر</a>
 </div></div>
 <footer class="ft"><div class="wrap">
   <div class="cols">
     <div>
-      <a class="brand" href="index.html"><img src="images/brand/logo-2026-mark-160.png" alt="اجرو تيك جروب" width="800" height="800"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
+      <a class="brand" href="/"><img src="images/brand/logo-2026-mark-160.png" alt="اجرو تيك جروب" width="800" height="800"><span><b>اجرو تيك جروب</b><i>AGROTECH GROUP</i></span></a>
       <p class="slog">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
     </div>
-    <div class="col"><h4>أقسام الموقع</h4><a href="crops.html">المحاصيل</a><a href="amrad.html">الأمراض</a><a href="weeds.html">الحشائش</a><a href="deficiency.html">نقص العناصر</a></div>
-    <div class="col"><h4>المكتبة</h4><a href="library.html">المكتبة</a><a href="articles.html">المقالات</a><a href="books.html">الكتب والملفات</a><a href="actives.html">المستحضرات</a></div>
-    <div class="col"><h4>تواصل</h4><a href="https://wa.me/201101871185">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="about.html">م. كريم ربيع</a><a href="contact.html">تواصل معنا</a><a href="diagnose.html">خطوات التشخيص</a></div>
+    <div class="col"><h4>أقسام الموقع</h4><a href="/crops">المحاصيل</a><a href="/amrad">الأمراض</a><a href="/weeds">الحشائش</a><a href="/deficiency">نقص العناصر</a></div>
+    <div class="col"><h4>المكتبة</h4><a href="/library">المكتبة</a><a href="/articles">المقالات</a><a href="/books">الكتب والملفات</a><a href="/actives">المستحضرات</a></div>
+    <div class="col"><h4>تواصل</h4><a href="https://wa.me/201101871185">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="/about">م. كريم ربيع</a><a href="/contact">تواصل معنا</a><a href="/diagnose">خطوات التشخيص</a></div>
   </div>
   <div class="bar">
     <span>اجرو تيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٦ المنشورة في مكتبة الموقع.</span>
-    <span class="links"><a href="about.html">عن أجروتك</a><a href="library.html">المكتبة</a></span>
+    <span class="links"><a href="/about">عن أجروتك</a><a href="/library">المكتبة</a></span>
   </div>
 </div></footer>
 <style>
@@ -637,7 +637,7 @@ article.fg-card.bulletin .fg-media img{height:auto!important;width:100%!importan
 article.fg-card.bulletin .fg-media{background:#fff}
 article.fg-card.bulletin .am-thumbs{background:#fff}
 </style>
-<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="new-pests.html">آفات جديدة</a><a href="residues.html">متبقيات التصدير</a><a href="partners.html">شركاء</a><a href="stats.html">إحصائيات المحتوى</a><a href="faq.html">أسئلة شائعة</a><a href="crops-pro.html">دليل المحاصيل</a><a href="amrad-pro.html">الأمراض والآفات</a><a href="actives-pro.html">المواد الفعالة</a><a href="library-pro.html">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="citrus-diseases.html">أمراض الموالح</a><a href="grape-diseases.html">أمراض العنب</a><a href="mango-diseases.html">أمراض المانجو</a><a href="potato-diseases.html">أمراض البطاطس</a><a href="wheat-diseases.html">أمراض القمح</a><a href="cotton-pests.html">آفات القطن</a></div></nav>
+<nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="/new-pests">آفات جديدة</a><a href="/residues">متبقيات التصدير</a><a href="/partners">شركاء</a><a href="/stats">إحصائيات المحتوى</a><a href="/faq">أسئلة شائعة</a><a href="/crops-pro">دليل المحاصيل</a><a href="/amrad-pro">الأمراض والآفات</a><a href="/actives-pro">المواد الفعالة</a><a href="/library-pro">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="/citrus-diseases">أمراض الموالح</a><a href="/grape-diseases">أمراض العنب</a><a href="/mango-diseases">أمراض المانجو</a><a href="/potato-diseases">أمراض البطاطس</a><a href="/wheat-diseases">أمراض القمح</a><a href="/cotton-pests">آفات القطن</a></div></nav>
 
 
 
