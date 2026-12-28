@@ -1,0 +1,19 @@
+/* .ct-rows as a horizontal, swipeable card rail */
+.ct-rows{
+  display:flex!important;flex-wrap:nowrap!important;gap:10px!important;
+  overflow-x:auto!important;overflow-y:hidden!important;
+  scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none;-ms-overflow-style:none;
+  padding:2px 2px 10px!important;
+  max-width:100%!important;
+}
+.ct-rows::-webkit-scrollbar{display:none}
+.ct-rows>.ct-row{
+  flex:0 0 84%!important;max-width:84%!important;min-width:0!important;
+  scroll-snap-align:center;scroll-snap-stop:always;
+}
+@media(min-width:620px){.ct-rows>.ct-row{flex:0 0 47%!important;max-width:47%!important}}
+@media(min-width:980px){.ct-rows>.ct-row{flex:0 0 31%!important;max-width:31%!important}}
+.ct-rows{user-select:none;-webkit-user-select:none}
+.ct-rows.is-dragging{cursor:grabbing;scroll-snap-type:none;user-select:none!important;-webkit-user-select:none!important}
+.ct-rows.is-dragging *{cursor:grabbing}
