@@ -273,12 +273,7 @@ svg{display:block}
 .hero-txt .kmark{margin:0 0 16px}
 .hero-txt .kmark b{display:block;font-family:'Rubik',system-ui,-apple-system,sans-serif;font-weight:900;line-height:1;letter-spacing:.02em;font-size:clamp(34px,5.6vw,78px);white-space:nowrap;background-image:url(images/heroes/beans.jpg);background-size:cover;background-position:center 50%;background-repeat:no-repeat;background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-inline-end:.02em}
 @media(max-width:600px){.hero-in>.kmark{margin:0 0 14px;text-align:center}.hero-txt .kmark b{font-size:11.8vw;letter-spacing:.01em;padding-inline-end:.01em}}
-.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}
-/* ===== preview header fixes (live-site bugs) ===== */
-.hg-temp{display:none!important}
-.hg-ic{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.5)!important;box-shadow:none!important}
-.hg-ic svg circle,.hg-ic svg path{stroke:#123b29!important}
-</style>
+.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
 .agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
@@ -630,114 +625,20 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
 })();
 </script>
-<style id="gh-hero-css">
-.ghh{display:none!important}
-
-/* == GHARSA HERO (preview only) == */
-.hero{display:none!important}
-.ghh{position:relative;width:100%;line-height:0;background:#06231a;overflow:hidden}
-.ghh img{display:block;width:100%;height:auto;max-width:100%}
-</style>
-<style id="ghx-css">
-/* ================= GHARSA HERO (real build, preview) ================= */
-.ghx{position:relative;isolation:isolate;overflow:hidden;background:#06231a;color:#fff;
-  font-family:'Rubik','Cairo',system-ui,sans-serif}
-.ghx-bg{position:absolute;inset:0;z-index:-2;background:url(bgJ.jpg) center 45%/cover no-repeat}
-.ghx-veil{position:absolute;inset:0;z-index:-1;
-  background:
-   linear-gradient(270deg,rgba(5,32,24,.94) 0%,rgba(5,32,24,.88) 22%,rgba(5,32,24,.58) 46%,rgba(5,32,24,.14) 70%,rgba(5,32,24,.06) 100%),
-   linear-gradient(180deg,rgba(4,20,14,.32) 0%,rgba(4,20,14,0) 30%,rgba(4,20,14,.38) 100%)}
-.ghx-in{position:relative;max-width:1260px;margin:0 auto;padding:34px 22px 0;
-  display:grid;grid-template-columns:1.04fr .96fr;gap:10px 26px;align-items:start}
-.ghx-copy{padding:6px 0 0;min-width:0;text-align:start}
-.ghx-badge{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 15px;border-radius:999px;
-  background:rgba(255,255,255,.13);border:1px solid rgba(226,199,120,.55);color:#fff;
-  font-size:13.5px;font-weight:700;backdrop-filter:blur(10px)}
-.ghx-badge svg{width:17px;height:17px;stroke:#7ED957;fill:none;stroke-width:1.9}
-.ghx-word{font-family:'Cairo','Rubik',sans-serif;font-weight:900;font-size:clamp(48px,6.6vw,94px);
-  line-height:1.16;letter-spacing:-.01em;margin:6px 0 0;padding-top:4px;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.35)}
-.ghx-word i{font-style:normal;color:#7ED957}
-.ghx-swoosh{display:block;width:min(320px,72%);height:10px;margin:-2px 0 12px}
-.ghx-h1{text-align:start;font-family:'Cairo','Rubik',sans-serif;font-weight:900;font-size:clamp(24px,3.1vw,40px);
-  line-height:1.24;margin:0;color:#fff;letter-spacing:-.2px}
-.ghx-h1 em{font-style:normal;display:block;color:#F5720B;-webkit-text-fill-color:#F5720B}
-.ghx-lead{margin:12px 0 0;font-size:15px;line-height:1.95;color:rgba(255,255,255,.84);max-width:47ch}
-.ghx-btns{display:flex;gap:10px;margin:20px 0 0;flex-wrap:wrap}
-.ghx-btns a{display:inline-flex;align-items:center;gap:9px;height:52px;padding:0 26px;border-radius:999px;
-  font-size:15.5px;font-weight:800;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
-.ghx-btns a:hover{transform:translateY(-1px)}
-.ghx-b1{background:linear-gradient(135deg,#F97C13,#E1630A);color:#fff;
-  box-shadow:0 12px 26px rgba(242,114,11,.38),inset 0 1px 0 rgba(255,255,255,.35)}
-.ghx-b2{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.52);color:#fff;
-  backdrop-filter:blur(12px);box-shadow:0 8px 20px rgba(0,0,0,.18)}
-.ghx-btns svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.1}
-.ghx-trust{display:flex;align-items:center;gap:10px;margin:18px 0 0;flex-wrap:wrap}
-.ghx-trust .ghx-stars{order:3;flex:1 0 100%;margin:2px 0 0}
-.ghx-avs{display:flex}
-.ghx-avs span{width:32px;height:32px;border-radius:50%;border:2px solid rgba(255,255,255,.75);
-  display:grid;place-items:center;margin-inline-start:-9px;background:linear-gradient(140deg,#1E7A40,#2FA35A)}
-.ghx-avs span:first-child{margin-inline-start:0}
-.ghx-avs span:nth-child(2){background:linear-gradient(140deg,#2A5C2C,#7ED957)}
-.ghx-avs span:nth-child(3){background:linear-gradient(140deg,#E1630A,#F97C13)}
-.ghx-avs span:nth-child(4){background:linear-gradient(140deg,#146B4A,#39A56B)}
-.ghx-avs svg{width:16px;height:16px;stroke:#fff;fill:none;stroke-width:2}
-.ghx-trust b{font-size:13.5px;font-weight:800;color:#fff}
-.ghx-stars{display:flex;gap:2px;margin-inline-start:2px}
-.ghx-stars svg{width:14px;height:14px;fill:#F2B01E}
-.ghx-side{padding:8px 0 0;min-width:0;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
-.ghx-diag{width:min(310px,100%);border-radius:22px;padding:14px;
-  background:linear-gradient(165deg,rgba(18,58,45,.94),rgba(8,34,26,.90));
-  border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(20px) saturate(150%);
-  box-shadow:0 22px 46px rgba(0,0,0,.30)}
-.ghx-diag-h{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 11px;border-radius:999px;
-  background:rgba(126,217,87,.22);border:1px solid rgba(126,217,87,.6);color:#EAFFE0;font-size:11.5px;font-weight:800}
-.ghx-diag-t{font-size:15px;font-weight:800;margin:9px 0 9px;color:#fff}
-.ghx-diag img{width:100%;height:132px;object-fit:cover;border-radius:14px;display:block}
-.ghx-acc{margin:11px 0 0}
-.ghx-acc-r{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:rgba(255,255,255,.85);margin-bottom:6px}
-.ghx-acc-r b{color:#fff;font-size:12.5px}
-.ghx-bar{height:7px;border-radius:999px;background:rgba(255,255,255,.22);overflow:hidden}
-.ghx-bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#7ED957,#39A56B)}
-.ghx-diag-btn{display:flex;align-items:center;justify-content:center;gap:7px;height:42px;margin-top:12px;border-radius:12px;
-  background:linear-gradient(135deg,#2FA35A,#1E7A40);color:#fff;font-size:13px;font-weight:800;text-decoration:none}
-.ghx-diag-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2.2}
-.ghx-chip{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 13px;border-radius:12px;
-  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(10px);
-  font-size:12px;font-weight:700;color:#fff}
-.ghx-chip svg{width:15px;height:15px;stroke:#7ED957;fill:none;stroke-width:1.9}
-.ghx-cards{position:relative;max-width:1260px;margin:22px auto 0;padding:0 22px 26px;
-  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.ghx-card{border-radius:18px;padding:16px 15px;display:flex;gap:11px;align-items:flex-start;
-  background:linear-gradient(165deg,rgba(18,58,45,.93),rgba(8,34,26,.89));
-  border:1px solid rgba(255,255,255,.38);backdrop-filter:blur(16px) saturate(140%);
-  text-decoration:none;color:#fff;box-shadow:0 12px 28px rgba(0,0,0,.22)}
-.ghx-ic{font-style:normal;flex:0 0 auto;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;
-  background:linear-gradient(140deg,#2FA35A,#146B4A);box-shadow:inset 0 1px 0 rgba(255,255,255,.35)}
-.ghx-ic.ghx-o{background:linear-gradient(140deg,#F97C13,#E1630A)}
-.ghx-ic svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2}
-.ghx-card b{display:block;font-size:15px;font-weight:800;margin-bottom:3px}
-.ghx-card span{display:block;font-size:12.5px;line-height:1.7;color:rgba(255,255,255,.80)}
-@media(max-width:1024px){
- .ghx-in{grid-template-columns:1fr;padding-top:24px}
- .ghx-side{padding-top:14px}
- .ghx-diag{width:min(360px,100%)}
-}
-@media(max-width:860px){
- .ghx-in{padding:20px 16px 0}
- .ghx-copy{padding-top:0}
- .ghx-badge{height:32px;font-size:12px;padding:0 12px}
- .ghx-word{font-size:clamp(46px,15vw,64px);margin-top:8px}
- .ghx-swoosh{width:60%}
- .ghx-h1{font-size:26px;line-height:1.3}
- .ghx-lead{font-size:14px;line-height:1.9;margin-top:10px}
- .ghx-btns{margin-top:16px;gap:9px}
- .ghx-btns a{flex:1 1 100%;justify-content:center;height:50px;font-size:15px}
- .ghx-trust{margin-top:14px}
- .ghx-side{padding-top:16px;align-items:stretch}
- .ghx-diag{width:100%;border-radius:20px}
- .ghx-diag img{height:150px}
- .ghx-chip{align-self:flex-start}
- .ghx-cards{grid-template-columns:1fr;padding:0 16px 22px;margin-top:18px}
+<style id="ghimg-css">
+/* ===== image hero (home only) ===== */
+html body header.hg,html body .ats-wrap,html body .hg-dirs,html body .ats-ph{display:none!important}
+html body .hero{display:none!important}
+body{padding-top:0!important;margin-top:0!important}
+.ghimg{position:relative;width:100%;margin:0;padding:0;background:#06231a;line-height:0;overflow:hidden;isolation:isolate;z-index:2}
+.ghimg-stage{position:relative;width:100%;aspect-ratio:2048/1152}
+.ghimg-stage>img{display:block;width:100%;height:100%;object-fit:fill;border:0}
+.ghsp{position:absolute;z-index:3;display:block;background:transparent;border-radius:10px;-webkit-tap-highlight-color:transparent;
+  left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:calc(var(--w)*1%);height:calc(var(--h)*1%)}
+.ghsp:focus-visible{outline:3px solid #7ED957;outline-offset:3px}
+@media(max-width:760px){
+  .ghimg{aspect-ratio:390/520}
+  .ghimg-stage{position:absolute;top:0;right:0;height:100%;width:auto;aspect-ratio:2048/1152}
 }
 </style>
 </head>
@@ -756,59 +657,22 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
 </div>
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/books">الكتب<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
-
-<section class="ghx" id="gh-hero">
-<img class="ghx-photo" src="bgB1.jpg" alt="" aria-hidden="true">
-  <div class="ghx-veil" aria-hidden="true"></div>
-  <div class="ghx-in">
-    <div class="ghx-copy">
-      <span class="ghx-badge"><svg viewBox="0 0 24 24"><path d="M12 21c0-6 3-10 9-11 0 7-4 11-9 11Z"/><path d="M12 21C12 15 9 11 3 10c0 7 4 11 9 11Z"/></svg>حلول ذكية لصحة المحصول</span>
-      <div class="ghx-word">غَرْس<i>ة</i></div>
-      <svg class="ghx-swoosh" viewBox="0 0 320 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8C70 2 190 2 318 6" stroke="#F5720B" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
-      <h1 class="ghx-h1">من العَرَض…<em>إلى العلاج الصحيح</em></h1>
-      <p class="ghx-lead">نرافقك من أول علامة على النبات إلى خطة علاج دقيقة وفعّالة، مدعومة بالذكاء الاصطناعي وخبرة المهندسين الزراعيين.</p>
-      <div class="ghx-btns">
-        <a class="ghx-b1" href="/diagnose">ابدأ التشخيص الآن <svg viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
-        <a class="ghx-b2" href="/services"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke="none"/></svg>اكتشف كيف يعمل</a>
-      </div>
-      <div class="ghx-trust">
-        <b>يثق بنا أكثر من 12,000+ مزارع</b>
-        <div class="ghx-avs">
-          <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.6-3.6 4-5.2 7-5.2s5.4 1.6 7 5.2"/></svg></span>
-          <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.6-3.6 4-5.2 7-5.2s5.4 1.6 7 5.2"/></svg></span>
-          <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.6-3.6 4-5.2 7-5.2s5.4 1.6 7 5.2"/></svg></span>
-          <span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.6-3.6 4-5.2 7-5.2s5.4 1.6 7 5.2"/></svg></span>
-        </div>
-        <div class="ghx-stars">
-          <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .9-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-.9Z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .9-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-.9Z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .9-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-.9Z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .9-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-.9Z"/></svg>
-          <svg viewBox="0 0 24 24"><path d="m12 2 3 6.6 7 .9-5 4.8 1.2 7L12 18l-6.2 3.3L7 14.3 2 9.5l7-.9Z"/></svg>
-        </div>
-      </div>
-    </div>
-    <div class="ghx-side">
-      <div class="ghx-diag">
-        <div class="ghx-diag-h">✓ تم التشخيص</div>
-        <div class="ghx-diag-t">آفة: دودة ورق القطن</div>
-        <img src="leafworm.webp" alt="يرقة دودة ورق القطن" width="672" height="350">
-        <div class="ghx-acc">
-          <div class="ghx-acc-r"><span>دقة التشخيص</span><b>98%</b></div>
-          <div class="ghx-bar"><i style="width:98%"></i></div>
-        </div>
-        <a class="ghx-diag-btn" href="/crop-cotton">عرض خطة العلاج <svg viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg></a>
-      </div>
-      <div class="ghx-chip"><svg viewBox="0 0 24 24"><path d="M4 8V5h3M20 8V5h-3M4 16v3h3M20 16v3h-3"/><circle cx="12" cy="12" r="3.2"/></svg>مسح حيوي — دقة عالية</div>
-    </div>
-  </div>
-  <div class="ghx-cards">
-    <a class="ghx-card" href="/diagnose"><i class="ghx-ic"><svg viewBox="0 0 24 24"><path d="M4 7V5h2M18 5h2v2M20 17v2h-2M6 19H4v-2"/><circle cx="11" cy="11" r="3"/><path d="m13.4 13.4 3.1 3.1"/></svg></i><div><b>تشخيص فوري</b><span>حلّل صورة الورقة واعرف المشكلة في ثوانٍ</span></div></a>
-    <a class="ghx-card" href="/amrad"><i class="ghx-ic ghx-o"><svg viewBox="0 0 24 24"><path d="M8 3h8v4l-2 2v3H10V9L8 7Z"/><path d="M12 12v3"/><path d="M9 21h6l-1.5-4h-3Z"/></svg></i><div><b>علاج صحيح</b><span>توصيات دقيقة بالجرعة والتوقيت المناسب</span></div></a>
-    <a class="ghx-card" href="/crops"><i class="ghx-ic"><svg viewBox="0 0 24 24"><path d="M4 19V9l8-5 8 5v10"/><path d="M9 19v-5h6v5"/></svg></i><div><b>متابعة ذكية</b><span>تابع حالة محصولك خطوة بخطوة حتى الحصاد</span></div></a>
-  </div>
+<section class="ghimg" id="gh-hero" aria-label="غرسة — حلول ذكية لصحة المحصول">
+<div class="ghimg-stage">
+<img src="hero-agro.jpg" alt="غرسة — من العَرَض إلى العلاج الصحيح" width="2048" height="1152">
+<a class="ghsp" href="/" aria-label="الرئيسية" style="--x:66.8945;--y:4.3403;--w:5.1270;--h:3.8194"></a>
+<a class="ghsp" href="/services" aria-label="الخدمات" style="--x:60.0586;--y:4.3403;--w:5.4688;--h:3.8194"></a>
+<a class="ghsp" href="/diagnose" aria-label="تشخيص المحاصيل" style="--x:49.0723;--y:4.3403;--w:9.7656;--h:3.8194"></a>
+<a class="ghsp" href="/books" aria-label="المكتبة الزراعية" style="--x:39.0625;--y:4.3403;--w:8.6914;--h:3.8194"></a>
+<a class="ghsp" href="/videos" aria-label="قصص المزارعين" style="--x:29.0527;--y:4.3403;--w:9.3750;--h:3.8194"></a>
+<a class="ghsp" href="/about" aria-label="من نحن" style="--x:23.4375;--y:4.3403;--w:5.1758;--h:3.8194"></a>
+<a class="ghsp" href="/diagnose" aria-label="ابدأ مجانًا" style="--x:14.1113;--y:2.5174;--w:8.0078;--h:4.6875"></a>
+<a class="ghsp" href="/account" aria-label="تسجيل الدخول" style="--x:3.1250;--y:2.5174;--w:9.1309;--h:4.6875"></a>
+<a class="ghsp" href="/diagnose" aria-label="ابدأ التشخيص الآن" style="--x:60.5469;--y:75.4340;--w:16.9922;--h:6.9444"></a>
+<a class="ghsp" href="/services" aria-label="اكتشف كيف يعمل" style="--x:78.7109;--y:75.0868;--w:14.6484;--h:6.5104"></a>
+<a class="ghsp" href="/diagnose" aria-label="عرض خطة العلاج" style="--x:3.5156;--y:60.4167;--w:13.4277;--h:4.1667"></a>
+</div>
 </section>
-
 
 <section class="hero"><div class="wrap"><div class="hero-in">
       <div class="kmark"><img class="km-logo" src="images/brand/agrotech-hero-wordmark-photo.webp" alt="AGROTECH — مجموعة أجروتك" width="2200" height="652" fetchpriority="high"></div>
@@ -1021,26 +885,5 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 <script id="prochips">(function(){function go(){var bar=document.querySelector(".qd-bar")||document.querySelector("header.hg");if(!bar||document.querySelector(".pro-chips"))return;var n=document.createElement("div");n.className="pro-chips";n.innerHTML="<a href=\"crops-pro.html\">دليل المحاصيل</a><a href=\"amrad-pro.html\">الأمراض والآفات</a><a href=\"library-pro.html\">النسخة الاحترافية</a>";bar.parentNode.insertBefore(n,bar.nextSibling);}document.addEventListener("DOMContentLoaded",function(){setTimeout(go,300);setTimeout(go,1000)});})();</script>
 <script id="hero-orange-js">(function(){function ap(){var em=document.querySelector(".hero h1 em");document.querySelectorAll(".hero .hero-cta2 a").forEach(function(a){var g=a.classList.contains("hc-free");a.style.setProperty("background",g?"#1E7A40":"#F5720B","important");a.style.setProperty("background-image",g?"linear-gradient(180deg,#2E9E58 0%,#1E7A40 55%,#14602F 100%)":"linear-gradient(180deg,#FB811E 0%,#F5720B 55%,#E05F00 100%)","important");a.style.setProperty("color","#fff","important");a.style.setProperty("-webkit-text-fill-color","#fff","important");});if(!em)return;em.style.setProperty("color","#F5720B","important");em.style.setProperty("-webkit-text-fill-color","#F5720B","important");em.style.setProperty("text-shadow","0 2px 10px rgba(0,0,0,.55)","important");}
 ap();[0,200,600,1200,2500,4000,6000].forEach(function(t){setTimeout(ap,t)});window.addEventListener("scroll",ap,{passive:true});document.addEventListener("click",function(){setTimeout(ap,60)});})();</script>
-<style id="ghx-css2">
-.hg-bar .hg-mini.hg-temp{display:none!important;visibility:hidden!important;width:0!important;min-width:0!important;max-width:0!important;margin:0!important;padding:0!important;border:0!important;overflow:hidden!important}
-.hg-bar .hg-ic{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.5)!important;box-shadow:none!important}
-.hg-bar .hg-ic svg circle,.hg-bar .hg-ic svg path{stroke:#123b29!important}
-</style>
-<style id="ghx-css3">
-body section.ghx{background:#06231a!important}
-
-@media(max-width:720px){
-.ghx-bg{background-size:100% auto!important;background-position:top center!important;background-repeat:no-repeat!important;background-color:#06231a!important}
-.ghx-veil{background:
- linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.06) 20%,rgba(6,35,26,.42) 34%,rgba(6,35,26,.92) 44%,#06231a 58%,#06231a 100%)!important}
-}
-</style>
-<style id="ghx-css4">
-#gh-hero > img.ghx-photo{position:absolute!important;top:0!important;left:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 45%!important;z-index:-2!important;display:block!important;border:0!important;max-width:none!important}
-@media(max-width:720px){
-#gh-hero > img.ghx-photo{object-position:center 45%!important}
-#gh-hero .ghx-veil{background:linear-gradient(180deg,rgba(5,28,20,.86) 0%,rgba(5,28,20,.78) 22%,rgba(5,28,20,.62) 42%,rgba(5,28,20,.72) 62%,rgba(6,35,26,.95) 82%,#06231a 100%)!important}
-}
-</style>
 </body>
 </html>
