@@ -643,8 +643,7 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
 </header>
 <section class="ghimg" id="gh-hero" aria-label="غرسة — حلول ذكية لصحة المحصول">
 <div class="ghimg-stage">
-<div class="ghimg-box">
-<img src="hero-plate.jpg" alt="غرسة — من العَرَض إلى العلاج الصحيح" width="2048" height="996">
+<img src="hero-agro.jpg" alt="غرسة — من العَرَض إلى العلاج الصحيح" width="2048" height="996">
 <a class="ghsp" href="/services" aria-label="حلول ذكية لصحة المحصول" style="--x:65.0879;--y:5.0201;--w:19.3848;--h:6.1245"></a>
 <a class="ghsp" href="/disease-cotton-cotton-leafworm" aria-label="آفة: دودة ورق القطن — نتيجة التشخيص" style="--x:2.7344;--y:20.2811;--w:15.0391;--h:38.9558"></a>
 <a class="ghsp" href="/program" aria-label="عرض خطة العلاج" style="--x:3.7109;--y:53.8153;--w:13.0859;--h:4.6185"></a>
@@ -654,8 +653,6 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
 <a class="ghsp" href="/myfarm" aria-label="متابعة ذكية" style="--x:11.3770;--y:67.2691;--w:12.9395;--h:24.3976"></a>
 <a class="ghsp" href="/diagnose" aria-label="ابدأ التشخيص الآن" style="--x:60.2051;--y:72.0884;--w:18.1641;--h:7.5301"></a>
 <a class="ghsp" href="/services" aria-label="اكتشف كيف يعمل" style="--x:78.5156;--y:72.0884;--w:15.7227;--h:7.5301"></a>
-</div>
-<img class="ghwm" src="gharsa-word.png" alt="غرسة" width="684" height="291">
 </div>
 </section>
 
@@ -886,27 +883,22 @@ html body .fx-ps,html body #gx-bg{box-shadow:inset 0 0 0 100vmax rgba(6,35,26,.4
 html body .cc.cc,html body .cg.cg,html body .card.card,html body .tb.tb-bot,html body .car.car,html body .cc.car-on{background:rgba(255,255,255,.042)!important;border-color:rgba(255,255,255,.22)!important;-webkit-backdrop-filter:blur(14px) saturate(1.2)!important;backdrop-filter:blur(14px) saturate(1.2)!important;box-shadow:0 10px 30px -18px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.10)!important}
 html body .hero{display:none!important}
 html body .ghimg{background:transparent!important}
-html body .ghimg-box>img{opacity:.90;
+html body .ghimg-stage>img{opacity:.90;
   -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 4%,#000 82%,rgba(0,0,0,0) 100%),linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 7%,#000 93%,rgba(0,0,0,0) 100%);
   mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 4%,#000 82%,rgba(0,0,0,0) 100%),linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 7%,#000 93%,rgba(0,0,0,0) 100%);
   -webkit-mask-composite:source-in;mask-composite:intersect}
 html body .ghimg{padding-top:40px!important}
 .ghimg{position:relative;width:100%;margin:0;padding:0;background:#06231a;line-height:0;overflow:hidden;isolation:isolate;z-index:2}
-.ghimg-stage{position:relative;width:100%;height:clamp(520px,54vw,800px);overflow:hidden}
-@media(min-width:1482px){.ghimg-stage{height:calc(100vw*0.4864)}}
-.ghimg-box{position:absolute;top:0;right:0;height:100%;aspect-ratio:2048/996}
-.ghimg-box>img{display:block;width:100%;height:100%;object-fit:fill;border:0}
+.ghimg-stage{position:relative;width:100%;aspect-ratio:2048/996}
+.ghimg-stage>img{display:block;width:100%;height:100%;object-fit:fill;border:0}
 .ghsp{position:absolute;z-index:3;display:block;background:transparent;border-radius:10px;-webkit-tap-highlight-color:transparent;
   left:calc(var(--x)*1%);top:calc(var(--y)*1%);width:calc(var(--w)*1%);height:calc(var(--h)*1%)}
 .ghsp:focus-visible{outline:3px solid #7ED957;outline-offset:3px}
-html body .ghimg .ghwm{position:absolute;z-index:4;top:10.85%;left:50%;height:29.2%!important;width:auto!important;max-width:none!important;transform:translateX(-50%);
-  filter:drop-shadow(0 10px 26px rgba(2,18,12,.55))}
 @media(max-width:760px){
   html body .ghimg{padding-top:26px!important;aspect-ratio:390/476}
   .ghimg{aspect-ratio:390/476}
-  .ghimg-stage{position:absolute;top:26px;right:0;height:calc(100% - 26px);width:100%}
+  .ghimg-stage{position:absolute;top:26px;right:0;height:calc(100% - 26px);width:auto;aspect-ratio:2048/996}
   .ghsp{min-height:40px}
-  html body .ghimg .ghwm{height:24%!important}
 }
 </style>
 </body>
