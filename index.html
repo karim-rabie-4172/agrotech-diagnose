@@ -629,6 +629,10 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
 /* ===== image hero (home only) ===== */
 html body header.hg,html body .ats-wrap,html body .hg-dirs,html body .ats-ph{display:none!important}
 html body .hero{display:none!important}
+html body .ghimg{background:transparent!important}
+html body .ghimg-stage>img{opacity:.90;
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 82%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(180deg,#000 0%,#000 82%,rgba(0,0,0,0) 100%)}
 body{padding-top:0!important;margin-top:0!important}
 .ghimg{position:relative;width:100%;margin:0;padding:0;background:#06231a;line-height:0;overflow:hidden;isolation:isolate;z-index:2}
 .ghimg-stage{position:relative;width:100%;aspect-ratio:2048/1152}
