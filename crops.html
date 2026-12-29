@@ -625,12 +625,28 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
 })();
 </script>
+<style id="hdr-fix">
+html body header.hg .hg-bar{gap:6px!important}
+html body header.hg .hg-logo{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;min-width:0!important;width:auto!important}
+html body header.hg .hg-logo img.gh-hlogo{height:34px!important;width:auto!important;max-width:none!important;max-height:none!important;display:block!important}
+html body header.hg .hg-tools,html body header.hg .hg-mini,html body header.hg .hg-menu{flex:0 0 auto!important}
+html body .pg-xlink{margin:14px 0 0;font-size:12.5px;color:rgba(226,240,232,.9)!important;-webkit-text-fill-color:rgba(226,240,232,.9)!important}
+html body .pg-xlink a{color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important;font-weight:800;text-decoration:none}
+@media(max-width:760px){
+ html body header.hg .hg-bar{padding:5px 8px!important;gap:5px!important;overflow:visible!important}
+ html body header.hg .hg-bar .hg-mini,html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic,html body header.hg .hg-bar .hg-lang{width:26px!important;height:26px!important;min-width:26px!important;border-radius:9px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;flex:0 0 26px!important;position:static!important;transform:none!important}
+ html body header.hg .hg-bar .hg-mini svg,html body header.hg .hg-bar .hg-menu svg,html body header.hg .hg-bar .hg-ic svg{width:15px!important;height:15px!important}
+ html body header.hg .hg-tools{position:static!important}
+ html body header.hg .hg-logo img.gh-hlogo{height:28px!important}
+ html body header.hg .hg-nav{display:none!important}
+}
+</style>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="/"><img class="gh-hlogo" src="gharsa-logo.png" alt="غَرسة — منصة الزراعة الذكية"></a>
-  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/barnameg">البرامج</a><a href="/programs">برامج المكافحة</a><a href="/group-today">مجموعة اليوم</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
     <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
