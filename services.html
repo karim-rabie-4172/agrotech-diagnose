@@ -470,7 +470,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 .sv-b1,.sv-b2{display:inline-flex!important;align-items:center!important;gap:8px!important;padding:12px 22px!important;border-radius:999px!important;font-weight:900!important;font-size:14.5px!important;text-decoration:none!important}
 .sv-b1{background:#FD6301!important;color:#fff!important;border:0!important}
 .sv-b2{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.28)!important}
-.sv-sec{background:#0B2118!important;padding:34px 0 44px!important}
+.sv-sec{background:#0B2118!important;background-image:none!important;padding:34px 0 44px!important}
 .sv-k2{color:#7BE0A8!important;font-weight:900!important;font-size:13px!important}
 .sv-h2{color:#fff!important;font-size:clamp(24px,3.6vw,34px)!important;font-weight:900!important;margin:6px 0 8px!important}
 .sv-ssub{color:rgba(234,247,238,.82)!important;font-size:14.5px!important;margin:0 0 22px!important;max-width:760px!important;line-height:1.8!important}
@@ -561,10 +561,10 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 <style id="sv-hide">.ph-hero{display:none!important}</style><script id="sv-fix-js">
 (function(){
  function run(){try{
-  var sec=document.querySelectorAll('.sv-sec');for(var i=0;i<sec.length;i++){sec[i].style.setProperty('background','#0B2118','important');}
-  var cta=document.querySelectorAll('.sv-cta');for(var i=0;i<cta.length;i++){cta[i].style.setProperty('background','#08201a','important');}
-  var cards=document.querySelectorAll('.sv-c');for(var i=0;i<cards.length;i++){cards[i].style.setProperty('background','#0F2A21','important');cards[i].style.setProperty('border-color','rgba(255,255,255,.14)','important');}
-  var pg=document.querySelectorAll('main.pg');for(var i=0;i<pg.length;i++){pg[i].style.setProperty('background','#0B2118','important');}
+  var sec=document.querySelectorAll('.sv-sec');for(var i=0;i<sec.length;i++){sec[i].style.setProperty('background','#0B2118','important');sec[i].style.setProperty('background-color','#0B2118','important');sec[i].style.setProperty('background-image','none','important');}
+  var cta=document.querySelectorAll('.sv-cta');for(var i=0;i<cta.length;i++){cta[i].style.setProperty('background','#08201a','important');cta[i].style.setProperty('background-color','#08201a','important');cta[i].style.setProperty('background-image','none','important');}
+  var cards=document.querySelectorAll('.sv-c');for(var i=0;i<cards.length;i++){cards[i].style.setProperty('background','#0F2A21','important');cards[i].style.setProperty('background-color','#0F2A21','important');cards[i].style.setProperty('background-image','none','important');cards[i].style.setProperty('border-color','rgba(255,255,255,.14)','important');}
+  var pg=document.querySelectorAll('main.pg');for(var i=0;i<pg.length;i++){pg[i].style.setProperty('background','#0B2118','important');pg[i].style.setProperty('background-color','#0B2118','important');pg[i].style.setProperty('background-image','none','important');}
   var h=document.querySelectorAll('.sv-h2,.sv-c h3');for(var i=0;i<h.length;i++){h[i].style.setProperty('color','#FFFFFF','important');}
  }catch(e){}}
  run();setTimeout(run,200);setTimeout(run,800);setTimeout(run,2000);setInterval(run,1200);
