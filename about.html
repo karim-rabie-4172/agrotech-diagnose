@@ -406,6 +406,55 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </style><link rel="stylesheet" href="css/glass-site.css?v=var5b"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
+
+<style id="ab-css">
+.ab-hero{position:relative;overflow:hidden;padding:104px 0 30px}
+.ab-bg{position:absolute;inset:0}.ab-bg img{width:100%;height:100%;object-fit:cover}
+.ab-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,13,.9),rgba(4,18,13,.74) 45%,rgba(4,18,13,.92))}
+.ab-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 18px;display:grid;grid-template-columns:1.4fr .6fr;gap:26px;align-items:center}
+.ab-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#EAF7EE;font-size:12.5px;font-weight:800}
+.ab-badge i{width:7px;height:7px;border-radius:50%;background:#4ADE80;display:block}
+.ab-h1{margin:14px 0 12px;font-size:46px;line-height:1.18;font-weight:900;color:#fff}
+.ab-h1 em{font-style:normal;color:#F4E4B6}
+.ab-p{margin:0 0 18px;font-size:15.5px;line-height:1.9;color:rgba(240,250,244,.92);max-width:660px}
+.ab-btns{display:flex;gap:10px;flex-wrap:wrap}
+.ab-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:900;font-size:14px;text-decoration:none}
+.ab-btn.go{background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff}
+.ab-btn.glass{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);color:#fff}
+.ab-card{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);background:rgba(6,26,19,.55);backdrop-filter:blur(10px)}
+.ab-card img{width:100%;height:250px;object-fit:cover;display:block}
+.ab-card-b{padding:12px 14px;background:rgba(6,26,19,.72)}
+.ab-card-b b{display:block;color:#fff;font-size:15px}
+.ab-card-b span{display:block;color:rgba(234,247,238,.86);font-size:12px;margin-top:3px}
+.ab-card-b a{display:inline-block;margin-top:8px;color:#F4E4B6;font-size:12.5px;font-weight:900;text-decoration:none}
+.ab-wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.ab-body{padding:6px 0 0}
+.ab-serv{padding:34px 0 6px}
+.ab-sh{margin-bottom:16px}
+.ab-k{display:inline-block;font-size:12.5px;font-weight:900;color:#F5720B;margin-bottom:6px}
+.ab-h2{margin:0 0 6px;font-size:28px;font-weight:900;color:#0E3D25}
+.ab-sub{margin:0;font-size:13.5px;color:#4A6B57}
+.ab-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ab-s{display:block;padding:16px;border-radius:16px;text-decoration:none;background:rgba(6,26,19,.06);border:1px solid rgba(11,61,36,.14)}
+.ab-s b{display:block;margin:8px 0 5px;font-size:15px;color:#0E3D25;font-weight:900}
+.ab-s span:last-child{display:block;font-size:12.5px;line-height:1.8;color:#4A6B57}
+.ab-ic{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:12px;background:linear-gradient(135deg,#176A41,#0E3D25)}
+.ab-ic svg{width:19px;height:19px}
+.ab-cta{padding:24px 0 40px}
+.ab-cta-in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:18px;border-radius:18px;background:linear-gradient(120deg,#0E3D25,#14603A);border:1px solid rgba(255,255,255,.18)}
+.ab-cta-in div{flex:1;min-width:240px}
+.ab-cta-in b{display:block;color:#fff;font-size:16px;font-weight:900}
+.ab-cta-in span{display:block;margin-top:5px;color:rgba(234,247,238,.9);font-size:13px;line-height:1.8}
+.ab-cta-in a{padding:12px 20px;border-radius:999px;background:#FD6301;color:#fff;font-weight:900;font-size:13.5px;text-decoration:none;white-space:nowrap}
+@media(max-width:900px){
+ .ab-in{grid-template-columns:1fr}
+ .ab-h1{font-size:33px}
+ .ab-grid{grid-template-columns:1fr}
+ .ab-card img{height:210px}
+ .ab-hero{padding:92px 0 24px}
+ .ab-h2{font-size:22px}
+}
+</style>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
@@ -426,7 +475,31 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   <div class="bc">الرئيسية/عن أجروتك</div>
   <h1>من نحن</h1>
   <div class="ph-kick">إرشاد زراعي موثّق</div><p class="ph-lead">تشخيص أمراض وآفات المحاصيل وجداول المستحضرات في مكان واحد، بأرقام من توصيات لجنة المبيدات ٢٠٢٦.</p></div></section>
-<main class="pg"><div class="wrap">
+<main class="pg">
+<section class="ab-hero">
+ <div class="ab-bg"><img src="images/heroes/wheat-opt.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
+ <div class="ab-scrim" aria-hidden="true"></div>
+ <div class="ab-in">
+  <div class="ab-copy">
+   <span class="ab-badge"><i></i>من نحن · اجروتيك جروب</span>
+   <h1 class="ab-h1">زراعة <em>بأرقام</em><br>مش بتخمين</h1>
+   <p class="ab-p">منصة زراعية مصرية: كل محصول له صفحة، وكل مرض وآفة له بطاقة بالصور وبرنامج المكافحة، وجداول المستحضرات من توصيات لجنة المبيدات ٢٠٢٦ — المادة الفعالة والمعدل وفترة الأمان، وكل رقم بمصدره.</p>
+   <div class="ab-btns">
+    <a class="ab-btn go" href="/programs">شوف برامج المكافحة</a>
+    <a class="ab-btn glass" href="/contact">تواصل واستشارة</a>
+   </div>
+  </div>
+  <aside class="ab-card">
+   <img src="images/brand/kareem-portrait-poster-2026.jpg" alt="م. كريم ربيع" width="740" height="550">
+   <div class="ab-card-b">
+    <b>م. كريم ربيع</b>
+    <span>مهندس مكافحة آفات — مؤسس اجروتيك جروب</span>
+    <a href="/cv">السيرة الذاتية</a>
+   </div>
+  </aside>
+ </div>
+</section>
+<div class="ab-body"><div class="ab-wrap"><div class="wrap">
   <div class="pgh">
     <a class="back" href="/">العودة للرئيسية <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5l7 7-7 7"/></svg></a>
   </div>
@@ -464,6 +537,29 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
     </div>
   </div>
 
+</div></div>
+<section class="ab-serv">
+ <div class="ab-wrap">
+  <div class="ab-sh"><span class="ab-k">خدماتنا</span><h2 class="ab-h2">خدمات متكاملة لصحة محصولك</h2><p class="ab-sub">من التشخيص إلى المتابعة والعلاج — كله من بيانات الموقع المنشورة.</p></div>
+  <div class="ab-grid">
+   <a class="ab-s" href="/diagnose"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F4E4B6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="3.4"/></svg></span><b>تشخيص فوري بالكاميرا</b><span>صوّر الورقة أو الثمرة وشوف أقرب تشخيص من مكتبة الموقع.</span></a>
+   <a class="ab-s" href="/amrad"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F4E4B6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c0-6 3-10 8-12-1 7-4 10-8 12z"/><path d="M12 21C7 19 4 15 4 8c5 2 8 6 8 13z"/></svg></span><b>مكتبة الأمراض والآفات</b><span>بطاقات بالصور والأعراض وطريقة التفريق بين المتشابهات.</span></a>
+   <a class="ab-s" href="/actives"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F4E4B6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6v3l3 9a3 3 0 0 1-3 4H9a3 3 0 0 1-3-4l3-9z"/><path d="M7 14h10"/></svg></span><b>المستحضرات والمواد الفعالة</b><span>المعدل وفترة الأمان ومجموعة المقاومة لكل مستحضر مسجّل.</span></a>
+   <a class="ab-s" href="/programs"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F4E4B6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 16v-5M13 16V8M18 16v-3"/></svg></span><b>برامج المكافحة</b><span>برنامج بالمعدلات والتوقيت لكل محصول وآفة، من كتاب التوصيات.</span></a>
+   <a class="ab-s" href="/library"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F4E4B6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7v15H4z"/><path d="M13 5h7v15h-7z"/></svg></span><b>المكتبة الزراعية</b><span>كتب وملفات PDF ومقالات إرشادية في مكان واحد.</span></a>
+   <a class="ab-s" href="/videos"><span class="ab-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F4E4B6" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-2.5l7 4.5V4z"/></svg></span><b>فيديوهات وأسئلة</b><span>حلقات مصوّرة قصيرة وإجابات مباشرة لأكتر الأسئلة تكرارًا.</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="ab-cta">
+ <div class="ab-wrap">
+  <div class="ab-cta-in">
+   <div><b>محتاج تشخيص لحالة في أرضك؟</b><span>ابعت صورة الورقة أو الثمرة على واتساب، وهنرجعلك بأقرب تشخيص وخطة مكافحة من بيانات الموقع.</span></div>
+   <a href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+  </div>
+ </div>
+</section>
 </main>
 
 <div class="tb"><div class="wrap">
