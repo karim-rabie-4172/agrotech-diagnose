@@ -7,53 +7,33 @@
 <script src="js/pageface.js?v=568"></script>
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فيديوهات الزراعة — الآفات والأمراض وأساسيات الرش</title>
-<meta name="description" content="حلقات فيديو قصيرة عن الآفات والأمراض وأساسيات الرش، بتتشغل داخل الموقع من غير ما تبطّئ الصفحة — م. كريم ربيع.">
-<link rel="canonical" href="https://agrotech-diagnose.pages.dev/videos">
+<title>فيديوهات وأسئلة — حلقات اجروتيك جروب الزراعية</title>
+<meta name="description" content="اكتب اسم المادة الفعالة عربي أو إنجليزي وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، مع المحصول والآفة والمعدل وفترة الأمان.">
+<link rel="canonical" href="https://agrotech-diagnose.pages.dev/actives">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="اجروتيك جروب">
 <meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="فيديوهات الزراعة — الآفات والأمراض وأساسيات الرش">
-<meta property="og:description" content="حلقات فيديو قصيرة عن الآفات والأمراض وأساسيات الرش، بتتشغل داخل الموقع من غير ما تبطّئ الصفحة — م. كريم ربيع.">
-<meta property="og:url" content="https://agrotech-diagnose.pages.dev/videos.html">
+<meta property="og:title" content="دليل المادة الفعالة والأسماء التجارية في مصر | اجروتيك">
+<meta property="og:description" content="اكتب اسم المادة الفعالة عربي أو إنجليزي وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، مع المحصول والآفة والمعدل وفترة الأمان.">
+<meta property="og:url" content="https://agrotech-diagnose.pages.dev/actives.html">
 <meta name="theme-color" content="#0b2e22">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="اجروتيك">
 <link rel="manifest" href="/manifest.json?v=571">
+<meta property="og:image" content="https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="اجروتيك جروب">
+<meta name="twitter:image" content="https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg">
 <link rel="icon" href="/favicon-2026.ico?v=571" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/icons/agrotech-32-2026.png?v=571">
-<meta name="apple-mobile-web-app-title" content="اجروتيك">
-<link rel="apple-touch-icon" sizes="180x180" href="/icons/agrotech-180-2026.png?v=571">
 <link rel="icon" type="image/svg+xml" href="/icons/agrotech-icon-2026.svg?v=571">
+<link rel="apple-touch-icon" sizes="180x180" href="/icons/agrotech-180-2026.png?v=571">
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
 <link rel="stylesheet" href="styles.css?v=568">
 
-<style>
-#v-wrap{max-width:760px;margin:0 auto}
-#v-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}
-#v-chips button{border:1px solid #cfdccf;background:#fff;color:#0b2e22;padding:6px 12px;border-radius:999px;font-size:12.5px;font-family:inherit;cursor:pointer}
-#v-chips button.on{background:#0b2e22;color:#fff;border-color:#0b2e22}
-#v-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
-.v-card{background:#fff;border:1px solid #dbe4dd;border-radius:16px;overflow:hidden;cursor:pointer;text-align:right;font-family:inherit;padding:0}
-.v-thumb{position:relative;display:block}
-.v-thumb img{width:100%;height:132px;object-fit:contain;display:block}
-.v-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.v-play span{width:46px;height:46px;border-radius:50%;background:rgba(11,46,34,.78);color:#fff;display:flex;align-items:center;justify-content:center;font-size:16px}
-.v-dur{position:absolute;bottom:6px;left:6px;background:rgba(11,46,34,.85);color:#fff;font-size:11px;padding:2px 7px;border-radius:6px}
-.v-body{padding:9px 11px 12px}
-.v-num{font-size:11px;color:#8a9a90;font-weight:800}
-.v-title{font-size:14px;font-weight:900;color:#0b2e22;margin:2px 0 4px;line-height:1.5}
-.v-desc{font-size:12px;color:#5c7266;line-height:1.75;margin:0}
-.v-cat{display:inline-block;background:#eef4ef;border:1px solid #d5e3d8;border-radius:999px;padding:2px 9px;font-size:11px;font-weight:800;color:#0b2e22;margin-top:6px}
-#v-modal{position:fixed;inset:0;background:rgba(6,20,15,.92);display:none;align-items:center;justify-content:center;z-index:10000;padding:14px}
-#v-modal.on{display:flex}
-#v-modal .box{width:100%;max-width:760px;background:#0b2e22;border-radius:16px;padding:10px}
-#v-modal video{width:100%;border-radius:10px;display:block;background:#000}
-#v-modal h3{color:#fff;font-size:15px;margin:8px 4px 4px;font-weight:900}
-#v-modal p{color:#cfe0d4;font-size:12.5px;margin:0 4px 6px;line-height:1.7}
-.v-soon{background:#fffdf6;border:1.5px dashed #cfdccf;border-radius:18px;padding:26px 20px;text-align:center;margin:4px 0 0}
-.v-soon b{display:block;font-size:26px;font-weight:900;color:#0b2e22;margin:0 0 6px;letter-spacing:.5px}
-.v-soon span{display:block;font-size:13.5px;color:#5c7266;line-height:1.9;max-width:520px;margin:0 auto}
-#v-close{background:#c9a227;color:#0b2e22;border:none;border-radius:999px;padding:8px 16px;font-family:inherit;font-weight:900;font-size:13px;cursor:pointer;margin:6px 4px 2px}
-.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style>
 <link rel="stylesheet" href="shop.css">
 <link rel="stylesheet" href="shell-fix.css">
 <link rel="stylesheet" href="shell.css?v=2">
@@ -65,7 +45,7 @@
 .agback svg{width:13px;height:13px}
 .hd-clear .agback,.hd-hero .agback,.hd-trans .agback{background:rgba(255,255,255,.92)}
 @media(max-width:600px){.agback{height:28px;padding:0 9px;font-size:11.5px;margin-left:2px}}
-</style><style>
+.hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style><style>
 /* هيدر ثابت في كل الصفحات */
 header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 .hd .wrap,.hd-top,.hd-nav,.row{position:relative}
@@ -81,10 +61,8 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   gtag('js', new Date());
   gtag('config', 'G-J0T9DHT8CJ');
 </script>
-<meta property="og:image" content="https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<!--seo-ld-auto--><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"فيديوهات الزراعة — الآفات والأمراض وأساسيات الرش","name":"فيديوهات الزراعة — الآفات والأمراض وأساسيات الرش","description":"حلقات فيديو قصيرة عن الآفات والأمراض وأساسيات الرش، بتتشغل داخل الموقع من غير ما تبطّئ الصفحة — م. كريم ربيع.","url":"https://agrotech-diagnose.pages.dev/videos.html","inLanguage":"ar","author":{"@type":"Person","name":"م. كريم ربيع","jobTitle":"مهندس مكافحة آفات"},"publisher":{"@type":"Organization","name":"اجروتيك جروب","logo":{"@type":"ImageObject","url":"https://agrotech-diagnose.pages.dev/icons/agrotech-180-2026.png"}},"isPartOf":{"@id":"https://agrotech-diagnose.pages.dev/#website"},"image":"https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://agrotech-diagnose.pages.dev/"},{"@type":"ListItem","position":2,"name":"فيديوهات الزراعة","item":"https://agrotech-diagnose.pages.dev/videos.html"}]}</script>
+<!--seo-ld-auto--><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"دليل المادة الفعالة والأسماء التجارية في مصر | اجروتيك","name":"دليل المادة الفعالة والأسماء التجارية في مصر | اجروتيك","description":"اكتب اسم المادة الفعالة عربي أو إنجليزي وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة، مع المحصول والآفة والمعدل وفترة الأمان.","url":"https://agrotech-diagnose.pages.dev/actives.html","inLanguage":"ar","author":{"@type":"Person","name":"م. كريم ربيع","jobTitle":"مهندس مكافحة آفات"},"publisher":{"@type":"Organization","name":"اجروتيك جروب","logo":{"@type":"ImageObject","url":"https://agrotech-diagnose.pages.dev/icons/agrotech-180-2026.png"}},"isPartOf":{"@id":"https://agrotech-diagnose.pages.dev/#website"},"image":"https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://agrotech-diagnose.pages.dev/"},{"@type":"ListItem","position":2,"name":"دليل المادة الفعالة والأسماء التجارية في مصر","item":"https://agrotech-diagnose.pages.dev/actives.html"}]}</script>
 <style id="hg-css">header.hg{position:relative;z-index:5;padding:15px 0 0;font-family:'Cairo',system-ui,Tahoma,sans-serif;direction:rtl;background:transparent!important;box-shadow:none!important}
 .hg *{box-sizing:border-box}
 .hg a{text-decoration:none;display:inline-flex;align-items:center}
@@ -135,7 +113,82 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   .hg-ic{width:36px;height:36px}
 }
 @media(max-width:420px){.hg-ln i{display:none}.hg-ln b{font-size:13px}}</style>
-<style id="hg-logo-up">
+<style id="aghero-css">
+/* ===== هيرو بصورة زي المرجع (IMG_5586) — بدل البلوك الأخضر السادة ===== */
+.hg-band{display:none!important}
+/*AGHERO-BG-UP*/
+.aghero{overflow:visible}
+.aghero-bg{top:-160px}
+.aghero-shade{top:-160px}
+.aghero{position:relative;margin-top:-99px;box-sizing:border-box;min-height:clamp(560px,40.3vw,720px);padding:150px 0 92px;overflow:hidden;display:flex;align-items:flex-end;background:#07281b;isolation:isolate}
+.aghero-bg{position:absolute;inset:0;z-index:0}
+.aghero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
+.aghero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(3,22,15,.82) 0%,rgba(3,22,15,.56) 33%,rgba(3,22,15,.20) 62%,rgba(3,22,15,.06) 100%),linear-gradient(0deg,rgba(3,22,15,.60) 0%,rgba(3,22,15,.10) 40%,rgba(3,22,15,.16) 100%)}
+.aghero-in{position:relative;z-index:2;width:87%;max-width:1560px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;gap:44px;flex-wrap:wrap}
+.aghero-copy{max-width:660px;text-align:right}
+.aghero-badge{display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.46);backdrop-filter:blur(12px) saturate(120%);-webkit-backdrop-filter:blur(12px) saturate(120%);color:#fff;font-size:13.5px;font-weight:800}
+.aghero-badge svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.aghero-t{margin:0 0 16px;font-size:clamp(30px,3.15vw,56px);line-height:1.18;font-weight:900;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.35)}
+.aghero-t em{font-style:normal;position:relative;display:inline-block;padding:0 2px;background:linear-gradient(180deg,#A6EC63,#3FB53A);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+.aghero-ul{position:absolute;right:-6px;bottom:-4px;width:calc(100% + 12px);height:10px;overflow:visible;pointer-events:none}
+.aghero-p{margin:0 0 24px;font-size:16.5px;line-height:1.85;color:rgba(255,255,255,.95);max-width:560px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
+.aghero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.aghero-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:900;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
+.aghero-btn:hover{transform:translateY(-1px)}
+.aghero-btn.go{background:linear-gradient(180deg,#F3DCA4,#C8A24A 52%,#9E7A2B);color:#241A06;box-shadow:0 12px 26px rgba(70,50,5,.34),inset 0 1px 0 rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.45)}
+.aghero-btn.go svg{width:15px;height:15px;fill:none;stroke:#241A06;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+.aghero-btn.glass{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.aghero-btn.glass .pl{width:23px;height:23px;border-radius:50%;border:1.6px solid rgba(255,255,255,.92);display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.aghero-btn.glass .pl svg{width:9px;height:9px;fill:#fff;stroke:none;margin-inline-start:1px}
+.aghero-stats{display:flex;gap:14px;flex-wrap:wrap}
+.agst{display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.40);backdrop-filter:blur(16px) saturate(125%);-webkit-backdrop-filter:blur(16px) saturate(125%);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.agst-t{display:flex;flex-direction:column;gap:2px;text-align:right}
+.agst-t b{font-size:26px;font-weight:900;color:#fff;line-height:1.1}
+.agst-t i{font-style:normal;font-size:12px;font-weight:700;color:rgba(255,255,255,.93)}
+.agst-ic{width:38px;height:38px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center}
+.agst-ic svg{width:34px;height:34px}
+.aghero-wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;line-height:0;pointer-events:none}
+.aghero-wave svg{width:100%;height:76px;display:block}
+@media(max-width:1120px){
+  .aghero{margin-top:-78px;min-height:0;padding:110px 0 80px}
+  .aghero-in{width:92%;gap:24px}
+  .aghero-t{font-size:30px}
+  .aghero-p{font-size:14.5px;margin-bottom:18px}
+  .aghero-btn{height:44px;padding:0 20px;font-size:13.5px}
+  .aghero-stats{gap:10px}
+  .agst{padding:12px 14px;border-radius:16px;gap:10px}
+  .agst-t b{font-size:20px}
+  .agst-t i{font-size:11px}
+  .agst-ic svg{width:26px;height:26px}
+  .aghero-wave svg{height:44px}
+}
+
+@media(max-width:640px){
+  .aghero{margin-top:0!important;padding:104px 0 112px!important;overflow:visible!important}
+  .aghero-bg{top:-150px!important}
+  .aghero-shade{top:-150px!important}
+  .qd-bar{position:relative;z-index:6}
+  body .qd-bar{background:transparent!important;border:0!important;box-shadow:none!important}
+  .aghero-in{z-index:3}
+  .aghero-in{flex-direction:column;align-items:stretch;gap:16px;width:94%}
+  .aghero-copy{max-width:100%}
+  .aghero-t{font-size:clamp(23px,7vw,30px)}
+  .aghero-p{max-width:100%;font-size:13.6px;line-height:1.85;margin:0 0 26px!important}
+  .aghero-btns{margin:0 0 4px}
+  .aghero-stats{margin-top:10px}
+  .aghero-t{margin-bottom:14px}
+  .aghero-badge{font-size:12px;padding:6px 14px;margin-bottom:12px}
+  .aghero-stats{flex-wrap:wrap;gap:8px;width:100%}
+  .agst{flex:1 1 calc(50% - 8px);min-width:0;padding:10px 12px;gap:8px;border-radius:14px}
+  .agst-t b{font-size:18px}
+  .agst-t i{font-size:10.5px}
+  .agst-ic{width:26px;height:26px}
+  .agst-ic svg{width:24px;height:24px}
+  .aghero-btn{height:42px;padding:0 16px;font-size:12.5px}
+}
+
+.aghero-cap{position:relative;z-index:4;margin:10px 0 0;font-size:11.5px;line-height:1.7;color:rgba(255,255,255,.78);max-width:560px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+</style><style id="hg-logo-up">
 @media(min-width:1121px){
  .hg-bar{height:66px!important;gap:clamp(8px,.8vw,16px)!important}
  .hg-lm{height:clamp(26px,2.55vw,38px)!important}
@@ -158,12 +211,83 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
  .hero-credit{font-size:9px!important;line-height:1.35!important}
 }
 </style>
-<style id="site-glass-css">
+<style id="ct-css">.sp-card{padding:12px 12px 10px!important}.sp-open{width:100%;display:flex;align-items:center;gap:12px;text-align:right;cursor:pointer;background:linear-gradient(145deg,rgba(6,32,22,.66),rgba(6,32,22,.44))!important;border:1px solid rgba(255,255,255,.30)!important;border-radius:16px!important;padding:14px 14px!important;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 14px 40px rgba(0,0,0,.32);color:#eef7b0!important}.sp-open:active{transform:scale(.995)}.sp-ic{flex:0 0 auto;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#eef7b0}.sp-ic svg{width:22px;height:22px}.sp-tx{flex:1 1 auto;display:grid;gap:2px}.sp-tx b{font-size:16px;color:#fff!important}.sp-tx i{font-size:12.5px;font-style:normal;color:#cfe0d4!important;line-height:1.6}.sp-go{flex:0 0 auto;color:#cfe0d4;transform:rotate(-90deg)}.sp-go svg{width:20px;height:20px}.sp-search{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:9px 11px;margin-bottom:10px}.sp-search svg{width:17px;height:17px;color:#cfe0d4;flex:0 0 auto}.sp-search input{flex:1 1 auto;border:0;background:transparent;outline:none;font:inherit;font-size:13.5px;color:#fff!important}.sp-search input::placeholder{color:#a9c2b1}.sp-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}.sp-head b{font-size:16px;color:#fff!important;flex:1 1 auto;min-width:0}.sp-badge{font-size:11.5px;font-weight:800;color:#0b2e22!important;background:#eef7b0;border-radius:999px;padding:4px 10px;white-space:nowrap}.sp-back{display:inline-flex;align-items:center;gap:4px;cursor:pointer;background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;border-radius:999px!important;padding:6px 11px!important;font:inherit;font-size:12px;font-weight:800;color:#eef7b0!important}.sp-back svg{width:14px;height:14px}.sp-rows{max-height:58vh;overflow:auto;padding:2px 2px 4px;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 26px),transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 calc(100% - 26px),transparent 100%)}.sp-demo{font-size:11.5px;line-height:1.7;color:#ffe9a8!important;background:rgba(255,200,60,.13);border:1px solid rgba(255,200,60,.42);border-radius:12px;padding:9px 11px;margin:10px 0 0}.sp-demo b{color:#fff3c4!important}.sp-hint{font-size:11.5px;font-weight:700;color:#b9cdbf!important;margin:2px 2px 8px;text-align:center}.sp-open[aria-expanded="true"] .sp-go{transform:rotate(90deg)}
+.sp-card{background:linear-gradient(180deg,rgba(12,44,26,.94),rgba(6,26,16,.96))!important;border:1px solid rgba(255,255,255,.16)!important;border-radius:20px!important;padding:14px 14px 16px!important;box-shadow:0 18px 50px rgba(0,0,0,.35)!important;position:relative;overflow:hidden}
+.ct-rows{display:grid;gap:8px;padding:2px}
+.ct-row{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.18)!important;border-radius:14px!important;overflow:hidden}
+.ct-row[open]{background:rgba(255,255,255,.10)!important;border-color:rgba(238,247,176,.45)!important}
+.sp-open{direction:rtl}
+.ct-sum{display:flex;direction:rtl;align-items:center;gap:10px;cursor:pointer;padding:12px 13px!important;list-style:none}
+.ct-sum::-webkit-details-marker{display:none}
+.ct-t{flex:1 1 auto;display:grid;gap:3px;min-width:0;text-align:right}
+.ct-t b{font-size:15px;color:#fff!important;font-weight:900;line-height:1.4}
+.ct-t i{font-size:11.5px;font-style:normal;color:#b9cdbf!important}
+.ct-tog{flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);position:relative}
+.ct-tog::before,.ct-tog::after{content:"";position:absolute;left:50%;top:50%;background:#eef7b0;border-radius:2px;transform:translate(-50%,-50%)}
+.ct-tog::before{width:11px;height:2px}
+.ct-tog::after{width:2px;height:11px}
+.ct-row[open] .ct-tog::after{display:none}
+.ct-body{padding:0 13px 14px;border-top:1px solid rgba(255,255,255,.12);margin-top:2px}
+.ct-body .am-body h3,.ct-body .am-body h4{color:#fff!important}
+.ct-body .am-body p,.ct-body .am-body li{color:#e8f2ea!important}
+.ct-body .am-src{color:#b9cdbf!important}
+.ct-body .am-media img{border-radius:12px}
+.ct-body table.am-t th{background:rgba(255,255,255,.10)!important;color:#eef7b0!important;border-color:rgba(255,255,255,.18)!important}
+.ct-body table.am-t td{color:#eaf3ec!important;border-color:rgba(255,255,255,.14)!important;background:transparent!important}
+.ct-body table.am-t td.am-act-col{color:#5EEA8A!important}
+.ct-hide{display:none!important}
+.sp-card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#7fd3d8,#a8e6a0)}
+@media(max-width:620px){.ct-t b{font-size:14px}.sp-card{padding:11px 11px 13px!important}}
+</style><style>
+.ct-row{background:#fff!important;border:1px solid #e3e0d3!important;border-radius:14px!important;margin:0 0 7px;display:block!important}
+.ct-row[open]{background:#fbfdf8!important;border-color:#cfe0c6!important}
+.ct-t b{color:#0b2e22!important}
+.ct-t i{color:#5b6b60!important}
+.ct-tog{background:#eef3ea!important;border-color:#cfdcc9!important}
+.ct-tog::before,.ct-tog::after{background:#14503a!important}
+.ct-body{border-top:1px solid #e9e6d9!important;padding:8px 13px 12px!important}
+.act-nums{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:#31423a}
+</style><style id="hdr-icon-fix">
+.hg-tools svg,.hg-ic svg,.hg-menu svg,.hg-lang svg{flex:0 0 auto!important;max-width:none!important;min-width:17px!important}
+.hg-ic,.hg-menu,.hg-lang{flex:0 0 auto!important}
+</style><style id="sp-ref-css">
+.sp-open .sp-go{flex:0 0 auto;width:34px;height:34px;border-radius:50%!important;display:grid;place-items:center;background:rgba(255,255,255,.16)!important;border:1px solid rgba(255,255,255,.34)!important;transform:none!important}
+.sp-open .sp-go svg{width:17px;height:17px;transform:rotate(-90deg)}
+.sp-open[aria-expanded="true"] .sp-go svg{transform:rotate(90deg)}
+.sp-item{gap:12px!important;padding:12px 13px!important;border-radius:14px!important}
+.sp-item-n{display:none!important}
+.sp-tog{flex:0 0 auto;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);position:relative;display:block}
+.sp-tog:before,.sp-tog:after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;border-radius:2px;background:#eef7b0;transform:translate(-50%,-50%)}
+.sp-tog:after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .18s}
+.sp-item.is-open .sp-tog:after{transform:translate(-50%,-50%) rotate(0deg)}
+.sp-demo{display:block!important}
+</style><style id="glass-rows-css">
+.ct-row{background:rgba(255,255,255,.14)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);border:1px solid rgba(255,255,255,.42)!important;box-shadow:0 10px 26px rgba(6,26,19,.12)!important}
+.ct-row[open]{background:rgba(255,255,255,.22)!important;border-color:rgba(255,255,255,.55)!important}
+.ct-row .ct-body{background:rgba(255,255,255,.10)!important;border-top:1px solid rgba(255,255,255,.35)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.ct-tog{background:rgba(255,255,255,.22)!important;border-color:rgba(255,255,255,.45)!important}
+.ct-row.sp-item,.sp-item{background:rgba(255,255,255,.10)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);border:1px solid rgba(255,255,255,.30)!important}
+</style><style id="ct-fix-css">
+.ct-row{height:auto!important;overflow:visible!important;background:rgba(255,255,255,.62)!important;border:1px solid rgba(255,255,255,.85)!important;box-shadow:0 8px 22px rgba(6,26,19,.10)!important;backdrop-filter:blur(18px) saturate(1.2);-webkit-backdrop-filter:blur(18px) saturate(1.2)}
+.ct-row[open]{background:rgba(255,255,255,.78)!important;border-color:#cfe0c6!important}
+.ct-tog{background:rgba(11,46,34,.10)!important;border:1px solid rgba(11,46,34,.28)!important;width:28px!important;height:28px!important;min-width:28px!important}
+.ct-tog:before,.ct-tog:after{background:#14503a!important;width:11px!important;height:2px!important}
+.ct-row .ct-body{background:rgba(255,255,255,.42)!important;border-top:1px solid rgba(11,46,34,.10)!important}
+.ct-sum{display:flex!important;align-items:center!important;gap:12px!important;width:100%!important;padding:12px 13px!important;cursor:pointer}
+.ct-t{flex:1 1 auto!important;display:grid!important;gap:2px!important;text-align:right!important;min-width:0}
+.ct-t b{font-size:15px!important;font-weight:900!important;color:#0b2e22!important;line-height:1.5}
+.ct-t i{font-size:11.5px!important;font-style:normal!important;color:#4b6355!important}
+.ct-row.cc{display:block!important;padding:0!important}
+</style><style id="ct-tog-fix">
+.ct-tog:before{width:11px!important;height:2px!important;background:#14503a!important;transform:translate(-50%,-50%)!important}
+.ct-tog:after{width:2px!important;height:11px!important;background:#14503a!important;transform:translate(-50%,-50%)!important}
+.ct-row[open] .ct-tog:after,details[open]>.ct-sum .ct-tog:after{height:2px!important;width:11px!important}
+</style><style id="site-glass-css">
 .card,.calc-card,.box,.sec,.sl-row,.gal-card,.lnk,.cal-prod,.am-tr,.faq-item,.step{background:rgba(255,255,255,.60)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);box-shadow:0 8px 22px rgba(6,26,19,.08)!important}
 .btn-link,.chip,.faq-link{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px!important}
 </style><style id="gx-max-glass">
 body{background:#04140e!important}
-#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/hero-home.webp') center/cover no-repeat;filter:none;transform:none}
+#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/heroes/wheat-opt.jpg') center/cover no-repeat;filter:none;transform:none}
 body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-row,.ct-rows,.card,.lnk,.bk,.calc-card,.sl-row,.gal-card,.am-tr,.box,.sec,.calc-out,.stat,.svc-card,.band-in,.thumb{background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px) saturate(1.25)!important;-webkit-backdrop-filter:blur(12px) saturate(1.25)!important;box-shadow:none!important}
 .ct-row[open]{background:rgba(255,255,255,.075)!important;border-color:rgba(255,255,255,.24)!important}
@@ -254,13 +378,120 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </style><link rel="stylesheet" href="css/glass-site.css?v=var5b"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
+<style id="hdr-fix">
+html body header.hg .hg-bar{gap:6px!important}
+html body header.hg .hg-logo{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;min-width:0!important;width:auto!important}
+html body header.hg .hg-logo img.gh-hlogo{height:34px!important;width:auto!important;max-width:none!important;max-height:none!important;display:block!important}
+html body header.hg .hg-tools,html body header.hg .hg-mini,html body header.hg .hg-menu{flex:0 0 auto!important}
+html body .pg-xlink{margin:14px 0 0;font-size:12.5px;color:rgba(226,240,232,.9)!important;-webkit-text-fill-color:rgba(226,240,232,.9)!important}
+html body .pg-xlink a{color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important;font-weight:800;text-decoration:none}
+@media(max-width:760px){
+ html body header.hg .hg-bar{padding:5px 8px!important;gap:5px!important;overflow:visible!important}
+ html body header.hg .hg-bar .hg-mini,html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic,html body header.hg .hg-bar .hg-lang{width:26px!important;height:26px!important;min-width:26px!important;border-radius:9px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;flex:0 0 26px!important;position:static!important;transform:none!important}
+ html body header.hg .hg-bar .hg-mini svg,html body header.hg .hg-bar .hg-menu svg,html body header.hg .hg-bar .hg-ic svg{width:15px!important;height:15px!important}
+ html body header.hg .hg-tools{position:static!important}
+ html body header.hg .hg-logo img.gh-hlogo{height:28px!important}
+ html body header.hg .hg-nav{display:none!important}
+}
+</style>
+<style id="ms-css">
+html body header.hg .hg-bar.hg-bar{background:linear-gradient(112deg,rgba(6,35,26,.34) 0%,rgba(6,35,26,.14) 100%)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:0 12px 32px -16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16)!important;-webkit-backdrop-filter:blur(9px) saturate(1.15)!important;backdrop-filter:blur(9px) saturate(1.15)!important}
+html body header.hg .hg-bar .hg-nav a{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.75)!important}
+.ms-sec{position:relative;padding:34px 0 10px;background:#0B2A1C}
+.ms-sec .wrap{max-width:1240px}
+.ms-head{max-width:760px;margin:0 0 18px}
+.ms-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.22)!important;font-size:11.5px;font-weight:800;color:#DDF3E4!important;-webkit-text-fill-color:#DDF3E4!important}
+.ms-head h2{margin:12px 0 8px;font-size:clamp(20px,2.4vw,28px);font-weight:900;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.ms-head p{margin:0;font-size:13px;line-height:1.85;color:rgba(226,240,232,.86)!important;-webkit-text-fill-color:rgba(226,240,232,.86)!important}
+.ms-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
+.ms-chip{padding:9px 18px;border-radius:999px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.24)!important;color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important;transition:.18s}
+.ms-chip:hover{background:rgba(255,255,255,.17)!important}
+.ms-chip.on{background:linear-gradient(135deg,#2F9E5F,#1E7A40)!important;border-color:rgba(143,224,106,.6)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.ms-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ms-card{display:flex;flex-direction:column;gap:8px;padding:14px 14px 12px;border-radius:18px;background:linear-gradient(165deg,rgba(20,58,40,.92),rgba(9,34,23,.96))!important;border:1px solid rgba(143,224,106,.22)!important;box-shadow:0 24px 48px -34px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.08)!important}
+.ms-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ms-form{font-size:11px;font-weight:900;letter-spacing:.02em;color:#0B2A1C!important;-webkit-text-fill-color:#0B2A1C!important;background:rgba(245,194,75,.92)!important;padding:4px 9px;border-radius:8px;white-space:nowrap}
+.ms-tag{font-size:10.5px;font-weight:800;color:#8FE06A!important;-webkit-text-fill-color:#8FE06A!important;white-space:nowrap}
+.ms-card h3{margin:2px 0 0;font-size:16px;font-weight:900;color:#fff!important;-webkit-text-fill-color:#fff!important;line-height:1.35}
+.ms-act{margin:0;font-size:11.5px;font-weight:700;color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important;direction:ltr;text-align:right;unicode-bidi:plaintext}
+.ms-card dl{margin:2px 0 0;display:grid;gap:5px}
+.ms-card dl>div{display:flex;align-items:baseline;gap:6px;font-size:11.5px}
+.ms-card dt{color:rgba(226,240,232,.62)!important;-webkit-text-fill-color:rgba(226,240,232,.62)!important;font-weight:700;flex:0 0 auto}
+.ms-card dd{margin:0;color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important;font-weight:700;line-height:1.6}
+.ms-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:12px;font-size:12.5px;font-weight:900;text-decoration:none;background:linear-gradient(135deg,#FD6301,#f5720b)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;box-shadow:0 14px 26px -18px rgba(253,99,1,.95)}
+html body .aghero .aghero-t em{font-size:1em!important;line-height:1.18!important;background:none!important;background-image:none!important;color:#ffffff!important;-webkit-text-fill-color:#ffffff!important;text-shadow:0 2px 10px rgba(0,0,0,.55)!important}
+.ms-card dd{unicode-bidi:plaintext}
+@media(max-width:760px){html body header.hg .hg-ln{display:none!important}html body header.hg .hg-lm{height:28px!important;width:auto!important;max-height:none!important}}
+.ms-empty{margin:18px 0 0;font-size:13px;color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important}
+.ms-trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 8px}
+.ms-trust-i{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:16px;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important}
+.ms-trust-ic{width:30px;height:30px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:rgba(143,224,106,.16)!important;color:#8FE06A}
+.ms-trust-ic svg{width:16px;height:16px}
+.ms-trust-i b{font-size:12.5px;font-weight:900;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.ms-trust-i i{font-style:normal;font-size:11px;color:rgba(226,240,232,.72)!important;-webkit-text-fill-color:rgba(226,240,232,.72)!important}
+@media(max-width:1080px){.ms-grid{grid-template-columns:repeat(2,1fr)}.ms-trust{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.ms-grid{grid-template-columns:1fr}.ms-trust{grid-template-columns:1fr}.ms-sec{padding:24px 0 6px}}
+</style>
+<style id="vd-css">
+.vd-feat{position:relative;width:min(420px,42vw);border-radius:20px;padding:12px;background:linear-gradient(160deg,rgba(6,32,22,.72),rgba(6,32,22,.46));border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2);box-shadow:0 26px 60px -34px rgba(0,0,0,.85)}
+.vd-feat-k{display:inline-flex;align-items:center;height:26px;padding:0 11px;margin:0 2px 9px;border-radius:999px;background:rgba(217,182,90,.18);border:1px solid rgba(217,182,90,.55);color:#F4E4B6;font-size:11.5px;font-weight:900}
+.vd-feat-t{display:block;margin:10px 2px 4px;font-size:15px;font-weight:900;color:#fff}
+.vd-feat-d{display:block;margin:0 2px;font-style:normal;font-size:12px;line-height:1.7;color:rgba(255,255,255,.78)}
+.vd-thumb{position:relative;display:block;width:100%;padding:0;border:0;background:#0b2e22;border-radius:14px;overflow:hidden;cursor:pointer;aspect-ratio:16/9}
+.vd-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vd-cat{position:absolute;top:9px;right:9px;padding:4px 10px;border-radius:999px;background:rgba(6,26,19,.72);border:1px solid rgba(255,255,255,.28);color:#fff;font-size:11px;font-weight:800;backdrop-filter:blur(8px)}
+.vd-dur{position:absolute;bottom:9px;left:9px;padding:3px 9px;border-radius:8px;background:rgba(6,26,19,.78);color:#fff;font-size:11.5px;font-weight:800;direction:ltr}
+.vd-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.vd-play>span{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(6,26,19,.55);border:1.5px solid rgba(255,255,255,.75);box-shadow:0 10px 26px -12px rgba(0,0,0,.9)}
+.vd-play svg{width:20px;height:20px;margin-inline-start:2px}
+.vd-sec,.vd-faq-sec{width:92%;max-width:1560px;margin:0 auto;padding:34px 0 8px}
+.vd-head{margin:0 0 16px}
+.vd-kick{display:inline-flex;align-items:center;height:26px;padding:0 12px;border-radius:999px;background:rgba(217,182,90,.16);border:1px solid rgba(217,182,90,.5);color:#F4E4B6;font-size:11.5px;font-weight:900;margin-bottom:9px}
+.vd-head h2{margin:0;font-size:clamp(22px,2.2vw,30px);font-weight:900;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.vd-bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
+.vd-search{flex:1 1 300px;display:flex;align-items:center;gap:10px;height:52px;padding:0 18px;border-radius:999px;background:rgba(6,26,19,.55);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(14px)}
+.vd-search svg{width:17px;height:17px;flex:0 0 auto}
+.vd-search input{flex:1;min-width:0;background:none;border:0;outline:none;color:#fff;font-family:inherit;font-size:14px;font-weight:600}
+.vd-search input::placeholder{color:rgba(255,255,255,.6)}
+.vd-chips{display:flex;gap:9px;flex-wrap:wrap}
+.vd-chip{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 15px;border-radius:999px;background:rgba(6,26,19,.5);border:1px solid rgba(255,255,255,.24);color:#fff;font-size:12.5px;font-weight:800;cursor:pointer;font-family:inherit;transition:background .15s ease}
+.vd-chip b{font-size:11.5px;font-weight:900;color:#F4E4B6}
+.vd-chip.on{background:linear-gradient(135deg,#FD6301,#f5720b);border-color:transparent}
+.vd-chip.on b{color:#fff}
+.vd-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vd-card{background:linear-gradient(160deg,rgba(6,32,22,.7),rgba(6,32,22,.5));border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:10px;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.vd-body{padding:10px 4px 4px}
+.vd-body h3{margin:0 0 5px;font-size:14.5px;font-weight:900;color:#fff;line-height:1.45}
+.vd-body p{margin:0;font-size:12px;line-height:1.7;color:rgba(255,255,255,.74)}
+.vd-empty{margin:22px 0 0;font-size:14px;color:#fff}
+.vd-faq{display:grid;gap:10px;max-width:1000px}
+details.vd-q{background:rgba(6,26,19,.55);border:1px solid rgba(255,255,255,.2);border-radius:16px;backdrop-filter:blur(12px);overflow:hidden}
+details.vd-q summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:15px 16px;cursor:pointer;list-style:none;color:#fff;font-size:14.5px;font-weight:800}
+details.vd-q summary::-webkit-details-marker{display:none}
+details.vd-q summary svg{width:18px;height:18px;flex:0 0 auto;transition:transform .2s ease}
+details.vd-q[open] summary svg{transform:rotate(45deg)}
+.vd-a{padding:0 16px 16px;color:rgba(255,255,255,.85);font-size:13.5px;line-height:1.9}
+.vd-a a{color:#F4E4B6;font-weight:800;text-decoration:none}
+.vd-help{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 0;padding:18px 20px;border-radius:20px;background:linear-gradient(160deg,rgba(6,32,22,.75),rgba(6,32,22,.5));border:1px solid rgba(255,255,255,.18)}
+.vd-help-t b{display:block;font-size:15.5px;font-weight:900;color:#fff;margin-bottom:4px}
+.vd-help-t i{display:block;font-style:normal;font-size:12.5px;color:rgba(255,255,255,.78)}
+.vd-help-b{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 22px;border-radius:999px;background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff;font-size:14px;font-weight:900;text-decoration:none}
+.vd-help-b svg{width:15px;height:15px}
+.vd-player{position:fixed;inset:0;z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;background:rgba(3,18,12,.92);backdrop-filter:blur(8px)}
+.vd-player video{width:min(1000px,92vw);max-height:76vh;border-radius:16px;background:#000}
+.vd-player b{color:#fff;font-size:15px;font-weight:900;text-align:center}
+.vd-x{position:absolute;top:18px;left:18px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:18px;cursor:pointer}
+@media(max-width:1100px){.vd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.vd-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vd-feat{width:100%}.vd-body h3{font-size:13px}.vd-body p{font-size:11.5px}.vd-sec,.vd-faq-sec{width:94%}.vd-search{height:48px}}
+@media(max-width:420px){.vd-grid{grid-template-columns:1fr}}
+</style>
 </head>
-<body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
+<body class="hd-clear hd-gh hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 
 <div class="shell-top">
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
-  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/barnameg">البرامج</a><a href="/programs">برامج المكافحة</a><a href="/group-today">مجموعة اليوم</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
     <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
@@ -269,67 +500,999 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
     <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div>
-<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
+<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
+<div class="wrap"><a href="/actives-new" style="display:inline-flex;align-items:center;gap:8px;margin:12px 0 0;padding:9px 16px;border-radius:999px;background:#0b2e22;color:#f6e7b4;font-weight:900;font-size:13.5px;text-decoration:none">جديد ٢٠٢٦ — المواد الفعالة المسجّلة حديثاً في مصر ←</a></div>
+
+
 </div>
-<section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.58),rgba(4,22,13,.76)),url(images/hero-home.webp)"><div class="pw"><p class="ph-kick">أجروتك</p><h1>الفيديوهات</h1><p class="ph-lead">حلقات قصيرة عن الآفات والأمراض وأساسيات الرش. الفيديو بيتحمّل لما تدوس تشغيل، والصفحة بتفضل سريعة.</p></div></section>
-<details class="hd-dayblk" id="dayblk">
-  <summary>
-    <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
-    <span class="tx"><i>مرض النهارده</i><b id="dotd-name">—</b></span>
-    <span class="more">الأعراض والمكافحة<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-  </summary>
-  <div class="bd" id="dotd-body">
-    <p class="ld">بنجهّز أعراض المرض…</p>
-    <a id="dotd-link" class="go" href="/amrad">افتح صفحة المرض كاملة</a>
+<section class="aghero" aria-labelledby="aghero-t">
+  <div class="aghero-bg"><img src="images/home/sec-insects.webp" alt="" width="1600" height="900" fetchpriority="high"></div>
+  <div class="aghero-shade" aria-hidden="true"></div>
+  <div class="aghero-in">
+    <div class="aghero-copy">
+      <p class="aghero-badge"><span>حلقات مصوّرة من اجروتيك جروب</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 8.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-2.5l7 4.5V4z"/></svg></p>
+      <h1 class="aghero-t" id="aghero-t">فيديوهات<br><em>وأسئلة<svg class="aghero-ul" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 3.2 168 2.4 237 6.4" fill="none" stroke="#D9B65A" stroke-width="3.4" stroke-linecap="round"/></svg></em></h1>
+      <p class="aghero-p">١١٨ حلقة مصوّرة في ٤ أقسام — أمراض وآفات وأساسيات وتعريف بالموقع. كل حلقة من ٢٧ ثانية لحد ٤:٢٤، ومعاها إجابات مباشرة لأكتر الأسئلة اللي بتواجهك في مزرعتك.</p>
+      <div class="aghero-btns"><a class="aghero-btn go" href="#vd-grid">ابدأ المشاهدة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a><a class="aghero-btn glass" href="#vd-faq"><span>الأسئلة الشائعة</span></a></div>
+    </div>
+    <div class="vd-feat">
+      <span class="vd-feat-k">ابدأ من هنا</span>
+      <button class="vd-thumb" type="button" data-file="/videos/site-tour.mp4" data-title="جولة في موقع اجروتيك" aria-label="تشغيل: جولة في موقع اجروتيك">
+        <img src="/images/video-covers/site-tour.jpg" alt="جولة في موقع اجروتيك" width="560" height="315">
+        <span class="vd-dur">٤:٢٤</span>
+        <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+      </button>
+      <b class="vd-feat-t">جولة في موقع اجروتيك</b>
+      <i class="vd-feat-d">فيديو تعريفي بالموقع كامل: إزاي تدوّر على محصول أو مرض، المكتبة، «شخّص بالكاميرا»، وحاسبات الرش والتسميد.</i>
+    </div>
   </div>
-</details>
+</section>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-<style id="v-feat-css">
-.v-feat{display:grid;grid-template-columns:minmax(0,1.05fr) 1fr;gap:0;background:#0b2e22;border-radius:18px;overflow:hidden;margin:0 0 22px;box-shadow:0 10px 26px rgba(11,46,34,.18)}
-.v-feat .shot{position:relative;display:block;background:#000;border:0;padding:0;cursor:pointer;width:100%}
-.v-feat .shot img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:16/9}
-.v-feat .shot .pl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
-.v-feat .shot .pl span{width:66px;height:66px;border-radius:50%;background:rgba(255,255,255,.92);color:#0b2e22;display:flex;align-items:center;justify-content:center;font-size:24px;padding-right:4px;box-shadow:0 6px 18px rgba(0,0,0,.35)}
-.v-feat .txt{padding:20px 22px;color:#f7f3e6;display:flex;flex-direction:column;justify-content:center;gap:10px}
-.v-feat .kick{font-size:12.5px;font-weight:900;letter-spacing:.4px;color:#c8a24a}
-.v-feat b.big{font-size:23px;font-weight:900;line-height:1.5;display:block}
-.v-feat p{margin:0;font-size:14.5px;font-weight:700;line-height:1.85;color:#dfd8c6}
-.v-feat .dur{font-size:12.5px;font-weight:800;color:#c8a24a}
-.v-feat button.go{margin-top:6px;align-self:flex-start;border:0;border-radius:999px;background:#c8a24a;color:#0b2e22;font-family:inherit;font-weight:900;font-size:15px;padding:11px 22px;cursor:pointer}
-.v-feat button.go:hover{background:#e6d3a0}
-@media(max-width:700px){.v-feat{grid-template-columns:1fr}.v-feat b.big{font-size:19px}.v-feat .txt{padding:16px 18px}}
-</style>
-<section style="padding-top:6px"><div class="wrap" id="v-feat-host"></div></section>
-
-<section><div class="wrap"><div id="v-wrap">
-  <div id="v-chips"></div>
-  <div id="v-grid"></div>
-  <p style="font-size:11.5px;color:#6b7f72;line-height:1.85;margin-top:14px">الفيديوهات من إنتاج اجروتيك جروب. لو شفت حلقة قبل كده بتفضل محفوظة على جهازك وتشتغل من غير نت. الحلقات إرشادية ومش بديل عن استشارة مهندس أو الشركة المصنّعة.</p>
-</div></div></section>
-
-<div id="v-modal" role="dialog" aria-modal="true" aria-label="مشغل الفيديو">
-  <div class="box">
-    <video id="v-player" controls preload="none" playsinline poster=""></video>
-    <h3 id="v-mtitle"></h3>
-    <p id="v-mdesc"></p>
-    <button type="button" id="v-close">إغلاق</button>
+<section class="vd-sec" id="vd-grid">
+  <div class="vd-head"><span class="vd-kick">كل الحلقات</span><h2>مكتبة الفيديو</h2></div>
+  <div class="vd-bar">
+    <form class="vd-search" onsubmit="return false" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><input id="vd-q" type="search" placeholder="ابحث في الحلقات بالاسم أو الموضوع..." aria-label="ابحث في الحلقات"></form>
+    <div class="vd-chips" id="vd-chips"><button class="vd-chip on" type="button" data-cat="">كل الفيديوهات <b>١١٨</b></button><button class="vd-chip" type="button" data-cat="تعريف بالموقع">تعريف بالموقع <b>١</b></button><button class="vd-chip" type="button" data-cat="آفات">آفات <b>٤٤</b></button><button class="vd-chip" type="button" data-cat="أمراض">أمراض <b>٦٨</b></button><button class="vd-chip" type="button" data-cat="أساسيات">أساسيات <b>٥</b></button></div>
   </div>
-</div>
+  <div class="vd-grid" id="vd-cards"><article class="vd-card" data-cat="تعريف بالموقع" data-q="جولة في موقع اجروتيك فيديو تعريفي بالموقع كامل: إزاي تدوّر على محصول أو مرض، المكتبة، «شخّص بالكاميرا»، وحاسبات الرش والتسميد.">
+ <button class="vd-thumb" type="button" data-file="/videos/site-tour.mp4" data-title="جولة في موقع اجروتيك" aria-label="تشغيل: جولة في موقع اجروتيك">
+  <img src="/images/video-covers/site-tour.jpg" alt="جولة في موقع اجروتيك" loading="lazy" width="480" height="270">
+  <span class="vd-cat">تعريف بالموقع</span>
+  <span class="vd-dur">٤:٢٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>جولة في موقع اجروتيك</h3><p>فيديو تعريفي بالموقع كامل: إزاي تدوّر على محصول أو مرض، المكتبة، «شخّص بالكاميرا»، وحاسبات الرش والتسميد.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الذبابة البيضاء في الطماطم الحشرة اللي بتنقل الفيروس في الطماطم، وإزاي تفرق بينها وبين غيرها، وميعاد التدخل.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep01-b.mp4" data-title="الذبابة البيضاء في الطماطم" aria-label="تشغيل: الذبابة البيضاء في الطماطم">
+  <img src="/images/video-covers/ep01.jpg" alt="الذبابة البيضاء في الطماطم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:١٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الذبابة البيضاء في الطماطم</h3><p>الحشرة اللي بتنقل الفيروس في الطماطم، وإزاي تفرق بينها وبين غيرها، وميعاد التدخل.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الدقيقي المسحوق الأبيض على الأوراق: الفرق بينه وبين البياض الزغبي، والظروف اللي بيحبها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep02-b.mp4" data-title="البياض الدقيقي" aria-label="تشغيل: البياض الدقيقي">
+  <img src="/images/video-covers/ep02.jpg" alt="البياض الدقيقي" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الدقيقي</h3><p>المسحوق الأبيض على الأوراق: الفرق بينه وبين البياض الزغبي، والظروف اللي بيحبها.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="العنكبوت الأحمر ليه بيظهر في عز الحر، وإزاي تفحص السطح السفلي للورقة قبل ما الإصابة تتوسع.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep03-b.mp4" data-title="العنكبوت الأحمر" aria-label="تشغيل: العنكبوت الأحمر">
+  <img src="/images/video-covers/ep03.jpg" alt="العنكبوت الأحمر" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العنكبوت الأحمر</h3><p>ليه بيظهر في عز الحر، وإزاي تفحص السطح السفلي للورقة قبل ما الإصابة تتوسع.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللفحة المبكرة في البطاطس البقع البنية على أوراق البطاطس، والفرق بين اللفحة المبكرة والمتأخرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep04-b.mp4" data-title="اللفحة المبكرة في البطاطس" aria-label="تشغيل: اللفحة المبكرة في البطاطس">
+  <img src="/images/video-covers/ep04.jpg" alt="اللفحة المبكرة في البطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللفحة المبكرة في البطاطس</h3><p>البقع البنية على أوراق البطاطس، والفرق بين اللفحة المبكرة والمتأخرة.</p></div>
+</article><article class="vd-card" data-cat="أساسيات" data-q="فترة الأمان إيه معنى فترة الأمان، وإزاي تحسبها من آخر رشة لحد الحصاد.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep05-b.mp4" data-title="فترة الأمان" aria-label="تشغيل: فترة الأمان">
+  <img src="/images/video-covers/ep05.jpg" alt="فترة الأمان" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أساسيات</span>
+  <span class="vd-dur">١:٠٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>فترة الأمان</h3><p>إيه معنى فترة الأمان، وإزاي تحسبها من آخر رشة لحد الحصاد.</p></div>
+</article><article class="vd-card" data-cat="أساسيات" data-q="التسميد المتوازن إيه اللي يحصل لو الآزوت زاد عن حده، وإزاي التوازن بيأثر على مقاومة النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep06-b.mp4" data-title="التسميد المتوازن" aria-label="تشغيل: التسميد المتوازن">
+  <img src="/images/video-covers/ep06.jpg" alt="التسميد المتوازن" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أساسيات</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التسميد المتوازن</h3><p>إيه اللي يحصل لو الآزوت زاد عن حده، وإزاي التوازن بيأثر على مقاومة النبات.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الري والأمراض الري الزائد والغرق وإزاي بيفتحوا الباب لأعفان الجذور.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep07-b.mp4" data-title="الري والأمراض" aria-label="تشغيل: الري والأمراض">
+  <img src="/images/video-covers/ep07.jpg" alt="الري والأمراض" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الري والأمراض</h3><p>الري الزائد والغرق وإزاي بيفتحوا الباب لأعفان الجذور.</p></div>
+</article><article class="vd-card" data-cat="أساسيات" data-q="اقرا البطاقة المادة الفعالة والمعدل وفترة الأمان على عبوة المستحضر.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep08-b.mp4" data-title="اقرا البطاقة" aria-label="تشغيل: اقرا البطاقة">
+  <img src="/images/video-covers/ep08.jpg" alt="اقرا البطاقة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أساسيات</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اقرا البطاقة</h3><p>المادة الفعالة والمعدل وفترة الأمان على عبوة المستحضر.</p></div>
+</article><article class="vd-card" data-cat="أساسيات" data-q="مقاومة المبيدات ليه نفس المادة بتفقد فاعليتها، ومعنى تبديل المجموعات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep09-b.mp4" data-title="مقاومة المبيدات" aria-label="تشغيل: مقاومة المبيدات">
+  <img src="/images/video-covers/ep09.jpg" alt="مقاومة المبيدات" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أساسيات</span>
+  <span class="vd-dur">١:٠٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>مقاومة المبيدات</h3><p>ليه نفس المادة بتفقد فاعليتها، ومعنى تبديل المجموعات.</p></div>
+</article><article class="vd-card" data-cat="أساسيات" data-q="الحشائش أنواع الحشائش وأثرها على المحصول، وميعاد المكافحة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep10-b.mp4" data-title="الحشائش" aria-label="تشغيل: الحشائش">
+  <img src="/images/video-covers/ep10.jpg" alt="الحشائش" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أساسيات</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الحشائش</h3><p>أنواع الحشائش وأثرها على المحصول، وميعاد المكافحة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللفحة المتأخرة — البطاطس أخطر أمراض البطاطس في الجو الرطب: بقع مائية بتكبر بسرعة، وإزاي تفرقها عن اللفحة المبكرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep11-b.mp4" data-title="اللفحة المتأخرة — البطاطس" aria-label="تشغيل: اللفحة المتأخرة — البطاطس">
+  <img src="/images/video-covers/ep11.jpg" alt="اللفحة المتأخرة — البطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللفحة المتأخرة — البطاطس</h3><p>أخطر أمراض البطاطس في الجو الرطب: بقع مائية بتكبر بسرعة، وإزاي تفرقها عن اللفحة المبكرة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الصدأ الأصفر — القمح بقع صفراء على أوراق القمح بتظهر من تحت لفوق، وإزاي تتابعها قبل ما تنتشر في المساحة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep12-b.mp4" data-title="الصدأ الأصفر — القمح" aria-label="تشغيل: الصدأ الأصفر — القمح">
+  <img src="/images/video-covers/ep12.jpg" alt="الصدأ الأصفر — القمح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الصدأ الأصفر — القمح</h3><p>بقع صفراء على أوراق القمح بتظهر من تحت لفوق، وإزاي تتابعها قبل ما تنتشر في المساحة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن الأبيض — البصل فطر تربة بيعمل نمو أبيض قطني ويسيب البصلة طرية، وميعاد التدخل المناسب.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep13-b.mp4" data-title="العفن الأبيض — البصل" aria-label="تشغيل: العفن الأبيض — البصل">
+  <img src="/images/video-covers/ep13.jpg" alt="العفن الأبيض — البصل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن الأبيض — البصل</h3><p>فطر تربة بيعمل نمو أبيض قطني ويسيب البصلة طرية، وميعاد التدخل المناسب.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="التبقع الأرجواني — البصل بقع أرجوانية صغيرة على الأوراق بتكبر وتقلل المحصول، والفرق بينها وبين أمراض تانية.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep14-b.mp4" data-title="التبقع الأرجواني — البصل" aria-label="تشغيل: التبقع الأرجواني — البصل">
+  <img src="/images/video-covers/ep14.jpg" alt="التبقع الأرجواني — البصل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التبقع الأرجواني — البصل</h3><p>بقع أرجوانية صغيرة على الأوراق بتكبر وتقلل المحصول، والفرق بينها وبين أمراض تانية.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="التفحم السائب — القمح مرض بيجي مع التقاوي، وإزاي تعرفه في الحقل وتتعامل معاه من أول الموسم.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep15-b.mp4" data-title="التفحم السائب — القمح" aria-label="تشغيل: التفحم السائب — القمح">
+  <img src="/images/video-covers/ep15.jpg" alt="التفحم السائب — القمح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التفحم السائب — القمح</h3><p>مرض بيجي مع التقاوي، وإزاي تعرفه في الحقل وتتعامل معاه من أول الموسم.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الجذور وموت البادرات — طماطم وخيار وقطن النبات بيدبل وهو لسه أخضر، والجذر بني وطري. أسباب التربة وإزاي تقلل الخطر قبل الزراعة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep16-b.mp4" data-title="أعفان الجذور وموت البادرات — طماطم وخيار وقطن" aria-label="تشغيل: أعفان الجذور وموت البادرات — طماطم وخيار وقطن">
+  <img src="/images/video-covers/ep16.jpg" alt="أعفان الجذور وموت البادرات — طماطم وخيار وقطن" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الجذور وموت البادرات — طماطم وخيار وقطن</h3><p>النبات بيدبل وهو لسه أخضر، والجذر بني وطري. أسباب التربة وإزاي تقلل الخطر قبل الزراعة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الزغبي — عنب بقع صفراء على السطح العلوي وطبقة رمادية تحتها، والظروف اللي بتخليه ينتشر في العنب.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep17-b.mp4" data-title="البياض الزغبي — عنب" aria-label="تشغيل: البياض الزغبي — عنب">
+  <img src="/images/video-covers/ep17.jpg" alt="البياض الزغبي — عنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الزغبي — عنب</h3><p>بقع صفراء على السطح العلوي وطبقة رمادية تحتها، والظروف اللي بتخليه ينتشر في العنب.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الأنثراكنوز — مانجو لفحة الأزهار والثمار في المانجو، وإزاي تفرقها عن مشاكل تانية في نفس الميعاد.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep18-b.mp4" data-title="الأنثراكنوز — مانجو" aria-label="تشغيل: الأنثراكنوز — مانجو">
+  <img src="/images/video-covers/ep18.jpg" alt="الأنثراكنوز — مانجو" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الأنثراكنوز — مانجو</h3><p>لفحة الأزهار والثمار في المانجو، وإزاي تفرقها عن مشاكل تانية في نفس الميعاد.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن الهبابي — مانجو السواد اللي بيغطي الأوراق والثمار، وعلاقته بالندوة العسلية والحشرات اللي بتفرزها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep19-b.mp4" data-title="العفن الهبابي — مانجو" aria-label="تشغيل: العفن الهبابي — مانجو">
+  <img src="/images/video-covers/ep19.jpg" alt="العفن الهبابي — مانجو" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن الهبابي — مانجو</h3><p>السواد اللي بيغطي الأوراق والثمار، وعلاقته بالندوة العسلية والحشرات اللي بتفرزها.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الدقيقي — عنب المسحوق الأبيض في العنب: الفرق بينه وبين الزغبي، وميعاد المكافحة في الموسم.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep20-b.mp4" data-title="البياض الدقيقي — عنب" aria-label="تشغيل: البياض الدقيقي — عنب">
+  <img src="/images/video-covers/ep20.jpg" alt="البياض الدقيقي — عنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الدقيقي — عنب</h3><p>المسحوق الأبيض في العنب: الفرق بينه وبين الزغبي، وميعاد المكافحة في الموسم.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن الأبيض الاسكلروتيني — بطاطس نمو أبيض قطني وسكلروشيا سودا على الساق، وإزاي تفرقه عن أعفان تانية في البطاطس.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep21-b.mp4" data-title="العفن الأبيض الاسكلروتيني — بطاطس" aria-label="تشغيل: العفن الأبيض الاسكلروتيني — بطاطس">
+  <img src="/images/video-covers/ep21.jpg" alt="العفن الأبيض الاسكلروتيني — بطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن الأبيض الاسكلروتيني — بطاطس</h3><p>نمو أبيض قطني وسكلروشيا سودا على الساق، وإزاي تفرقه عن أعفان تانية في البطاطس.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الثمار — عنب تعفن الحبات في العنب وأسبابه المختلفة، وإزاي تقلل الرطوبة حول العناقيد.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep22-b.mp4" data-title="أعفان الثمار — عنب" aria-label="تشغيل: أعفان الثمار — عنب">
+  <img src="/images/video-covers/ep22.jpg" alt="أعفان الثمار — عنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الثمار — عنب</h3><p>تعفن الحبات في العنب وأسبابه المختلفة، وإزاي تقلل الرطوبة حول العناقيد.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="عفن السرة — موالح عفن طرف الثمرة في الموالح، وعلاقته بالتخزين والنقل بعد الجمع.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep23-b.mp4" data-title="عفن السرة — موالح" aria-label="تشغيل: عفن السرة — موالح">
+  <img src="/images/video-covers/ep23.jpg" alt="عفن السرة — موالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>عفن السرة — موالح</h3><p>عفن طرف الثمرة في الموالح، وعلاقته بالتخزين والنقل بعد الجمع.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="التصمغ — موالح إفراز الصمغ على الجذع والأفرع، وأسبابه وأثره على قوة الشجرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep24-b.mp4" data-title="التصمغ — موالح" aria-label="تشغيل: التصمغ — موالح">
+  <img src="/images/video-covers/ep24.jpg" alt="التصمغ — موالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التصمغ — موالح</h3><p>إفراز الصمغ على الجذع والأفرع، وأسبابه وأثره على قوة الشجرة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الأشنشة — موالح النمو الرمادي المخضر على الأفرع والأوراق، وعلاقته بالرطوبة والتهوية داخل الشجرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep25-b.mp4" data-title="الأشنشة — موالح" aria-label="تشغيل: الأشنشة — موالح">
+  <img src="/images/video-covers/ep25.jpg" alt="الأشنشة — موالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الأشنشة — موالح</h3><p>النمو الرمادي المخضر على الأفرع والأوراق، وعلاقته بالرطوبة والتهوية داخل الشجرة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الثمار بعد الجمع — موالح التعفن اللي بيظهر بعد القطف في الموالح، وأسبابه في التداول والتخزين وإزاي تقلله.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep26-b.mp4" data-title="أعفان الثمار بعد الجمع — موالح" aria-label="تشغيل: أعفان الثمار بعد الجمع — موالح">
+  <img src="/images/video-covers/ep26.jpg" alt="أعفان الثمار بعد الجمع — موالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الثمار بعد الجمع — موالح</h3><p>التعفن اللي بيظهر بعد القطف في الموالح، وأسبابه في التداول والتخزين وإزاي تقلله.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الجذر القرنفلي — بصل تحلل الجذور والقاعدة في البصل، وعلاقته بالتربة والتسميد العضوي غير المتحلل.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep27-b.mp4" data-title="الجذر القرنفلي — بصل" aria-label="تشغيل: الجذر القرنفلي — بصل">
+  <img src="/images/video-covers/ep27.jpg" alt="الجذر القرنفلي — بصل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الجذر القرنفلي — بصل</h3><p>تحلل الجذور والقاعدة في البصل، وعلاقته بالتربة والتسميد العضوي غير المتحلل.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تبقع الأوراق — بنجر السكر البقع على أوراق البنجر وأثرها على نسبة السكر، وميعاد المكافحة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep28-b.mp4" data-title="تبقع الأوراق — بنجر السكر" aria-label="تشغيل: تبقع الأوراق — بنجر السكر">
+  <img src="/images/video-covers/ep28.jpg" alt="تبقع الأوراق — بنجر السكر" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تبقع الأوراق — بنجر السكر</h3><p>البقع على أوراق البنجر وأثرها على نسبة السكر، وميعاد المكافحة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الصدأ — فاصوليا بقع صدئية على أوراق الفاصوليا، والظروف اللي بتسرّع انتشارها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep29-b.mp4" data-title="الصدأ — فاصوليا" aria-label="تشغيل: الصدأ — فاصوليا">
+  <img src="/images/video-covers/ep29.jpg" alt="الصدأ — فاصوليا" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الصدأ — فاصوليا</h3><p>بقع صدئية على أوراق الفاصوليا، والظروف اللي بتسرّع انتشارها.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="لفحة الأسكوكيتا — بسلة لفحة الأسكوكيتا في البسلة، وإزاي تفرقها عن أمراض تانية على نفس الأعراض.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep30-b.mp4" data-title="لفحة الأسكوكيتا — بسلة" aria-label="تشغيل: لفحة الأسكوكيتا — بسلة">
+  <img src="/images/video-covers/ep30.jpg" alt="لفحة الأسكوكيتا — بسلة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>لفحة الأسكوكيتا — بسلة</h3><p>لفحة الأسكوكيتا في البسلة، وإزاي تفرقها عن أمراض تانية على نفس الأعراض.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أمراض التربة — طماطم أمراض التربة في الطماطم — من الجذور لحد النبات كله.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep31-b.mp4" data-title="أمراض التربة — طماطم" aria-label="تشغيل: أمراض التربة — طماطم">
+  <img src="/images/video-covers/ep31.jpg" alt="أمراض التربة — طماطم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أمراض التربة — طماطم</h3><p>أمراض التربة في الطماطم — من الجذور لحد النبات كله.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="التفخم الكاذب — أرز التفخم الكاذب في الأرز — الأعراض اللي بتشوفها في المشتل والحقل.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep32-b.mp4" data-title="التفخم الكاذب — أرز" aria-label="تشغيل: التفخم الكاذب — أرز">
+  <img src="/images/video-covers/ep32.jpg" alt="التفخم الكاذب — أرز" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التفخم الكاذب — أرز</h3><p>التفخم الكاذب في الأرز — الأعراض اللي بتشوفها في المشتل والحقل.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الباكانا — أرز الباكانا في الأرز — إيه اللي بيحصل للنبات وإمتى تبدأ المكافحة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep33-b.mp4" data-title="الباكانا — أرز" aria-label="تشغيل: الباكانا — أرز">
+  <img src="/images/video-covers/ep33.jpg" alt="الباكانا — أرز" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٧</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الباكانا — أرز</h3><p>الباكانا في الأرز — إيه اللي بيحصل للنبات وإمتى تبدأ المكافحة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="التفحم السوطي وعفن الجذور — قصب السكر التفحم السوطي وعفن الجذور في قصب السكر — الاتنين في حلقة واحدة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep34-b.mp4" data-title="التفحم السوطي وعفن الجذور — قصب السكر" aria-label="تشغيل: التفحم السوطي وعفن الجذور — قصب السكر">
+  <img src="/images/video-covers/ep34.jpg" alt="التفحم السوطي وعفن الجذور — قصب السكر" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التفحم السوطي وعفن الجذور — قصب السكر</h3><p>التفحم السوطي وعفن الجذور في قصب السكر — الاتنين في حلقة واحدة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الزغبي والدقيقي — كرنب وقرع البياض الزغبي والدقيقي على الكرنب والقرع — وإزاي تفرّق بينهم.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep35-b.mp4" data-title="البياض الزغبي والدقيقي — كرنب وقرع" aria-label="تشغيل: البياض الزغبي والدقيقي — كرنب وقرع">
+  <img src="/images/video-covers/ep35.jpg" alt="البياض الزغبي والدقيقي — كرنب وقرع" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الزغبي والدقيقي — كرنب وقرع</h3><p>البياض الزغبي والدقيقي على الكرنب والقرع — وإزاي تفرّق بينهم.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الجذور — فراولة أعفان الجذور في الفراولة — من الجذر لحد النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep36-b.mp4" data-title="أعفان الجذور — فراولة" aria-label="تشغيل: أعفان الجذور — فراولة">
+  <img src="/images/video-covers/ep36.jpg" alt="أعفان الجذور — فراولة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الجذور — فراولة</h3><p>أعفان الجذور في الفراولة — من الجذر لحد النبات.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تجعد أوراق الخوخ تجعد أوراق الخوخ — الشكل اللي بيميّزه في الحقل.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep37-b.mp4" data-title="تجعد أوراق الخوخ" aria-label="تشغيل: تجعد أوراق الخوخ">
+  <img src="/images/video-covers/ep37.jpg" alt="تجعد أوراق الخوخ" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تجعد أوراق الخوخ</h3><p>تجعد أوراق الخوخ — الشكل اللي بيميّزه في الحقل.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن البني وصدأ الخوخ العفن البني وصدأ الخوخ — الاتنين في حلقة واحدة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep38-b.mp4" data-title="العفن البني وصدأ الخوخ" aria-label="تشغيل: العفن البني وصدأ الخوخ">
+  <img src="/images/video-covers/ep38.jpg" alt="العفن البني وصدأ الخوخ" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن البني وصدأ الخوخ</h3><p>العفن البني وصدأ الخوخ — الاتنين في حلقة واحدة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللفحة النارية — كمثرى اللفحة النارية في الكمثرى — الأعراض اللي بتفرّقها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep39-b.mp4" data-title="اللفحة النارية — كمثرى" aria-label="تشغيل: اللفحة النارية — كمثرى">
+  <img src="/images/video-covers/ep39.jpg" alt="اللفحة النارية — كمثرى" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللفحة النارية — كمثرى</h3><p>اللفحة النارية في الكمثرى — الأعراض اللي بتفرّقها.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن الفحمي وأعفان الجذور — سمسم العفن الفحمي وأعفان الجذور في السمسم — الاتنين مع بعض.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep40-b.mp4" data-title="العفن الفحمي وأعفان الجذور — سمسم" aria-label="تشغيل: العفن الفحمي وأعفان الجذور — سمسم">
+  <img src="/images/video-covers/ep40.jpg" alt="العفن الفحمي وأعفان الجذور — سمسم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن الفحمي وأعفان الجذور — سمسم</h3><p>العفن الفحمي وأعفان الجذور في السمسم — الاتنين مع بعض.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تبقع الأوراق — زيتون تبقع الأوراق في الزيتون — وإمتى تبدأ المكافحة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep41-b.mp4" data-title="تبقع الأوراق — زيتون" aria-label="تشغيل: تبقع الأوراق — زيتون">
+  <img src="/images/video-covers/ep41.jpg" alt="تبقع الأوراق — زيتون" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تبقع الأوراق — زيتون</h3><p>تبقع الأوراق في الزيتون — وإمتى تبدأ المكافحة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الذبابة البيضاء — بندورة وخيار الذبابة البيضاء على البندورة والخيار — وإزاي تتابع أعدادها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep42-b.mp4" data-title="الذبابة البيضاء — بندورة وخيار" aria-label="تشغيل: الذبابة البيضاء — بندورة وخيار">
+  <img src="/images/video-covers/ep42.jpg" alt="الذبابة البيضاء — بندورة وخيار" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الذبابة البيضاء — بندورة وخيار</h3><p>الذبابة البيضاء على البندورة والخيار — وإزاي تتابع أعدادها.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="التوتا أبسولوتا — طماطم التوتا أبسولوتا في الطماطم — الأعراض واللي بيفرقها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep43-b.mp4" data-title="التوتا أبسولوتا — طماطم" aria-label="تشغيل: التوتا أبسولوتا — طماطم">
+  <img src="/images/video-covers/ep43.jpg" alt="التوتا أبسولوتا — طماطم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التوتا أبسولوتا — طماطم</h3><p>التوتا أبسولوتا في الطماطم — الأعراض واللي بيفرقها.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="المن — خيار المن على الخيار — من أول مستعمرة لحد ما الورقة تتلوى.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep44-b.mp4" data-title="المن — خيار" aria-label="تشغيل: المن — خيار">
+  <img src="/images/video-covers/ep44.jpg" alt="المن — خيار" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>المن — خيار</h3><p>المن على الخيار — من أول مستعمرة لحد ما الورقة تتلوى.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="التربس — فلفل التربس في الفلفل — الضرر على الأوراق والأزهار.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep45-b.mp4" data-title="التربس — فلفل" aria-label="تشغيل: التربس — فلفل">
+  <img src="/images/video-covers/ep45.jpg" alt="التربس — فلفل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التربس — فلفل</h3><p>التربس في الفلفل — الضرر على الأوراق والأزهار.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="العنكبوت الأحمر — خيار العنكبوت الأحمر على الخيار — وإمتى تتحرك بسرعة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep46-b.mp4" data-title="العنكبوت الأحمر — خيار" aria-label="تشغيل: العنكبوت الأحمر — خيار">
+  <img src="/images/video-covers/ep46.jpg" alt="العنكبوت الأحمر — خيار" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العنكبوت الأحمر — خيار</h3><p>العنكبوت الأحمر على الخيار — وإمتى تتحرك بسرعة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللفحة (البلاست) — أرز اللفحة في الأرز — الاسم اللي بيتقال عليه البلاست — وإزاي تفرّقها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep47-b.mp4" data-title="اللفحة (البلاست) — أرز" aria-label="تشغيل: اللفحة (البلاست) — أرز">
+  <img src="/images/video-covers/ep47.jpg" alt="اللفحة (البلاست) — أرز" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللفحة (البلاست) — أرز</h3><p>اللفحة في الأرز — الاسم اللي بيتقال عليه البلاست — وإزاي تفرّقها.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الدقيقي — قمح البياض الدقيقي في القمح — من أول بقع بيضاء لحد ما الورقة تصفر.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep48-b.mp4" data-title="البياض الدقيقي — قمح" aria-label="تشغيل: البياض الدقيقي — قمح">
+  <img src="/images/video-covers/ep48.jpg" alt="البياض الدقيقي — قمح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الدقيقي — قمح</h3><p>البياض الدقيقي في القمح — من أول بقع بيضاء لحد ما الورقة تصفر.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="التبقع البني — فول بلدي التبقع البني في الفول البلدي — البقع وإمتى تبدأ الرش.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep49-b.mp4" data-title="التبقع البني — فول بلدي" aria-label="تشغيل: التبقع البني — فول بلدي">
+  <img src="/images/video-covers/ep49.jpg" alt="التبقع البني — فول بلدي" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التبقع البني — فول بلدي</h3><p>التبقع البني في الفول البلدي — البقع وإمتى تبدأ الرش.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الزغبي — بصل البياض الزغبي في البصل — وأثره على المحصول المخزّن.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep50-b.mp4" data-title="البياض الزغبي — بصل" aria-label="تشغيل: البياض الزغبي — بصل">
+  <img src="/images/video-covers/ep50.jpg" alt="البياض الزغبي — بصل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الزغبي — بصل</h3><p>البياض الزغبي في البصل — وأثره على المحصول المخزّن.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الزغبي — ثوم البياض الزغبي في الثوم — نفس المرض على محصول تاني.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep51-b.mp4" data-title="البياض الزغبي — ثوم" aria-label="تشغيل: البياض الزغبي — ثوم">
+  <img src="/images/video-covers/ep51.jpg" alt="البياض الزغبي — ثوم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الزغبي — ثوم</h3><p>البياض الزغبي في الثوم — نفس المرض على محصول تاني.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الدقيقي — طماطم البياض الدقيقي في الطماطم — البودرة البيضاء على الورق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep52-b.mp4" data-title="البياض الدقيقي — طماطم" aria-label="تشغيل: البياض الدقيقي — طماطم">
+  <img src="/images/video-covers/ep52.jpg" alt="البياض الدقيقي — طماطم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الدقيقي — طماطم</h3><p>البياض الدقيقي في الطماطم — البودرة البيضاء على الورق.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="لفحة الساق الصمغية — بطيخ لفحة الساق الصمغية في البطيخ — من الساق لحد موت النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep53-b.mp4" data-title="لفحة الساق الصمغية — بطيخ" aria-label="تشغيل: لفحة الساق الصمغية — بطيخ">
+  <img src="/images/video-covers/ep53.jpg" alt="لفحة الساق الصمغية — بطيخ" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>لفحة الساق الصمغية — بطيخ</h3><p>لفحة الساق الصمغية في البطيخ — من الساق لحد موت النبات.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الزغبي — بطيخ البياض الزغبي في البطيخ — وإزاي تفرّقه عن الدقيقي.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep54-b.mp4" data-title="البياض الزغبي — بطيخ" aria-label="تشغيل: البياض الزغبي — بطيخ">
+  <img src="/images/video-covers/ep54.jpg" alt="البياض الزغبي — بطيخ" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الزغبي — بطيخ</h3><p>البياض الزغبي في البطيخ — وإزاي تفرّقه عن الدقيقي.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللفحة المبكرة — طماطم اللفحة المبكرة في الطماطم — البقع الدائرية على الورق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep55-b.mp4" data-title="اللفحة المبكرة — طماطم" aria-label="تشغيل: اللفحة المبكرة — طماطم">
+  <img src="/images/video-covers/ep55.jpg" alt="اللفحة المبكرة — طماطم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللفحة المبكرة — طماطم</h3><p>اللفحة المبكرة في الطماطم — البقع الدائرية على الورق.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللفحة المبكرة — بطاطس اللفحة المبكرة في البطاطس — نفس الندوة على محصول تاني.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep56-b.mp4" data-title="اللفحة المبكرة — بطاطس" aria-label="تشغيل: اللفحة المبكرة — بطاطس">
+  <img src="/images/video-covers/ep56.jpg" alt="اللفحة المبكرة — بطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللفحة المبكرة — بطاطس</h3><p>اللفحة المبكرة في البطاطس — نفس الندوة على محصول تاني.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن الرمادي — فلفل العفن الرمادي في الفلفل — من الجرح لحد العفن على الثمرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep57-b.mp4" data-title="العفن الرمادي — فلفل" aria-label="تشغيل: العفن الرمادي — فلفل">
+  <img src="/images/video-covers/ep57.jpg" alt="العفن الرمادي — فلفل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٧</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن الرمادي — فلفل</h3><p>العفن الرمادي في الفلفل — من الجرح لحد العفن على الثمرة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="لفحة الأزهار (الأنثراكنوز) — مانجو لفحة الأزهار في المانجو — اللي بتضرب النورة قبل العقد.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep58-b.mp4" data-title="لفحة الأزهار (الأنثراكنوز) — مانجو" aria-label="تشغيل: لفحة الأزهار (الأنثراكنوز) — مانجو">
+  <img src="/images/video-covers/ep58.jpg" alt="لفحة الأزهار (الأنثراكنوز) — مانجو" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>لفحة الأزهار (الأنثراكنوز) — مانجو</h3><p>لفحة الأزهار في المانجو — اللي بتضرب النورة قبل العقد.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الدقيقي — مانجو البياض الدقيقي في المانجو — البودرة البيضاء على الأوراق والنورات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep59-b.mp4" data-title="البياض الدقيقي — مانجو" aria-label="تشغيل: البياض الدقيقي — مانجو">
+  <img src="/images/video-covers/ep59.jpg" alt="البياض الدقيقي — مانجو" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الدقيقي — مانجو</h3><p>البياض الدقيقي في المانجو — البودرة البيضاء على الأوراق والنورات.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تبقع الأوراق — فول سوداني تبقع الأوراق في الفول السوداني — وإمتى يبدأ الرش.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep60-b.mp4" data-title="تبقع الأوراق — فول سوداني" aria-label="تشغيل: تبقع الأوراق — فول سوداني">
+  <img src="/images/video-covers/ep60.jpg" alt="تبقع الأوراق — فول سوداني" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تبقع الأوراق — فول سوداني</h3><p>تبقع الأوراق في الفول السوداني — وإمتى يبدأ الرش.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الجذور وموت البادرات — قطن أعفان الجذور وموت البادرات في القطن — من البادرة الضعيفة لحد موت النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep61-b.mp4" data-title="أعفان الجذور وموت البادرات — قطن" aria-label="تشغيل: أعفان الجذور وموت البادرات — قطن">
+  <img src="/images/video-covers/ep61.jpg" alt="أعفان الجذور وموت البادرات — قطن" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الجذور وموت البادرات — قطن</h3><p>أعفان الجذور وموت البادرات في القطن — من البادرة الضعيفة لحد موت النبات.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الزغبي — كرنب البياض الزغبي في الكرنب — البقع على الورق وإمتى تتحرك.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep62-b.mp4" data-title="البياض الزغبي — كرنب" aria-label="تشغيل: البياض الزغبي — كرنب">
+  <img src="/images/video-covers/ep62.jpg" alt="البياض الزغبي — كرنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الزغبي — كرنب</h3><p>البياض الزغبي في الكرنب — البقع على الورق وإمتى تتحرك.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="العفن الأبيض الاسكلروتيني — قرنبيط العفن الأبيض الاسكلروتيني في القرنبيط — وإزاي يفرّقه عن غيره.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep63-b.mp4" data-title="العفن الأبيض الاسكلروتيني — قرنبيط" aria-label="تشغيل: العفن الأبيض الاسكلروتيني — قرنبيط">
+  <img src="/images/video-covers/ep63.jpg" alt="العفن الأبيض الاسكلروتيني — قرنبيط" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>العفن الأبيض الاسكلروتيني — قرنبيط</h3><p>العفن الأبيض الاسكلروتيني في القرنبيط — وإزاي يفرّقه عن غيره.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تبقع الأوراق — فاصوليا تبقع الأوراق في الفاصوليا — البقع وأثرها على المحصول.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep64-b.mp4" data-title="تبقع الأوراق — فاصوليا" aria-label="تشغيل: تبقع الأوراق — فاصوليا">
+  <img src="/images/video-covers/ep64.jpg" alt="تبقع الأوراق — فاصوليا" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تبقع الأوراق — فاصوليا</h3><p>تبقع الأوراق في الفاصوليا — البقع وأثرها على المحصول.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الثمار — فول سوداني أعفان الثمار في الفول السوداني — من التربة لحد القرون.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep65-b.mp4" data-title="أعفان الثمار — فول سوداني" aria-label="تشغيل: أعفان الثمار — فول سوداني">
+  <img src="/images/video-covers/ep65.jpg" alt="أعفان الثمار — فول سوداني" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الثمار — فول سوداني</h3><p>أعفان الثمار في الفول السوداني — من التربة لحد القرون.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="البياض الدقيقي — خوخ البياض الدقيقي في الخوخ — غير تجعد الأوراق والعفن البني.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep66-b.mp4" data-title="البياض الدقيقي — خوخ" aria-label="تشغيل: البياض الدقيقي — خوخ">
+  <img src="/images/video-covers/ep66.jpg" alt="البياض الدقيقي — خوخ" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البياض الدقيقي — خوخ</h3><p>البياض الدقيقي في الخوخ — غير تجعد الأوراق والعفن البني.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الصدأ — البسلة الصدأ في البسلة — البثرات على الورق وأثرها على المحصول.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep67-b.mp4" data-title="الصدأ — البسلة" aria-label="تشغيل: الصدأ — البسلة">
+  <img src="/images/video-covers/ep67.jpg" alt="الصدأ — البسلة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الصدأ — البسلة</h3><p>الصدأ في البسلة — البثرات على الورق وأثرها على المحصول.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="اللطعة الأرجوانية — البصل اللطعة الأرجوانية في البصل — وإزاي تفرّقها عن البياض الزغبي.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep68-b.mp4" data-title="اللطعة الأرجوانية — البصل" aria-label="تشغيل: اللطعة الأرجوانية — البصل">
+  <img src="/images/video-covers/ep68.jpg" alt="اللطعة الأرجوانية — البصل" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>اللطعة الأرجوانية — البصل</h3><p>اللطعة الأرجوانية في البصل — وإزاي تفرّقها عن البياض الزغبي.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الجذور — البطاطا أعفان الجذور في البطاطا — من تحت الأرض لحد النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep69-b.mp4" data-title="أعفان الجذور — البطاطا" aria-label="تشغيل: أعفان الجذور — البطاطا">
+  <img src="/images/video-covers/ep69.jpg" alt="أعفان الجذور — البطاطا" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الجذور — البطاطا</h3><p>أعفان الجذور في البطاطا — من تحت الأرض لحد النبات.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="القشرة السوداء — البطاطس القشرة السوداء في البطاطس — على الدرنات وفي التربة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep70-b.mp4" data-title="القشرة السوداء — البطاطس" aria-label="تشغيل: القشرة السوداء — البطاطس">
+  <img src="/images/video-covers/ep70.jpg" alt="القشرة السوداء — البطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>القشرة السوداء — البطاطس</h3><p>القشرة السوداء في البطاطس — على الدرنات وفي التربة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الجرب — التفاح الجرب في التفاح — البقع على الأوراق والثمار.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep71-b.mp4" data-title="الجرب — التفاح" aria-label="تشغيل: الجرب — التفاح">
+  <img src="/images/video-covers/ep71.jpg" alt="الجرب — التفاح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الجرب — التفاح</h3><p>الجرب في التفاح — البقع على الأوراق والثمار.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الصدأ — الثوم الصدأ في الثوم — البثرات البرتقالية على الأوراق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep72-b.mp4" data-title="الصدأ — الثوم" aria-label="تشغيل: الصدأ — الثوم">
+  <img src="/images/video-covers/ep72.jpg" alt="الصدأ — الثوم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الصدأ — الثوم</h3><p>الصدأ في الثوم — البثرات البرتقالية على الأوراق.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تبقع الأوراق — الجوافة تبقع الأوراق في الجوافة — البقع على الورق وأثرها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep73-b.mp4" data-title="تبقع الأوراق — الجوافة" aria-label="تشغيل: تبقع الأوراق — الجوافة">
+  <img src="/images/video-covers/ep73.jpg" alt="تبقع الأوراق — الجوافة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تبقع الأوراق — الجوافة</h3><p>تبقع الأوراق في الجوافة — البقع على الورق وأثرها.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الجذور وموت البادرات — السمسم أعفان الجذور وموت البادرات في السمسم — من أول البادرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep74-b.mp4" data-title="أعفان الجذور وموت البادرات — السمسم" aria-label="تشغيل: أعفان الجذور وموت البادرات — السمسم">
+  <img src="/images/video-covers/ep74.jpg" alt="أعفان الجذور وموت البادرات — السمسم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الجذور وموت البادرات — السمسم</h3><p>أعفان الجذور وموت البادرات في السمسم — من أول البادرة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="تبقع الأوراق — الفراولة تبقع الأوراق في الفراولة — وإمتى تبدأ المكافحة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep75-b.mp4" data-title="تبقع الأوراق — الفراولة" aria-label="تشغيل: تبقع الأوراق — الفراولة">
+  <img src="/images/video-covers/ep75.jpg" alt="تبقع الأوراق — الفراولة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>تبقع الأوراق — الفراولة</h3><p>تبقع الأوراق في الفراولة — وإمتى تبدأ المكافحة.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أمراض الفيوزاريوم — القمح أمراض الفيوزاريوم في القمح — الذبول والأعراض في الحقل.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep76-b.mp4" data-title="أمراض الفيوزاريوم — القمح" aria-label="تشغيل: أمراض الفيوزاريوم — القمح">
+  <img src="/images/video-covers/ep76.jpg" alt="أمراض الفيوزاريوم — القمح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أمراض الفيوزاريوم — القمح</h3><p>أمراض الفيوزاريوم في القمح — الذبول والأعراض في الحقل.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="أعفان الجذور وموت البادرات — الكرنب أعفان الجذور وموت البادرات في الكرنب — من الشتل.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep77-b.mp4" data-title="أعفان الجذور وموت البادرات — الكرنب" aria-label="تشغيل: أعفان الجذور وموت البادرات — الكرنب">
+  <img src="/images/video-covers/ep77.jpg" alt="أعفان الجذور وموت البادرات — الكرنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٤٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أعفان الجذور وموت البادرات — الكرنب</h3><p>أعفان الجذور وموت البادرات في الكرنب — من الشتل.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="الأشنات — الكمثرى الأشنات على الكمثرى — وإزاي تفرّقها عن المرض.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep78-b.mp4" data-title="الأشنات — الكمثرى" aria-label="تشغيل: الأشنات — الكمثرى">
+  <img src="/images/video-covers/ep78.jpg" alt="الأشنات — الكمثرى" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الأشنات — الكمثرى</h3><p>الأشنات على الكمثرى — وإزاي تفرّقها عن المرض.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="لفحة الساق الصمغية — الكنتالوب لفحة الساق الصمغية في الكنتالوب — من الساق للثمرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep79-b.mp4" data-title="لفحة الساق الصمغية — الكنتالوب" aria-label="تشغيل: لفحة الساق الصمغية — الكنتالوب">
+  <img src="/images/video-covers/ep79.jpg" alt="لفحة الساق الصمغية — الكنتالوب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">٠:٥٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>لفحة الساق الصمغية — الكنتالوب</h3><p>لفحة الساق الصمغية في الكنتالوب — من الساق للثمرة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة ورق القطن — القطن دودة ورق القطن في القطن — من البيض لحد الضرر على الورق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep80-b.mp4" data-title="دودة ورق القطن — القطن" aria-label="تشغيل: دودة ورق القطن — القطن">
+  <img src="/images/video-covers/ep80.jpg" alt="دودة ورق القطن — القطن" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:١٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة ورق القطن — القطن</h3><p>دودة ورق القطن في القطن — من البيض لحد الضرر على الورق.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="ذباب الفاكهة — الموالح ذباب الفاكهة في الموالح — وإزاي تفرّق الإصابة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep81-b.mp4" data-title="ذباب الفاكهة — الموالح" aria-label="تشغيل: ذباب الفاكهة — الموالح">
+  <img src="/images/video-covers/ep81.jpg" alt="ذباب الفاكهة — الموالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ذباب الفاكهة — الموالح</h3><p>ذباب الفاكهة في الموالح — وإزاي تفرّق الإصابة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="البق الدقيقي البق الدقيقي — الحشرة القشرية اللي بتفرز مادة دبقة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep82-b.mp4" data-title="البق الدقيقي" aria-label="تشغيل: البق الدقيقي">
+  <img src="/images/video-covers/ep82.jpg" alt="البق الدقيقي" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>البق الدقيقي</h3><p>البق الدقيقي — الحشرة القشرية اللي بتفرز مادة دبقة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="نيماتودا تعقد الجذور — الموز نيماتودا تعقد الجذور في الموز — الضرر تحت الأرض.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep83-b.mp4" data-title="نيماتودا تعقد الجذور — الموز" aria-label="تشغيل: نيماتودا تعقد الجذور — الموز">
+  <img src="/images/video-covers/ep83.jpg" alt="نيماتودا تعقد الجذور — الموز" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>نيماتودا تعقد الجذور — الموز</h3><p>نيماتودا تعقد الجذور في الموز — الضرر تحت الأرض.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الدودة القارضة — البطاطس الدودة القارضة في البطاطس — القطع في الساق والبادرات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep84-b.mp4" data-title="الدودة القارضة — البطاطس" aria-label="تشغيل: الدودة القارضة — البطاطس">
+  <img src="/images/video-covers/ep84.jpg" alt="الدودة القارضة — البطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الدودة القارضة — البطاطس</h3><p>الدودة القارضة في البطاطس — القطع في الساق والبادرات.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="ديدان اللوز — القطن ديدان اللوز في القطن — الضرر على اللوز وإمتى تتحرك.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep85-b.mp4" data-title="ديدان اللوز — القطن" aria-label="تشغيل: ديدان اللوز — القطن">
+  <img src="/images/video-covers/ep85.jpg" alt="ديدان اللوز — القطن" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٢٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ديدان اللوز — القطن</h3><p>ديدان اللوز في القطن — الضرر على اللوز وإمتى تتحرك.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="ديدان ثمار الطماطم ديدان ثمار الطماطم — الثقوب في الثمرة والضرر اللي بعدها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep86-b.mp4" data-title="ديدان ثمار الطماطم" aria-label="تشغيل: ديدان ثمار الطماطم">
+  <img src="/images/video-covers/ep86.jpg" alt="ديدان ثمار الطماطم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ديدان ثمار الطماطم</h3><p>ديدان ثمار الطماطم — الثقوب في الثمرة والضرر اللي بعدها.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة درنات البطاطس دودة درنات البطاطس — الأنفاق جوه الدرنة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep87-b.mp4" data-title="دودة درنات البطاطس" aria-label="تشغيل: دودة درنات البطاطس">
+  <img src="/images/video-covers/ep87.jpg" alt="دودة درنات البطاطس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة درنات البطاطس</h3><p>دودة درنات البطاطس — الأنفاق جوه الدرنة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="نيماتودا تعقد الجذور — بنجر السكر نيماتودا تعقد الجذور في بنجر السكر — العقد على الجذور.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep88-b.mp4" data-title="نيماتودا تعقد الجذور — بنجر السكر" aria-label="تشغيل: نيماتودا تعقد الجذور — بنجر السكر">
+  <img src="/images/video-covers/ep88.jpg" alt="نيماتودا تعقد الجذور — بنجر السكر" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>نيماتودا تعقد الجذور — بنجر السكر</h3><p>نيماتودا تعقد الجذور في بنجر السكر — العقد على الجذور.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="صانعات الأنفاق — الموالح صانعات الأنفاق في الموالح — الأوراق الملتفة والأنفاق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep89-b.mp4" data-title="صانعات الأنفاق — الموالح" aria-label="تشغيل: صانعات الأنفاق — الموالح">
+  <img src="/images/video-covers/ep89.jpg" alt="صانعات الأنفاق — الموالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>صانعات الأنفاق — الموالح</h3><p>صانعات الأنفاق في الموالح — الأوراق الملتفة والأنفاق.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="أكاروس صدأ الموالح أكاروس صدأ الموالح — البقع الصدئية على الثمار والأوراق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep90-b.mp4" data-title="أكاروس صدأ الموالح" aria-label="تشغيل: أكاروس صدأ الموالح">
+  <img src="/images/video-covers/ep90.jpg" alt="أكاروس صدأ الموالح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:١٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أكاروس صدأ الموالح</h3><p>أكاروس صدأ الموالح — البقع الصدئية على الثمار والأوراق.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="ذباب الفاكهة — العنب ذباب الفاكهة في العنب — الإصابة في الحبات الناضجة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep91-b.mp4" data-title="ذباب الفاكهة — العنب" aria-label="تشغيل: ذباب الفاكهة — العنب">
+  <img src="/images/video-covers/ep91.jpg" alt="ذباب الفاكهة — العنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ذباب الفاكهة — العنب</h3><p>ذباب الفاكهة في العنب — الإصابة في الحبات الناضجة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="التربس — العنب التربس في العنب — الضرر على الأوراق والعناقيد.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep92-b.mp4" data-title="التربس — العنب" aria-label="تشغيل: التربس — العنب">
+  <img src="/images/video-covers/ep92.jpg" alt="التربس — العنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التربس — العنب</h3><p>التربس في العنب — الضرر على الأوراق والعناقيد.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة ورق القطن — الفراولة دودة ورق القطن على الفراولة — أكل الورق وإمتى تتحرك.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep93-b.mp4" data-title="دودة ورق القطن — الفراولة" aria-label="تشغيل: دودة ورق القطن — الفراولة">
+  <img src="/images/video-covers/ep93.jpg" alt="دودة ورق القطن — الفراولة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة ورق القطن — الفراولة</h3><p>دودة ورق القطن على الفراولة — أكل الورق وإمتى تتحرك.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="المن — اللوبيا المن على اللوبيا — المستعمرات وتأثيرها على النمو.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep94-b.mp4" data-title="المن — اللوبيا" aria-label="تشغيل: المن — اللوبيا">
+  <img src="/images/video-covers/ep94.jpg" alt="المن — اللوبيا" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٧</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>المن — اللوبيا</h3><p>المن على اللوبيا — المستعمرات وتأثيرها على النمو.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="المن — بطيخ اللب المن على بطيخ اللب — من الورقة للتجعد.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep95-b.mp4" data-title="المن — بطيخ اللب" aria-label="تشغيل: المن — بطيخ اللب">
+  <img src="/images/video-covers/ep95.jpg" alt="المن — بطيخ اللب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>المن — بطيخ اللب</h3><p>المن على بطيخ اللب — من الورقة للتجعد.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الذبابة البيضاء — القرنبيط الذبابة البيضاء على القرنبيط — وإزاي تتابعها.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep96-b.mp4" data-title="الذبابة البيضاء — القرنبيط" aria-label="تشغيل: الذبابة البيضاء — القرنبيط">
+  <img src="/images/video-covers/ep96.jpg" alt="الذبابة البيضاء — القرنبيط" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الذبابة البيضاء — القرنبيط</h3><p>الذبابة البيضاء على القرنبيط — وإزاي تتابعها.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة اللوز الشوكية — البامية دودة اللوز الشوكية على البامية — أعراض الإصابة في الثمار.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep97-b.mp4" data-title="دودة اللوز الشوكية — البامية" aria-label="تشغيل: دودة اللوز الشوكية — البامية">
+  <img src="/images/video-covers/ep97.jpg" alt="دودة اللوز الشوكية — البامية" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة اللوز الشوكية — البامية</h3><p>دودة اللوز الشوكية على البامية — أعراض الإصابة في الثمار.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="التربس — الثوم التربس على الثوم — تشوه الأوراق وتأثيره على المحصول.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep98-b.mp4" data-title="التربس — الثوم" aria-label="تشغيل: التربس — الثوم">
+  <img src="/images/video-covers/ep98.jpg" alt="التربس — الثوم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>التربس — الثوم</h3><p>التربس على الثوم — تشوه الأوراق وتأثيره على المحصول.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="أكاروس جفاف رؤوس الثوم أكاروس جفاف رؤوس الثوم — الأعراض على الرؤوس.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep99-b.mp4" data-title="أكاروس جفاف رؤوس الثوم" aria-label="تشغيل: أكاروس جفاف رؤوس الثوم">
+  <img src="/images/video-covers/ep99.jpg" alt="أكاروس جفاف رؤوس الثوم" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أكاروس جفاف رؤوس الثوم</h3><p>أكاروس جفاف رؤوس الثوم — الأعراض على الرؤوس.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الفراشة ذات الظهر الماسي — الكرنب الفراشة ذات الظهر الماسي على الكرنب — أعراض اليرقة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep100-b.mp4" data-title="الفراشة ذات الظهر الماسي — الكرنب" aria-label="تشغيل: الفراشة ذات الظهر الماسي — الكرنب">
+  <img src="/images/video-covers/ep100.jpg" alt="الفراشة ذات الظهر الماسي — الكرنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٣</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الفراشة ذات الظهر الماسي — الكرنب</h3><p>الفراشة ذات الظهر الماسي على الكرنب — أعراض اليرقة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="أبو دقيق الرمان أبو دقيق الرمان — الإصابة في الثمار والبراعم.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep101-b.mp4" data-title="أبو دقيق الرمان" aria-label="تشغيل: أبو دقيق الرمان">
+  <img src="/images/video-covers/ep101.jpg" alt="أبو دقيق الرمان" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أبو دقيق الرمان</h3><p>أبو دقيق الرمان — الإصابة في الثمار والبراعم.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="نيماتودا تعقد الجذور — المحاصيل الحساسة الجرعة تختلف بالمحصول — شوف سطور الجرعات لكل محصول في الحلقة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep102-b.mp4" data-title="نيماتودا تعقد الجذور — المحاصيل الحساسة" aria-label="تشغيل: نيماتودا تعقد الجذور — المحاصيل الحساسة">
+  <img src="/images/video-covers/ep102.jpg" alt="نيماتودا تعقد الجذور — المحاصيل الحساسة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٣٨</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>نيماتودا تعقد الجذور — المحاصيل الحساسة</h3><p>الجرعة تختلف بالمحصول — شوف سطور الجرعات لكل محصول في الحلقة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة الحشد الخريفية دودة الحشد الخريفية — الإصابة على الذرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep104-b.mp4" data-title="دودة الحشد الخريفية" aria-label="تشغيل: دودة الحشد الخريفية">
+  <img src="/images/video-covers/ep104.jpg" alt="دودة الحشد الخريفية" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٧</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة الحشد الخريفية</h3><p>دودة الحشد الخريفية — الإصابة على الذرة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="أبو دقيق الكرنب أبو دقيق الكرنب — اليرقات وأعراضها على الأوراق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep106-b.mp4" data-title="أبو دقيق الكرنب" aria-label="تشغيل: أبو دقيق الكرنب">
+  <img src="/images/video-covers/ep106.jpg" alt="أبو دقيق الكرنب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:١٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أبو دقيق الكرنب</h3><p>أبو دقيق الكرنب — اليرقات وأعراضها على الأوراق.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="أبو دقيق السايكس أبو دقيق السايكس — أعراض الإصابة على نبات السايكس.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep115-b.mp4" data-title="أبو دقيق السايكس" aria-label="تشغيل: أبو دقيق السايكس">
+  <img src="/images/video-covers/ep115.jpg" alt="أبو دقيق السايكس" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>أبو دقيق السايكس</h3><p>أبو دقيق السايكس — أعراض الإصابة على نبات السايكس.</p></div>
+</article><article class="vd-card" data-cat="أمراض" data-q="ابيضاض القمة النيماتودي في الأرز ابيضاض القمة النيماتودي في الأرز — الأعراض على النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep118-b.mp4" data-title="ابيضاض القمة النيماتودي في الأرز" aria-label="تشغيل: ابيضاض القمة النيماتودي في الأرز">
+  <img src="/images/video-covers/ep118.jpg" alt="ابيضاض القمة النيماتودي في الأرز" loading="lazy" width="480" height="270">
+  <span class="vd-cat">أمراض</span>
+  <span class="vd-dur">١:٠١</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ابيضاض القمة النيماتودي في الأرز</h3><p>ابيضاض القمة النيماتودي في الأرز — الأعراض على النبات.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="ثاقبات الذرة ثاقبات الذرة — أعراض الإصابة على نبات الذرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep114-b.mp4" data-title="ثاقبات الذرة" aria-label="تشغيل: ثاقبات الذرة">
+  <img src="/images/video-covers/ep114.jpg" alt="ثاقبات الذرة" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:١٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ثاقبات الذرة</h3><p>ثاقبات الذرة — أعراض الإصابة على نبات الذرة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="صانعات الأنفاق في الفاصوليا صانعات الأنفاق في الفاصوليا — أعراض الإصابة على ورق الفاصوليا.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep109-b.mp4" data-title="صانعات الأنفاق في الفاصوليا" aria-label="تشغيل: صانعات الأنفاق في الفاصوليا">
+  <img src="/images/video-covers/ep109.jpg" alt="صانعات الأنفاق في الفاصوليا" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٢</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>صانعات الأنفاق في الفاصوليا</h3><p>صانعات الأنفاق في الفاصوليا — أعراض الإصابة على ورق الفاصوليا.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="سوسة النخيل الحمراء سوسة النخيل الحمراء — أعراض الإصابة في جذع النخلة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep103-b.mp4" data-title="سوسة النخيل الحمراء" aria-label="تشغيل: سوسة النخيل الحمراء">
+  <img src="/images/video-covers/ep103.jpg" alt="سوسة النخيل الحمراء" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٢٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>سوسة النخيل الحمراء</h3><p>سوسة النخيل الحمراء — أعراض الإصابة في جذع النخلة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="ذباب المقات ذباب المقات — أعراض الإصابة على النبات.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep107-b.mp4" data-title="ذباب المقات" aria-label="تشغيل: ذباب المقات">
+  <img src="/images/video-covers/ep107.jpg" alt="ذباب المقات" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٥٩</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>ذباب المقات</h3><p>ذباب المقات — أعراض الإصابة على النبات.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الحشرات القشرية الحشرات القشرية — أعراض الإصابة على الأوراق والأفرع.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep105-b.mp4" data-title="الحشرات القشرية" aria-label="تشغيل: الحشرات القشرية">
+  <img src="/images/video-covers/ep105.jpg" alt="الحشرات القشرية" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٢٥</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الحشرات القشرية</h3><p>الحشرات القشرية — أعراض الإصابة على الأوراق والأفرع.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="الديدان الدموية في مشتل الأرز الديدان الدموية في مشتل الأرز — أعراض الإصابة على الشتلة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep117-b.mp4" data-title="الديدان الدموية في مشتل الأرز" aria-label="تشغيل: الديدان الدموية في مشتل الأرز">
+  <img src="/images/video-covers/ep117.jpg" alt="الديدان الدموية في مشتل الأرز" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>الديدان الدموية في مشتل الأرز</h3><p>الديدان الدموية في مشتل الأرز — أعراض الإصابة على الشتلة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="حفار ساق التفاح حفار ساق التفاح — أعراض الإصابة في جذع وساق الشجرة.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep112-b.mp4" data-title="حفار ساق التفاح" aria-label="تشغيل: حفار ساق التفاح">
+  <img src="/images/video-covers/ep112.jpg" alt="حفار ساق التفاح" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>حفار ساق التفاح</h3><p>حفار ساق التفاح — أعراض الإصابة في جذع وساق الشجرة.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة ورق القطن في كوسة اللب دودة ورق القطن في كوسة اللب — أعراض الإصابة على الأوراق والثمار.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep110-b.mp4" data-title="دودة ورق القطن في كوسة اللب" aria-label="تشغيل: دودة ورق القطن في كوسة اللب">
+  <img src="/images/video-covers/ep110.jpg" alt="دودة ورق القطن في كوسة اللب" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٦</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة ورق القطن في كوسة اللب</h3><p>دودة ورق القطن في كوسة اللب — أعراض الإصابة على الأوراق والثمار.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="دودة القصب الكبرى دودة القصب الكبرى — أعراض الإصابة في ساق القصب.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep119-b.mp4" data-title="دودة القصب الكبرى" aria-label="تشغيل: دودة القصب الكبرى">
+  <img src="/images/video-covers/ep119.jpg" alt="دودة القصب الكبرى" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:١٠</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>دودة القصب الكبرى</h3><p>دودة القصب الكبرى — أعراض الإصابة في ساق القصب.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="صانعات الأنفاق في بنجر السكر صانعات الأنفاق في بنجر السكر — أعراض الإصابة على الأوراق.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep108-b.mp4" data-title="صانعات الأنفاق في بنجر السكر" aria-label="تشغيل: صانعات الأنفاق في بنجر السكر">
+  <img src="/images/video-covers/ep108.jpg" alt="صانعات الأنفاق في بنجر السكر" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">٠:٢٧</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>صانعات الأنفاق في بنجر السكر</h3><p>صانعات الأنفاق في بنجر السكر — أعراض الإصابة على الأوراق.</p></div>
+</article><article class="vd-card" data-cat="آفات" data-q="منّ التفاح الصوفي منّ التفاح الصوفي — أعراض الإصابة على الأوراق والأفرع.">
+ <button class="vd-thumb" type="button" data-file="/videos/ep111-b.mp4" data-title="منّ التفاح الصوفي" aria-label="تشغيل: منّ التفاح الصوفي">
+  <img src="/images/video-covers/ep111.jpg" alt="منّ التفاح الصوفي" loading="lazy" width="480" height="270">
+  <span class="vd-cat">آفات</span>
+  <span class="vd-dur">١:٠٤</span>
+  <span class="vd-play"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5l11 7-11 7z"/></svg></span></span>
+ </button>
+ <div class="vd-body"><h3>منّ التفاح الصوفي</h3><p>منّ التفاح الصوفي — أعراض الإصابة على الأوراق والأفرع.</p></div>
+</article></div>
+  <p class="vd-empty" id="vd-empty" hidden>مفيش حلقات مطابقة للبحث. جرّب كلمة تانية أو اختار قسم مختلف.</p>
+</section>
 
+<section class="vd-faq-sec" id="vd-faq">
+  <div class="vd-head"><span class="vd-kick">إجابات سريعة</span><h2>الأسئلة الشائعة</h2></div>
+  <div class="vd-faq"><details class="vd-q"><summary><span>إزاي أرفع صورة نبات وأعرف المشكلة؟</span><svg viewBox="0 0 24 24" fill="none" stroke="#D9B65A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="vd-a">من صفحة «شخّص نباتك» صوّر الورقة المصابة، والموقع بيقارن الأعراض ويطلعلك أقرب ٣ احتمالات مع المواد الفعالة. النتيجة مساعدة للتشخيص — التأكيد النهائي بالفحص في الحقل. <a href="/camera">شخّص نباتك ←</div></details><details class="vd-q"><summary><span>إزاي أختار المبيد المناسب للآفة اللي عندي؟</span><svg viewBox="0 0 24 24" fill="none" stroke="#D9B65A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="vd-a">ابدأ من الآفة: صفحة الأمراض والآفات فيها لكل آفة المحاصيل اللي بتصيبها والمستحضرات المسجّلة لها. أو اكتب اسم الآفة في البحث، وكل نتيجة بتوريك الأسماء التجارية والمادة الفعالة والمعدل وفترة الأمان. <a href="/diseases">الأمراض والآفات ←</div></details><details class="vd-q"><summary><span>إيه فترة الأمان (PHI) وإزاي أحسبها؟</span><svg viewBox="0 0 24 24" fill="none" stroke="#D9B65A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="vd-a">فترة الأمان = أقل مدة بين آخر رشة والحصاد، بالأيام، زي ما هي في عمود «فترة الأمان» بالبيانات. يعني آخر يوم ترش فيه = يوم الحصاد ناقص عدد أيام فترة الأمان. حاسبة الرش بتحسبها لك لما تختار المبيد وتكتب تاريخ الرش. <a href="/spray">حاسبة الرش وفترة الأمان ←</div></details><details class="vd-q"><summary><span>إزاي أعرف برنامج التسميد بتاع محصولي بالأرقام؟</span><svg viewBox="0 0 24 24" fill="none" stroke="#D9B65A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="vd-a">برنامج التسميد بيوريك وحدات الآزوت والفوسفور والبوتاسيوم للفدان ومراحل الإضافة، وكل رقم جنبه مصدره وصفحته. لو النشرة ما ذكرتش الرقم، مكتوب «غير مذكور في البيانات» ومش بنحسبه بالنيابة. وكارت «أدوات المحصول» في آخر صفحة كل محصول بيفتح البرنامج على المحصول ده مباشرة. <a href="/fert">معدلات التسميد ←</div></details><details class="vd-q"><summary><span>إزاي أعرف الجرعة للتنك بتاعي؟</span><svg viewBox="0 0 24 24" fill="none" stroke="#D9B65A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="vd-a">المعدلات في الجداول مكتوبة بطريقتين: لكل 100 لتر ماء، أو لكل فدان. حاسبة الرش بتحوّل المعدل لتنكك انت (حجم التنك ومساحة الفدان) وتطلعلك كمية المبيد المطلوبة. <a href="/spray">حاسبة الرش ←</div></details><details class="vd-q"><summary><span>إزاي أطلب زيارة أو أسأل عن مبيد معيّن؟</span><svg viewBox="0 0 24 24" fill="none" stroke="#D9B65A" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></summary><div class="vd-a">صفحة «اطلب زيارة» بتجهّز رسالة فيها اسمك والمحصول والمكان ووصف المشكلة، وتفتح واتساب على رقم المهندس كريم ربيع. أو من زرار الواتساب الأخضر في أي صفحة. <a href="/visit">اطلب زيارة ←</div></details></div>
+  <div class="vd-help">
+    <div class="vd-help-t"><b>مش لاقي إجابتك؟</b><i>فريقنا من المهندسين الزراعيين جاهز يرد عليك على واتساب.</i></div>
+    <a class="vd-help-b" href="https://wa.me/201101871185" target="_blank" rel="noopener">تحدث مع خبير الآن<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</section>
+
+<div class="vd-player" id="vd-player" hidden><button class="vd-x" type="button" aria-label="إغلاق">✕</button><video id="vd-video" controls playsinline preload="none"></video><b id="vd-vtitle"></b></div>
 <footer class="ft">
   <div class="wrap">
     <div class="brandcol">
@@ -342,105 +1505,71 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   <div class="wrap"><div class="copy">اجروتيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٥ المنشورة في مكتبة الموقع.</div></div>
 <div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> <a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) — عبر ويكيميديا كومنز.</p></div>
 </footer>
+
+<script>window.addEventListener("load",function(){if(window.AgroSearch)window.AgroSearch.syncHeaderOffset()});</script>
 <script src="js/agro-search.js?v=567"></script>
+<script>
+(function(){
+  var q=document.getElementById('a-q'), st=document.getElementById('a-status'),
+      cl=document.getElementById('a-clear'), res=document.getElementById('a-results'),
+      more=document.getElementById('a-more');
+  if(!q||!window.AgroSearch) return;
+  var AS=window.AgroSearch;
+  function esc(s){ return AS.esc(s) }
+  function render(list,term){
+    if(!list.length){
+      res.innerHTML='<p class="calc-out">مفيش مادة فعالة مطابقة ل«'+esc(term)+'». جرّب جزء من الاسم بالعربي أو بالإنجليزي.</p>';
+      return;
+    }
+    var html='';
+    list.slice(0,25).forEach(function(grp){
+      html+='<div class="group-head"><h3>'+esc(grp.active)
+        + (grp.arLabel? '<span class="group-ar"> — '+esc(grp.arLabel)+'</span>':'')
+        +'</h3><span class="group-count">'+grp.rows.length+' اسم تجاري</span></div>';
+      html+='<div class="act-list">';
+      grp.rows.forEach(function(r){
+        html+='<details class="ct-row act-row"><summary class="ct-sum"><span class="ct-t"><b>'+esc(r.trade)+'</b><i>'+esc(r.crop)+' — '+esc(r.pest)+'</i></span><span class="ct-tog" aria-hidden="true"></span></summary><div class="ct-body"><div class="act-nums"><span>'+esc(r.rate.raw||'—')+'</span><span>أمان '+(r.phi?r.phi+' يوم':'—')+'</span><span class="act-src">ص '+esc(r.book_page||'—')+'</span></div></div></details>';
+      });
+      html+='</div>';
+    });
+    if(list.length>25) html+='<p class="calc-note">فيه نتايج أكتر — حدّد البحث.</p>';
+    res.innerHTML=html;
+  }
+  function search(){
+    var term=q.value.trim(); cl.hidden=!term;
+    if(AS.norm(term).length<2){
+      res.innerHTML=''; if(more) more.innerHTML='';
+      st.textContent='اكتب حرفين على الأقل — عربي أو إنجليزي.'; return;
+    }
+    var hits=AS.rows(term,400), order=[], map={};
+    hits.forEach(function(r){
+      if(!map[r.active]){ map[r.active]={active:r.active, arLabel:r.__ar||'', rows:[]}; order.push(r.active); }
+      map[r.active].rows.push(r);
+    });
+    var list=order.map(function(a){ return map[a] });
+    st.textContent = hits.length ? (list.length+' مادة فعالة · '+hits.length+' اسم تجاري') : 'مفيش نتايج.';
+    render(list,term);
+    if(more){ var b=AS.searchBlock(term,{products:false}); more.innerHTML=b.html||''; }
+  }
+  AS.load().then(function(){
+    var pre=new URLSearchParams(location.search).get('a');
+    if(pre) q.value=pre;
+    search();
+  }).catch(function(){ st.textContent='مش قادر أحمّل بيانات الجداول. جرّب تحديث الصفحة.'; });
+  q.addEventListener('input',search);
+  q.addEventListener('keydown',function(e){ if(e.key==='Escape'){ q.value=''; search(); } });
+  cl.addEventListener('click',function(){ q.value=''; search(); q.focus(); });
+})();
+</script>
+<script>(function(){var b=document.body,k="agrotech-read";try{if(localStorage.getItem(k)==="1")b.classList.add("read-mode")}catch(e){}var t=document.getElementById("read-toggle");if(!t)return;t.setAttribute("aria-pressed",b.classList.contains("read-mode")?"true":"false");t.addEventListener("click",function(){b.classList.toggle("read-mode");var on=b.classList.contains("read-mode");try{localStorage.setItem(k,on?"1":"0")}catch(e){}t.setAttribute("aria-pressed",on?"true":"false")})})();</script>
 <script src="js/defs.js?v=567"></script>
 <script src="js/site-widgets.js?v=569" defer></script>
 <script src="js/pwa-install.js?v=567" defer></script>
+<script src="js/agro-chat.js?v=ai2" defer></script>
+<script src="js/crop-tiles.js?v=568" defer></script>
 <script src="js/share.js?v=567" defer></script>
 <script src="js/splash.js?v=572" defer></script>
 <script src="js/visits.js?v=567" defer></script>
-<script>
-(function(){
-  function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function mmss(s){var t=Math.round(Number(s)||0),m=Math.floor(t/60),x=t%60;return m+':'+(x<10?'0':'')+x}
-  var D=null,cat='';
-  function list(){ return (D&&D.videos)||[] }
-  function renderFeat(){
-    var host=document.getElementById('v-feat-host'); if(!host) return;
-    var v=list().filter(function(x){return x.id==='site-tour'})[0]||list()[0];
-    if(!v){ host.innerHTML=''; if(host.parentNode) host.parentNode.style.display='none'; return; }
-    host.innerHTML='<div class="v-feat">'
-      +'<button type="button" class="shot" id="v-feat-play" aria-label="شغّل: '+esc(v.title)+'">'
-      +'<img src="'+esc(v.poster)+'" alt="'+esc(v.title)+'" width="1280" height="720" loading="lazy" decoding="async">'
-      +'<span class="pl"><span>▶</span></span></button>'
-      +'<div class="txt"><span class="kick">'+esc(v.cat||'فيديو')+'</span>'
-      +'<b class="big">'+esc(v.title)+'</b><p>'+esc(v.desc)+'</p>'
-      +'<span class="dur">'+mmss(v.dur)+' دقيقة</span>'
-      +'<button type="button" class="go" id="v-feat-btn">▶ شغّل الفيديو</button></div></div>';
-    ['v-feat-play','v-feat-btn'].forEach(function(id){
-      var b=document.getElementById(id); if(b) b.addEventListener('click',function(){ open(v.id) });
-    });
-  }
-  function soon(){
-    var g=document.getElementById('v-grid');
-    g.innerHTML='<div class="v-soon"><b>قريب</b>'
-      +'<span>لسه مفيش حلقات منشورة على الموقع. أول ما تنزل أول حلقة هتلاقيها هنا — حلقات قصيرة عن الأمراض والآفات وطريقة الرش بالصوت المصري.</span></div>';
-    var c=document.getElementById('v-chips'); if(c) c.innerHTML='';
-  }
-  function render(){
-    var g=document.getElementById('v-grid');
-    if(!list().length){ soon(); return; }
-    var l=list().filter(function(v){return !cat||v.cat===cat});
-    if(!l.length){ g.innerHTML='<p style="margin:6px 0 0;color:#6b7a70;font-size:13.5px;font-weight:700;text-align:center">مفيش حلقات في القسم ده لسه.</p>'; return; }
-    g.innerHTML=l.map(function(v){
-      return '<button type="button" class="v-card" data-id="'+esc(v.id)+'">'
-        +'<span class="v-thumb"><img src="'+esc(v.poster)+'" alt="'+esc(v.title)+'" loading="lazy" decoding="async"><span class="v-play"><span>▶</span></span><span class="v-dur">'+mmss(v.dur)+'</span></span>'
-        +'<span class="v-body"><span class="v-num">'+(v.n?'حلقة '+v.n:'فيديو')+'</span><b class="v-title" style="display:block">'+esc(v.title)+'</b>'
-        +'<span class="v-desc" style="display:block">'+esc(v.desc)+'</span><span class="v-cat">'+esc(v.cat||'حلقة')+'</span></span></button>';
-    }).join('');
-    Array.prototype.forEach.call(g.querySelectorAll('.v-card'),function(b){b.addEventListener('click',function(){open(b.getAttribute('data-id'))})});
-  }
-  function open(id){
-    var v=list().filter(function(x){return x.id===id})[0]; if(!v) return;
-    var pl=document.getElementById('v-player');
-    pl.poster=v.poster;
-    pl.src=v.file;
-    pl.load();
-    document.getElementById('v-mtitle').textContent=(v.n?'حلقة '+v.n+' — ':'')+v.title;
-    document.getElementById('v-mdesc').textContent=v.desc;
-    document.getElementById('v-modal').classList.add('on');
-    var p=pl.play(); if(p&&p.catch) p.catch(function(){});
-  }
-  function close(){
-    var pl=document.getElementById('v-player');
-    try{pl.pause()}catch(e){}
-    pl.removeAttribute('src'); pl.load();
-    document.getElementById('v-modal').classList.remove('on');
-  }
-  function chips(){
-    var c=document.getElementById('v-chips');
-    var cats=[]; list().forEach(function(v){ if(cats.indexOf(v.cat)<0) cats.push(v.cat) });
-    c.innerHTML='<button type="button" data-cat="" class="on">الكل ('+list().length+')</button>'
-      +cats.map(function(x){
-        var n=list().filter(function(v){return v.cat===x}).length;
-        return '<button type="button" data-cat="'+esc(x)+'">'+esc(x)+' ('+n+')</button>';
-      }).join('');
-    Array.prototype.forEach.call(c.querySelectorAll('button'),function(b){
-      b.addEventListener('click',function(){
-        Array.prototype.forEach.call(c.querySelectorAll('button'),function(x){x.classList.remove('on')});
-        b.classList.add('on');
-        cat=b.getAttribute('data-cat')||'';
-        render();
-      });
-    });
-  }
-  document.addEventListener('DOMContentLoaded',function(){
-    document.getElementById('v-close').addEventListener('click',close);
-    document.getElementById('v-modal').addEventListener('click',function(e){ if(e.target.id==='v-modal') close(); });
-    document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
-    fetch('data/videos.json?v=569',{cache:'no-store'}).then(function(r){ if(!r.ok) throw 0; return r.json() }).then(function(d){
-      D=d||{videos:[]};
-      renderFeat(); chips(); render();
-      var want=(new URLSearchParams(location.search)).get('v')||(location.hash||'').replace('#','');
-      if(want) open(want);
-    }).catch(function(){
-      D={videos:[]};
-      renderFeat(); soon();
-    });
-  });
-})();
-</script>
-<script src="js/sun-float.js?v=567"></script>
 <script src="js/quickdrawer.js?v=567" defer></script>
 <script src="js/bidi.js?v=567" defer></script>
 <script src="js/actives-ar.js?v=567" defer></script>
@@ -466,13 +1595,19 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <!-- pro-links -->
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:12px}.pro-links-in{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pro-links a{height:42px;font-size:11.5px;padding:0 6px;white-space:normal;line-height:1.25;text-align:center}}</style>
 <nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="/new-pests">آفات جديدة</a><a href="/residues">متبقيات التصدير</a><a href="/partners">شركاء</a><a href="/stats">إحصائيات المحتوى</a><a href="/faq">أسئلة شائعة</a><a href="/crops-pro">دليل المحاصيل</a><a href="/amrad-pro">الأمراض والآفات</a><a href="/actives-pro">المواد الفعالة</a><a href="/library-pro">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="/citrus-diseases">أمراض الموالح</a><a href="/grape-diseases">أمراض العنب</a><a href="/mango-diseases">أمراض المانجو</a><a href="/potato-diseases">أمراض البطاطس</a><a href="/wheat-diseases">أمراض القمح</a><a href="/cotton-pests">آفات القطن</a></div></nav>
-<script src="js/agro-chat.js?v=ai2" defer></script>
 <script src="js/mnav.js?v=1" defer></script>
 <script src="js/hdr-order.js?v=1" defer></script>
 <script src="js/hit.js?v=1" defer></script>
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
 <script src="js/hg-mini.js?v=27" defer></script>
 <script>(function(){
+function dec(){var ls=document.querySelectorAll('.sp-item');
+ for(var i=0;i<ls.length;i++){var el=ls[i];if(el.querySelector('.sp-tog'))continue;
+  var t=document.createElement('span');t.className='sp-tog';t.setAttribute('aria-hidden','true');
+  el.insertBefore(t,el.firstChild);}}
+document.addEventListener('click',function(){setTimeout(dec,40);},true);
+if(document.readyState!=='loading')dec();else document.addEventListener('DOMContentLoaded',dec);
+setInterval(dec,900);})();</script><script>(function(){
 function kill(){document.querySelectorAll('body *').forEach(function(el){
  if(el.closest('.ct-body')||el.closest('.hg')||el.tagName==='IMG'||el.tagName==='SVG')return;
  var bg=getComputedStyle(el).backgroundColor,m=bg.match(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\)/);
@@ -500,5 +1635,100 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 </style>
 <script src="js/fx-text.js?v=5" defer></script><script src="js/agro-topsearch.js?v=591" defer></script>
 <script src="js/hg-swap.js?v=4" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script id="ms-js">
+(function(){
+ function ready(f){if(document.readyState!=='loading')f();else document.addEventListener('DOMContentLoaded',f)}
+ ready(function(){
+  var chips=[].slice.call(document.querySelectorAll('.ms-chip'));
+  var cards=[].slice.call(document.querySelectorAll('.ms-card'));
+  var empty=document.getElementById('ms-empty');
+  function apply(b){
+   var n=0;
+   cards.forEach(function(c){var show=!b||c.getAttribute('data-b')===b;c.style.display=show?'':'none';if(show)n++;});
+   if(empty) empty.hidden=n>0;
+  }
+  chips.forEach(function(ch){
+   ch.addEventListener('click',function(){
+    var on=ch.classList.contains('on');
+    chips.forEach(function(c){c.classList.remove('on')});
+    if(!on){ch.classList.add('on');apply(ch.getAttribute('data-f'));}
+    else{apply(null);}
+   });
+  });
+  var go=document.getElementById('ms-go');
+  if(go) go.addEventListener('click',function(e){
+   e.preventDefault();
+   var q=document.getElementById('a-q');
+   if(q){q.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){q.focus();},400);}
+  });
+ });
+})();
+</script>
+<style id="ms-fix2">
+html body .aghero-cap{display:none!important}
+html body .aghero .aghero-t em{padding-bottom:14px!important}
+html body .aghero-p .gl-q{display:none!important}
+html body .gl-q{width:15px!important;height:15px!important;min-width:15px!important;padding:0!important;border-radius:50%!important;border:1px solid rgba(255,255,255,.5)!important;background:transparent!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;vertical-align:middle!important;margin-inline-start:5px!important;font-size:0!important;line-height:0!important;color:transparent!important;box-shadow:none!important}
+html body .gl-q svg{width:9px!important;height:9px!important;stroke:#EAF7EE!important;fill:none!important;stroke-width:2.1!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+@media(max-width:760px){
+ html body .aghero-btns{flex-direction:column!important;align-items:stretch!important;gap:10px!important}
+ html body .aghero-btn{width:100%!important}
+ html body .aghero .aghero-t em{padding-bottom:16px!important}
+}
+</style>
+<script id="ms-fix2-js">(function(){
+ var ICON={rate:'<svg viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M4 8h16M7 8l-3 5a3 3 0 0 0 6 0zM17 8l-3 5a3 3 0 0 0 6 0z"/></svg>',
+           phi:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>'};
+ function paint(){
+  document.querySelectorAll('.ms-card .gl-q').forEach(function(b){
+   if(b.dataset.msIcon)return; b.dataset.msIcon='1';
+   b.innerHTML=ICON[b.getAttribute('data-gl')==='phi'?'phi':'rate'];
+  });
+ }
+ function paintEm(){
+  var em=document.querySelector('#aghero-t em'); if(!em)return;
+  em.style.setProperty('font-size','1em','important');
+  em.style.setProperty('line-height','1.18','important');
+  em.style.setProperty('background','none','important');
+  em.style.setProperty('background-image','none','important');
+  em.style.setProperty('color','#ffffff','important');
+  em.style.setProperty('-webkit-text-fill-color','#ffffff','important');
+ }
+ function paint(){ paintEm();
+  document.querySelectorAll('.ms-card .gl-q').forEach(function(b){
+   if(b.dataset.msIcon)return; b.dataset.msIcon='1';
+   b.innerHTML=ICON[b.getAttribute('data-gl')==='phi'?'phi':'rate'];
+  });
+ }
+ paint();
+ document.addEventListener('DOMContentLoaded',paint);
+ window.addEventListener('load',paint);
+ setInterval(paint,700);
+ try{new MutationObserver(paint).observe(document.body,{childList:true,subtree:true});}catch(e){}
+})();</script>
+<script id="vd-js">
+(function(){
+ var cards=[].slice.call(document.querySelectorAll('#vd-cards .vd-card'));
+ var q=document.getElementById('vd-q'), chips=[].slice.call(document.querySelectorAll('.vd-chip'));
+ var empty=document.getElementById('vd-empty'), cat='';
+ function apply(){
+  var t=(q&&q.value||'').trim().toLowerCase(), n=0;
+  cards.forEach(function(c){
+   var okc=!cat||c.getAttribute('data-cat')===cat;
+   var okt=!t||(c.getAttribute('data-q')||'').indexOf(t)>-1;
+   var show=okc&&okt; c.hidden=!show; if(show)n++;
+  });
+  if(empty)empty.hidden=n>0;
+ }
+ chips.forEach(function(b){b.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});b.classList.add('on');cat=b.getAttribute('data-cat')||'';apply();});});
+ if(q)q.addEventListener('input',apply);
+ var pl=document.getElementById('vd-player'), v=document.getElementById('vd-video'), vt=document.getElementById('vd-vtitle');
+ document.addEventListener('click',function(e){
+  var t=e.target.closest('.vd-thumb'); if(t&&v){v.src=t.getAttribute('data-file');vt.textContent=t.getAttribute('data-title')||'';pl.hidden=false;v.play().catch(function(){});e.preventDefault();return;}
+  if(e.target.closest('.vd-x')||e.target===pl){if(v){v.pause();v.removeAttribute('src');v.load();}pl.hidden=true;}
+ });
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&v&&!pl.hidden){v.pause();v.removeAttribute('src');v.load();pl.hidden=true;}});
+})();
+</script>
 </body>
 </html>
