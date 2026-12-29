@@ -2,74 +2,197 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=573").catch(function(){})})}</script>
-<script src="js/pageface.js?v=568"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كل المقالات — مجاميع FRAC وتانك الرش وأمراض النبات | اجروتيك جروب</title>
-<meta name="description" content="مقالات اجروتيك جروب الزراعية: مجاميع المبيدات الفطرية وآليات تأثيرها والمقاومة، تانك الرش ومحلول الرش، وشرح أمراض النبات والآفات بالعامية. إعداد م. كريم ربيع.">
-<link rel="canonical" href="https://agrotech-diagnose.pages.dev/articles">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:type" content="article">
-<meta property="og:site_name" content="اجروتيك جروب">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="كل المقالات — مجاميع FRAC وتانك الرش وأمراض النبات | اجروتيك جروب">
-<meta property="og:description" content="مقالات اجروتيك جروب الزراعية: مجاميع المبيدات الفطرية وآليات تأثيرها والمقاومة، تانك الرش ومحلول الرش، وشرح أمراض النبات والآفات بالعامية. إعداد م. كريم ربيع.">
-<meta property="og:url" content="https://agrotech-diagnose.pages.dev/articles.html">
-<meta name="theme-color" content="#0b2e22">
-<link rel="manifest" href="/manifest.json?v=571">
-<link rel="icon" href="/favicon-2026.ico?v=571" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/icons/agrotech-32-2026.png?v=571">
-<meta name="apple-mobile-web-app-title" content="اجروتيك">
-<link rel="apple-touch-icon" sizes="180x180" href="/icons/agrotech-180-2026.png?v=571">
-<link rel="icon" type="image/svg+xml" href="/icons/agrotech-icon-2026.svg?v=571">
+<title>المقالات وتنبيهات الموسم — اجروتيك جروب</title>
+<meta name="description" content="85 مقال زراعي مبني على توصيات لجنة المبيدات وبيانات الموقع: تشخيص، مكافحة، جرعات، وتنبيهات الموسم.">
 <link rel="stylesheet" href="fonts/cairo.css?v=567">
-<link rel="stylesheet" href="styles.css?v=568">
 <style>
-#art-wrap{max-width:760px;margin:0 auto}
-.art-card{background:#fff;border:1px solid #dbe4dd;border-radius:18px;padding:18px 16px;box-shadow:0 6px 20px rgba(11,46,34,.06)}
-.art-date{color:#6b7f72;font-size:12.5px;font-weight:700;margin-bottom:6px}
-.art-title{font-size:23px;line-height:1.5;font-weight:900;color:#0b2e22;margin:0 0 10px}
-.art-chips{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px}
-.art-chips span{background:#eef4ef;color:#0b2e22;border:1px solid #d5e3d8;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700}
-.art-lead{font-size:16px;line-height:1.9;color:#20402f;background:#f6faf6;border-right:4px solid #c9a227;padding:11px 13px;border-radius:10px;margin:0 0 16px}
-.art-h{font-size:18px;font-weight:900;color:#0b2e22;margin:22px 0 8px;display:flex;align-items:center;gap:9px}
-.art-h::before{content:"";width:6px;height:19px;border-radius:3px;background:#c8a24a;display:inline-block}
-.art-p{font-size:15.5px;line-height:2;margin:0 0 12px;color:#1f2f26}
-.art-ul{margin:0 0 14px;padding:0 20px 0 0;font-size:15.5px;line-height:1.95;color:#1f2f26}
-.art-ul li{margin:0 0 6px}
-.art-tblwrap{overflow-x:auto;margin:6px 0 16px;border:1px solid #e2e9e3;border-radius:12px}
-.art-tbl{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
-.art-tbl caption{caption-side:top;text-align:right;font-weight:900;color:#0b2e22;font-size:13.5px;padding:10px 12px 6px}
-.art-tbl th{background:#0b2e22;color:#fff;padding:8px 10px;text-align:right;font-size:12.5px;font-weight:700}
-.art-tbl td{border-top:1px solid #e8eee9;padding:8px 10px;line-height:1.7;color:#2a3a2f;vertical-align:top}
-.art-tbl tbody tr:nth-child(even) td{background:#f7faf7}
-.art-note{font-size:12.5px;color:#6b7f72;line-height:1.85;margin:14px 0 0;border-top:1px dashed #dbe4dd;padding-top:10px}
-.art-links{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
-.art-links a{border:1px solid #cfdccf;background:#fff;color:#0b2e22;padding:8px 12px;border-radius:999px;font-size:13px;text-decoration:none;font-weight:700}
-.art-links a:hover{border-color:#2f6b45}
-.art-more{margin-top:22px}
-.art-more a{display:block;text-decoration:none;color:#0b2e22;background:#fff;border:1px solid #e2e9e3;border-radius:12px;padding:11px 12px;margin-bottom:8px;font-size:14px;line-height:1.6}
-.art-more a small{display:block;color:#6b7f72;font-size:11.5px;margin-top:3px}
+:root{--g:#1E4620;--g2:#2A5C2C;--o:#E8710A;--o2:#F5842B;--ink:#1B231D;--mut:#5F6B62;--ln:#E6EAE4;--cream:#F7F6F1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 
-.pg-wrap{max-width:820px;margin:0 auto}
-.pg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 12px}
-.pg-crops{display:none;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 18px}
-.pg-crops.on{display:grid}
-.pg-group{background:rgba(11,46,34,.08)}
-.pg-group.on{background:#0b2e22;color:#f4f1e6}
-.pg-btn{display:block;text-align:center;padding:12px 6px;border-radius:14px;background:rgba(244,241,230,.92);border:1px solid rgba(11,46,34,.14);color:#0b2e22;font-weight:700;font-size:13.5px;line-height:1.5;cursor:pointer;font-family:inherit}
-.pg-btn span{display:block;font-weight:400;font-size:10.5px;color:#6b7a72;margin-top:3px}
-.pg-group.on span{color:#c9d3cc}
-@media(max-width:520px){.pg-grid,.pg-crops{grid-template-columns:repeat(2,1fr)}}
-.ser-block{margin:0 0 22px}
-.ser-h{font-size:17px;font-weight:900;color:#0b2e22;margin:0 0 10px;display:flex;align-items:center;gap:9px}
-.ser-h::before{content:"";width:6px;height:19px;border-radius:3px;background:#c8a24a;display:inline-block}
+/* orange top bar */
+.tb{background:var(--o);color:#fff;font-size:12px}
+.tb .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:36px}
+.tb b{font-weight:700}
+.tb a{font-weight:800;white-space:nowrap;opacity:.95}
+.tb a:hover{opacity:1;text-decoration:underline}
+
+/* header */
+.hd{background:#fff;border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:40}
+.hd .row{display:flex;align-items:center;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
+.brand img{width:46px;height:46px;border-radius:50%;object-fit:cover}
+.brand b{display:block;font-size:16px;line-height:1.15;color:var(--g);font-weight:800}
+.brand i{display:block;font-style:normal;font-size:9.5px;letter-spacing:1.4px;color:#8FA88C;font-weight:700}
+.hd .tools{margin-inline-start:auto;display:flex;align-items:center;gap:8px}
+.icb{width:40px;height:40px;border-radius:50%;border:1px solid var(--ln);display:flex;align-items:center;justify-content:center;color:var(--g);background:#fff}
+.icb:hover{background:#F3F6F1}
+.cta{height:42px;padding:0 18px;border-radius:999px;background:var(--o);color:#fff;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:800}
+.cta:hover{background:#D9650A}
+
+/* nav */
+.nv{display:grid;grid-template-columns:repeat(8,auto);justify-content:start;gap:6px 22px;padding:0 0 10px;font-size:13.5px;font-weight:700;color:#33403A}
+.nv a{padding:6px 2px;border-bottom:2px solid transparent;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.nv a:hover{color:var(--g)}
+.nv a.on{color:var(--g);border-bottom-color:var(--o)}
+.nv .new{font-size:9.5px;font-weight:800;color:#fff;background:var(--o);border-radius:999px;padding:1px 6px}
+
+/* search */
+.srch{background:#fff;padding:0 0 14px}
+.srch form{display:flex;align-items:center;gap:8px;background:#F4F6F2;border:1px solid var(--ln);border-radius:999px;padding:6px 6px 6px 8px}
+.srch input{flex:1;border:0;background:transparent;font-family:inherit;font-size:13.5px;color:var(--ink);outline:none;padding:6px 4px}
+.srch button{width:38px;height:38px;border-radius:50%;border:0;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.srch button:hover{background:var(--g2)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#F1F6EC 0%,#F7F6F1 60%,#fff 100%)}
+.hero:before{content:"";position:absolute;inset-inline-start:-80px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(42,92,44,.13),rgba(42,92,44,0) 70%)}
+.hero .in{position:relative;padding:34px 0 30px;text-align:center}
+.badge{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;color:#3B5B2E;background:#E9F2E0;border:1px solid #D7E6C8;padding:7px 14px;border-radius:999px}
+.hero h1{font-size:44px;line-height:1.28;font-weight:800;letter-spacing:-.6px;margin-top:16px;color:#16281A}
+.hero h1 em{font-style:normal;display:block;color:var(--o)}
+.hero .lead{font-size:15px;line-height:1.95;color:#4A554C;margin:14px auto 0;max-width:60ch}
+.hero .btns{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap;justify-content:center}
+.b1{height:48px;padding:0 24px;border-radius:999px;background:var(--g);color:#fff;display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:800}
+.b1:hover{background:var(--g2)}
+.b2{height:48px;padding:0 22px;border-radius:999px;border:1.5px solid #CBD8C4;background:#fff;color:var(--g);display:inline-flex;align-items:center;gap:9px;font-size:14px;font-weight:800}
+.b2:hover{background:#F3F7F0}
+
+/* stats */
+.stats{background:#fff;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.st{display:flex;align-items:center;justify-content:center;gap:11px;padding:18px 8px;border-inline-start:1px solid var(--ln)}
+.st:first-child{border:0}
+.st .ic{width:40px;height:40px;border-radius:50%;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.st b{display:block;font-size:20px;font-weight:800;line-height:1.2}
+.st span{display:block;font-size:11.5px;color:var(--mut)}
+
+/* diagnosis card */
+.dg{padding:26px 0 40px;background:#fff}
+.dcard{position:relative;display:block;border-radius:18px;overflow:hidden;border:1px solid var(--ln);box-shadow:0 12px 30px rgba(30,70,32,.08)}
+.dcard img{width:100%;height:260px;object-fit:cover;object-position:center 45%}
+.dcard .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(12,26,13,.55) 0%,rgba(12,26,13,.15) 45%,rgba(12,26,13,0) 75%)}
+.dcard .top{position:absolute;inset-inline-end:16px;top:16px;display:flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 14px;box-shadow:0 8px 20px rgba(0,0,0,.14)}
+.dcard .top .ic{width:34px;height:34px;border-radius:9px;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center}
+.dcard .top b{display:block;font-size:13.5px;color:#16281A}
+.dcard .top span{display:block;font-size:11px;color:var(--mut)}
+.dcard .tag{position:absolute;inset-inline-start:16px;top:16px;background:var(--o);color:#fff;font-size:11.5px;font-weight:800;padding:6px 12px;border-radius:999px}
+
+/* footer */
+.ft{background:var(--g);color:#CFDCC9;padding:44px 0 0}
+.ft .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:26px}
+.ft .brand b{color:#fff}
+.ft .brand i{color:#8FA88C}
+.ft .slog{font-size:12.5px;line-height:1.9;color:#B9C9B5;margin-top:12px;max-width:34ch}
+.ft h4{font-size:13px;color:#fff;font-weight:800;margin-bottom:12px}
+.ft .col a{display:block;font-size:12.5px;color:#C6D3C2;padding:5px 0}
+.ft .col a:hover{color:#fff}
+.ft .bar{margin-top:30px;border-top:1px solid rgba(255,255,255,.14);padding:14px 0 18px;display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:11.5px;color:#A9BCA5}
+.ft .bar .links{display:flex;gap:16px}
+
+@media (max-width:1080px){
+  .nv{grid-template-columns:repeat(4,auto);gap:4px 16px;font-size:13px}
+  .hero h1{font-size:36px}
+  .ft .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  .tb{font-size:10.5px}
+  .tb .wrap{height:auto;padding:7px 20px;flex-wrap:wrap;gap:4px 10px;justify-content:center;text-align:center}
+  .hd .row{flex-wrap:wrap;gap:10px}
+  .brand b{font-size:14px}
+  .brand img{width:38px;height:38px}
+  .cta{height:38px;padding:0 14px;font-size:12px}
+  .icb{width:34px;height:34px}
+  .nv{grid-template-columns:repeat(3,1fr);gap:2px 10px;font-size:12.5px;padding-bottom:8px}
+  .nv a{border-bottom:0;padding:5px 0}
+  .nv a.on{color:var(--o)}
+  .hero .in{padding:24px 0 22px}
+  .hero h1{font-size:27px}
+  .hero .lead{font-size:13px;margin-top:10px}
+  .hero .btns{margin-top:18px;gap:8px;flex-direction:column;align-items:stretch}
+  .b1,.b2{height:44px;justify-content:center;font-size:13px}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .st{border-inline-start:0;justify-content:flex-start;padding:14px 10px}
+  .st:nth-child(even){border-inline-start:1px solid var(--ln)}
+  .st:nth-child(n+3){border-top:1px solid var(--ln)}
+  .st b{font-size:17px}
+  .dcard img{height:230px}
+  .ft .cols{grid-template-columns:1fr 1fr;gap:20px}
+  .ft .bar{flex-direction:column;align-items:flex-start}
+}
 .hg-band{position:absolute;top:0;inset-inline:0;height:156px;overflow:hidden;background:#0B2E22;z-index:0;-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 42%,rgba(0,0,0,.35) 72%,transparent 100%)}.hg-band img{width:100%;height:100%;object-fit:cover;display:block}.hg-band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,32,24,.34) 0%,rgba(6,32,24,.30) 55%,rgba(6,32,24,.72) 100%)}@media(max-width:1120px){.hg-band{height:150px}.hg-bar{width:94%;height:66px;border-radius:20px}}</style>
-<link rel="stylesheet" href="shop.css">
-<link rel="stylesheet" href="shell-fix.css">
-<link rel="stylesheet" href="shell.css?v=2">
-<link rel="stylesheet" href="home-header-v3.css?v=3">
-<link rel="stylesheet" href="hd-clear.css?v=3">
+<style>
+.pg{padding:26px 0 0}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mut);margin-bottom:14px}
+.crumb a:hover{color:var(--g)}
+.pgh{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.pgh h1{font-size:36px;font-weight:800;color:var(--g);line-height:1.25}
+.pgh .sub{font-size:18px;font-weight:800;color:var(--o);margin-top:4px}
+.pgh p{font-size:13.5px;color:var(--mut);margin-top:8px;max-width:70ch;line-height:1.9}
+.back{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:800;color:var(--g);white-space:nowrap;margin-top:6px}
+.def{display:grid;grid-template-columns:1fr 280px;gap:22px;border:1px solid var(--ln);border-radius:16px;padding:22px;background:#fff}
+.def h2{font-size:19px;font-weight:800;color:var(--g);margin-bottom:10px}
+.def p{font-size:13.5px;line-height:1.95;color:#3B4740}
+.pcard{border:1px solid var(--ln);border-radius:14px;padding:18px;text-align:center;background:#FBFCFA}
+.pcard img{width:140px;height:104px;border-radius:12px;object-fit:cover;object-position:center;background:#fff;border:1px solid var(--ln);padding:0;margin:0 auto 10px}
+.pcard b{display:block;font-size:15px;color:var(--g)}
+.pcard span{display:block;font-size:12px;color:var(--mut);margin-top:4px}
+.pcard .cv{display:inline-flex;margin-top:10px;font-size:12px;font-weight:800;color:var(--g);border:1px solid #DFEAD8;background:#F1F6EE;padding:6px 12px;border-radius:999px}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.mv .box{border:1px solid var(--ln);border-radius:14px;padding:18px;display:flex;gap:11px;background:#fff}
+.mv .ic{width:40px;height:40px;border-radius:50%;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.mv h3{font-size:15px;font-weight:800;margin-bottom:5px}
+.mv p{font-size:12.5px;line-height:1.9;color:var(--mut)}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.scard{border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;background:#fff;transition:.18s}
+.scard:hover{border-color:#CFDCC9;box-shadow:0 10px 24px rgba(30,70,32,.08);transform:translateY(-2px)}
+.scard>.ph{width:100%;height:150px;object-fit:cover}
+.scard .top{display:flex;align-items:center;gap:10px;padding:13px 16px 0}
+.scard .ic{width:40px;height:40px;border-radius:50%;background:#EEF4EA;color:#2A5C2C;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.scard h3{font-size:15px;font-weight:800}
+.scard .pill{font-size:11px;font-weight:800;color:#2A5C2C;background:#F1F6EE;border:1px solid #DFEAD8;padding:2px 9px;border-radius:999px;margin-inline-start:auto;white-space:nowrap}
+.scard p{font-size:12.5px;line-height:1.85;color:var(--mut);padding:7px 16px 0}
+.dbtn{display:inline-flex;align-items:center;gap:7px;height:34px;padding:0 14px;border-radius:999px;background:var(--g);color:#fff;font-size:12px;font-weight:800;margin:11px 16px 15px}
+.dbtn:hover{background:var(--g2)}
+.cta-bar{background:var(--g);border-radius:14px;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px;flex-wrap:wrap}
+.cta-bar b{color:#fff;font-size:16px;font-weight:800}
+.cta-bar .o{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;background:var(--o);color:#fff;font-size:13px;font-weight:800}
+.map{margin-top:14px;font-size:12px;color:var(--mut)}
+.map a{font-weight:800;color:var(--g)}
+@media (max-width:1080px){.def{grid-template-columns:1fr}.sgrid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){
+ .pgh h1{font-size:26px}.pgh .sub{font-size:15px}
+ .def{padding:16px}.mv{grid-template-columns:1fr}
+ .sgrid{grid-template-columns:1fr}.scard>.ph{height:165px}
+ .cta-bar{padding:16px;flex-direction:column;align-items:flex-start}
+}
+</style>
+<style>
+/* tidy pass: header links, cards, footer columns */
+.def h2{margin-bottom:8px}
+@media (min-width:761px){
+  .def{align-items:start}
+  .pcard{display:flex;flex-direction:column;justify-content:center}
+  .mv .box{align-items:flex-start}
+}
+@media (max-width:760px){
+  .nv{grid-template-columns:repeat(4,1fr);gap:6px;padding:0 0 10px}
+  .nv a{justify-content:center;text-align:center;background:#F4F8EE;border:1px solid #E6EEDD;border-radius:9px;padding:8px 3px;font-size:12px;white-space:nowrap}
+  .nv a.on{background:#FDF0E4;border-color:#F6D3B0;color:#B4550A}
+  .def{padding:16px;gap:14px}
+  .pcard{padding:14px}
+  .pcard img{width:112px;height:82px;margin-bottom:8px}
+  .mv{gap:10px}
+  .mv .box{padding:12px}
+  .ft .cols{grid-template-columns:1fr 1fr;gap:18px}
+  .ft .cols>div:first-child{grid-column:1/-1}
+}
+</style>
 <style>
 .agback{display:inline-flex;align-items:center;gap:5px;height:30px;padding:0 11px;margin:0 8px 0 0;border:1px solid rgba(30,70,32,.16);border-radius:999px;background:rgba(255,255,255,.92);color:#2A5C2C;font:inherit;font-size:12px;font-weight:800;cursor:pointer;line-height:1;flex:0 0 auto;transition:background .16s,border-color .16s,color .16s}
 .agback:hover,.agback:focus-visible{background:#F4F9EE;border-color:#C9D8BE;color:#1E4620;outline:none}
@@ -85,6 +208,7 @@ header.hd,header.hd-v3,.hd{position:sticky;top:0;z-index:120}
 /* شريط بحث واحد بس: نشيل صناديق البحث اللي جوه الصفحات */
 form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!important}
 </style><link rel="stylesheet" href="search-glass.css?v=1">
+<link rel="canonical" href="https://agrotech-diagnose.pages.dev/articles">
 <script>(function(){function L(){if(window.__agroGA)return;window.__agroGA=1;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-J0T9DHT8CJ';document.head.appendChild(s);}['scroll','pointerdown','keydown','touchstart'].forEach(function(e){window.addEventListener(e,L,{once:true,passive:true});});setTimeout(L,4000);})();</script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -92,9 +216,18 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   gtag('js', new Date());
   gtag('config', 'G-J0T9DHT8CJ');
 </script>
+<meta property="og:url" content="https://agrotech-diagnose.pages.dev/articles">
+<meta property="og:site_name" content="اجروتيك جروب">
 <meta property="og:image" content="https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg">
+<meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<!--seo-ld-auto--><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"كل المقالات — مجاميع FRAC وتانك الرش وأمراض النبات | اجروتيك جروب","name":"كل المقالات — مجاميع FRAC وتانك الرش وأمراض النبات | اجروتيك جروب","description":"مقالات اجروتيك جروب الزراعية: مجاميع المبيدات الفطرية وآليات تأثيرها والمقاومة، تانك الرش ومحلول الرش، وشرح أمراض النبات والآفات بالعامية. إعداد م. كريم ربيع.","url":"https://agrotech-diagnose.pages.dev/articles.html","inLanguage":"ar","author":{"@type":"Person","name":"م. كريم ربيع","jobTitle":"مهندس مكافحة آفات"},"publisher":{"@type":"Organization","name":"اجروتيك جروب","logo":{"@type":"ImageObject","url":"https://agrotech-diagnose.pages.dev/icons/agrotech-180-2026.png"}},"isPartOf":{"@id":"https://agrotech-diagnose.pages.dev/#website"},"image":"https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://agrotech-diagnose.pages.dev/"},{"@type":"ListItem","position":2,"name":"كل المقالات","item":"https://agrotech-diagnose.pages.dev/articles.html"}]}</script>
+<meta name="robots" content="index,follow,max-image-preview:large">
+<!--seo-ld-auto--><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"من نحن — اجروتيك جروب لتشخيص أمراض النبات ومكافحة الآفات","name":"من نحن — اجروتيك جروب لتشخيص أمراض النبات ومكافحة الآفات","description":"اجروتيك جروب: منصة زراعية مصرية لتشخيص أمراض النبات والآفات وجداول المستحضرات من توصيات لجنة المبيدات، بإعداد م. كريم ربيع مهندس مكافحة آفات.","url":"https://agrotech-diagnose.pages.dev/about.html","inLanguage":"ar","author":{"@type":"Person","name":"م. كريم ربيع","jobTitle":"مهندس مكافحة آفات"},"publisher":{"@type":"Organization","name":"اجروتيك جروب","logo":{"@type":"ImageObject","url":"https://agrotech-diagnose.pages.dev/icons/agrotech-180-2026.png"}},"isPartOf":{"@id":"https://agrotech-diagnose.pages.dev/#website"},"image":"https://agrotech-diagnose.pages.dev/icons/brand/og-image.jpg"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://agrotech-diagnose.pages.dev/"},{"@type":"ListItem","position":2,"name":"من نحن","item":"https://agrotech-diagnose.pages.dev/about.html"}]}</script>
+<style>
+.offer{margin:8px 0 0;padding-inline-start:18px;display:flex;flex-direction:column;gap:8px}
+.offer li{font-size:13px;line-height:1.9;color:#33403A}
+@media (max-width:640px){.offer li{font-size:12.5px}}
+</style>
 <style id="hg-css">header.hg{position:relative;z-index:5;padding:15px 0 0;font-family:'Cairo',system-ui,Tahoma,sans-serif;direction:rtl;background:transparent!important;box-shadow:none!important}
 .hg *{box-sizing:border-box}
 .hg a{text-decoration:none;display:inline-flex;align-items:center}
@@ -145,84 +278,7 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
   .hg-ic{width:36px;height:36px}
 }
 @media(max-width:420px){.hg-ln i{display:none}.hg-ln b{font-size:13px}}</style>
-<style id="aghero-css">
-.aghero{margin-top:0!important;padding-top:104px!important}
-
-/* ===== هيرو بصورة زي المرجع (IMG_5586) — بدل البلوك الأخضر السادة ===== */
-.hg-band{display:none!important}
-/*AGHERO-BG-UP*/
-.aghero{overflow:visible}
-.aghero-bg{top:-160px}
-.aghero-shade{top:-160px}
-.aghero{position:relative;margin-top:-99px;box-sizing:border-box;min-height:clamp(560px,40.3vw,720px);padding:150px 0 92px;overflow:hidden;display:flex;align-items:flex-end;background:#07281b;isolation:isolate}
-.aghero-bg{position:absolute;inset:0;z-index:0}
-.aghero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}
-.aghero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(270deg,rgba(3,22,15,.82) 0%,rgba(3,22,15,.56) 33%,rgba(3,22,15,.20) 62%,rgba(3,22,15,.06) 100%),linear-gradient(0deg,rgba(3,22,15,.60) 0%,rgba(3,22,15,.10) 40%,rgba(3,22,15,.16) 100%)}
-.aghero-in{position:relative;z-index:2;width:87%;max-width:1560px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;gap:44px;flex-wrap:wrap}
-.aghero-copy{max-width:660px;text-align:right}
-.aghero-badge{display:inline-flex;align-items:center;gap:9px;margin:0 0 18px;padding:8px 18px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.46);backdrop-filter:blur(12px) saturate(120%);-webkit-backdrop-filter:blur(12px) saturate(120%);color:#fff;font-size:13.5px;font-weight:800}
-.aghero-badge svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.aghero-t{margin:0 0 16px;font-size:clamp(30px,3.15vw,56px);line-height:1.18;font-weight:900;color:#fff;text-shadow:0 3px 22px rgba(0,0,0,.35)}
-.aghero-t em{font-style:normal;position:relative;display:inline-block;padding:0 2px;background:linear-gradient(180deg,#A6EC63,#3FB53A);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
-.aghero-ul{position:absolute;right:-6px;bottom:-4px;width:calc(100% + 12px);height:10px;overflow:visible;pointer-events:none}
-.aghero-p{margin:0 0 24px;font-size:16.5px;line-height:1.85;color:rgba(255,255,255,.95);max-width:560px;text-shadow:0 2px 12px rgba(0,0,0,.35)}
-.aghero-btns{display:flex;gap:12px;flex-wrap:wrap}
-.aghero-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:50px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:900;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease}
-.aghero-btn:hover{transform:translateY(-1px)}
-.aghero-btn.go{background:linear-gradient(180deg,#F3DCA4,#C8A24A 52%,#9E7A2B);color:#241A06;box-shadow:0 12px 26px rgba(70,50,5,.34),inset 0 1px 0 rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.45)}
-.aghero-btn.go svg{width:15px;height:15px;fill:none;stroke:#241A06;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
-.aghero-btn.glass{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.55);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.aghero-btn.glass .pl{width:23px;height:23px;border-radius:50%;border:1.6px solid rgba(255,255,255,.92);display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
-.aghero-btn.glass .pl svg{width:9px;height:9px;fill:#fff;stroke:none;margin-inline-start:1px}
-.aghero-stats{display:flex;gap:14px;flex-wrap:wrap}
-.agst{display:flex;align-items:center;gap:14px;padding:16px 20px;border-radius:20px;background:linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.40);backdrop-filter:blur(16px) saturate(125%);-webkit-backdrop-filter:blur(16px) saturate(125%);box-shadow:0 10px 26px rgba(0,0,0,.18)}
-.agst-t{display:flex;flex-direction:column;gap:2px;text-align:right}
-.agst-t b{font-size:26px;font-weight:900;color:#fff;line-height:1.1}
-.agst-t i{font-style:normal;font-size:12px;font-weight:700;color:rgba(255,255,255,.93)}
-.agst-ic{width:38px;height:38px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center}
-.agst-ic svg{width:34px;height:34px}
-.aghero-wave{position:absolute;left:0;right:0;bottom:-1px;z-index:2;line-height:0;pointer-events:none}
-.aghero-wave svg{width:100%;height:76px;display:block}
-@media(max-width:1120px){
-  .aghero{margin-top:-78px;min-height:0;padding:110px 0 80px}
-  .aghero-in{width:92%;gap:24px}
-  .aghero-t{font-size:30px}
-  .aghero-p{font-size:14.5px;margin-bottom:18px}
-  .aghero-btn{height:44px;padding:0 20px;font-size:13.5px}
-  .aghero-stats{gap:10px}
-  .agst{padding:12px 14px;border-radius:16px;gap:10px}
-  .agst-t b{font-size:20px}
-  .agst-t i{font-size:11px}
-  .agst-ic svg{width:26px;height:26px}
-  .aghero-wave svg{height:44px}
-}
-
-@media(max-width:640px){
-  .aghero{margin-top:0!important;padding:104px 0 112px!important;overflow:visible!important}
-  .aghero-bg{top:-150px!important}
-  .aghero-shade{top:-150px!important}
-  .qd-bar{position:relative;z-index:6}
-  body .qd-bar{background:transparent!important;border:0!important;box-shadow:none!important}
-  .aghero-in{z-index:3}
-  .aghero-in{flex-direction:column;align-items:stretch;gap:16px;width:94%}
-  .aghero-copy{max-width:100%}
-  .aghero-t{font-size:clamp(23px,7vw,30px)}
-  .aghero-p{max-width:100%;font-size:13.6px;line-height:1.85;margin:0 0 26px!important}
-  .aghero-btns{margin:0 0 4px}
-  .aghero-stats{margin-top:10px}
-  .aghero-t{margin-bottom:14px}
-  .aghero-badge{font-size:12px;padding:6px 14px;margin-bottom:12px}
-  .aghero-stats{flex-wrap:wrap;gap:8px;width:100%}
-  .agst{flex:1 1 calc(50% - 8px);min-width:0;padding:10px 12px;gap:8px;border-radius:14px}
-  .agst-t b{font-size:18px}
-  .agst-t i{font-size:10.5px}
-  .agst-ic{width:26px;height:26px}
-  .agst-ic svg{width:24px;height:24px}
-  .aghero-btn{height:42px;padding:0 16px;font-size:12.5px}
-}
-
-.aghero-cap{position:relative;z-index:4;margin:10px 0 0;font-size:11.5px;line-height:1.7;color:rgba(255,255,255,.78);max-width:560px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
-</style><style id="hg-logo-up">
+<style id="hg-logo-up">
 @media(min-width:1121px){
  .hg-bar{height:66px!important;gap:clamp(8px,.8vw,16px)!important}
  .hg-lm{height:clamp(26px,2.55vw,38px)!important}
@@ -245,12 +301,21 @@ form.csearch,.csearch,.page-search,.qsearch,.dsearch,.lib-search{display:none!im
  .hero-credit{font-size:9px!important;line-height:1.35!important}
 }
 </style>
-<style id="site-glass-css">
+<style id="ph-hero-css">
+.ph-hero{position:relative;background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;min-height:340px;display:flex;align-items:flex-end;padding:calc(var(--hd-h,120px) + 24px) 0 30px}
+.ph-hero .wrap{width:min(1100px,94vw);margin-inline:auto;position:relative;z-index:2;text-align:right}
+.ph-hero .bc{color:#fff!important;font-size:12.5px;font-weight:800;margin:0 0 10px;text-align:right;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.ph-hero .bc a{color:#fff!important;text-decoration:none}
+.ph-hero h1{color:#fff!important;font-size:34px;line-height:1.3;font-weight:900;margin:0 0 10px;text-align:right;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.ph-hero .ph-kick{display:inline-block;align-self:flex-start;margin:0 0 10px;font-size:12.5px;font-weight:800;color:#F4E6B8;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:4px 11px;border-radius:999px}
+.ph-hero .ph-lead{color:#E6F0E8!important;font-size:15px;line-height:1.9;margin:0;max-width:820px;text-align:right;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+@media(max-width:620px){.ph-hero{min-height:300px;padding:calc(var(--hd-h,110px) + 16px) 0 22px}.ph-hero h1{font-size:24px}.ph-hero .ph-lead{font-size:13px;line-height:1.85}}
+</style><style id="site-glass-css">
 .card,.calc-card,.box,.sec,.sl-row,.gal-card,.lnk,.cal-prod,.am-tr,.faq-item,.step{background:rgba(255,255,255,.60)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(16px) saturate(1.15);-webkit-backdrop-filter:blur(16px) saturate(1.15);box-shadow:0 8px 22px rgba(6,26,19,.08)!important}
 .btn-link,.chip,.faq-link{background:rgba(255,255,255,.55)!important;border:1px solid rgba(255,255,255,.85)!important;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:999px!important}
 </style><style id="gx-max-glass">
 body{background:#04140e!important}
-#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/heroes/wheat-opt.jpg') center/cover no-repeat;filter:none;transform:none}
+#gx-bg{position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,20,14,.26) 0%,rgba(4,20,14,.36) 45%,rgba(4,20,14,.46) 100%),url('images/heroes-sec/about.webp') center/cover no-repeat;filter:none;transform:none}
 body>*:not(#gx-bg):not(script):not(style){position:relative;z-index:1}
 .ct-row,.ct-rows,.card,.lnk,.bk,.calc-card,.sl-row,.gal-card,.am-tr,.box,.sec,.calc-out,.stat,.svc-card,.band-in,.thumb{background:rgba(255,255,255,.045)!important;border:1px solid rgba(255,255,255,.16)!important;backdrop-filter:blur(12px) saturate(1.25)!important;-webkit-backdrop-filter:blur(12px) saturate(1.25)!important;box-shadow:none!important}
 .ct-row[open]{background:rgba(255,255,255,.075)!important;border-color:rgba(255,255,255,.24)!important}
@@ -342,8 +407,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
 </head>
-<body class="hd-clear hd-gh hd-hero"><div id="gx-bg" aria-hidden="true"></div>
-<div class="shell-top">
+<body><div id="gx-bg" aria-hidden="true"></div>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
   <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
@@ -355,100 +419,90 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
     <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div>
-<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
+<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
-</div>
-<section class="aghero" aria-labelledby="aghero-t">
-  <div class="aghero-bg"><img src="images/home/sec-amrad.webp" alt="" width="1600" height="900" fetchpriority="high"></div>
-  <div class="aghero-shade" aria-hidden="true"></div>
-  <div class="aghero-in">
-    <div class="aghero-copy">
-      <p class="aghero-badge"><span>مقالات أجروتك</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></p>
-      <h1 class="aghero-t" id="aghero-t">شرح زراعي<br><em>بالعامية المصرية<svg class="aghero-ul" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 3.2 168 2.4 237 6.4" fill="none" stroke="#D9B65A" stroke-width="3.4" stroke-linecap="round"/></svg></em></h1>
-      <p class="aghero-p">كل مقال مبني على توصيات لجنة المبيدات وبيانات الموقع: تشخيص، وخطوات مكافحة، وجرعات مكتوبة بالأرقام.</p>
-      <div class="aghero-btns">
-        <a class="aghero-btn go" href="#list">اقرأ المقالات<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
-        <a class="aghero-btn glass" href="/library"><span>مكتبة الأمراض</span></a>
-      </div>
-    </div>
-    <div class="aghero-stats"><div class="agst"><span class="agst-t"><b>٨٥</b><i>مقال</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span></div><div class="agst"><span class="agst-t"><b>٦٨</b><i>محصول</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span></div><div class="agst"><span class="agst-t"><b>٢٢٦٩</b><i>بطاقة مرض</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/><path d="M12 15c0-2.6 1.9-4.7 4.7-4.7 0 2.6-1.9 4.7-4.7 4.7z"/><path d="M12 15c0-2.6-1.9-4.7-4.7-4.7 0 2.6 1.9 4.7 4.7 4.7z"/></svg></span></div></div>
-  <p class="aghero-cap">صورة: أعراض مرض على ورقة وثمرة — صورة من مكتبة الأمراض.</p>
+
+<section class="ph-hero ph-hero--img" style="background-image:linear-gradient(180deg,rgba(10,30,18,.18),rgba(10,30,18,.66)),url('images/heroes-sec/products.webp');background-position:center 45%"><div class="wrap"><div class="bc">الرئيسية/الخدمات</div><h1>الخدمات</h1><div class="ph-kick">من التشخيص للبرنامج</div><p class="ph-lead">كل خدمة على الموقع في مكان واحد: تشخيص، برنامج مكافحة، وبرامج الرش لكل محصول.</p></div></section>
+<main class="pg sv-page">
+ <div class="sv-hero">
+  <img class="sv-bg" src="images/heroes/chem-lab.jpg" alt="" width="1600" height="1000">
+  <div class="sv-scrim"></div>
+  <div class="wrap sv-hero-in">
+   <span class="sv-k">شرح زراعي بالعامية المصرية</span>
+   <h1 class="sv-h1">المقالات وتنبيهات الموسم</h1>
+   <p class="sv-tag">من الكتاب… إلى أرضك</p>
+   <p class="sv-sub">كل مقال مبني على توصيات لجنة المبيدات وبيانات الموقع: تشخيص، وخطوات مكافحة، وجرعات مكتوبة بالأرقام. مفيش رقم في أي مقال مش جاي من المصدر.</p>
+   <div class="sv-btns"><a class="sv-b1" href="#ar-list">اقرأ المقالات</a><a class="sv-b2" href="/disease-today">مرض اليوم</a></div>
   </div>
-  <div class="aghero-wave" aria-hidden="true"><svg viewBox="0 0 1440 76" preserveAspectRatio="none"><path d="M0 74C210 34 470 10 760 16c230 5 470 26 680 44" fill="none" stroke="#D9B65A" stroke-width="2.2" opacity=".85"/></svg></div>
-</section>
-
-
-<details class="hd-dayblk" id="dayblk">
-  <summary>
-    <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
-    <span class="tx"><i>مرض النهارده</i><b id="dotd-name">—</b></span>
-    <span class="more">الأعراض والمكافحة<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg></span>
-  </summary>
-  <div class="bd" id="dotd-body">
-    <p class="ld">بنجهّز أعراض المرض…</p>
-    <a id="dotd-link" class="go" href="/amrad">افتح صفحة المرض كاملة</a>
-  </div>
-</details>
-
-
-
-
-
-
-
-<main>
-
-
-
-
-<section style="padding:22px 0 40px"><div class="wrap"><div class="pg-wrap"><p class="pg-lead">85 مقال — <a href="/daily?v=567">المقال اليومي</a></p><div class="pg-grid"><button type="button" class="pg-btn pg-group" data-g="s0">مجاميع FRAC — آليات التأثير والمقاومة<span>11 مقال</span></button><button type="button" class="pg-btn pg-group" data-g="s1">تانك الرش ومحلول الرش<span>9 مقال</span></button><button type="button" class="pg-btn pg-group" data-g="s2">أمراض النبات والآفات<span>26 مقال</span></button><button type="button" class="pg-btn pg-group" data-g="s3">المكافحة الحيوية<span>9 مقال</span></button><button type="button" class="pg-btn pg-group" data-g="s4">فسيولوجيا النبات<span>1 مقال</span></button><button type="button" class="pg-btn pg-group" data-g="s5">التسميد<span>19 مقال</span></button><button type="button" class="pg-btn pg-group" data-g="s6">مقالات يومية من بيانات الموقع<span>10 مقال</span></button></div><div class="pg-crops" data-g="s0"><button type="button" class="pg-btn pg-crop" data-href="/article-frac1-benzimidazoles?v=568">مجاميع FRAC (1): البنزيميدازولات — مبيد بيوقف انقسام الفطر، ومقاومته بتيجي بسرعة<span>مبيدات فطرية · FRAC 1</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac2-dicarboximides?v=568">مجاميع FRAC (2): الديكاربوكسيميدات — مبيد بيضرب حساسية الفطر للملوحة والجفاف<span>مبيدات فطرية · FRAC 2</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac7-sdhi?v=568">مجاميع FRAC (7): SDHI — المجموعة اللي بتضرب مصنع الطاقة في الفطر<span>مبيدات فطرية · FRAC 7</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac11-strobilurins?v=568">مجاميع FRAC (11): الستروبيلورينات — موقع Qo وحكاية الطاقة<span>مبيدات فطرية · FRAC 11</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac17-fenhexamid?v=568">مجاميع FRAC (17): فينهيكساميد — ضربة في خط إنتاج الستيرولات<span>مبيدات فطرية · FRAC 17</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac40-caa?v=568">مجاميع FRAC (40): مثبطات CAA — إزاي بتوقف جدار الأووميسيتات<span>مبيدات فطرية · FRAC 40</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-cymoxanil-u27?v=568">سيموكسانيل (U27): الدوا اللي بيشتغل من جوه الورقة ٣–٥ أيام<span>مبيدات فطرية · FRAC U27</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-resistance-rotation?v=568">المقاومة والتدوير: ليه تغيير اسم المبيد مش تغيير للمجموعة<span>مبيدات فطرية · إدارة المقاومة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-hymexazol?v=568">هيمكسازول (FRAC 32): مبيد فطريات التربة اللي بيمشي مع الجذور<span>مبيدات فطرية · FRAC 32</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-famoxadone?v=568">فاموكسادون (FRAC 11): وقائي على البياض الزغبي واللفحات<span>مبيدات فطرية · FRAC 11</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac3-triazoles?v=568">مجاميع FRAC (3): التريازولات (DMI) — مثبطات نزع الميثيل من الستيرولات<span>مبيدات فطرية · FRAC 3</span></button></div><div class="pg-crops" data-g="s1"><button type="button" class="pg-btn pg-crop" data-href="/article-spray-conscience?v=568">الضمير المهني في المكافحة: قبل ما تختار المبيد أصلًا<span>مكافحة · أساسيات الرش</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-spray-success-factors?v=568">إيه اللي بيحدد نجاح الرشة؟ عشر عوامل غير المبيد نفسه<span>مكافحة · أساسيات الرش</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-spray-ph-basics?v=568">pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف<span>مكافحة · pH محلول الرش</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-spray-ph-tables?v=568">جداول pH: العناصر والمبيدات — الرقم اللي كل مادة بتحبه<span>مكافحة · pH محلول الرش</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-spray-mixing-order?v=568">ترتيب الخلط داخل تانك الرش: من المية لآخر السماد<span>مكافحة · خلط المبيدات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-water-hardness?v=568">عسر المياه: العدو الخفي للرش والتسميد<span>مكافحة · جودة مياه الرش</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-spray-absorption?v=568">امتصاص محلول الرش: إيه اللي بيخلي الورقة تاخد المادة فعلًا<span>مكافحة · امتصاص المحلول</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-fungicide-max?v=568">أقصى استفادة من المبيدات الفطرية: من التشخيص للبرنامج<span>مبيدات فطرية · برنامج المكافحة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-spray-checklist?v=568">تشيك ليست الرش: قبل وأثناء وبعد — ومعاها ١٦ معلومة عملية<span>مكافحة · تشيك ليست الرش</span></button></div><div class="pg-crops" data-g="s2"><button type="button" class="pg-btn pg-crop" data-href="/article-fungi-taxonomy?v=568">تقسيم الفطريات واختيار المادة الفعالة: ليه نوع المسبب بيحدد المبيد<span>أمراض · تشخيص</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-fungal-cell-wall?v=568">جدار الفطر: أول خط دفاع وأول هدف للمبيد<span>أمراض · جدار الفطر</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-frac9-anilino-pyrimidines?v=568">FRAC 9: الأنيلينوبيريميدينات وإزاي بتوقف الفطر<span>أمراض · مجموعات المبيدات الفطرية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-copper-compounds?v=568">مركبات النحاس: الفرق بين غير العضوية والمعقدة وامتى تستخدم كل واحدة<span>أمراض · مبيدات فطرية وبكتيرية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-downy-mildew-actives?v=568">البياض الزغبي: أقوى مجموعات المواد اللي بتشتغل عليه<span>أمراض · البياض الزغبي</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-strobilurin-greening?v=568">التأثير الأخضر: ليه الورقة بتبقى أغمق بعد رشة استروبيلين<span>أمراض · فسيولوجيا ومبيدات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-insecticide-acaricide-groups?v=568">مبيدات الحشرات والأكاروس: جدول يفرق بين المجموعات قبل ما تشتري<span>آفات · مبيدات حشرية وأكاروسية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-meti-respiration-inhibitors?v=568">مثبطات التنفس METI: المجموعة اللي بتوقف طاقة الأكاروس<span>آفات · مبيدات أكاروسية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-botrytis-actives?v=568">البوتريتس: المواد الفعالة اللي بتشتغل عليه<span>أمراض · العفن الرمادي</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-phosphite-mechanisms?v=568">إزاي الفوسفيت بيوقف المسبب: أربع آليات في نفس الوقت<span>أمراض · فوسفيت</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-disease-program-steps?v=568">برنامج مكافحة أي مرض نباتي: خمس خطوات قبل ما تفتح عبوة<span>أمراض · برامج مكافحة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-lepidoptera-actives?v=568">أقوى المواد المتخصصة ضد حرشفيات الأجنحة (الديدان)<span>آفات · حرشفيات الأجنحة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-lepidoptera-program?v=568">مكافحة الديدان بكفاءة: عشر قواعد ومنظمات النمو<span>آفات · حرشفيات الأجنحة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-whitefly-biotype-actives?v=568">الذبابة البيضاء: المواد اللي بتأثر على جنس B وجنس Q<span>آفات · الذبابة البيضاء</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-aphid-actives?v=568">المواد الفعالة على المن: مين الأقوى ومين الأضعف<span>آفات · المن</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-leafminer-actives-cucumber?v=568">صانعات الأنفاق في الخيار: ١٤ مادة فعالة بتشتغل عليها<span>خيار · صانعات الأنفاق</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-acaricide-program-3sprays?v=568">برنامج الأكاروسات والعناكب: تلات رشات بتدوير المجموعات<span>آفات · الأكاروسات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-root-rot-classification?v=568">تقسيم أعفان الجذور: طبيعة العفن والحرارة ومكان الإصابة<span>أمراض · أعفان الجذور</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-acaricides-2025-groups?v=568">المبيدات الأكاروسية: المجموعات وآلية العمل لكل مادة<span>آفات · الأكاروسات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-root-rot-mixtures?v=568">أقوى الخلطات لكل مسبب من أعفان الجذور<span>أمراض · أعفان الجذور</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-tuta-program?v=568">برنامج مكافحة الحلم الدودي: خلطات الشغل ودور الزنك<span>طماطم · توتا أبسليوتا</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-pathogen-distribution-field?v=568">توزيع المسبب المرضي في الحقل: شكل الإصابة بيقولك المسبب إيه<span>أمراض · تشخيص</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-thrips-actives?v=568">مكافحة التربس: المواد الفعالة وآلياتها والخلطات المجربة<span>آفات · التربس</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-jassid-mixtures?v=568">الجاسيد (نطاطات الأوراق): أفضل الخلطات والمواد حسب الطور<span>آفات · الجاسيد</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-jassid-new-actives?v=568">إضافات حديثة لمكافحة الجاسيد: سبع مواد بجرعاتها<span>آفات · الجاسيد</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-scale-insects-control?v=568">الحشرة القشرية: المواد الفعالة وقواعد الرش اللي بتفرق<span>آفات · الحشرات القشرية</span></button></div><div class="pg-crops" data-g="s3"><button type="button" class="pg-btn pg-crop" data-href="/article-trichoderma?v=568">الترايكوديرما: فطر نافع في التربة — السلالات، الشغل، وأسباب الفشل<span>مكافحة حيوية · ترايكوديرما</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-biocontrol-bacteria?v=568">البكتيريا النافعة في المكافحة الحيوية: باسيلس وبسيدوموناس وستربتوميسيس<span>مكافحة حيوية · بكتيريا نافعة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-bacillus-thuringiensis?v=568">Bacillus thuringiensis (Bt): السلالة والسم هي اللي بتحدد الحشرة<span>مكافحة حيوية · Bt</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-biopesticides-map?v=568">المبيدات الحيوية: خريطة المجموعات وإزاي تختار من بينها<span>مكافحة حيوية · مبيدات حيوية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-biocontrol-fungi?v=568">الفطريات النافعة غير الترايكوديرما: خمسة فطريات بتشتغل بطرق مختلفة<span>مكافحة حيوية · فطريات نافعة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-fungal-antibiotics?v=568">المضادات الحيوية الفطرية: فاليدوكسيل أمين A وبلاستيسيدين A<span>مكافحة حيوية · مضادات حيوية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-natamycin?v=568">ناتاميسين: مبيد حيوي لما بعد الحصاد — إزاي بيضرب الغشاء<span>مكافحة حيوية · ناتاميسين</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-lipopeptides?v=568">الليبوببتيدات الحيوية: إيتورين وسيرفاكتين وفينجيسين<span>مكافحة حيوية · ليبوببتيدات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-biocontrol-enzymes?v=568">الإنزيمات والنواتج الحيوية: كيتينيز وجلوكانيز ونواتج الخمائر والأحماض العضوية<span>مكافحة حيوية · إنزيمات حيوية</span></button></div><div class="pg-crops" data-g="s4"><button type="button" class="pg-btn pg-crop" data-href="/article-heat-stress?v=568">الإجهاد الحراري في النبات: إزاي بيعيد برمجة نفسه للبقاء<span>فسيولوجيا · الإجهاد الحراري</span></button></div><div class="pg-crops" data-g="s5"><button type="button" class="pg-btn pg-crop" data-href="/article-urea?v=568">اليوريا: ٤٦٪ نيتروجين — إزاي تستخدمها صح وإمتى تضر<span>تسميد · اليوريا</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-ammonium-nitrate?v=568">نترات النشادر: نص نترات ونص أمونيوم — وليه بتتفوق على اليوريا في القلوي والحر<span>تسميد · نترات النشادر</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-potassium-forms?v=568">أشكال البوتاسيوم: سلفات ونترات وسترات — إمتى تختار إيه<span>تسميد · البوتاسيوم</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-phosphorus-sources?v=568">الفوسفور: الماب والداب وحامض الفوسفوريك — إمتى تختار إيه<span>تسميد · الفوسفور</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-calcium?v=568">الكالسيوم: عنصر الجدار والعقد — ولذلك ليه قواعد خلط صارمة<span>تسميد · الكالسيوم</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-magnesium?v=568">الماغنسيوم: قلب الكلوروفيل — وليه البوتاسيوم الزيادة بيسرقه<span>تسميد · الماغنسيوم</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-micronutrients?v=568">العناصر الصغرى: حديد وزنك ومنجنيز ونحاس وبورون — فين تظهر الأعراض وإزاي تختار الصورة<span>تسميد · عناصر صغرى</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-fertilizer-compatibility?v=568">خلط وتوافق الأسمدة: القواعد اللي تمنع الرواسب وانسداد الشبكة<span>تسميد · خلط الأسمدة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-deficiency-diagnosis?v=568">ليه أعراض النقص بتظهر وعنصر موجود في التربة؟<span>تسميد · تشخيص النقص</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-units-conversion?v=568">تحويل الصيغ: إزاي تقرا نسبة السماد على إنها عنصر صافي<span>تسميد · حساب الوحدات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-salt-index?v=568">الدليل الملحي: ليه اختيار السماد في الأراضي الملحية مش بالأقل رقمًا<span>تسميد · الملوحة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-nitrogen-fruit-trees?v=568">النيتروجين في أشجار الفاكهة: من النمو الخضري للمحصول<span>تسميد · النيتروجين</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-humic-acid?v=568">الهيوميك: ليه مينفعش يترش على الورق وإزاي تستخدمه صح<span>تسميد · محسنات التربة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-fulvic-acid?v=568">الفولفيك أسيد: الفرق بينه وبين الهيوميك وإمتى يبقى مفيد<span>تسميد · محسنات التربة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-amino-acids-plant?v=568">الأحماض الأمينية جوه النبات: كل حمض ووظيفته<span>تسميد · تغذية النبات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-phosphite-plant?v=568">الفوسفيت: مش فوسفات… وإيه اللي بيعمله جوه النبات<span>تسميد · تغذية وحماية</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-organic-acids?v=568">الأحماض العضوية: الفرق بينها في الوزن الجزيئي وقدرتها على الارتباط بالعناصر<span>تسميد · محسنات ومخلبيات</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-ammonium-vs-nitrate?v=568">الأمونيوم والنترات: الفرق في سلوك كل واحد في الأرض والنبات<span>تسميد · نيتروجين</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-foliar-fertilizer-rates?v=568">تركيزات الأسمدة للرش الورقي: جدول الجرام لكل لتر<span>تسميد · رش ورقي</span></button></div><div class="pg-crops" data-g="s6"><button type="button" class="pg-btn pg-crop" data-href="/article-tomato-whitefly?v=568">الذبابة البيضاء في الطماطم: إزاي تعرفها قبل ما الوباء ينتشر<span>الطماطم · الذبابة البيضاء</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-tomato-tuta?v=568">توتا أبسليوتا: الدودة اللي بتخرم الورقة وتسيبها زي الشاشة<span>الطماطم · توتا أبسليوتا</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-tomato-powdery?v=568">البياض الدقيقي في الطماطم: المسحوق الأبيض اللي بيوقف النمو<span>الطماطم · البياض الدقيقي</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-tomato-spidermite?v=568">العنكبوت الأحمر في الطماطم: ليه بيظهر في عز الحر<span>الطماطم · العنكبوت الأحمر</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-potato-lateblight?v=568">اللفحة في البطاطس: الفرق بين اللفحة المبكرة والمتأخرة<span>البطاطس · اللفحة المبكرة</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-potato-blackscurf?v=568">القشرة السوداء في البطاطس: مرض التربة اللي بيبان على الدرنة<span>البطاطس · القشرة السوداء</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-potato-tubermoth?v=568">دودة درنات البطاطس: الخطر اللي بيدخل المخزن معاك<span>البطاطس · دودة درنات البطاطس</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-cucumber-aphid?v=568">المن في الخيار: الحشرة الصغيرة اللي بتلوي القمم<span>الخيار · المن</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-cucumber-leafminer?v=568">صانعات الأنفاق في الخيار: الخطوط البيضاء على الورقة<span>الخيار · صانعات الأنفاق</span></button><button type="button" class="pg-btn pg-crop" data-href="/article-cucumber-rootrot?v=568">أعفان الجذور في الخيار: النبات بيدبل وهو لسه أخضر<span>الخيار · أعفان الجذور وموت البادرات</span></button></div></div></div></section><script>
-(function(){
-  var groups=document.querySelectorAll('.pg-group');
-  function closeAll(){document.querySelectorAll('.pg-crops').forEach(function(c){c.classList.remove('on')});groups.forEach(function(g){g.classList.remove('on')});}
-  groups.forEach(function(g){
-    g.addEventListener('click',function(){
-      var id=g.getAttribute('data-g'), box=document.querySelector('.pg-crops[data-g="'+id+'"]');
-      var open=box.classList.contains('on');
-      closeAll();
-      if(!open){box.classList.add('on');g.classList.add('on');try{box.scrollIntoView({block:'nearest',behavior:'smooth'})}catch(e){}}
-    });
-  });
-  document.querySelectorAll('.pg-crop').forEach(function(b){
-    b.addEventListener('click',function(){ var u=b.getAttribute('data-href'); if(u) location.href=u; });
-  });
-})();
-</script>
-</main>
-<footer class="ft">
+ </div>
+ <section class="sv-sec">
   <div class="wrap">
-    <div class="brandcol">
-      <div class="brandline"><img src="images/brand/logo-2026-mark-160.png" alt="" width="800" height="800"><div><b>اجروتيك جروب</b><div style="font-size:11px; letter-spacing:.14em; opacity:.8">AGROTECH GROUP</div></div></div>
-      <p class="slogan">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
-    </div>
-    <div><h3>أقسام الموقع</h3><a href="/crops">المحاصيل</a><a href="/amrad">الأمراض</a><a href="/weeds">الحشائش</a><a href="/actives">المستحضرات</a><a href="/articles">المكتبة</a></div>
-    <div><h3>تواصل</h3><a href="https://wa.me/201101871185" rel="noopener">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="/about">م. كريم ربيع</a><a href="/contact">تواصل معنا</a><a href="/diagnose">خطوات التشخيص</a></div>
+   <span class="sv-k2">المكتبة المعرفية</span>
+   <h2 class="sv-h2">85 مقال منشور</h2>
+   <p class="sv-ssub">مبيدات فطرية 12 · مكافحة 8 · أمراض 12 · آفات 12 · خيار 1 · طماطم 1 · مكافحة حيوية 9 · فسيولوجيا 1 · تسميد 19 · الطماطم 4 · البطاطس 3 · الخيار 3</p>
+   <div class="sv-grid" id="ar-list" style="margin-top:14px"><article class="sv-c"><h3><a href="/article-frac1-benzimidazoles" style="color:#fff;text-decoration:none">مجاميع FRAC (1): البنزيميدازولات — مبيد بيوقف انقسام الفطر، ومقاومته بتيجي بسرعة</a></h3><p>مبيدات فطرية · FRAC 1</p><a class="sv-go" href="/article-frac1-benzimidazoles">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac2-dicarboximides" style="color:#fff;text-decoration:none">مجاميع FRAC (2): الديكاربوكسيميدات — مبيد بيضرب حساسية الفطر للملوحة والجفاف</a></h3><p>مبيدات فطرية · FRAC 2</p><a class="sv-go" href="/article-frac2-dicarboximides">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac7-sdhi" style="color:#fff;text-decoration:none">مجاميع FRAC (7): SDHI — المجموعة اللي بتضرب مصنع الطاقة في الفطر</a></h3><p>مبيدات فطرية · FRAC 7</p><a class="sv-go" href="/article-frac7-sdhi">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac11-strobilurins" style="color:#fff;text-decoration:none">مجاميع FRAC (11): الستروبيلورينات — موقع Qo وحكاية الطاقة</a></h3><p>مبيدات فطرية · FRAC 11</p><a class="sv-go" href="/article-frac11-strobilurins">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac17-fenhexamid" style="color:#fff;text-decoration:none">مجاميع FRAC (17): فينهيكساميد — ضربة في خط إنتاج الستيرولات</a></h3><p>مبيدات فطرية · FRAC 17</p><a class="sv-go" href="/article-frac17-fenhexamid">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac40-caa" style="color:#fff;text-decoration:none">مجاميع FRAC (40): مثبطات CAA — إزاي بتوقف جدار الأووميسيتات</a></h3><p>مبيدات فطرية · FRAC 40</p><a class="sv-go" href="/article-frac40-caa">اقرأ</a></article><article class="sv-c"><h3><a href="/article-cymoxanil-u27" style="color:#fff;text-decoration:none">سيموكسانيل (U27): الدوا اللي بيشتغل من جوه الورقة ٣–٥ أيام</a></h3><p>مبيدات فطرية · FRAC U27</p><a class="sv-go" href="/article-cymoxanil-u27">اقرأ</a></article><article class="sv-c"><h3><a href="/article-resistance-rotation" style="color:#fff;text-decoration:none">المقاومة والتدوير: ليه تغيير اسم المبيد مش تغيير للمجموعة</a></h3><p>مبيدات فطرية · إدارة المقاومة</p><a class="sv-go" href="/article-resistance-rotation">اقرأ</a></article><article class="sv-c"><h3><a href="/article-hymexazol" style="color:#fff;text-decoration:none">هيمكسازول (FRAC 32): مبيد فطريات التربة اللي بيمشي مع الجذور</a></h3><p>مبيدات فطرية · FRAC 32</p><a class="sv-go" href="/article-hymexazol">اقرأ</a></article><article class="sv-c"><h3><a href="/article-famoxadone" style="color:#fff;text-decoration:none">فاموكسادون (FRAC 11): وقائي على البياض الزغبي واللفحات</a></h3><p>مبيدات فطرية · FRAC 11</p><a class="sv-go" href="/article-famoxadone">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac3-triazoles" style="color:#fff;text-decoration:none">مجاميع FRAC (3): التريازولات (DMI) — مثبطات نزع الميثيل من الستيرولات</a></h3><p>مبيدات فطرية · FRAC 3</p><a class="sv-go" href="/article-frac3-triazoles">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-conscience" style="color:#fff;text-decoration:none">الضمير المهني في المكافحة: قبل ما تختار المبيد أصلًا</a></h3><p>مكافحة · أساسيات الرش</p><a class="sv-go" href="/article-spray-conscience">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-success-factors" style="color:#fff;text-decoration:none">إيه اللي بيحدد نجاح الرشة؟ عشر عوامل غير المبيد نفسه</a></h3><p>مكافحة · أساسيات الرش</p><a class="sv-go" href="/article-spray-success-factors">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-ph-basics" style="color:#fff;text-decoration:none">pH محلول الرش: يعني إيه، وليه رشتك بتفشل من غير ما تعرف</a></h3><p>مكافحة · pH محلول الرش</p><a class="sv-go" href="/article-spray-ph-basics">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-ph-tables" style="color:#fff;text-decoration:none">جداول pH: العناصر والمبيدات — الرقم اللي كل مادة بتحبه</a></h3><p>مكافحة · pH محلول الرش</p><a class="sv-go" href="/article-spray-ph-tables">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-mixing-order" style="color:#fff;text-decoration:none">ترتيب الخلط داخل تانك الرش: من المية لآخر السماد</a></h3><p>مكافحة · خلط المبيدات</p><a class="sv-go" href="/article-spray-mixing-order">اقرأ</a></article><article class="sv-c"><h3><a href="/article-water-hardness" style="color:#fff;text-decoration:none">عسر المياه: العدو الخفي للرش والتسميد</a></h3><p>مكافحة · جودة مياه الرش</p><a class="sv-go" href="/article-water-hardness">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-absorption" style="color:#fff;text-decoration:none">امتصاص محلول الرش: إيه اللي بيخلي الورقة تاخد المادة فعلًا</a></h3><p>مكافحة · امتصاص المحلول</p><a class="sv-go" href="/article-spray-absorption">اقرأ</a></article><article class="sv-c"><h3><a href="/article-fungicide-max" style="color:#fff;text-decoration:none">أقصى استفادة من المبيدات الفطرية: من التشخيص للبرنامج</a></h3><p>مبيدات فطرية · برنامج المكافحة</p><a class="sv-go" href="/article-fungicide-max">اقرأ</a></article><article class="sv-c"><h3><a href="/article-spray-checklist" style="color:#fff;text-decoration:none">تشيك ليست الرش: قبل وأثناء وبعد — ومعاها ١٦ معلومة عملية</a></h3><p>مكافحة · تشيك ليست الرش</p><a class="sv-go" href="/article-spray-checklist">اقرأ</a></article><article class="sv-c"><h3><a href="/article-fungi-taxonomy" style="color:#fff;text-decoration:none">تقسيم الفطريات واختيار المادة الفعالة: ليه نوع المسبب بيحدد المبيد</a></h3><p>أمراض · تشخيص</p><a class="sv-go" href="/article-fungi-taxonomy">اقرأ</a></article><article class="sv-c"><h3><a href="/article-fungal-cell-wall" style="color:#fff;text-decoration:none">جدار الفطر: أول خط دفاع وأول هدف للمبيد</a></h3><p>أمراض · جدار الفطر</p><a class="sv-go" href="/article-fungal-cell-wall">اقرأ</a></article><article class="sv-c"><h3><a href="/article-frac9-anilino-pyrimidines" style="color:#fff;text-decoration:none">FRAC 9: الأنيلينوبيريميدينات وإزاي بتوقف الفطر</a></h3><p>أمراض · مجموعات المبيدات الفطرية</p><a class="sv-go" href="/article-frac9-anilino-pyrimidines">اقرأ</a></article><article class="sv-c"><h3><a href="/article-copper-compounds" style="color:#fff;text-decoration:none">مركبات النحاس: الفرق بين غير العضوية والمعقدة وامتى تستخدم كل واحدة</a></h3><p>أمراض · مبيدات فطرية وبكتيرية</p><a class="sv-go" href="/article-copper-compounds">اقرأ</a></article><article class="sv-c"><h3><a href="/article-downy-mildew-actives" style="color:#fff;text-decoration:none">البياض الزغبي: أقوى مجموعات المواد اللي بتشتغل عليه</a></h3><p>أمراض · البياض الزغبي</p><a class="sv-go" href="/article-downy-mildew-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-strobilurin-greening" style="color:#fff;text-decoration:none">التأثير الأخضر: ليه الورقة بتبقى أغمق بعد رشة استروبيلين</a></h3><p>أمراض · فسيولوجيا ومبيدات</p><a class="sv-go" href="/article-strobilurin-greening">اقرأ</a></article><article class="sv-c"><h3><a href="/article-insecticide-acaricide-groups" style="color:#fff;text-decoration:none">مبيدات الحشرات والأكاروس: جدول يفرق بين المجموعات قبل ما تشتري</a></h3><p>آفات · مبيدات حشرية وأكاروسية</p><a class="sv-go" href="/article-insecticide-acaricide-groups">اقرأ</a></article><article class="sv-c"><h3><a href="/article-meti-respiration-inhibitors" style="color:#fff;text-decoration:none">مثبطات التنفس METI: المجموعة اللي بتوقف طاقة الأكاروس</a></h3><p>آفات · مبيدات أكاروسية</p><a class="sv-go" href="/article-meti-respiration-inhibitors">اقرأ</a></article><article class="sv-c"><h3><a href="/article-botrytis-actives" style="color:#fff;text-decoration:none">البوتريتس: المواد الفعالة اللي بتشتغل عليه</a></h3><p>أمراض · العفن الرمادي</p><a class="sv-go" href="/article-botrytis-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-phosphite-mechanisms" style="color:#fff;text-decoration:none">إزاي الفوسفيت بيوقف المسبب: أربع آليات في نفس الوقت</a></h3><p>أمراض · فوسفيت</p><a class="sv-go" href="/article-phosphite-mechanisms">اقرأ</a></article><article class="sv-c"><h3><a href="/article-disease-program-steps" style="color:#fff;text-decoration:none">برنامج مكافحة أي مرض نباتي: خمس خطوات قبل ما تفتح عبوة</a></h3><p>أمراض · برامج مكافحة</p><a class="sv-go" href="/article-disease-program-steps">اقرأ</a></article><article class="sv-c"><h3><a href="/article-lepidoptera-actives" style="color:#fff;text-decoration:none">أقوى المواد المتخصصة ضد حرشفيات الأجنحة (الديدان)</a></h3><p>آفات · حرشفيات الأجنحة</p><a class="sv-go" href="/article-lepidoptera-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-lepidoptera-program" style="color:#fff;text-decoration:none">مكافحة الديدان بكفاءة: عشر قواعد ومنظمات النمو</a></h3><p>آفات · حرشفيات الأجنحة</p><a class="sv-go" href="/article-lepidoptera-program">اقرأ</a></article><article class="sv-c"><h3><a href="/article-whitefly-biotype-actives" style="color:#fff;text-decoration:none">الذبابة البيضاء: المواد اللي بتأثر على جنس B وجنس Q</a></h3><p>آفات · الذبابة البيضاء</p><a class="sv-go" href="/article-whitefly-biotype-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-aphid-actives" style="color:#fff;text-decoration:none">المواد الفعالة على المن: مين الأقوى ومين الأضعف</a></h3><p>آفات · المن</p><a class="sv-go" href="/article-aphid-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-leafminer-actives-cucumber" style="color:#fff;text-decoration:none">صانعات الأنفاق في الخيار: ١٤ مادة فعالة بتشتغل عليها</a></h3><p>خيار · صانعات الأنفاق</p><a class="sv-go" href="/article-leafminer-actives-cucumber">اقرأ</a></article><article class="sv-c"><h3><a href="/article-acaricide-program-3sprays" style="color:#fff;text-decoration:none">برنامج الأكاروسات والعناكب: تلات رشات بتدوير المجموعات</a></h3><p>آفات · الأكاروسات</p><a class="sv-go" href="/article-acaricide-program-3sprays">اقرأ</a></article><article class="sv-c"><h3><a href="/article-root-rot-classification" style="color:#fff;text-decoration:none">تقسيم أعفان الجذور: طبيعة العفن والحرارة ومكان الإصابة</a></h3><p>أمراض · أعفان الجذور</p><a class="sv-go" href="/article-root-rot-classification">اقرأ</a></article><article class="sv-c"><h3><a href="/article-acaricides-2025-groups" style="color:#fff;text-decoration:none">المبيدات الأكاروسية: المجموعات وآلية العمل لكل مادة</a></h3><p>آفات · الأكاروسات</p><a class="sv-go" href="/article-acaricides-2025-groups">اقرأ</a></article><article class="sv-c"><h3><a href="/article-root-rot-mixtures" style="color:#fff;text-decoration:none">أقوى الخلطات لكل مسبب من أعفان الجذور</a></h3><p>أمراض · أعفان الجذور</p><a class="sv-go" href="/article-root-rot-mixtures">اقرأ</a></article><article class="sv-c"><h3><a href="/article-tuta-program" style="color:#fff;text-decoration:none">برنامج مكافحة الحلم الدودي: خلطات الشغل ودور الزنك</a></h3><p>طماطم · توتا أبسليوتا</p><a class="sv-go" href="/article-tuta-program">اقرأ</a></article><article class="sv-c"><h3><a href="/article-pathogen-distribution-field" style="color:#fff;text-decoration:none">توزيع المسبب المرضي في الحقل: شكل الإصابة بيقولك المسبب إيه</a></h3><p>أمراض · تشخيص</p><a class="sv-go" href="/article-pathogen-distribution-field">اقرأ</a></article><article class="sv-c"><h3><a href="/article-thrips-actives" style="color:#fff;text-decoration:none">مكافحة التربس: المواد الفعالة وآلياتها والخلطات المجربة</a></h3><p>آفات · التربس</p><a class="sv-go" href="/article-thrips-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-jassid-mixtures" style="color:#fff;text-decoration:none">الجاسيد (نطاطات الأوراق): أفضل الخلطات والمواد حسب الطور</a></h3><p>آفات · الجاسيد</p><a class="sv-go" href="/article-jassid-mixtures">اقرأ</a></article><article class="sv-c"><h3><a href="/article-jassid-new-actives" style="color:#fff;text-decoration:none">إضافات حديثة لمكافحة الجاسيد: سبع مواد بجرعاتها</a></h3><p>آفات · الجاسيد</p><a class="sv-go" href="/article-jassid-new-actives">اقرأ</a></article><article class="sv-c"><h3><a href="/article-scale-insects-control" style="color:#fff;text-decoration:none">الحشرة القشرية: المواد الفعالة وقواعد الرش اللي بتفرق</a></h3><p>آفات · الحشرات القشرية</p><a class="sv-go" href="/article-scale-insects-control">اقرأ</a></article><article class="sv-c"><h3><a href="/article-trichoderma" style="color:#fff;text-decoration:none">الترايكوديرما: فطر نافع في التربة — السلالات، الشغل، وأسباب الفشل</a></h3><p>مكافحة حيوية · ترايكوديرما</p><a class="sv-go" href="/article-trichoderma">اقرأ</a></article><article class="sv-c"><h3><a href="/article-biocontrol-bacteria" style="color:#fff;text-decoration:none">البكتيريا النافعة في المكافحة الحيوية: باسيلس وبسيدوموناس وستربتوميسيس</a></h3><p>مكافحة حيوية · بكتيريا نافعة</p><a class="sv-go" href="/article-biocontrol-bacteria">اقرأ</a></article><article class="sv-c"><h3><a href="/article-bacillus-thuringiensis" style="color:#fff;text-decoration:none">Bacillus thuringiensis (Bt): السلالة والسم هي اللي بتحدد الحشرة</a></h3><p>مكافحة حيوية · Bt</p><a class="sv-go" href="/article-bacillus-thuringiensis">اقرأ</a></article><article class="sv-c"><h3><a href="/article-biopesticides-map" style="color:#fff;text-decoration:none">المبيدات الحيوية: خريطة المجموعات وإزاي تختار من بينها</a></h3><p>مكافحة حيوية · مبيدات حيوية</p><a class="sv-go" href="/article-biopesticides-map">اقرأ</a></article><article class="sv-c"><h3><a href="/article-biocontrol-fungi" style="color:#fff;text-decoration:none">الفطريات النافعة غير الترايكوديرما: خمسة فطريات بتشتغل بطرق مختلفة</a></h3><p>مكافحة حيوية · فطريات نافعة</p><a class="sv-go" href="/article-biocontrol-fungi">اقرأ</a></article><article class="sv-c"><h3><a href="/article-fungal-antibiotics" style="color:#fff;text-decoration:none">المضادات الحيوية الفطرية: فاليدوكسيل أمين A وبلاستيسيدين A</a></h3><p>مكافحة حيوية · مضادات حيوية</p><a class="sv-go" href="/article-fungal-antibiotics">اقرأ</a></article><article class="sv-c"><h3><a href="/article-natamycin" style="color:#fff;text-decoration:none">ناتاميسين: مبيد حيوي لما بعد الحصاد — إزاي بيضرب الغشاء</a></h3><p>مكافحة حيوية · ناتاميسين</p><a class="sv-go" href="/article-natamycin">اقرأ</a></article><article class="sv-c"><h3><a href="/article-lipopeptides" style="color:#fff;text-decoration:none">الليبوببتيدات الحيوية: إيتورين وسيرفاكتين وفينجيسين</a></h3><p>مكافحة حيوية · ليبوببتيدات</p><a class="sv-go" href="/article-lipopeptides">اقرأ</a></article><article class="sv-c"><h3><a href="/article-biocontrol-enzymes" style="color:#fff;text-decoration:none">الإنزيمات والنواتج الحيوية: كيتينيز وجلوكانيز ونواتج الخمائر والأحماض العضوية</a></h3><p>مكافحة حيوية · إنزيمات حيوية</p><a class="sv-go" href="/article-biocontrol-enzymes">اقرأ</a></article><article class="sv-c"><h3><a href="/article-heat-stress" style="color:#fff;text-decoration:none">الإجهاد الحراري في النبات: إزاي بيعيد برمجة نفسه للبقاء</a></h3><p>فسيولوجيا · الإجهاد الحراري</p><a class="sv-go" href="/article-heat-stress">اقرأ</a></article><article class="sv-c"><h3><a href="/article-urea" style="color:#fff;text-decoration:none">اليوريا: ٤٦٪ نيتروجين — إزاي تستخدمها صح وإمتى تضر</a></h3><p>تسميد · اليوريا</p><a class="sv-go" href="/article-urea">اقرأ</a></article><article class="sv-c"><h3><a href="/article-ammonium-nitrate" style="color:#fff;text-decoration:none">نترات النشادر: نص نترات ونص أمونيوم — وليه بتتفوق على اليوريا في القلوي والحر</a></h3><p>تسميد · نترات النشادر</p><a class="sv-go" href="/article-ammonium-nitrate">اقرأ</a></article><article class="sv-c"><h3><a href="/article-potassium-forms" style="color:#fff;text-decoration:none">أشكال البوتاسيوم: سلفات ونترات وسترات — إمتى تختار إيه</a></h3><p>تسميد · البوتاسيوم</p><a class="sv-go" href="/article-potassium-forms">اقرأ</a></article><article class="sv-c"><h3><a href="/article-phosphorus-sources" style="color:#fff;text-decoration:none">الفوسفور: الماب والداب وحامض الفوسفوريك — إمتى تختار إيه</a></h3><p>تسميد · الفوسفور</p><a class="sv-go" href="/article-phosphorus-sources">اقرأ</a></article><article class="sv-c"><h3><a href="/article-calcium" style="color:#fff;text-decoration:none">الكالسيوم: عنصر الجدار والعقد — ولذلك ليه قواعد خلط صارمة</a></h3><p>تسميد · الكالسيوم</p><a class="sv-go" href="/article-calcium">اقرأ</a></article><article class="sv-c"><h3><a href="/article-magnesium" style="color:#fff;text-decoration:none">الماغنسيوم: قلب الكلوروفيل — وليه البوتاسيوم الزيادة بيسرقه</a></h3><p>تسميد · الماغنسيوم</p><a class="sv-go" href="/article-magnesium">اقرأ</a></article><article class="sv-c"><h3><a href="/article-micronutrients" style="color:#fff;text-decoration:none">العناصر الصغرى: حديد وزنك ومنجنيز ونحاس وبورون — فين تظهر الأعراض وإزاي تختار الصورة</a></h3><p>تسميد · عناصر صغرى</p><a class="sv-go" href="/article-micronutrients">اقرأ</a></article><article class="sv-c"><h3><a href="/article-fertilizer-compatibility" style="color:#fff;text-decoration:none">خلط وتوافق الأسمدة: القواعد اللي تمنع الرواسب وانسداد الشبكة</a></h3><p>تسميد · خلط الأسمدة</p><a class="sv-go" href="/article-fertilizer-compatibility">اقرأ</a></article><article class="sv-c"><h3><a href="/article-deficiency-diagnosis" style="color:#fff;text-decoration:none">ليه أعراض النقص بتظهر وعنصر موجود في التربة؟</a></h3><p>تسميد · تشخيص النقص</p><a class="sv-go" href="/article-deficiency-diagnosis">اقرأ</a></article><article class="sv-c"><h3><a href="/article-units-conversion" style="color:#fff;text-decoration:none">تحويل الصيغ: إزاي تقرا نسبة السماد على إنها عنصر صافي</a></h3><p>تسميد · حساب الوحدات</p><a class="sv-go" href="/article-units-conversion">اقرأ</a></article><article class="sv-c"><h3><a href="/article-salt-index" style="color:#fff;text-decoration:none">الدليل الملحي: ليه اختيار السماد في الأراضي الملحية مش بالأقل رقمًا</a></h3><p>تسميد · الملوحة</p><a class="sv-go" href="/article-salt-index">اقرأ</a></article><article class="sv-c"><h3><a href="/article-nitrogen-fruit-trees" style="color:#fff;text-decoration:none">النيتروجين في أشجار الفاكهة: من النمو الخضري للمحصول</a></h3><p>تسميد · النيتروجين</p><a class="sv-go" href="/article-nitrogen-fruit-trees">اقرأ</a></article><article class="sv-c"><h3><a href="/article-humic-acid" style="color:#fff;text-decoration:none">الهيوميك: ليه مينفعش يترش على الورق وإزاي تستخدمه صح</a></h3><p>تسميد · محسنات التربة</p><a class="sv-go" href="/article-humic-acid">اقرأ</a></article><article class="sv-c"><h3><a href="/article-fulvic-acid" style="color:#fff;text-decoration:none">الفولفيك أسيد: الفرق بينه وبين الهيوميك وإمتى يبقى مفيد</a></h3><p>تسميد · محسنات التربة</p><a class="sv-go" href="/article-fulvic-acid">اقرأ</a></article><article class="sv-c"><h3><a href="/article-amino-acids-plant" style="color:#fff;text-decoration:none">الأحماض الأمينية جوه النبات: كل حمض ووظيفته</a></h3><p>تسميد · تغذية النبات</p><a class="sv-go" href="/article-amino-acids-plant">اقرأ</a></article><article class="sv-c"><h3><a href="/article-phosphite-plant" style="color:#fff;text-decoration:none">الفوسفيت: مش فوسفات… وإيه اللي بيعمله جوه النبات</a></h3><p>تسميد · تغذية وحماية</p><a class="sv-go" href="/article-phosphite-plant">اقرأ</a></article><article class="sv-c"><h3><a href="/article-organic-acids" style="color:#fff;text-decoration:none">الأحماض العضوية: الفرق بينها في الوزن الجزيئي وقدرتها على الارتباط بالعناصر</a></h3><p>تسميد · محسنات ومخلبيات</p><a class="sv-go" href="/article-organic-acids">اقرأ</a></article><article class="sv-c"><h3><a href="/article-ammonium-vs-nitrate" style="color:#fff;text-decoration:none">الأمونيوم والنترات: الفرق في سلوك كل واحد في الأرض والنبات</a></h3><p>تسميد · نيتروجين</p><a class="sv-go" href="/article-ammonium-vs-nitrate">اقرأ</a></article><article class="sv-c"><h3><a href="/article-foliar-fertilizer-rates" style="color:#fff;text-decoration:none">تركيزات الأسمدة للرش الورقي: جدول الجرام لكل لتر</a></h3><p>تسميد · رش ورقي</p><a class="sv-go" href="/article-foliar-fertilizer-rates">اقرأ</a></article><article class="sv-c"><h3><a href="/article-tomato-whitefly" style="color:#fff;text-decoration:none">الذبابة البيضاء في الطماطم: إزاي تعرفها قبل ما الوباء ينتشر</a></h3><p>الطماطم · الذبابة البيضاء</p><a class="sv-go" href="/article-tomato-whitefly">اقرأ</a></article><article class="sv-c"><h3><a href="/article-tomato-tuta" style="color:#fff;text-decoration:none">توتا أبسليوتا: الدودة اللي بتخرم الورقة وتسيبها زي الشاشة</a></h3><p>الطماطم · توتا أبسليوتا</p><a class="sv-go" href="/article-tomato-tuta">اقرأ</a></article><article class="sv-c"><h3><a href="/article-tomato-powdery" style="color:#fff;text-decoration:none">البياض الدقيقي في الطماطم: المسحوق الأبيض اللي بيوقف النمو</a></h3><p>الطماطم · البياض الدقيقي</p><a class="sv-go" href="/article-tomato-powdery">اقرأ</a></article><article class="sv-c"><h3><a href="/article-tomato-spidermite" style="color:#fff;text-decoration:none">العنكبوت الأحمر في الطماطم: ليه بيظهر في عز الحر</a></h3><p>الطماطم · العنكبوت الأحمر</p><a class="sv-go" href="/article-tomato-spidermite">اقرأ</a></article><article class="sv-c"><h3><a href="/article-potato-lateblight" style="color:#fff;text-decoration:none">اللفحة في البطاطس: الفرق بين اللفحة المبكرة والمتأخرة</a></h3><p>البطاطس · اللفحة المبكرة</p><a class="sv-go" href="/article-potato-lateblight">اقرأ</a></article><article class="sv-c"><h3><a href="/article-potato-blackscurf" style="color:#fff;text-decoration:none">القشرة السوداء في البطاطس: مرض التربة اللي بيبان على الدرنة</a></h3><p>البطاطس · القشرة السوداء</p><a class="sv-go" href="/article-potato-blackscurf">اقرأ</a></article><article class="sv-c"><h3><a href="/article-potato-tubermoth" style="color:#fff;text-decoration:none">دودة درنات البطاطس: الخطر اللي بيدخل المخزن معاك</a></h3><p>البطاطس · دودة درنات البطاطس</p><a class="sv-go" href="/article-potato-tubermoth">اقرأ</a></article><article class="sv-c"><h3><a href="/article-cucumber-aphid" style="color:#fff;text-decoration:none">المن في الخيار: الحشرة الصغيرة اللي بتلوي القمم</a></h3><p>الخيار · المن</p><a class="sv-go" href="/article-cucumber-aphid">اقرأ</a></article><article class="sv-c"><h3><a href="/article-cucumber-leafminer" style="color:#fff;text-decoration:none">صانعات الأنفاق في الخيار: الخطوط البيضاء على الورقة</a></h3><p>الخيار · صانعات الأنفاق</p><a class="sv-go" href="/article-cucumber-leafminer">اقرأ</a></article><article class="sv-c"><h3><a href="/article-cucumber-rootrot" style="color:#fff;text-decoration:none">أعفان الجذور في الخيار: النبات بيدبل وهو لسه أخضر</a></h3><p>الخيار · أعفان الجذور وموت البادرات</p><a class="sv-go" href="/article-cucumber-rootrot">اقرأ</a></article></div>
   </div>
-  <div class="wrap"><div class="copy">اجروتيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٥ المنشورة في مكتبة الموقع.</div></div>
-<div class="wrap"><p class="hero-credits"><b>مصادر صور الهيرو:</b> <a href="https://commons.wikimedia.org/wiki/File:Spraying_pesticides_in_quinoa_field.JPG" rel="nofollow">Michael Hermann</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Books_on_shelves,_Hendrik_Conscience_Heritage_Library,_Antwerp,_Belgium,_2016-07-26,_2.jpg" rel="nofollow">Saeidpourbabak</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Wheat_fields_in_Ukraine-5965.jpg" rel="nofollow">Raimond Spekking</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>)، <a href="https://commons.wikimedia.org/wiki/File:Egyptian_farmers.jpg" rel="nofollow">Hbegzee</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0" rel="nofollow">CC BY-SA 4.0</a>) — عبر ويكيميديا كومنز.</p></div>
-</footer>
-<script src="js/agro-search.js?v=567"></script>
-<script src="js/defs.js?v=567"></script>
-<script src="js/site-widgets.js?v=569" defer></script>
-<script src="js/pwa-install.js?v=567" defer></script>
-<script src="js/share.js?v=567" defer></script>
-<script src="js/splash.js?v=572" defer></script>
-<script src="js/visits.js?v=567" defer></script>
-<script src="js/quickdrawer.js?v=567" defer></script>
-<script src="js/bidi.js?v=567" defer></script>
-<script src="js/actives-ar.js?v=567" defer></script>
-<script src="js/wx-chip.js?v=567" defer></script>
+ </section>
+ <section class="sv-cta">
+  <div class="wrap sv-cta-in">
+   <div><b>محتاج تنبيه للموسم؟</b><span>مجموعة اليوم ومرض اليوم بيتحدثوا من بيانات الموقع — تابعهم كل يوم.</span></div>
+   <div class="sv-btns"><a class="sv-b1" href="/group-today">مجموعة اليوم</a><a class="sv-b2" href="/disease-today">مرض اليوم</a></div>
+  </div>
+ </section>
+<style id="sv-css">
+.pg.sv-page{background:#0B2118!important;color:#E6F0E7!important}
+.sv-hero{position:relative!important;overflow:hidden!important;min-height:440px!important;display:flex!important;align-items:flex-end!important}
+.sv-bg{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center 55%!important}
+.sv-scrim{position:absolute!important;inset:0!important;background:linear-gradient(180deg,rgba(6,26,19,.72) 0%,rgba(6,26,19,.86) 55%,#0B2118 100%)!important}
+.sv-hero-in{position:relative!important;z-index:2!important;padding:56px 0 40px!important;width:100%!important}
+.sv-k{display:inline-block!important;padding:7px 14px!important;border-radius:999px!important;background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.24)!important;color:#EAF7EE!important;font-size:12.5px!important;font-weight:800!important}
+.sv-h1{font-size:clamp(38px,6vw,64px)!important;line-height:1.05!important;margin:14px 0 6px!important;color:#fff!important;font-weight:900!important}
+.sv-tag{font-size:clamp(20px,3vw,30px)!important;font-weight:900!important;color:#C8A24A!important;margin:0 0 10px!important}
+.sv-sub{max-width:720px!important;color:rgba(234,247,238,.9)!important;font-size:15.5px!important;line-height:1.9!important;margin:0 0 20px!important}
+.sv-btns{display:flex!important;gap:10px!important;flex-wrap:wrap!important}
+.sv-b1,.sv-b2{display:inline-flex!important;align-items:center!important;gap:8px!important;padding:12px 22px!important;border-radius:999px!important;font-weight:900!important;font-size:14.5px!important;text-decoration:none!important}
+.sv-b1{background:#FD6301!important;color:#fff!important;border:0!important}
+.sv-b2{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.28)!important}
+.sv-sec{background:#0B2118!important;background-image:none!important;position:relative!important;z-index:5!important;padding:34px 0 44px!important}
+.sv-k2{color:#7BE0A8!important;font-weight:900!important;font-size:13px!important}
+.sv-h2{color:#fff!important;font-size:clamp(24px,3.6vw,34px)!important;font-weight:900!important;margin:6px 0 8px!important}
+.sv-ssub{color:rgba(234,247,238,.82)!important;font-size:14.5px!important;margin:0 0 22px!important;max-width:760px!important;line-height:1.8!important}
+.sv-grid{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))!important;gap:14px!important}
+.sv-c{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:16px!important;padding:18px!important;box-shadow:0 14px 30px rgba(0,0,0,.25)!important}
+.sv-ic{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:44px!important;height:44px!important;border-radius:12px!important;background:rgba(123,224,168,.14)!important;color:#7BE0A8!important;margin-bottom:10px!important}
+.sv-ic svg{width:22px!important;height:22px!important}
+.sv-c h3{color:#fff!important;font-size:17px!important;font-weight:900!important;margin:0 0 6px!important}
+.sv-c p{color:rgba(234,247,238,.84)!important;font-size:13.8px!important;line-height:1.8!important;margin:0 0 12px!important}
+.sv-go{display:inline-flex!important;align-items:center!important;gap:4px!important;color:#7BE0A8!important;font-weight:900!important;font-size:13.5px!important;text-decoration:none!important}
+.sv-cta{background:#08201a!important;position:relative!important;z-index:5!important;border-top:1px solid rgba(255,255,255,.10)!important;padding:26px 0!important}
+.sv-cta-in{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:18px!important;flex-wrap:wrap!important}
+.sv-cta-in b{display:block!important;color:#fff!important;font-size:clamp(19px,2.6vw,24px)!important;font-weight:900!important;margin-bottom:6px!important}
+.sv-cta-in span{color:rgba(234,247,238,.82)!important;font-size:14px!important;line-height:1.8!important}
+.sv-note{margin-top:16px!important;color:rgba(234,247,238,.62)!important;font-size:12.5px!important}
+@media(max-width:640px){.sv-hero{min-height:380px!important}.sv-hero-in{padding:40px 0 28px!important}}
+</style>
+</main>
 
-<script src="js/all-sections.js?v=573" defer></script>
-<script src="js/img-zoom.js?v=1" defer></script>
-<script src="shell.js?v=1"></script>
-<script src="js/hd-wx.js?v=3" defer></script>
-<script src="js/hd-day.js?v=5" defer></script>
-<script src="js/hd-stuck.js?v=1" defer></script>
+<div class="tb"><div class="wrap">
+  <span><b>دليل المبيدات</b> — المستحضرات المعتمدة — كل البيانات من توصيات لجنة المبيدات</span>
+  <a href="/diagnose">تعرف أكثر</a>
+</div></div>
+<footer class="ft"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="brand" href="/"><img src="images/brand/logo-2026-mark-160.png" alt="اجروتيك جروب" width="800" height="800"><span><b>اجروتيك جروب</b><i>AGROTECH GROUP</i></span></a>
+      <p class="slog">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
+    </div>
+    <div class="col"><h4>أقسام الموقع</h4><a href="/crops">المحاصيل</a><a href="/amrad">الأمراض</a><a href="/weeds">الحشائش</a><a href="/deficiency">نقص العناصر</a></div>
+    <div class="col"><h4>المكتبة</h4><a href="/library">المكتبة</a><a href="/articles">المقالات</a><a href="/books">الكتب والملفات</a><a href="/actives">المستحضرات</a></div>
+    <div class="col"><h4>تواصل</h4><a href="https://wa.me/201101871185">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="/about">م. كريم ربيع</a><a href="/contact">تواصل معنا</a><a href="/diagnose">خطوات التشخيص</a></div>
+  </div>
+  <div class="bar">
+    <span>اجروتيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٦ المنشورة في مكتبة الموقع.</span>
+    <span class="links"><a href="/about">عن أجروتك</a><a href="/library">المكتبة</a></span>
+  </div>
+</div></footer>
+
 
 <script>
 (function(){
@@ -463,12 +517,12 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <!-- pro-links -->
 <style>.pro-links{background:#0B2E22;padding:16px}.pro-links-in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:center}.pro-links-t{grid-column:1/-1;text-align:center;color:#C6D8B6;font-weight:900;font-size:13px;margin:0 0 2px}.pro-links a{display:flex;align-items:center;justify-content:center;height:38px;padding:0 12px;border-radius:999px;border:1px solid #DDE8D2;background:#fff;color:#1E4620;font-size:13px;font-weight:900;text-decoration:none;white-space:nowrap;text-align:center}.pro-links a:hover,.pro-links a:focus-visible{background:#E8710A;border-color:#E8710A;color:#fff}.pro-links a[aria-current]{background:#E8710A;border-color:#E8710A;color:#fff}@media(max-width:760px){.pro-links{padding:12px}.pro-links-in{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.pro-links a{height:42px;font-size:11.5px;padding:0 6px;white-space:normal;line-height:1.25;text-align:center}}</style>
 <nav class="pro-links" aria-label="روابط سريعة في الفوتر"><div class="pro-links-in"><span class="pro-links-t">النسخ الاحترافية</span><a href="/new-pests">آفات جديدة</a><a href="/residues">متبقيات التصدير</a><a href="/partners">شركاء</a><a href="/stats">إحصائيات المحتوى</a><a href="/faq">أسئلة شائعة</a><a href="/crops-pro">دليل المحاصيل</a><a href="/amrad-pro">الأمراض والآفات</a><a href="/actives-pro">المواد الفعالة</a><a href="/library-pro">المكتبة</a></div><div class="pro-links-in pro-links-libs"><span class="pro-links-t">مكتبات الأمراض بالتفصيل</span><a href="/citrus-diseases">أمراض الموالح</a><a href="/grape-diseases">أمراض العنب</a><a href="/mango-diseases">أمراض المانجو</a><a href="/potato-diseases">أمراض البطاطس</a><a href="/wheat-diseases">أمراض القمح</a><a href="/cotton-pests">آفات القطن</a></div></nav>
-<script src="js/agro-chat.js?v=ai2" defer></script>
-<script src="js/mnav.js?v=1" defer></script>
-<script src="js/hdr-order.js?v=1" defer></script>
-<script src="js/hit.js?v=1" defer></script>
+<script src="js/bundle-9e459665.js?v=1" defer></script>
+
+
+
 <script id="hg-js">(function(){var b=document.querySelector('.hg-menu'),p=document.getElementById('hg-drawer');if(!b||!p)return;b.addEventListener('click',function(e){e.preventDefault();var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');document.documentElement.style.overflow=o?'hidden':''});p.addEventListener('click',function(e){if(e.target===p||e.target.closest('.hg-x')){p.classList.remove('open');b.setAttribute('aria-expanded','false');document.documentElement.style.overflow=''}})})();</script>
-<script src="js/hg-mini.js?v=27" defer></script>
+
 <script>(function(){
 function kill(){document.querySelectorAll('body *').forEach(function(el){
  if(el.closest('.ct-body')||el.closest('.hg')||el.tagName==='IMG'||el.tagName==='SVG')return;
@@ -495,7 +549,19 @@ option{background:#0b2e22!important;color:#fff!important}
 a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 .tabs a,.tabs button,.gal-tabs a,.gal-tabs button{background:rgba(0,0,0,.32)!important;color:#fff!important;border:1px solid rgba(255,255,255,.25)!important}
 </style>
-<script src="js/fx-text.js?v=5" defer></script><script src="js/agro-topsearch.js?v=591" defer></script>
-<script src="js/hg-swap.js?v=4" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+
+
+<style id="sv-hide">.ph-hero{display:none!important}#gx-bg,.fx-bg{display:none!important}.sv-c{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.sv-hero,.sv-sec,.sv-cta{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.sv-sec{background:#0B2118!important;background-image:none!important}@media(min-width:1180px){.sv-grid{grid-template-columns:repeat(5,1fr)!important}}@media(min-width:640px) and (max-width:1179px){.sv-grid{grid-template-columns:repeat(2,1fr)!important}}</style><script id="sv-fix-js">
+(function(){
+ function run(){try{
+  var sec=document.querySelectorAll('.sv-sec');for(var i=0;i<sec.length;i++){sec[i].style.setProperty('background','#0B2118','important');sec[i].style.setProperty('background-color','#0B2118','important');sec[i].style.setProperty('background-image','none','important');sec[i].style.setProperty('position','relative','important');sec[i].style.setProperty('z-index','5','important');}
+  var cta=document.querySelectorAll('.sv-cta');for(var i=0;i<cta.length;i++){cta[i].style.setProperty('background','#08201a','important');cta[i].style.setProperty('background-color','#08201a','important');cta[i].style.setProperty('background-image','none','important');cta[i].style.setProperty('position','relative','important');cta[i].style.setProperty('z-index','5','important');}
+  var cards=document.querySelectorAll('.sv-c');for(var i=0;i<cards.length;i++){cards[i].style.setProperty('background','#0F2A21','important');cards[i].style.setProperty('background-color','#0F2A21','important');cards[i].style.setProperty('background-image','none','important');cards[i].style.setProperty('position','relative','important');cards[i].style.setProperty('z-index','6','important');cards[i].style.setProperty('border-color','rgba(255,255,255,.14)','important');}
+  var pg=document.querySelectorAll('main.pg');for(var i=0;i<pg.length;i++){pg[i].style.setProperty('background','#0B2118','important');pg[i].style.setProperty('background-color','#0B2118','important');pg[i].style.setProperty('background-image','none','important');pg[i].style.setProperty('z-index','9','important');pg[i].style.setProperty('position','relative','important');}
+  var h=document.querySelectorAll('.sv-h2,.sv-c h3');for(var i=0;i<h.length;i++){h[i].style.setProperty('color','#FFFFFF','important');}
+ }catch(e){}}
+ run();setTimeout(run,200);setTimeout(run,800);setTimeout(run,2000);setInterval(run,1200);
+})();
+</script>
 </body>
 </html>
