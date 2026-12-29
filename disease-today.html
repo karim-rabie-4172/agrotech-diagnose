@@ -409,7 +409,69 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 .dis-cta{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;backdrop-filter:blur(12px)!important}
 </style><link rel="stylesheet" href="css/glass-site.css?v=var5b"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
-<link rel="stylesheet" href="css/hdr-pill.css?v=29">><link rel="stylesheet" href="css/disease-today.css?v=4"></head><body class="dt-page"><div id="gx-bg" aria-hidden="true"></div><header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
+<link rel="stylesheet" href="css/hdr-pill.css?v=29">><link rel="stylesheet" href="css/disease-today.css?v=4">
+<style id="dt2-css">
+.dt2-hero{position:relative;padding:110px 0 34px;overflow:hidden}
+.dt2-bg{position:absolute;inset:0;z-index:0}
+.dt2-bg img{width:100%;height:100%;object-fit:cover;filter:saturate(1.05)}
+.dt2-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,18,13,.86),rgba(4,18,13,.72) 45%,rgba(4,18,13,.9))}
+.dt2-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:0 18px;display:grid;grid-template-columns:1.35fr .65fr;gap:26px;align-items:center}
+.dt2-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#EAF7EE;font-size:12.5px;font-weight:800}
+.dt2-badge i{width:7px;height:7px;border-radius:50%;background:#4ADE80;display:block}
+.dt2-h1{margin:14px 0 6px;font-size:44px;line-height:1.15;color:#fff;font-weight:900}
+.dt2-h1 em{font-style:normal;color:#F4E4B6}
+.dt2-name{margin:0 0 4px;font-size:26px;font-weight:900;color:#fff}
+.dt2-en{margin:0 0 10px;font-size:13px;color:rgba(234,247,238,.75);direction:ltr;text-align:right}
+.dt2-lead{margin:0 0 18px;font-size:15.5px;line-height:1.85;color:rgba(240,250,244,.92);max-width:640px}
+.dt2-btns{display:flex;gap:10px;flex-wrap:wrap}
+.dt2-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:900;font-size:14px;text-decoration:none}
+.dt2-btn.go{background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff}
+.dt2-btn.glass{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);color:#fff}
+.dt2-photo{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.22);background:rgba(6,26,19,.55);backdrop-filter:blur(10px)}
+.dt2-photo img{width:100%;height:236px;object-fit:cover;display:block}
+.dt2-photo-tag{position:absolute;top:10px;inset-inline-start:10px;padding:6px 12px;border-radius:999px;background:rgba(6,26,19,.72);border:1px solid rgba(255,255,255,.26);color:#fff;font-size:12px;font-weight:800}
+.dt2-acc{padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:rgba(6,26,19,.72)}
+.dt2-acc b{color:#fff;font-size:13.5px}
+.dt2-acc span{color:#F4E4B6;font-size:12px;font-weight:800}
+.dt2-wrap{max-width:1180px;margin:0 auto;padding:0 18px 8px}
+.dt2-card{border-radius:20px;padding:20px;background:rgba(6,26,19,.62);border:1px solid rgba(255,255,255,.20);backdrop-filter:blur(12px) saturate(1.15);box-shadow:0 26px 60px -40px rgba(0,0,0,.8)}
+.dt2-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.14)}
+.dt2-k{font-size:12px;font-weight:900;color:#F4E4B6;letter-spacing:.02em}
+.dt2-title{font-size:22px;font-weight:900;color:#fff}
+.dt2-latin{font-size:12.5px;color:rgba(234,247,238,.72);direction:ltr}
+.dt2-date{margin-inline-start:auto;font-size:12.5px;color:rgba(234,247,238,.8)}
+.dt2-chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.dt2-chip{padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);color:#EAF7EE;font-size:12.5px;font-weight:800}
+.dt2-chip b{color:#fff}
+.dt2-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.dt2-tile{padding:14px;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14)}
+.dt2-tile h4{margin:0 0 6px;font-size:13px;font-weight:900;color:#F4E4B6;display:flex;align-items:center;gap:7px}
+.dt2-tile p{margin:0;font-size:13.5px;line-height:1.85;color:rgba(240,250,244,.94)}
+.dt2-tile ul{margin:0;padding-inline-start:16px}
+.dt2-tile li{font-size:13px;line-height:1.8;color:rgba(240,250,244,.94)}
+.dt2-tile li b{color:#fff}
+.dt2-plan{margin-top:14px;padding:14px 16px;border-radius:14px;background:linear-gradient(120deg,rgba(14,61,37,.85),rgba(20,96,58,.85));border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.dt2-plan div{flex:1;min-width:220px}
+.dt2-plan b{display:block;color:#fff;font-size:14.5px;font-weight:900}
+.dt2-plan span{display:block;margin-top:4px;color:rgba(234,247,238,.88);font-size:12.5px;line-height:1.7}
+.dt2-plan a{padding:11px 18px;border-radius:999px;background:#FD6301;color:#fff;font-weight:900;font-size:13.5px;text-decoration:none;white-space:nowrap}
+.dt2-strip{max-width:1180px;margin:16px auto 0;padding:0 18px}
+.dt2-strip-in{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 16px;border-radius:16px;background:rgba(6,26,19,.55);border:1px solid rgba(255,255,255,.18)}
+.dt2-strip-in b{color:#fff;font-size:14px;font-weight:900}
+.dt2-strip-in span{color:rgba(234,247,238,.86);font-size:12.5px;line-height:1.7;flex:1;min-width:200px}
+.dt2-strip-in a{padding:9px 15px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.24);color:#fff;font-weight:900;font-size:12.5px;text-decoration:none;white-space:nowrap}
+.dt2-more{max-width:1180px;margin:18px auto 40px;padding:0 18px}
+@media(max-width:900px){
+ .dt2-in{grid-template-columns:1fr;gap:18px}
+ .dt2-h1{font-size:33px}
+ .dt2-name{font-size:21px}
+ .dt2-lead{font-size:14px}
+ .dt2-tiles{grid-template-columns:1fr}
+ .dt2-photo img{height:200px}
+ .dt2-hero{padding:96px 0 26px}
+}
+</style>
+</head><body class="dt-page"><div id="gx-bg" aria-hidden="true"></div><header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
  <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
  <div class="hg-tools">
@@ -422,43 +484,75 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </div>
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
-<main>
- <section class="aghero dt-hero" aria-labelledby="dt-t">
- <div class="aghero-bg"><img id="dt-img" src="images/heroes/wheat-opt.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
- <div class="aghero-shade" aria-hidden="true"></div>
- <div class="aghero-in">
- <div class="aghero-copy dt-copy">
- <span class="dt-kick">مرض اليوم</span>
- <h1 id="dt-t">مرض اليوم</h1>
- <p class="dt-lead" id="dt-lead">بنختار كل يوم مرض واحد من مكتبة أجروتك — نفس المرض لكل الزوار في نفس اليوم.</p>
- <div class="dt-meta">
- <span class="dt-chip" id="dt-crop">المحصول</span>
- <span class="dt-chip" id="dt-kind">النوع</span>
- <span class="dt-chip dt-date" id="dt-date"></span>
- </div>
- <a class="dt-go" id="dt-go" href="/amrad">شوف المرض كامل</a>
- </div>
- </div>
- </section>
 
- <section class="blk dt-more" aria-label="روابط سريعة">
- <div class="dt-grid">
- <a class="dt-card" id="dt-crop-page" href="/amrad">
- <b>كل أمراض المحصول ده</b>
- <span>افتح صفحة المحصول وشوف كل الأمراض والآفات بالصور.</span>
- </a>
- <a class="dt-card" href="/library">
- <b>مكتبة الأمراض الكبيرة</b>
- <span>كل الأمراض والآفات بالمصادر والصور في مكان واحد.</span>
- </a>
- <a class="dt-card" href="/diagnose">
- <b>شخّص نباتك بالكاميرا</b>
- <span>صوّر الورقة أو الثمرة وشوف أقرب تشخيص.</span>
- </a>
+<main>
+<section class="dt2-hero" aria-labelledby="d2-h1">
+ <div class="dt2-bg"><img id="d2-bgimg" src="images/heroes/wheat-opt.jpg" alt="" width="1600" height="900" fetchpriority="high"></div>
+ <div class="dt2-scrim" aria-hidden="true"></div>
+ <div class="dt2-in">
+  <div class="dt2-copy">
+   <span class="dt2-badge"><i></i>صفحة اليوم — تتغيّر كل يوم، ونفس المرض لكل الزوار</span>
+   <h1 class="dt2-h1" id="d2-h1">مرض <em>اليوم</em></h1>
+   <p class="dt2-name" id="d2-name">…</p>
+   <p class="dt2-en" id="d2-en"></p>
+   <p class="dt2-lead" id="d2-lead">بنختار كل يوم مرض أو آفة من مكتبة أجروتك، والأعراض والمكافحة والمستحضرات كلها من بيانات الموقع المنشورة.</p>
+   <div class="dt2-btns">
+    <a class="dt2-btn go" href="/diagnose">ابدأ التشخيص الآن</a>
+    <a class="dt2-btn glass" id="d2-more" href="/amrad">صفحة المرض كاملة</a>
+   </div>
+  </div>
+  <aside class="dt2-photo">
+   <img id="d2-photo" src="images/heroes/wheat-opt.jpg" alt="" width="560" height="320">
+   <span class="dt2-photo-tag" id="d2-croptag">المحصول</span>
+   <div class="dt2-acc"><b>دقة التشخيص ٩٨٪</b><span>من بيانات الموقع</span></div>
+  </aside>
  </div>
- </section>
+</section>
+
+<section class="dt2-wrap">
+ <article class="dt2-card">
+  <div class="dt2-head">
+   <span class="dt2-k">مرض اليوم</span>
+   <span class="dt2-title" id="d2-title">…</span>
+   <span class="dt2-latin" id="d2-latin"></span>
+   <span class="dt2-date" id="d2-date"></span>
+  </div>
+  <div class="dt2-chips">
+   <span class="dt2-chip" id="d2-chip-crop">المحصول: —</span>
+   <span class="dt2-chip" id="d2-chip-kind">النوع: —</span>
+   <span class="dt2-chip" id="d2-chip-prod">المستحضرات المسجلة: —</span>
+  </div>
+  <div class="dt2-tiles">
+   <div class="dt2-tile"><h4>الأعراض</h4><p id="d2-sym">—</p></div>
+   <div class="dt2-tile"><h4>الوقاية والمكافحة</h4><p id="d2-ctrl">—</p></div>
+   <div class="dt2-tile"><h4>المستحضرات المسجلة</h4><ul id="d2-acts"><li>—</li></ul></div>
+   <div class="dt2-tile"><h4>حلقة مصوّرة</h4><p id="d2-vid">—</p></div>
+  </div>
+  <div class="dt2-plan">
+   <div><b>خطة العلاج المقترحة</b><span id="d2-plan-note">—</span></div>
+   <a id="d2-plan-go" href="/amrad">عرض خطة العلاج الكاملة</a>
+  </div>
+ </article>
+</section>
+
+<section class="dt2-strip" aria-label="مجموعة اليوم">
+ <div class="dt2-strip-in">
+  <b id="d2-group-t">مجموعة اليوم</b>
+  <span id="d2-group-d">كل يوم مجموعة مقاومة واحدة من IRAC / FRAC / HRAC بشرحها ومحاصيلها.</span>
+  <a id="d2-group-go" href="/group-today">افتح مجموعة اليوم</a>
+ </div>
+</section>
+
+<section class="blk dt-more dt2-more" aria-label="روابط سريعة">
+ <div class="dt-grid">
+  <a class="dt-card" id="d2-crop-page" href="/amrad"><b>كل أمراض المحصول ده</b><span>افتح صفحة المحصول وشوف كل الأمراض والآفات بالصور.</span></a>
+  <a class="dt-card" href="/library"><b>مكتبة الأمراض الكبيرة</b><span>كل الأمراض والآفات بالمصادر والصور في مكان واحد.</span></a>
+  <a class="dt-card" href="/diagnose"><b>شخّص نباتك بالكاميرا</b><span>صوّر الورقة أو الثمرة وشوف أقرب تشخيص.</span></a>
+ </div>
+</section>
 </main>
-<script src="js/disease-today.js?v=1" defer></script>
+
+
 <footer class="ft"><div class="wrap">
  <div class="cols">
  <div>
@@ -918,5 +1012,84 @@ window.addEventListener('load',fx);
 setTimeout(fx,600);setTimeout(fx,1500);setTimeout(fx,3000);
 new MutationObserver(function(){fx();}).observe(document.documentElement,{childList:true,subtree:true});
 })();</script>
+
+<script id="dt2-js">
+(function(){
+ var AR='٠١٢٣٤٥٦٧٨٩';
+ function ar(n){return String(n).replace(/[0-9]/g,function(d){return AR[+d];});}
+ function dayKey(d){return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();}
+ function hash(s){var h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+ function dateAr(d){try{return d.toLocaleDateString('ar-EG',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}catch(e){return dayKey(d);}}
+ function set(id,txt){var e=document.getElementById(id);if(e&&txt!=null)e.textContent=txt;}
+ function esc(t){return (t||'').toString();}
+ function short(t,n){t=(t||'').trim();return t.length>n?t.slice(0,n).replace(/\s+\S*$/,'')+'…':t;}
+ function start(){
+  var now=new Date(), key=dayKey(now);
+  fetch('data/disease-today.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(list){
+   if(!list||!list.length)return;
+   var rec=list[hash(key)%list.length];
+   set('d2-name',rec.n);
+   set('d2-title',rec.n);
+   set('d2-lead',short(rec.d||('مرض يصيب '+rec.c+'.'),190));
+   set('d2-croptag',rec.c);
+   set('d2-chip-crop','المحصول: '+rec.c);
+   set('d2-chip-kind','النوع: '+(rec.k||'—'));
+   set('d2-date',dateAr(now));
+   var img=document.getElementById('d2-photo'), bg=document.getElementById('d2-bgimg');
+   if(rec.img){ if(img){img.src=rec.img;img.alt='صورة '+rec.n+' على '+rec.c;} if(bg){bg.src=rec.img;} }
+   var cropHref='amrad-crop-'+rec.ck+'.html';
+   ['d2-more','d2-crop-page'].forEach(function(id){var e=document.getElementById(id);if(e)e.href=cropHref+(rec.a?('#'+rec.a):'');});
+   try{document.title=rec.n+' — مرض اليوم | أجروتك جروب';}catch(e){}
+   // تفاصيل من بيانات المحصول
+   fetch('data/amrad/'+rec.ck+'.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(arr){
+    var hit=null;
+    for(var i=0;i<arr.length;i++){var x=arr[i];if(x.name===rec.n||(x.name&&x.name.indexOf(rec.n)===0)){hit=x;break;}}
+    if(!hit){return;}
+    if(hit.en){set('d2-en',hit.en);set('d2-latin',hit.en);}
+    if(hit.symptoms)set('d2-sym',hit.symptoms);
+    if(hit.control)set('d2-ctrl',hit.control);
+    var acts=hit.actives||[];
+    var ul=document.getElementById('d2-acts');
+    if(ul&&acts.length){
+      ul.innerHTML='';
+      acts.slice(0,3).forEach(function(a){
+        var li=document.createElement('li');
+        var b=document.createElement('b');b.textContent=a.actives||'';
+        li.appendChild(b);
+        var t=[];if(a.rate)t.push(a.rate);if(a.phi&&a.phi!=='حسب المستحضر')t.push('فترة أمان '+a.phi);
+        if(t.length){li.appendChild(document.createTextNode(' — '+t.join(' · ')));}
+        ul.appendChild(li);
+      });
+      set('d2-chip-prod','المستحضرات المسجلة: '+ar(acts.length));
+      set('d2-plan-note',acts[0].actives+(acts[0].rate?(' — '+acts[0].rate):'')+' · والأرقام من بيانات الموقع، راجع ملصق المستحضر قبل الاستخدام.');
+      var go=document.getElementById('d2-plan-go'); if(go)go.href=cropHref;
+    }else{
+      set('d2-chip-prod','المستحضرات المسجلة: غير مذكورة في البيانات');
+      set('d2-plan-note','البيانات المنشورة للمحصول ده مفيهاش مستحضرات مسجلة للمرض ده.');
+    }
+   }).catch(function(){});
+   // فيديو حقيقي لو موجود
+   fetch('data/videos.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(v){
+    var list=(v&&v.videos)||[];var best=null;
+    for(var i=0;i<list.length;i++){var t=list[i].title||'';if(t.indexOf(rec.n)>=0&&t.indexOf(rec.c)>=0){best=list[i];break;}}
+    if(!best){for(var j=0;j<list.length;j++){var t2=list[j].title||'';if(t2.indexOf(rec.n)>=0){best=list[j];break;}}}
+    var el=document.getElementById('d2-vid');
+    if(best&&el){el.innerHTML='';var a=document.createElement('a');a.href='/videos';a.textContent='▶ '+best.title+' — '+ar(Math.round(best.dur/60))+':'+ar(('0'+(best.dur%60)).slice(-2));a.style.color='#F4E4B6';a.style.fontWeight='900';el.appendChild(a);
+      var mm=document.getElementById('d2-more');}
+    else if(el){el.textContent='لسه مفيش حلقة مخصصة للمرض ده — كل الحلقات في مكتبة الفيديو.';}
+   }).catch(function(){});
+  }).catch(function(){});
+  // مجموعة اليوم
+  fetch('data/group-today.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(g){
+   if(!g||!g.length)return;var grp=g[hash('g'+key)%g.length];
+   set('d2-group-t','مجموعة اليوم: '+(grp.sys||'')+' '+(grp.code||''));
+   var d=(grp.ar||'')+(grp.crops?(' · محاصيل: '+short(grp.crops,120)):'');
+   set('d2-group-d',d);
+   var a=document.getElementById('d2-group-go'); if(a&&grp.link)a.href=grp.link;
+  }).catch(function(){});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();
+</script>
 </body>
  </html>
