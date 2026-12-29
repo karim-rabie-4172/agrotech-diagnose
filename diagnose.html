@@ -232,6 +232,20 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </style><link rel="stylesheet" href="css/glass-site.css?v=var5b"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
+<style id="dg-css">
+.dg-hero .pw{max-width:900px!important}
+.dg-hero h1{font-size:clamp(34px,5.4vw,60px)!important;line-height:1.1!important}
+.dg-btns{display:flex!important;gap:10px!important;flex-wrap:wrap!important;margin-top:16px!important}
+.dg-b1,.dg-b2{display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:12px 22px!important;border-radius:999px!important;font-weight:900!important;font-size:14.5px!important;text-decoration:none!important}
+.dg-b1{background:#FD6301!important;color:#fff!important;border:0!important}
+.dg-b2{background:rgba(255,255,255,.14)!important;color:#fff!important;border:1px solid rgba(255,255,255,.3)!important}
+.dg-feats{background:#0B2118!important;padding:22px 0 6px!important;position:relative!important;z-index:5!important}
+.dg-feats .wrap{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))!important;gap:12px!important}
+.dg-f{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important;border-radius:14px!important;padding:16px!important}
+.dg-i{display:inline-flex!important;align-items:center!important;justify-content:center!important;width:34px!important;height:34px!important;border-radius:10px!important;background:rgba(123,224,168,.16)!important;color:#7BE0A8!important;font-weight:900!important;margin-bottom:8px!important}
+.dg-f h3{color:#fff!important;font-size:16px!important;font-weight:900!important;margin:0 0 6px!important}
+.dg-f p{color:rgba(234,247,238,.84)!important;font-size:13.5px!important;line-height:1.8!important;margin:0!important}
+</style>
 </head>
 <body class="hd-clear hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 
@@ -250,7 +264,17 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
 </div>
-<section class="ph-hero" style="--ph-h:330px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.58),rgba(4,22,13,.76)),url(images/hero-home2.webp)"><div class="pw"><p class="ph-kick">أجروتك</p><h1>التشخيص بالخطوات</h1><p class="ph-lead">اختار المحصول، بعدها نوع المشكلة، وتطلعلك الأعراض المصوّرة اللي بتشبه حالتك — كل نتيجة بصورة ومصدر وصفحة فيها المكافحة.</p></div></section>
+<section class="ph-hero dg-hero" style="--ph-h:420px;background-position:center;background-image:linear-gradient(180deg,rgba(4,22,13,.62),rgba(4,22,13,.84)),url(images/hero-home2.webp)"><div class="pw">
+<p class="ph-kick">خدمة التشخيص الذكي للمحاصيل</p>
+<h1>تشخيص المحاصيل</h1>
+<p class="ph-lead">اختار المحصول، بعدها نوع المشكلة، وتطلعلك الأعراض المصوّرة اللي بتشبه حالتك — كل نتيجة بصورة ومصدر وصفحة فيها المكافحة.</p>
+<div class="dg-btns"><a class="dg-b1" href="#dg-steps" id="dg-start">ابدأ التشخيص الآن</a><a class="dg-b2" href="https://wa.me/201101871185" rel="noopener">تحدث مع خبير</a></div>
+</div></section>
+<section class="dg-feats"><div class="wrap">
+<article class="dg-f"><span class="dg-i">١</span><h3>من المحصول للمشكلة</h3><p>تختار المحصول أولاً، وبعدها نوع الإصابة: حشرات، أكاروس، نيماتودا، أمراض، نقص عناصر، حشائش، أو قوارض.</p></article>
+<article class="dg-f"><span class="dg-i">٢</span><h3>نتيجة بصورة ومصدر</h3><p>كل نتيجة جاية من جداول المبيدات المعتمدة وبيانات الموقع وصور المعرض — ومعاها صفحة المكافحة كاملة.</p></article>
+<article class="dg-f"><span class="dg-i">٣</span><h3>مش تشخيص نهائي</h3><p>طابق الصورة والأعراض، ولو مش متأكد اسأل مهندس مكافحة قبل الرش. الأرقام كلها من المصدر ومن غير أي تقدير من عندنا.</p></article>
+</div></section>
 <details class="hd-dayblk" id="dayblk">
   <summary>
     <img class="th" id="dotd-img" src="images/cards/apple--disease-apple-european-red-mite-winter-eggs.jpg" alt="" width="38" height="38">
@@ -277,7 +301,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 
 
 
-<section class="library-page">
+<section class="library-page" id="dg-steps">
   <div class="wrap">
     <div class="group-head"><h3>١ — المحصول</h3><span class="group-count">اللي بتشتغل عليه</span></div>
     <div class="calc-card" style="margin-bottom:18px">
@@ -656,5 +680,8 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 </style>
 <script src="js/fx-text.js?v=5" defer></script><script src="js/agro-topsearch.js?v=591" defer></script>
 <script src="js/hg-swap.js?v=4" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script id="dg-js">
+(function(){var a=document.getElementById('dg-start');if(a){a.addEventListener('click',function(e){var t=document.getElementById('dg-steps');if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}});}})();
+</script>
 </body>
 </html>
