@@ -445,7 +445,7 @@ html body{background:#F4F8F2;color:#12261C}
 .am-p{margin:0 0 16px;max-width:560px;font-size:15px;line-height:1.95;color:rgba(240,250,244,.92)}
 .am-search{display:flex;align-items:center;gap:8px;max-width:560px;background:rgba(255,255,255,.96);border:1px solid rgba(255,255,255,.75);border-radius:999px;padding:6px;box-shadow:0 18px 40px -22px rgba(0,0,0,.65)}
 .am-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14px;font-weight:600;color:#12261C;height:38px;text-align:right}
-.am-search input::placeholder{color:#7E9488}
+.am-search input::placeholder{color:#7E9488!important;-webkit-text-fill-color:#7E9488!important;opacity:1!important}
 .am-search button{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 18px;border-radius:999px;border:0;background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff;font-family:inherit;font-size:13.5px;font-weight:800;cursor:pointer}
 .am-search button svg{width:16px;height:16px}
 .am-chips{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px}
@@ -518,7 +518,7 @@ main.pg{padding-top:26px!important}
 .am-tab[aria-selected="true"]{background:linear-gradient(135deg,#2F9E5F,#176A41)!important;color:#fff!important}
 @media(max-width:1080px){
  .am-grid{grid-template-columns:1fr;gap:18px}
- .am-side{order:-1}
+
  .am-photo{max-width:420px}
  .am-cards{grid-template-columns:repeat(2,1fr)}
 }
@@ -564,7 +564,7 @@ main.pg{padding-top:26px!important}
      <p class="am-p">تعرّف على أعراض الأمراض الشائعة، واكتشف سببها مبكراً، واحصل على خطة علاج فعّالة لمحصولك.</p>
      <form class="am-search" action="/search" method="get" role="search" style="background:#fff!important">
        <button type="submit" aria-label="بحث" style="background:linear-gradient(135deg,#FD6301,#f5720b)!important;background-image:linear-gradient(135deg,#FD6301,#f5720b)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:0!important;display:inline-flex!important;align-items:center!important;gap:6px!important;height:40px!important;padding:0 18px!important;border-radius:999px!important;font-family:inherit!important;font-size:13.5px!important;font-weight:800!important">بحث <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></button>
-       <input type="search" name="q" placeholder="ابحث عن مرض أو عرض أو محصول..." aria-label="ابحث عن مرض أو عرض أو محصول">
+       <input type="search" name="q" placeholder="ابحث عن مرض أو عرض أو محصول..." aria-label="ابحث عن مرض أو عرض أو محصول" style="background:transparent!important;background-color:transparent!important;color:#12261C!important;-webkit-text-fill-color:#12261C!important;box-shadow:none!important;border:0!important;height:38px!important;flex:1!important;min-width:0!important;font-family:inherit!important;font-size:14px!important;font-weight:600!important">
      </form>
      <div class="am-chips" role="group" aria-label="نوع المرض"><button type="button" class="am-chip on" data-go="all"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>الكل</button>
 <button type="button" class="am-chip" data-go="fungal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 12a8 8 0 0 1 16 0z"/><path d="M10 12v6a2 2 0 0 0 4 0v-6"/></svg>أمراض فطرية</button>
@@ -1159,3 +1159,5 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 })();
 </script>
 </body></html>
+
+<!-- build retrigger 0327 -->
