@@ -683,5 +683,16 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 <script id="dg-js">
 (function(){var a=document.getElementById('dg-start');if(a){a.addEventListener('click',function(e){var t=document.getElementById('dg-steps');if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});}});}})();
 </script>
+<style id="dg-hide">#gx-bg,.fx-bg{display:none!important}.dg-feats{background:#0B2118!important;background-image:none!important}.dg-f{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}</style><script id="dg-fix-js">
+(function(){
+ function run(){try{
+  var f=document.querySelectorAll('.dg-feats');for(var i=0;i<f.length;i++){f[i].style.setProperty('background','#0B2118','important');f[i].style.setProperty('background-image','none','important');}
+  var c=document.querySelectorAll('.dg-f');for(var i=0;i<c.length;i++){c[i].style.setProperty('background','#0F2A21','important');c[i].style.setProperty('border-color','rgba(255,255,255,.14)','important');}
+  var h=document.querySelectorAll('.dg-f h3');for(var i=0;i<h.length;i++){h[i].style.setProperty('color','#FFFFFF','important');}
+  var p=document.querySelectorAll('.dg-f p');for(var i=0;i<p.length;i++){p[i].style.setProperty('color','#DDEBE0','important');}
+ }catch(e){}}
+ run();setTimeout(run,300);setTimeout(run,1200);setInterval(run,1500);
+})();
+</script>
 </body>
 </html>
