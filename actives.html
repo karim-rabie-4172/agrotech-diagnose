@@ -378,13 +378,67 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </style><link rel="stylesheet" href="css/glass-site.css?v=var5b"><style id="nav-merge">.hg-nav{display:none!important}#fx-secbar,.fx-secbar{display:none!important}.hg-drawer{background:rgba(6,26,19,.93)!important;backdrop-filter:blur(26px) saturate(1.3)!important;-webkit-backdrop-filter:blur(26px) saturate(1.3)!important}</style>
 <link rel="stylesheet" href="css/hdr-clean.css?v=10">
 <link rel="stylesheet" href="css/hdr-pill.css?v=29">
+<style id="hdr-fix">
+html body header.hg .hg-bar{gap:6px!important}
+html body header.hg .hg-logo{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;min-width:0!important;width:auto!important}
+html body header.hg .hg-logo img.gh-hlogo{height:34px!important;width:auto!important;max-width:none!important;max-height:none!important;display:block!important}
+html body header.hg .hg-tools,html body header.hg .hg-mini,html body header.hg .hg-menu{flex:0 0 auto!important}
+html body .pg-xlink{margin:14px 0 0;font-size:12.5px;color:rgba(226,240,232,.9)!important;-webkit-text-fill-color:rgba(226,240,232,.9)!important}
+html body .pg-xlink a{color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important;font-weight:800;text-decoration:none}
+@media(max-width:760px){
+ html body header.hg .hg-bar{padding:5px 8px!important;gap:5px!important;overflow:visible!important}
+ html body header.hg .hg-bar .hg-mini,html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic,html body header.hg .hg-bar .hg-lang{width:26px!important;height:26px!important;min-width:26px!important;border-radius:9px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;flex:0 0 26px!important;position:static!important;transform:none!important}
+ html body header.hg .hg-bar .hg-mini svg,html body header.hg .hg-bar .hg-menu svg,html body header.hg .hg-bar .hg-ic svg{width:15px!important;height:15px!important}
+ html body header.hg .hg-tools{position:static!important}
+ html body header.hg .hg-logo img.gh-hlogo{height:28px!important}
+ html body header.hg .hg-nav{display:none!important}
+}
+</style>
+<style id="ms-css">
+html body header.hg .hg-bar.hg-bar{background:linear-gradient(112deg,rgba(6,35,26,.34) 0%,rgba(6,35,26,.14) 100%)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:0 12px 32px -16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16)!important;-webkit-backdrop-filter:blur(9px) saturate(1.15)!important;backdrop-filter:blur(9px) saturate(1.15)!important}
+html body header.hg .hg-bar .hg-nav a{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.75)!important}
+.ms-sec{position:relative;padding:34px 0 10px;background:#0B2A1C}
+.ms-sec .wrap{max-width:1240px}
+.ms-head{max-width:760px;margin:0 0 18px}
+.ms-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.22)!important;font-size:11.5px;font-weight:800;color:#DDF3E4!important;-webkit-text-fill-color:#DDF3E4!important}
+.ms-head h2{margin:12px 0 8px;font-size:clamp(20px,2.4vw,28px);font-weight:900;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.ms-head p{margin:0;font-size:13px;line-height:1.85;color:rgba(226,240,232,.86)!important;-webkit-text-fill-color:rgba(226,240,232,.86)!important}
+.ms-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
+.ms-chip{padding:9px 18px;border-radius:999px;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer;background:rgba(255,255,255,.10)!important;border:1px solid rgba(255,255,255,.24)!important;color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important;transition:.18s}
+.ms-chip:hover{background:rgba(255,255,255,.17)!important}
+.ms-chip.on{background:linear-gradient(135deg,#2F9E5F,#1E7A40)!important;border-color:rgba(143,224,106,.6)!important;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.ms-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ms-card{display:flex;flex-direction:column;gap:8px;padding:14px 14px 12px;border-radius:18px;background:linear-gradient(165deg,rgba(20,58,40,.92),rgba(9,34,23,.96))!important;border:1px solid rgba(143,224,106,.22)!important;box-shadow:0 24px 48px -34px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.08)!important}
+.ms-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ms-form{font-size:11px;font-weight:900;letter-spacing:.02em;color:#0B2A1C!important;-webkit-text-fill-color:#0B2A1C!important;background:rgba(245,194,75,.92)!important;padding:4px 9px;border-radius:8px;white-space:nowrap}
+.ms-tag{font-size:10.5px;font-weight:800;color:#8FE06A!important;-webkit-text-fill-color:#8FE06A!important;white-space:nowrap}
+.ms-card h3{margin:2px 0 0;font-size:16px;font-weight:900;color:#fff!important;-webkit-text-fill-color:#fff!important;line-height:1.35}
+.ms-act{margin:0;font-size:11.5px;font-weight:700;color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important;direction:ltr;text-align:right;unicode-bidi:plaintext}
+.ms-card dl{margin:2px 0 0;display:grid;gap:5px}
+.ms-card dl>div{display:flex;align-items:baseline;gap:6px;font-size:11.5px}
+.ms-card dt{color:rgba(226,240,232,.62)!important;-webkit-text-fill-color:rgba(226,240,232,.62)!important;font-weight:700;flex:0 0 auto}
+.ms-card dd{margin:0;color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important;font-weight:700;line-height:1.6}
+.ms-cta{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;padding:10px 12px;border-radius:12px;font-size:12.5px;font-weight:900;text-decoration:none;background:linear-gradient(135deg,#FD6301,#f5720b)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;box-shadow:0 14px 26px -18px rgba(253,99,1,.95)}
+html body .aghero .aghero-t em{font-size:.62em!important;line-height:1.22!important;background:none!important;background-image:none!important;color:#A6EC63!important;-webkit-text-fill-color:#A6EC63!important;text-shadow:0 2px 10px rgba(0,0,0,.55)!important}
+.ms-card dd{unicode-bidi:plaintext}
+@media(max-width:760px){html body header.hg .hg-ln{display:none!important}html body header.hg .hg-lm{height:28px!important;width:auto!important;max-height:none!important}}
+.ms-empty{margin:18px 0 0;font-size:13px;color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important}
+.ms-trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 8px}
+.ms-trust-i{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:16px;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.14)!important}
+.ms-trust-ic{width:30px;height:30px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;background:rgba(143,224,106,.16)!important;color:#8FE06A}
+.ms-trust-ic svg{width:16px;height:16px}
+.ms-trust-i b{font-size:12.5px;font-weight:900;color:#fff!important;-webkit-text-fill-color:#fff!important}
+.ms-trust-i i{font-style:normal;font-size:11px;color:rgba(226,240,232,.72)!important;-webkit-text-fill-color:rgba(226,240,232,.72)!important}
+@media(max-width:1080px){.ms-grid{grid-template-columns:repeat(2,1fr)}.ms-trust{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.ms-grid{grid-template-columns:1fr}.ms-trust{grid-template-columns:1fr}.ms-sec{padding:24px 0 6px}}
+</style>
 </head>
 <body class="hd-clear hd-gh hd-hero"><div id="gx-bg" aria-hidden="true"></div>
 
 <div class="shell-top">
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
-  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/barnameg">البرامج</a><a href="/programs">برامج المكافحة</a><a href="/group-today">مجموعة اليوم</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
     <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
@@ -405,15 +459,12 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   <div class="aghero-shade" aria-hidden="true"></div>
   <div class="aghero-in">
     <div class="aghero-copy">
-      <p class="aghero-badge"><span>المستحضرات</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></p>
-      <h1 class="aghero-t" id="aghero-t">من المادة الفعالة<br><em>للاسم التجاري<svg class="aghero-ul" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 3.2 168 2.4 237 6.4" fill="none" stroke="#D9B65A" stroke-width="3.4" stroke-linecap="round"/></svg></em></h1>
-      <p class="aghero-p">اكتب اسم المادة الفعالة بالعربي أو بالإنجليزي زي ما هو على العبوة، وتشوف كل الأسماء التجارية المتداولة في مصر من جداول المبيدات المعتمدة.</p>
-      <div class="aghero-btns">
-        <a class="aghero-btn go" href="/products">ابحث عن مستحضر<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
-        <a class="aghero-btn glass" href="/library"><span>المكتبة والجداول</span></a>
-      </div>
+      <p class="aghero-badge"><span>مستحضرات مسجّلة · كتاب التوصيات ٢٠٢٦</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></p>
+      <h1 class="aghero-t" id="aghero-t">المستحضرات<br><em>كل اللي محتاجه محصولك<svg class="aghero-ul" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 3.2 168 2.4 237 6.4" fill="none" stroke="#D9B65A" stroke-width="3.4" stroke-linecap="round"/></svg></em></h1>
+      <p class="aghero-p">٢٤١٣ مستحضر مسجّل، ولكل واحد: المادة الفعالة والتركيز والمعدل وفترة الأمان، مع المحصول والآفة اللي مسجّل عليها — منقولين من كتاب التوصيات ٢٠٢٦.</p>
+      <div class="aghero-btns"><a class="aghero-btn go" href="#ms-sec" id="ms-go">اختار مستحضر<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a><a class="aghero-btn glass" href="/contact"><span>تواصل واستشارة</span></a></div>
     </div>
-    <div class="aghero-stats"><div class="agst"><span class="agst-t"><b>٢٣٣</b><i>مادة فعالة</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span></div><div class="agst"><span class="agst-t"><b>٢٢٦٩</b><i>بطاقة مرض</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span></div><div class="agst"><span class="agst-t"><b>٨٣</b><i>محصول</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/><path d="M12 15c0-2.6 1.9-4.7 4.7-4.7 0 2.6-1.9 4.7-4.7 4.7z"/><path d="M12 15c0-2.6-1.9-4.7-4.7-4.7 0 2.6 1.9 4.7 4.7 4.7z"/></svg></span></div></div>
+    <div class="aghero-stats"><div class="agst"><span class="agst-t"><b>٢٤١٣</b><i>مستحضر مسجّل</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span></div><div class="agst"><span class="agst-t"><b>٢٣٣</b><i>مادة فعالة</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span></div><div class="agst"><span class="agst-t"><b>٦٠</b><i>محصول</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/><path d="M12 15c0-2.6 1.9-4.7 4.7-4.7 0 2.6-1.9 4.7-4.7 4.7z"/><path d="M12 15c0-2.6-1.9-4.7-4.7-4.7 0 2.6 1.9 4.7 4.7 4.7z"/></svg></span></div></div>
   <p class="aghero-cap">صورة: محصول طماطم في الحقل — صورة قسم المستحضرات.</p>
   </div>
   <div class="aghero-wave" aria-hidden="true"><svg viewBox="0 0 1440 76" preserveAspectRatio="none"><path d="M0 74C210 34 470 10 760 16c230 5 470 26 680 44" fill="none" stroke="#D9B65A" stroke-width="2.2" opacity=".85"/></svg></div>
@@ -444,6 +495,155 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 
 
 
+
+
+<section class="ms-sec" id="ms-sec">
+ <div class="wrap">
+  <div class="ms-head">
+    <span class="ms-badge">مستحضرات مسجّلة</span>
+    <h2>مستحضرات بمعدلاتها وفترة أمانها</h2>
+    <p>اختار القسم، وشوف المستحضرات المسجّلة بمعدل الاستخدام وفترة الأمان والمحصول والآفة. الأسعار والعبوات بتتحدد عند الطلب — مفيش أسعار على الموقع.</p>
+  </div>
+  <div class="ms-chips"><button type="button" class="ms-chip" data-f="ins">حشرات وأكاروس</button><button type="button" class="ms-chip" data-f="fun">أمراض فطرية</button><button type="button" class="ms-chip" data-f="weed">حشائش</button><button type="button" class="ms-chip" data-f="nem">نيماتودا</button></div>
+  <div class="ms-grid">
+<article class="ms-card" data-b="ins">
+  <div class="ms-top"><span class="ms-form">20% SP</span><span class="ms-tag">حشرات وأكاروس</span></div>
+  <h3>آس النصر</h3>
+  <p class="ms-act">Acetamiprid</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>الذبابة البيضاء</dd></div><div><dt>المعدل</dt><dd>25 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٢٤٧٢</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="ins">
+  <div class="ms-top"><span class="ms-form">10% SC</span><span class="ms-tag">حشرات وأكاروس</span></div>
+  <h3>أتووكانتني</h3>
+  <p class="ms-act">Etofenprox</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>الذبابة البيضاء</dd></div><div><dt>المعدل</dt><dd>187.5سم/3فدان</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٤٦٠٥</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="ins">
+  <div class="ms-top"><span class="ms-form">20% SP</span><span class="ms-tag">حشرات وأكاروس</span></div>
+  <h3>أجروبرايد</h3>
+  <p class="ms-act">Acetamiprid</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>الذبابة البيضاء</dd></div><div><dt>المعدل</dt><dd>25 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٤٠٦٣</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="ins">
+  <div class="ms-top"><span class="ms-form">20% SP</span><span class="ms-tag">حشرات وأكاروس</span></div>
+  <h3>أسيتا جولد</h3>
+  <p class="ms-act">Acetamiprid</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>الذبابة البيضاء</dd></div><div><dt>المعدل</dt><dd>25 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٥ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٣١٧٧</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="ins">
+  <div class="ms-top"><span class="ms-form">20% SP</span><span class="ms-tag">حشرات وأكاروس</span></div>
+  <h3>أسيتاجرو</h3>
+  <p class="ms-act">Acetamiprid</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>الذبابة البيضاء</dd></div><div><dt>المعدل</dt><dd>25 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>١٤٨٤</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="fun">
+  <div class="ms-top"><span class="ms-form">53.8% DF</span><span class="ms-tag">أمراض فطرية</span></div>
+  <h3>2000كوسيد</h3>
+  <p class="ms-act">Copper hydroxide</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>اللفحة المبكرة البدرية</dd></div><div><dt>المعدل</dt><dd>180 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٦ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٦٤٠</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="fun">
+  <div class="ms-top"><span class="ms-form">25% EC</span><span class="ms-tag">أمراض فطرية</span></div>
+  <h3>أجرودايفني</h3>
+  <p class="ms-act">Difenoconazole</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>اللفحة المبكرة البدرية</dd></div><div><dt>المعدل</dt><dd>50 سم3/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٣٢١٩</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="fun">
+  <div class="ms-top"><span class="ms-form">72% WP</span><span class="ms-tag">أمراض فطرية</span></div>
+  <h3>أجروميتا</h3>
+  <p class="ms-act">Mancozeb + Metalaxyl</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>اللفحة المبكرة البدرية</dd></div><div><dt>المعدل</dt><dd>250 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٤٧٩٧</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="fun">
+  <div class="ms-top"><span class="ms-form">40% WP</span><span class="ms-tag">أمراض فطرية</span></div>
+  <h3>أزوبولت</h3>
+  <p class="ms-act">Azoxystrobin</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>اللفحة المبكرة البدرية</dd></div><div><dt>المعدل</dt><dd>40 جم/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٤١٧١</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="fun">
+  <div class="ms-top"><span class="ms-form">32.5% SC</span><span class="ms-tag">أمراض فطرية</span></div>
+  <h3>أزورتوب</h3>
+  <p class="ms-act">Difenoconazole + Dimethomorph</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>اللفحة المبكرة البدرية</dd></div><div><dt>المعدل</dt><dd>75 سم3/100 لتر ماء</dd></div><div><dt>فترة الأمان</dt><dd>١٤ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٢٩٤٠</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="weed">
+  <div class="ms-top"><span class="ms-form">12.5% EC</span><span class="ms-tag">حشائش</span></div>
+  <h3>أرسينول 1</h3>
+  <p class="ms-act">Fluazifop-P-butyl</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>الحشائش النجيلية الحولية واملعمرة</dd></div><div><dt>المعدل</dt><dd>2 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٦٠ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٣٩٨١</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="weed">
+  <div class="ms-top"><span class="ms-form">20% SL</span><span class="ms-tag">حشائش</span></div>
+  <h3>أوبزيت</h3>
+  <p class="ms-act">Glufosinate ammonium</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>الحشائش النجيلية الحولية واملعمرة</dd></div><div><dt>المعدل</dt><dd>1.25 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٨ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٣٤٣٧</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="weed">
+  <div class="ms-top"><span class="ms-form">12.5% EC</span><span class="ms-tag">حشائش</span></div>
+  <h3>ارسينول</h3>
+  <p class="ms-act">Fluazifop-P-butyl</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>الحشائش النجيلية الحولية واملعمرة</dd></div><div><dt>المعدل</dt><dd>2 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٦٠ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٣٩٨١</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="weed">
+  <div class="ms-top"><span class="ms-form">20% SL</span><span class="ms-tag">حشائش</span></div>
+  <h3>بريك</h3>
+  <p class="ms-act">Diquat dibromide</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>الحشائش النجيلية الحولية واملعمرة</dd></div><div><dt>المعدل</dt><dd>1.5 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٧ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٢٠٠٠</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="weed">
+  <div class="ms-top"><span class="ms-form">10.8% EC</span><span class="ms-tag">حشائش</span></div>
+  <h3>توكانا</h3>
+  <p class="ms-act">Haloxyfop-P-methyl</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>الحشائش النجيلية الحولية واملعمرة</dd></div><div><dt>المعدل</dt><dd>200سم/3فدان</dd></div><div><dt>فترة الأمان</dt><dd>٦٠ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٤٨٧٢</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="nem">
+  <div class="ms-top"><span class="ms-form">30% CS</span><span class="ms-tag">نيماتودا</span></div>
+  <h3>زيسيماك</h3>
+  <p class="ms-act">Fosthiazate</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>نيماتودا تعقد الجذور</dd></div><div><dt>المعدل</dt><dd>2 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٦٠ أيام</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="nem">
+  <div class="ms-top"><span class="ms-form">10% GR</span><span class="ms-tag">نيماتودا</span></div>
+  <h3>يالوفا</h3>
+  <p class="ms-act">Fosthiazate + Imicyafos</p>
+  <dl><div><dt>المحصول</dt><dd>الطماطم</dd></div><div><dt>الآفة</dt><dd>نيماتودا تعقد الجذور</dd></div><div><dt>المعدل</dt><dd>12.5كجم /فدان</dd></div><div><dt>فترة الأمان</dt><dd>٥٥ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>٤٧٥٢</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="nem">
+  <div class="ms-top"><span class="ms-form">20% EC</span><span class="ms-tag">نيماتودا</span></div>
+  <h3>بست ميكاب</h3>
+  <p class="ms-act">Ethoprophos</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>نيماتودا تعقد الجذور</dd></div><div><dt>المعدل</dt><dd>2 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٧٠ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>١٢٢</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+<article class="ms-card" data-b="nem">
+  <div class="ms-top"><span class="ms-form">20% CS</span><span class="ms-tag">نيماتودا</span></div>
+  <h3>راجبى</h3>
+  <p class="ms-act">Cadusafos</p>
+  <dl><div><dt>المحصول</dt><dd>البطاطس</dd></div><div><dt>الآفة</dt><dd>نيماتودا تعقد الجذور</dd></div><div><dt>المعدل</dt><dd>2.5 لتر/فدان</dd></div><div><dt>فترة الأمان</dt><dd>٧٠ أيام</dd></div><div><dt>رقم التسجيل</dt><dd>١٠٩٩</dd></div></dl>
+  <a class="ms-cta" href="https://wa.me/201101871185" rel="noopener">اطلب عبر واتساب</a>
+</article>
+  </div>
+  <p class="ms-empty" id="ms-empty" hidden>مفيش مستحضرات في القسم ده.</p>
+  <div class="ms-trust"><div class="ms-trust-i"><span class="ms-trust-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span><b>من كتاب التوصيات ٢٠٢٦</b><i>الأسماء والمعدلات منقولة زي ما هي</i></div><div class="ms-trust-i"><span class="ms-trust-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><b>فترة أمان لكل مستحضر</b><i>تعرفها قبل ما ترش</i></div><div class="ms-trust-i"><span class="ms-trust-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg></span><b>ترشيح حسب محصولك</b><i>٦٠ محصول و٢٠٧ آفة ومرض</i></div><div class="ms-trust-i"><span class="ms-trust-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15a3 3 0 0 1-3 3H8l-4 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3z"/></svg></span><b>استشارة قبل الشراء</b><i>كلّم م. كريم ربيع</i></div></div>
+ </div>
+</section>
 
 <section class="library-page">
   <div class="wrap">
@@ -604,5 +804,34 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 </style>
 <script src="js/fx-text.js?v=5" defer></script><script src="js/agro-topsearch.js?v=591" defer></script>
 <script src="js/hg-swap.js?v=4" defer></script><script src="js/dis-read.js?v=card2" defer></script>
+<script id="ms-js">
+(function(){
+ function ready(f){if(document.readyState!=='loading')f();else document.addEventListener('DOMContentLoaded',f)}
+ ready(function(){
+  var chips=[].slice.call(document.querySelectorAll('.ms-chip'));
+  var cards=[].slice.call(document.querySelectorAll('.ms-card'));
+  var empty=document.getElementById('ms-empty');
+  function apply(b){
+   var n=0;
+   cards.forEach(function(c){var show=!b||c.getAttribute('data-b')===b;c.style.display=show?'':'none';if(show)n++;});
+   if(empty) empty.hidden=n>0;
+  }
+  chips.forEach(function(ch){
+   ch.addEventListener('click',function(){
+    var on=ch.classList.contains('on');
+    chips.forEach(function(c){c.classList.remove('on')});
+    if(!on){ch.classList.add('on');apply(ch.getAttribute('data-f'));}
+    else{apply(null);}
+   });
+  });
+  var go=document.getElementById('ms-go');
+  if(go) go.addEventListener('click',function(e){
+   e.preventDefault();
+   var q=document.getElementById('a-q');
+   if(q){q.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(function(){q.focus();},400);}
+  });
+ });
+})();
+</script>
 </body>
 </html>
