@@ -670,6 +670,7 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="ct-mid">
 <div class="ct-form-card">
   <div class="ct-fh">
+    <span class="ct-fleaf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg></span>
     <span class="ct-fbadge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>رد خلال 30 دقيقة</span>
     <h2>اطلب استشارة مجانية</h2>
     <p>املأ البيانات التالية وسيتواصل معك مستشار زراعي متخصص</p>
@@ -684,10 +685,10 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
       <label class="ct-fld"><span>نوع المحصول</span><div class="ct-in"><svg class="ct-ii" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg><input type="text" name="crop" placeholder="مثال: قطن، طماطم، قمح..."></div></label>
     </div>
     <div class="ct-fld ct-fld-wide"><span>نوع الاستشارة</span><div class="ct-chips" role="radiogroup" aria-label="نوع الاستشارة">
-<button type="button" class="ct-chip on" data-v="تشخيص إصابة">تشخيص إصابة</button>
-<button type="button" class="ct-chip" data-v="خطة علاج">خطة علاج</button>
-<button type="button" class="ct-chip" data-v="متابعة محصول">متابعة محصول</button>
-<button type="button" class="ct-chip" data-v="استفسار عام">استفسار عام</button>
+<button type="button" class="ct-chip on" data-v="تشخيص إصابة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg>تشخيص إصابة</button>
+<button type="button" class="ct-chip" data-v="خطة علاج"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"/></svg>خطة علاج</button>
+<button type="button" class="ct-chip" data-v="متابعة محصول"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 19h16"/><path d="M7 19v-6M12 19V7M17 19v-9"/></svg>متابعة محصول</button>
+<button type="button" class="ct-chip" data-v="استفسار عام"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 21l1.9-5A8 8 0 1 1 21 12z"/></svg>استفسار عام</button>
 </div></div>
     <label class="ct-fld ct-fld-wide"><span>اشرح مشكلتك أو اكتب رسالتك</span><div class="ct-in ct-ta"><textarea name="msg" rows="4" placeholder="صف الحالة، متى لاحظت الأعراض، وأرفق أي تفاصيل تساعدنا في التشخيص..."></textarea><button type="button" class="ct-attach" id="ct-attach"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"/></svg>إرفاق صورة</button></div></label>
     <input type="file" id="ct-file" accept="image/*" hidden>
@@ -721,7 +722,7 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
 <script>
 (function(){
  var chips=document.querySelectorAll('.ct-chip');var chosen='تشخيص إصابة';
- chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');chosen=c.dataset.v;});});
+ chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');chosen=c.dataset.v;if(window.__ctPaint)window.__ctPaint();});});
  var f=document.getElementById('ct-form'),note=document.getElementById('ct-note');
  document.getElementById('ct-attach').addEventListener('click',function(){document.getElementById('ct-file').click();});
  document.getElementById('ct-file').addEventListener('change',function(e){
@@ -761,6 +762,7 @@ html body{background:#05201a}
 .ct-cci{flex:0 0 auto;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(47,158,95,.9);color:#fff}
 .ct-cci svg{width:19px;height:19px}
 .ct-cci.ct-wa{background:rgba(37,211,102,.92)}
+.ct-cards .ct-cc:nth-child(3) .ct-cci{background:linear-gradient(135deg,#FD6301,#f5720b)}
 .ct-cct{display:flex;flex-direction:column;line-height:1.45;min-width:0}
 .ct-cct b{font-size:14.5px;font-weight:800;color:#fff}
 .ct-cct i{font-style:normal;font-size:13px;color:rgba(235,245,239,.92)}
@@ -770,7 +772,9 @@ html body{background:#05201a}
 .ct-dot{width:6px;height:6px;border-radius:50%;background:#8FE06A;display:inline-block}
 /* form */
 .ct-form-card{padding:16px 16px 14px;border-radius:20px;background:rgba(255,255,255,.085);border:1px solid rgba(255,255,255,.26);box-shadow:0 26px 60px -30px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.16);backdrop-filter:blur(16px) saturate(1.15)}
-.ct-fh{position:relative;text-align:right;padding-inline-end:56px;margin-bottom:12px}
+.ct-fh{position:relative;text-align:right;padding-inline-end:56px;padding-inline-start:56px;margin-bottom:12px}
+.ct-fleaf{position:absolute;inset-inline-start:0;top:2px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(143,224,106,.20);border:1px solid rgba(143,224,106,.42);color:#8FE06A}
+.ct-fleaf svg{width:21px;height:21px}
 .ct-fh h2{margin:6px 0 4px;font-size:22px;font-weight:800;color:#fff}
 .ct-fh p{margin:0;font-size:12.5px;color:rgba(235,245,239,.82)}
 .ct-fbadge{position:absolute;inset-inline-end:0;top:0;display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;background:rgba(253,99,1,.92);color:#fff;font-size:11.5px;font-weight:800}
@@ -790,8 +794,9 @@ html body{background:#05201a}
 .ct-attach{align-self:flex-end;display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid #cfe0d3;background:#f3f8f2;color:#1E7A40;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
 .ct-attach svg{width:14px;height:14px;flex:0 0 auto}
 .ct-chips{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.ct-chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 6px;border-radius:11px;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.55);color:#1d3b2a;font-family:inherit;font-size:12.5px;font-weight:800;cursor:pointer}
+.ct-chip{display:inline-flex;align-items:center;justify-content:center;gap:5px;padding:9px 4px;border-radius:11px;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.55);color:#1d3b2a;font-family:inherit;font-size:12px;font-weight:800;cursor:pointer;white-space:nowrap;overflow:hidden}
 .ct-chip.on{background:linear-gradient(135deg,#2f9e5f,#1f7a4d);border-color:transparent;color:#fff}
+.ct-chip svg{width:13px;height:13px;flex:0 0 auto}
 .ct-send{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:14px;border:0;border-radius:999px;background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff;font-family:inherit;font-size:15.5px;font-weight:800;cursor:pointer;box-shadow:0 16px 34px -16px rgba(253,99,1,.85)}
 .ct-send svg{width:18px;height:18px}
 .ct-priv{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:11.5px;color:rgba(220,235,226,.78)}
@@ -839,7 +844,8 @@ html body{background:#05201a}
  .ct-quote{margin:-28px 8px 0}
  .ct-steps{grid-template-columns:1fr;gap:12px}
  .ct-line{display:none}
- .ct-fh{padding-inline-end:0}
+ .ct-fh{padding-inline-end:0;padding-inline-start:0}
+ .ct-fleaf{position:static;margin-bottom:6px}
  .ct-fbadge{position:static;margin-bottom:4px}
 }
 </style>
@@ -948,3 +954,63 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 ap();[0,200,600,1200,2500,4000,6000].forEach(function(t){setTimeout(ap,t)});window.addEventListener("scroll",ap,{passive:true});document.addEventListener("click",function(){setTimeout(ap,60)});})();</script>
 </body>
 </html>
+
+<style id="ct-final">
+html body .ct-in{background:rgba(255,255,255,.96)!important;border:1px solid rgba(11,61,36,.14)!important;box-shadow:0 1px 0 rgba(255,255,255,.7) inset!important;border-radius:12px!important}
+html body .ct-in input,html body .ct-in select,html body .ct-in textarea{background:transparent!important;border:0!important;color:#12261c!important;-webkit-text-fill-color:#12261c!important;box-shadow:none!important;opacity:1!important}
+html body .ct-in input::placeholder,html body .ct-in textarea::placeholder{color:#8a9a91!important;-webkit-text-fill-color:#8a9a91!important}
+html body .ct-in select option{color:#12261c!important;background:#fff!important}
+html body .ct-chip{background:rgba(255,255,255,.96)!important;border:1px solid rgba(11,61,36,.14)!important;color:#14432c!important;-webkit-text-fill-color:#14432c!important}
+html body .ct-chip svg{color:#2f7d52!important}
+html body .ct-chip.on{background:linear-gradient(135deg,#2f9e5f,#176a41)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border-color:transparent!important;box-shadow:0 10px 22px -12px rgba(47,158,95,.9)!important}
+html body .ct-chip.on svg{color:#fff!important}
+html body .ct-send{background:linear-gradient(135deg,#FD6301,#f5720b)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:0!important}
+html body .ct-attach{background:#f3f8f2!important;color:#1E7A40!important;-webkit-text-fill-color:#1E7A40!important;border:1px solid #cfe0d3!important}
+html body .ct-attach svg{color:#1E7A40!important}
+html body .ct-fld>span{color:#eaf7ee!important;-webkit-text-fill-color:#eaf7ee!important}
+html body #ct-hero .ct-in input::placeholder,html body #ct-hero .ct-in textarea::placeholder{color:#8a9a91!important;-webkit-text-fill-color:#8a9a91!important}
+
+</style>
+<script id="ct-paint">
+(function(){
+ var I='important';
+ function set(el,p){if(!el)return;for(var k in p){try{el.style.setProperty(k,p[k],I)}catch(e){}}}
+ function paint(){
+  var root=document.getElementById('ct-hero'); if(!root) return;
+  root.querySelectorAll('.ct-in').forEach(function(el){
+    set(el,{'background':'rgba(255,255,255,.96)','border':'1px solid rgba(11,61,36,.14)','box-shadow':'inset 0 1px 0 rgba(255,255,255,.7)','border-radius':'12px'});
+  });
+  root.querySelectorAll('.ct-in input,.ct-in select,.ct-in textarea').forEach(function(el){
+    set(el,{'background':'transparent','border':'0','color':'#12261c','-webkit-text-fill-color':'#12261c','box-shadow':'none'});
+  });
+  root.querySelectorAll('.ct-in select option').forEach(function(el){
+    set(el,{'background':'#fff','color':'#12261c','-webkit-text-fill-color':'#12261c'});
+  });
+  root.querySelectorAll('.ct-chip').forEach(function(el){
+    var on=el.classList.contains('on');
+    if(on) set(el,{'background':'linear-gradient(135deg,#2f9e5f,#176a41)','color':'#fff','-webkit-text-fill-color':'#fff','border-color':'transparent'});
+    else set(el,{'background':'rgba(255,255,255,.96)','color':'#14432c','-webkit-text-fill-color':'#14432c','border':'1px solid rgba(11,61,36,.14)'});
+    var sv=el.querySelector('svg'); if(sv) set(sv,{'color':on?'#fff':'#2f7d52'});
+  });
+  set(root.querySelector('.ct-send'),{'background':'linear-gradient(135deg,#FD6301,#f5720b)','color':'#fff','-webkit-text-fill-color':'#fff','border':'0'});
+  set(root.querySelector('.ct-attach'),{'background':'#f3f8f2','color':'#1E7A40','-webkit-text-fill-color':'#1E7A40','border':'1px solid #cfe0d3'});
+  root.querySelectorAll('.ct-cards .ct-cc').forEach(function(c,i){
+    var ic=c.querySelector('.ct-cci'); if(!ic) return;
+    var bg=(i===2)?'linear-gradient(135deg,#FD6301,#f5720b)':(i===1?'rgba(37,211,102,.92)':'linear-gradient(135deg,#34a862,#1f7a4d)');
+    set(ic,{'background':bg,'color':'#fff','-webkit-text-fill-color':'#fff'});
+    var sv=ic.querySelector('svg'); if(sv) set(sv,{'color':'#fff'});
+  });
+  var em=root.querySelector('.ct-h1 em'); if(em) set(em,{'color':'#F5720B','-webkit-text-fill-color':'#F5720B'});
+  var fl=root.querySelector('.ct-fleaf svg'); if(fl) set(fl,{'color':'#8FE06A'});
+  root.querySelectorAll('.ct-stars').forEach(function(s){set(s,{'color':'#F2B21B','-webkit-text-fill-color':'#F2B21B'})});
+  root.querySelectorAll('.ct-on').forEach(function(s){set(s,{'color':'#8FE06A','-webkit-text-fill-color':'#8FE06A'})});
+ }
+ window.__ctPaint=paint;
+ paint();
+ [60,180,420,900,1800,3200].forEach(function(t){setTimeout(paint,t)});
+ window.addEventListener('load',function(){setTimeout(paint,80)});
+ var tmr; function again(){clearTimeout(tmr);tmr=setTimeout(paint,120)}
+ window.addEventListener('scroll',again,{passive:true});
+ window.addEventListener('resize',again);
+})();
+</script>
