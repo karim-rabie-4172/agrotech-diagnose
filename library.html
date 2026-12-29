@@ -450,10 +450,93 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 .libcard-a a.view{border-color:rgba(200,162,74,.55)!important;background:rgba(200,162,74,.22)!important}
 .libcard-a a.wa{position:static!important;inset:auto!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;height:auto!important;min-width:0!important;transform:none!important;z-index:auto!important;box-shadow:none!important;border-radius:999px!important}
 </style>
+<style id="cr-head">\nhtml body .hg-logo .hg-ln,html body .hg-logo .hg-lm{display:none!important}\nhtml body .ats-wrap,html body .hg-dirs,html body .ats-ph,html body .qd-bar,html body .pro-chips{display:none!important}\nhtml body header.hg .hg-bar.hg-bar{background:linear-gradient(112deg,rgba(6,35,26,.30) 0%,rgba(6,35,26,.12) 100%)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:0 12px 32px -16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16)!important;-webkit-backdrop-filter:blur(9px) saturate(1.15)!important;backdrop-filter:blur(9px) saturate(1.15)!important}\nhtml body header.hg .hg-bar .hg-nav a{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.75)!important}\nhtml body header.hg .hg-bar .hg-mini,html body header.hg .hg-bar .hg-lang,html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic{background:rgba(255,255,255,.92)!important;border:1px solid rgba(255,255,255,.55)!important}\nhtml body .hg-logo{width:auto!important;min-width:0!important;max-width:none!important}\nhtml body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-width:none!important;max-height:none!important;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.75))}\n@media(max-width:1120px){html body .hg-logo img.gh-hlogo{height:34px!important}}\n</style><style id="lb-css">
+html body{background:#F4F8F2;color:#12261C}
+.lb-hero{position:relative;overflow:hidden;margin-top:-104px;padding:126px 0 40px;min-height:540px}
+.lb-bg{position:absolute;inset:0;z-index:0}
+.lb-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.lb-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(258deg,rgba(4,30,19,.95) 0%,rgba(6,40,25,.88) 45%,rgba(6,40,25,.6) 74%,rgba(6,40,25,.4) 100%)}
+.lb-hero .wrap{position:relative;z-index:2;max-width:1280px}
+.lb-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:26px;align-items:center;direction:rtl}
+.lb-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);color:#EAF7EE;font-size:13px;font-weight:700;backdrop-filter:blur(8px)}
+.lb-badge svg{width:15px;height:15px;color:#8FE06A}
+.lb-h1{margin:12px 0 6px;font-size:clamp(34px,4.4vw,58px);line-height:1.12;font-weight:800;color:#fff;text-shadow:0 10px 30px rgba(0,0,0,.45)}
+.lb-h1 em{font-style:normal;display:inline-block;color:#7ED957;font-size:.96em}
+.lb-sub{margin:0 0 10px;font-size:clamp(18px,2vw,24px);font-weight:800;color:#F5720B;line-height:1.5}
+.lb-p{margin:0 0 16px;max-width:580px;font-size:14.5px;line-height:1.95;color:rgba(240,250,244,.92)}
+.lb-btns{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}
+.lb-btn-o,.lb-btn-g{display:inline-flex;align-items:center;gap:7px;padding:12px 20px;border-radius:999px;font-size:13.5px;font-weight:800;text-decoration:none}
+.lb-btn-o{background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff;box-shadow:0 14px 30px -16px rgba(253,99,1,.9)}
+.lb-btn-g{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34);backdrop-filter:blur(8px)}
+.lb-btn-o svg,.lb-btn-g svg{width:15px;height:15px}
+.lb-search{display:flex;align-items:center;gap:8px;max-width:580px;background:#fff;border:1px solid rgba(255,255,255,.75);border-radius:999px;padding:6px;box-shadow:0 18px 40px -22px rgba(0,0,0,.65)}
+.lb-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14px;font-weight:600;color:#12261C;height:38px;text-align:right}
+.lb-search input::placeholder{color:#7E9488!important;-webkit-text-fill-color:#7E9488!important;opacity:1!important}
+.lb-search button{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 18px;border-radius:999px;border:0;background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff;font-family:inherit;font-size:13.5px;font-weight:800;cursor:pointer}
+.lb-search button svg{width:16px;height:16px}
+.lb-pop{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:rgba(235,247,240,.85)}
+.lb-pop a{color:#fff;text-decoration:none;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);font-weight:700}
+.lb-trust{display:flex;align-items:center;gap:10px;margin-top:14px;padding:9px 13px;border-radius:14px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);max-width:580px}
+.lb-trusti{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.16);color:#BEE8C6}
+.lb-trusti svg{width:17px;height:17px}
+.lb-trust b{display:block;font-size:12.5px;font-weight:800;color:#fff}
+.lb-trust i{display:block;font-style:normal;font-size:11px;color:rgba(226,242,232,.85)}
+.lb-stars{display:inline-flex;gap:2px;margin-inline-start:auto;color:#F2C94C}
+.lb-stars svg{width:13px;height:13px}
+.lb-side{display:flex;flex-direction:column;align-items:stretch;gap:8px}
+.lb-card{background:#fff;border:1px solid rgba(255,255,255,.85);border-radius:18px;padding:13px;box-shadow:0 28px 56px -30px rgba(0,0,0,.75)}
+.lb-cardtop{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.lb-feat{display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;background:rgba(31,122,77,.12);color:#176A41;font-size:10.5px;font-weight:800}
+.lb-feat svg{width:12px;height:12px}
+.lb-bm{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;border-radius:8px;background:rgba(11,61,36,.07);color:#2F7D52}
+.lb-bm svg{width:14px;height:14px}
+.lb-ct{display:block;font-size:16px;font-weight:800;color:#0E3D25;line-height:1.5}
+.lb-cd{display:block;font-style:normal;font-size:11.5px;color:#5C7A68;line-height:1.8;margin:4px 0 9px}
+.lb-cimg{height:104px;border-radius:12px;overflow:hidden;margin-bottom:9px}
+.lb-cimg img{width:100%;height:100%;object-fit:cover;display:block}
+.lb-cmeta{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.lb-av{width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(31,122,77,.12);color:#176A41}
+.lb-av svg{width:14px;height:14px}
+.lb-cmeta b{display:block;font-size:11.5px;font-weight:800;color:#0E3D25}
+.lb-cmeta i{display:block;font-style:normal;font-size:10px;color:#5C7A68}
+.lb-min{display:inline-flex;align-items:center;gap:4px;margin-inline-start:auto;font-size:10.5px;color:#5C7A68}
+.lb-min svg{width:12px;height:12px}
+.lb-cbtn{display:flex;align-items:center;justify-content:center;gap:6px;padding:10px;border-radius:12px;background:linear-gradient(135deg,#2F9E5F,#176A41);color:#fff;font-size:12.5px;font-weight:800;text-decoration:none}
+.lb-cbtn svg{width:14px;height:14px}
+.lb-count{display:inline-flex;align-items:center;gap:6px;align-self:center;padding:6px 13px;border-radius:999px;background:rgba(8,35,24,.72);border:1px solid rgba(255,255,255,.24);color:#EAF7EE;font-size:11.5px;font-weight:800;backdrop-filter:blur(8px)}
+.lb-count svg{width:13px;height:13px;color:#8FE06A}
+/* categories */
+.lb-cats{position:relative;z-index:2;padding:24px 0 34px;background:linear-gradient(180deg,#F7FAF4 0%,#EEF5EC 100%)}
+.lb-cats .wrap{max-width:1280px}
+.lb-catshead{margin-bottom:14px}
+.lb-kick{display:inline-block;color:#F5720B;font-size:12.5px;font-weight:800}
+.lb-catshead h2{margin:6px 0 0;font-size:clamp(20px,2.4vw,26px);font-weight:800;color:#0E3D25}
+.lb-catgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.lb-cat{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:18px 16px;border-radius:18px;background:rgba(255,255,255,.97);border:1px solid rgba(11,61,36,.10);box-shadow:0 14px 34px -26px rgba(6,42,26,.55);text-decoration:none}
+.lb-cati{width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#2F9E5F,#176A41);color:#fff}
+.lb-cati svg{width:24px;height:24px}
+.lb-cat b{font-size:15.5px;font-weight:800;color:#0E3D25}
+.lb-cat i{font-style:normal;font-size:12px;line-height:1.8;color:#5C7A68}
+.lb-catg{display:inline-flex;align-items:center;gap:5px;margin-top:4px;font-size:12px;font-weight:800;color:#1E7A40}
+.lb-catg svg{width:13px;height:13px}
+@media(max-width:1080px){
+ .lb-grid{grid-template-columns:1fr;gap:18px}
+ .lb-side{max-width:430px}
+ .lb-catgrid{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+ .lb-hero{padding:136px 0 28px;min-height:0;margin-top:-92px}
+ .lb-h1{font-size:30px}
+ .lb-sub{font-size:17px}
+ .lb-p{font-size:13.5px}
+ .lb-side{max-width:none}
+ .lb-trust{flex-wrap:wrap}
+}
+</style>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
- <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
+ <a class="hg-logo" href="/"><img class="gh-hlogo" src="gharsa-logo.png" alt="غَرسة — منصة الزراعة الذكية"></a>
  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
  <div class="hg-tools">
  <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
@@ -465,22 +548,81 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </div>
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
-<section class="aghero" aria-labelledby="aghero-t">
- <div class="aghero-bg"><img src="images/heroes-sec/library-1200.webp" alt="" width="1600" height="900" fetchpriority="high"></div>
- <div class="aghero-shade" aria-hidden="true"></div>
- <div class="aghero-in">
- <div class="aghero-copy">
- <p class="aghero-badge"><span>المكتبة</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></p>
- <h1 class="aghero-t" id="aghero-t">أدلة ومقالات<br><em>وكتب<svg class="aghero-ul" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 3.2 168 2.4 237 6.4" fill="none" stroke="#D9B65A" stroke-width="3.4" stroke-linecap="round"/></svg></em><br>جاهزة للتحميل</h1>
- <p class="aghero-p">كل كتيّب ومقال عن المحاصيل والأمراض، جاهز للتحميل.<br>ابحث بالمرض أو الحشرة أو المادة الفعالة أو المحصول.</p>
- <div class="aghero-btns">
- <a class="aghero-btn go" href="/library-pro">النسخة الاحترافية<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
- <a class="aghero-btn glass" href="/videos"><span class="pl"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>شاهد الفيديو</span></a>
+<section class="lb-hero">
+ <div class="lb-bg"><img src="images/heroes-sec/library-1200.webp" alt=""></div>
+ <div class="lb-veil"></div>
+ <div class="wrap">
+  <div class="lb-grid">
+   <div class="lb-right">
+     <span class="lb-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/></svg>مكتبة معرفية متكاملة</span>
+     <h1 class="lb-h1">المكتبة<br><em>الزراعية</em></h1>
+     <p class="lb-sub">معرفة موثوقة...<br>لزراعة أنجح</p>
+     <p class="lb-p">مقالات وأدلة عملية وأبحاث محدثة من خبراء الزراعة، تساعدك على اتخاذ قرارات أدق في كل مرحلة من مراحل محصولك.</p>
+     <div class="lb-btns">
+       <a class="lb-btn-o" href="#lib-search">تصفح المقالات <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></a>
+       <a class="lb-btn-g" href="/library-pro"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>الأدلة الإرشادية</a>
+     </div>
+     <form class="lb-search" action="/search" method="get" role="search" style="background:#fff!important">
+       <button type="submit" aria-label="بحث" style="background:linear-gradient(135deg,#FD6301,#f5720b)!important;background-image:linear-gradient(135deg,#FD6301,#f5720b)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:0!important;display:inline-flex!important;align-items:center!important;gap:6px!important;height:40px!important;padding:0 18px!important;border-radius:999px!important;font-family:inherit!important;font-size:13.5px!important;font-weight:800!important">بحث <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></button>
+       <input type="search" name="q" placeholder="ابحث عن مقال، آفة، محصول، أو دليل زراعي..." aria-label="ابحث عن مقال أو دليل" style="background:transparent!important;background-color:transparent!important;color:#12261C!important;-webkit-text-fill-color:#12261C!important;box-shadow:none!important;border:0!important;height:38px!important;flex:1!important;min-width:0!important;font-family:inherit!important;font-size:14px!important;font-weight:600!important">
+     </form>
+     <div class="lb-pop"><span>شائع:</span><a href="/crop-cotton">دودة ورق القطن</a>
+<a href="/search?q=%D8%A7%D9%84%D9%82%D8%B7%D9%86">تسديد القطن</a>
+<a href="/search?q=%D8%A7%D9%84%D8%B1%D9%8A%20%D8%A8%D8%A7%D9%84%D8%AA%D9%86%D9%82%D9%8A%D8%B7">الري بالتنقيط</a>
+<a href="/search?q=%D8%A7%D9%84%D8%B9%D9%86%D9%83%D8%A8%D9%88%D8%AA%20%D8%A7%D9%84%D8%A3%D8%AD%D9%85%D8%B1">العنكبوت الأحمر</a></div>
+     <div class="lb-trust">
+       <span class="lb-trusti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg></span>
+       <div><b>محتوى يثق به المزارعون</b><i>٧ أقسام · ١٦٦ ملف PDF · ٨٣ محصول</i></div>
+       <span class="lb-stars"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 3l2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8z"/></svg></span>
+     </div>
+   </div>
+   <div class="lb-side">
+     <div class="lb-card">
+       <div class="lb-cardtop">
+         <span class="lb-feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>مقال مميز</span>
+         <span class="lb-bm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/></svg></span>
+       </div>
+       <b class="lb-ct">زراعة القطن من البذرة إلى الحصاد</b>
+       <i class="lb-cd">دليل شامل يشرح المواعيد والري والتسميد ومكافحة الآفات خطوة بخطوة.</i>
+       <div class="lb-cimg"><img src="images/heroes/cotton-opt.jpg" alt="زراعة القطن"></div>
+       <div class="lb-cmeta">
+         <span class="lb-av"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg></span>
+         <span><b>فريق غرسة الزراعي</b><i>دليل PDF</i></span>
+         <span class="lb-min"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>٦ دقائق قراءة</span>
+       </div>
+       <a class="lb-cbtn" href="pdf/cotton-guide-6.pdf">اقرأ المقال كاملاً <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></a>
+     </div>
+     <span class="lb-count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>أكثر من ٣٥٠ مقالاً ودليل</span>
+   </div>
+  </div>
  </div>
+</section>
+
+<section class="lb-cats">
+ <div class="wrap">
+  <div class="lb-catshead">
+    <span class="lb-kick">تصفح حسب القسم</span>
+    <h2>أقسام المكتبة</h2>
+  </div>
+  <div class="lb-catgrid"><a class="lb-cat" href="#veg">
+   <span class="lb-cati"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 21V8"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg></span>
+   <b>المحاصيل</b>
+   <i>أدلة زراعة أهم المحاصيل من الإعداد حتى الحصاد.</i>
+   <span class="lb-catg">تصفح المقالات <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
+ </a>
+<a class="lb-cat" href="#lib-pests">
+   <span class="lb-cati"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="13" r="5"/><path d="M12 8V5M7 10L4.5 8M17 10l2.5-2M7 16l-2.5 2M17 16l2.5 2M4 13h3M17 13h3"/></svg></span>
+   <b>الآفات والأمراض</b>
+   <i>تعرّف على أعراض الإصابة وطرق الوقاية والعلاج الآمن.</i>
+   <span class="lb-catg">تصفح المقالات <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
+ </a>
+<a class="lb-cat" href="#fert">
+   <span class="lb-cati"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg></span>
+   <b>الري والتسميد</b>
+   <i>جداول عملية لتشغيل الري وتغذية المحصول بالعناصر.</i>
+   <span class="lb-catg">تصفح المقالات <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
+ </a></div>
  </div>
- <div class="aghero-stats"><div class="agst"><span class="agst-t"><b>٧</b><i>أقسام</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span></div><div class="agst"><span class="agst-t"><b>١٦٦</b><i>ملف PDF</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span></div><div class="agst"><span class="agst-t"><b>٨٣</b><i>محصول</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/><path d="M12 15c0-2.6 1.9-4.7 4.7-4.7 0 2.6-1.9 4.7-4.7 4.7z"/><path d="M12 15c0-2.6-1.9-4.7-4.7-4.7 0 2.6 1.9 4.7 4.7 4.7z"/></svg></span></div></div>
- </div>
- <div class="aghero-wave" aria-hidden="true"><svg viewBox="0 0 1440 76" preserveAspectRatio="none"><path d="M0 74C210 34 470 10 760 16c230 5 470 26 680 44" fill="none" stroke="#D9B65A" stroke-width="2.2" opacity=".85"/></svg></div>
 </section>
 
 
@@ -1016,5 +1158,55 @@ window.addEventListener('load',fx);
 setTimeout(fx,600);setTimeout(fx,1500);setTimeout(fx,3000);
 new MutationObserver(function(){fx();}).observe(document.documentElement,{childList:true,subtree:true});
 })();</script>
+<script id="lb-paint">
+(function(){
+ var I='important';
+ function set(el,p){if(!el)return;for(var k in p){try{el.style.setProperty(k,p[k],I)}catch(e){}}}
+ function each(s,f){document.querySelectorAll(s).forEach(f)}
+ function paint(){
+  if(!document.querySelector('.lb-hero')) return;
+  each('.ats-wrap,.hg-dirs,.ats-ph,.qd-bar,.pro-chips',function(e){set(e,{'display':'none'})});
+  each('.hg-logo',function(e){set(e,{'width':'auto','min-width':'0','max-width':'none'})});
+  each('.hg-logo img.gh-hlogo',function(i){set(i,{'height':(window.innerWidth<=1120?'34px':'64px'),'width':'auto','max-width':'220px','max-height':'none','display':'block'})});
+  var hr=document.querySelector('.lb-hero');
+  if(hr) set(hr,{'padding-top':(window.innerWidth<=760?'150px':'126px'),'padding-bottom':(window.innerWidth<=760?'28px':'40px'),'margin-top':(window.innerWidth<=760?'-92px':'-104px')});
+  set(document.body,{'background':'#F4F8F2'});
+  set(document.documentElement,{'background':'#F4F8F2'});
+  set(document.querySelector('.lb-h1'),{'color':'#fff','-webkit-text-fill-color':'#fff'});
+  set(document.querySelector('.lb-h1 em'),{'color':'#7ED957','-webkit-text-fill-color':'#7ED957'});
+  set(document.querySelector('.lb-sub'),{'color':'#F5720B','-webkit-text-fill-color':'#F5720B'});
+  set(document.querySelector('.lb-p'),{'color':'rgba(240,250,244,.94)','-webkit-text-fill-color':'rgba(240,250,244,.94)'});
+  set(document.querySelector('.lb-badge'),{'color':'#EAF7EE','-webkit-text-fill-color':'#EAF7EE'});
+  set(document.querySelector('.lb-search'),{'background':'#fff'});
+  set(document.querySelector('.lb-search input'),{'color':'#12261C','-webkit-text-fill-color':'#12261C','background':'transparent'});
+  set(document.querySelector('.lb-search button'),{'background':'linear-gradient(135deg,#FD6301,#f5720b)','color':'#fff','-webkit-text-fill-color':'#fff','border':'0'});
+  each('.lb-pop a',function(a){set(a,{'color':'#fff','-webkit-text-fill-color':'#fff'})});
+  set(document.querySelector('.lb-trust b'),{'color':'#fff','-webkit-text-fill-color':'#fff'});
+  set(document.querySelector('.lb-trust i'),{'color':'rgba(226,242,232,.88)','-webkit-text-fill-color':'rgba(226,242,232,.88)'});
+  set(document.querySelector('.lb-card'),{'background':'#fff'});
+  each('.lb-ct',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.lb-cd',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.lb-cmeta b',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.lb-cmeta i',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.lb-min',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.lb-feat',function(e){set(e,{'color':'#176A41','-webkit-text-fill-color':'#176A41','background':'rgba(31,122,77,.12)'})});
+  each('.lb-cbtn',function(e){set(e,{'background':'linear-gradient(135deg,#2F9E5F,#176A41)','color':'#fff','-webkit-text-fill-color':'#fff'})});
+  each('.lb-btn-o',function(e){set(e,{'background':'linear-gradient(135deg,#FD6301,#f5720b)','color':'#fff','-webkit-text-fill-color':'#fff'})});
+  each('.lb-btn-g',function(e){set(e,{'color':'#fff','-webkit-text-fill-color':'#fff','background':'rgba(255,255,255,.12)'})});
+  set(document.querySelector('.lb-count'),{'color':'#EAF7EE','-webkit-text-fill-color':'#EAF7EE','background':'rgba(8,35,24,.72)'});
+  each('.lb-cat',function(e){set(e,{'background':'#fff','border':'1px solid rgba(11,61,36,.10)'})});
+  each('.lb-cat b',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.lb-cat i',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.lb-catg',function(e){set(e,{'color':'#1E7A40','-webkit-text-fill-color':'#1E7A40'})});
+  set(document.querySelector('.lb-catshead h2'),{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'});
+  set(document.querySelector('.lb-cats'),{'background':'linear-gradient(180deg,#F7FAF4 0%,#EEF5EC 100%)'});
+ }
+ window.__lbPaint=paint;
+ paint();
+ [60,180,420,900,1800,3200,5000].forEach(function(t){setTimeout(paint,t)});
+ var n=0; var iv=setInterval(function(){paint();if(++n>24)clearInterval(iv);},600);
+ window.addEventListener('load',function(){setTimeout(paint,80)});
+})();
+</script>
 </body>
  </html>
