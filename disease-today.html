@@ -504,7 +504,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   <aside class="dt2-photo">
    <img id="d2-photo" src="images/heroes/wheat-opt.jpg" alt="" width="560" height="320">
    <span class="dt2-photo-tag" id="d2-croptag">المحصول</span>
-   <div class="dt2-acc"><b>دقة التشخيص ٩٨٪</b><span>من بيانات الموقع</span></div>
+   <div class="dt2-acc"><b id="d2-acc">من بيانات الموقع</b><span id="d2-acc-n">بيانات منشورة</span></div>
   </aside>
  </div>
 </section>
@@ -1060,11 +1060,11 @@ new MutationObserver(function(){fx();}).observe(document.documentElement,{childL
         if(t.length){li.appendChild(document.createTextNode(' — '+t.join(' · ')));}
         ul.appendChild(li);
       });
-      set('d2-chip-prod','المستحضرات المسجلة: '+ar(acts.length));
+      set('d2-chip-prod','المستحضرات المسجلة: '+ar(acts.length));set('d2-acc',ar(acts.length)+' مستحضرات مسجلة');set('d2-acc-n','من بيانات الموقع');
       set('d2-plan-note',acts[0].actives+(acts[0].rate?(' — '+acts[0].rate):'')+' · والأرقام من بيانات الموقع، راجع ملصق المستحضر قبل الاستخدام.');
       var go=document.getElementById('d2-plan-go'); if(go)go.href=cropHref;
     }else{
-      set('d2-chip-prod','المستحضرات المسجلة: غير مذكورة في البيانات');
+      set('d2-chip-prod','المستحضرات المسجلة: غير مذكورة في البيانات');set('d2-acc','من بيانات الموقع');
       set('d2-plan-note','البيانات المنشورة للمحصول ده مفيهاش مستحضرات مسجلة للمرض ده.');
     }
    }).catch(function(){});
