@@ -517,6 +517,15 @@ html body .bkx-cat span{font-size:11.5px;line-height:1.75;color:rgba(255,255,255
 @media(max-width:1080px){html body .bkx-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){html body .bkx-sec{padding:18px 0 10px}html body .bkx-grid{grid-template-columns:1fr;gap:10px}html body .bkx-cat{padding:13px 14px}}
 </style>
+<style id="bkread-css">
+html body .bk-list{background:linear-gradient(180deg,rgba(4,24,16,.74) 0%,rgba(4,24,16,.82) 100%)!important}
+html body .bk-lhead h2{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 2px 10px rgba(0,0,0,.65)!important}
+html body .bk-lhead .bk-kick{color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important}
+html body .sp-demo{color:#FFE9A8!important;-webkit-text-fill-color:#FFE9A8!important;background:rgba(4,24,16,.72)!important;border-color:rgba(255,200,60,.45)!important}
+html body .sp-hint{color:#EAF7EE!important;-webkit-text-fill-color:#EAF7EE!important}
+html body #ct-cnt{color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important}
+html body .sp-search input::placeholder{color:#cfe0d4!important}
+</style>
 </head>
 <body class="hd-clear hd-gh hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
@@ -582,7 +591,7 @@ html body .bkx-cat span{font-size:11.5px;line-height:1.75;color:rgba(255,255,255
    <b>٣٩ مرجع</b><i>المراجع العلمية</i><span>المراجع اللي محتوى الموقع مبني عليها.</span>
  </a>
 <a class="bkx-cat" href="#bk-list">
-   <b class="bk-catn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/></svg></b><i>ملخصات الكتب</i><span>ملخصات عربية لأقسام الكتاب الكبيرة.</span>
+   <b>٧٣ ملف</b><i>ملخصات الكتب</i><span>ملخصات عربية لأقسام الكتاب الكبيرة.</span>
  </a></div>
  </div>
 </section>
@@ -798,6 +807,14 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
           [ '.bkx-cat b svg',[['color','#F5C24B'],['stroke','#F5C24B']]],
           [ '.bkx-cat i',[['color','#fff'],['-webkit-text-fill-color','#fff']]],
           [ '.bkx-cat span',[['color','rgba(255,255,255,.88)'],['-webkit-text-fill-color','rgba(255,255,255,.88)'],['display','block']]] ];
+ MAP.push(
+  [ '.bk-list',[['background','linear-gradient(180deg,rgba(4,24,16,.74),rgba(4,24,16,.82))']]],
+  [ '.bk-lhead h2',[['color','#fff'],['-webkit-text-fill-color','#fff'],['text-shadow','0 2px 10px rgba(0,0,0,.65)']]],
+  [ '.bk-lhead .bk-kick',[['color','#F5C24B'],['-webkit-text-fill-color','#F5C24B']]],
+  [ '.sp-demo',[['color','#FFE9A8'],['-webkit-text-fill-color','#FFE9A8'],['background','rgba(4,24,16,.72)'],['border-color','rgba(255,200,60,.45)']]],
+  [ '.sp-hint',[['color','#EAF7EE'],['-webkit-text-fill-color','#EAF7EE']]],
+  [ '#ct-cnt',[['color','#F5C24B'],['-webkit-text-fill-color','#F5C24B']]]
+ );
  function fix(){
   MAP.forEach(function(pair){
    document.querySelectorAll(pair[0]).forEach(function(e){
