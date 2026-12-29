@@ -407,9 +407,9 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 html body{background:#F4F8F2;color:#12261C}
 .bk-hero{position:relative;overflow:hidden;margin-top:-104px;padding:126px 0 40px;min-height:540px}
 .bk-bg{position:absolute;inset:0;z-index:0}
-.bk-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.bk-bg img{position:absolute;inset:0;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover;object-position:center 45%;display:block}
 .bk-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(258deg,rgba(4,30,19,.95) 0%,rgba(6,40,25,.88) 45%,rgba(6,40,25,.6) 74%,rgba(6,40,25,.4) 100%)}
-.bk-hero .wrap{position:relative;z-index:2;max-width:1280px}
+.bk-hero .wrap{position:relative;z-index:2;max-width:1280px;width:100%;margin:0 auto;padding-inline:18px;box-sizing:border-box}
 .bk-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center;direction:rtl}
 .bk-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);color:#EAF7EE;font-size:13px;font-weight:700;backdrop-filter:blur(8px)}
 .bk-badge svg{width:15px;height:15px;color:#8FE06A}
@@ -424,27 +424,27 @@ html body{background:#F4F8F2;color:#12261C}
 .bk-search button svg{width:16px;height:16px}
 .bk-pop{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:rgba(235,247,240,.85)}
 .bk-pop a{color:#fff;text-decoration:none;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);font-weight:700}
-.bk-side{display:flex;flex-direction:column;gap:12px}
-.bk-badges{display:flex;flex-direction:column;gap:8px;max-width:230px;margin-inline-start:auto}
-.bk-b1{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:0 9px;align-items:center;padding:9px 13px;border-radius:14px;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.8);box-shadow:0 16px 34px -24px rgba(0,0,0,.6)}
-.bk-b1 svg{grid-row:span 2;width:22px;height:22px;color:#1E7A40}
-.bk-b1 b{font-size:12.5px;font-weight:800;color:#0E3D25}
-.bk-b1 i{font-style:normal;font-size:10.5px;color:#5C7A68}
-.bk-stack{position:relative;height:190px;max-width:300px;margin-inline-start:auto;width:100%}
-.bk-stack img{position:absolute;border-radius:10px;box-shadow:0 24px 50px -26px rgba(0,0,0,.9);border:1px solid rgba(255,255,255,.5)}
-.bk-s1{width:150px;bottom:0;inset-inline-start:0;z-index:3}
-.bk-s2{width:120px;bottom:14px;inset-inline-start:110px;z-index:2;opacity:.96}
-.bk-s3{width:104px;bottom:28px;inset-inline-start:196px;z-index:1;opacity:.9}
+.bk-side{display:flex;flex-direction:column;gap:10px;align-items:stretch;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:12px;backdrop-filter:blur(6px)}
+.bk-badges{display:flex;gap:8px}
+.bk-b1{flex:1 1 0;min-width:0;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:0 8px;align-items:center;padding:8px 11px;border-radius:12px;background:#fff;border:1px solid rgba(255,255,255,.8)}
+.bk-b1 svg{grid-row:span 2;width:20px;height:20px;color:#1E7A40!important;stroke:#1E7A40!important;flex:0 0 auto}
+.bk-b1 b{font-size:12px;font-weight:800;color:#0E3D25;white-space:normal;line-height:1.4}
+.bk-b1 i{font-style:normal;font-size:10px;color:#5C7A68;white-space:normal;line-height:1.5}
+.bk-coverbox{display:flex;gap:8px;align-items:flex-end;justify-content:center;height:210px;padding:0 2px}
+.bk-coverbox img{height:100%!important;width:auto!important;max-width:33%!important;max-height:100%!important;object-fit:contain;border-radius:10px;box-shadow:0 18px 40px -24px rgba(0,0,0,.9);border:1px solid rgba(255,255,255,.45);background:#fff}
+.bk-coverbox img:nth-child(1){height:100%}
+.bk-coverbox img:nth-child(2){height:88%}
+.bk-coverbox img:nth-child(3){height:78%}
 /* cats */
-.bk-cats{position:relative;z-index:2;padding:22px 0 10px;background:linear-gradient(180deg,#F7FAF4 0%,#EEF5EC 100%)}
-.bk-cats .wrap,.bk-list .wrap{max-width:1280px}
+.bk-cats{position:relative;z-index:5;padding:22px 0 10px;background:linear-gradient(180deg,#F7FAF4 0%,#EEF5EC 100%)}
+.bk-cats .wrap,.bk-list .wrap{max-width:1280px!important;width:100%!important;margin:0 auto!important;padding-inline:18px!important;box-sizing:border-box!important}
 .bk-kick{display:inline-block;color:#F5720B;font-size:12.5px;font-weight:800}
 .bk-catshead h2,.bk-lhead h2{margin:6px 0 0;font-size:clamp(19px,2.2vw,25px);font-weight:800;color:#0E3D25}
 .bk-catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
 .bk-cat{display:flex;flex-direction:column;gap:3px;padding:14px 15px;border-radius:16px;background:#fff;border:1px solid rgba(11,61,36,.10);box-shadow:0 14px 34px -26px rgba(6,42,26,.55);text-decoration:none}
 .bk-cat b{font-size:18px;font-weight:800;color:#1E7A40}
 .bk-cat b.bk-catn{display:flex;align-items:center;color:#1E7A40}
-.bk-cat b svg{width:20px;height:20px}
+.bk-cat b svg{width:20px;height:20px;color:#1E7A40!important;stroke:#1E7A40!important}
 .bk-cat i{font-style:normal;font-size:13.5px;font-weight:800;color:#0E3D25}
 .bk-cat span{font-size:11.5px;line-height:1.75;color:#5C7A68}
 /* list */
@@ -454,8 +454,8 @@ html body{background:#F4F8F2;color:#12261C}
 .bk-all svg{width:14px;height:14px;color:#2F7D52}
 .bk-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .bk-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#fff;border:1px solid rgba(11,61,36,.10);box-shadow:0 14px 34px -26px rgba(6,42,26,.55);text-decoration:none}
-.bk-cov{height:150px;background:#0E3D25;display:flex;align-items:center;justify-content:center;padding:8px}
-.bk-cov img{height:100%;width:auto;object-fit:contain;display:block;border-radius:6px}
+.bk-cov{height:150px!important;background:#0E3D25;display:flex;align-items:center;justify-content:center;padding:8px;overflow:hidden}
+.bk-cov img{height:100%!important;width:auto!important;max-width:100%!important;max-height:134px!important;object-fit:contain;display:block;border-radius:6px}
 .bk-body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
 .bk-body b{font-size:13.5px;font-weight:800;color:#0E3D25;line-height:1.5}
 .bk-body i{font-style:normal;font-size:11px;line-height:1.7;color:#5C7A68}
@@ -474,12 +474,14 @@ html body{background:#F4F8F2;color:#12261C}
  .bk-strip{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:760px){
- .bk-hero{padding:150px 0 28px;min-height:0;margin-top:-92px}
+ .bk-hero{padding:176px 0 28px;min-height:0;margin-top:-92px}
  .bk-h1{font-size:30px}
  .bk-p{font-size:13.5px}
  .bk-side{max-width:none}
- .bk-badges{max-width:none;margin-inline-start:0}
- .bk-stack{max-width:none;margin-inline-start:0;height:170px}
+ .bk-coverbox{height:146px;justify-content:flex-end;padding-inline:8px 2px}
+ .bk-coverbox img{max-width:31%!important}
+ .bk-b1 b{font-size:11px}
+ .bk-b1 i{font-size:9.5px}
  .bk-catgrid,.bk-cards{grid-template-columns:1fr}
  .bk-lhead{flex-direction:column;align-items:flex-start}
 }
@@ -526,10 +528,10 @@ html body{background:#F4F8F2;color:#12261C}
        <span class="bk-b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><b>٥٣ ملف PDF</b><i>كتب وأدلة وكروت رش</i></span>
        <span class="bk-b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg><b>تحميل مجاني</b><i>كل ملف مفتوح ومجاني</i></span>
      </div>
-     <div class="bk-stack">
-       <img class="bk-s3" src="images/covers/b09.png" alt="">
-       <img class="bk-s2" src="images/covers/b08.png" alt="">
-       <img class="bk-s1" src="images/covers/b07.png" alt="">
+     <div class="bk-coverbox">
+       <img src="images/covers/b07.png" alt="ملخص كتاب أمراض المحاصيل">
+       <img src="images/covers/b08.png" alt="دليل زراعة المحاصيل الناقصة">
+       <img src="images/covers/b09.png" alt="ملخص المستحضرات المسجّلة">
      </div>
    </div>
   </div>
@@ -718,7 +720,7 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
   each('.hg-logo',function(e){set(e,{'width':'auto','min-width':'0','max-width':'none'})});
   each('.hg-logo img.gh-hlogo',function(i){set(i,{'height':(window.innerWidth<=1120?'34px':'64px'),'width':'auto','max-width':'220px','max-height':'none','display':'block'})});
   var hr=document.querySelector('.bk-hero');
-  if(hr) set(hr,{'padding-top':(window.innerWidth<=760?'150px':'126px'),'margin-top':(window.innerWidth<=760?'-92px':'-104px')});
+  if(hr) set(hr,{'padding-top':(window.innerWidth<=760?'176px':'126px'),'margin-top':(window.innerWidth<=760?'-92px':'-104px')});
   set(document.body,{'background':'#F4F8F2'});
   set(document.documentElement,{'background':'#F4F8F2'});
   set(document.querySelector('.bk-h1'),{'color':'#fff','-webkit-text-fill-color':'#fff'});
