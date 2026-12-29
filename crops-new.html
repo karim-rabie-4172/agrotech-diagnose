@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل المحاصيل — اعرف محصولك وازرعه بثقة | اجروتيك</title>
+<meta name="description" content="دليل شامل لـ ٨٣ محصولًا في مصر والوطن العربي: الزراعة والتسميد والري والآفات والأمراض، من مكتبة اجروتيك الزراعية.">
+<link rel="stylesheet" href="fonts/cairo.css?v=567">
+<link rel="stylesheet" href="css/glass-site.css?v=var5b">
+<link rel="stylesheet" href="css/hdr-clean.css?v=10">
+<link rel="stylesheet" href="css/hdr-pill.css?v=29">
+<style>
+#gx-bg,.fx-bg{display:none!important}
+html,body{background:#f4f8f2!important;color:#0b2e22}
+body{margin:0}
+.cx{font-family:Cairo,system-ui,sans-serif;color:#0b2e22}
+.cx-hero{position:relative;overflow:hidden;min-height:430px;display:flex;align-items:center;
+  background:#0b2e22 url('images/heroes/cotton-opt.jpg') center/cover no-repeat}
+.cx-hero::after{content:'';position:absolute;inset:0;background:linear-gradient(270deg,rgba(6,40,28,.94) 0%,rgba(8,52,34,.86) 38%,rgba(10,60,38,.42) 62%,rgba(12,70,44,.12) 100%)}
+.cx-hero-in{position:relative;z-index:2;width:min(1240px,94vw);margin:0 auto;display:flex;gap:26px;align-items:center;justify-content:space-between;padding:34px 0}
+.cx-copy{max-width:620px;text-align:right;order:2}
+.cx-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  color:#eaf6ec;border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700;backdrop-filter:blur(6px)}
+.cx-copy h1{margin:14px 0 6px;color:#fff;font-size:clamp(34px,4.4vw,58px);font-weight:900;line-height:1.05;letter-spacing:-.5px}
+.cx-copy .cx-tag{margin:0 0 12px;color:#f5720b;font-size:clamp(19px,2.2vw,30px);font-weight:900}
+.cx-copy p{margin:0 0 18px;color:#e8f3ea;font-size:16px;line-height:1.9;max-width:560px}
+.cx-search{display:flex;align-items:center;background:#fff;border-radius:999px;padding:6px;box-shadow:0 14px 34px rgba(0,0,0,.22);max-width:560px}
+.cx-search input{flex:1;border:0;outline:0;background:transparent;font:inherit;font-size:15px;padding:10px 16px;color:#0b2e22}
+.cx-search button{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;background:#f5720b;color:#fff;
+  font:inherit;font-weight:800;border-radius:999px;padding:11px 22px}
+.cx-search svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.cx-quick{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px;color:#dff0e4;font-size:13.5px}
+.cx-quick a{color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:5px 12px;font-weight:700}
+.cx-glass{order:1;width:296px;flex:0 0 auto;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);
+  border-radius:20px;padding:12px;backdrop-filter:blur(14px);box-shadow:0 24px 50px rgba(0,0,0,.28);color:#fff}
+.cx-glass img{width:100%;height:118px;object-fit:cover;border-radius:14px;display:block}
+.cx-gbadge{display:inline-block;margin:10px 0 6px;background:rgba(255,255,255,.9);color:#0b5d38;border-radius:999px;
+  padding:4px 10px;font-size:11.5px;font-weight:800}
+.cx-glass h4{margin:2px 0 6px;font-size:17px;font-weight:900;color:#fff}
+.cx-glass .cx-gline{font-size:11.5px;line-height:1.8;color:#eaf6ec}
+.cx-gspecs{display:flex;justify-content:space-between;gap:6px;margin-top:10px;padding-top:10px;border-top:1px solid rgba(255,255,255,.3)}
+.cx-gspecs div{text-align:center;font-size:10.5px;color:#eaf6ec}
+.cx-gspecs b{display:block;font-size:15px;color:#fff}
+.cx-wrap{width:min(1240px,94vw);margin:0 auto;padding:26px 0 10px}
+.cx-filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.cx-chips{display:flex;gap:8px;flex-wrap:wrap}
+.cx-chip{border:1px solid #d8e4d8;background:#fff;color:#123b29;font:inherit;font-size:13.5px;font-weight:800;
+  border-radius:999px;padding:9px 16px;cursor:pointer;box-shadow:0 2px 6px rgba(12,60,38,.06)}
+.cx-chip b{font-weight:800;color:#3c7a58;margin-inline-start:4px;font-size:12px}
+.cx-chip.on{background:#0b3d2a;color:#fff;border-color:#0b3d2a}
+.cx-chip.on b{color:#bfe6c9}
+.cx-sort{display:inline-flex;align-items:center;gap:7px;color:#31513f;font-size:13px;font-weight:800;background:#fff;border:1px solid #d8e4d8;border-radius:999px;padding:9px 14px}
+.cx-sort svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
+.cx-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cx-card{background:#fff;border:1px solid #e3ece2;border-radius:16px;overflow:hidden;box-shadow:0 8px 22px rgba(12,60,38,.07);
+  display:flex;flex-direction:column}
+.cx-thumb{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;background:#e8efe6}
+.cx-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.cx-badge{position:absolute;top:10px;inset-inline-start:10px;background:#eaf7ec;color:#17643c;border:1px solid #cbe7d2;
+  border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800}
+.cx-badge.fruit{background:#fdf0e6;color:#a2551b;border-color:#f6d9c2}
+.cx-badge.field{background:#eef3e2;color:#5c6f1e;border-color:#dde7c4}
+.cx-badge.herb{background:#eef4f7;color:#2b6076;border-color:#d3e4ec}
+.cx-body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:7px;flex:1}
+.cx-body h3{margin:0;font-size:17px;font-weight:900;color:#0b2e22}
+.cx-body h3 a{color:inherit;text-decoration:none}
+.cx-sub{margin:0;font-size:12px;color:#5b7566}
+.cx-specs{display:flex;gap:12px;flex-wrap:wrap;margin-top:2px}
+.cx-sp{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:#41604f;font-weight:700}
+.cx-sp svg{width:13px;height:13px;fill:none;stroke:#2c7a52;stroke-width:2;stroke-linejoin:round}
+.cx-more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;color:#f5720b;font-size:13px;font-weight:900;text-decoration:none}
+.cx-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.cx-strip{background:#0b3d2a;color:#fff;margin-top:26px}
+.cx-strip-in{width:min(1240px,94vw);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 0;flex-wrap:wrap}
+.cx-strip h3{margin:0 0 4px;font-size:19px;font-weight:900}
+.cx-strip p{margin:0;font-size:13px;color:#c9e2d2}
+.cx-strip .cx-acts{display:flex;gap:10px;flex-wrap:wrap}
+.cx-b1{background:#f5720b;color:#fff;text-decoration:none;font-weight:900;font-size:14px;border-radius:999px;padding:11px 20px}
+.cx-b2{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);text-decoration:none;font-weight:800;font-size:14px;border-radius:999px;padding:11px 20px}
+@media(max-width:1080px){.cx-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:860px){
+ .cx-hero-in{flex-direction:column;align-items:stretch;padding:22px 0}
+ .cx-glass{width:auto;order:2}
+ .cx-copy{order:1;max-width:none}
+ .cx-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+ .cx-grid{grid-template-columns:1fr}
+ .cx-hero{min-height:0}
+ .cx-glass{display:none}
+ .cx-copy h1{font-size:32px}
+}
+</style>
+</head>
+<body>
+<header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
+  <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
+  <div class="hg-tools">
+    <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
+    <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 ٣ 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
+    <span class="hg-div"></span>
+    <a class="hg-ic" href="/search" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg></a>
+    <button class="hg-menu" type="button" aria-label="القائمة" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div>
+<div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="on" href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 ١٢ 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 ١ ٤ 5.2 2 2 0 0 ١ 6 3Z"/></svg> 01101871185</a></div></div>
+</header>
+<main class="cx">
+ <section class="cx-hero">
+  <div class="cx-hero-in">
+   <div class="cx-copy">
+    <span class="cx-eyebrow"><svg viewBox="0 0 24 24" style="width:15px;height:15px;fill:none;stroke:#c9e8cf;stroke-width:2"><path d="M12 20c0-6 3-9 8-10-1 6-4 9-8 10z"/><path d="M12 20c0-5-3-8-8-9 1 6 4 9 8 9z"/></svg>مكتبة المحاصيل الزراعية</span>
+    <h1>دليل المحاصيل</h1>
+    <p class="cx-tag">اعرف محصولك... وازرعه بثقة</p>
+    <p>دليل شامل لأهم المحاصيل في مصر والوطن العربي، بمعلومات عملية عن الزراعة والتسميد والري ومكافحة الآفات والأمراض — من مكتبة اجروتيك الزراعية.</p>
+    <form class="cx-search" onsubmit="return false">
+      <input id="cxq" type="search" placeholder="ابحث عن محصول... مثال: قمح، طماطم، قطن">
+      <button type="button" id="cxgo"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>بحث</button>
+    </form>
+    <div class="cx-quick"><span>بحث شائع:</span><a href="#wheat">قمح</a><a href="#tomato">طماطم</a><a href="#cotton">قطن</a><a href="#maize">ذرة</a><a href="#grape">عنب</a><a href="#rice">أرز</a><a href="#potato">بطاطس</a></div>
+   </div>
+   <aside class="cx-glass">
+     <img src="images/heroes/wheat-opt.jpg" alt="قمح">
+     <span class="cx-gbadge">أكثر من ٨٣ محصولًا ✓</span>
+     <h4>معلومات موثوقة</h4>
+     <div class="cx-gline">موسم الزراعة · الاحتياجات المائية · التسميد · الآفات والأمراض · الحصاد</div>
+     <div class="cx-gspecs">
+       <div><b>٤</b>أقسام</div>
+       <div><b>٨٣</b>محصولًا</div>
+       <div><b>١١</b>أعشاب</div>
+     </div>
+   </aside>
+  </div>
+ </section>
+ <div class="cx-wrap">
+  <div class="cx-filters">
+    <div class="cx-chips"><button class="cx-chip on" data-f="all">الكل <b>٨٣</b></button><button class="cx-chip" data-f="veg">خضروات <b>٢٥</b></button><button class="cx-chip" data-f="fruit">فواكه <b>٢٧</b></button><button class="cx-chip" data-f="field">محاصيل حقلية <b>٢٠</b></button><button class="cx-chip" data-f="herb">أعشاب <b>١١</b></button></div>
+    <span class="cx-sort"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 12h10M10 17h4"/></svg>تصفية</span>
+  </div>
+  <div class="cx-grid" id="cxgrid"><article class="cx-card" data-sec="veg" data-name="الباذنجان">
+  <a class="cx-thumb" href="/amrad-crop-eggplant"><img src="images/heroes/eggplant-opt.jpg" alt="الباذنجان" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-eggplant">الباذنجان</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-eggplant">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="البامية">
+  <a class="cx-thumb" href="/amrad-crop-okra"><img src="images/heroes/okra-opt.jpg" alt="البامية" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-okra">البامية</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-okra">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="البروكلي">
+  <a class="cx-thumb" href="/amrad-crop-broccoli"><img src="images/heroes/broccoli-opt.jpg" alt="البروكلي" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-broccoli">البروكلي</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-broccoli">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="البسلة">
+  <a class="cx-thumb" href="/amrad-crop-pea"><img src="images/heroes/pea-opt.jpg" alt="البسلة" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-pea">البسلة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-pea">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="البصل">
+  <a class="cx-thumb" href="/amrad-crop-onion"><img src="images/heroes/onion-opt.jpg" alt="البصل" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-onion">البصل</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-onion">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="البطاطا">
+  <a class="cx-thumb" href="/amrad-crop-sweetpotato"><img src="images/heroes/sweetpotato-opt.jpg" alt="البطاطا" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-sweetpotato">البطاطا</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-sweetpotato">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="البطاطس">
+  <a class="cx-thumb" href="/amrad-crop-potato"><img src="images/heroes/potato-opt.jpg" alt="البطاطس" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-potato">البطاطس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٥٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-potato">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الثوم">
+  <a class="cx-thumb" href="/amrad-crop-garlic"><img src="images/heroes/garlic-opt.jpg" alt="الثوم" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-garlic">الثوم</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-garlic">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الجزر">
+  <a class="cx-thumb" href="/amrad-crop-carrot"><img src="images/heroes/carrot-opt.jpg" alt="الجزر" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-carrot">الجزر</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-carrot">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الخرشوف">
+  <a class="cx-thumb" href="/amrad-crop-artichoke"><img src="images/heroes/artichoke-opt.jpg" alt="الخرشوف" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-artichoke">الخرشوف</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-artichoke">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الخس">
+  <a class="cx-thumb" href="/amrad-crop-lettuce"><img src="images/heroes/lettuce-opt.jpg" alt="الخس" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-lettuce">الخس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-lettuce">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الخيار">
+  <a class="cx-thumb" href="/amrad-crop-cucumber"><img src="images/heroes/cucumber-opt.jpg" alt="الخيار" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cucumber">الخيار</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-cucumber">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="السبانخ">
+  <a class="cx-thumb" href="/amrad-crop-spinach"><img src="images/heroes/spinach-opt.jpg" alt="السبانخ" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-spinach">السبانخ</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-spinach">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الطماطم">
+  <a class="cx-thumb" href="/amrad-crop-tomato"><img src="images/heroes/tomato-opt.jpg" alt="الطماطم" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-tomato">الطماطم</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٧٦ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-tomato">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الفاصوليا">
+  <a class="cx-thumb" href="/amrad-crop-beans"><img src="images/heroes/beans-opt.jpg" alt="الفاصوليا" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-beans">الفاصوليا</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-beans">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الفلفل">
+  <a class="cx-thumb" href="/amrad-crop-pepper"><img src="images/heroes/pepper-opt.jpg" alt="الفلفل" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-pepper">الفلفل</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-pepper">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="القرع العسلي">
+  <a class="cx-thumb" href="/amrad-crop-pumpkin"><img src="images/heroes/pumpkin-opt.jpg" alt="القرع العسلي" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-pumpkin">القرع العسلي</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-pumpkin">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="القرنبيط">
+  <a class="cx-thumb" href="/amrad-crop-cauliflower"><img src="images/heroes/cauliflower-opt.jpg" alt="القرنبيط" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cauliflower">القرنبيط</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-cauliflower">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الكرنب">
+  <a class="cx-thumb" href="/amrad-crop-cabbage"><img src="images/heroes/cabbage-opt.jpg" alt="الكرنب" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cabbage">الكرنب</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-cabbage">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الكنتالوب">
+  <a class="cx-thumb" href="/amrad-crop-cantaloupe"><img src="images/heroes/cantaloupe-opt.jpg" alt="الكنتالوب" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cantaloupe">الكنتالوب</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-cantaloupe">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الكوسة">
+  <a class="cx-thumb" href="/amrad-crop-zucchini"><img src="images/heroes/zucchini-opt.jpg" alt="الكوسة" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-zucchini">الكوسة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٤ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-zucchini">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="اللفت">
+  <a class="cx-thumb" href="/amrad-crop-turnip"><img src="images/heroes/turnip-opt.jpg" alt="اللفت" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-turnip">اللفت</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-turnip">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="كوسة اللب">
+  <a class="cx-thumb" href="/amrad-crop-kousa-lub"><img src="images/heroes/kousa-lub-opt.jpg" alt="كوسة اللب" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-kousa-lub">كوسة اللب</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-kousa-lub">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الأرز">
+  <a class="cx-thumb" href="/amrad-crop-rice"><img src="images/heroes/rice-opt.jpg" alt="الأرز" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-rice">الأرز</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٦ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-rice">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="البرسيم">
+  <a class="cx-thumb" href="/amrad-crop-berseem"><img src="images/heroes/berseem-opt.jpg" alt="البرسيم" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-berseem">البرسيم</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-berseem">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الحمص">
+  <a class="cx-thumb" href="/amrad-crop-chickpea"><img src="images/heroes/chickpea-opt.jpg" alt="الحمص" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-chickpea">الحمص</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٥١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-chickpea">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الذرة">
+  <a class="cx-thumb" href="/amrad-crop-maize"><img src="images/heroes/maize-opt.jpg" alt="الذرة" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-maize">الذرة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-maize">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="السمسم">
+  <a class="cx-thumb" href="/amrad-crop-sesame"><img src="images/heroes/sesame-opt.jpg" alt="السمسم" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-sesame">السمسم</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-sesame">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الشعير">
+  <a class="cx-thumb" href="/amrad-crop-barley"><img src="images/heroes/barley-opt.jpg" alt="الشعير" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-barley">الشعير</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-barley">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="العدس">
+  <a class="cx-thumb" href="/amrad-crop-lentil"><img src="images/heroes/lentil-opt.jpg" alt="العدس" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-lentil">العدس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-lentil">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الفول البلدي">
+  <a class="cx-thumb" href="/amrad-crop-faba"><img src="images/heroes/faba-opt.jpg" alt="الفول البلدي" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-faba">الفول البلدي</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-faba">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الفول السوداني">
+  <a class="cx-thumb" href="/amrad-crop-peanut"><img src="images/heroes/peanut-opt.jpg" alt="الفول السوداني" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-peanut">الفول السوداني</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-peanut">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="القطن">
+  <a class="cx-thumb" href="/amrad-crop-cotton"><img src="images/heroes/cotton-opt.jpg" alt="القطن" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cotton">القطن</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-cotton">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="القمح">
+  <a class="cx-thumb" href="/amrad-crop-wheat"><img src="images/heroes/wheat-opt.jpg" alt="القمح" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-wheat">القمح</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٥٤ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-wheat">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الكتان">
+  <a class="cx-thumb" href="/amrad-crop-flax"><img src="images/heroes/flax-opt.jpg" alt="الكتان" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-flax">الكتان</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-flax">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الكركديه">
+  <a class="cx-thumb" href="/amrad-crop-hibiscus"><img src="images/heroes/hibiscus-opt.jpg" alt="الكركديه" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-hibiscus">الكركديه</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-hibiscus">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="اللوبيا">
+  <a class="cx-thumb" href="/amrad-crop-cowpea"><img src="images/heroes/cowpea-opt.jpg" alt="اللوبيا" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cowpea">اللوبيا</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-cowpea">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="بطيخ اللب">
+  <a class="cx-thumb" href="/amrad-crop-seedmelon"><img src="images/heroes/seedmelon-opt.jpg" alt="بطيخ اللب" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-seedmelon">بطيخ اللب</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-seedmelon">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="بنجر السكر">
+  <a class="cx-thumb" href="/amrad-crop-sugarbeet"><img src="images/heroes/sugarbeet-opt.jpg" alt="بنجر السكر" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-sugarbeet">بنجر السكر</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-sugarbeet">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="دوار الشمس">
+  <a class="cx-thumb" href="/amrad-crop-sunflower"><img src="images/heroes/sunflower-opt.jpg" alt="دوار الشمس" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-sunflower">دوار الشمس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-sunflower">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="فول الصويا">
+  <a class="cx-thumb" href="/amrad-crop-soybean"><img src="images/heroes/soybean-opt.jpg" alt="فول الصويا" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-soybean">فول الصويا</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-soybean">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="قصب السكر">
+  <a class="cx-thumb" href="/amrad-crop-sugarcane"><img src="images/heroes/sugarcane-opt.jpg" alt="قصب السكر" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-sugarcane">قصب السكر</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-sugarcane">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الأفوكادو">
+  <a class="cx-thumb" href="/amrad-crop-avocado"><img src="images/heroes/avocado-opt.jpg" alt="الأفوكادو" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-avocado">الأفوكادو</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-avocado">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الباباظ">
+  <a class="cx-thumb" href="/amrad-crop-papaya"><img src="images/heroes/papaya-opt.jpg" alt="الباباظ" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-papaya">الباباظ</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-papaya">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="البرقوق">
+  <a class="cx-thumb" href="/amrad-crop-plum"><img src="images/heroes/plum-opt.jpg" alt="البرقوق" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-plum">البرقوق</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-plum">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="البطيخ والشمام">
+  <a class="cx-thumb" href="/amrad-crop-melon-watermelon"><img src="images/heroes/melon-watermelon-opt.jpg" alt="البطيخ والشمام" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-melon-watermelon">البطيخ والشمام</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-melon-watermelon">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="التفاح">
+  <a class="cx-thumb" href="/amrad-crop-apple"><img src="images/heroes/apple-opt.jpg" alt="التفاح" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-apple">التفاح</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-apple">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="التين">
+  <a class="cx-thumb" href="/amrad-crop-fig"><img src="images/heroes/fig-opt.jpg" alt="التين" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-fig">التين</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-fig">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="التين الشوكي">
+  <a class="cx-thumb" href="/amrad-crop-pricklypear"><img src="images/heroes/pricklypear-opt.jpg" alt="التين الشوكي" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-pricklypear">التين الشوكي</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-pricklypear">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الجوافة">
+  <a class="cx-thumb" href="/amrad-crop-guava"><img src="images/heroes/guava-opt.jpg" alt="الجوافة" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-guava">الجوافة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٦ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-guava">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الخوخ">
+  <a class="cx-thumb" href="/amrad-crop-peach"><img src="images/heroes/peach-opt.jpg" alt="الخوخ" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-peach">الخوخ</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٦ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-peach">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الرمان">
+  <a class="cx-thumb" href="/amrad-crop-pomegranate"><img src="images/heroes/pomegranate-opt.jpg" alt="الرمان" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-pomegranate">الرمان</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-pomegranate">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الزيتون">
+  <a class="cx-thumb" href="/amrad-crop-olive"><img src="images/heroes/olive-opt.jpg" alt="الزيتون" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-olive">الزيتون</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-olive">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="السفرجل">
+  <a class="cx-thumb" href="/amrad-crop-quince"><img src="images/heroes/quince-opt.jpg" alt="السفرجل" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-quince">السفرجل</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-quince">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="العنب">
+  <a class="cx-thumb" href="/amrad-crop-grape"><img src="images/heroes/grape-opt.jpg" alt="العنب" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-grape">العنب</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٤ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-grape">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الفراولة">
+  <a class="cx-thumb" href="/amrad-crop-strawberry"><img src="images/heroes/strawberry-opt.jpg" alt="الفراولة" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-strawberry">الفراولة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٤ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-strawberry">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="القشطة">
+  <a class="cx-thumb" href="/amrad-crop-cherimoya"><img src="images/heroes/cherimoya-opt.jpg" alt="القشطة" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cherimoya">القشطة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-cherimoya">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الكاكا">
+  <a class="cx-thumb" href="/amrad-crop-persimmon"><img src="images/heroes/persimmon-opt.jpg" alt="الكاكا" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-persimmon">الكاكا</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-persimmon">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الكمثرى">
+  <a class="cx-thumb" href="/amrad-crop-pear"><img src="images/heroes/pear-opt.jpg" alt="الكمثرى" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-pear">الكمثرى</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-pear">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الكيوي">
+  <a class="cx-thumb" href="/amrad-crop-kiwi"><img src="images/heroes/kiwi-opt.jpg" alt="الكيوي" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-kiwi">الكيوي</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-kiwi">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="اللوز">
+  <a class="cx-thumb" href="/amrad-crop-almond"><img src="images/heroes/almond-opt.jpg" alt="اللوز" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-almond">اللوز</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-almond">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="المانجو">
+  <a class="cx-thumb" href="/amrad-crop-mango"><img src="images/heroes/mango-opt.jpg" alt="المانجو" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-mango">المانجو</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-mango">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="المشمش">
+  <a class="cx-thumb" href="/amrad-crop-apricot"><img src="images/heroes/apricot-opt.jpg" alt="المشمش" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-apricot">المشمش</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-apricot">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الموالح">
+  <a class="cx-thumb" href="/amrad-crop-citrus"><img src="images/heroes/citrus-opt.jpg" alt="الموالح" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-citrus">الموالح</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-citrus">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="الموز">
+  <a class="cx-thumb" href="/amrad-crop-banana"><img src="images/heroes/banana-opt.jpg" alt="الموز" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-banana">الموز</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-banana">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="النخيل">
+  <a class="cx-thumb" href="/amrad-crop-datepalm"><img src="images/heroes/datepalm-opt.jpg" alt="النخيل" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-datepalm">النخيل</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-datepalm">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="فاكهة محدودة الانتشار">
+  <a class="cx-thumb" href="/amrad-crop-minor-fruits"><img src="images/heroes/minor-fruits-opt.jpg" alt="فاكهة محدودة الانتشار" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-minor-fruits">فاكهة محدودة الانتشار</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢٠ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-minor-fruits">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="fruit" data-name="نخيل السايكس">
+  <a class="cx-thumb" href="/amrad-crop-cycadpalm"><img src="images/heroes/cycadpalm-opt.jpg" alt="نخيل السايكس" loading="lazy"><span class="cx-badge fruit">فواكه</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-cycadpalm">نخيل السايكس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>١٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>فواكه</span></div>
+    <a class="cx-more" href="/amrad-crop-cycadpalm">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الملوخية">
+  <a class="cx-thumb" href="/amrad-crop-molokhia"><img src="images/heroes/molokhia-opt.jpg" alt="الملوخية" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-molokhia">الملوخية</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>١١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-molokhia">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الفجل">
+  <a class="cx-thumb" href="/amrad-crop-radish"><img src="images/heroes/radish-opt.jpg" alt="الفجل" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-radish">الفجل</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٩ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-radish">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="القلقاس">
+  <a class="cx-thumb" href="/amrad-crop-taro"><img src="images/heroes/taro-opt.jpg" alt="القلقاس" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-taro">القلقاس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-taro">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="veg" data-name="الكراوية">
+  <a class="cx-thumb" href="/amrad-crop-caraway"><img src="images/heroes/caraway-opt.jpg" alt="الكراوية" loading="lazy"><span class="cx-badge veg">خضروات</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-caraway">الكراوية</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>خضروات</span></div>
+    <a class="cx-more" href="/amrad-crop-caraway">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الترمس">
+  <a class="cx-thumb" href="/amrad-crop-lupin"><img src="images/heroes/lupin-opt.jpg" alt="الترمس" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-lupin">الترمس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٤ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-lupin">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الجرجير">
+  <a class="cx-thumb" href="/amrad-crop-arugula"><img src="images/heroes/arugula-opt.jpg" alt="الجرجير" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-arugula">الجرجير</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-arugula">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الكرفس">
+  <a class="cx-thumb" href="/amrad-crop-celery"><img src="images/heroes/celery-opt.jpg" alt="الكرفس" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-celery">الكرفس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٧ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-celery">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="السلق">
+  <a class="cx-thumb" href="/amrad-crop-chard"><img src="images/heroes/chard-opt.jpg" alt="السلق" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-chard">السلق</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٦ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-chard">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الكسبرة">
+  <a class="cx-thumb" href="/amrad-crop-coriander"><img src="images/heroes/coriander-opt.jpg" alt="الكسبرة" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-coriander">الكسبرة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-coriander">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الشبت">
+  <a class="cx-thumb" href="/amrad-crop-dill"><img src="images/heroes/dill-opt.jpg" alt="الشبت" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-dill">الشبت</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٣ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-dill">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الحلبة">
+  <a class="cx-thumb" href="/amrad-crop-fenugreek"><img src="images/heroes/fenugreek-opt.jpg" alt="الحلبة" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-fenugreek">الحلبة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٢ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-fenugreek">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الكرات">
+  <a class="cx-thumb" href="/amrad-crop-leek"><img src="images/heroes/leek-opt.jpg" alt="الكرات" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-leek">الكرات</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٨ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-leek">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="الخبازي">
+  <a class="cx-thumb" href="/amrad-crop-mallow"><img src="images/heroes/mallow-opt.jpg" alt="الخبازي" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-mallow">الخبازي</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>١ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-mallow">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="herb" data-name="البقدونس">
+  <a class="cx-thumb" href="/amrad-crop-parsley"><img src="images/heroes/parsley-opt.jpg" alt="البقدونس" loading="lazy"><span class="cx-badge herb">أعشاب</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-parsley">البقدونس</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٥ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>أعشاب</span></div>
+    <a class="cx-more" href="/amrad-crop-parsley">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article><article class="cx-card" data-sec="field" data-name="الذرة الرفيعة">
+  <a class="cx-thumb" href="/amrad-crop-sorghum"><img src="images/heroes/sorghum-opt.jpg" alt="الذرة الرفيعة" loading="lazy"><span class="cx-badge field">محاصيل حقلية</span></a>
+  <div class="cx-body">
+    <h3><a href="/amrad-crop-sorghum">الذرة الرفيعة</a></h3>
+    <p class="cx-sub">دليل الزراعة والتشخيص</p>
+    <div class="cx-specs"><span class="cx-sp"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/></svg>٦ مرض وآفة</span><span class="cx-sp"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>محاصيل حقلية</span></div>
+    <a class="cx-more" href="/amrad-crop-sorghum">عرض التفاصيل <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+</article></div>
+ </div>
+ <section class="cx-strip">
+  <div class="cx-strip-in">
+    <div><h3>لم تجد محصولك؟</h3><p>اطلب إضافة محصول جديد وسيقوم فريقنا الهندسي بإعداد دليلك كاملًا.</p></div>
+    <div class="cx-acts"><a class="cx-b1" href="/contact">اقترح محصولًا</a><a class="cx-b2" href="/consult">تحدث مع خبير زراعي</a></div>
+  </div>
+ </section>
+</main>
+<footer class="ft"><div class="wrap">
+  <div class="cols">
+    <div>
+      <a class="brand" href="/"><img src="images/brand/logo-2026-mark-160.png" alt="اجروتيك جروب" width="800" height="800"><span><b>اجروتيك جروب</b><i>AGROTECH GROUP</i></span></a>
+      <p class="slog">معًا نحو زراعة أفضل، وإنتاج أقوى، ومستقبل أخضر.</p>
+    </div>
+    <div class="col"><h4>أقسام الموقع</h4><a href="/crops">المحاصيل</a><a href="/amrad">الأمراض</a><a href="/weeds">الحشائش</a><a href="/deficiency">نقص العناصر</a></div>
+    <div class="col"><h4>المكتبة</h4><a href="/library">المكتبة</a><a href="/articles">المقالات</a><a href="/books">الكتب والملفات</a><a href="/actives">المستحضرات</a></div>
+    <div class="col"><h4>تواصل</h4><a href="https://wa.me/201101871185">واتساب ٠١١٠١٨٧١١٨٥</a><a href="tel:+201101871185">اتصال مباشر</a><a href="/about">م. كريم ربيع</a><a href="/contact">تواصل معنا</a><a href="/diagnose">خطوات التشخيص</a></div>
+  </div>
+  <div class="bar">
+    <span>اجروتيك جروب — إرشاد زراعي ومكافحة آفات · جميع البيانات من توصيات لجنة المبيدات ٢٠٢٦ المنشورة في مكتبة الموقع.</span>
+    <span class="links"><a href="/about">عن أجروتك</a><a href="/library">المكتبة</a></span>
+  </div>
+</div></footer>
+<script>
+(function(){
+ var chips=[].slice.call(document.querySelectorAll('.cx-chip'));
+ var cards=[].slice.call(document.querySelectorAll('.cx-card'));
+ var q=document.getElementById('cxq');
+ var f='all';
+ function apply(){
+   var t=((q&&q.value)||'').trim();
+   cards.forEach(function(c){
+     var okS=(f==='all'||c.getAttribute('data-sec')===f);
+     var okT=!t||(c.getAttribute('data-name')||'').indexOf(t)>-1;
+     c.style.display=(okS&&okT)?'':'none';
+   });
+ }
+ chips.forEach(function(b){b.addEventListener('click',function(){
+   chips.forEach(function(x){x.classList.remove('on')});b.classList.add('on');f=b.getAttribute('data-f');apply();
+ })});
+ if(q)q.addEventListener('input',apply);
+ var go=document.getElementById('cxgo'); if(go)go.addEventListener('click',apply);
+})();
+</script>
+</body>
+</html>
