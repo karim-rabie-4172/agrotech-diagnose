@@ -403,11 +403,92 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 </style>
 <link rel="stylesheet" href="css/ct-carousel.css?v=1">
 <script src="js/ct-carousel.js?v=1" defer></script>
+<style id="cr-head">\nhtml body .hg-logo .hg-ln,html body .hg-logo .hg-lm{display:none!important}\nhtml body .ats-wrap,html body .hg-dirs,html body .ats-ph,html body .qd-bar,html body .pro-chips{display:none!important}\nhtml body header.hg .hg-bar.hg-bar{background:linear-gradient(112deg,rgba(6,35,26,.30) 0%,rgba(6,35,26,.12) 100%)!important;border:1px solid rgba(255,255,255,.22)!important;box-shadow:0 12px 32px -16px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.16)!important;-webkit-backdrop-filter:blur(9px) saturate(1.15)!important;backdrop-filter:blur(9px) saturate(1.15)!important}\nhtml body header.hg .hg-bar .hg-nav a{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 4px rgba(0,0,0,.75)!important}\nhtml body header.hg .hg-bar .hg-mini,html body header.hg .hg-bar .hg-lang,html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic{background:rgba(255,255,255,.92)!important;border:1px solid rgba(255,255,255,.55)!important}\nhtml body .hg-logo{width:auto!important;min-width:0!important;max-width:none!important}\nhtml body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-width:none!important;max-height:none!important;display:block;filter:drop-shadow(0 2px 8px rgba(0,0,0,.75))}\n@media(max-width:1120px){html body .hg-logo img.gh-hlogo{height:34px!important}}\n</style><style id="bk-css">
+html body{background:#F4F8F2;color:#12261C}
+.bk-hero{position:relative;overflow:hidden;margin-top:-104px;padding:126px 0 40px;min-height:540px}
+.bk-bg{position:absolute;inset:0;z-index:0}
+.bk-bg img{width:100%;height:100%;object-fit:cover;object-position:center 45%;display:block}
+.bk-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(258deg,rgba(4,30,19,.95) 0%,rgba(6,40,25,.88) 45%,rgba(6,40,25,.6) 74%,rgba(6,40,25,.4) 100%)}
+.bk-hero .wrap{position:relative;z-index:2;max-width:1280px}
+.bk-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:center;direction:rtl}
+.bk-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.32);color:#EAF7EE;font-size:13px;font-weight:700;backdrop-filter:blur(8px)}
+.bk-badge svg{width:15px;height:15px;color:#8FE06A}
+.bk-h1{margin:12px 0 10px;font-size:clamp(32px,4.2vw,56px);line-height:1.14;font-weight:800;color:#fff;text-shadow:0 10px 30px rgba(0,0,0,.45)}
+.bk-h1 em{font-style:normal;display:inline-block;color:#F5720B;font-size:.96em}
+.bk-p{margin:0 0 16px;max-width:580px;font-size:14.5px;line-height:1.95;color:rgba(240,250,244,.92)}
+.bk-p b{display:block;color:#fff;font-size:15.5px;margin-bottom:4px}
+.bk-search{display:flex;align-items:center;gap:8px;max-width:580px;background:#fff;border:1px solid rgba(255,255,255,.75);border-radius:999px;padding:6px;box-shadow:0 18px 40px -22px rgba(0,0,0,.65)}
+.bk-search input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-family:inherit;font-size:14px;font-weight:600;color:#12261C;height:38px;text-align:right}
+.bk-search input::placeholder{color:#7E9488!important;-webkit-text-fill-color:#7E9488!important;opacity:1!important}
+.bk-search button{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 18px;border-radius:999px;border:0;background:linear-gradient(135deg,#FD6301,#f5720b);color:#fff;font-family:inherit;font-size:13.5px;font-weight:800;cursor:pointer}
+.bk-search button svg{width:16px;height:16px}
+.bk-pop{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px;font-size:12.5px;color:rgba(235,247,240,.85)}
+.bk-pop a{color:#fff;text-decoration:none;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);font-weight:700}
+.bk-side{display:flex;flex-direction:column;gap:12px}
+.bk-badges{display:flex;flex-direction:column;gap:8px;max-width:230px;margin-inline-start:auto}
+.bk-b1{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;gap:0 9px;align-items:center;padding:9px 13px;border-radius:14px;background:rgba(255,255,255,.94);border:1px solid rgba(255,255,255,.8);box-shadow:0 16px 34px -24px rgba(0,0,0,.6)}
+.bk-b1 svg{grid-row:span 2;width:22px;height:22px;color:#1E7A40}
+.bk-b1 b{font-size:12.5px;font-weight:800;color:#0E3D25}
+.bk-b1 i{font-style:normal;font-size:10.5px;color:#5C7A68}
+.bk-stack{position:relative;height:190px;max-width:300px;margin-inline-start:auto;width:100%}
+.bk-stack img{position:absolute;border-radius:10px;box-shadow:0 24px 50px -26px rgba(0,0,0,.9);border:1px solid rgba(255,255,255,.5)}
+.bk-s1{width:150px;bottom:0;inset-inline-start:0;z-index:3}
+.bk-s2{width:120px;bottom:14px;inset-inline-start:110px;z-index:2;opacity:.96}
+.bk-s3{width:104px;bottom:28px;inset-inline-start:196px;z-index:1;opacity:.9}
+/* cats */
+.bk-cats{position:relative;z-index:2;padding:22px 0 10px;background:linear-gradient(180deg,#F7FAF4 0%,#EEF5EC 100%)}
+.bk-cats .wrap,.bk-list .wrap{max-width:1280px}
+.bk-kick{display:inline-block;color:#F5720B;font-size:12.5px;font-weight:800}
+.bk-catshead h2,.bk-lhead h2{margin:6px 0 0;font-size:clamp(19px,2.2vw,25px);font-weight:800;color:#0E3D25}
+.bk-catgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.bk-cat{display:flex;flex-direction:column;gap:3px;padding:14px 15px;border-radius:16px;background:#fff;border:1px solid rgba(11,61,36,.10);box-shadow:0 14px 34px -26px rgba(6,42,26,.55);text-decoration:none}
+.bk-cat b{font-size:18px;font-weight:800;color:#1E7A40}
+.bk-cat b.bk-catn{display:flex;align-items:center;color:#1E7A40}
+.bk-cat b svg{width:20px;height:20px}
+.bk-cat i{font-style:normal;font-size:13.5px;font-weight:800;color:#0E3D25}
+.bk-cat span{font-size:11.5px;line-height:1.75;color:#5C7A68}
+/* list */
+.bk-list{padding:18px 0 34px;background:linear-gradient(180deg,#EEF5EC 0%,#F4F8F2 100%)}
+.bk-lhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.bk-all{display:inline-flex;align-items:center;gap:6px;padding:9px 15px;border-radius:999px;border:1px solid rgba(11,61,36,.16);background:#fff;color:#1B4230;font-size:12.5px;font-weight:800;text-decoration:none;white-space:nowrap}
+.bk-all svg{width:14px;height:14px;color:#2F7D52}
+.bk-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.bk-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:#fff;border:1px solid rgba(11,61,36,.10);box-shadow:0 14px 34px -26px rgba(6,42,26,.55);text-decoration:none}
+.bk-cov{height:150px;background:#0E3D25;display:flex;align-items:center;justify-content:center;padding:8px}
+.bk-cov img{height:100%;width:auto;object-fit:contain;display:block;border-radius:6px}
+.bk-body{padding:10px 12px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.bk-body b{font-size:13.5px;font-weight:800;color:#0E3D25;line-height:1.5}
+.bk-body i{font-style:normal;font-size:11px;line-height:1.7;color:#5C7A68}
+.bk-meta{display:inline-flex;align-items:center;gap:4px;margin-top:2px;font-size:10.5px;font-weight:700;color:#2F7D52}
+.bk-meta svg{width:12px;height:12px}
+.bk-dl{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:auto;padding:9px;border-radius:10px;background:linear-gradient(135deg,#2F9E5F,#176A41);color:#fff;font-size:12px;font-weight:800}
+.bk-dl svg{width:14px;height:14px}
+.bk-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px;padding:14px 16px;border-radius:18px;background:linear-gradient(120deg,#0E3D25,#14603A)}
+.bk-strip span{display:flex;flex-direction:column;gap:3px;font-size:12.5px;font-weight:800;color:#fff}
+.bk-strip span i{font-style:normal;font-size:10.5px;font-weight:600;color:rgba(224,240,230,.85);line-height:1.6}
+.bk-strip svg{width:16px;height:16px;color:#8FE06A;margin-bottom:2px}
+@media(max-width:1080px){
+ .bk-grid{grid-template-columns:1fr;gap:18px}
+ .bk-side{max-width:430px}
+ .bk-catgrid,.bk-cards{grid-template-columns:repeat(2,1fr)}
+ .bk-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+ .bk-hero{padding:150px 0 28px;min-height:0;margin-top:-92px}
+ .bk-h1{font-size:30px}
+ .bk-p{font-size:13.5px}
+ .bk-side{max-width:none}
+ .bk-badges{max-width:none;margin-inline-start:0}
+ .bk-stack{max-width:none;margin-inline-start:0;height:170px}
+ .bk-catgrid,.bk-cards{grid-template-columns:1fr}
+ .bk-lhead{flex-direction:column;align-items:flex-start}
+}
+</style>
 </head>
 <body class="hd-clear hd-gh hd-hero hd-legacy"><div id="gx-bg" aria-hidden="true"></div>
 <div class="shell-top">
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
-  <a class="hg-logo" href="/"><span class="hg-ln"><b>اجروتيك جروب</b><i>AgroTech Group</i><u>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</u></span><img class="hg-lm" src="images/brand/logo-2026-nobg-trim-200.png" alt="AgroTech Group"></a>
+  <a class="hg-logo" href="/"><img class="gh-hlogo" src="gharsa-logo.png" alt="غَرسة — منصة الزراعة الذكية"></a>
   <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
@@ -420,22 +501,101 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
 <div class="hg-drawer" id="hg-drawer"><button class="hg-x" type="button" aria-label="إغلاق القائمة">✕</button><div class="hg-dr-in"><a href="/">الرئيسية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/crops">المحاصيل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/amrad">الأمراض<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/actives">المستحضرات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/library">المكتبة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/disease-today">مرض اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/group-today">مجموعة اليوم<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/videos">الفيديوهات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/faq">أسئلة<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/about">عن أجروتك<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/services">الخدمات<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/cv">السيرة الذاتية<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a href="/contact">تواصل<svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-cta" href="/consult">اطلب استشارة <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-dr-tel" href="tel:+201101871185"><svg viewBox="0 0 24 24"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4 5.2 2 2 0 0 1 6 3Z"/></svg> 01101871185</a></div></div>
 </header>
 </div>
-<section class="aghero" aria-labelledby="aghero-t">
-  <div class="aghero-bg"><img src="images/heroes-sec/library-1200.webp" alt="" width="1600" height="900" fetchpriority="high"></div>
-  <div class="aghero-shade" aria-hidden="true"></div>
-  <div class="aghero-in">
-    <div class="aghero-copy">
-      <p class="aghero-badge"><span>المكتبة</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></p>
-      <h1 class="aghero-t" id="aghero-t">الكتب والملفات<br><em>جاهزة للتحميل<svg class="aghero-ul" viewBox="0 0 240 12" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 3.2 168 2.4 237 6.4" fill="none" stroke="#D9B65A" stroke-width="3.4" stroke-linecap="round"/></svg></em></h1>
-      <p class="aghero-p">كتب وملخصات وأدلة زراعة وكروت رش جاهزة للتحميل.<br>كل ملف مفتوح ومجاني.</p>
-      <div class="aghero-btns">
-        <a class="aghero-btn go" href="/book2026">فهرس التوصيات<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
-        <a class="aghero-btn glass" href="/library"><span>المكتبة</span></a>
-      </div>
-    </div>
-    <div class="aghero-stats"><div class="agst"><span class="agst-t"><b>٤</b><i>مراجع</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H19"/></svg></span></div><div class="agst"><span class="agst-t"><b>٨٥</b><i>مقال</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#F2D57F" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></span></div><div class="agst"><span class="agst-t"><b>٦٨</b><i>محصول</i></span><span class="agst-ic"><svg viewBox="0 0 24 24" fill="none" stroke="#A6EC63" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 9c0-3 2-5.5 5.5-5.5C17.5 6.5 15 9 12 9z"/><path d="M12 9c0-3-2-5.5-5.5-5.5C6.5 6.5 9 9 12 9z"/><path d="M12 15c0-2.6 1.9-4.7 4.7-4.7 0 2.6-1.9 4.7-4.7 4.7z"/><path d="M12 15c0-2.6-1.9-4.7-4.7-4.7 0 2.6 1.9 4.7 4.7 4.7z"/></svg></span></div></div>
+<section class="bk-hero">
+ <div class="bk-bg"><img src="images/heroes-sec/library-1200.webp" alt=""></div>
+ <div class="bk-veil"></div>
+ <div class="wrap">
+  <div class="bk-grid">
+   <div class="bk-right">
+     <span class="bk-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/></svg>المكتبة الزراعية</span>
+     <h1 class="bk-h1">الكتب والمكتبة<br><em>الزراعية</em></h1>
+     <p class="bk-p"><b>معرفة موثوقة... من الكتاب إلى التطبيق في الحقل.</b>
+     مكتبة متكاملة تضم أحدث الكتب والأدلة والمقالات الزراعية الموثوقة من خبراء ومهندسين، منظمة لتتناسب كل مرحلة من مراحل محصولك.</p>
+     <form class="bk-search" action="/search" method="get" role="search" style="background:#fff!important">
+       <button type="submit" aria-label="بحث" style="background:linear-gradient(135deg,#FD6301,#f5720b)!important;background-image:linear-gradient(135deg,#FD6301,#f5720b)!important;color:#fff!important;-webkit-text-fill-color:#fff!important;border:0!important;display:inline-flex!important;align-items:center!important;gap:6px!important;height:40px!important;padding:0 18px!important;border-radius:999px!important;font-family:inherit!important;font-size:13.5px!important;font-weight:800!important">بحث <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg></button>
+       <input type="search" name="q" placeholder="ابحث عن كتاب، محصول، أو موضوع... مثال: القطن، الري بالتنقيط" aria-label="ابحث عن كتاب أو موضوع" style="background:transparent!important;background-color:transparent!important;color:#12261C!important;-webkit-text-fill-color:#12261C!important;box-shadow:none!important;border:0!important;height:38px!important;flex:1!important;min-width:0!important;font-family:inherit!important;font-size:14px!important;font-weight:600!important">
+     </form>
+     <div class="bk-pop"><span>شائع:</span><a href="/search?q=%D8%A3%D8%AF%D9%84%D8%A9%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9">أدلة الزراعة</a>
+<a href="/search?q=%D9%83%D8%B1%D9%88%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B4">كروت الرش</a>
+<a href="/search?q=%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%20%D8%A7%D9%84%D8%B9%D9%84%D9%85%D9%8A%D8%A9">المراجع العلمية</a>
+<a href="/search?q=%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%86%D8%A7%D9%82%D8%B5%D8%A9">المحاصيل الناقصة</a>
+<a href="/search?q=%D8%A3%D9%85%D8%B1%D8%A7%D8%B6%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B5%D9%8A%D9%84">أمراض المحاصيل</a></div>
+   </div>
+   <div class="bk-side">
+     <div class="bk-badges">
+       <span class="bk-b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg><b>٥٣ ملف PDF</b><i>كتب وأدلة وكروت رش</i></span>
+       <span class="bk-b1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg><b>تحميل مجاني</b><i>كل ملف مفتوح ومجاني</i></span>
+     </div>
+     <div class="bk-stack">
+       <img class="bk-s3" src="images/covers/b09.png" alt="">
+       <img class="bk-s2" src="images/covers/b08.png" alt="">
+       <img class="bk-s1" src="images/covers/b07.png" alt="">
+     </div>
+   </div>
   </div>
-  <div class="aghero-wave" aria-hidden="true"><svg viewBox="0 0 1440 76" preserveAspectRatio="none"><path d="M0 74C210 34 470 10 760 16c230 5 470 26 680 44" fill="none" stroke="#D9B65A" stroke-width="2.2" opacity=".85"/></svg></div>
+ </div>
+</section>
+
+<section class="bk-cats">
+ <div class="wrap">
+  <div class="bk-catshead"><div><span class="bk-kick">تصفح حسب التصنيف</span><h2>اختر المجال الذي يهمك وابدأ القراءة</h2></div></div>
+  <div class="bk-catgrid"><a class="bk-cat" href="#bk-list">
+   <b>٥٠ ملف</b><i>أدلة الزراعة</i><span>أدلة زراعة المحاصيل: العروات والمواعيد والري والتسميد.</span>
+ </a>
+<a class="bk-cat" href="#bk-list">
+   <b>١٢ ملف</b><i>كروت الرش</i><span>كروت رش ومبيدات معتمدة لكل محصول.</span>
+ </a>
+<a class="bk-cat" href="#bk-list">
+   <b>٣٩ مرجع</b><i>المراجع العلمية</i><span>المراجع اللي محتوى الموقع مبني عليها.</span>
+ </a>
+<a class="bk-cat" href="#bk-list">
+   <b class="bk-catn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/></svg></b><i>ملخصات الكتب</i><span>ملخصات عربية لأقسام الكتاب الكبيرة.</span>
+ </a></div>
+ </div>
+</section>
+
+<section class="bk-list" id="bk-list">
+ <div class="wrap">
+  <div class="bk-lhead"><div><span class="bk-kick">أحدث الكتب</span><h2>الأكثر قراءة وتحميلاً هذا الشهر</h2></div><a class="bk-all" href="/library">عرض الكل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></a></div>
+  <div class="bk-cards"><a class="bk-card" href="pdf/section-diseases-ar.pdf" download>
+   <div class="bk-cov"><img src="images/covers/b07.png" alt="ملخص كتاب أمراض المحاصيل" loading="lazy"></div>
+   <div class="bk-body">
+     <b>ملخص كتاب أمراض المحاصيل</b>
+     <i>ملخص عربي لأمراض المحاصيل وأعراضها وطرق مكافحتها.</i>
+     <span class="bk-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>115 صفحة · 6.6 ميجا</span>
+     <span class="bk-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>تحميل PDF</span>
+   </div></a>
+<a class="bk-card" href="pdf/dalil-mahaseel-naqesa-2026.pdf" download>
+   <div class="bk-cov"><img src="images/covers/b08.png" alt="دليل زراعة المحاصيل الناقصة" loading="lazy"></div>
+   <div class="bk-body">
+     <b>دليل زراعة المحاصيل الناقصة</b>
+     <i>طبعة ديسمبر ٢٠٢٦ — الكاكا والسفرجل وغيرها.</i>
+     <span class="bk-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>23 صفحة · 0.6 ميجا</span>
+     <span class="bk-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>تحميل PDF</span>
+   </div></a>
+<a class="bk-card" href="pdf/section-products-ar.pdf" download>
+   <div class="bk-cov"><img src="images/covers/b09.png" alt="ملخص المستحضرات المسجّلة" loading="lazy"></div>
+   <div class="bk-body">
+     <b>ملخص المستحضرات المسجّلة</b>
+     <i>المواد الفعالة والمعدلات المسجّلة في مصر.</i>
+     <span class="bk-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>68 صفحة · 3.1 ميجا</span>
+     <span class="bk-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>تحميل PDF</span>
+   </div></a>
+<a class="bk-card" href="pdf/almond-guide-6.pdf" download>
+   <div class="bk-cov"><img src="images/covers/b10.png" alt="دليل زراعة اللوز" loading="lazy"></div>
+   <div class="bk-body">
+     <b>دليل زراعة اللوز</b>
+     <i>العروات والمواعيد والتغذية والري وأهم الأمراض.</i>
+     <span class="bk-meta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>6 صفحات · 1.4 ميجا</span>
+     <span class="bk-dl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>تحميل PDF</span>
+   </div></a></div>
+  <div class="bk-strip">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>محتوى موثوق<br><i>مراجعة من خبراء ومهندسين زراعيين</i></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>تحميل فوري<br><i>بدون تسجيل، PDF جاهز للطباعة</i></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18h2"/></svg>اقرأ في أي مكان<br><i>متوافق مع الجوال والتابلت</i></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 5v6h-6"/></svg>تحديث مستمر<br><i>إصدارات جديدة كل شهر</i></span>
+  </div>
+ </div>
 </section><section class="wrap" style="max-width:1100px;margin:18px auto 0;padding:0 14px"><div class="sp-card"><p class="sp-demo">كل كتاب وملف: اضغط على الصف يفتحلك الوصف وزرار التحميل.</p><div class="sp-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg><input id="ct-q" type="search" placeholder="دور باسم الكتاب أو الملف..." aria-label="بحث"></div><p class="sp-hint">العدد: <b id="ct-cnt">73</b> ملف</p></div></section><script>(function(){var q=document.getElementById("ct-q"),rows=[].slice.call(document.querySelectorAll(".ct-row"));q.addEventListener("input",function(){var v=q.value.trim(),n=0;rows.forEach(function(r){var m=!v||(r.dataset.name||"").indexOf(v)>-1;r.classList.toggle("ct-hide",!m);if(m)n++;});document.getElementById("ct-cnt").textContent=n;});})();</script>
 
 <details class="hd-dayblk" id="dayblk">
@@ -547,5 +707,55 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 </style>
 
 
+<script id="bk-paint">
+(function(){
+ var I='important';
+ function set(el,p){if(!el)return;for(var k in p){try{el.style.setProperty(k,p[k],I)}catch(e){}}}
+ function each(s,f){document.querySelectorAll(s).forEach(f)}
+ function paint(){
+  if(!document.querySelector('.bk-hero')) return;
+  each('.ats-wrap,.hg-dirs,.ats-ph,.qd-bar,.pro-chips',function(e){set(e,{'display':'none'})});
+  each('.hg-logo',function(e){set(e,{'width':'auto','min-width':'0','max-width':'none'})});
+  each('.hg-logo img.gh-hlogo',function(i){set(i,{'height':(window.innerWidth<=1120?'34px':'64px'),'width':'auto','max-width':'220px','max-height':'none','display':'block'})});
+  var hr=document.querySelector('.bk-hero');
+  if(hr) set(hr,{'padding-top':(window.innerWidth<=760?'150px':'126px'),'margin-top':(window.innerWidth<=760?'-92px':'-104px')});
+  set(document.body,{'background':'#F4F8F2'});
+  set(document.documentElement,{'background':'#F4F8F2'});
+  set(document.querySelector('.bk-h1'),{'color':'#fff','-webkit-text-fill-color':'#fff'});
+  set(document.querySelector('.bk-h1 em'),{'color':'#F5720B','-webkit-text-fill-color':'#F5720B'});
+  set(document.querySelector('.bk-p'),{'color':'rgba(240,250,244,.94)','-webkit-text-fill-color':'rgba(240,250,244,.94)'});
+  set(document.querySelector('.bk-p b'),{'color':'#fff','-webkit-text-fill-color':'#fff'});
+  set(document.querySelector('.bk-badge'),{'color':'#EAF7EE','-webkit-text-fill-color':'#EAF7EE'});
+  set(document.querySelector('.bk-search'),{'background':'#fff'});
+  set(document.querySelector('.bk-search input'),{'color':'#12261C','-webkit-text-fill-color':'#12261C','background':'transparent'});
+  set(document.querySelector('.bk-search button'),{'background':'linear-gradient(135deg,#FD6301,#f5720b)','color':'#fff','-webkit-text-fill-color':'#fff','border':'0'});
+  each('.bk-pop a',function(a){set(a,{'color':'#fff','-webkit-text-fill-color':'#fff'})});
+  each('.bk-b1',function(e){set(e,{'background':'#fff'})});
+  each('.bk-b1 b',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.bk-b1 i',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.bk-cat',function(e){set(e,{'background':'#fff','border':'1px solid rgba(11,61,36,.10)'})});
+  each('.bk-cat b',function(e){set(e,{'color':'#1E7A40','-webkit-text-fill-color':'#1E7A40'})});
+  each('.bk-cat i',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.bk-cat span',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.bk-catgrid, .bk-cats',function(e){set(e,{'background':'transparent'})});
+  each('.bk-card',function(e){set(e,{'background':'#fff'})});
+  each('.bk-body b',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.bk-body i',function(e){set(e,{'color':'#5C7A68','-webkit-text-fill-color':'#5C7A68'})});
+  each('.bk-meta',function(e){set(e,{'color':'#2F7D52','-webkit-text-fill-color':'#2F7D52'})});
+  each('.bk-dl',function(e){set(e,{'background':'linear-gradient(135deg,#2F9E5F,#176A41)','color':'#fff','-webkit-text-fill-color':'#fff'})});
+  each('.bk-strip',function(e){set(e,{'background':'linear-gradient(120deg,#0E3D25,#14603A)'})});
+  each('.bk-strip span',function(e){set(e,{'color':'#fff','-webkit-text-fill-color':'#fff'})});
+  each('.bk-strip span i',function(e){set(e,{'color':'rgba(224,240,230,.88)','-webkit-text-fill-color':'rgba(224,240,230,.88)'})});
+  each('.bk-all',function(e){set(e,{'background':'#fff','color':'#1B4230','-webkit-text-fill-color':'#1B4230'})});
+  each('.bk-lhead h2, .bk-catshead h2',function(e){set(e,{'color':'#0E3D25','-webkit-text-fill-color':'#0E3D25'})});
+  each('.bk-kick',function(e){set(e,{'color':'#F5720B','-webkit-text-fill-color':'#F5720B'})});
+ }
+ window.__bkPaint=paint;
+ paint();
+ [60,180,420,900,1800,3200,5000].forEach(function(t){setTimeout(paint,t)});
+ var n=0; var iv=setInterval(function(){paint();if(++n>24)clearInterval(iv);},600);
+ window.addEventListener('load',function(){setTimeout(paint,80)});
+})();
+</script>
 </body>
 </html>
