@@ -500,7 +500,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   </aside>
  </div>
 </section>
-<div class="ab-body" style="background:#F4F8F2!important"><div class="ab-wrap"><div class="wrap">
+<div class="ab-body"><div class="ab-wrap"><div class="wrap">
   <div class="pgh">
     <a class="back" href="/">العودة للرئيسية <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 5l7 7-7 7"/></svg></a>
   </div>
@@ -539,7 +539,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
   </div>
 
 </div></div>
-<section class="ab-serv" style="background:#F4F8F2!important">
+<section class="ab-serv">
  <div class="ab-wrap">
   <div class="ab-sh"><span class="ab-k">خدماتنا</span><h2 class="ab-h2">خدمات متكاملة لصحة محصولك</h2><p class="ab-sub">من التشخيص إلى المتابعة والعلاج — كله من بيانات الموقع المنشورة.</p></div>
   <div class="ab-grid">
@@ -553,7 +553,7 @@ html body details.hd-dayblk>summary .more{background:rgba(255,255,255,.12)!impor
  </div>
 </section>
 
-<section class="ab-cta" style="background:#F4F8F2!important">
+<section class="ab-cta">
  <div class="ab-wrap">
   <div class="ab-cta-in">
    <div><b>محتاج تشخيص لحالة في أرضك؟</b><span>ابعت صورة الورقة أو الثمرة على واتساب، وهنرجعلك بأقرب تشخيص وخطة مكافحة من بيانات الموقع.</span></div>
@@ -634,30 +634,22 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
 <script id="dc-fix-js">
 (function(){
  var T=['.ab-body','.ab-serv','.ab-cta'];
+ var CARD='.ab-body .def,.ab-body .mv,.ab-body .stats,.ab-body .box,.ab-body .st,.ab-serv .ab-s,.ab-cta .ab-cta-in';
+ var TXT='.ab-body *, .ab-serv *, .ab-cta *';
  function run(){try{
-  T.forEach(function(q){document.querySelectorAll(q).forEach(function(e){e.style.setProperty('background','#F4F8F2','important');});});
+  T.forEach(function(q){document.querySelectorAll(q).forEach(function(e){e.style.setProperty('background','#0B2118','important');});});
+  document.querySelectorAll(CARD).forEach(function(e){e.style.setProperty('background','rgba(255,255,255,.07)','important');e.style.setProperty('border-color','rgba(255,255,255,.14)','important');e.style.setProperty('box-shadow','0 12px 30px rgba(0,0,0,.28)','important');});
+  document.querySelectorAll(TXT).forEach(function(e){
+    if(e.closest('.ab-cta-in a')){return;}
+    e.style.setProperty('color','#E6F0E7','important');
+  });
+  document.querySelectorAll('.ab-body b,.ab-body h2,.ab-body h3,.ab-serv .ab-h2,.ab-serv .ab-s b,.ab-serv .ab-s h3,.ab-cta b').forEach(function(e){e.style.setProperty('color','#FFFFFF','important');});
+  document.querySelectorAll('.ab-serv .ab-k').forEach(function(e){e.style.setProperty('color','#7BE0A8','important');});
+  document.querySelectorAll('.ab-serv .ab-ic,.ab-serv .ab-ic *,.ab-body .st .ic,.ab-body .box .ic').forEach(function(e){e.style.setProperty('color','#7BE0A8','important');});
+  document.querySelectorAll('.ab-cta .ab-cta-in a').forEach(function(e){e.style.setProperty('background','#FD6301','important');e.style.setProperty('color','#FFFFFF','important');e.style.setProperty('border','0','important');});
  }catch(e){}}
  run();setTimeout(run,200);setTimeout(run,800);setTimeout(run,2000);setInterval(run,1200);
 })();
 </script>
-<style id="ab-light-css">
-.ab-body .def,.ab-body .mv,.ab-body .stats{background:rgba(255,255,255,.66)!important;border:1px solid rgba(13,43,33,.13)!important;box-shadow:0 10px 26px rgba(13,43,33,.07)!important}
-.ab-body .box,.ab-body .st{background:rgba(255,255,255,.58)!important;border:1px solid rgba(13,43,33,.10)!important}
-.ab-body .pgh,.ab-body .pgh *{color:#0d2b21!important}
-.ab-body .def *,.ab-body .mv *,.ab-body .stats *,.ab-body .box *,.ab-body .st *{color:#123c2c!important}
-.ab-body .def b,.ab-body .mv b,.ab-body .box b,.ab-body .st b{color:#0b4d33!important}
-.ab-body .back,.ab-body .back *{color:#0b7a4b!important}
-.ab-serv .ab-k{color:#0b7a4b!important}
-.ab-serv .ab-h2{color:#0d2b21!important}
-.ab-serv .ab-sub{color:#42604f!important}
-.ab-serv .ab-s{background:rgba(255,255,255,.66)!important;border:1px solid rgba(13,43,33,.13)!important;box-shadow:0 10px 24px rgba(13,43,33,.06)!important}
-.ab-serv .ab-s *{color:#123c2c!important}
-.ab-serv .ab-s b,.ab-serv .ab-s h3{color:#0b4d33!important}
-.ab-serv .ab-ic,.ab-serv .ab-ic *{color:#0b7a4b!important}
-.ab-cta .ab-cta-in{background:rgba(255,255,255,.66)!important;border:1px solid rgba(13,43,33,.13)!important}
-.ab-cta .ab-cta-in *{color:#123c2c!important}
-.ab-cta .ab-cta-in b{color:#0b4d33!important}
-.ab-cta .ab-cta-in a{background:#FD6301!important;color:#fff!important;border:0!important}
-</style>
 </body>
 </html>
