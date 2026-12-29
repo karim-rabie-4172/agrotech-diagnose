@@ -14,8 +14,7 @@ html{background:#07271b}
 body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;color:#fff;min-height:100vh;
   -webkit-font-smoothing:antialiased;
   background:#07271b url('images/heroes/rice-opt.jpg') center/cover fixed no-repeat}
-body::before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:linear-gradient(180deg,rgba(6,32,20,.22) 0%,rgba(6,32,20,.28) 50%,rgba(4,26,17,.34) 100%)}
+body::before{content:none}
 header,main,footer{position:relative;z-index:1}
 a{text-decoration:none;color:inherit}
 img{max-width:100%;display:block}
@@ -36,11 +35,10 @@ img{max-width:100%;display:block}
 .hd-menu{display:none;border:1px solid rgba(11,61,42,.18);background:rgba(255,255,255,.85);border-radius:12px;
   padding:8px;color:#0b3d2a}
 /* hero */
-.hero{position:relative;background:#0b3d2a;overflow:hidden;isolation:isolate}
-.hero-bg{position:absolute;inset:0;background-image:url('images/heroes/cotton-opt.jpg');
-  background-size:cover;background-position:center;z-index:0}
+.hero{position:relative;background:transparent;overflow:hidden;isolation:isolate}
+.hero-bg{display:none}
 .hero-shade{position:absolute;inset:0;z-index:1;
-  background:linear-gradient(270deg,rgba(5,34,23,.96) 0%,rgba(7,46,31,.90) 40%,rgba(9,58,38,.52) 68%,rgba(10,62,40,.28) 100%)}
+  background:linear-gradient(180deg,rgba(6,32,20,.78) 0%,rgba(6,32,20,.52) 55%,rgba(6,32,20,.34) 100%)}
 .hero-in{position:relative;z-index:2;width:min(1240px,94vw);margin:0 auto;display:flex;align-items:center;
   justify-content:space-between;gap:28px;padding:38px 0 42px}
 .hero-copy{max-width:620px}
@@ -77,15 +75,15 @@ img{max-width:100%;display:block}
 /* filters + grid */
 .filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:26px 0 18px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{border:1px solid rgba(255,255,255,.22);background:rgba(8,36,24,.45);color:#fff;
+.chip{border:1px solid rgba(255,255,255,.24);background:rgba(8,36,24,.55);color:#fff;
   font-family:inherit;font-size:13.5px;font-weight:800;border-radius:999px;padding:9px 16px;cursor:pointer;
-  backdrop-filter:blur(12px) saturate(140%)}
+  backdrop-filter:blur(20px) saturate(150%)}
 .chip b{color:rgba(255,255,255,.66);font-size:12px;margin-inline-start:4px}
 .chip.on{background:#f5720b;border-color:#f5720b;color:#fff}
 .chip.on b{color:rgba(255,255,255,.85)}
 .sort{display:inline-flex;align-items:center;gap:7px;color:#fff;font-size:13px;font-weight:800;
-  background:rgba(8,36,24,.45);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:9px 14px;
-  backdrop-filter:blur(12px)}
+  background:rgba(8,36,24,.55);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:9px 14px;
+  backdrop-filter:blur(20px)}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .card{background:rgba(8,36,24,.42);border:1px solid rgba(255,255,255,.20);border-radius:18px;overflow:hidden;
   backdrop-filter:blur(16px) saturate(150%);box-shadow:0 12px 30px rgba(0,0,0,.20);
