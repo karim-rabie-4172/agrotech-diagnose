@@ -625,12 +625,28 @@ html body .hero h1 em,html body .hero h1 em.fx-ph,html body .hero h1 em.fx-ph-s,
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',boot); else boot();
 })();
 </script>
+<style id="hdr-fix">
+html body header.hg .hg-bar{gap:6px!important}
+html body header.hg .hg-logo{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important;overflow:visible!important;min-width:0!important;width:auto!important}
+html body header.hg .hg-logo img.gh-hlogo{height:34px!important;width:auto!important;max-width:none!important;max-height:none!important;display:block!important}
+html body header.hg .hg-tools,html body header.hg .hg-mini,html body header.hg .hg-menu{flex:0 0 auto!important}
+html body .pg-xlink{margin:14px 0 0;font-size:12.5px;color:rgba(226,240,232,.9)!important;-webkit-text-fill-color:rgba(226,240,232,.9)!important}
+html body .pg-xlink a{color:#F5C24B!important;-webkit-text-fill-color:#F5C24B!important;font-weight:800;text-decoration:none}
+@media(max-width:760px){
+ html body header.hg .hg-bar{padding:5px 8px!important;gap:5px!important;overflow:visible!important}
+ html body header.hg .hg-bar .hg-mini,html body header.hg .hg-bar .hg-menu,html body header.hg .hg-bar .hg-ic,html body header.hg .hg-bar .hg-lang{width:26px!important;height:26px!important;min-width:26px!important;border-radius:9px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important;flex:0 0 26px!important;position:static!important;transform:none!important}
+ html body header.hg .hg-bar .hg-mini svg,html body header.hg .hg-bar .hg-menu svg,html body header.hg .hg-bar .hg-ic svg{width:15px!important;height:15px!important}
+ html body header.hg .hg-tools{position:static!important}
+ html body header.hg .hg-logo img.gh-hlogo{height:28px!important}
+ html body header.hg .hg-nav{display:none!important}
+}
+</style>
 </head>
 <body><div id="gx-bg" aria-hidden="true"></div>
 
 <header class="hg"><div class="hg-band" aria-hidden="true"><img src="images/heroes/wheat-opt.jpg" alt=""></div><div class="hg-bar">
   <a class="hg-logo" href="/"><img class="gh-hlogo" src="gharsa-logo.png" alt="غَرسة — منصة الزراعة الذكية"></a>
-  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/programs">البرامج</a><a href="/group-today">مجموعة اليوم</a></nav>
+  <nav class="hg-nav" aria-label="أقسام الموقع"><a href="/">الرئيسية</a><a href="/amrad">أمراض النبات</a><a href="/pest-control">مكافحة الآفات</a><a href="/crops">دليل المحاصيل</a><a href="/barnameg">البرامج</a><a href="/programs">برامج المكافحة</a><a href="/group-today">مجموعة اليوم</a></nav>
   <div class="hg-tools">
     <a class="hg-cta" href="https://wa.me/201101871185">تواصل معنا <svg viewBox="0 0 24 24"><path d="M14 5l-7 7 7 7"/></svg></a><a class="hg-free-cta" href="/consult">استشارة مجانية</a>
     <a class="hg-lang" href="en/" aria-label="English"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 3 2.6 15 0 18M12 3c-2.6 3-2.6 15 0 18"/></svg><b>EN</b></a>
@@ -668,15 +684,10 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
      <div class="cr-pop"><span>بحث شائع:</span><a href="/amrad-crop-wheat">قمح</a><a href="/amrad-crop-tomato">طماطم</a><a href="/amrad-crop-cotton">قطن</a><a href="/amrad-crop-maize">ذرة</a><a href="/amrad-crop-grape">عنب</a></div>
    </div>
    <div class="cr-side">
-     <div class="cr-photo"><img src="images/heroes/wheat-opt.jpg" alt="حقل قمح"><span class="cr-count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg>أكثر من 120 محصولاً</span></div>
+     <div class="cr-photo"><img src="images/heroes/wheat-opt.jpg" alt="حقل قمح"><span class="cr-count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 20C4 11 10 5 20 4c0 10-6 16-16 16z"/><path d="M4 20c4-4 7-6 11-8"/></svg>٨٣ محصولاً</span></div>
      <div class="cr-info">
        <b>معلومات موثوقة</b>
        <i>موسم الزراعة · الاحتياجات المائية · التسميد · الآفات والأمراض</i>
-       <div class="cr-stats">
-         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg><b>4</b><i>مواسم</i></span>
-         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg><b>ري</b><i>احتياجات مائية</i></span>
-         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 21V8"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg><b>حصاد</b><i>إنتاجية</i></span>
-       </div>
      </div>
    </div>
   </div>
@@ -700,7 +711,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>القمح</h3>
      <p class="cr-type">محصول استراتيجي</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>120–150 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج متوسط</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-cotton" data-cat="field">
@@ -708,7 +718,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>القطن</h3>
      <p class="cr-type">محصول تصديري</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>180 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج عالي</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-maize" data-cat="field">
@@ -716,7 +725,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>الذرة الشامية</h3>
      <p class="cr-type">علف وحبوب</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>90–110 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج متوسط</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-tomato" data-cat="veg">
@@ -724,7 +732,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>الطماطم</h3>
      <p class="cr-type">خضار رئيسي</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>90–120 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج عالي</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-potato" data-cat="veg">
@@ -732,7 +739,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>البطاطس</h3>
      <p class="cr-type">محصول غذائي</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>90–110 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج متوسط</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-grape" data-cat="fruit">
@@ -740,7 +746,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>العنب</h3>
      <p class="cr-type">فاكهة تصديرية</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>90–180 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج متوسط</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-berseem" data-cat="feed">
@@ -748,7 +753,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>البرسيم الحجازي</h3>
      <p class="cr-type">علف أخضر</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>60 يوم للمحشة</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج مرتفع</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
 <a class="cr-card" href="/amrad-crop-rice" data-cat="strat">
@@ -756,7 +760,6 @@ html body .hg-logo img.gh-hlogo{height:64px!important;width:auto!important;max-w
    <div class="cr-body">
      <h3>الأرز</h3>
      <p class="cr-type">محصول استراتيجي</p>
-     <div class="cr-meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/></svg>110–130 يوم</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3s6 6.5 6 10.5a6 6 0 0 1-12 0C6 9.5 12 3 12 3z"/></svg>احتياج مرتفع</span></div>
      <span class="cr-more">عرض التفاصيل <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></span>
    </div></a>
   </div>
@@ -811,6 +814,8 @@ html body{background:#F4F8F2;color:#12261C}
 .cr-info>b{display:block;font-size:15px;font-weight:800;color:#0E3D25}
 .cr-info>i{display:block;font-style:normal;font-size:11.5px;color:#4A6B57;margin:4px 0 10px;line-height:1.7}
 .cr-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.cr-line{display:flex;align-items:center;gap:5px;flex-wrap:wrap;font-size:11.5px;font-weight:700;color:#3E6350;line-height:1.9}
+.cr-line svg{width:13px;height:13px;color:#2F7D52;margin-inline-end:2px}
 .cr-stats span{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 4px;border-radius:10px;background:rgba(31,122,77,.07);color:#14603A}
 .cr-stats svg{width:15px;height:15px}
 .cr-stats b{font-size:13px;font-weight:800;color:#0E3D25}
@@ -1039,5 +1044,3 @@ ap();[0,200,600,1200,2500,4000,6000].forEach(function(t){setTimeout(ap,t)});wind
  window.addEventListener('resize',again);
 })();
 </script>
-
-<!-- build retrigger -->
