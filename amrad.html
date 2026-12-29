@@ -1174,4 +1174,52 @@ a[style*="F4E4B6"],a[style*="f4e4b6"]{color:#0B2E22!important}
  window.addEventListener('load',function(){setTimeout(paint,80)});
 })();
 </script>
+<style id="photo-fix-css">
+.fx-photo-scrim{background:rgba(6,26,19,.55)!important;border-color:rgba(255,255,255,.20)!important;backdrop-filter:blur(10px) saturate(1.2)!important;-webkit-backdrop-filter:blur(10px) saturate(1.2)!important}
+.fx-photo-txt{color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.55)!important}
+</style>
+<script id="photo-fix-js">
+(function(){
+  var LIGHT='rgb(255, 255, 255)';
+  function alpha(c){var m=c&&c.match(/[\d.]+/g);if(!m)return 1;if(m.length<4)return 1;return parseFloat(m[3]);}
+  function overPhoto(el){
+    var n=el.parentElement;
+    while(n&&n!==document.documentElement){
+      var cs=getComputedStyle(n), bg=cs.backgroundColor, bi=cs.backgroundImage;
+      if(bg&&bg!=='rgba(0, 0, 0, 0)'&&alpha(bg)>0.45)return false;
+      if(bi&&bi!=='none'){
+        if(bi.indexOf('url(')>-1)return true;
+        return false; /* gradient surface */
+      }
+      var t=n.tagName;
+      if(t==='BODY'||t==='MAIN')break;
+      n=n.parentElement;
+    }
+    return true;
+  }
+  function hasText(el){for(var i=0;i<el.childNodes.length;i++){var c=el.childNodes[i];if(c.nodeType===3&&c.textContent.trim())return true;}return false;}
+  function dark(color){var m=color&&color.match(/[\d.]+/g);if(!m)return false;var l=(0.2126*+m[0]+0.7152*+m[1]+0.0722*+m[2])/255;return l<0.62;}
+  function translucentWhite(bg){var m=bg&&bg.match(/[\d.]+/g);if(!m||m.length<4)return false;var a=parseFloat(m[3]);return a>0.01&&a<0.5&&+m[0]>200&&+m[1]>200&&+m[2]>200;}
+  function fix(){
+    var els=document.querySelectorAll('main *, footer *, .pg *');
+    for(var i=0;i<els.length;i++){
+      var el=els[i];
+      if(el.closest('.fx-skip,#photo-fix-js'))continue;
+      if(!hasText(el))continue;
+      if(!overPhoto(el))continue;
+      var cs=getComputedStyle(el);
+      if(translucentWhite(cs.backgroundColor))el.classList.add('fx-photo-scrim');
+      if(dark(cs.color)||el.classList.contains('fx-photo-txt')){
+        el.classList.add('fx-photo-txt');
+        el.style.setProperty('color',LIGHT,'important');
+        el.style.setProperty('-webkit-text-fill-color',LIGHT,'important');
+        el.style.setProperty('text-shadow','0 1px 6px rgba(0,0,0,.55)','important');
+      }
+    }
+  }
+  function start(){fix();setInterval(fix,900);}
+  if(document.readyState!=='loading')start();else document.addEventListener('DOMContentLoaded',start);
+  window.addEventListener('load',function(){setTimeout(fix,300);setTimeout(fix,1200);});
+})();
+</script>
 </body></html>
