@@ -1023,6 +1023,8 @@ ap();[0,200,600,1200,2500,4000,6000].forEach(function(t){setTimeout(ap,t)});wind
     if(h1) S(h1,{'color':'#fff','-webkit-text-fill-color':'#fff','background-image':'none','background-color':'transparent',
       'font-size':desk?'clamp(36px,3.6vw,54px)':'clamp(30px,8.4vw,44px)','font-weight':'900','line-height':'1.24',
       'margin':'16px 0 0','text-align':'center'});
+    w.querySelectorAll('.g25-btn').forEach(function(b){ S(b,{'white-space':'nowrap','font-size':desk?'15.5px':'14px',
+      'padding':desk?'15px 16px':'14px 10px'}); });
     var or=w.querySelector('.g25-or');
     if(or) S(or,{'display':'block','color':'#f47c0c','-webkit-text-fill-color':'#f47c0c','font-style':'normal',
       'font-weight':'900','font-size':desk?'clamp(30px,3vw,44px)':'clamp(26px,7.4vw,38px)','line-height':'1.2',
