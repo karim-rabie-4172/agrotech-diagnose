@@ -53,14 +53,14 @@ button{font-family:inherit}
   background:linear-gradient(270deg,rgba(3,40,25,.97) 0%,rgba(3,40,25,.93) 34%,rgba(4,44,28,.62) 58%,rgba(4,44,28,.18) 100%)}
 .hero-in{position:relative;z-index:2;width:min(1240px,94vw);margin:0 auto;display:flex;align-items:center;
   justify-content:space-between;gap:26px;padding:44px 0 54px}
-.hero-copy{max-width:660px;margin-inline-start:auto}
+.hero-copy{max-width:660px}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);
   border:1px solid rgba(255,255,255,.28);color:#eaf6ec;border-radius:999px;padding:7px 15px;font-size:12.5px;
   font-weight:800;backdrop-filter:blur(8px)}
 .eyebrow svg{color:#8fe0b0}
 .hero h1{margin:16px 0 2px;color:#fff;font-size:clamp(38px,5.4vw,74px);font-weight:900;line-height:1.02;
   letter-spacing:-1px;text-shadow:0 4px 26px rgba(0,0,0,.30)}
-.hero h1 em{font-style:normal;color:#7fd3a0}
+.h1line{display:block;width:150px;height:7px;border-radius:6px;margin:8px 0 4px;background:linear-gradient(90deg,#f47c0c,#ffb056)}
 .hero .tag{margin:6px 0 12px;color:var(--orange);font-size:clamp(19px,2.4vw,30px);font-weight:900;line-height:1.3}
 .hero .lead{margin:0 0 20px;color:rgba(255,255,255,.88);font-size:15.5px;line-height:1.95;max-width:600px}
 .hero .lead b{color:#fff}
@@ -197,7 +197,8 @@ button{font-family:inherit}
   .brand-t b{font-size:17px}
   .brand-t i{font-size:9px}
   .hd-act{display:none}
-  .hero h1{font-size:40px}
+  .hero-copy{width:100%;min-width:0;padding-inline:2px}
+  .hero h1{font-size:34px;letter-spacing:0;line-height:1.15;overflow-wrap:break-word}
   .hero .tag{font-size:20px}
   .hero .lead{font-size:14px}
   .search button{padding:10px 16px;font-size:13px}
@@ -230,13 +231,6 @@ button{font-family:inherit}
   <div class="hero-bg" style="background-image:url('images/heroes/wheat-opt.jpg')"></div>
   <div class="hero-grad"></div>
   <div class="hero-in">
-    <aside class="hero-cards">
-      <div class="gcard">
-        <div class="gt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> فريق من المهندسين والخبراء</div>
-        <p>خبرة ميدانية + تقنية زراعية في مكان واحد.</p>
-      </div>
-      <div class="gphoto"><img src="images/heroes/cotton-opt.jpg" alt="قطن" width="330" height="132"><span>من الأرض... إلى المستقبل</span></div>
-    </aside>
     <div class="hero-copy">
       <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c0-6 3-9 8-10-1 6-4 9-8 10zM12 20c0-5-3-8-8-9 1 6 4 9 8 9z"/></svg> من نحن | حكايتنا مع الأرض</span>
       <h1>أجروتيك</h1>
@@ -247,11 +241,18 @@ button{font-family:inherit}
         <a class="btn-g" href="/about"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg> شاهد قصتنا</a>
       </div>
       <div class="hero-social">
-        <span class="avatars"><span style="background-image:url('images/heroes/wheat-opt.jpg')"></span><span style="background-image:url('images/heroes/rice-opt.jpg')"></span><span style="background-image:url('images/heroes/cotton-opt.jpg')"></span></span>
+        <span class="avatars"><span style="background-image:url('images/heroes/wheat-opt.jpg')"></span><span style="background-image:url('images/heroes/wheat-opt.jpg')"></span><span style="background-image:url('images/heroes/cotton-opt.jpg')"></span></span>
         <span>مكتبة زراعية كاملة للمزارع والمهندس</span>
         <span class="stars">★★★★★</span>
       </div>
     </div>
+    <aside class="hero-cards">
+      <div class="gcard">
+        <div class="gt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> فريق من المهندسين والخبراء</div>
+        <p>خبرة ميدانية + تقنية زراعية في مكان واحد.</p>
+      </div>
+      <div class="gphoto"><img src="images/heroes/cotton-opt.jpg" alt="قطن" width="330" height="132"><span>من الأرض... إلى المستقبل</span></div>
+    </aside>
   </div>
 </section>
 <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480-30 720-20s480 40 720 10v40H0z" fill="#f1f2e9"/></svg>
