@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أجروتيك — منصة الزراعة الذكية</title>
+<meta name="description" content="منصة زراعية مصرية: دليل المحاصيل، تشخيص أمراض النباتات، ومكتبة زراعية للمزارع والمهندس.">
+<style>
+@font-face{font-family:'Cairo';font-style:normal;font-weight:400 900;font-display:swap;
+  src:url('fonts/cairo/cairo-cQyyS4J0.woff2') format('woff2');}
+:root{
+  --ink:#04321f; --ink2:#0a4a2e; --ink3:#062b1a;
+  --orange:#f47c0c; --orange2:#e06f05;
+  --cream:#f1f2e9; --cream2:#e8ecdd;
+  --txt:#0d2b1d; --muted:#5b6b60;
+  --line:rgba(9,60,38,.12);
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:'Cairo',system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--txt);background:var(--cream);
+  -webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.wrap{width:min(1240px,94vw);margin:0 auto}
+/* ---------- header ---------- */
+.hd{position:sticky;top:0;z-index:60;background:linear-gradient(180deg,rgba(3,38,24,.97),rgba(3,38,24,.88));
+  border-bottom:1px solid rgba(255,255,255,.09);backdrop-filter:blur(10px)}
+.hd-in{width:min(1240px,94vw);margin:0 auto;display:flex;align-items:center;gap:20px;height:74px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:46px;height:46px;object-fit:contain}
+.brand-t{display:flex;flex-direction:column;line-height:1.15}
+.brand-t b{color:#fff;font-size:21px;font-weight:900}
+.brand-t i{color:rgba(255,255,255,.6);font-size:10.5px;font-style:normal;font-weight:600;letter-spacing:.2px}
+.nav{display:flex;gap:6px;margin-inline-start:auto}
+.nav a{color:rgba(255,255,255,.86);font-size:14px;font-weight:700;padding:9px 12px;border-radius:8px;position:relative}
+.nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.nav a.on{color:#fff;font-weight:900}
+.nav a.on::after{content:"";position:absolute;inset-inline:12px;bottom:2px;height:3px;border-radius:3px;background:var(--orange)}
+.hd-act{display:flex;align-items:center;gap:10px}
+.ghost{display:inline-flex;align-items:center;gap:7px;color:#fff;border:1.4px solid rgba(255,255,255,.42);
+  border-radius:999px;padding:9px 16px;font-size:13px;font-weight:800}
+.ghost:hover{background:rgba(255,255,255,.10)}
+.cta{display:inline-flex;align-items:center;gap:6px;background:var(--orange);color:#fff;border-radius:999px;
+  padding:10px 18px;font-size:13px;font-weight:900;box-shadow:0 8px 20px rgba(244,124,12,.32)}
+.cta:hover{background:var(--orange2)}
+.burger{display:none;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);color:#fff;
+  border-radius:10px;padding:8px;margin-inline-start:auto}
+/* ---------- hero ---------- */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:var(--ink)}
+.hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;z-index:0}
+.hero-grad{position:absolute;inset:0;z-index:1;
+  background:linear-gradient(270deg,rgba(3,40,25,.97) 0%,rgba(3,40,25,.93) 34%,rgba(4,44,28,.62) 58%,rgba(4,44,28,.18) 100%)}
+.hero-in{position:relative;z-index:2;width:min(1240px,94vw);margin:0 auto;display:flex;align-items:center;
+  justify-content:space-between;gap:26px;padding:44px 0 54px}
+.hero-copy{max-width:660px;margin-inline-start:auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.28);color:#eaf6ec;border-radius:999px;padding:7px 15px;font-size:12.5px;
+  font-weight:800;backdrop-filter:blur(8px)}
+.eyebrow svg{color:#8fe0b0}
+.hero h1{margin:16px 0 2px;color:#fff;font-size:clamp(38px,5.4vw,74px);font-weight:900;line-height:1.02;
+  letter-spacing:-1px;text-shadow:0 4px 26px rgba(0,0,0,.30)}
+.hero h1 em{font-style:normal;color:#7fd3a0}
+.hero .tag{margin:6px 0 12px;color:var(--orange);font-size:clamp(19px,2.4vw,30px);font-weight:900;line-height:1.3}
+.hero .lead{margin:0 0 20px;color:rgba(255,255,255,.88);font-size:15.5px;line-height:1.95;max-width:600px}
+.hero .lead b{color:#fff}
+.search{display:flex;align-items:center;background:#fff;border-radius:999px;padding:6px;max-width:600px;
+  box-shadow:0 16px 40px rgba(0,0,0,.28)}
+.search input{flex:1;border:0;outline:0;background:transparent;font-family:inherit;font-size:14.5px;padding:10px 18px;color:#0d2b1d}
+.search input::placeholder{color:#8b9a91}
+.search button{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;background:var(--orange);
+  color:#fff;font-weight:900;font-size:14px;border-radius:999px;padding:11px 24px}
+.quick{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:14px;color:rgba(255,255,255,.72);font-size:12.5px}
+.quick a{color:#fff;border:1px solid rgba(255,255,255,.26);background:rgba(255,255,255,.10);
+  border-radius:999px;padding:6px 14px;font-weight:700}
+.quick a:hover{background:rgba(255,255,255,.2)}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.btn-o{display:inline-flex;align-items:center;gap:9px;background:var(--orange);color:#fff;border-radius:999px;
+  padding:13px 26px;font-size:15px;font-weight:900;box-shadow:0 12px 28px rgba(244,124,12,.34)}
+.btn-g{display:inline-flex;align-items:center;gap:9px;color:#fff;border:1.5px solid rgba(255,255,255,.46);
+  border-radius:999px;padding:13px 24px;font-size:15px;font-weight:800;background:rgba(255,255,255,.06)}
+.hero-social{display:flex;align-items:center;gap:12px;margin-top:20px;color:rgba(255,255,255,.82);font-size:13px}
+.avatars{display:flex}
+.avatars span{width:30px;height:30px;border-radius:50%;background:#1d6b47 center/cover;border:2px solid rgba(255,255,255,.7);
+  margin-inline-start:-9px}
+.stars{color:var(--orange);font-size:13px;letter-spacing:2px}
+/* hero glass cards */
+.hero-cards{position:relative;width:360px;flex:0 0 auto;display:flex;flex-direction:column;gap:14px}
+.gcard{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);border-radius:18px;
+  padding:14px;backdrop-filter:blur(14px) saturate(150%);color:#fff;box-shadow:0 20px 44px rgba(0,0,0,.26)}
+.gcard .gt{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:900}
+.gcard .gt svg{color:#8fe0b0;flex:0 0 auto}
+.gcard p{margin:6px 0 0;font-size:12px;line-height:1.8;color:rgba(255,255,255,.84)}
+.gphoto{position:relative;border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.3);
+  box-shadow:0 20px 44px rgba(0,0,0,.28)}
+.gphoto img{width:100%;height:132px;object-fit:cover}
+.gphoto span{position:absolute;inset-inline:12px;bottom:12px;color:#fff;font-size:15px;font-weight:900;
+  text-shadow:0 2px 10px rgba(0,0,0,.55)}
+/* wave */
+.wave{display:block;width:100%;height:70px;margin-top:-70px;position:relative;z-index:3}
+/* ---------- cream band ---------- */
+.band{background:var(--cream);padding:0 0 46px}
+.band-h{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;padding:26px 0 20px}
+.band-h h2{margin:0;font-size:clamp(24px,3vw,34px);font-weight:900;color:var(--txt)}
+.band-h p{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.pill-t{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
+  color:var(--ink2);border-radius:999px;padding:7px 15px;font-size:12.5px;font-weight:900}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stat{display:flex;align-items:center;gap:14px;background:transparent;border:0;padding:10px 0}
+.stat .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#12734a;flex:0 0 auto;border:1px solid var(--line)}
+.stat b{display:block;font-size:28px;font-weight:900;color:var(--txt);line-height:1.1}
+.stat span{font-size:12.5px;color:var(--muted);font-weight:700}
+/* ---------- dark services ---------- */
+.dark{background:linear-gradient(180deg,#07371f,#04271a);color:#fff;padding:52px 0 60px}
+.dark .band-h h2{color:#fff}
+.dark .band-h p{color:rgba(255,255,255,.66)}
+.dark .pill-t{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.24);color:#eaf6ec}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.scard{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);border-radius:16px;padding:20px;
+  display:flex;flex-direction:column;gap:10px;transition:background .2s,border-color .2s}
+.scard:hover{background:rgba(255,255,255,.10);border-color:rgba(255,255,255,.26)}
+.scard .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(127,211,160,.16);
+  color:#8fe0b0;border:1px solid rgba(127,211,160,.3)}
+.scard h3{margin:2px 0 0;font-size:17px;font-weight:900;color:#fff}
+.scard p{margin:0;font-size:13px;line-height:1.85;color:rgba(255,255,255,.74)}
+.scard .lnk{margin-top:auto;display:inline-flex;align-items:center;gap:7px;color:var(--orange);font-size:13px;font-weight:900}
+/* ---------- chips ---------- */
+.filters{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0 18px}
+.chips{display:flex;gap:9px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(9,60,38,.16);background:#fff;
+  color:var(--ink2);font-size:13px;font-weight:800;border-radius:999px;padding:9px 16px;cursor:pointer}
+.chip svg{color:#12734a}
+.chip b{color:#8b9a91;font-size:11.5px;margin-inline-start:2px}
+.chip.on{background:var(--orange);border-color:var(--orange);color:#fff}
+.chip.on svg,.chip.on b{color:#fff}
+.sortpill{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid rgba(9,60,38,.16);
+  color:var(--ink2);border-radius:999px;padding:9px 16px;font-size:13px;font-weight:800}
+/* ---------- crop cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.card{background:#fff;border:1px solid rgba(9,60,38,.10);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 6px 20px rgba(9,60,38,.06);transition:transform .18s,box-shadow .18s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(9,60,38,.12)}
+.thumb{position:relative;display:block;aspect-ratio:16/10;background:#eef1e8;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:10px;inset-inline-end:10px;border-radius:8px;padding:4px 10px;font-size:11px;
+  font-weight:900;color:#fff;background:#12734a}
+.badge.veg{background:#2f8f4e}
+.badge.fruit{background:#d97a12}
+.badge.field{background:#7a8a1f}
+.badge.herb{background:#2a7f8f}
+.bm{position:absolute;top:8px;inset-inline-start:8px;width:30px;height:30px;border-radius:50%;
+  display:grid;place-items:center;background:rgba(255,255,255,.9);color:#5b6b60}
+.cbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cbody h3{margin:0;font-size:16.5px;font-weight:900;color:var(--txt)}
+.csub{margin:0;font-size:11.5px;color:var(--muted)}
+.specs{display:flex;gap:14px;flex-wrap:wrap;border-top:1px dashed rgba(9,60,38,.14);padding-top:9px}
+.spec{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;color:#3d5147;font-weight:700}
+.spec svg{color:#12734a;flex:0 0 auto}
+.more{margin-top:auto;display:inline-flex;align-items:center;gap:6px;color:#12734a;font-size:12.5px;font-weight:900}
+.ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+  background:#e9eee2;color:#5b7a63;font-size:12.5px;font-weight:800}
+.ph svg{color:#7aa389}
+/* ---------- dark strip ---------- */
+.strip{background:linear-gradient(90deg,#07371f,#0a4a2e);border-radius:18px;color:#fff;margin:26px 0 40px;
+  padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;
+  box-shadow:0 18px 40px rgba(4,39,26,.22)}
+.strip h3{margin:0 0 4px;font-size:19px;font-weight:900}
+.strip p{margin:0;font-size:12.5px;color:rgba(255,255,255,.72)}
+.strip .acts{display:flex;gap:10px;flex-wrap:wrap}
+.strip .ic-book{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(255,255,255,.12);
+  color:#8fe0b0;border:1px solid rgba(255,255,255,.22);flex:0 0 auto}
+/* ---------- footer ---------- */
+.ft{background:#04271a;color:rgba(255,255,255,.78);padding:38px 0 22px}
+.ft-in{width:min(1240px,94vw);margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:26px}
+.ft .brand-t b{font-size:18px}
+.ft h5{margin:0 0 10px;color:#fff;font-size:14px;font-weight:900}
+.ft a{display:block;color:rgba(255,255,255,.74);font-size:13px;padding:4px 0}
+.ft a:hover{color:#fff}
+.ft p{margin:12px 0 0;font-size:12.5px;line-height:1.9;color:rgba(255,255,255,.62)}
+.ft-bot{width:min(1240px,94vw);margin:24px auto 0;border-top:1px solid rgba(255,255,255,.12);padding-top:14px;
+  font-size:11.5px;color:rgba(255,255,255,.5);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:1080px){
+  .nav{display:none}
+  .burger{display:inline-flex}
+  .hero-in{flex-direction:column;align-items:stretch;padding:30px 0 40px}
+  .hero-copy{margin:0;max-width:none}
+  .hero-cards{width:auto;flex-direction:row;flex-wrap:wrap}
+  .hero-cards>*{flex:1 1 220px}
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .ft-in{grid-template-columns:1fr 1fr}
+}
+@media(max-width:620px){
+  .hd-in{height:auto;padding:10px 0;gap:10px;flex-wrap:wrap}
+  .brand img{width:38px;height:38px}
+  .brand-t b{font-size:17px}
+  .brand-t i{font-size:9px}
+  .hd-act{display:none}
+  .hero h1{font-size:40px}
+  .hero .tag{font-size:20px}
+  .hero .lead{font-size:14px}
+  .search button{padding:10px 16px;font-size:13px}
+  .search input{font-size:13px;padding:9px 12px}
+  .hero-cards{display:none}
+  .svc,.grid,.stats{grid-template-columns:1fr}
+  .band-h{flex-direction:column;align-items:flex-start;gap:10px}
+  .strip{padding:18px}
+  .ft-in{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="hd"><div class="hd-in">
+  <a class="brand" href="/">
+    <img src="images/brand/logo-2026-nobg-trim-200.png" alt="أجروتيك" width="46" height="46">
+    <span class="brand-t"><b>أجروتيك</b><i>منصة الزراعة الذكية</i></span>
+  </a>
+  <nav class="nav"><a href="/" class="on">الرئيسية</a><a href="/services">الخدمات</a><a href="/diagnose">تشخيص المحاصيل</a><a href="/library">المكتبة الزراعية</a><a href="/farmers">قصص المزارعين</a><a href="/about">من نحن</a></nav>
+  <div class="hd-act">
+    <a class="ghost" href="/consult"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> تسجيل الدخول</a>
+    <a class="cta" href="/diagnose">ابدأ مجاناً <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+  </div>
+  <button class="burger" type="button" aria-label="القائمة"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg></button>
+</div></header>
+<main>
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('images/heroes/wheat-opt.jpg')"></div>
+  <div class="hero-grad"></div>
+  <div class="hero-in">
+    <aside class="hero-cards">
+      <div class="gcard">
+        <div class="gt"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg> فريق من المهندسين والخبراء</div>
+        <p>خبرة ميدانية + تقنية زراعية في مكان واحد.</p>
+      </div>
+      <div class="gphoto"><img src="images/heroes/cotton-opt.jpg" alt="قطن" width="330" height="132"><span>من الأرض... إلى المستقبل</span></div>
+    </aside>
+    <div class="hero-copy">
+      <span class="eyebrow"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c0-6 3-9 8-10-1 6-4 9-8 10zM12 20c0-5-3-8-8-9 1 6 4 9 8 9z"/></svg> من نحن | حكايتنا مع الأرض</span>
+      <h1>أجروتيك</h1>
+      <p class="tag">من التشخيص... إلى العلاج التقني</p>
+      <p class="lead">منصة زراعية مصرية تجمع <b>دليل المحاصيل</b> و<b>تشخيص أمراض النباتات</b> و<b>المكتبة الزراعية</b> في مكان واحد، بلغة المزارع والمهندس.</p>
+      <div class="hero-actions">
+        <a class="btn-o" href="/services">تعرّف على خدماتنا <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m0 0l7-7m-7 7l7 7"/></svg></a>
+        <a class="btn-g" href="/about"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg> شاهد قصتنا</a>
+      </div>
+      <div class="hero-social">
+        <span class="avatars"><span style="background-image:url('images/heroes/wheat-opt.jpg')"></span><span style="background-image:url('images/heroes/rice-opt.jpg')"></span><span style="background-image:url('images/heroes/cotton-opt.jpg')"></span></span>
+        <span>مكتبة زراعية كاملة للمزارع والمهندس</span>
+        <span class="stars">★★★★★</span>
+      </div>
+    </div>
+  </div>
+</section>
+<svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40c240 30 480-30 720-20s480 40 720 10v40H0z" fill="#f1f2e9"/></svg>
+<div class="band">
+  <div class="wrap">
+    <div class="band-h">
+      <div><span class="pill-t"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg> أرقام من الموقع</span><h2 style="margin-top:10px">لماذا أجروتيك؟</h2>
+        <p>كل رقم هنا من بيانات الموقع نفسه — مفيش أرقام تقديرية.</p></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c0-6 3-9 8-10-1 6-4 9-8 10zM12 20c0-5-3-8-8-9 1 6 4 9 8 9z"/></svg></span><div><b>٨٣</b><span>محصولًا في الدليل</span></div></div>
+      <div class="stat"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg></span><div><b>١٦٦</b><span>ملف PDF للمكتبة</span></div></div>
+      <div class="stat"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h6v18H6a2 2 0 0 1-2-2zM20 5a2 2 0 0 0-2-2h-6v18h6a2 2 0 0 0 2-2z"/></svg></span><div><b>٨٥</b><span>مقالًا زراعيًا</span></div></div>
+      <div class="stat"><span class="ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg></span><div><b>١١٨</b><span>حلقة فيديو</span></div></div>
+    </div>
+  </div>
+</div>
+<section class="dark">
+  <div class="wrap">
+    <div class="band-h">
+      <div><span class="pill-t"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg> خدماتنا</span><h2 style="margin-top:10px">خدمات متكاملة لصحة محصولك</h2>
+        <p>من التشخيص إلى المتابعة والعلاج، منظومة واحدة تدعمك في كل مرحلة من مراحل الزراعة.</p></div>
+      <a class="btn-g" href="/services">جميع الخدمات <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a>
+    </div>
+    <div class="svc"><a class="scard" href="/amrad"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3 8-8 10-5-2-8-5-8-10V6z"/></svg></span><h3>تشخيص أمراض النباتات</h3><p>تشخيص بالصور لأمراض المحاصيل مع خطة علاج ومكافحة لكل مرض.</p><span class="lnk">اعرف المزيد <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span></a><a class="scard" href="/crops"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c0-6 3-9 8-10-1 6-4 9-8 10zM12 20c0-5-3-8-8-9 1 6 4 9 8 9z"/></svg></span><h3>دليل المحاصيل</h3><p>زراعة وتسميد وري وحصاد لكل محصول، خطوة بخطوة من البذرة للحصاد.</p><span class="lnk">اعرف المزيد <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span></a><a class="scard" href="/pest-control"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7M12 14c0-4-3-6-7-6 0 4 3 6 7 6zM12 14c0-4 3-6 7-6 0 4-3 6-7 6z"/></svg></span><h3>مكافحة الآفات</h3><p>آفات المحاصيل وطرق المكافحة الآمنة والبرامج المتكاملة.</p><span class="lnk">اعرف المزيد <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span></a><a class="scard" href="/library"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h6v18H6a2 2 0 0 1-2-2zM20 5a2 2 0 0 0-2-2h-6v18h6a2 2 0 0 0 2-2z"/></svg></span><h3>المكتبة الزراعية</h3><p>أدلة ومقالات ومراجع زراعية للمزارع والمهندس في مكان واحد.</p><span class="lnk">اعرف المزيد <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span></a><a class="scard" href="/books"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg></span><h3>الكتب والمراجع</h3><p>ملفات PDF وكتب زراعية للتحميل، مرتبة حسب المجال.</p><span class="lnk">اعرف المزيد <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span></a><a class="scard" href="/actives"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L5 19a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3L14 9V3"/></svg></span><h3>المستحضرات الزراعية</h3><p>مستحضرات ومبيدات وأسمدة مع الجرعات وطرق الاستخدام.</p><span class="lnk">اعرف المزيد <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></span></a></div>
+  </div>
+</section>
+<div class="band" style="padding-top:26px">
+  <div class="wrap">
+    <div class="strip">
+      <div style="display:flex;align-items:center;gap:14px">
+        <span class="ic-book"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20c0-6 3-9 8-10-1 6-4 9-8 10zM12 20c0-5-3-8-8-9 1 6 4 9 8 9z"/></svg></span>
+        <div><h3>جاهز تبدأ؟</h3><p>ابدأ من دليل المحاصيل أو شخّص مرض محصولك دلوقتي.</p></div>
+      </div>
+      <div class="acts"><a class="btn-o" href="/diagnose">ابدأ التشخيص الآن <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 5l-7 7 7 7"/></svg></a><a class="btn-g" href="/crops">تصفح دليل المحاصيل</a></div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="ft">
+  <div class="ft-in">
+    <div class="ft-a">
+      <a class="brand" href="/"><img src="images/brand/logo-2026-nobg-trim-200.png" alt="أجروتيك" width="40" height="40"><span class="brand-t"><b>أجروتيك</b><i>منصة الزراعة الذكية</i></span></a>
+      <p>منصة زراعية مصرية: دليل المحاصيل، تشخيص أمراض النباتات، ومكتبة زراعية للمزارع والمهندس.</p>
+    </div>
+    <div><h5>أقسام الموقع</h5><a href="/crops">دليل المحاصيل</a><a href="/amrad">أمراض النباتات</a><a href="/pest-control">مكافحة الآفات</a><a href="/library">المكتبة الزراعية</a></div>
+    <div><h5>تواصل</h5><a href="/consult">استشارة زراعية</a><a href="/contact">تواصل معنا</a><a href="/faq">الأسئلة الشائعة</a></div>
+  </div>
+  <div class="ft-bot"><span>© 2026 أجروتيك — جميع الحقوق محفوظة</span><span>AGRICULTURE • TECHNOLOGY • SUSTAINABILITY</span></div>
+</footer>
+<script>
+(function(){
+ var b=document.querySelector('.burger'), n=document.querySelector('.nav');
+ if(b&&n){b.addEventListener('click',function(){n.classList.toggle('open');
+   if(n.classList.contains('open')){n.style.display='flex';n.style.position='absolute';n.style.top='74px';
+     n.style.insetInline='4vw';n.style.flexDirection='column';n.style.background='#04271a';n.style.padding='12px';
+     n.style.borderRadius='14px';n.style.zIndex='70';}
+   else{n.style.display='';}});}
+ var chips=[].slice.call(document.querySelectorAll('.chip'));
+ var cards=[].slice.call(document.querySelectorAll('.card'));
+ var q=document.getElementById('q'); if(!cards.length) return;
+ var f='all';
+ function apply(){
+   var t=((q&&q.value)||'').trim();
+   cards.forEach(function(c){
+     var okS=(f==='all'||c.getAttribute('data-sec')===f);
+     var okT=!t||(c.getAttribute('data-name')||'').indexOf(t)>-1;
+     c.style.display=(okS&&okT)?'':'none';
+   });
+ }
+ chips.forEach(function(x){x.addEventListener('click',function(){
+   chips.forEach(function(y){y.classList.remove('on')}); x.classList.add('on');
+   f=x.getAttribute('data-f'); apply();});});
+ if(q){q.addEventListener('input',apply);}
+ var go=document.getElementById('go'); if(go){go.addEventListener('click',apply);}
+})();
+</script>
+</body>
+</html>
