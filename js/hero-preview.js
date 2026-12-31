@@ -242,3 +242,17 @@
   else build();
   window.addEventListener('load', build);
 })();
+
+
+/* ---- home fix pass: no h-scroll, tight gaps, single tips row with full text ---- */
+(function(){
+  var css = "html,body{overflow-x:clip!important;max-width:100%!important}"
+   + ".hero{padding-bottom:10px!important}"
+   + ".home-tips .car-track{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}"
+   + ".home-tips .cc{position:static!important;transform:none!important;left:auto!important;right:auto!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;opacity:1!important}"
+   + ".home-tips .cc p,.home-tips .cc h3,.home-tips .cc h4,.home-tips .cc div{-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important;max-height:none!important}"
+   + ".home-tips .car-nav,.home-tips .car-dots,.home-tips .cg-arrow{display:none!important}";
+  function add(){ if(document.getElementById('hg-home-fix'))return; var s=document.createElement('style'); s.id='hg-home-fix'; s.textContent=css; document.head.appendChild(s); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
+  setTimeout(add,1200); setTimeout(add,3000);
+})();
