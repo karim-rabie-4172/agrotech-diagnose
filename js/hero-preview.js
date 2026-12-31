@@ -256,3 +256,36 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
   setTimeout(add,1200); setTimeout(add,3000);
 })();
+
+
+/* ---- tips: force one grid row set with full text (inline !important on the track) ---- */
+(function(){
+  function run(){
+    var g=document.getElementById('home-tips-grid'); if(!g) return;
+    g.style.setProperty('display','grid','important');
+    g.style.setProperty('grid-template-columns','1fr 1fr','important');
+    g.style.setProperty('gap','10px','important');
+    g.style.setProperty('height','auto','important');
+    g.style.setProperty('min-height','0','important');
+    g.style.setProperty('max-height','none','important');
+    g.style.setProperty('overflow','visible','important');
+    g.style.setProperty('background','transparent','important');
+    g.style.setProperty('border','0','important');
+    g.style.setProperty('box-shadow','none','important');
+    g.style.setProperty('-webkit-backdrop-filter','none','important');
+    g.style.setProperty('backdrop-filter','none','important');
+    var cs=g.children; for(var i=0;i<cs.length;i++){var c=cs[i];
+      c.style.setProperty('position','static','important');
+      c.style.setProperty('transform','none','important');
+      c.style.setProperty('left','auto','important'); c.style.setProperty('right','auto','important');
+      c.style.setProperty('width','auto','important'); c.style.setProperty('height','auto','important');
+      c.style.setProperty('max-height','none','important'); c.style.setProperty('opacity','1','important');
+      var tx=c.querySelectorAll('p,div,h3,h4,span');
+      for(var j=0;j<tx.length;j++){ tx[j].style.setProperty('-webkit-line-clamp','unset','important');
+        tx[j].style.setProperty('max-height','none','important'); tx[j].style.setProperty('overflow','visible','important'); }
+    }
+    var hide=document.querySelectorAll('.home-tips .car-nav,.home-tips .car-dots,.home-tips .cg-nav,.home-tips .cg-dots');
+    for(var k=0;k<hide.length;k++) hide[k].style.setProperty('display','none','important');
+  }
+  [600,1600,3200,6000].forEach(function(t){ setTimeout(run,t); });
+})();
