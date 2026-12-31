@@ -103,3 +103,7 @@
 
 html,body{overflow-x:clip}
 .fx-ps{max-width:100vw!important}
+
+/* هيدر زجاجي أخف */
+.hg .hg-bar,header.hg .hg-bar{background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.2)!important;-webkit-backdrop-filter:blur(9px) saturate(1.12)!important;backdrop-filter:blur(9px) saturate(1.12)!important;box-shadow:0 10px 30px -22px rgba(0,0,0,.5)!important}
+.hg .hg-nav a,.hg .hg-logo b,.hg .hg-free-cta{color:#fff!important}
