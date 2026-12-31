@@ -263,7 +263,7 @@
   function run(){
     var g=document.getElementById('home-tips-grid'); if(!g) return;
     g.style.setProperty('display','grid','important');
-    g.style.setProperty('grid-template-columns','1fr 1fr','important');
+    g.style.setProperty('grid-template-columns','1fr','important');
     g.style.setProperty('gap','10px','important');
     g.style.setProperty('height','auto','important');
     g.style.setProperty('min-height','0','important');
@@ -280,6 +280,16 @@
       c.style.setProperty('left','auto','important'); c.style.setProperty('right','auto','important');
       c.style.setProperty('width','auto','important'); c.style.setProperty('height','auto','important');
       c.style.setProperty('max-height','none','important'); c.style.setProperty('opacity','1','important');
+      c.style.setProperty('display','flex','important');
+      c.style.setProperty('align-items','flex-start','important');
+      c.style.setProperty('gap','10px','important');
+      var ic=c.firstElementChild;
+      if(ic && ic.querySelector('svg,img') && ic.textContent.trim().length<3){
+        ic.style.setProperty('flex','0 0 34px','important');
+        ic.style.setProperty('width','34px','important');
+        ic.style.setProperty('height','34px','important');
+        ic.style.setProperty('min-height','0','important');
+      }
       var tx=c.querySelectorAll('p,div,h3,h4,span');
       for(var j=0;j<tx.length;j++){ tx[j].style.setProperty('-webkit-line-clamp','unset','important');
         tx[j].style.setProperty('max-height','none','important'); tx[j].style.setProperty('overflow','visible','important'); }
