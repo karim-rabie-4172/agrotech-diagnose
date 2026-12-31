@@ -634,7 +634,7 @@
       +'</span>';
     if(mode==='inapp') return 'إنت فاتح اللينك جوّا تطبيق تاني. <b style="color:#e6cd8d">افتح اللينك في سفاري</b> الأول (من زرار المشاركة فوق)، وبعدين ثبّته من هناك.';
     if(mode==='generic') return 'من قائمة المتصفح اختار <b style="color:#e6cd8d">«تثبيت التطبيق»</b> أو «إضافة إلى الشاشة الرئيسية».';
-    return 'خلي اجروتيك جروب على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
+    return 'خلي غرسة على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
   }
   function applyMode(mode){
     if(mode==='android'){ card.className=''; return; }
@@ -692,7 +692,7 @@
     var tx=document.createElement('div'); tx.className='inst-t';
     var bb=document.createElement('b'); bb.textContent='ثبّت التطبيق';
     var sp=document.createElement('span');
-    sp.textContent=(ios()?'على الآيفون: من سفاري، خطوتين وتلاقي اجروتيك جروب على الشاشة الرئيسية.':'خلي اجروتيك جروب على شاشة تليفونك — بيفتح أسرع، وبيشتغل من غير نت.');
+    sp.textContent=(ios()?'على الآيفون: من سفاري، خطوتين وتلاقي غرسة على الشاشة الرئيسية.':'خلي غرسة على شاشة تليفونك — بيفتح أسرع، وبيشتغل من غير نت.');
     tx.appendChild(bb); tx.appendChild(sp);
     var bt=document.createElement('button'); bt.type='button'; bt.textContent=(deferred?'ثبّت':'إزاي أثبّت؟');
     bt.addEventListener('click',function(){ openFromMenu(); });
@@ -755,7 +755,7 @@
       io.observe(foot);
     }
     a.addEventListener('click',function(){
-      var msg='جرّب موقع اجروتيك جروب — أمراض ومبيدات ومعدلات فترة الأمان:\n'+url();
+      var msg='جرّب موقع غرسة — أمراض ومبيدات ومعدلات فترة الأمان:\n'+url();
       window.open(WA+encodeURIComponent(msg),'_blank');
     });
     document.body.appendChild(a);

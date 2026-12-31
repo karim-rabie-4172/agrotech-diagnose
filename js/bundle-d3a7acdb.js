@@ -60,7 +60,7 @@
       +'</span>';
     if(mode==='inapp') return 'إنت فاتح اللينك جوّا تطبيق تاني. <b style="color:#e6cd8d">افتح اللينك في سفاري</b> الأول (من زرار المشاركة فوق)، وبعدين ثبّته من هناك.';
     if(mode==='generic') return 'من قائمة المتصفح اختار <b style="color:#e6cd8d">«تثبيت التطبيق»</b> أو «إضافة إلى الشاشة الرئيسية».';
-    return 'خلي اجروتيك جروب على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
+    return 'خلي غرسة على شاشة تليفونك — بيفتح أسرع، ومن غير نت كمان.';
   }
   function applyMode(mode){
     if(mode==='android'){ card.className=''; return; }
@@ -118,7 +118,7 @@
     var tx=document.createElement('div'); tx.className='inst-t';
     var bb=document.createElement('b'); bb.textContent='ثبّت التطبيق';
     var sp=document.createElement('span');
-    sp.textContent=(ios()?'على الآيفون: من سفاري، خطوتين وتلاقي اجروتيك جروب على الشاشة الرئيسية.':'خلي اجروتيك جروب على شاشة تليفونك — بيفتح أسرع، وبيشتغل من غير نت.');
+    sp.textContent=(ios()?'على الآيفون: من سفاري، خطوتين وتلاقي غرسة على الشاشة الرئيسية.':'خلي غرسة على شاشة تليفونك — بيفتح أسرع، وبيشتغل من غير نت.');
     tx.appendChild(bb); tx.appendChild(sp);
     var bt=document.createElement('button'); bt.type='button'; bt.textContent=(deferred?'ثبّت':'إزاي أثبّت؟');
     bt.addEventListener('click',function(){ openFromMenu(); });
@@ -181,7 +181,7 @@
       io.observe(foot);
     }
     a.addEventListener('click',function(){
-      var msg='جرّب موقع اجروتيك جروب — أمراض ومبيدات ومعدلات فترة الأمان:\n'+url();
+      var msg='جرّب موقع غرسة — أمراض ومبيدات ومعدلات فترة الأمان:\n'+url();
       window.open(WA+encodeURIComponent(msg),'_blank');
     });
     document.body.appendChild(a);
@@ -224,7 +224,7 @@
   var el=document.createElement('div');
   el.id='ag-splash';
   el.innerHTML='<div class="ag-bg"></div><div class="ag-veil"></div>'
-    +'<div class="ag-brand">'+'<img class="ag-corner" src="images/brand/logo-corner-120.png" alt="اجروتيك جروب" width="58" height="58"><span>اجروتيك جروب</span></div>'
+    +'<div class="ag-brand">'+'<img class="ag-corner" src="images/brand/logo-corner-120.png" alt="غرسة" width="58" height="58"><span>غرسة</span></div>'
     +'<div class="ag-in">'
     +'<div class="ag-row ag-bism">بسم الله الرحمن الرحيم</div>'
     +'<div class="ag-row"><img class="ag-photo" src="images/brand/kareem-portrait-2026e.webp" alt="م. كريم ربيع" width="196" height="196"></div>'
@@ -731,7 +731,7 @@
 
 ;
 /* js/agro-chat.js */
-/* مساعد اجروتيك جروب: شات جوه الموقع بيرد من بيانات الموقع نفسها (بدون سيرفر).
+/* مساعد غرسة: شات جوه الموقع بيرد من بيانات الموقع نفسها (بدون سيرفر).
    المحصول -> الأعراض/المرض -> التشخيص المرجّح + المبيدات المسجلة بالمعدلات وفترة الأمان.
    المحادثة محفوظة على جهاز الزائر بس. */
 (function(){
@@ -831,12 +831,12 @@
 
   var root=document.createElement('div'); root.id='ac-root';
   var btn=document.createElement('button'); btn.id='ac-btn'; btn.type='button';
-  btn.setAttribute('aria-label','مساعد اجروتيك جروب');
+  btn.setAttribute('aria-label','مساعد غرسة');
   btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3v-6a8 8 0 0 1 8-8h2a8 8 0 0 1 8 3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>';
   var panel=document.createElement('section'); panel.id='ac-panel'; panel.hidden=true;
-  panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد اجروتيك جروب');
+  panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد غرسة');
   panel.innerHTML=
-    '<div class="ac-head"><div class="ac-title"><b>مساعد اجروتيك جروب</b><span>مساعد ذكي — يرد من مكتبة الموقع</span></div>'
+    '<div class="ac-head"><div class="ac-title"><b>مساعد غرسة</b><span>مساعد ذكي — يرد من مكتبة الموقع</span></div>'
     + '<button class="ac-close" type="button" aria-label="إغلاق">&times;</button></div>'
     + '<div class="ac-body" id="ac-body"></div>'
     + '<div class="ac-chips" id="ac-chips"></div>'
@@ -1174,7 +1174,7 @@
   function open(){
     panel.hidden=false; btn.style.display='none';
     if(!body.childElementCount){
-      bot('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-inline-end:6px"><path d="M12 21V9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg>أهلاً، أنا مساعد اجروتيك جروب. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
+      bot('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-inline-end:6px"><path d="M12 21V9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg>أهلاً، أنا مساعد غرسة. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
       if(S.crop && S.step!=='greet'){
         bot('كنا واقفين عند: '+esc(S.crop)+(S.pest?' — '+esc(S.pest):'')+'. تحب نكمل؟');
         chips(['نكمل','محصول تاني','خلاص']);

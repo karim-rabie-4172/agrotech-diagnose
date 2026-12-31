@@ -517,7 +517,7 @@
 
 ;
 /* js/agro-chat.js */
-/* مساعد اجروتيك جروب: شات جوه الموقع بيرد من بيانات الموقع نفسها (بدون سيرفر).
+/* مساعد غرسة: شات جوه الموقع بيرد من بيانات الموقع نفسها (بدون سيرفر).
    المحصول -> الأعراض/المرض -> التشخيص المرجّح + المبيدات المسجلة بالمعدلات وفترة الأمان.
    المحادثة محفوظة على جهاز الزائر بس. */
 (function(){
@@ -617,12 +617,12 @@
 
   var root=document.createElement('div'); root.id='ac-root';
   var btn=document.createElement('button'); btn.id='ac-btn'; btn.type='button';
-  btn.setAttribute('aria-label','مساعد اجروتيك جروب');
+  btn.setAttribute('aria-label','مساعد غرسة');
   btn.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H7l-4 3v-6a8 8 0 0 1 8-8h2a8 8 0 0 1 8 3z"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg>';
   var panel=document.createElement('section'); panel.id='ac-panel'; panel.hidden=true;
-  panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد اجروتيك جروب');
+  panel.setAttribute('role','dialog'); panel.setAttribute('aria-label','مساعد غرسة');
   panel.innerHTML=
-    '<div class="ac-head"><div class="ac-title"><b>مساعد اجروتيك جروب</b><span>مساعد ذكي — يرد من مكتبة الموقع</span></div>'
+    '<div class="ac-head"><div class="ac-title"><b>مساعد غرسة</b><span>مساعد ذكي — يرد من مكتبة الموقع</span></div>'
     + '<button class="ac-close" type="button" aria-label="إغلاق">&times;</button></div>'
     + '<div class="ac-body" id="ac-body"></div>'
     + '<div class="ac-chips" id="ac-chips"></div>'
@@ -960,7 +960,7 @@
   function open(){
     panel.hidden=false; btn.style.display='none';
     if(!body.childElementCount){
-      bot('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-inline-end:6px"><path d="M12 21V9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg>أهلاً، أنا مساعد اجروتيك جروب. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
+      bot('<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px;margin-inline-end:6px"><path d="M12 21V9"/><path d="M12 12c0-4 3-7 7-7 0 4-3 7-7 7Z"/><path d="M12 16c0-4-3-7-7-7 0 4 3 7 7 7Z"/></svg>أهلاً، أنا مساعد غرسة. قوللي المشكلة في محصولك، وأطلعلك التشخيص المرجّح والمبيدات المسجّلة بالمعدلات وفترة الأمان من بيانات الموقع.');
       if(S.crop && S.step!=='greet'){
         bot('كنا واقفين عند: '+esc(S.crop)+(S.pest?' — '+esc(S.pest):'')+'. تحب نكمل؟');
         chips(['نكمل','محصول تاني','خلاص']);
