@@ -50,7 +50,7 @@
     '.hpx-txt{grid-area:text;width:100%;justify-self:stretch;align-items:flex-end}',
     '.hpx-diag{grid-area:diag;max-width:272px;margin-top:4px}',
     '.hpx-cards{grid-area:cards;grid-template-columns:repeat(3,1fr);margin-top:0;align-self:end}',
-    '.hpx-chips{order:0;position:absolute;left:40%;top:42%;z-index:3;justify-content:flex-start}',
+    '.hpx-chips{order:0;position:absolute;left:41%;top:64%;z-index:3;justify-content:flex-start}',
     '.hpx-wm{width:min(45vw,560px);margin-right:0}',
     '.hpx-line{width:min(58%,330px)}',
     '.hpx-h2{font-size:clamp(26px,2.7vw,42px)!important}',
