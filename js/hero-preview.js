@@ -256,3 +256,41 @@
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
   setTimeout(add,1200); setTimeout(add,3000);
 })();
+
+/* ---- tips: static single-column cards, full text, no carousel ---- */
+(function(){
+  function run(){
+    var g=document.getElementById('home-tips-grid');
+    if(!g || document.getElementById('hg-tips-static')) return;
+    var cards=[].slice.call(g.querySelectorAll('.cc'));
+    if(cards.length<2) return;
+    var box=document.createElement('div');
+    box.id='hg-tips-static';
+    box.style.cssText='display:grid;grid-template-columns:1fr;gap:10px;margin:14px auto 0;max-width:720px;width:100%';
+    cards.forEach(function(c){
+      var d=document.createElement('div');
+      d.style.cssText='background:linear-gradient(rgba(255,255,255,.16),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.3);border-radius:14px;padding:14px;color:#fff;-webkit-backdrop-filter:blur(11px) saturate(1.2);backdrop-filter:blur(11px) saturate(1.2);box-shadow:0 10px 24px -20px rgba(0,0,0,.7)';
+      d.innerHTML=c.innerHTML;
+      var els=d.querySelectorAll('*');
+      for(var i=0;i<els.length;i++){
+        var e=els[i];
+        e.style.removeProperty('opacity');
+        e.style.removeProperty('transform');
+        e.style.removeProperty('visibility');
+        e.style.removeProperty('position');
+        e.style.setProperty('-webkit-line-clamp','unset');
+        e.style.setProperty('max-height','none');
+        e.style.setProperty('overflow','visible');
+        e.style.setProperty('color','#fff');
+        e.style.setProperty('-webkit-text-fill-color','#fff');
+      }
+      box.appendChild(d);
+    });
+    g.parentNode.insertBefore(box,g);
+    g.style.setProperty('display','none','important');
+    var host=g.closest('.car-host')||g.parentNode;
+    var junk=host.querySelectorAll('.car-nav,.car-dots,.cg-nav,.cg-dots,.car-arrow,.car-btn');
+    for(var k=0;k<junk.length;k++) junk[k].style.setProperty('display','none','important');
+  }
+  [800,2000,4000,7000].forEach(function(t){ setTimeout(run,t); });
+})();
