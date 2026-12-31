@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var CSS = [
-    '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/brand/hero-drone-field.jpg?v=2) center 50%/cover no-repeat;filter:brightness(1.03) saturate(1.06)}',
+    '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/brand/hero-drone-field.jpg?v=3) 30% 50%/cover no-repeat;filter:brightness(1.03) saturate(1.06)}',
     '.hpx-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,32,20,.20) 0%,rgba(6,32,20,.30) 40%,rgba(4,26,16,.80) 100%)}',
     '.hpx-wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:16px;width:100%}',
     '.hpx-txt{text-align:right!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;display:flex!important;flex-direction:column;align-items:flex-end;min-width:0}',
@@ -50,7 +50,7 @@
     '.hpx-txt{grid-area:text;width:100%;justify-self:stretch;align-items:flex-end}',
     '.hpx-diag{grid-area:diag;max-width:272px;margin-top:4px}',
     '.hpx-cards{grid-area:cards;grid-template-columns:repeat(3,1fr);margin-top:0;align-self:end}',
-    '.hpx-chips{order:0;position:absolute;left:44%;top:54%;z-index:3;justify-content:flex-start}',
+    '.hpx-chips{order:0;position:absolute;left:40%;top:42%;z-index:3;justify-content:flex-start}',
     '.hpx-wm{width:min(45vw,560px);margin-right:0}',
     '.hpx-line{width:min(58%,330px)}',
     '.hpx-h2{font-size:clamp(26px,2.7vw,42px)!important}',
