@@ -2,8 +2,10 @@
 (function () {
   var TINT = 'rgba(255,255,255,.15)', LINE = 'rgba(255,255,255,.38)', BLUR = 'blur(10px) saturate(1.15)';
   var GLASS = '.ih-badge,.ih-btn-glass,.ih-card,.ih-chip,.ih-feat';
-  var WHITE = '.ih-h1,.ih-h1 span,.ih-p,.ih-badge,.ih-trust b,.ih-btn-glass,.ih-diag-name,.ih-up-txt b,.ih-diag-top,.ih-up-top,.ih-feat h3';
-  var SOFT = '.ih-note,.ih-up-txt span,.ih-feat p,.ih-meta,.ih-meter-row';
+  var WHITE = '.ih-h1,.ih-h1 span,.ih-p,.ih-badge,.ih-trust b,.ih-btn-glass';
+  var SOFT = '.ih-note';
+  var DARK = '.ih-diag-top,.ih-diag-name,.ih-meter-row,.ih-meta,.ih-up-top,.ih-up-txt b,.ih-feat h3,.ih-quote p,.ih-step';
+  var DARKSOFT = '.ih-up-txt span,.ih-feat p';
   function setv(e, p, v) {
     try { if (e.style.getPropertyValue(p) !== v) e.style.setProperty(p, v, 'important'); } catch (x) {}
   }
@@ -28,6 +30,8 @@
       setv(e, 'color', 'rgba(255,255,255,.9)');
       setv(e, '-webkit-text-fill-color', 'rgba(255,255,255,.9)');
     });
+    each(DARK, function (e) { setv(e, 'color', '#0F3B26'); setv(e, '-webkit-text-fill-color', '#0F3B26'); });
+    each(DARKSOFT, function (e) { setv(e, 'color', 'rgba(15,59,38,.82)'); setv(e, '-webkit-text-fill-color', 'rgba(15,59,38,.82)'); });
     each('.ih-diag-name b,.ih-h1 .ih-leaf,.ih-dot,.ih-h1 .or,.ih-sub', function (e) {
       setv(e, 'color', '#FF8A1F');
       setv(e, '-webkit-text-fill-color', '#FF8A1F');
