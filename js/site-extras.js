@@ -726,7 +726,7 @@
         for (k in pages[path]) base[k] = pages[path][k];
         return base;
       }
-      if (path === '') return GX_HERO_HOME;
+      if (path === '') return null; /* الرئيسية: سيب الهيرو الأصلي زي ما هو — هيرو المكتبة لصفحة المكتبة بس */
     } catch (e) {}
     return null;
   }
