@@ -727,6 +727,7 @@
         return base;
       }
       if (path === '') return null; /* الرئيسية: سيب الهيرو الأصلي زي ما هو — هيرو المكتبة لصفحة المكتبة بس */
+      if (path === '/library-pro') { var b2 = {}, k2; for (k2 in GX_HERO_HOME) b2[k2] = GX_HERO_HOME[k2]; return b2; }
     } catch (e) {}
     return null;
   }
@@ -735,7 +736,8 @@
       var path = location.pathname.replace(/\/+$/, '');
       var cfg = gxHeroFor(path);
       if (!cfg) return;
-      var txt = document.querySelector('.hero .hero-txt');
+      var txt = document.querySelector('.hero .hero-txt') || document.querySelector('.cp-hero .cp-inner');
+      var isCp = !!(txt && txt.className && txt.className.indexOf('cp-inner') > -1);
       if (!txt || txt.querySelector('.gx-hero')) return;
       if (!document.getElementById('gx-hero-css')) {
         var st = document.createElement('style');
@@ -891,6 +893,20 @@
       box.style.setProperty('backdrop-filter', 'blur(4px) saturate(1.15)', 'important');
       box.style.setProperty('-webkit-backdrop-filter', 'blur(4px) saturate(1.15)', 'important');
       box.style.setProperty('box-shadow', '0 18px 40px -26px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.45)', 'important');
+      if (isCp) {
+        var sf = box.querySelector('.gx-search'); if (sf && sf.parentNode) sf.parentNode.removeChild(sf);
+        var olds2 = txt.querySelectorAll(':scope > .cp-eyebrow, :scope > h1, :scope > p');
+        for (var q2 = 0; q2 < olds2.length; q2++) olds2[q2].style.setProperty('display', 'none', 'important');
+        var cpH = document.querySelector('.cp-hero');
+        if (cpH) {
+          var fT = 'linear-gradient(180deg,rgb(37,67,35) 0px,rgba(37,67,35,.9) 12px,rgba(37,67,35,.42) 30px,rgba(255,255,255,0) 56px)';
+          var fB = 'linear-gradient(0deg,rgb(10,38,17) 0px,rgba(10,38,17,.74) 52px,rgba(10,38,17,.36) 122px,rgba(255,255,255,0) 212px)';
+          cpH.style.setProperty('background-image', fT + ',' + fB + ',linear-gradient(180deg,rgba(6,18,12,.42) 0%,rgba(6,18,12,.18) 30%,rgba(6,18,12,.14) 55%,rgba(6,18,12,.26) 78%,rgba(6,18,12,.50) 100%),url(' + GX_HERO_HOME.bg + ')', 'important');
+          cpH.style.setProperty('background-size', 'cover', 'important');
+          cpH.style.setProperty('background-position', GX_HERO_HOME.bgPos, 'important');
+          cpH.style.setProperty('background-color', 'rgb(11,31,22)', 'important');
+        }
+      }
       txt.insertBefore(box, txt.firstChild);
     } catch (e) {}
   }

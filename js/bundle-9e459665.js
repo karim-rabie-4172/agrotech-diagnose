@@ -1903,4 +1903,4 @@ window.addEventListener('scroll',function(){setTimeout(fix,60)},{passive:true});
 })();
 
 /* تحميل ملف التنسيقات والإضافات الموحّد (كروت، بحث، دليل محاصيل) */
-(function(){try{if(document.querySelector('script[src*="site-extras"]'))return;var s=document.createElement('script');s.src='/js/site-extras.js?v=2';s.defer=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();
+(function(){try{if(document.querySelector('script[src*="site-extras"]'))return;var s=document.createElement('script');s.src='/js/site-extras.js?v=3';s.defer=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();
