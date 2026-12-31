@@ -894,7 +894,7 @@
       box.style.setProperty('-webkit-backdrop-filter', 'blur(4px) saturate(1.15)', 'important');
       box.style.setProperty('box-shadow', '0 18px 40px -26px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,255,255,.45)', 'important');
       if (isCp) {
-        var sf = box.querySelector('.gx-search'); if (sf && sf.parentNode) sf.parentNode.removeChild(sf);
+        /* خانة البحث بتفضل ظاهرة في الهيرو (زي الموك-أب اللي كريم وافقه) */
         var olds2 = txt.querySelectorAll(':scope > .cp-eyebrow, :scope > h1, :scope > p');
         for (var q2 = 0; q2 < olds2.length; q2++) olds2[q2].style.setProperty('display', 'none', 'important');
         var cpH = document.querySelector('.cp-hero');
