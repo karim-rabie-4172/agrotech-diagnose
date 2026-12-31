@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var CSS = [
-    '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/brand/hero-drone-field.jpg?v=4) 50% 38%/cover no-repeat;filter:brightness(1.03) saturate(1.06)}',
+    '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/brand/hero-drone-field.jpg?v=5) 64% 26%/cover no-repeat;filter:brightness(1.03) saturate(1.06)}',
     '.hpx-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,32,20,.12) 0%,rgba(6,32,20,.24) 40%,rgba(4,26,16,.82) 100%)}',
     '.hpx-wrap{position:relative;z-index:1;max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:16px;width:100%}',
     '.hpx-txt{text-align:right!important;background:none!important;border:0!important;box-shadow:none!important;padding:0!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;display:flex!important;flex-direction:column;align-items:flex-end;min-width:0}',
