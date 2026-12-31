@@ -117,7 +117,7 @@
     var wm = el('img', 'hpx-wm');
     wm.src = IMG.wm + '?v=4';
     wm.alt = 'غرسة';
-    wm.style.setProperty('filter', 'brightness(0) invert(1) drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
+    wm.style.setProperty('filter', 'drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
     txt.appendChild(wm);
     var sw = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
     sw.setAttribute('class', 'hpx-swoosh');
