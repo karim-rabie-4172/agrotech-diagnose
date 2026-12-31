@@ -6,7 +6,7 @@
     '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/heroes/wheat-opt.jpg) center 38%/cover no-repeat;filter:brightness(1.04) saturate(1.05)}',
     '.hpx-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,28,18,.72) 0%,rgba(5,28,18,.42) 45%,rgba(5,28,18,.16) 100%)}',
     '.hpx-wrap{position:relative;z-index:1}',
-    '.hpx-wrap{max-width:1240px;margin:0 auto;position:relative;display:grid;grid-template-columns:1fr;gap:14px}',
+    '.hpx-wrap{max-width:1180px;margin:0 auto;position:relative;display:grid;grid-template-columns:1fr;gap:14px;width:100%}',
     '.hpx-badge{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(12px) saturate(1.15);-webkit-backdrop-filter:blur(12px) saturate(1.15);color:#fff;font-size:12px;font-weight:800;box-shadow:0 8px 22px -14px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.5)}',
     '.hpx-badge svg{width:15px;height:15px;stroke:#7BD86A;fill:none;stroke-width:2}',
     '.hpx-wm{display:block;width:min(58vw,300px);height:auto;margin:6px 0 0 auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}',
@@ -97,6 +97,10 @@
     if (oldTxt) oldTxt.style.setProperty('display', 'none', 'important');
     var oldPh = document.querySelector('.hero .hero-ph');
     if (oldPh) oldPh.style.setProperty('display', 'none', 'important');
+
+    heroIn.style.setProperty('display', 'block', 'important');
+    heroIn.style.setProperty('width', '100%', 'important');
+    heroIn.style.setProperty('max-width', 'none', 'important');
 
     var wrap = el('div', 'hpx-wrap');
 
