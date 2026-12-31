@@ -4,43 +4,53 @@
   var GLASS = '.ih-badge,.ih-btn-glass,.ih-card,.ih-chip,.ih-feat';
   var WHITE = '.ih-h1,.ih-h1 span,.ih-p,.ih-badge,.ih-trust b,.ih-btn-glass,.ih-diag-name,.ih-up-txt b,.ih-diag-top,.ih-up-top,.ih-feat h3';
   var SOFT = '.ih-note,.ih-up-txt span,.ih-feat p,.ih-meta,.ih-meter-row';
+  function setv(e, p, v) {
+    try { if (e.style.getPropertyValue(p) !== v) e.style.setProperty(p, v, 'important'); } catch (x) {}
+  }
+  function each(sel, fn) {
+    var n = document.querySelectorAll(sel);
+    for (var i = 0; i < n.length; i++) fn(n[i]);
+  }
   function paint() {
-    var i, e;
-    var g = document.querySelectorAll(GLASS);
-    for (i = 0; i < g.length; i++) {
-      e = g[i];
-      e.style.setProperty('background', TINT, 'important');
-      e.style.setProperty('border', '1px solid ' + LINE, 'important');
-      e.style.setProperty('backdrop-filter', BLUR, 'important');
-      e.style.setProperty('-webkit-backdrop-filter', BLUR, 'important');
-      e.style.setProperty('box-shadow', 'none', 'important');
-    }
-    var w = document.querySelectorAll(WHITE);
-    for (i = 0; i < w.length; i++) {
-      w[i].style.setProperty('color', '#fff', 'important');
-      w[i].style.setProperty('-webkit-text-fill-color', '#fff', 'important');
-      w[i].style.setProperty('background-image', 'none', 'important');
-    }
-    var s = document.querySelectorAll(SOFT);
-    for (i = 0; i < s.length; i++) {
-      s[i].style.setProperty('color', 'rgba(255,255,255,.9)', 'important');
-      s[i].style.setProperty('-webkit-text-fill-color', 'rgba(255,255,255,.9)', 'important');
-    }
-    var o = document.querySelectorAll('.ih-diag-name b,.ih-h1 .ih-leaf,.ih-dot');
-    for (i = 0; i < o.length; i++) {
-      o[i].style.setProperty('color', '#FF8A1F', 'important');
-      o[i].style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
-    }
+    each(GLASS, function (e) {
+      setv(e, 'background', TINT);
+      setv(e, 'border', '1px solid ' + LINE);
+      setv(e, 'backdrop-filter', BLUR);
+      setv(e, '-webkit-backdrop-filter', BLUR);
+      setv(e, 'box-shadow', 'none');
+    });
+    each(WHITE, function (e) {
+      setv(e, 'color', '#fff');
+      setv(e, '-webkit-text-fill-color', '#fff');
+      setv(e, 'background-image', 'none');
+    });
+    each(SOFT, function (e) {
+      setv(e, 'color', 'rgba(255,255,255,.9)');
+      setv(e, '-webkit-text-fill-color', 'rgba(255,255,255,.9)');
+    });
+    each('.ih-diag-name b,.ih-h1 .ih-leaf,.ih-dot', function (e) {
+      setv(e, 'color', '#FF8A1F');
+      setv(e, '-webkit-text-fill-color', '#FF8A1F');
+    });
     var b = document.querySelector('.ih-btn-primary');
-    if (b) { b.style.setProperty('background', '#FF8A1F', 'important'); b.style.setProperty('color', '#fff', 'important'); }
+    if (b) { setv(b, 'background', '#FF8A1F'); setv(b, 'color', '#fff'); }
     var c = document.querySelector('.ih-diag-cta');
-    if (c) { c.style.setProperty('background', '#1E7D3E', 'important'); c.style.setProperty('color', '#fff', 'important'); }
+    if (c) { setv(c, 'background', '#1E7D3E'); setv(c, 'color', '#fff'); }
     var bg = document.querySelector('.ih-bg');
-    if (bg) { bg.style.setProperty('background', 'none', 'important'); bg.style.setProperty('border', '0', 'important'); }
+    if (bg) { setv(bg, 'background', 'none'); setv(bg, 'border', '0'); }
+  }
+  var queued = false;
+  function schedule() {
+    if (queued) return;
+    queued = true;
+    setTimeout(function () { queued = false; paint(); }, 60);
   }
   paint();
-  [120, 400, 900, 1800, 3000, 5000].forEach(function (t) { setTimeout(paint, t); });
-  var n = 0, iv = setInterval(function () { paint(); if (++n > 22) clearInterval(iv); }, 900);
-  window.addEventListener('load', function () { paint(); setTimeout(paint, 500); });
-  try { var mo = new MutationObserver(function () { paint(); }); mo.observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style'] }); setTimeout(function () { mo.disconnect(); }, 14000); } catch (e) {}
+  [150, 500, 1200, 2400, 4000].forEach(function (t) { setTimeout(paint, t); });
+  window.addEventListener('load', function () { paint(); setTimeout(paint, 700); });
+  try {
+    var mo = new MutationObserver(schedule);
+    mo.observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style'] });
+    setTimeout(function () { mo.disconnect(); }, 9000);
+  } catch (e) {}
 })();
