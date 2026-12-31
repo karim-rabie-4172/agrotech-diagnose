@@ -28,7 +28,7 @@
       setv(e, 'color', 'rgba(255,255,255,.9)');
       setv(e, '-webkit-text-fill-color', 'rgba(255,255,255,.9)');
     });
-    each('.ih-diag-name b,.ih-h1 .ih-leaf,.ih-dot', function (e) {
+    each('.ih-diag-name b,.ih-h1 .ih-leaf,.ih-dot,.ih-h1 .or,.ih-sub', function (e) {
       setv(e, 'color', '#FF8A1F');
       setv(e, '-webkit-text-fill-color', '#FF8A1F');
     });

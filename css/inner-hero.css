@@ -89,3 +89,13 @@
 .ih-feats{grid-template-columns:1fr;gap:10px}
 .ih-badge{height:34px;font-size:12px}
 }
+
+.ih-h1 .or{color:#FF8A1F!important;-webkit-text-fill-color:#FF8A1F!important}
+.ih-sub{margin:10px 0 0;font-size:clamp(15px,1.35vw,19px);font-weight:900;color:#FF8A1F;line-height:1.4}
+.ih-quote{padding:14px 15px 13px;max-width:300px;order:1}
+.ih-quote p{margin:0;font-size:12.5px;line-height:1.85;color:rgba(255,255,255,.95);font-weight:700}
+.ih-quote .who{margin-top:10px;font-size:11.5px;color:#8BE04E;font-weight:900}
+.ih-steps{width:300px;padding:12px 13px 13px;order:2}
+.ih-step{display:flex;gap:8px;margin-top:9px;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.92);font-weight:700}
+.ih-step b{flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:#1E7D3E;color:#fff;font-size:10.5px;display:inline-flex;align-items:center;justify-content:center}
+@media(max-width:600px){.ih-quote,.ih-steps{max-width:none;width:100%}}
