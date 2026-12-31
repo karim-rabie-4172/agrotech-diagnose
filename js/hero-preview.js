@@ -243,8 +243,15 @@
       }
     };
     paintLight();
-    [0, 200, 600, 1200, 2400, 4000].forEach(function (t) { setTimeout(paintLight, t); });
+    [0, 150, 400, 900, 1600, 2500, 4000, 6000, 9000, 13000, 18000].forEach(function (t) { setTimeout(paintLight, t); });
+    var _lp = 0, _li = setInterval(function () { paintLight(); if (++_lp > 60) clearInterval(_li); }, 350);
     window.addEventListener('load', function () { paintLight(); setTimeout(paintLight, 400); setTimeout(paintLight, 1500); });
+    try {
+      var busy = false;
+      var mo = new MutationObserver(function () { if (busy) return; busy = true; paintLight(); setTimeout(function () { busy = false; }, 60); });
+      var obs = document.querySelectorAll('.hpx-diag, .hpx-card');
+      for (var oi = 0; oi < obs.length; oi++) mo.observe(obs[oi], { attributes: true, attributeFilter: ['style'] });
+    } catch (e) {}
 
     var wmF = document.querySelector('.hpx-wm');
     if (wmF) {
