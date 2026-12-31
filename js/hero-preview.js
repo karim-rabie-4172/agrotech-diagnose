@@ -194,6 +194,58 @@
     var _pn = 0, _pi = setInterval(function () { paintEm(); if (++_pn > 24) clearInterval(_pi); }, 400);
     window.addEventListener('load', function () { paintEm(); setTimeout(paintEm, 300); setTimeout(paintEm, 1200); });
 
+    /* الزجاج الفاتح: نضبطه inline عشان تمريرة الزجاج العامة في site-extras متغلبوش */
+    var paintLight = function () {
+      var dg = document.querySelector('.hpx-diag');
+      if (dg) {
+        dg.style.setProperty('background', 'rgba(255,255,255,.90)', 'important');
+        dg.style.setProperty('border', '1px solid rgba(255,255,255,.96)', 'important');
+        dg.style.setProperty('box-shadow', '0 20px 44px -28px rgba(0,0,0,.55)', 'important');
+        dg.style.setProperty('backdrop-filter', 'blur(14px) saturate(1.2)', 'important');
+        dg.style.setProperty('-webkit-backdrop-filter', 'blur(14px) saturate(1.2)', 'important');
+      }
+      var dt = document.querySelector('.hpx-dt');
+      if (dt) {
+        dt.style.setProperty('color', '#0e3a22', 'important');
+        dt.style.setProperty('-webkit-text-fill-color', '#0e3a22', 'important');
+        dt.style.setProperty('background', 'transparent', 'important');
+        dt.style.setProperty('text-shadow', 'none', 'important');
+      }
+      var dl = document.querySelectorAll('.hpx-dl span');
+      if (dl.length > 1) {
+        dl[0].style.setProperty('color', '#2b4a3a', 'important');
+        dl[0].style.setProperty('-webkit-text-fill-color', '#2b4a3a', 'important');
+        dl[0].style.setProperty('text-shadow', 'none', 'important');
+        dl[1].style.setProperty('color', '#2E7D32', 'important');
+        dl[1].style.setProperty('-webkit-text-fill-color', '#2E7D32', 'important');
+        dl[1].style.setProperty('text-shadow', 'none', 'important');
+      }
+      var cards = document.querySelectorAll('.hpx-card');
+      for (var i = 0; i < cards.length; i++) {
+        var c = cards[i];
+        c.style.setProperty('background', 'rgba(255,255,255,.86)', 'important');
+        c.style.setProperty('border', '1px solid rgba(255,255,255,.96)', 'important');
+        c.style.setProperty('box-shadow', '0 16px 34px -26px rgba(0,0,0,.5)', 'important');
+        c.style.setProperty('backdrop-filter', 'blur(14px) saturate(1.2)', 'important');
+        c.style.setProperty('-webkit-backdrop-filter', 'blur(14px) saturate(1.2)', 'important');
+        var h3 = c.querySelector('h3');
+        if (h3) {
+          h3.style.setProperty('color', '#0e3a22', 'important');
+          h3.style.setProperty('-webkit-text-fill-color', '#0e3a22', 'important');
+          h3.style.setProperty('text-shadow', 'none', 'important');
+        }
+        var pp = c.querySelector('p');
+        if (pp) {
+          pp.style.setProperty('color', '#2b4a3a', 'important');
+          pp.style.setProperty('-webkit-text-fill-color', '#2b4a3a', 'important');
+          pp.style.setProperty('text-shadow', 'none', 'important');
+        }
+      }
+    };
+    paintLight();
+    [0, 200, 600, 1200, 2400, 4000].forEach(function (t) { setTimeout(paintLight, t); });
+    window.addEventListener('load', function () { paintLight(); setTimeout(paintLight, 400); setTimeout(paintLight, 1500); });
+
     var wmF = document.querySelector('.hpx-wm');
     if (wmF) {
       wmF.style.setProperty('filter', 'drop-shadow(0 8px 22px rgba(0,0,0,.55))', 'important');
