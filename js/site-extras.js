@@ -622,6 +622,14 @@
         var sn = box.querySelectorAll(sk);
         for (var sj = 0; sj < sn.length; sj++) sn[sj].style.setProperty('margin-right', shiftR[sk], 'important');
       }
+      /* داخل cp-inner (صفحة المكتبة) الإزاحة السالبة بتطلّع المحتوى برّه الكارت وبتعمل فايض أفقي ١٤px — نلغيها هناك */
+      if (box.closest && box.closest('.cp-inner')) {
+        for (var sk3 in shiftR) {
+          if (!shiftR.hasOwnProperty(sk3)) continue;
+          var sn3 = box.querySelectorAll(sk3);
+          for (var sj3 = 0; sj3 < sn3.length; sj3++) sn3[sj3].style.setProperty('margin-right', '0px', 'important');
+        }
+      }
       var ra = ['.gx-pill', '.gx-h1', '.gx-l1', '.gx-l2', '.gx-sub', '.gx-small', '.gx-pt', '.gx-num', '.gx-stars'];
       for (var qi = 0; qi < ra.length; qi++) {
         var qn = box.querySelectorAll(ra[qi]);
