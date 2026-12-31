@@ -584,9 +584,9 @@
         var botCol = 'rgb(10,38,17)';
         var fadeTop = 'linear-gradient(180deg,' + topCol + ' 0px,rgba(37,67,35,.9) 12px,rgba(37,67,35,.42) 30px,rgba(255,255,255,0) 56px)';
         var fadeBot = 'linear-gradient(0deg,' + botCol + ' 0px,rgba(10,38,17,.74) 52px,rgba(10,38,17,.36) 122px,rgba(255,255,255,0) 212px)';
-        sec.style.setProperty('background-image', fadeTop + ',' + fadeBot + ',linear-gradient(180deg,rgba(6,18,12,.42) 0%,rgba(6,18,12,.18) 30%,rgba(6,18,12,.14) 55%,rgba(6,18,12,.26) 78%,rgba(6,18,12,.50) 100%),url(/images/heroes-sec/library-1200.webp)', 'important');
+        sec.style.setProperty('background-image', fadeTop + ',' + fadeBot + ',linear-gradient(180deg,rgba(6,18,12,.42) 0%,rgba(6,18,12,.18) 30%,rgba(6,18,12,.14) 55%,rgba(6,18,12,.26) 78%,rgba(6,18,12,.50) 100%),' + 'url(' + ((gxHeroFor(location.pathname.replace(/\/+$/, '')) || GX_HERO_HOME).bg) + ')', 'important');
         sec.style.setProperty('background-size', 'cover', 'important');
-        sec.style.setProperty('background-position', '50% 42%', 'important');
+        sec.style.setProperty('background-position', ((gxHeroFor(location.pathname.replace(/\/+$/, '')) || GX_HERO_HOME).bgPos), 'important');
         sec.style.setProperty('min-height', 'auto', 'important');
         sec.style.setProperty('height', 'auto', 'important');
         sec.style.setProperty('padding-top', '0', 'important');
@@ -694,10 +694,47 @@
       setTimeout(function () { try { clearInterval(window.__gxHeroPulse); } catch (e) {} window.__gxHeroPulse = null; }, 120000);
     }
   } catch (e) {}
+
+  var GX_HERO_HOME = {
+    bg: '/images/heroes-sec/library-1200.webp',
+    bgPos: '50% 42%',
+    pill: 'مكتبة معرفية متكاملة',
+    l1: 'المكتبة',
+    l2: 'الزراعية',
+    sub: 'معرفة موثوقة… ',
+    subB: 'لزراعة أنجح',
+    small: 'مقالات وأدلة عملية وأبحاث محدثة من خبراء الزراعة، تساعدك على اتخاذ قرارات أدق في كل مرحلة من مراحل محصولك.',
+    btn1: { t: 'الأدلة الإرشادية', h: '/books' },
+    btn2: { t: 'تصفح المقالات', h: '/articles' },
+    search: { action: '/search', ph: 'ابحث عن مقال أو آفة...', btn: 'بحث' },
+    chips: [
+      ['شتلات', '/crops'],
+      ['دودة ورق القطن', '/disease-cotton-cotton-leafworm'],
+      ['الري بالتقطير', '/irrigation'],
+      ['تسميد القطن', '/fert'],
+      ['العنكبوت الأحمر', '/disease-peach-spider-mite'],
+      ['المزيد', '/amrad']
+    ],
+    proof: { pre: 'يثق بمحتوى المكتبة أكثر من', num: '12,000+ مزارع' }
+  };
+  function gxHeroFor(path) {
+    try {
+      var pages = window.GX_HERO_PAGES || {};
+      if (pages[path]) {
+        var base = {}, k;
+        for (k in GX_HERO_HOME) base[k] = GX_HERO_HOME[k];
+        for (k in pages[path]) base[k] = pages[path][k];
+        return base;
+      }
+      if (path === '') return GX_HERO_HOME;
+    } catch (e) {}
+    return null;
+  }
   function heroType() {
     try {
       var path = location.pathname.replace(/\/+$/, '');
-      if (path !== '') return;
+      var cfg = gxHeroFor(path);
+      if (!cfg) return;
       var txt = document.querySelector('.hero .hero-txt');
       if (!txt || txt.querySelector('.gx-hero')) return;
       if (!document.getElementById('gx-hero-css')) {
@@ -712,17 +749,17 @@
       var pill = document.createElement('span');
       pill.className = 'gx-pill';
       pill.appendChild(gxSvg(['M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15.5H6.5A2.5 2.5 0 0 0 4 21z', 'M8 7h7M8 10.5h5'], '', '0 0 24 24'));
-      pill.appendChild(document.createTextNode('مكتبة معرفية متكاملة'));
+      pill.appendChild(document.createTextNode(cfg.pill));
       box.appendChild(pill);
 
       var h1 = document.createElement('h1');
       h1.className = 'gx-h1';
       var l1 = document.createElement('span');
       l1.className = 'gx-l1';
-      l1.textContent = 'المكتبة';
+      l1.textContent = cfg.l1;
       var l2 = document.createElement('span');
       l2.className = 'gx-l2';
-      l2.textContent = 'الزراعية';
+      l2.textContent = cfg.l2;
       h1.appendChild(l1);
       h1.appendChild(l2);
       box.appendChild(h1);
@@ -736,28 +773,28 @@
 
       var sub = document.createElement('p');
       sub.className = 'gx-sub';
-      sub.appendChild(document.createTextNode('معرفة موثوقة… '));
+      sub.appendChild(document.createTextNode(cfg.sub));
       var bb = document.createElement('b');
-      bb.textContent = 'لزراعة أنجح';
+      bb.textContent = cfg.subB;
       sub.appendChild(bb);
       box.appendChild(sub);
 
       var small = document.createElement('p');
       small.className = 'gx-small';
-      small.textContent = 'مقالات وأدلة عملية وأبحاث محدثة من خبراء الزراعة، تساعدك على اتخاذ قرارات أدق في كل مرحلة من مراحل محصولك.';
+      small.textContent = cfg.small;
       box.appendChild(small);
 
       var btns = document.createElement('div');
       btns.className = 'gx-btns';
       var bg = document.createElement('a');
       bg.className = 'gx-b-gl';
-      bg.href = '/books';
+      bg.href = cfg.btn1.h;
       bg.appendChild(gxSvg(['M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15.5H6.5A2.5 2.5 0 0 0 4 21z', 'M8 7h7M8 10.5h5']));
-      bg.appendChild(document.createTextNode('الأدلة الإرشادية'));
+      bg.appendChild(document.createTextNode(cfg.btn1.t));
       var bo = document.createElement('a');
       bo.className = 'gx-b-or';
-      bo.href = '/articles';
-      bo.appendChild(document.createTextNode('تصفح المقالات'));
+      bo.href = cfg.btn2.h;
+      bo.appendChild(document.createTextNode(cfg.btn2.t));
       bo.appendChild(gxSvg(['M19 12H5', 'm11 6-6 6 6 6']));
       btns.appendChild(bg);
       btns.appendChild(bo);
@@ -765,16 +802,16 @@
 
       var form = document.createElement('form');
       form.className = 'gx-search';
-      form.setAttribute('action', '/search');
+      form.setAttribute('action', cfg.search.action);
       form.setAttribute('method', 'get');
       var btn = document.createElement('button');
       btn.className = 'gx-sbtn';
       btn.type = 'submit';
-      btn.textContent = 'بحث';
+      btn.textContent = cfg.search.btn;
       var inp = document.createElement('input');
       inp.type = 'search';
       inp.name = 'q';
-      inp.setAttribute('placeholder', 'ابحث عن مقال أو آفة...');
+      inp.setAttribute('placeholder', cfg.search.ph);
       inp.style.setProperty('background', 'transparent', 'important');
       inp.style.setProperty('background-color', 'transparent', 'important');
       inp.style.setProperty('border', '0', 'important');
@@ -789,7 +826,7 @@
 
       var chips = document.createElement('div');
       chips.className = 'gx-chips';
-      var terms = [
+      var terms = cfg.chips || [
         ['شتلات', '/crops'],
         ['دودة ورق القطن', '/disease-cotton-cotton-leafworm'],
         ['الري بالتقطير', '/irrigation'],
@@ -810,10 +847,10 @@
       proof.className = 'gx-proof';
       var pt = document.createElement('div');
       pt.className = 'gx-pt';
-      pt.appendChild(document.createTextNode('يثق بمحتوى المكتبة أكثر من'));
+      pt.appendChild(document.createTextNode(cfg.proof.pre));
       var num = document.createElement('b');
       num.className = 'gx-num';
-      num.textContent = '12,000+ مزارع';
+      num.textContent = cfg.proof.num;
       pt.appendChild(num);
       var stars = document.createElement('span');
       stars.className = 'gx-stars';
