@@ -144,3 +144,7 @@ html,body{overflow-x:clip}
 /* v24 — تدرّج خفيف من ناحية النص فقط، باقي الصورة شفاف 100% */
 .ih-bg:after{background:linear-gradient(to left,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 55%)!important;background-image:linear-gradient(to left,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 55%)!important;opacity:1!important}
 @media(max-width:600px){.ih-bg:after{background:linear-gradient(to top,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 72%)!important;background-image:linear-gradient(to top,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 72%)!important}}
+
+/* v25 — خط أسود حوالين النص (8 اتجاهات) وشيل التدرّج خالص */
+.ih-bg:after{background:none!important;background-image:none!important;opacity:0!important}
+.ih-h1,.ih-h1 span,.ih-p,.ih-sub,.ih-note,.ih-badge,.ih-trust b,.ih-btn-glass,.ih-chip,.ih-feat h3,.ih-feat p,.ih-diag-top,.ih-diag-name,.ih-meter-row,.ih-meta,.ih-quote p,.ih-quote .who{text-shadow:0 2px 0 rgba(0,0,0,.85),0 -2px 0 rgba(0,0,0,.85),2px 0 0 rgba(0,0,0,.85),-2px 0 0 rgba(0,0,0,.85),2px 2px 0 rgba(0,0,0,.85),-2px -2px 0 rgba(0,0,0,.85),2px -2px 0 rgba(0,0,0,.85),-2px 2px 0 rgba(0,0,0,.85),0 4px 16px rgba(0,0,0,.55)!important}
