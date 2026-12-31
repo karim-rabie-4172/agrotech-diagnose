@@ -51,7 +51,7 @@
       var st = document.getElementById('ih-v22-style');
       if (!st) {
         st = document.createElement('style'); st.id = 'ih-v22-style';
-        st.textContent = '.ih-bg:after{background:none!important;background-image:none!important;opacity:0!important}';
+        st.textContent = window.innerWidth<=600 ? '.ih-bg:after{background:linear-gradient(to top,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 72%)!important;background-image:linear-gradient(to top,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 72%)!important;opacity:1!important}' : '.ih-bg:after{background:linear-gradient(to left,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 55%)!important;background-image:linear-gradient(to left,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 55%)!important;opacity:1!important}';
         document.head.appendChild(st);
       }
     }
