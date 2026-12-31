@@ -74,7 +74,7 @@
   } catch (e) {}
 })();
 
-/* v35 — ستارة أقوى على ناحية النص */
+/* v36 — تعتيم صورة الهيرو قليلاً */
 (function () {
   var TINT = 'rgba(255,255,255,.14)', LINE = 'rgba(255,255,255,.30)', BLUR = 'blur(14px) saturate(1.1)';
   var SH = '0 1px 3px rgba(0,0,0,.7),0 3px 12px rgba(0,0,0,.55)';
@@ -88,6 +88,9 @@
   }
   function go() {
     veil();
+    each('.ih-bg img', function (e) {
+      setv(e, 'filter', 'brightness(.74) saturate(1.06) contrast(1.03)');
+    });
     each('.ih-badge,.ih-btn-glass,.ih-card,.ih-chip,.ih-feat,.ih [data-fx-glass]', function (e) {
       setv(e, 'background', TINT); setv(e, 'background-image', 'none');
       setv(e, 'border', '1px solid ' + LINE);
