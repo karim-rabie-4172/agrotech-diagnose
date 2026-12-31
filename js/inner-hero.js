@@ -74,16 +74,16 @@
   } catch (e) {}
 })();
 
-/* v34 — تعبئة زجاجية .14 + ستارة خفيفة على صورة الهيرو + ظل نص متوسط */
+/* v35 — ستارة أقوى على ناحية النص */
 (function () {
   var TINT = 'rgba(255,255,255,.14)', LINE = 'rgba(255,255,255,.30)', BLUR = 'blur(14px) saturate(1.1)';
   var SH = '0 1px 3px rgba(0,0,0,.7),0 3px 12px rgba(0,0,0,.55)';
   function setv(e, p, v) { try { if (e.style.getPropertyValue(p) !== v) e.style.setProperty(p, v, 'important'); } catch (x) {} }
   function each(sel, fn) { var n = document.querySelectorAll(sel); for (var i = 0; i < n.length; i++) fn(n[i]); }
   function veil() {
-    if (document.getElementById('ih-v34-style')) return;
-    var st = document.createElement('style'); st.id = 'ih-v34-style';
-    st.textContent = '.ih-bg:after{content:""!important;position:absolute!important;inset:0!important;background:linear-gradient(90deg,rgba(0,0,0,.34) 0%,rgba(0,0,0,.14) 58%,rgba(0,0,0,.22) 100%)!important;opacity:1!important;pointer-events:none!important}';
+    if (document.getElementById('ih-v35-style')) return;
+    var st = document.createElement('style'); st.id = 'ih-v35-style';
+    st.textContent = '.ih-bg:after{content:""!important;position:absolute!important;inset:0!important;background:linear-gradient(270deg,rgba(0,0,0,.50) 0%,rgba(0,0,0,.16) 46%,rgba(0,0,0,.30) 100%)!important;opacity:1!important;pointer-events:none!important}@media(max-width:860px){.ih-bg:after{background:rgba(0,0,0,.30)!important}}';
     document.head.appendChild(st);
   }
   function go() {
