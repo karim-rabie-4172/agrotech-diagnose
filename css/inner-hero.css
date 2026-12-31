@@ -159,3 +159,8 @@ html,body{overflow-x:clip}
 .ih-feat{min-width:0!important}
 .ih-feat p{overflow-wrap:anywhere!important;word-break:normal!important;white-space:normal!important;max-width:100%!important}
 .ih-diag-top{flex-wrap:wrap!important;gap:6px!important}
+
+/* v29 — نصوص كروت الهيرو أصغر شوية عشان تبان كاملة */
+.ih-feat{padding:9px 9px 10px!important}
+.ih-feat h3{font-size:13px!important;line-height:1.35!important}
+.ih-feat p{font-size:11.5px!important;line-height:1.65!important;letter-spacing:0!important}
