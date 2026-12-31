@@ -927,13 +927,13 @@
         var im = ims[i];
         if (im.getAttribute('data-gharsa') === '1') continue;
         im.setAttribute('data-gharsa', '1');
-        im.src = '/images/brand/gharsa-logo.png?v=1';
+        im.src = '/images/brand/gharsa-logo-h.jpg?v=1';
         im.style.setProperty('height', '52px', 'important');
         im.style.setProperty('width', 'auto', 'important');
         im.style.setProperty('max-width', 'none', 'important');
         im.style.setProperty('max-height', 'none', 'important');
         im.style.setProperty('aspect-ratio', 'auto', 'important');
-        im.style.setProperty('border-radius', '0', 'important');
+        im.style.setProperty('border-radius', '8px', 'important');
         im.style.setProperty('object-fit', 'contain', 'important');
         im.style.setProperty('box-shadow', '0 6px 16px -10px rgba(0,0,0,.8)', 'important');
       }
