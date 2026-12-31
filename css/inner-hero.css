@@ -148,3 +148,6 @@ html,body{overflow-x:clip}
 /* v25 — خط أسود حوالين النص (8 اتجاهات) وشيل التدرّج خالص */
 .ih-bg:after{background:none!important;background-image:none!important;opacity:0!important}
 .ih-h1,.ih-h1 span,.ih-p,.ih-sub,.ih-note,.ih-badge,.ih-trust b,.ih-btn-glass,.ih-chip,.ih-feat h3,.ih-feat p,.ih-diag-top,.ih-diag-name,.ih-meter-row,.ih-meta,.ih-quote p,.ih-quote .who{text-shadow:0 2px 0 rgba(0,0,0,.85),0 -2px 0 rgba(0,0,0,.85),2px 0 0 rgba(0,0,0,.85),-2px 0 0 rgba(0,0,0,.85),2px 2px 0 rgba(0,0,0,.85),-2px -2px 0 rgba(0,0,0,.85),2px -2px 0 rgba(0,0,0,.85),-2px 2px 0 rgba(0,0,0,.85),0 4px 16px rgba(0,0,0,.55)!important}
+
+/* v26 — صف الثقة على الموبايل ميتزنقش */
+@media(max-width:600px){.ih-trust{flex-wrap:wrap!important;gap:8px 10px!important}.ih-trust b{flex:1 1 100%!important;order:3;font-size:13px!important;line-height:1.5!important}.ih-avs{order:1}.ih-stars{order:2}}
