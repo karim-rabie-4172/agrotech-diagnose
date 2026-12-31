@@ -16,6 +16,12 @@
       e.style.setProperty('-webkit-backdrop-filter', BLUR, 'important');
       e.style.setProperty('box-shadow', 'none', 'important');
     }
+    var em = document.querySelectorAll('.aghero-t em');
+    for (var k = 0; k < em.length; k++) {
+      em[k].style.setProperty('color', '#FF8A1F', 'important');
+      em[k].style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
+      em[k].style.setProperty('background', 'none', 'important');
+    }
     var n = document.querySelectorAll(NOPANEL);
     for (var j = 0; j < n.length; j++) {
       var x = n[j];
