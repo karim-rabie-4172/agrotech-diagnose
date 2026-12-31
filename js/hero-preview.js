@@ -230,7 +230,7 @@
     }
     var bgF = document.querySelector('.hpx-bg');
     if (bgF) {
-      var MX = 'linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.55) 86%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%)';
+      var MX = 'linear-gradient(to bottom,transparent 0%,#000 8%,#000 58%,rgba(0,0,0,.45) 80%,transparent 100%),linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%)';
       bgF.style.setProperty('-webkit-mask-image', MX, 'important');
       bgF.style.setProperty('mask-image', MX, 'important');
       bgF.style.setProperty('-webkit-mask-composite', 'source-in', 'important');
