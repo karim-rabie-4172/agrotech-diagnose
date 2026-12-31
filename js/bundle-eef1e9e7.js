@@ -457,7 +457,7 @@
   }
   function close(){ panel.hidden=true; btn.style.display='flex'; }
   btn.addEventListener('click',open);
-  panel.querySelector('.ac-close').addEventListener('click',close);
+  var __acx=panel.querySelector('.ac-close'); if(__acx) __acx.addEventListener('click',close);
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var v=input.value; input.value='';
@@ -1824,3 +1824,6 @@ window.addEventListener('scroll',function(){setTimeout(fix,60)},{passive:true});
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',all); else all();
   setTimeout(all,1200); setTimeout(all,3000);
 })();
+
+/* تحميل ملف التنسيقات والإضافات الموحّد (كروت، بحث، دليل محاصيل) */
+(function(){try{if(document.querySelector('script[src*="site-extras"]'))return;var s=document.createElement('script');s.src='/js/site-extras.js';s.defer=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();
