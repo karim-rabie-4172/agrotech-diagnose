@@ -719,12 +719,7 @@
       h1.className = 'gx-h1';
       var l1 = document.createElement('span');
       l1.className = 'gx-l1';
-      var mark = document.createElement('img');
-      mark.className = 'gx-mark';
-      mark.src = '/images/brand/logo-2026-mark-160.png';
-      mark.alt = '';
-      l1.appendChild(document.createTextNode('المكتبة'));
-      l1.appendChild(mark);
+      l1.textContent = 'المكتبة';
       var l2 = document.createElement('span');
       l2.className = 'gx-l2';
       l2.textContent = 'الزراعية';
