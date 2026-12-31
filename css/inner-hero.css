@@ -151,3 +151,6 @@ html,body{overflow-x:clip}
 
 /* v26 — صف الثقة على الموبايل ميتزنقش */
 @media(max-width:600px){.ih-trust{flex-wrap:wrap!important;gap:8px 10px!important}.ih-trust b{flex:1 1 100%!important;order:3;font-size:13px!important;line-height:1.5!important}.ih-avs{order:1}.ih-stars{order:2}}
+
+/* v27 — صورة الهيرو تغطي كامل القسم مهما كانت قواعد الصفحة العامة */
+.ih-bg img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;display:block!important}
