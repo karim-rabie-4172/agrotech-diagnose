@@ -6,6 +6,9 @@
     '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/heroes/wheat-opt.jpg) center 38%/cover no-repeat;filter:brightness(1.04) saturate(1.05)}',
     '.hpx-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,28,18,.72) 0%,rgba(5,28,18,.42) 45%,rgba(5,28,18,.16) 100%)}',
     '.hpx-wrap{position:relative;z-index:1}',
+    '.hpx-txt{text-align:right!important}',
+    '.hpx-badge{align-self:flex-start}',
+    '.hpx-swoosh{display:block;width:min(52vw,240px);height:14px;margin:2px 0 0 auto}',
     '.hpx-wrap{max-width:1180px;margin:0 auto;position:relative;display:grid;grid-template-columns:1fr;gap:14px;width:100%}',
     '.hpx-badge{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(12px) saturate(1.15);-webkit-backdrop-filter:blur(12px) saturate(1.15);color:#fff;font-size:12px;font-weight:800;box-shadow:0 8px 22px -14px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.5)}',
     '.hpx-badge svg{width:15px;height:15px;stroke:#7BD86A;fill:none;stroke-width:2}',
@@ -115,6 +118,17 @@
     wm.alt = 'غرسة';
     wm.style.setProperty('filter', 'brightness(0) invert(1) drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
     txt.appendChild(wm);
+    var sw = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    sw.setAttribute('class', 'hpx-swoosh');
+    sw.setAttribute('viewBox', '0 0 300 18');
+    var swp = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    swp.setAttribute('d', 'M8 13 C 95 2, 205 2, 292 11');
+    swp.setAttribute('stroke', '#3FA34D');
+    swp.setAttribute('stroke-width', '6');
+    swp.setAttribute('fill', 'none');
+    swp.setAttribute('stroke-linecap', 'round');
+    sw.appendChild(swp);
+    txt.appendChild(sw);
 
     var h2 = el('h2', 'hpx-h2', 'من الغَرض…<em>إلى العلاج الصحيح</em>');
     var emEl = h2.querySelector('em');
@@ -181,6 +195,7 @@
       var paths = '';
       for (var p = 0; p < data[c][2].length; p++) paths += '<path d="' + data[c][2][p] + '"/>';
       ico.innerHTML = '<svg viewBox="0 0 24 24">' + paths + '</svg>';
+      if (c === 1) ico.style.setProperty('background', 'linear-gradient(180deg,#F98A2B,#EF6C00)', 'important');
       card.appendChild(ico);
       card.appendChild(el('h3', null, data[c][0]));
       card.appendChild(el('p', null, data[c][1]));

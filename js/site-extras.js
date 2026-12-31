@@ -919,6 +919,24 @@
     } catch (e) {}
   }
 
+
+  function gharsaBrandLogo() {
+    try {
+      var ims = document.querySelectorAll('.hg-lm, header .hg-lm, .hg-bar img.hg-lm');
+      for (var i = 0; i < ims.length; i++) {
+        var im = ims[i];
+        if (im.getAttribute('data-gharsa') === '1') continue;
+        im.setAttribute('data-gharsa', '1');
+        im.src = '/images/brand/gharsa-logo-badge.jpg?v=1';
+        im.style.setProperty('height', '44px', 'important');
+        im.style.setProperty('width', 'auto', 'important');
+        im.style.setProperty('border-radius', '10px', 'important');
+        im.style.setProperty('object-fit', 'contain', 'important');
+        im.style.setProperty('box-shadow', '0 6px 16px -10px rgba(0,0,0,.8)', 'important');
+      }
+    } catch (e) {}
+  }
+
   function fixImgs() {
     var list = document.images;
     for (var i = 0; i < list.length; i++) {
@@ -1122,12 +1140,12 @@
         try { build(track, items, ++idx); } catch (e) { }
       });
     });
-    unify();fixImgs();svgCap();heroType();heroFix();booksTint();
+    gharsaBrandLogo();unify();fixImgs();svgCap();heroType();heroFix();booksTint();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
-  window.addEventListener('load', function () { run(); scrimPass(); glassPass(); glassAll(); refCard(); unify();fixImgs();svgCap();heroType();heroFix();booksTint(); });
+  window.addEventListener('load', function () { run(); gharsaBrandLogo(); scrimPass(); glassPass(); glassAll(); refCard(); unify();fixImgs();svgCap();heroType();heroFix();booksTint(); });
   var __t = 0, __tmr = setInterval(function () { run(); glassPass(); glassAll(); refCard(); unify();fixImgs();svgCap();heroType();heroFix();booksTint(); if (++__t > 40) clearInterval(__tmr); }, 1100);
   var __s; window.addEventListener('scroll', function () { clearTimeout(__s); __s = setTimeout(function () { scrimPass(); glassPass(); }, 220); }, { passive: true });
   setTimeout(function () { scrimPass(); }, 1200);
