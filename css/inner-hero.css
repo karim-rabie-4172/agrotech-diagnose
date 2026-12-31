@@ -119,3 +119,6 @@ html,body{overflow-x:clip}
 .ih-note{margin-top:12px}
 .ih-badge + .ih-h1{margin-top:14px}
 }
+
+/* v20 — منع أي سكربت/كلاس على الصفحة من تصغير سطور العنوان */
+.ih-h1 span,.ih-h1 span.fx-ph,.ih-h1 span.fx-ph-s{font-size:inherit!important;line-height:inherit!important}
