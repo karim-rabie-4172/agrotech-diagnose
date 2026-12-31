@@ -1031,7 +1031,7 @@
   }
   function close(){ panel.hidden=true; btn.style.display='flex'; }
   btn.addEventListener('click',open);
-  panel.querySelector('.ac-close').addEventListener('click',close);
+  var __acx=panel.querySelector('.ac-close'); if(__acx) __acx.addEventListener('click',close);
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var v=input.value; input.value='';
@@ -1887,3 +1887,7 @@
 
 /* header nav row removed: links live in the hamburger drawer only */
 (function(){function kill(){var s=document.getElementById('fx-secbar');if(s){s.style.setProperty('display','none','important');s.remove();}var d=document.querySelector('.hg-drawer');if(d){d.style.setProperty('background','rgba(6,26,19,.94)','important');}}kill();document.addEventListener('DOMContentLoaded',kill);setTimeout(kill,300);setTimeout(kill,1200);setTimeout(kill,2500);})();
+
+
+/* تحميل ملف التنسيقات والإضافات الموحّد (كروت، بحث، دليل محاصيل) */
+(function(){try{if(document.querySelector('script[src*="site-extras"]'))return;var s=document.createElement('script');s.src='/js/site-extras.js';s.defer=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();

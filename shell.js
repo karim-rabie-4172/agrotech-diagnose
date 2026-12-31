@@ -29,3 +29,6 @@
   window.addEventListener('load', function(){ moveOut(); measure(); setTimeout(measure,300); setTimeout(measure,1200); });
   window.addEventListener('scroll', stuck, {passive:true});
 })();
+
+/* تحميل ملف التنسيقات والإضافات الموحّد (كروت، بحث، دليل محاصيل) */
+(function(){try{if(document.querySelector('script[src*="site-extras"]'))return;var s=document.createElement('script');s.src='/js/site-extras.js';s.defer=true;(document.head||document.documentElement).appendChild(s);}catch(e){}})();
