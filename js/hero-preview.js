@@ -220,6 +220,28 @@
         dl[1].style.setProperty('-webkit-text-fill-color', '#2E7D32', 'important');
         dl[1].style.setProperty('text-shadow', 'none', 'important');
       }
+      var ok = document.querySelector('.hpx-ok');
+      if (ok) {
+        ok.style.setProperty('background', 'linear-gradient(180deg,#4CAF50,#2E9E3F)', 'important');
+        ok.style.setProperty('color', '#fff', 'important');
+        ok.style.setProperty('-webkit-text-fill-color', '#fff', 'important');
+        ok.style.setProperty('text-shadow', 'none', 'important');
+      }
+      var cta2 = document.querySelector('.hpx-cta');
+      if (cta2) {
+        cta2.style.setProperty('background', 'linear-gradient(180deg,#4CAF50,#2E7D32)', 'important');
+        cta2.style.setProperty('color', '#fff', 'important');
+        cta2.style.setProperty('-webkit-text-fill-color', '#fff', 'important');
+      }
+      var icos = document.querySelectorAll('.hpx-ico');
+      for (var k = 0; k < icos.length; k++) {
+        icos[k].style.setProperty('background', k === 1 ? 'linear-gradient(180deg,#F98A2B,#EF6C00)' : 'linear-gradient(180deg,#4CAF50,#2E7D32)', 'important');
+        icos[k].style.setProperty('box-shadow', '0 8px 18px -12px rgba(0,0,0,.7)', 'important');
+        var sv = icos[k].querySelector('svg');
+        if (sv) { sv.style.setProperty('stroke', '#fff', 'important'); sv.style.setProperty('fill', 'none', 'important'); }
+      }
+      var bi = document.querySelector('.hpx-bar i');
+      if (bi) bi.style.setProperty('background', 'linear-gradient(90deg,#7BD86A,#3FA34D)', 'important');
       var cards = document.querySelectorAll('.hpx-card');
       for (var i = 0; i < cards.length; i++) {
         var c = cards[i];
