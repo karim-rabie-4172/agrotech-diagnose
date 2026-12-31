@@ -6,7 +6,7 @@
     '.hpx-bg{position:absolute;inset:0;z-index:0;background:url(/images/heroes/wheat-opt.jpg) center 38%/cover no-repeat;filter:brightness(1.04) saturate(1.05)}',
     '.hpx-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,28,18,.72) 0%,rgba(5,28,18,.42) 45%,rgba(5,28,18,.16) 100%)}',
     '.hpx-wrap{position:relative;z-index:1}',
-    '.hpx-txt{text-align:right!important}',
+    '.hpx-txt{text-align:right!important;background:rgba(255,255,255,.15)!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:22px!important;padding:16px 14px 18px!important;backdrop-filter:blur(13px) saturate(1.15)!important;-webkit-backdrop-filter:blur(13px) saturate(1.15)!important;box-shadow:0 20px 44px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.5)!important}',
     '.hpx-badge{align-self:flex-start}',
     '.hpx-swoosh{display:block;width:min(84vw,400px);height:14px;margin:2px 0 0 auto}',
     '.hpx-wrap{max-width:1180px;margin:0 auto;position:relative;display:grid;grid-template-columns:1fr;gap:14px;width:100%}',
