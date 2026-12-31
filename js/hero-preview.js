@@ -8,11 +8,11 @@
     '.hpx-wrap{position:relative;z-index:1}',
     '.hpx-txt{text-align:right!important;background:rgba(255,255,255,.15)!important;border:1px solid rgba(255,255,255,.38)!important;border-radius:22px!important;padding:16px 14px 18px!important;backdrop-filter:blur(13px) saturate(1.15)!important;-webkit-backdrop-filter:blur(13px) saturate(1.15)!important;box-shadow:0 20px 44px -30px rgba(0,0,0,.9),inset 0 1px 0 rgba(255,255,255,.5)!important}',
     '.hpx-badge{align-self:flex-start}',
-    '.hpx-swoosh{display:block;width:min(84vw,400px);height:14px;margin:2px 0 0 auto}',
+    '.hpx-swoosh{display:none;width:min(84vw,400px);height:14px;margin:2px 0 0 auto}',
     '.hpx-wrap{max-width:1180px;margin:0 auto;position:relative;display:grid;grid-template-columns:1fr;gap:14px;width:100%}',
     '.hpx-badge{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.42);backdrop-filter:blur(12px) saturate(1.15);-webkit-backdrop-filter:blur(12px) saturate(1.15);color:#fff;font-size:12px;font-weight:800;box-shadow:0 8px 22px -14px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.5)}',
     '.hpx-badge svg{width:15px;height:15px;stroke:#7BD86A;fill:none;stroke-width:2}',
-    '.hpx-wm{display:block;width:min(94vw,460px);height:auto;margin:6px 0 0 auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}',
+    '.hpx-wm{display:block;width:min(90vw,340px);height:auto;margin:6px 0 0 auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}',
     '.hpx-h2{margin:10px 0 0!important;text-align:right!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:clamp(22px,6.4vw,38px)!important;font-weight:900!important;line-height:1.3!important;text-shadow:0 3px 16px rgba(0,0,0,.55)}',
     '.hpx-h2 em{display:block!important;font-style:normal!important;color:#FF8A1F!important;-webkit-text-fill-color:#FF8A1F!important;font-size:1em!important;line-height:1.3!important;margin-top:4px!important;text-shadow:0 3px 14px rgba(0,0,0,.6)}',
     '.hpx-sub{margin:12px 0 0;text-align:right;color:#fff;font-size:14.5px;line-height:1.9;font-weight:600;max-width:560px;text-shadow:0 2px 12px rgba(0,0,0,.75)}',
@@ -61,7 +61,7 @@
 
   var IMG = {
     bg: '/images/hero-home.webp',
-    wm: '/images/brand/gharsa-wordmark-hero.png',
+    wm: '/images/brand/gharsa-wordmark-mock.png',
     leaf: '/images/heroes/cotton-opt.jpg',
     av: ['/images/brand/kareem-avatar.png', '/images/brand/kareem-face-2026.png', '/images/brand/kareem-portrait-2026.webp']
   };
