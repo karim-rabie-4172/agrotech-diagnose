@@ -207,11 +207,15 @@
     heroIn.appendChild(wrap);
 
     /* تمريرة أخيرة: ألوان الوردمارك زي الموك + دمج صورة الهيرو مع الصفحة */
-    var emF = document.querySelector('.hpx-h2 em');
-    if (emF) {
-      emF.style.setProperty('color', '#FF8A1F', 'important');
-      emF.style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
-    }
+    var paintEm = function () {
+      var e2 = document.querySelector('.hpx-h2 em');
+      if (!e2) return;
+      e2.style.setProperty('color', '#FF8A1F', 'important');
+      e2.style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
+      e2.style.setProperty('text-shadow', '0 3px 14px rgba(0,0,0,.6)', 'important');
+    };
+    paintEm();
+    [0, 120, 350, 800, 1500, 2600].forEach(function (t) { setTimeout(paintEm, t); });
     var wmF = document.querySelector('.hpx-wm');
     if (wmF) {
       wmF.style.setProperty('filter', 'drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
