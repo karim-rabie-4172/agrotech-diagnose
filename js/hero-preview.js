@@ -15,6 +15,7 @@
     '.hpx-wm{display:block;width:min(90vw,340px);height:auto;margin:6px 0 0 auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.55))}',
     '.hpx-h2{margin:10px 0 0!important;text-align:right!important;color:#fff!important;-webkit-text-fill-color:#fff!important;font-size:clamp(22px,6.4vw,38px)!important;font-weight:900!important;line-height:1.3!important;text-shadow:0 3px 16px rgba(0,0,0,.55)}',
     '.hpx-h2 em{display:block!important;font-style:normal!important;color:#FF8A1F!important;-webkit-text-fill-color:#FF8A1F!important;font-size:1em!important;line-height:1.3!important;margin-top:4px!important;text-shadow:0 3px 14px rgba(0,0,0,.6)}',
+    '.hpx-or{color:#FF8A1F!important;-webkit-text-fill-color:#FF8A1F!important;text-shadow:0 3px 14px rgba(0,0,0,.6)!important;display:inline-block}',
     '.hpx-sub{margin:12px 0 0;text-align:right;color:#fff;font-size:14.5px;line-height:1.9;font-weight:600;max-width:560px;text-shadow:0 2px 12px rgba(0,0,0,.75)}',
     '.hpx-btns{display:flex;gap:10px;margin:16px 0 0;flex-wrap:wrap}',
     '.hpx-btns a{flex:1 1 46%;min-width:150px;height:54px;border-radius:15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14.5px;font-weight:900;text-decoration:none}',
@@ -131,7 +132,7 @@
     sw.appendChild(swp);
     txt.appendChild(sw);
 
-    var h2 = el('h2', 'hpx-h2', 'من الغَرض…<em>إلى العلاج الصحيح</em>');
+    var h2 = el('h2', 'hpx-h2', 'من الغَرض…<em><span class="hpx-or">إلى العلاج الصحيح</span></em>');
     var emEl = h2.querySelector('em');
     if (emEl) {
       emEl.style.setProperty('color', '#FF8A1F', 'important');
@@ -208,7 +209,7 @@
 
     /* تمريرة أخيرة: ألوان الوردمارك زي الموك + دمج صورة الهيرو مع الصفحة */
     var paintEm = function () {
-      var e2 = document.querySelector('.hpx-h2 em');
+      var e2 = document.querySelector('.hpx-h2 .hpx-or');
       if (!e2) return;
       e2.style.setProperty('color', '#FF8A1F', 'important');
       e2.style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
