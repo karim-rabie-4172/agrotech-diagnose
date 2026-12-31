@@ -1,6 +1,6 @@
 /* غرسة | الهيرو الداخلي — يفرض الزجاج والقيم inline عشان تمريرة site-extras متغلبوش */
 (function () {
-  var TINT = 'rgba(8,30,20,.13)', LINE = 'rgba(255,255,255,.22)', BLUR = 'blur(10px) saturate(1.15)';
+  var TINT = 'rgba(255,255,255,.15)', LINE = 'rgba(255,255,255,.38)', BLUR = 'blur(10px) saturate(1.15)';
   var GLASS = '.ih-badge,.ih-btn-glass,.ih-card,.ih-chip,.ih-feat';
   var WHITE = '.ih-h1,.ih-h1 span,.ih-p,.ih-badge,.ih-trust b,.ih-btn-glass,.ih-diag-name,.ih-up-txt b,.ih-diag-top,.ih-up-top,.ih-feat h3';
   var SOFT = '.ih-note,.ih-up-txt span,.ih-feat p,.ih-meta,.ih-meter-row';
