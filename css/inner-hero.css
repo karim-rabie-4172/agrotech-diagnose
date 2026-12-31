@@ -154,3 +154,8 @@ html,body{overflow-x:clip}
 
 /* v27 — صورة الهيرو تغطي كامل القسم مهما كانت قواعد الصفحة العامة */
 .ih-bg img{width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;display:block!important}
+
+/* v28 — نصوص الكروت تتقصّر سطرين بدون قطع */
+.ih-feat{min-width:0!important}
+.ih-feat p{overflow-wrap:anywhere!important;word-break:normal!important;white-space:normal!important;max-width:100%!important}
+.ih-diag-top{flex-wrap:wrap!important;gap:6px!important}
