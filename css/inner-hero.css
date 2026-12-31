@@ -99,3 +99,6 @@
 .ih-step{display:flex;gap:8px;margin-top:9px;font-size:11.5px;line-height:1.6;color:rgba(255,255,255,.92);font-weight:700}
 .ih-step b{flex:0 0 auto;width:18px;height:18px;border-radius:50%;background:#1E7D3E;color:#fff;font-size:10.5px;display:inline-flex;align-items:center;justify-content:center}
 @media(max-width:600px){.ih-quote,.ih-steps{max-width:none;width:100%}}
+
+html,body{overflow-x:clip}
+.fx-ps{max-width:100vw!important}
