@@ -98,3 +98,44 @@
   window.addEventListener('scroll', function () { setTimeout(go, 60); }, { passive: true });
   window.addEventListener('load', function () { go(); setTimeout(go, 700); });
 })();
+
+/* v31 — أقسام sv + وسوم الزجاج، مع مراقب تغييرات يغلب تمريرة site-extras */
+(function () {
+  var TINT = 'rgba(255,255,255,.05)', LINE = 'rgba(255,255,255,.28)', BLUR = 'blur(10px) saturate(1.15)';
+  function setv(e, p, v) { try { if (e.style.getPropertyValue(p) !== v) e.style.setProperty(p, v, 'important'); } catch (x) {} }
+  function each(sel, fn) { var n = document.querySelectorAll(sel); for (var i = 0; i < n.length; i++) fn(n[i]); }
+  function go() {
+    each('.qd-bar', function (e) {
+      setv(e, 'background', 'transparent'); setv(e, 'background-image', 'none');
+      setv(e, 'border', '0'); setv(e, 'box-shadow', 'none');
+      setv(e, 'backdrop-filter', 'none'); setv(e, '-webkit-backdrop-filter', 'none');
+    });
+    each('.qd-bar [data-fx-glass],.ih [data-fx-glass]', function (e) {
+      setv(e, 'background', TINT); setv(e, 'background-image', 'none');
+      setv(e, 'border', '1px solid ' + LINE);
+      setv(e, 'backdrop-filter', BLUR); setv(e, '-webkit-backdrop-filter', BLUR);
+      setv(e, 'box-shadow', 'none');
+    });
+    each('.sv-sec', function (e) {
+      setv(e, 'background', '#0B2118'); setv(e, 'background-image', 'none');
+      setv(e, 'border', '0'); setv(e, 'box-shadow', 'none');
+      setv(e, 'backdrop-filter', 'none'); setv(e, '-webkit-backdrop-filter', 'none');
+    });
+    each('.sv-c', function (e) {
+      setv(e, 'background', TINT); setv(e, 'background-image', 'none');
+      setv(e, 'border', '1px solid ' + LINE);
+      setv(e, 'backdrop-filter', BLUR); setv(e, '-webkit-backdrop-filter', BLUR);
+      setv(e, 'box-shadow', 'none');
+    });
+  }
+  go();
+  [150, 500, 1200, 2400, 4000].forEach(function (t) { setTimeout(go, t); });
+  var n = 0, iv = setInterval(function () { go(); if (++n > 900) clearInterval(iv); }, 150);
+  window.addEventListener('scroll', function () { setTimeout(go, 40); }, { passive: true });
+  window.addEventListener('load', function () { go(); setTimeout(go, 700); });
+  try {
+    var mo = new MutationObserver(function () { go(); });
+    mo.observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style'] });
+    setTimeout(function () { mo.disconnect(); }, 120000);
+  } catch (e) {}
+})();
