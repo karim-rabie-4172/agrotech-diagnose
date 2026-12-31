@@ -205,6 +205,27 @@
     wrap.appendChild(cards);
 
     heroIn.appendChild(wrap);
+
+    /* تمريرة أخيرة: ألوان الوردمارك زي الموك + دمج صورة الهيرو مع الصفحة */
+    var emF = document.querySelector('.hpx-h2 em');
+    if (emF) {
+      emF.style.setProperty('color', '#FF8A1F', 'important');
+      emF.style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
+    }
+    var wmF = document.querySelector('.hpx-wm');
+    if (wmF) {
+      wmF.style.setProperty('filter', 'drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
+      wmF.style.setProperty('mix-blend-mode', 'normal', 'important');
+      wmF.style.setProperty('opacity', '1', 'important');
+    }
+    var bgF = document.querySelector('.hpx-bg');
+    if (bgF) {
+      var MX = 'linear-gradient(to bottom,#000 0%,#000 66%,rgba(0,0,0,.55) 86%,transparent 100%),linear-gradient(to right,transparent 0,#000 7%,#000 93%,transparent 100%)';
+      bgF.style.setProperty('-webkit-mask-image', MX, 'important');
+      bgF.style.setProperty('mask-image', MX, 'important');
+      bgF.style.setProperty('-webkit-mask-composite', 'source-in', 'important');
+      bgF.style.setProperty('mask-composite', 'intersect', 'important');
+    }
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
