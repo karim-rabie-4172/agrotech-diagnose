@@ -220,6 +220,8 @@
     };
     paintEm();
     [0, 120, 350, 800, 1500, 2600].forEach(function (t) { setTimeout(paintEm, t); });
+    var _pn = 0, _pi = setInterval(function () { paintEm(); if (++_pn > 30) clearInterval(_pi); }, 400);
+    window.addEventListener('load', function () { paintEm(); setTimeout(paintEm, 300); setTimeout(paintEm, 1200); });
     var wmF = document.querySelector('.hpx-wm');
     if (wmF) {
       wmF.style.setProperty('filter', 'drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
