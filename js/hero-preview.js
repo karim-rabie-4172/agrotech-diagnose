@@ -107,11 +107,23 @@
     txt.appendChild(badge);
 
     var wm = el('img', 'hpx-wm');
-    wm.src = IMG.wm;
+    wm.src = IMG.wm + '?v=3';
     wm.alt = 'غرسة';
+    wm.style.setProperty('filter', 'brightness(0) invert(1) drop-shadow(0 6px 18px rgba(0,0,0,.6))', 'important');
     txt.appendChild(wm);
 
     var h2 = el('h2', 'hpx-h2', 'من الغَرض…<em>إلى العلاج الصحيح</em>');
+    var emEl = h2.querySelector('em');
+    if (emEl) {
+      emEl.style.setProperty('color', '#FF8A1F', 'important');
+      emEl.style.setProperty('-webkit-text-fill-color', '#FF8A1F', 'important');
+      emEl.style.setProperty('font-size', '1em', 'important');
+      emEl.style.setProperty('display', 'block', 'important');
+      emEl.style.setProperty('font-style', 'normal', 'important');
+      emEl.style.setProperty('margin-top', '4px', 'important');
+      emEl.style.setProperty('line-height', '1.3', 'important');
+      emEl.style.setProperty('text-shadow', '0 3px 14px rgba(0,0,0,.6)', 'important');
+    }
     txt.appendChild(h2);
 
     var sub = el('p', 'hpx-sub', 'نرافقك من أول علامة على النبات إلى خطة علاج دقيقة وفعّالة، مدعومة بالذكاء الاصطناعي وخبرة المهندسين الزراعيين.');
