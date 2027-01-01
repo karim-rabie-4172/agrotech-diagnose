@@ -484,9 +484,9 @@ details.vd-q[open] summary svg{transform:rotate(45deg)}
 .vd-player video{width:min(1000px,92vw);max-height:76vh;border-radius:16px;background:#000}
 .vd-player b{color:#fff;font-size:15px;font-weight:900;text-align:center}
 .vd-x{position:absolute;top:18px;left:18px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;font-size:18px;cursor:pointer}
-@media(max-width:1100px){.vd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:760px){.vd-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vd-feat{width:100%}.vd-body h3{font-size:13px}.vd-body p{font-size:11.5px}.vd-sec,.vd-faq-sec{width:94%}.vd-search{height:48px}}
-@media(max-width:420px){.vd-grid{grid-template-columns:1fr}}
+@media(max-width:1100px){.vdg,.vd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.vdg,.vd-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.vd-feat{width:100%}.vd-body h3{font-size:13px}.vd-body p{font-size:11.5px}.vd-sec,.vd-faq-sec{width:94%}.vd-search{height:48px}}
+@media(max-width:420px){.vdg,.vd-grid{grid-template-columns:1fr}}
 </style>
 <style id="gharsa-logo-css">.hg-bar .hg-lm{height:64px!important;width:auto!important;margin-inline:4px}@media(max-width:1120px){.hg-bar .hg-lm{height:44px!important}.hg-bar{height:58px!important}}@media(max-width:760px){.hg-bar .hg-lm{height:56px!important}.hg-bar{height:72px!important}}.hg-bar .hg-logo{display:flex;align-items:center}</style><link rel="stylesheet" href="css/glass-v47.css?v=1">
 <link rel="stylesheet" href="css/inner-hero.css?v=29"><style id="pg-glass">
@@ -590,7 +590,7 @@ body>main h2,body>main h3,main.pg h2,main.pg h3,body>main p,main.pg p,body>main 
     <form class="vd-search" onsubmit="return false" role="search"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></svg><input id="vd-q" type="search" placeholder="ابحث في الحلقات بالاسم أو الموضوع..." aria-label="ابحث في الحلقات"></form>
     <div class="vd-chips" id="vd-chips"><button class="vd-chip on" type="button" data-cat="">كل الفيديوهات <b>١١٨</b></button><button class="vd-chip" type="button" data-cat="تعريف بالموقع">تعريف بالموقع <b>١</b></button><button class="vd-chip" type="button" data-cat="آفات">آفات <b>٤٤</b></button><button class="vd-chip" type="button" data-cat="أمراض">أمراض <b>٦٨</b></button><button class="vd-chip" type="button" data-cat="أساسيات">أساسيات <b>٥</b></button></div>
   </div>
-  <div class="vd-grid" id="vd-cards"><article class="vd-card" data-cat="تعريف بالموقع" data-q="جولة في موقع غرسة فيديو تعريفي بالموقع كامل: إزاي تدوّر على محصول أو مرض، المكتبة، «شخّص بالكاميرا»، وحاسبات الرش والتسميد.">
+  <div class="vdg" id="vd-cards"><article class="vd-card" data-cat="تعريف بالموقع" data-q="جولة في موقع غرسة فيديو تعريفي بالموقع كامل: إزاي تدوّر على محصول أو مرض، المكتبة، «شخّص بالكاميرا»، وحاسبات الرش والتسميد.">
  <button class="vd-thumb" type="button" data-file="/videos/site-tour.mp4" data-title="جولة في موقع غرسة" aria-label="تشغيل: جولة في موقع غرسة">
   <img src="/images/video-covers/site-tour.jpg" alt="جولة في موقع غرسة" loading="lazy" width="480" height="270">
   <span class="vd-cat">تعريف بالموقع</span>
@@ -1789,14 +1789,14 @@ html body .gl-q svg{width:9px!important;height:9px!important;stroke:#EAF7EE!impo
 <script src="js/inner-hero.js?v=42"></script><style id="vd-fix">
 .vd-feat{margin:0 auto !important;width:min(620px,100%) !important}
 .vd-feat .vd-thumb{display:block !important;width:100% !important}
-.vd-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;grid-auto-flow:row !important;grid-auto-columns:auto !important;gap:16px !important;align-items:start !important;width:100% !important;max-width:100% !important;overflow:visible !important;transform:none !important}
-.vd-grid .vd-card,.vd-grid .vd-card.car-on{grid-column:auto !important;grid-row:auto !important;width:auto !important;max-width:100% !important;flex:0 0 auto !important;transform:none !important;margin:0 !important}
+.vdg,.vd-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;grid-auto-flow:row !important;grid-auto-columns:auto !important;gap:16px !important;align-items:start !important;width:100% !important;max-width:100% !important;overflow:visible !important;transform:none !important}
+.vdg .vd-card,.vdg .car-on,.vd-grid .vd-card,.vd-grid .car-on{grid-column:auto !important;grid-row:auto !important;width:auto !important;max-width:100% !important;flex:0 0 auto !important;transform:none !important;margin:0 !important}
 .vd-card{width:auto !important;min-width:0 !important;display:block !important;overflow:hidden !important}
 .vd-card .vd-thumb{display:block !important;width:100% !important;aspect-ratio:16/9 !important;height:auto !important;overflow:hidden !important;border-radius:12px !important}
 .vd-card .vd-thumb img{display:block !important;width:100% !important;height:100% !important;object-fit:cover !important}
-@media(max-width:1100px){.vd-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}}
-@media(max-width:760px){.vd-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important}}
-@media(max-width:420px){.vd-grid{grid-template-columns:1fr !important}}
+@media(max-width:1100px){.vdg,.vd-grid{grid-template-columns:repeat(3,minmax(0,1fr)) !important}}
+@media(max-width:760px){.vdg,.vd-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important}}
+@media(max-width:420px){.vdg,.vd-grid{grid-template-columns:1fr !important}}
 </style>
 <script id="vd-grid-fix">
 (function(){
