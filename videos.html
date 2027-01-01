@@ -1789,7 +1789,8 @@ html body .gl-q svg{width:9px!important;height:9px!important;stroke:#EAF7EE!impo
 <script src="js/inner-hero.js?v=42"></script><style id="vd-fix">
 .vd-feat{margin:0 auto !important;width:min(620px,100%) !important}
 .vd-feat .vd-thumb{display:block !important;width:100% !important}
-.vd-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;gap:16px !important;align-items:start !important;width:100% !important}
+.vd-grid{display:grid !important;grid-template-columns:repeat(4,minmax(0,1fr)) !important;grid-auto-flow:row !important;grid-auto-columns:auto !important;gap:16px !important;align-items:start !important;width:100% !important;max-width:100% !important;overflow:visible !important;transform:none !important}
+.vd-grid .vd-card,.vd-grid .vd-card.car-on{grid-column:auto !important;grid-row:auto !important;width:auto !important;max-width:100% !important;flex:0 0 auto !important;transform:none !important;margin:0 !important}
 .vd-card{width:auto !important;min-width:0 !important;display:block !important;overflow:hidden !important}
 .vd-card .vd-thumb{display:block !important;width:100% !important;aspect-ratio:16/9 !important;height:auto !important;overflow:hidden !important;border-radius:12px !important}
 .vd-card .vd-thumb img{display:block !important;width:100% !important;height:100% !important;object-fit:cover !important}
