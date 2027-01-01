@@ -243,9 +243,13 @@
   function run() {
     addCSS();
     var main = document.querySelector('main') || document.body;
-    var secs = [].slice.call(main.querySelectorAll('section,.sv-sec,.sv-cta')).filter(function (s) {
-      return !s.closest('.ih') && !s.closest('header') && !s.closest('footer') && !s.classList.contains('ih');
-    });
+    function pick(root) {
+      return [].slice.call(root.querySelectorAll('section,.sv-sec,.sv-cta')).filter(function (s) {
+        return !s.closest('.ih') && !s.closest('header') && !s.closest('footer') && !s.classList.contains('ih');
+      });
+    }
+    var secs = pick(main);
+    if (!secs.length) { secs = pick(document.body); }
     var last = -1;
     secs.forEach(function (sec) {
       if (sec.getAttribute('data-sx')) return;
