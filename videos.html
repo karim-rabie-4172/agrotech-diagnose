@@ -1798,5 +1798,34 @@ html body .gl-q svg{width:9px!important;height:9px!important;stroke:#EAF7EE!impo
 @media(max-width:760px){.vd-grid{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:12px !important}}
 @media(max-width:420px){.vd-grid{grid-template-columns:1fr !important}}
 </style>
+<script id="vd-grid-fix">
+(function(){
+  var g=document.getElementById('vd-cards');
+  if(!g)return;
+  function cols(){var w=window.innerWidth;return w<=420?1:(w<=760?2:(w<=1100?3:4));}
+  function fix(){
+    g.classList.remove('car-track','car-ready');
+    g.style.setProperty('height','auto','important');
+    g.style.setProperty('display','grid','important');
+    g.style.setProperty('grid-auto-flow','row','important');
+    g.style.setProperty('grid-template-columns','repeat('+cols()+',minmax(0,1fr))','important');
+    g.style.setProperty('gap','16px','important');
+    g.style.setProperty('overflow','visible','important');
+    for(var i=0;i<g.children.length;i++){
+      var c=g.children[i];
+      if(c.classList.contains('car-on'))c.classList.remove('car-on');
+      c.style.setProperty('grid-column','auto','important');
+      c.style.setProperty('width','auto','important');
+      c.style.setProperty('flex','0 0 auto','important');
+      c.style.setProperty('transform','none','important');
+    }
+  }
+  fix();
+  var n=0,t=setInterval(function(){fix();if(++n>45)clearInterval(t);},120);
+  window.addEventListener('load',fix);
+  window.addEventListener('resize',function(){fix();});
+  setTimeout(fix,600);setTimeout(fix,1500);setTimeout(fix,3000);
+})();
+</script>
 </body>
 </html>
