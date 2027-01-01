@@ -137,3 +137,50 @@
     setTimeout(function () { mo.disconnect(); }, 90000);
   } catch (e) {}
 })();
+
+/* v37 — وضع الزجاج الكامل للصفحة (يشتغل فقط لو فيه #pg-glass) */
+(function () {
+  if (!document.getElementById('pg-glass')) return;
+  var TINT = 'rgba(255,255,255,.08)', LINE = 'rgba(255,255,255,.26)', BLUR = 'blur(14px) saturate(1.1)';
+  function setv(e, p, v) { try { if (e.style.getPropertyValue(p) !== v) e.style.setProperty(p, v, 'important'); } catch (x) {} }
+  function each(sel, fn) { var n = document.querySelectorAll(sel); for (var i = 0; i < n.length; i++) fn(n[i]); }
+  function go() {
+    var himg = document.querySelector('.ih-bg img');
+    var isrc = himg ? himg.getAttribute('src') : '';
+    each('main,main.pg,main.sv-page', function (e) {
+      setv(e, 'background-color', '#08170F');
+      if (isrc) setv(e, 'background-image', 'linear-gradient(rgba(6,22,15,.80),rgba(6,22,15,.80)),url("' + isrc + '")');
+      setv(e, 'background-size', 'cover');
+      setv(e, 'background-position', 'center');
+      setv(e, 'background-attachment', 'fixed');
+      setv(e, 'background-repeat', 'no-repeat');
+    });
+    each('.fx-ps,#gx-bg,.fx-bg', function (e) {
+      setv(e, 'background', 'none'); setv(e, 'background-image', 'none');
+    });
+    each('main section,main .sv-sec,main .sv-cta,main>div', function (e) {
+      setv(e, 'background', 'transparent'); setv(e, 'background-image', 'none');
+      setv(e, 'backdrop-filter', 'none'); setv(e, '-webkit-backdrop-filter', 'none');
+      setv(e, 'box-shadow', 'none');
+    });
+    each('main .sv-c,main [class*="-card"],main form,main table,main .box', function (e) {
+      setv(e, 'background', TINT); setv(e, 'background-image', 'none');
+      setv(e, 'border', '1px solid ' + LINE);
+      setv(e, 'backdrop-filter', BLUR); setv(e, '-webkit-backdrop-filter', BLUR);
+      setv(e, 'box-shadow', '0 10px 30px rgba(0,0,0,.18)');
+    });
+    each('main input,main textarea,main select', function (e) {
+      setv(e, 'background', 'rgba(255,255,255,.06)');
+      setv(e, 'background-image', 'none');
+      setv(e, 'border', '1px solid ' + LINE);
+      setv(e, 'color', '#fff');
+    });
+  }
+  var tk = null;
+  function soon() { if (tk) return; tk = setTimeout(function () { tk = null; go(); }, 150); }
+  go();
+  [200, 700, 1600, 3000].forEach(function (t) { setTimeout(go, t); });
+  var n = 0, iv = setInterval(function () { go(); if (++n > 120) clearInterval(iv); }, 500);
+  window.addEventListener('scroll', soon, { passive: true });
+  try { var mo = new MutationObserver(soon); mo.observe(document.documentElement, { attributes: true, subtree: true, attributeFilter: ['style'] }); setTimeout(function(){mo.disconnect();},60000);} catch(e){}
+})();
